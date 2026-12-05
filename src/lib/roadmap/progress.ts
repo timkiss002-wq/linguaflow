@@ -151,6 +151,8 @@ export function isDone(task: Task, ctx: Context): boolean {
     case 'linking':
     case 'questions':
     case 'argue':
+    case 'writing-outline':
+    case 'week-mistakes':
       return practicePassed(task.id);
     case 'reading-p3':
       return Boolean(s.done[task.id]) || ctx.p3Days.has(task.id.slice(0, 10));
@@ -167,17 +169,21 @@ export function isDone(task: Task, ctx: Context): boolean {
 
 /**
  * Days are not locked by the calendar: the path is linear, so a later day opens as soon as everything before it is done.
+ * On Saturday and Sunday (from 05/12) nothing ahead opens: the weekend is for reviewing mistakes and making up.
  * Today and past days are always open (unfinished work of past days shows first on "Hôm nay"). A future day opens when
  * nothing is owed from past days and every lesson of the days from today up to it is finished — daily habits
  * (card review, the short Passage 3, rest) don't count, they can't be done ahead.
  */
 export function dayLock(day: Day, ctx: Context, today = todayKey()): string | undefined {
   if (day.date <= today) return undefined;
+  if (today >= FRESH_START && isWeekend(today)) return 'Cuối tuần chỉ ôn lỗi sai và làm bù. Bài mới mở từ thứ Hai.';
   const { owed, blocker } = openState(ctx, today);
   if (owed) return 'Làm bù việc của những ngày trước, rồi học tiếp được ngày này.';
   if (blocker && blocker.date < day.date) return `Học xong ngày ${blocker.date.slice(8, 10)}/${blocker.date.slice(5, 7)} trước rồi mới mở ngày này.`;
   return undefined;
 }
+
+const isWeekend = (date: string) => [0, 6].includes(new Date(`${date}T00:00:00`).getDay());
 
 /** Computed once per change of progress (the path page asks for every day): what is owed, and the first unfinished day from today. */
 const openCache = new WeakMap<Context, { key: string; owed: number; blocker?: Day }>();
@@ -239,7 +245,7 @@ export function dayStatus(day: Day, ctx: Context, today = todayKey()): DayStatus
 }
 
 /** Habits that don't pile up when a day is missed: today's review replaces yesterday's. */
-const DAILY_HABITS: Task['kind'][] = ['rest', 'vocab-review', 'reading-p3', 'setup'];
+const DAILY_HABITS: Task['kind'][] = ['rest', 'vocab-review', 'reading-p3', 'setup', 'week-mistakes'];
 
 /** Unfinished tasks of past days, oldest first: the path is linear, so these come before today's. */
 export function backlog(ctx: Context, today = todayKey()): { day: Day; task: Task }[] {

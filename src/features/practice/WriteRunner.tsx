@@ -226,6 +226,11 @@ export function WriteRunner({
             <p className={cn('mt-1 text-xl font-semibold leading-snug sm:text-2xl', mode === 'fix' && 'decoration-rose-400 decoration-wavy underline-offset-4')} lang={mode === 'translate' && !MARKED.test(item!.prompt) ? 'vi' : 'en'} data-testid="prompt">
               <Marked text={item!.prompt} />
             </p>
+            {item!.letters && (
+              <p className="mt-2 rounded-md bg-muted px-3 py-1.5 font-mono text-sm tracking-wide text-muted-foreground" lang="en" aria-label="Gợi ý chữ cái đầu" data-testid="letters">
+                {item!.letters}
+              </p>
+            )}
             {!firstRound && <p className="mt-1 text-xs font-medium text-amber-700 dark:text-amber-300">Làm lại câu sai</p>}
             {mode === 'translate' && item!.mustUse && (
               <p className="mt-1 text-sm text-muted-foreground">

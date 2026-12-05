@@ -62,7 +62,7 @@ describe('linear unlock instead of a calendar lock', () => {
     expect(dayLock(day('2026-12-08'), ctx, today)).toBeDefined();
     for (const t of ['2026-12-05', '2026-12-06', today].flatMap((d) => lessonsOf(day(d)))) {
       if (t.kind === 'vocab-active') saveSentences(today, { text: '', manual: [], savedAt: '', passed: true });
-      else if (t.kind === 'grammar-mcq' || t.kind === 'translate-dialogue' || t.kind === 'wordform-week') savePractice(t.id, 10, 10);
+      else if (t.kind === 'grammar-mcq' || t.kind === 'translate-dialogue' || t.kind === 'wordform-week' || t.kind === 'writing-outline') savePractice(t.id, 10, 10);
       else if (!isDone(t, ctx)) setManualDone(t.id, true);
     }
     expect(lessonsOf(day(today)).every((t) => isDone(t, ctx))).toBe(true);
@@ -74,6 +74,12 @@ describe('linear unlock instead of a calendar lock', () => {
   it('never opens a future day while something of a past day is owed', () => {
     expect(dayLock(day('2026-12-10'), ctx, '2026-12-09')).toBeDefined();
     expect(nextOpenDay(ctx, '2026-12-09')).toBeUndefined();
+  });
+
+  it('opens nothing ahead on Saturday and Sunday', () => {
+    expect(dayLock(day('2026-12-14'), ctx, '2026-12-12')).toMatch(/Cuối tuần/);
+    expect(dayLock(day('2026-12-14'), ctx, '2026-12-13')).toMatch(/Cuối tuần/);
+    expect(lessonsOf(day('2026-12-12'))).toHaveLength(0);
   });
 
   it('forgives what was left unfinished before 05/12', () => {

@@ -45,6 +45,8 @@ const SvoPage = lazy(() => import('@/pages/SvoPage'));
 const ComicsPage = lazy(() => import('@/pages/ComicsPage'));
 const DailyMcqPage = lazy(() => import('@/pages/DailyMcqPage'));
 const TranslateDialoguePage = lazy(() => import('@/pages/TranslateDialoguePage'));
+const WritingOutlinePage = lazy(() => import('@/pages/WritingOutlinePage'));
+const WeekMistakesPage = lazy(() => import('@/pages/WeekMistakesPage'));
 const TranslateStoryPage = lazy(() => import('@/pages/TranslateStoryPage'));
 const GrammarReviewPage = lazy(() => import('@/pages/GrammarReviewPage'));
 const LinkingPage = lazy(() => import('@/pages/LinkingPage'));
@@ -99,6 +101,8 @@ export const router = createBrowserRouter([
           { path: '/trac-nghiem/:date', element: page(<DailyMcqPage />) },
           { path: '/tfng/:date', element: page(<TfngPage />) },
           { path: '/dich-hoi-thoai/:date', element: page(<TranslateDialoguePage />) },
+          { path: '/khung-bai/:date', element: page(<WritingOutlinePage />) },
+          { path: '/on-tap-tuan/:date', element: page(<WeekMistakesPage />) },
           { path: '/dich-truyen/:date', element: page(<TranslateStoryPage />) },
           { path: '/on-ngu-phap/:tag', element: page(<GrammarReviewPage />) },
           { path: '/on-tap-loi/:date', element: page(<GrammarReviewPage />) },

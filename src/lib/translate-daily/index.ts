@@ -277,6 +277,12 @@ const why = (l: TLine) =>
     .map((x) => `${x!.name}: ${x!.tip}`)
     .join('  ·  ');
 
+/** A translation line (dialogue or story) as an exercise item, from its key. */
+export function lineItem(key: string, label?: string): WriteItem | undefined {
+  const ref = LINES.get(key);
+  return ref && itemOf(ref, label ?? (ref.kind === 's' ? `Truyện “${ref.piece.title}”` : `Hội thoại · ${ref.piece.title}`));
+}
+
 function itemOf(ref: LineRef, label: string): WriteItem {
   const l = ref.line;
   return {

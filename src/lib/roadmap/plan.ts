@@ -4,6 +4,7 @@ import exampleViJson from '../../../content/roadmap/example-vi.json';
 import vocabJson from '../../../content/roadmap/vocab.json';
 import writingJson from '../../../content/roadmap/writing-weeks.json';
 import svoJson from '../../../content/svo.json';
+import { outlineForIndex } from '@/lib/outline-daily';
 import type { Pos } from '@/lib/vocab/pos';
 
 /**
@@ -20,9 +21,9 @@ export type Phase = 0 | 1 | 2 | 3;
 
 export const PHASES: { id: Phase; name: string; short: string; from: string; to: string; goal: string }[] = [
   { id: 0, name: 'Khởi động', short: 'Khởi động', from: '2026-11-14', to: '2026-11-15', goal: 'Kiểm tra trình độ, làm quen lộ trình và sổ từ.' },
-  { id: 1, name: 'Giai đoạn 1 · Nền tảng', short: 'Nền tảng', from: '2026-11-16', to: '2027-01-10', goal: '16 chủ điểm ngữ pháp theo đúng thứ tự lỗi gốc → lỗi phức tạp, 30 từ mới mỗi ngày (từ 05/12). Mục tiêu: viết câu đúng, hết lỗi số nhiều, chia động từ, trật tự từ.' },
-  { id: 2, name: 'Giai đoạn 2 · Luyện tập', short: 'Luyện tập', from: '2027-01-11', to: '2027-03-07', goal: 'Mỗi ngày: 30 từ mới, trắc nghiệm ngữ pháp + word form, dịch hội thoại đời thường; word form tuần vào thứ Bảy.' },
-  { id: 3, name: 'Giai đoạn 3 · Thi thử', short: 'Thi thử', from: '2027-03-08', to: '2027-04-15', goal: 'Giữ nhịp mỗi ngày: trắc nghiệm ngữ pháp + word form, dịch hội thoại đời thường (và từ mới nếu còn).' },
+  { id: 1, name: 'Giai đoạn 1 · Nền tảng', short: 'Nền tảng', from: '2026-11-16', to: '2027-01-10', goal: '16 chủ điểm ngữ pháp theo đúng thứ tự lỗi gốc → lỗi phức tạp, 30 từ mới mỗi ngày (từ 05/12), cuối tuần chỉ ôn lỗi sai. Mục tiêu: viết câu đúng, hết lỗi số nhiều, chia động từ, trật tự từ.' },
+  { id: 2, name: 'Giai đoạn 2 · Luyện tập', short: 'Luyện tập', from: '2027-01-11', to: '2027-03-07', goal: 'Thứ Hai – thứ Sáu: 30 từ mới, trắc nghiệm ngữ pháp + word form, dịch hội thoại, khung bài Writing; word form tuần vào thứ Tư. Cuối tuần ôn lỗi sai.' },
+  { id: 3, name: 'Giai đoạn 3 · Thi thử', short: 'Thi thử', from: '2027-03-08', to: '2027-04-15', goal: 'Giữ nhịp thứ Hai – thứ Sáu: trắc nghiệm ngữ pháp + word form, dịch hội thoại, khung bài Writing. Cuối tuần ôn lỗi sai.' },
 ];
 
 /** Baseline from the placement test, for the comparison after each retest. */
@@ -52,6 +53,8 @@ export type TaskKind =
   | 'linking'
   | 'questions'
   | 'argue'
+  | 'writing-outline'
+  | 'week-mistakes'
   | 'reading-skill'
   | 'reading-part'
   | 'writing-frame'
@@ -82,6 +85,8 @@ export interface Task {
   active?: { topic: string; from: number; to: number; prompt: string };
   /** grammar-fix: the error-correction items of the day, as (topic, index into that topic's list) */
   fix?: { topic: string; idx: number }[];
+  /** writing-outline: the id of the day's frame (content/daily/outlines.json) */
+  outline?: string;
   /** grammar-svo: today's set (labelling) and the set reused for ordering + writing */
   svo?: { set: number; prev: number };
   /** done only through the exercise itself (≥ 50 % first try, or the wrong sentences redone), not by ticking */
@@ -287,9 +292,10 @@ const DAILY_AMOUNT: Record<1 | 2 | 3, [number, number, number]> = { 1: [10, 5, 1
 const vocabPerDay = (phase: Phase) => (phase === 1 ? 15 : phase === 2 ? 12 : 0);
 
 /**
- * From 05/12/2026 the path is cut down to four kinds of daily work only: everyday-dialogue translation, grammar
- * (the topic lessons of phase 1 + the daily multiple choice), 30 new words a day, and word form (daily multiple choice +
- * the weekly word-form set). Unfinished tasks of the days before this are forgiven (not owed any more).
+ * From 05/12/2026 the path is cut down. Monday–Friday: everyday-dialogue translation, grammar (the topic lessons of
+ * phase 1 + the daily multiple choice), 30 new words, word form (daily multiple choice + the weekly set on Wednesday)
+ * and a Writing frame (Main idea + Explanation). Saturday and Sunday: no new lessons — review the week's mistakes and
+ * make up what is owed. Unfinished tasks of the days before 05/12 are forgiven (not owed any more).
  */
 export const FRESH_START = '2026-12-05';
 export const NEW_WORDS_PER_DAY = 30;
@@ -299,6 +305,7 @@ function build(): Day[] {
   const days: Day[] = [];
   let cursor = 0;
   let svoN = 0;
+  let outlineN = 0;
   const total = daysBetween(START, TARGET);
   for (let i = 0; i <= total; i++) {
     const date = addDays(START, i);
@@ -401,17 +408,27 @@ function build(): Day[] {
         add('rest', { title: 'Nghỉ Tết', detail: 'Hôm nay không có bài. Nghỉ ngơi là một phần của lộ trình.', minutes: 0 });
         return;
       }
+      // Saturday and Sunday: no new lessons, only the review of the week's mistakes (and what is owed, shown first).
+      if (weekday === 0 || weekday === 6) {
+        add('week-mistakes', {
+          title: weekday === 6 ? 'Xem lại lỗi sai trong tuần' : 'Xem lại lỗi sai · lần 2',
+          detail: 'Cuối tuần không học bài mới. Làm lại những câu dịch và câu khung Writing sai trong tuần (thứ Hai – thứ Sáu), xem điểm ngữ pháp hay sai, rồi làm bù các việc còn thiếu ở trang Hôm nay.',
+          minutes: 30,
+          href: `/on-tap-tuan/${date}`,
+        });
+        return;
+      }
       // Grammar topic lessons (phase 1): topic A Mon–Tue, topic B Thu–Fri — theory + recognition, then 8 translations.
-      if (week.phase === 1 && weekday >= 1) {
+      if (week.phase === 1) {
         const [a, b] = week.grammar!;
         const topic = weekday <= 3 ? a : b;
         const step = ((weekday - 1) % 3) + 1;
         if (step === 1) add('grammar-learn', { title: 'Ngữ pháp · lý thuyết + nhận diện', detail: 'Xem hình minh hoạ, công thức, lỗi hay gặp; làm 6 câu nhận diện. Cần đúng ngay lần đầu ít nhất 3/6 (≥ 50%); chưa đạt thì chỉ làm lại câu sai.', minutes: 20, href: grammarHref(topic), topic, gated: true });
         if (step === 2) add('grammar-drill', { title: 'Ngữ pháp · dịch 8 câu Việt → Anh', detail: 'Cần đúng ngay lần đầu ít nhất 4/8 câu (≥ 50%); chưa đạt thì chỉ làm lại câu sai.', minutes: 20, href: grammarHref(topic), topic, gated: true });
       }
-      if (weekday >= 1) vocabNew();
-      // Weekly word-form set: Saturday (Wednesday in the week cut short by Tết).
-      if (week.light?.length ? weekday === 3 : weekday === 6) wordformWeek();
+      vocabNew();
+      // Weekly word-form set: Wednesday (the weekday without a grammar lesson).
+      if (weekday === 3) wordformWeek();
       const n = DAILY_AMOUNT[week.phase as 1 | 2 | 3];
       add('grammar-mcq', {
         title: `Trắc nghiệm ngữ pháp + word form · ${n[0] + n[1]} câu`,
@@ -428,6 +445,15 @@ function build(): Day[] {
           href: `/dich-hoi-thoai/${date}`,
           gated: true,
         });
+      const outline = outlineForIndex(outlineN++);
+      add('writing-outline', {
+        title: `Khung bài Writing · ${outline.topic}`,
+        detail: 'Một đề Task 2, chỉ viết khung: câu quan điểm + Main idea và Explanation cho 2 đoạn thân bài (5 câu). Dịch Việt → Anh, có gợi ý chữ cái đầu mỗi từ. Cần đúng ngay lần đầu ≥ 50%; chưa đạt thì chỉ dịch lại câu sai.',
+        minutes: 15,
+        href: `/khung-bai/${date}`,
+        outline: outline.id,
+        gated: true,
+      });
       if (!day.tasks.length) add('rest', { title: 'Ngày về đích', detail: 'Hôm nay không có bài.', minutes: 0 });
     };
 

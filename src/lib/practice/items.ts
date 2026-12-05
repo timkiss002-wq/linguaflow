@@ -14,6 +14,8 @@ export interface WriteItem {
   en: string[];
   /** shown on request */
   hint?: string;
+  /** always shown under the prompt: the first letter of every word of the answer ("F__ e______, …") */
+  letters?: string;
   /** shown after checking */
   why?: string;
   /** a word / collocation the answer must contain (in any form) */
