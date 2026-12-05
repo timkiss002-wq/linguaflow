@@ -33,6 +33,8 @@ export function SpeakRunner({ lines, mode, onFinish }: { lines: SpeakLine[]; mod
   const play = (slow = false) => line && speech.play(`s:${i}`, line.en[0]!, slow ? Math.max(0.5, rate - 0.15) : rate);
   useEffect(() => {
     input.current?.focus();
+    // listening: each new sentence plays by itself, so the whole exercise runs from the keyboard
+    if (mode === 'listen' && !finished) play();
     // eslint-disable-next-line react-hooks/exhaustive-deps -- once per sentence
   }, [i]);
   useEffect(() => {
@@ -98,6 +100,7 @@ export function SpeakRunner({ lines, mode, onFinish }: { lines: SpeakLine[]; mod
               <Button variant="ghost" onClick={() => play(true)} aria-label="Nghe chậm hơn">
                 <Snail /> Chậm hơn
               </Button>
+              <span className="self-center text-xs text-muted-foreground">Ctrl + Space: nghe lại · Ctrl + Shift + Space: chậm hơn</span>
               {phase !== 'answer' && (
                 <span className="self-center text-sm text-muted-foreground" lang="vi">
                   Nghĩa: {line!.vi}
@@ -114,9 +117,15 @@ export function SpeakRunner({ lines, mode, onFinish }: { lines: SpeakLine[]; mod
             ref={input}
             lang="en"
             value={typed}
-            disabled={phase === 'right'}
+            readOnly={phase === 'right'}
             onChange={(e) => setTyped(e.target.value)}
             onKeyDown={(e) => {
+              // Ctrl + Space: listen again (Ctrl + Shift + Space: slower)
+              if (mode === 'listen' && e.key === ' ' && e.ctrlKey) {
+                e.preventDefault();
+                play(e.shiftKey);
+                return;
+              }
               if (e.key !== 'Enter') return;
               e.preventDefault();
               if (phase === 'right') next();

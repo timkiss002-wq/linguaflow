@@ -27,6 +27,19 @@ describe('SpeakRunner', () => {
     expect(onFinish).toHaveBeenCalledWith(1, 2, [0]);
   });
 
+  it('runs from the keyboard: Enter checks, Enter again goes to the next sentence', () => {
+    const onFinish = vi.fn();
+    render(<SpeakRunner lines={lines} mode="translate" onFinish={onFinish} />);
+    const box = () => screen.getByLabelText('Câu của bạn');
+    fireEvent.change(box(), { target: { value: 'I like computers.' } });
+    fireEvent.keyDown(box(), { key: 'Enter' });
+    expect(screen.getByText('Chính xác!')).toBeInTheDocument();
+    expect(box()).not.toBeDisabled();
+    fireEvent.keyDown(box(), { key: 'Enter' });
+    expect(screen.getByText('Chúng hữu ích.')).toBeInTheDocument();
+    expect(document.activeElement).toBe(box());
+  });
+
   it('dictation shows the speed and a listen button, not the Vietnamese, before answering', () => {
     render(<SpeakRunner lines={lines} mode="listen" onFinish={() => undefined} />);
     expect(screen.getByText(/0.7×/)).toBeInTheDocument();
