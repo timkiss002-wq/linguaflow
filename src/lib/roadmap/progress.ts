@@ -194,6 +194,8 @@ export function isDone(task: Task, ctx: Context): boolean {
  */
 export function dayLock(day: Day, ctx: Context, today = todayKey()): string | undefined {
   if (day.date <= today) return undefined;
+  // the exam sprint (06 → 18/12): any day can be done early, in any order, whenever there is time
+  if (inExam(day.date)) return undefined;
   if (today >= FRESH_START && isWeekend(today) && !inExam(today)) return 'Cuối tuần chỉ ôn lỗi sai và làm bù. Bài mới mở từ thứ Hai.';
   const { owed, blocker } = openState(ctx, today);
   if (owed) return 'Làm bù việc của những ngày trước, rồi học tiếp được ngày này.';
