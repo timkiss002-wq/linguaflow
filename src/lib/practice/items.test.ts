@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { TOPICS } from '@/lib/grammar/drills';
-import { ACTIVE_TOPICS, DAYS, SVO_SETS } from '@/lib/roadmap/plan';
+import { ACTIVE_TOPICS, DAYS, FRESH_START, SVO_SETS } from '@/lib/roadmap/plan';
 import { SVO, checkWrite, exampleItems, fixItems, fixItemsOfTopic, fixTopics, orderOk, phraseItems, parseChunks, shuffled, svoSet, usesWord } from './items';
 
 const tasks = DAYS.flatMap((d) => d.tasks.map((t) => ({ d, t })));
@@ -19,12 +19,10 @@ describe('Sửa lỗi sai', () => {
     }
   });
 
-  it('is on every Mon–Sat of phases 1–2 and every Sunday of phase 1, with no item twice in a day', () => {
+  it('was on every day of phase 1 until the path was cut down (05/12), with no item twice in a day', () => {
     const fix = tasks.filter(({ t }) => t.kind === 'grammar-fix');
-    const p1 = DAYS.filter((d) => d.phase === 1);
-    const p2 = DAYS.filter((d) => d.phase === 2 && d.weekday !== 0 && !d.light);
-    expect(fix.filter(({ d }) => d.phase === 1)).toHaveLength(p1.length);
-    expect(fix.filter(({ d }) => d.phase === 2)).toHaveLength(p2.length);
+    const p1 = DAYS.filter((d) => d.phase === 1 && d.date < FRESH_START);
+    expect(fix).toHaveLength(p1.length);
     for (const { t } of fix) {
       const items = fixItems(t.fix!);
       expect(items.length, t.id).toBeGreaterThanOrEqual(6);
@@ -61,17 +59,17 @@ describe('Câu chuẩn S-V-O', () => {
     expect(shuffled(xs, 'a')).not.toEqual(xs);
   });
 
-  it('goes through the 24 sets in order, then repeats the harder half', () => {
+  it('went through the sets in order until the path was cut down', () => {
     const sets = tasks.filter(({ t }) => t.kind === 'grammar-svo').map(({ t }) => t.svo!);
-    expect(sets.slice(0, SVO_SETS).map((s) => s.set)).toEqual([...Array(SVO_SETS).keys()]);
+    expect(sets.map((s) => s.set)).toEqual([...Array(sets.length).keys()]);
     sets.forEach((s, i) => i && expect(s.prev).toBe(sets[i - 1]!.set));
-    expect(Math.min(...sets.slice(SVO_SETS).map((s) => s.set))).toBe(SVO_SETS / 2);
+    expect(tasks.filter(({ d, t }) => t.kind === 'grammar-svo' && d.date >= FRESH_START)).toHaveLength(0);
   });
 });
 
 describe('Dịch ví dụ', () => {
-  it('has a Vietnamese example for every word of the first four weeks, and every answer uses its word', () => {
-    const days = DAYS.filter((d) => d.date >= '2026-11-16' && d.date <= '2026-12-13' && d.weekday !== 0);
+  it('had a Vietnamese example for every word until the path was cut down, and every answer uses its word', () => {
+    const days = DAYS.filter((d) => d.date >= '2026-11-16' && d.date < FRESH_START && d.weekday !== 0);
     for (const d of days) {
       const items = exampleItems(d);
       const task = d.tasks.find((t) => t.kind === 'vocab-translate');

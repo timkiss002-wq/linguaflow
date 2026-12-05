@@ -5,7 +5,7 @@ import { Button } from '@/components/ui/button';
 import { DayTasks } from '@/features/roadmap/DayTasks';
 import { useRoadmapContext } from '@/features/roadmap/useRoadmap';
 import { DAYS, addDays, dayByDate, phaseOf, todayKey, toDate, weekByNumber } from '@/lib/roadmap/plan';
-import { dayLock, dayStatus } from '@/lib/roadmap/progress';
+import { dayLock, dayStatus, tasksOf } from '@/lib/roadmap/progress';
 
 /** /lo-trinh/:date — the tasks of one day, with the words to learn and links to each exercise. */
 export default function RoadmapDayPage() {
@@ -31,7 +31,7 @@ export default function RoadmapDayPage() {
   const today = todayKey();
   const prev = dayByDate(addDays(date, -1));
   const next = dayByDate(addDays(date, 1));
-  const minutes = day.tasks.reduce((m, t) => m + t.minutes, 0);
+  const minutes = tasksOf(day, ctx).reduce((m, t) => m + t.minutes, 0);
   const label = toDate(date).toLocaleDateString('vi-VN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
   const index = DAYS.indexOf(day) + 1;
 

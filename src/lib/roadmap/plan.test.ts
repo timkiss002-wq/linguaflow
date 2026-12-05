@@ -3,7 +3,7 @@ import { TOPICS } from '@/lib/grammar/drills';
 import { GUIDED_PROMPTS, GUIDED_TYPES } from '@/lib/writing/guided';
 import { SKILLS } from '@/lib/ielts/skills';
 import writingTasks from '../../../content/writing-tasks.json';
-import { ALL_WORDS, DAYS, GRAMMAR_SEQUENCE, NEW_WORDS, START, TARGET, WEEKS, addDays, daysBetween, wordsOf } from './plan';
+import { ALL_WORDS, DAYS, FRESH_START, GRAMMAR_SEQUENCE, NEW_WORDS, NEW_WORDS_PER_DAY, START, TARGET, WEEKS, addDays, daysBetween, wordsOf } from './plan';
 
 describe('learning path', () => {
   it('covers every day from 14/11/2026 to 15/04/2027, in order', () => {
@@ -41,12 +41,22 @@ describe('learning path', () => {
     expect(ALL_WORDS.every((w) => w.t && w.topic)).toBe(true);
     const first = DAYS.flatMap((d) => d.tasks).find((t) => t.kind === 'vocab-new')!;
     expect(wordsOf(first)).toHaveLength(15);
+    const fresh = DAYS.filter((d) => d.date >= FRESH_START).flatMap((d) => d.tasks).filter((t) => t.kind === 'vocab-new');
+    fresh.slice(0, -1).forEach((t) => expect(wordsOf(t), t.id).toHaveLength(NEW_WORDS_PER_DAY));
+  });
+
+  it('from 05/12 keeps only dialogue translation, grammar, new words and word form', () => {
+    const kept = new Set(['translate-dialogue', 'grammar-learn', 'grammar-drill', 'grammar-mcq', 'vocab-new', 'wordform-week', 'rest']);
+    for (const d of DAYS.filter((x) => x.date >= FRESH_START)) {
+      for (const t of d.tasks) expect(kept.has(t.kind), t.id).toBe(true);
+      if (!d.light && d.date < TARGET) expect(d.tasks.map((t) => t.kind), d.date).toEqual(expect.arrayContaining(['grammar-mcq', 'translate-dialogue']));
+    }
   });
 
   it('keeps Tết light: no new words and no grammar from 04/02 to 14/02/2027', () => {
     for (const d of DAYS.filter((x) => x.date >= '2027-02-04' && x.date <= '2027-02-14')) {
       expect(d.light, d.date).toBe(true);
-      expect(d.tasks.map((t) => t.kind).sort()).toEqual(['reading-p3', 'vocab-review']);
+      expect(d.tasks.map((t) => t.kind)).toEqual(['rest']);
     }
   });
 
@@ -68,9 +78,7 @@ describe('learning path', () => {
     }
   });
 
-  it('retests at the end of phases 1 and 2, and ends on the target day', () => {
-    const retests = DAYS.filter((d) => d.tasks.some((t) => t.kind === 'retest')).map((d) => d.date);
-    expect(retests).toEqual(['2027-01-10', '2027-03-07']);
-    expect(DAYS[DAYS.length - 1]!.tasks[0]!.title).toContain('Ngày mục tiêu');
+  it('has no retest or mock test left after 05/12', () => {
+    expect(DAYS.filter((d) => d.date >= FRESH_START && d.tasks.some((t) => t.kind === 'retest' || t.kind.startsWith('mock')))).toHaveLength(0);
   });
 });

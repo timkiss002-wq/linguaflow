@@ -37,7 +37,7 @@ import { useImportWords } from '@/features/vocabulary/api';
 import { topicById } from '@/lib/grammar/drills';
 import { practiceOf } from '@/lib/practice/results';
 import { activeWordsOf, wordsOf, type Day, type Task, type TaskKind } from '@/lib/roadmap/plan';
-import { hrefFor, isDone, lockReason, setManualDone, topicState, type Context } from '@/lib/roadmap/progress';
+import { hrefFor, isDone, lockReason, setManualDone, tasksOf, topicState, type Context } from '@/lib/roadmap/progress';
 import { TONE, type Tone } from '@/lib/ui/tones';
 import { cn } from '@/lib/utils';
 
@@ -141,7 +141,7 @@ const PRACTICE_KINDS: TaskKind[] = ['vocab-translate', 'grammar-fix', 'grammar-s
 export function DayTasks({ day, ctx, compact, nextId }: { day: Day; ctx: Context; compact?: boolean; nextId?: string }) {
   return (
     <ul className="space-y-2.5" aria-label={`Việc ngày ${day.date}`}>
-      {day.tasks.map((t) => (
+      {tasksOf(day, ctx).map((t) => (
         <li key={t.id}>
           <TaskCard task={t} day={day} ctx={ctx} compact={compact} emphasis={nextId === undefined ? undefined : nextId === t.id ? 'next' : 'quiet'} />
         </li>

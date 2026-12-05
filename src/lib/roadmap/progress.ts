@@ -1,5 +1,5 @@
 import { readProgress, readQuiz, PASS } from '@/lib/grammar/drills';
-import { DAYS, GRAMMAR_SEQUENCE, previousTopic, todayKey, wordsOf, type Day, type Task } from './plan';
+import { DAYS, FRESH_START, GRAMMAR_SEQUENCE, previousTopic, todayKey, wordsOf, type Day, type Task } from './plan';
 import { PRACTICE_KEY, practicePassed } from '@/lib/practice/results';
 import { sentencesOf } from './sentences';
 import { nothingToReview } from '@/lib/grammar-review';
@@ -105,10 +105,23 @@ export function topicState(topic: string) {
   return { quiz: q, drill: d, quizOk, drillOk, passed: quizOk && drillOk };
 }
 
+/** Grammar topics whose lessons all fell before FRESH_START: forgiven, so they no longer hold the next topic back. */
+const FORGIVEN_TOPICS = new Set(
+  GRAMMAR_SEQUENCE.filter((topic) => !DAYS.some((d) => d.date >= FRESH_START && d.tasks.some((t) => t.topic === topic && (t.kind === 'grammar-learn' || t.kind === 'grammar-drill')))),
+);
+/** A topic that must be passed before the next one opens. */
+const blocks = (topic: string | undefined): topic is string => Boolean(topic) && !FORGIVEN_TOPICS.has(topic!) && !topicState(topic!).passed;
+
 /** The first grammar topic of the sequence not passed yet — the only one that can be worked on. */
 export function currentTopic(): string | undefined {
-  return GRAMMAR_SEQUENCE.find((t) => !topicState(t).passed);
+  return GRAMMAR_SEQUENCE.find((t) => !FORGIVEN_TOPICS.has(t) && !topicState(t).passed);
 }
+
+/**
+ * The tasks of a day as shown and counted. Before FRESH_START (the cut-down path) only what was done is kept:
+ * everything left unfinished there was cleared, it is not owed any more.
+ */
+export const tasksOf = (day: Day, ctx: Context): Task[] => (day.date < FRESH_START ? day.tasks.filter((t) => t.kind !== 'rest' && isDone(t, ctx)) : day.tasks);
 
 export function isDone(task: Task, ctx: Context): boolean {
   const s = read();
@@ -186,7 +199,7 @@ function openState(ctx: Context, today: string) {
 }
 
 /** The lessons of a day: what has to be finished before the next day opens. */
-export const lessonsOf = (day: Day) => day.tasks.filter((t) => !DAILY_HABITS.includes(t.kind));
+export const lessonsOf = (day: Day) => (day.date < FRESH_START ? [] : day.tasks).filter((t) => !DAILY_HABITS.includes(t.kind));
 
 /** The first day after today that is not finished yet (the one to study ahead), if it is open. */
 export function nextOpenDay(ctx: Context, today = todayKey()): Day | undefined {
@@ -199,14 +212,12 @@ export function lockReason(task: Task, day: Day, ctx: Context, today = todayKey(
   const locked = dayLock(day, ctx, today);
   if (locked) return locked;
   if (task.kind === 'grammar-learn' || task.kind === 'grammar-drill' || task.kind === 'grammar-own') {
-    const prev = previousTopic(task.topic!);
-    if (prev && !topicState(prev).passed) return 'Cần qua chủ điểm trước (nhận diện và dịch câu, mỗi phần ≥ 50%).';
+    if (blocks(previousTopic(task.topic!))) return 'Cần qua chủ điểm trước (nhận diện và dịch câu, mỗi phần ≥ 50%).';
     if (task.kind === 'grammar-drill' && !topicState(task.topic!).quizOk) return 'Làm phần nhận diện trước (≥ 50%).';
     if (task.kind === 'grammar-own' && !topicState(task.topic!).drillOk) return 'Qua phần dịch 8 câu trước (≥ 50%).';
   }
   if (task.kind === 'grammar-fix' && task.topic) {
-    const prev = previousTopic(task.topic);
-    if (prev && !topicState(prev).passed) return 'Cần qua chủ điểm trước (nhận diện và dịch câu, mỗi phần ≥ 50%).';
+    if (blocks(previousTopic(task.topic))) return 'Cần qua chủ điểm trước (nhận diện và dịch câu, mỗi phần ≥ 50%).';
     if (!topicState(task.topic).quizOk) return 'Học lý thuyết + làm phần nhận diện của chủ điểm này trước (≥ 50%).';
   }
   return undefined;
@@ -219,7 +230,7 @@ export interface DayStatus {
 }
 
 export function dayStatus(day: Day, ctx: Context, today = todayKey()): DayStatus {
-  const tasks = day.tasks.filter((t) => t.kind !== 'rest');
+  const tasks = tasksOf(day, ctx).filter((t) => t.kind !== 'rest');
   const done = tasks.filter((t) => isDone(t, ctx)).length;
   const total = tasks.length;
   const state: DayStatus['state'] =
@@ -232,7 +243,7 @@ const DAILY_HABITS: Task['kind'][] = ['rest', 'vocab-review', 'reading-p3', 'set
 
 /** Unfinished tasks of past days, oldest first: the path is linear, so these come before today's. */
 export function backlog(ctx: Context, today = todayKey()): { day: Day; task: Task }[] {
-  return DAYS.filter((d) => d.date < today).flatMap((day) => day.tasks.filter((t) => !DAILY_HABITS.includes(t.kind) && !isDone(t, ctx)).map((task) => ({ day, task })));
+  return DAYS.filter((d) => d.date >= FRESH_START && d.date < today).flatMap((day) => day.tasks.filter((t) => !DAILY_HABITS.includes(t.kind) && !isDone(t, ctx)).map((task) => ({ day, task })));
 }
 
 /** Link that opens a task (a grammar drill opens straight on the translation step). */
