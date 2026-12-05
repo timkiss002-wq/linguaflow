@@ -123,6 +123,7 @@ export const router = createBrowserRouter([
           { path: '/cum-tu/hom-nay/:date', element: page(<PhrasesDayPage />) },
           { path: '/speaking/:topicId', element: page(<SpeakingPage />) },
           { path: '/speaking/:topicId/:sectionId', element: page(<SpeakingPage />) },
+          { path: '/speaking/:topicId/thuoc/:unitId', element: page(<SpeakingPage />) },
           { path: '/luyen-viet/:essayId', element: page(<WritingDailyPage />) },
           { path: '/on-tap-tuan/:date', element: page(<WeekMistakesPage />) },
           { path: '/dich-truyen/:date', element: page(<TranslateStoryPage />) },
