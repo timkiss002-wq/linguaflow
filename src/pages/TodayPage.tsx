@@ -10,6 +10,7 @@ import { useRoadmapContext } from '@/features/roadmap/useRoadmap';
 import { DAYS, START, TARGET, WEEKDAY_VI, daysBetween, dayByDate, daysOfWeek, formatDay, phaseOf, toDate, todayKey, weekByNumber } from '@/lib/roadmap/plan';
 import { backlog, dayStatus, hrefFor, isStartable, lessonsOf, isDone, nextOpenDay, type Context, type DayStatus } from '@/lib/roadmap/progress';
 import { cn } from '@/lib/utils';
+import { EXAM_END } from '@/lib/exam/schedule';
 import { rankOf, totalPoints } from '@/lib/writing-daily';
 
 function greeting(hour: number) {
@@ -110,6 +111,14 @@ export default function TodayPage() {
               </ul>
               {owedTotal > owed.length && <p className="text-xs text-muted-foreground">và {owedTotal - owed.length} việc khác — xem trong Lộ trình.</p>}
             </section>
+          )}
+          {today <= EXAM_END && (
+            <Link to="/on-thi" className="flex items-center justify-between gap-2 rounded-xl border border-rose-200 bg-rose-50 px-4 py-2.5 text-sm hover:underline dark:border-rose-500/30 dark:bg-rose-500/10" data-testid="exam-ahead">
+              <span>
+                <b>Ôn thi 19/12:</b> có thời gian thì làm trước bài của các ngày sau, theo thứ tự nào cũng được.
+              </span>
+              <FastForward className="size-4 shrink-0" aria-hidden />
+            </Link>
           )}
           <section aria-labelledby="today-tasks" className="space-y-2.5">
             <h2 id="today-tasks" className="text-sm font-semibold">
