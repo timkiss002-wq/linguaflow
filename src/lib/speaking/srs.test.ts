@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it } from 'vitest';
 import { DAYS } from '@/lib/roadmap/plan';
-import { isDone } from '@/lib/roadmap/progress';
+import { examSpeakingKeys, isDone } from '@/lib/roadmap/progress';
 import { weekMistakeItems } from '@/lib/week-review';
 import { SECTION_ORDER } from '.';
 import { clearWrong, dueOn, markLearned, markReviewed, nextReview, recordWrong, wrongLines } from './srs';
@@ -35,25 +35,30 @@ describe('Speaking spaced review', () => {
 });
 
 describe('Speaking on the path', () => {
-  it('learns one new answer every weekday from 07/12 in order, then only reviews', () => {
+  it('learns the 5 topics in the exam sprint, then the daily Speaking only reviews (weekdays from 21/12)', () => {
     const tasks = DAYS.flatMap((d) => d.tasks.filter((t) => t.kind === 'speaking-daily').map((t) => ({ d, t })));
-    expect(tasks[0]!.d.date).toBe('2026-12-07');
-    for (const { d } of tasks) expect([0, 6]).not.toContain(d.weekday);
-    expect(tasks.slice(0, SECTION_ORDER.length).map(({ t }) => t.speaking?.learn)).toEqual(SECTION_ORDER.map((x) => x.key));
-    expect(tasks[SECTION_ORDER.length]!.t.speaking?.learn).toBeUndefined();
+    expect(tasks[0]!.d.date).toBe('2026-12-21');
+    for (const { d, t } of tasks) {
+      expect([0, 6]).not.toContain(d.weekday);
+      expect(t.speaking?.learn).toBeUndefined();
+    }
+    const exam = DAYS.flatMap((d) => d.tasks.filter((t) => t.kind === 'exam-speaking'));
+    const learnt = exam.flatMap((t) => (t.exam?.speaking && 'learn' in t.exam.speaking ? examSpeakingKeys(t.exam.speaking.learn.topic, t.exam.speaking.learn.part) : []));
+    expect(new Set(learnt)).toEqual(new Set(SECTION_ORDER.map((x) => x.key)));
   });
 
-  it('is done when the new answer is learned and nothing is due today', () => {
-    const t = DAYS.find((d) => d.date === '2026-12-07')!.tasks.find((x) => x.kind === 'speaking-daily')!;
+  it('a Speaking day of the sprint is done when its answers are learned', () => {
+    const t = DAYS.find((d) => d.date === '2026-12-06')!.tasks.find((x) => x.kind === 'exam-speaking')!;
     expect(isDone(t, ctx)).toBe(false);
-    markLearned(t.speaking!.learn!, '2026-12-07');
+    const sp = t.exam!.speaking!;
+    if ('learn' in sp) for (const k of examSpeakingKeys(sp.learn.topic, sp.learn.part)) markLearned(k, '2026-12-06');
     expect(isDone(t, ctx)).toBe(true);
   });
 
   it('puts Speaking sentences wrong this week into the weekend review', () => {
     const key = SECTION_ORDER[0]!.key;
-    recordWrong(key, [2], '2026-12-09');
+    recordWrong(key, [1], '2026-12-09');
     recordWrong(key, [0], '2026-12-02');
-    expect(weekMistakeItems('2026-12-12').map((i) => i.key)).toEqual([`sp:${key}:2`]);
+    expect(weekMistakeItems('2026-12-12').map((i) => i.key)).toEqual([`sp:${key}:1`]);
   });
 });

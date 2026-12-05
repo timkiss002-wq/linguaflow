@@ -30,6 +30,8 @@ import {
   LayoutList,
   History,
   Mic,
+  Timer,
+  Quote,
 } from 'lucide-react';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
@@ -71,6 +73,10 @@ const ICON: Record<TaskKind, LucideIcon> = {
   'writing-daily': LayoutList,
   'week-mistakes': History,
   'speaking-daily': Mic,
+  'exam-writing': PenLine,
+  'exam-mock': Timer,
+  'exam-speaking': Mic,
+  'exam-phrases': Quote,
   'reading-skill': BookOpen,
   'reading-part': BookOpen,
   'writing-frame': PenLine,
@@ -113,6 +119,10 @@ export const AREA: Record<TaskKind, string> = {
   'writing-daily': 'Writing · luyện dịch bài',
   'week-mistakes': 'Cuối tuần · ôn lỗi sai',
   'speaking-daily': 'Speaking · tư duy + nghe + dịch',
+  'exam-writing': 'Ôn thi 19/12 · Writing',
+  'exam-mock': 'Ôn thi 19/12 · thi thử',
+  'exam-speaking': 'Ôn thi 19/12 · Speaking',
+  'exam-phrases': 'Ôn thi 19/12 · cụm từ',
   'reading-skill': 'Reading',
   'reading-part': 'Reading',
   'writing-frame': 'Writing',
@@ -136,12 +146,13 @@ function toneOf(kind: TaskKind): Tone {
   if (kind.startsWith('writing') || kind.startsWith('translate') || kind === 'linking' || kind === 'questions' || kind === 'argue' || kind === 'writing-daily') return 'rose';
   if (kind === 'week-mistakes') return 'amber';
   if (kind === 'speaking-daily') return 'violet';
+  if (kind.startsWith('exam-')) return 'rose';
   if (kind.startsWith('mock') || kind === 'placement' || kind === 'retest') return 'amber';
   return 'slate';
 }
 
 /** Tasks that only the exercise itself can tick (grammar ≥ 50 %, retest saved…). */
-const AUTO_ONLY: TaskKind[] = ['grammar-learn', 'grammar-drill', 'vocab-active', 'vocab-translate', 'grammar-fix', 'grammar-svo', 'wordform-week', 'writing-week', 'placement', 'retest', 'rest', 'grammar-mcq', 'reading-tfng', 'translate-dialogue', 'translate-story', 'grammar-weak', 'linking', 'questions', 'argue', 'writing-daily', 'week-mistakes', 'speaking-daily'];
+const AUTO_ONLY: TaskKind[] = ['grammar-learn', 'grammar-drill', 'vocab-active', 'vocab-translate', 'grammar-fix', 'grammar-svo', 'wordform-week', 'writing-week', 'placement', 'retest', 'rest', 'grammar-mcq', 'reading-tfng', 'translate-dialogue', 'translate-story', 'grammar-weak', 'linking', 'questions', 'argue', 'writing-daily', 'week-mistakes', 'speaking-daily', 'exam-writing', 'exam-mock', 'exam-speaking', 'exam-phrases'];
 
 const PRACTICE_KINDS: TaskKind[] = ['vocab-translate', 'grammar-fix', 'grammar-svo', 'wordform-week', 'writing-week', 'grammar-mcq', 'reading-tfng', 'translate-dialogue', 'translate-story', 'grammar-weak', 'linking', 'questions', 'argue', 'writing-daily'];
 

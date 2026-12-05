@@ -58,10 +58,10 @@ describe('levels', () => {
 });
 
 describe('on the path', () => {
-  it('is one half of an essay on every weekday from 07/12, two days per essay, Task 2 and Task 1 alternating', () => {
+  it('is one half of an essay on every weekday after the exam sprint (from 21/12), two days per essay, Task 2 and Task 1 alternating', () => {
     const tasks = DAYS.flatMap((d) => d.tasks.filter((t) => t.kind === 'writing-daily').map((t) => ({ d, t })));
-    expect(tasks[0]!.d.date).toBe('2026-12-07');
-    expect(tasks.length).toBeGreaterThan(80);
+    expect(tasks[0]!.d.date).toBe('2026-12-21');
+    expect(tasks.length).toBeGreaterThan(70);
     tasks.forEach(({ d, t }, i) => {
       expect([0, 6]).not.toContain(d.weekday);
       expect(t.essay).toEqual({ k: Math.floor(i / 2), part: i % 2, task: Math.floor(i / 2) % 2 === 0 ? 2 : 1 });

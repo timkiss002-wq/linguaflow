@@ -49,6 +49,12 @@ const WritingDailyPage = lazy(() => import('@/pages/WritingDailyPage'));
 const WritingHubPage = lazy(() => import('@/pages/WritingHubPage'));
 const SpeakingPage = lazy(() => import('@/pages/SpeakingPage'));
 const SpeakingDayPage = lazy(() => import('@/pages/SpeakingDayPage'));
+const ExamHubPage = lazy(() => import('@/pages/ExamHubPage'));
+const ExamWritingPage = lazy(() => import('@/pages/ExamWritingPage'));
+const ExamMockPage = lazy(() => import('@/pages/ExamMockPage'));
+const ExamSpeakingPage = lazy(() => import('@/pages/ExamSpeakingPage'));
+const PhrasesPage = lazy(() => import('@/pages/PhrasesPage'));
+const PhrasesDayPage = lazy(() => import('@/pages/PhrasesPage').then((m) => ({ default: m.PhrasesDayPage })));
 const WeekMistakesPage = lazy(() => import('@/pages/WeekMistakesPage'));
 const TranslateStoryPage = lazy(() => import('@/pages/TranslateStoryPage'));
 const GrammarReviewPage = lazy(() => import('@/pages/GrammarReviewPage'));
@@ -108,6 +114,13 @@ export const router = createBrowserRouter([
           { path: '/luyen-viet', element: page(<WritingHubPage />) },
           { path: '/speaking', element: page(<SpeakingPage />) },
           { path: '/speaking-hom-nay/:date', element: page(<SpeakingDayPage />) },
+          { path: '/on-thi', element: page(<ExamHubPage />) },
+          { path: '/on-thi/writing/:date', element: page(<ExamWritingPage />) },
+          { path: '/on-thi/thi-thu/:date', element: page(<ExamMockPage />) },
+          { path: '/on-thi/speaking/:date', element: page(<ExamSpeakingPage />) },
+          { path: '/cum-tu', element: page(<PhrasesPage />) },
+          { path: '/cum-tu/luyen/:groupId', element: page(<PhrasesPage />) },
+          { path: '/cum-tu/hom-nay/:date', element: page(<PhrasesDayPage />) },
           { path: '/speaking/:topicId', element: page(<SpeakingPage />) },
           { path: '/speaking/:topicId/:sectionId', element: page(<SpeakingPage />) },
           { path: '/luyen-viet/:essayId', element: page(<WritingDailyPage />) },

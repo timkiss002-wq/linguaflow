@@ -9,9 +9,10 @@ import type { CompareResult } from '@/lib/compare';
  * A wrong answer has to be typed again correctly before moving on; only the first answer counts.
  */
 
-export type Method = 'cue' | 'essence' | 'aspects' | 'compare' | 'counter' | 'example' | 'predict' | 'cause';
+export type Method = 'short' | 'cue' | 'essence' | 'aspects' | 'compare' | 'counter' | 'example' | 'predict' | 'cause';
 
 export const METHODS: Record<Method, { name: string; how: string }> = {
+  short: { name: 'Part 1 · trả lời thẳng + 1 ý', how: 'Trả lời thẳng câu hỏi (yes / no / tên cụ thể), rồi thêm đúng 1 lý do hoặc ví dụ, có cảm xúc cá nhân. 2–3 câu là đủ.' },
   cue: { name: 'Theo gợi ý cue card', how: 'Part 2: đi lần lượt từng gợi ý (ai / ở đâu / làm gì / vì sao), mỗi gợi ý 2–4 câu, có chi tiết và cảm nhận cá nhân.' },
   essence: { name: 'Bản chất → lợi ích → cơ chế', how: 'Thứ đó sinh ra để làm gì (bản chất) → nhờ vậy có lợi ích gì → cơ chế khiến nó tác động / lan rộng → kết luận.' },
   aspects: { name: 'Quan điểm + các khía cạnh', how: 'Câu topic nêu quan điểm (yes / no) → khía cạnh 1 (vd: trường học) → khía cạnh 2 (vd: cuộc sống cá nhân) → gom lại một câu kết.' },
@@ -26,10 +27,12 @@ export interface SpeakLine {
   role: string;
   en: string[];
   vi: string;
+  /** emotion words in the answer, highlighted */
+  emo?: string[];
 }
 export interface SpeakSection {
   id: string;
-  part: 2 | 3;
+  part: 1 | 2 | 3;
   question: string;
   questionVi: string;
   method: Method;

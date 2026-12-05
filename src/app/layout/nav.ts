@@ -37,8 +37,9 @@ export const SECTIONS: Section[] = [
     hint: 'Reading · Writing · Speaking · Ngữ pháp · Truyện tranh',
     to: '/ielts/reading',
     icon: GraduationCap,
-    match: ['/ielts', '/writing', '/luyen-viet', '/viet-bai', '/speaking', '/speaking-hom-nay', '/grammar', '/truyen'],
+    match: ['/ielts', '/writing', '/luyen-viet', '/viet-bai', '/speaking', '/speaking-hom-nay', '/on-thi', '/grammar', '/truyen'],
     tabs: [
+      { to: '/on-thi', label: 'Ôn thi 19/12' },
       { to: '/grammar', label: 'Ngữ pháp & dịch câu' },
       { to: '/ielts/reading', label: 'Reading', also: ['/ielts/passage3'] },
       { to: '/luyen-viet', label: 'Writing', also: ['/viet-bai'] },
@@ -52,11 +53,12 @@ export const SECTIONS: Section[] = [
     hint: 'Sổ từ, ôn tập, dạng từ',
     to: '/vocabulary',
     icon: BookA,
-    match: ['/vocabulary', '/review', '/word-forms'],
+    match: ['/vocabulary', '/review', '/word-forms', '/cum-tu'],
     tabs: [
       { to: '/vocabulary', label: 'Sổ từ' },
       { to: '/review', label: 'Ôn tập' },
       { to: '/word-forms', label: 'Dạng từ' },
+      { to: '/cum-tu', label: 'Cụm từ W & S' },
     ],
   },
   {

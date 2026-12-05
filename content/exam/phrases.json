@@ -1,0 +1,1077 @@
+{
+ "groups": [
+  {
+   "id": "trend",
+   "skill": "writing",
+   "name": "Task 1 · Xu hướng",
+   "items": [
+    {
+     "id": "trend-0",
+     "en": "rise / increase / grow",
+     "vi": "tăng",
+     "ex": {
+      "vi": "Doanh số tăng từ 20 lên 35 triệu.",
+      "en": [
+       "Sales rose from 20 to 35 million."
+      ]
+     }
+    },
+    {
+     "id": "trend-1",
+     "en": "fall / decrease / decline / drop",
+     "vi": "giảm",
+     "ex": {
+      "vi": "Số lượng khách giảm xuống 2 triệu vào năm 2020.",
+      "en": [
+       "The number of visitors dropped to 2 million in 2020."
+      ]
+     }
+    },
+    {
+     "id": "trend-2",
+     "en": "rise sharply / dramatically",
+     "vi": "tăng mạnh",
+     "ex": {
+      "vi": "Tỷ lệ người dùng tăng mạnh trong giai đoạn này.",
+      "en": [
+       "The proportion of users rose sharply over the period."
+      ]
+     }
+    },
+    {
+     "id": "trend-3",
+     "en": "increase slightly / gradually",
+     "vi": "tăng nhẹ / tăng dần",
+     "ex": {
+      "vi": "Con số của Đức tăng nhẹ lên 4 giờ.",
+      "en": [
+       "The figure for Germany increased slightly to 4 hours."
+      ]
+     }
+    },
+    {
+     "id": "trend-4",
+     "en": "peak at",
+     "vi": "đạt đỉnh ở mức",
+     "ex": {
+      "vi": "Doanh số thịt gà đạt đỉnh 250 gram vào năm 2004.",
+      "en": [
+       "Chicken sales peaked at 250 grams in 2004."
+      ]
+     }
+    },
+    {
+     "id": "trend-5",
+     "en": "hit a low of / reach the lowest point",
+     "vi": "chạm mức thấp nhất",
+     "ex": {
+      "vi": "Lượng khách chạm mức thấp nhất 0,5 triệu vào năm 2020.",
+      "en": [
+       "Visitor numbers hit a low of 0.5 million in 2020."
+      ]
+     }
+    },
+    {
+     "id": "trend-6",
+     "en": "remain stable / stay the same",
+     "vi": "giữ ổn định",
+     "ex": {
+      "vi": "Con số của Nhật Bản giữ ổn định ở mức 1,5 giờ.",
+      "en": [
+       "The figure for Japan remained stable at 1.5 hours."
+      ]
+     }
+    },
+    {
+     "id": "trend-7",
+     "en": "fluctuate",
+     "vi": "dao động",
+     "ex": {
+      "vi": "Giá dầu dao động trong suốt giai đoạn.",
+      "en": [
+       "The price of oil fluctuated throughout the period."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "compare",
+   "skill": "writing",
+   "name": "Task 1 · So sánh",
+   "items": [
+    {
+     "id": "compare-0",
+     "en": "higher than that of / those of",
+     "vi": "cao hơn con số của (so sánh song song)",
+     "ex": {
+      "vi": "Lượng nước tiêu thụ ở Brazil cao hơn con số của Congo.",
+      "en": [
+       "Water consumption in Brazil was higher than that of the Congo."
+      ]
+     }
+    },
+    {
+     "id": "compare-1",
+     "en": "compared with",
+     "vi": "so với",
+     "ex": {
+      "vi": "Chi tiêu cho tòa nhà là 1,7 tỷ, so với chỉ 0,5 tỷ của D.",
+      "en": [
+       "Spending on buildings was 1.7 billion, compared with only 0.5 billion for D."
+      ]
+     }
+    },
+    {
+     "id": "compare-2",
+     "en": "followed by",
+     "vi": "tiếp theo là",
+     "ex": {
+      "vi": "Than đá chiếm 45%, tiếp theo là dầu với 30%.",
+      "en": [
+       "Coal accounted for 45%, followed by oil at 30%."
+      ]
+     }
+    },
+    {
+     "id": "compare-3",
+     "en": "surpass / overtake",
+     "vi": "vượt qua",
+     "ex": {
+      "vi": "Đà Nẵng vượt qua Hà Nội vào năm 2025.",
+      "en": [
+       "Da Nang overtook Hanoi in 2025."
+      ]
+     }
+    },
+    {
+     "id": "compare-4",
+     "en": "by contrast",
+     "vi": "ngược lại",
+     "ex": {
+      "vi": "Ngược lại, con số của Congo chỉ là 8 mét khối.",
+      "en": [
+       "By contrast, the figure for the Congo was only 8 cubic metres."
+      ]
+     }
+    },
+    {
+     "id": "compare-5",
+     "en": "respectively",
+     "vi": "lần lượt",
+     "ex": {
+      "vi": "Con số của D và E lần lượt là 0,3 và 0,2 tỷ.",
+      "en": [
+       "The figures for D and E were 0.3 and 0.2 billion respectively."
+      ]
+     }
+    },
+    {
+     "id": "compare-6",
+     "en": "the largest share / the highest figure",
+     "vi": "phần lớn nhất / con số cao nhất",
+     "ex": {
+      "vi": "Mạng xã hội chiếm phần lớn nhất thời gian.",
+      "en": [
+       "Social media accounted for the largest share of time."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "multiple",
+   "skill": "writing",
+   "name": "Task 1 · Gấp lần, một nửa, tỷ lệ",
+   "items": [
+    {
+     "id": "multiple-0",
+     "en": "twice / double that of",
+     "vi": "gấp đôi con số của",
+     "ex": {
+      "vi": "Thời gian dùng mạng xã hội ở Việt Nam gấp đôi con số của Đức.",
+      "en": [
+       "The time spent on social media in Vietnam was double that of Germany."
+      ]
+     }
+    },
+    {
+     "id": "multiple-1",
+     "en": "three times as high as",
+     "vi": "cao gấp ba lần",
+     "ex": {
+      "vi": "Con số của B cao gấp ba lần con số của E.",
+      "en": [
+       "The figure for B was three times as high as that of E."
+      ]
+     }
+    },
+    {
+     "id": "multiple-2",
+     "en": "half that of",
+     "vi": "bằng một nửa con số của",
+     "ex": {
+      "vi": "Số vụ tai nạn tàu hỏa bằng một nửa con số của xe buýt.",
+      "en": [
+       "The number of train accidents was half that of buses."
+      ]
+     }
+    },
+    {
+     "id": "multiple-3",
+     "en": "ten times the figure in",
+     "vi": "gấp mười lần con số của năm",
+     "ex": {
+      "vi": "Năng lượng mặt trời tăng lên 20%, gấp mười lần con số năm 2000.",
+      "en": [
+       "Solar power rose to 20%, ten times the figure in 2000."
+      ]
+     }
+    },
+    {
+     "id": "multiple-4",
+     "en": "account for / make up",
+     "vi": "chiếm (tỷ lệ)",
+     "ex": {
+      "vi": "Than đá chiếm 45% tổng lượng điện.",
+      "en": [
+       "Coal accounted for 45% of total electricity."
+      ]
+     }
+    },
+    {
+     "id": "multiple-5",
+     "en": "a mere / only",
+     "vi": "chỉ (nhấn mạnh số nhỏ)",
+     "ex": {
+      "vi": "Năng lượng gió chỉ chiếm vỏn vẹn 2%.",
+      "en": [
+       "Wind power represented a mere 2%."
+      ]
+     }
+    },
+    {
+     "id": "multiple-6",
+     "en": "roughly / approximately / just over",
+     "vi": "khoảng / hơn một chút",
+     "ex": {
+      "vi": "Con số của Canada gấp khoảng bốn lần Brazil.",
+      "en": [
+       "The figure for Canada was roughly four times that of Brazil."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "process-map",
+   "skill": "writing",
+   "name": "Task 1 · Quy trình và bản đồ",
+   "items": [
+    {
+     "id": "process-map-0",
+     "en": "At the first step of the process,",
+     "vi": "Ở bước đầu tiên của quy trình,",
+     "ex": {
+      "vi": "Ở bước đầu tiên, cây được chặt hạ.",
+      "en": [
+       "At the first step of the process, trees are cut down."
+      ]
+     }
+    },
+    {
+     "id": "process-map-1",
+     "en": "Once + V3,",
+     "vi": "Khi đã được…,",
+     "ex": {
+      "vi": "Khi đã được làm sạch, chai được nghiền nhỏ.",
+      "en": [
+       "Once cleaned, the bottles are crushed."
+      ]
+     }
+    },
+    {
+     "id": "process-map-2",
+     "en": "After being + V3,",
+     "vi": "Sau khi được…,",
+     "ex": {
+      "vi": "Sau khi được chở đến nhà máy, chai được phân loại.",
+      "en": [
+       "After being transported to a factory, the bottles are sorted."
+      ]
+     }
+    },
+    {
+     "id": "process-map-3",
+     "en": "is subsequently + V3",
+     "vi": "sau đó được…",
+     "ex": {
+      "vi": "Nước mía sau đó được đun nóng.",
+      "en": [
+       "The juice is subsequently heated."
+      ]
+     }
+    },
+    {
+     "id": "process-map-4",
+     "en": "was converted into",
+     "vi": "được chuyển thành",
+     "ex": {
+      "vi": "Bãi đỗ xe được chuyển thành khu học tập.",
+      "en": [
+       "The car park was converted into a study area."
+      ]
+     }
+    },
+    {
+     "id": "process-map-5",
+     "en": "was demolished to make way for",
+     "vi": "bị phá bỏ để nhường chỗ cho",
+     "ex": {
+      "vi": "Căng tin bị phá bỏ để nhường chỗ cho quán cà phê.",
+      "en": [
+       "The canteen was demolished to make way for a café."
+      ]
+     }
+    },
+    {
+     "id": "process-map-6",
+     "en": "was relocated to",
+     "vi": "được chuyển đến",
+     "ex": {
+      "vi": "Bãi đỗ xe được chuyển ra phía đông.",
+      "en": [
+       "The car park was relocated to the east."
+      ]
+     }
+    },
+    {
+     "id": "process-map-7",
+     "en": "remained unchanged",
+     "vi": "vẫn giữ nguyên",
+     "ex": {
+      "vi": "Tòa nhà hành chính vẫn giữ nguyên.",
+      "en": [
+       "The administration building remained unchanged."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "overview",
+   "skill": "writing",
+   "name": "Task 1 · Mở bài và Overview",
+   "items": [
+    {
+     "id": "overview-0",
+     "en": "The chart illustrates / compares",
+     "vi": "Biểu đồ minh họa / so sánh",
+     "ex": {
+      "vi": "Biểu đồ so sánh lượng điện từ các nguồn khác nhau.",
+      "en": [
+       "The chart compares the amount of electricity from different sources."
+      ]
+     }
+    },
+    {
+     "id": "overview-1",
+     "en": "Overall, …",
+     "vi": "Nhìn chung,",
+     "ex": {
+      "vi": "Nhìn chung, mọi nhóm tuổi đều tăng.",
+      "en": [
+       "Overall, all age groups increased."
+      ]
+     }
+    },
+    {
+     "id": "overview-2",
+     "en": "with the exception of",
+     "vi": "ngoại trừ",
+     "ex": {
+      "vi": "Tòa nhà là khoản chi lớn nhất, ngoại trừ A và C.",
+      "en": [
+       "Buildings were the largest expense, with the exception of A and C."
+      ]
+     }
+    },
+    {
+     "id": "overview-3",
+     "en": "the major developments include",
+     "vi": "những thay đổi lớn nhất gồm",
+     "ex": {
+      "vi": "Những thay đổi lớn nhất gồm việc xây một cây cầu mới.",
+      "en": [
+       "The major developments include the construction of a new bridge."
+      ]
+     }
+    },
+    {
+     "id": "overview-4",
+     "en": "witnessed significant changes",
+     "vi": "chứng kiến những thay đổi đáng kể",
+     "ex": {
+      "vi": "Khu vực này chứng kiến những thay đổi đáng kể.",
+      "en": [
+       "The area witnessed significant changes."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "opinion",
+   "skill": "both",
+   "name": "Task 2 / Part 3 · Nêu quan điểm",
+   "items": [
+    {
+     "id": "opinion-0",
+     "en": "It is often argued that …",
+     "vi": "Người ta thường cho rằng…",
+     "ex": {
+      "vi": "Người ta thường cho rằng học online hiệu quả hơn.",
+      "en": [
+       "It is often argued that online learning is more effective."
+      ]
+     }
+    },
+    {
+     "id": "opinion-1",
+     "en": "While I acknowledge …, I contend that …",
+     "vi": "Mặc dù tôi thừa nhận…, tôi cho rằng…",
+     "ex": {
+      "vi": "Mặc dù tôi thừa nhận lợi ích của ô tô, tôi cho rằng xe buýt quan trọng hơn.",
+      "en": [
+       "While I acknowledge the benefits of cars, I contend that buses are more important."
+      ]
+     }
+    },
+    {
+     "id": "opinion-2",
+     "en": "While some people believe …, I would argue that …",
+     "vi": "Trong khi một số người tin rằng…, tôi sẽ lập luận rằng…",
+     "ex": {
+      "vi": "Trong khi một số người tin rằng nên đi làm sớm, tôi sẽ lập luận rằng nên học đại học.",
+      "en": [
+       "While some people believe that young people should work early, I would argue that they should go to university."
+      ]
+     }
+    },
+    {
+     "id": "opinion-3",
+     "en": "I firmly believe that …",
+     "vi": "Tôi tin chắc rằng…",
+     "ex": {
+      "vi": "Tôi tin chắc rằng giáo viên sẽ không bị thay thế.",
+      "en": [
+       "I firmly believe that teachers will not be replaced."
+      ]
+     }
+    },
+    {
+     "id": "opinion-4",
+     "en": "In my opinion, / From my perspective,",
+     "vi": "Theo tôi,",
+     "ex": {
+      "vi": "Theo tôi, ai cũng nên học ngoại ngữ.",
+      "en": [
+       "In my opinion, everyone should learn a foreign language."
+      ]
+     }
+    },
+    {
+     "id": "opinion-5",
+     "en": "I would agree with those who believe that …",
+     "vi": "Tôi đồng ý với những người tin rằng…",
+     "ex": {
+      "vi": "Tôi đồng ý với những người tin rằng du học mang lại nhiều lợi ích.",
+      "en": [
+       "I would agree with those who believe that studying abroad brings many benefits."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "counter",
+   "skill": "both",
+   "name": "Task 2 / Part 3 · Phản biện",
+   "items": [
+    {
+     "id": "counter-0",
+     "en": "Some people say that …, but I believe …",
+     "vi": "Một số người cho rằng…, nhưng tôi tin rằng…",
+     "ex": {
+      "vi": "Một số người cho rằng máy tính khiến ta lười, nhưng tôi tin rằng nó giúp ta làm việc hiệu quả hơn.",
+      "en": [
+       "Some people say that computers make us lazy, but I believe they help us work more efficiently."
+      ]
+     }
+    },
+    {
+     "id": "counter-1",
+     "en": "However, I maintain that …",
+     "vi": "Tuy nhiên, tôi vẫn giữ quan điểm rằng…",
+     "ex": {
+      "vi": "Tuy nhiên, tôi vẫn giữ quan điểm rằng lớp học truyền thống quan trọng hơn.",
+      "en": [
+       "However, I maintain that traditional classrooms are more important."
+      ]
+     }
+    },
+    {
+     "id": "counter-2",
+     "en": "Despite the above arguments,",
+     "vi": "Mặc dù có những lập luận trên,",
+     "ex": {
+      "vi": "Mặc dù có những lập luận trên, tôi vẫn ủng hộ làm việc tại nhà.",
+      "en": [
+       "Despite the above arguments, I still support working from home."
+      ]
+     }
+    },
+    {
+     "id": "counter-3",
+     "en": "It is true that …, but …",
+     "vi": "Đúng là…, nhưng…",
+     "ex": {
+      "vi": "Đúng là AI có thể chấm bài, nhưng nó không thể truyền cảm hứng.",
+      "en": [
+       "It is true that AI can mark homework, but it cannot inspire students."
+      ]
+     }
+    },
+    {
+     "id": "counter-4",
+     "en": "On the other hand,",
+     "vi": "Mặt khác,",
+     "ex": {
+      "vi": "Mặt khác, sách giúp học sinh tập trung tốt hơn.",
+      "en": [
+       "On the other hand, books help students concentrate better."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "support",
+   "skill": "both",
+   "name": "Task 2 / Part 3 · Ví dụ, giải thích, hệ quả",
+   "items": [
+    {
+     "id": "support-0",
+     "en": "For example, … , which …",
+     "vi": "Ví dụ, …, điều này…",
+     "ex": {
+      "vi": "Ví dụ, tôi dậy sớm, điều này giúp tôi có thêm thời gian.",
+      "en": [
+       "For example, I get up early, which gives me more time."
+      ]
+     }
+    },
+    {
+     "id": "support-1",
+     "en": "A case in point is that …",
+     "vi": "Một ví dụ điển hình là…",
+     "ex": {
+      "vi": "Một ví dụ điển hình là em họ tôi mua giày vì thần tượng quảng cáo.",
+      "en": [
+       "A case in point is that my cousin bought shoes because her idol advertised them."
+      ]
+     }
+    },
+    {
+     "id": "support-2",
+     "en": "In my case, …",
+     "vi": "Trong trường hợp của tôi,",
+     "ex": {
+      "vi": "Trong trường hợp của tôi, tôi chọn Đà Nẵng nhờ mạng xã hội.",
+      "en": [
+       "In my case, I chose Da Nang because of social media."
+      ]
+     }
+    },
+    {
+     "id": "support-3",
+     "en": "This is because …",
+     "vi": "Điều này là do…",
+     "ex": {
+      "vi": "Điều này là do họ ít gặp đồng nghiệp.",
+      "en": [
+       "This is because they rarely meet their colleagues."
+      ]
+     }
+    },
+    {
+     "id": "support-4",
+     "en": "As a result, / Consequently,",
+     "vi": "Kết quả là, / Do đó,",
+     "ex": {
+      "vi": "Do đó, thu nhập của tôi tăng lên.",
+      "en": [
+       "Consequently, my income increased."
+      ]
+     }
+    },
+    {
+     "id": "support-5",
+     "en": "This shows that …",
+     "vi": "Điều này cho thấy…",
+     "ex": {
+      "vi": "Điều này cho thấy mạng xã hội rất có sức ảnh hưởng.",
+      "en": [
+       "This shows that social media is very influential."
+      ]
+     }
+    },
+    {
+     "id": "support-6",
+     "en": "On a larger scale, …",
+     "vi": "Trên quy mô lớn hơn,",
+     "ex": {
+      "vi": "Trên quy mô lớn hơn, điều này giúp giảm tắc đường.",
+      "en": [
+       "On a larger scale, this helps reduce traffic congestion."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "conclude",
+   "skill": "writing",
+   "name": "Task 2 · Kết bài, ưu nhược, giải pháp",
+   "items": [
+    {
+     "id": "conclude-0",
+     "en": "In conclusion, while I recognize …, I firmly believe that …",
+     "vi": "Tóm lại, mặc dù tôi nhận thấy…, tôi tin chắc rằng…",
+     "ex": {
+      "vi": "Tóm lại, mặc dù tôi nhận thấy lợi ích của ô tô, tôi tin chắc rằng giao thông công cộng quan trọng hơn.",
+      "en": [
+       "In conclusion, while I recognize the benefits of cars, I firmly believe that public transport is more important."
+      ]
+     }
+    },
+    {
+     "id": "conclude-1",
+     "en": "the benefits outweigh the drawbacks",
+     "vi": "lợi ích lớn hơn bất lợi",
+     "ex": {
+      "vi": "Tôi tin rằng lợi ích của làm việc tại nhà lớn hơn bất lợi.",
+      "en": [
+       "I believe that the benefits of working from home outweigh the drawbacks."
+      ]
+     }
+    },
+    {
+     "id": "conclude-2",
+     "en": "The main cause of … is …",
+     "vi": "Nguyên nhân chính của… là…",
+     "ex": {
+      "vi": "Nguyên nhân chính của tắc đường là xe máy quá nhiều.",
+      "en": [
+       "The main cause of traffic jams is the large number of motorbikes."
+      ]
+     }
+    },
+    {
+     "id": "conclude-3",
+     "en": "The most effective solution is to …",
+     "vi": "Giải pháp hiệu quả nhất là…",
+     "ex": {
+      "vi": "Giải pháp hiệu quả nhất là đầu tư vào xe buýt.",
+      "en": [
+       "The most effective solution is to invest in buses."
+      ]
+     }
+    },
+    {
+     "id": "conclude-4",
+     "en": "This essay will analyse …",
+     "vi": "Bài viết này sẽ phân tích…",
+     "ex": {
+      "vi": "Bài viết này sẽ phân tích nguyên nhân và giải pháp.",
+      "en": [
+       "This essay will analyse the causes and solutions."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "speak-open",
+   "skill": "speaking",
+   "name": "Speaking · Mở đầu, biết qua đâu, câu đệm",
+   "items": [
+    {
+     "id": "speak-open-0",
+     "en": "I would like to talk about …",
+     "vi": "Tôi muốn nói về…",
+     "ex": {
+      "vi": "Tôi muốn nói về chiếc laptop của tôi.",
+      "en": [
+       "I would like to talk about my laptop."
+      ]
+     }
+    },
+    {
+     "id": "speak-open-1",
+     "en": "I first knew about it through social media",
+     "vi": "Lần đầu tôi biết đến nó qua mạng xã hội",
+     "ex": {
+      "vi": "Lần đầu tôi biết đến lễ hội qua mạng xã hội.",
+      "en": [
+       "I first knew about the festival through social media."
+      ]
+     }
+    },
+    {
+     "id": "speak-open-2",
+     "en": "I came across … on …",
+     "vi": "Tôi tình cờ thấy… trên…",
+     "ex": {
+      "vi": "Tôi tình cờ thấy nhiều ảnh về Đà Nẵng trên Instagram.",
+      "en": [
+       "I came across many photos of Da Nang on Instagram."
+      ]
+     }
+    },
+    {
+     "id": "speak-open-3",
+     "en": "I got to know him / her through …",
+     "vi": "Tôi quen anh ấy / cô ấy qua…",
+     "ex": {
+      "vi": "Tôi quen anh ấy qua câu lạc bộ tình nguyện.",
+      "en": [
+       "I got to know him through the volunteer club."
+      ]
+     }
+    },
+    {
+     "id": "speak-open-4",
+     "en": "What I remember most is …",
+     "vi": "Điều tôi nhớ nhất là…",
+     "ex": {
+      "vi": "Điều tôi nhớ nhất là buổi bình minh trên biển.",
+      "en": [
+       "What I remember most is the sunrise on the beach."
+      ]
+     }
+    },
+    {
+     "id": "speak-open-5",
+     "en": "Well, to be honest, …",
+     "vi": "À, thật lòng mà nói,",
+     "ex": {
+      "vi": "À, thật lòng mà nói, tôi không hay nấu ăn.",
+      "en": [
+       "Well, to be honest, I don't often cook."
+      ]
+     }
+    },
+    {
+     "id": "speak-open-6",
+     "en": "That's an interesting question.",
+     "vi": "Đó là một câu hỏi thú vị.",
+     "ex": {
+      "vi": "Đó là một câu hỏi thú vị, tôi chưa nghĩ đến bao giờ.",
+      "en": [
+       "That's an interesting question, I have never thought about it."
+      ]
+     }
+    },
+    {
+     "id": "speak-open-7",
+     "en": "I would say that …",
+     "vi": "Tôi cho rằng…",
+     "ex": {
+      "vi": "Tôi cho rằng mẹ là người tốt bụng nhất.",
+      "en": [
+       "I would say that my mother is the kindest person."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "speak-predict",
+   "skill": "speaking",
+   "name": "Speaking · So sánh và dự đoán (Part 3)",
+   "items": [
+    {
+     "id": "speak-predict-0",
+     "en": "In the past, … Nowadays, …",
+     "vi": "Ngày xưa… Ngày nay…",
+     "ex": {
+      "vi": "Ngày xưa người ta viết thư, ngày nay người ta nhắn tin.",
+      "en": [
+       "In the past, people wrote letters. Nowadays, they send messages."
+      ]
+     }
+    },
+    {
+     "id": "speak-predict-1",
+     "en": "Compared to …,",
+     "vi": "So với…,",
+     "ex": {
+      "vi": "So với thành phố, nông thôn yên bình hơn.",
+      "en": [
+       "Compared to cities, the countryside is more peaceful."
+      ]
+     }
+    },
+    {
+     "id": "speak-predict-2",
+     "en": "I reckon … will …",
+     "vi": "Tôi đoán là… sẽ…",
+     "ex": {
+      "vi": "Tôi đoán là sẽ có nhiều người làm việc tại nhà hơn.",
+      "en": [
+       "I reckon more people will work from home."
+      ]
+     }
+    },
+    {
+     "id": "speak-predict-3",
+     "en": "… will probably …",
+     "vi": "… có lẽ sẽ…",
+     "ex": {
+      "vi": "AI có lẽ sẽ làm nhiều việc lặp lại.",
+      "en": [
+       "AI will probably do many repetitive tasks."
+      ]
+     }
+    },
+    {
+     "id": "speak-predict-4",
+     "en": "In the long run, …",
+     "vi": "Về lâu dài,",
+     "ex": {
+      "vi": "Về lâu dài, điều này sẽ có lợi cho xã hội.",
+      "en": [
+       "In the long run, this will benefit society."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "emo-pos",
+   "skill": "emotion",
+   "name": "Cảm xúc tích cực (thay cho happy / good)",
+   "items": [
+    {
+     "id": "emo-pos-0",
+     "en": "delighted / thrilled",
+     "vi": "rất vui, phấn khích",
+     "ex": {
+      "vi": "Tôi rất vui khi nhận được tin.",
+      "en": [
+       "I was delighted when I got the news."
+      ]
+     },
+     "instead": "happy"
+    },
+    {
+     "id": "emo-pos-1",
+     "en": "refreshed",
+     "vi": "sảng khoái, được nạp lại năng lượng",
+     "ex": {
+      "vi": "Tôi cảm thấy sảng khoái sau chuyến đi biển.",
+      "en": [
+       "I felt refreshed after the beach trip."
+      ]
+     },
+     "instead": "good"
+    },
+    {
+     "id": "emo-pos-2",
+     "en": "relaxed / at ease",
+     "vi": "thư thái, thoải mái",
+     "ex": {
+      "vi": "Nghe tiếng sóng khiến tôi thấy thư thái.",
+      "en": [
+       "Listening to the waves makes me feel relaxed."
+      ]
+     },
+     "instead": "good"
+    },
+    {
+     "id": "emo-pos-3",
+     "en": "content / fulfilled",
+     "vi": "mãn nguyện",
+     "ex": {
+      "vi": "Tôi rời lễ hội với cảm giác mãn nguyện.",
+      "en": [
+       "I left the festival feeling content."
+      ]
+     },
+     "instead": "happy"
+    },
+    {
+     "id": "emo-pos-4",
+     "en": "proud",
+     "vi": "tự hào",
+     "ex": {
+      "vi": "Tôi tự hào vì mua laptop bằng tiền của mình.",
+      "en": [
+       "I was proud because I bought my laptop with my own money."
+      ]
+     }
+    },
+    {
+     "id": "emo-pos-5",
+     "en": "grateful",
+     "vi": "biết ơn",
+     "ex": {
+      "vi": "Tôi biết ơn vì đã gặp anh ấy.",
+      "en": [
+       "I am grateful to have met him."
+      ]
+     },
+     "instead": "thankful"
+    },
+    {
+     "id": "emo-pos-6",
+     "en": "eager / looking forward to",
+     "vi": "háo hức, mong chờ",
+     "ex": {
+      "vi": "Tôi rất mong chờ lễ hội năm sau.",
+      "en": [
+       "I am really looking forward to next year's festival."
+      ]
+     },
+     "instead": "want"
+    },
+    {
+     "id": "emo-pos-7",
+     "en": "peaceful / calm",
+     "vi": "bình yên",
+     "ex": {
+      "vi": "Tôi cảm thấy hoàn toàn bình yên khi ngắm bình minh.",
+      "en": [
+       "I felt completely peaceful when I watched the sunrise."
+      ]
+     }
+    },
+    {
+     "id": "emo-pos-8",
+     "en": "memorable",
+     "vi": "đáng nhớ",
+     "ex": {
+      "vi": "Đó là chuyến đi đáng nhớ nhất của tôi.",
+      "en": [
+       "It was my most memorable trip."
+      ]
+     },
+     "instead": "nice"
+    }
+   ]
+  },
+  {
+   "id": "emo-neg",
+   "skill": "emotion",
+   "name": "Cảm xúc tiêu cực (thay cho sad / bad)",
+   "items": [
+    {
+     "id": "emo-neg-0",
+     "en": "frustrated",
+     "vi": "bực bội, nản",
+     "ex": {
+      "vi": "Tôi bực bội khi các thành viên không hợp tác.",
+      "en": [
+       "I feel frustrated when team members do not cooperate."
+      ]
+     },
+     "instead": "angry"
+    },
+    {
+     "id": "emo-neg-1",
+     "en": "overwhelmed",
+     "vi": "choáng ngợp, quá tải",
+     "ex": {
+      "vi": "Tôi thấy quá tải vào mùa thi.",
+      "en": [
+       "I feel overwhelmed during the exam season."
+      ]
+     },
+     "instead": "tired"
+    },
+    {
+     "id": "emo-neg-2",
+     "en": "uneasy",
+     "vi": "không thoải mái, bất an",
+     "ex": {
+      "vi": "Tôi thấy không thoải mái khi phải làm phiền người khác.",
+      "en": [
+       "I feel uneasy when I have to bother other people."
+      ]
+     },
+     "instead": "not comfortable"
+    },
+    {
+     "id": "emo-neg-3",
+     "en": "nervous / anxious",
+     "vi": "hồi hộp, lo lắng",
+     "ex": {
+      "vi": "Tôi rất hồi hộp trước buổi thuyết trình.",
+      "en": [
+       "I was very nervous before the presentation."
+      ]
+     },
+     "instead": "worried"
+    },
+    {
+     "id": "emo-neg-4",
+     "en": "disheartened / down",
+     "vi": "chán nản, buồn",
+     "ex": {
+      "vi": "Tôi hơi buồn khi phải rời Đà Nẵng.",
+      "en": [
+       "I felt a bit down when I had to leave Da Nang."
+      ]
+     },
+     "instead": "sad"
+    },
+    {
+     "id": "emo-neg-5",
+     "en": "exhausted",
+     "vi": "kiệt sức",
+     "ex": {
+      "vi": "Sau chuyến đi, tôi kiệt sức nhưng vui.",
+      "en": [
+       "After the trip, I was exhausted but happy."
+      ]
+     },
+     "instead": "very tired"
+    },
+    {
+     "id": "emo-neg-6",
+     "en": "disappointed",
+     "vi": "thất vọng",
+     "ex": {
+      "vi": "Tôi không hề thất vọng về chuyến đi.",
+      "en": [
+       "I was not disappointed with the trip at all."
+      ]
+     },
+     "instead": "sad"
+    },
+    {
+     "id": "emo-neg-7",
+     "en": "stressed",
+     "vi": "căng thẳng",
+     "ex": {
+      "vi": "Tắc đường khiến tôi căng thẳng.",
+      "en": [
+       "Traffic jams make me feel stressed."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

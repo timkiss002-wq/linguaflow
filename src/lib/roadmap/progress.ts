@@ -4,6 +4,8 @@ import { PRACTICE_KEY, practicePassed } from '@/lib/practice/results';
 import { sentencesOf } from './sentences';
 import { nothingToReview } from '@/lib/grammar-review';
 import { dueOn, learnedOn } from '@/lib/speaking/srs';
+import { inExam } from '@/lib/exam/schedule';
+import speakingJson from '../../../content/speaking/topics.json';
 
 /**
  * What is done on the path. Ticks and retest results are kept in this browser (like the grammar and Passage 3
@@ -161,6 +163,15 @@ export function isDone(task: Task, ctx: Context): boolean {
       return Boolean(s.done[task.id]) || s.placements.some((p) => p.date >= task.id.slice(0, 10));
     case 'grammar-weak':
       return practicePassed(task.id) || (task.id.slice(0, 10) <= todayKey() && nothingToReview(task.id.slice(0, 10)));
+    case 'exam-writing':
+    case 'exam-mock':
+    case 'exam-phrases':
+      return practicePassed(task.id);
+    case 'exam-speaking': {
+      const sp = task.exam?.speaking;
+      if (!sp || !('learn' in sp)) return practicePassed(task.id);
+      return examSpeakingKeys(sp.learn.topic, sp.learn.part).every((k) => learnedOn(k));
+    }
     case 'speaking-daily': {
       const date = task.id.slice(0, 10);
       const learned = !task.speaking?.learn || Boolean(learnedOn(task.speaking.learn));
@@ -183,7 +194,7 @@ export function isDone(task: Task, ctx: Context): boolean {
  */
 export function dayLock(day: Day, ctx: Context, today = todayKey()): string | undefined {
   if (day.date <= today) return undefined;
-  if (today >= FRESH_START && isWeekend(today)) return 'Cuối tuần chỉ ôn lỗi sai và làm bù. Bài mới mở từ thứ Hai.';
+  if (today >= FRESH_START && isWeekend(today) && !inExam(today)) return 'Cuối tuần chỉ ôn lỗi sai và làm bù. Bài mới mở từ thứ Hai.';
   const { owed, blocker } = openState(ctx, today);
   if (owed) return 'Làm bù việc của những ngày trước, rồi học tiếp được ngày này.';
   if (blocker && blocker.date < day.date) return `Học xong ngày ${blocker.date.slice(8, 10)}/${blocker.date.slice(5, 7)} trước rồi mới mở ngày này.`;
@@ -268,4 +279,10 @@ export function hrefFor(task: Task) {
 /** A task the learner can open right now: has a page, isn't done, isn't waiting on an earlier step. */
 export function isStartable(task: Task, day: Day, ctx: Context) {
   return Boolean(task.href) && task.kind !== 'rest' && !isDone(task, ctx) && !lockReason(task, day, ctx);
+}
+
+/** The answers learned on a Speaking day of the exam sprint: Part 1 + Part 2, or Part 3, of a topic. */
+export function examSpeakingKeys(topic: string, part: 'p12' | 'p3'): string[] {
+  const t = (speakingJson as { topics: { id: string; sections: { id: string; part: number }[] }[] }).topics.find((x) => x.id === topic);
+  return (t?.sections ?? []).filter((s) => (part === 'p12' ? s.part <= 2 : s.part === 3)).map((s) => `${topic}:${s.id}`);
 }
