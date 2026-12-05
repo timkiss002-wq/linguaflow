@@ -246,7 +246,7 @@ export function WriteRunner({
               lang="en"
               rows={mode === 'gap' ? 1 : 2}
               value={typed}
-              disabled={Boolean(passed)}
+              readOnly={Boolean(passed)}
               onChange={(e) => {
                 setTyped(e.target.value);
                 setNote('');
@@ -255,7 +255,8 @@ export function WriteRunner({
               onKeyDown={(e) => {
                 if (e.key !== 'Enter' || e.shiftKey) return;
                 e.preventDefault();
-                if (passed) next();
+                // keyboard only: Enter checks; once checked (right, or wrong and not edited since) Enter goes on
+                if (result) next();
                 else check();
               }}
               placeholder={mode === 'gap' ? 'Gõ từ cần điền… (Enter để kiểm tra)' : 'Gõ câu tiếng Anh… (Enter để kiểm tra)'}

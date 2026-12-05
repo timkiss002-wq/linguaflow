@@ -205,13 +205,13 @@ function Practice({ topic, section }: { topic: SpeakTopic; section: SpeakSection
       {pr[step] && (
         <div className="flex flex-wrap justify-end gap-2">
           {STEPS.findIndex((s) => s.id === step) < STEPS.length - 1 ? (
-            <Button onClick={() => setStep(STEPS[STEPS.findIndex((s) => s.id === step) + 1]!.id)}>
+            <Button autoFocus onClick={() => setStep(STEPS[STEPS.findIndex((s) => s.id === step) + 1]!.id)}>
               Sang bước tiếp <ArrowRight />
             </Button>
           ) : (
             nextSection && (
               <Button asChild>
-                <Link to={`/speaking/${topic.id}/${nextSection.id}`}>
+                <Link autoFocus to={`/speaking/${topic.id}/${nextSection.id}`}>
                   Câu hỏi tiếp <ArrowRight />
                 </Link>
               </Button>
