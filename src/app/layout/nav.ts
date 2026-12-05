@@ -34,14 +34,15 @@ export const SECTIONS: Section[] = [
     // All exam practice in one place: IELTS Reading · Writing, grammar, free writing and its mistakes.
     id: 'practice',
     label: 'Luyện thi',
-    hint: 'Reading · Writing · Ngữ pháp · Truyện tranh',
+    hint: 'Reading · Writing · Speaking · Ngữ pháp · Truyện tranh',
     to: '/ielts/reading',
     icon: GraduationCap,
-    match: ['/ielts', '/writing', '/luyen-viet', '/viet-bai', '/grammar', '/truyen'],
+    match: ['/ielts', '/writing', '/luyen-viet', '/viet-bai', '/speaking', '/grammar', '/truyen'],
     tabs: [
       { to: '/grammar', label: 'Ngữ pháp & dịch câu' },
       { to: '/ielts/reading', label: 'Reading', also: ['/ielts/passage3'] },
       { to: '/luyen-viet', label: 'Writing', also: ['/viet-bai'] },
+      { to: '/speaking', label: 'Speaking' },
       { to: '/truyen', label: 'Truyện tranh' },
     ],
   },

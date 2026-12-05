@@ -113,7 +113,7 @@ export function LevelCard({ date = todayKey() }: { date?: string }) {
       </div>
       <div className="rounded-xl border bg-card p-4">
         <p className="flex items-center gap-1.5 text-xs font-medium text-muted-foreground">
-          <Star className="size-3.5" aria-hidden /> Điểm thưởng
+          <Star className="size-3.5" aria-hidden /> Điểm thưởng (Writing + Speaking)
         </p>
         <p className="mt-1 text-lg font-bold tabular-nums">
           {points} điểm · {rank.icon} {rank.name}

@@ -15,6 +15,7 @@ it('has five areas without Listening, dictation or Chinese, and a page belongs t
   // Writing is translation only: the guided / free-writing pages are no longer in the menu
   expect(tabs).not.toContain('/writing/guided');
   expect(tabs).not.toContain('/writing');
+  expect(tabFor(sectionFor('/speaking/object-computer/p2a'), '/speaking/object-computer/p2a')?.label).toBe('Speaking');
 });
 
 it('opens the placement test in focus mode but not the day pages', () => {
