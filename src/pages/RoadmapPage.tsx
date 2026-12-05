@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button';
 import { useRoadmapContext } from '@/features/roadmap/useRoadmap';
 import { topicById } from '@/lib/grammar/drills';
 import { DAYS, PHASES, TARGET, TARGET_BAND, WEEKS, WEEKDAY_VI, daysBetween, daysOfWeek, formatDay, toDate, todayKey, NEW_WORDS, ALL_WORDS, type Week } from '@/lib/roadmap/plan';
-import { currentTopic, dayLock, dayStatus, type Context, type DayStatus } from '@/lib/roadmap/progress';
+import { currentTopic, dayLock, dayStatus, tasksOf, type Context, type DayStatus } from '@/lib/roadmap/progress';
 import { cn } from '@/lib/utils';
 
 /** /lo-trinh — the whole path at a glance: phases, the grammar topic now open, and every week with its seven days. */
@@ -16,7 +16,7 @@ export default function RoadmapPage() {
   const statuses = past.map((d) => dayStatus(d, ctx));
   const tasksDone = statuses.reduce((s, x) => s + x.done, 0);
   const tasksDue = statuses.reduce((s, x) => s + x.total, 0);
-  const allTasks = DAYS.reduce((s, d) => s + d.tasks.filter((t) => t.kind !== 'rest').length, 0);
+  const allTasks = DAYS.reduce((s, d) => s + tasksOf(d, ctx).filter((t) => t.kind !== 'rest').length, 0);
   const topic = currentTopic();
   const t = topic ? topicById(topic) : undefined;
   const nowWeek = [...WEEKS].reverse().find((w) => w.start <= today) ?? WEEKS[0]!;
@@ -28,7 +28,7 @@ export default function RoadmapPage() {
           <p className="text-sm font-medium text-muted-foreground">Lộ trình cá nhân · từ band 5.0 (14/11/2026)</p>
           <h1 className="mt-1 text-2xl font-bold tracking-tight sm:text-3xl">IELTS {TARGET_BAND} trước ngày 15/04/2027</h1>
           <p className="mt-1 max-w-2xl text-sm text-muted-foreground">
-            Đi theo đúng thứ tự: nền ngữ pháp và từ vựng → bài tập nhỏ theo dạng câu → thi thử đề đầy đủ. Không khóa theo lịch: học xong hết bài của hôm nay thì học vượt sang ngày sau được, nhưng phải học xong ngày trước mới mở ngày sau. Việc còn nợ của ngày trước hiện đầu tiên ở trang Hôm nay.
+            Đi theo đúng thứ tự: nền ngữ pháp và từ vựng → bài tập nhỏ theo dạng câu → thi thử đề đầy đủ. Từ 05/12/2026 mỗi ngày chỉ còn 4 loại bài: dịch hội thoại đời thường, ngữ pháp, 30 từ mới, word form. Không khóa theo lịch: học xong hết bài của hôm nay thì học vượt sang ngày sau được, nhưng phải học xong ngày trước mới mở ngày sau.
           </p>
         </div>
         <div className="grid shrink-0 grid-cols-3 gap-3 text-center">

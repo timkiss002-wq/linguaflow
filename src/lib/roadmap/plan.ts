@@ -20,9 +20,9 @@ export type Phase = 0 | 1 | 2 | 3;
 
 export const PHASES: { id: Phase; name: string; short: string; from: string; to: string; goal: string }[] = [
   { id: 0, name: 'Khởi động', short: 'Khởi động', from: '2026-11-14', to: '2026-11-15', goal: 'Kiểm tra trình độ, làm quen lộ trình và sổ từ.' },
-  { id: 1, name: 'Giai đoạn 1 · Nền tảng', short: 'Nền tảng', from: '2026-11-16', to: '2027-01-10', goal: '16 chủ điểm ngữ pháp theo đúng thứ tự lỗi gốc → lỗi phức tạp, 15 từ mới mỗi ngày. Mục tiêu: viết câu đúng, hết lỗi số nhiều, chia động từ, trật tự từ.' },
-  { id: 2, name: 'Giai đoạn 2 · Luyện tập', short: 'Luyện tập', from: '2027-01-11', to: '2027-03-07', goal: 'Reading theo từng dạng câu hỏi (ưu tiên bẫy trắc nghiệm), Writing theo khung từng dạng đề Task 2 rồi Task 1, 12 từ mới mỗi ngày.' },
-  { id: 3, name: 'Giai đoạn 3 · Thi thử', short: 'Thi thử', from: '2027-03-08', to: '2027-04-15', goal: 'Mỗi tuần 2 đề Reading đủ 60 phút, 1–2 đề Writing đủ 60 phút, chữa lỗi kỹ. Không học từ mới, chỉ ôn.' },
+  { id: 1, name: 'Giai đoạn 1 · Nền tảng', short: 'Nền tảng', from: '2026-11-16', to: '2027-01-10', goal: '16 chủ điểm ngữ pháp theo đúng thứ tự lỗi gốc → lỗi phức tạp, 30 từ mới mỗi ngày (từ 05/12). Mục tiêu: viết câu đúng, hết lỗi số nhiều, chia động từ, trật tự từ.' },
+  { id: 2, name: 'Giai đoạn 2 · Luyện tập', short: 'Luyện tập', from: '2027-01-11', to: '2027-03-07', goal: 'Mỗi ngày: 30 từ mới, trắc nghiệm ngữ pháp + word form, dịch hội thoại đời thường; word form tuần vào thứ Bảy.' },
+  { id: 3, name: 'Giai đoạn 3 · Thi thử', short: 'Thi thử', from: '2027-03-08', to: '2027-04-15', goal: 'Giữ nhịp mỗi ngày: trắc nghiệm ngữ pháp + word form, dịch hội thoại đời thường (và từ mới nếu còn).' },
 ];
 
 /** Baseline from the placement test, for the comparison after each retest. */
@@ -286,6 +286,15 @@ const DAILY_FROM = '2026-11-19';
 const DAILY_AMOUNT: Record<1 | 2 | 3, [number, number, number]> = { 1: [10, 5, 1], 2: [15, 8, 2], 3: [20, 10, 3] };
 const vocabPerDay = (phase: Phase) => (phase === 1 ? 15 : phase === 2 ? 12 : 0);
 
+/**
+ * From 05/12/2026 the path is cut down to four kinds of daily work only: everyday-dialogue translation, grammar
+ * (the topic lessons of phase 1 + the daily multiple choice), 30 new words a day, and word form (daily multiple choice +
+ * the weekly word-form set). Unfinished tasks of the days before this are forgiven (not owed any more).
+ */
+export const FRESH_START = '2026-12-05';
+export const NEW_WORDS_PER_DAY = 30;
+
+
 function build(): Day[] {
   const days: Day[] = [];
   let cursor = 0;
@@ -300,11 +309,11 @@ function build(): Day[] {
     const add = (kind: TaskKind, t: Omit<Task, 'id' | 'kind'>) => day.tasks.push({ id: `${date}:${kind}`, kind, ...t });
 
     const vocabNew = () => {
-      const k = vocabPerDay(week.phase);
+      const k = date >= FRESH_START ? NEW_WORDS_PER_DAY : vocabPerDay(week.phase);
       if (!k || cursor >= NEW_WORDS.length) return;
       const to = Math.min(NEW_WORDS.length, cursor + k);
       const topics = [...new Set(NEW_WORDS.slice(cursor, to).map((w) => w.topic))].join(', ');
-      add('vocab-new', { title: `${to - cursor} từ thụ động · ${topics}`, detail: 'Chỉ cần nhận ra khi đọc: nhìn từ tiếng Anh nói được nghĩa trong 2–3 giây, ghi thêm 1–2 từ đồng nghĩa, nhìn đuôi từ biết là N / V / adj / adv. Thêm vào Sổ từ và ôn một lần là xong.', minutes: 15, href: '/vocabulary', words: [cursor, to] });
+      add('vocab-new', { title: `${to - cursor} từ thụ động · ${topics}`, detail: 'Chỉ cần nhận ra khi đọc: nhìn từ tiếng Anh nói được nghĩa trong 2–3 giây, ghi thêm 1–2 từ đồng nghĩa, nhìn đuôi từ biết là N / V / adj / adv. Thêm vào Sổ từ và ôn một lần là xong.', minutes: to - cursor > 20 ? 25 : 15, href: '/vocabulary', words: [cursor, to] });
       cursor = to;
     };
     const vocabActive = () => {
@@ -385,6 +394,48 @@ function build(): Day[] {
     };
     const review = (minutes = 10) => add('vocab-review', { title: 'Ôn thẻ từ đến hạn', detail: 'Ôn các từ đã học theo lịch lặp lại ngắt quãng. Làm hết số thẻ đến hạn hôm nay.', minutes, href: '/review' });
     const p3 = (detail = '4–5 câu Passage 3: ghép từng keyword với cụm đồng nghĩa trong bài rồi mới chọn đáp án.') => add('reading-p3', { title: 'Reading · Passage 3 ngắn', detail, minutes: 15, href: '/ielts/reading?format=p3' });
+    /** The four kinds of daily work kept from 05/12/2026. */
+    const simpleDay = () => {
+      if (light) {
+        day.note = 'Ngày nhẹ (Tết)';
+        add('rest', { title: 'Nghỉ Tết', detail: 'Hôm nay không có bài. Nghỉ ngơi là một phần của lộ trình.', minutes: 0 });
+        return;
+      }
+      // Grammar topic lessons (phase 1): topic A Mon–Tue, topic B Thu–Fri — theory + recognition, then 8 translations.
+      if (week.phase === 1 && weekday >= 1) {
+        const [a, b] = week.grammar!;
+        const topic = weekday <= 3 ? a : b;
+        const step = ((weekday - 1) % 3) + 1;
+        if (step === 1) add('grammar-learn', { title: 'Ngữ pháp · lý thuyết + nhận diện', detail: 'Xem hình minh hoạ, công thức, lỗi hay gặp; làm 6 câu nhận diện. Cần đúng ngay lần đầu ít nhất 3/6 (≥ 50%); chưa đạt thì chỉ làm lại câu sai.', minutes: 20, href: grammarHref(topic), topic, gated: true });
+        if (step === 2) add('grammar-drill', { title: 'Ngữ pháp · dịch 8 câu Việt → Anh', detail: 'Cần đúng ngay lần đầu ít nhất 4/8 câu (≥ 50%); chưa đạt thì chỉ làm lại câu sai.', minutes: 20, href: grammarHref(topic), topic, gated: true });
+      }
+      if (weekday >= 1) vocabNew();
+      // Weekly word-form set: Saturday (Wednesday in the week cut short by Tết).
+      if (week.light?.length ? weekday === 3 : weekday === 6) wordformWeek();
+      const n = DAILY_AMOUNT[week.phase as 1 | 2 | 3];
+      add('grammar-mcq', {
+        title: `Trắc nghiệm ngữ pháp + word form · ${n[0] + n[1]} câu`,
+        detail: `${n[0]} câu ngữ pháp (chủ điểm mới nhất + ôn chủ điểm cũ + câu từng sai) và ${n[1]} câu chọn dạng từ. Cần đúng ngay lần đầu ≥ 50%; chưa đạt thì chỉ làm lại câu sai.`,
+        minutes: week.phase === 1 ? 10 : week.phase === 2 ? 15 : 20,
+        href: `/trac-nghiem/${date}`,
+        gated: true,
+      });
+      if (date < TARGET)
+        add('translate-dialogue', {
+          title: 'Dịch hội thoại đời thường · 20 câu',
+          detail: '4 đoạn hội thoại ngắn nhiều chủ đề + 4 câu ôn đúng những lỗi bạn hay mắc. Độ khó tăng dần mỗi 2 tuần. Cần đúng ngay lần đầu ≥ 50%; chưa đạt thì chỉ dịch lại câu sai.',
+          minutes: 20,
+          href: `/dich-hoi-thoai/${date}`,
+          gated: true,
+        });
+      if (!day.tasks.length) add('rest', { title: 'Ngày về đích', detail: 'Hôm nay không có bài.', minutes: 0 });
+    };
+
+    if (date >= FRESH_START && week.phase >= 1) {
+      simpleDay();
+      days.push(day);
+      continue;
+    }
 
     if (week.phase === 0) {
       if (i === 0) add('placement', { title: 'Bài kiểm tra trình độ', detail: 'Đã làm: ngữ pháp 7/15, từ vựng 9/12, đọc hiểu 4/7 — khoảng band 5.0.', minutes: 33, href: '/lo-trinh/kiem-tra' });

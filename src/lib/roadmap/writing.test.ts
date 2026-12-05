@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { usesWord } from '@/lib/practice/items';
-import { ACTIVE_TOPICS, DAYS, WEEKS } from './plan';
+import { ACTIVE_TOPICS, DAYS, FRESH_START, WEEKS } from './plan';
 import { WRITING_WEEKS, gapItems, paragraphItems, usedTargets, weekCollocations, writingWeek } from './writing';
 
 /** What has been learned by the end of week n: collocations of the topics of weeks ≤ n, word forms and extra words of writing weeks ≤ n. */
@@ -50,20 +50,15 @@ describe('Writing tuần', () => {
     }
   });
 
-  it('puts word forms before the paragraph in every writing week, on days with vocabulary', () => {
+  it('keeps one word-form set a week (Saturday, Wednesday in the short Tết week) and no paragraph task after 05/12', () => {
     for (const w of WRITING_WEEKS) {
       const days = DAYS.filter((d) => d.week === w.week);
-      const wf = days.find((d) => d.tasks.some((t) => t.kind === 'wordform-week'));
-      const wr = days.find((d) => d.tasks.some((t) => t.kind === 'writing-week'));
-      expect(wf, `tuần ${w.week}`).toBeDefined();
-      expect(wr, `tuần ${w.week}`).toBeDefined();
-      expect(wf!.date <= wr!.date).toBe(true);
+      const wf = days.filter((d) => d.tasks.some((t) => t.kind === 'wordform-week'));
+      expect(wf, `tuần ${w.week}`).toHaveLength(1);
       const week = WEEKS.find((x) => x.n === w.week)!;
-      // phase 1: Saturday + Sunday; phase 2: Thursday + Saturday (Wednesday in the short Tết week)
-      if (week.phase === 1) expect([wf!.weekday, wr!.weekday]).toEqual([6, 0]);
-      else if (week.light?.length) expect([wf!.weekday, wr!.weekday]).toEqual([3, 3]);
-      else expect([wf!.weekday, wr!.weekday]).toEqual([4, 6]);
+      expect(wf[0]!.weekday, `tuần ${w.week}`).toBe(week.light?.length ? 3 : 6);
     }
+    expect(DAYS.filter((d) => d.date >= FRESH_START && d.tasks.some((t) => t.kind === 'writing-week'))).toHaveLength(0);
   });
 
   it('no task of the path points to an AI page any more', () => {

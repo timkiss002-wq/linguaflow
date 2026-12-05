@@ -1,14 +1,14 @@
 import { savePractice } from '@/lib/practice/results';
 import { describe, expect, it } from 'vitest';
 import { ACTIVE_PER_DAY, ACTIVE_TOPICS, DAYS, GRAMMAR_SEQUENCE, activeWordsOf } from './plan';
-import { dayLock, isDone, lessonsOf, nextOpenDay, setManualDone, type Context } from './progress';
+import { backlog, dayLock, isDone, lessonsOf, nextOpenDay, setManualDone, tasksOf, type Context } from './progress';
 import { checkSentences, saveSentences, usesPhrase } from './sentences';
 
 describe('active vocabulary on the path', () => {
   const tasks = DAYS.flatMap((d) => d.tasks.filter((t) => t.kind === 'vocab-active').map((t) => ({ d, t })));
 
   it('gives 5 collocations of the week topic on Monday–Saturday, never repeating one', () => {
-    expect(tasks.length).toBeGreaterThan(80);
+    expect(tasks.length).toBeGreaterThan(10);
     const seen = new Set<string>();
     for (const { d, t } of tasks) {
       expect(d.weekday, d.date).not.toBe(0);
@@ -51,7 +51,7 @@ describe('usesPhrase', () => {
 
 describe('linear unlock instead of a calendar lock', () => {
   const ctx: Context = { notebook: () => ({ inNotebook: true, practised: true }), p3Days: new Set() };
-  const today = '2026-11-16';
+  const today = '2026-12-07';
   const day = (date: string) => DAYS.find((d) => d.date === date)!;
 
   it('opens today, keeps tomorrow closed until today is learned, then opens it', () => {
@@ -59,20 +59,27 @@ describe('linear unlock instead of a calendar lock', () => {
     localStorage.setItem('grammar:progress', JSON.stringify(all));
     localStorage.setItem('grammar:quiz', JSON.stringify(all));
     expect(dayLock(day(today), ctx, today)).toBeUndefined();
-    expect(dayLock(day('2026-11-17'), ctx, today)).toBeDefined();
-    for (const t of lessonsOf(day(today))) {
+    expect(dayLock(day('2026-12-08'), ctx, today)).toBeDefined();
+    for (const t of ['2026-12-05', '2026-12-06', today].flatMap((d) => lessonsOf(day(d)))) {
       if (t.kind === 'vocab-active') saveSentences(today, { text: '', manual: [], savedAt: '', passed: true });
-      else if (t.kind === 'vocab-translate' || t.kind === 'grammar-fix' || t.kind === 'grammar-svo') savePractice(t.id, 10, 10);
+      else if (t.kind === 'grammar-mcq' || t.kind === 'translate-dialogue' || t.kind === 'wordform-week') savePractice(t.id, 10, 10);
       else if (!isDone(t, ctx)) setManualDone(t.id, true);
     }
     expect(lessonsOf(day(today)).every((t) => isDone(t, ctx))).toBe(true);
-    expect(dayLock(day('2026-11-17'), ctx, today)).toBeUndefined();
-    expect(nextOpenDay(ctx, today)?.date).toBe('2026-11-17');
-    expect(dayLock(day('2026-11-18'), ctx, today)).toBeDefined();
+    expect(dayLock(day('2026-12-08'), ctx, today)).toBeUndefined();
+    expect(nextOpenDay(ctx, today)?.date).toBe('2026-12-08');
+    expect(dayLock(day('2026-12-09'), ctx, today)).toBeDefined();
   });
 
   it('never opens a future day while something of a past day is owed', () => {
-    expect(dayLock(day('2026-11-18'), ctx, '2026-11-17')).toBeDefined();
-    expect(nextOpenDay(ctx, '2026-11-17')).toBeUndefined();
+    expect(dayLock(day('2026-12-10'), ctx, '2026-12-09')).toBeDefined();
+    expect(nextOpenDay(ctx, '2026-12-09')).toBeUndefined();
+  });
+
+  it('forgives what was left unfinished before 05/12', () => {
+    const empty: Context = { notebook: () => ({ inNotebook: false, practised: false }), p3Days: new Set() };
+    expect(backlog(empty, '2026-12-05')).toHaveLength(0);
+    expect(tasksOf(day('2026-11-20'), empty).every((t) => isDone(t, empty))).toBe(true);
+    expect(backlog(empty, '2026-12-06').every(({ day: d }) => d.date >= '2026-12-05')).toBe(true);
   });
 });
