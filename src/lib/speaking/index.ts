@@ -49,6 +49,9 @@ export interface SpeakTopic {
 
 export const TOPICS = (topicsJson as { topics: SpeakTopic[] }).topics;
 export const topicById = (id: string) => TOPICS.find((t) => t.id === id);
+/** Every answer of every topic, in the order they are learned on the path (one new answer a weekday). */
+export const SECTION_ORDER = TOPICS.flatMap((t) => t.sections.map((s) => ({ topic: t, section: s, key: `${t.id}:${s.id}` })));
+export const sectionByKey = (key: string) => SECTION_ORDER.find((x) => x.key === key);
 
 /** Dictation plays at 0.7 × the learner's usual listening speed (never below 0.5). */
 export const DICTATION_FACTOR = 0.7;

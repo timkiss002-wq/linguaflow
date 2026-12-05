@@ -4,6 +4,7 @@ import exampleViJson from '../../../content/roadmap/example-vi.json';
 import vocabJson from '../../../content/roadmap/vocab.json';
 import writingJson from '../../../content/roadmap/writing-weeks.json';
 import svoJson from '../../../content/svo.json';
+import speakingJson from '../../../content/speaking/topics.json';
 import type { Pos } from '@/lib/vocab/pos';
 
 /**
@@ -54,6 +55,7 @@ export type TaskKind =
   | 'argue'
   | 'writing-daily'
   | 'week-mistakes'
+  | 'speaking-daily'
   | 'reading-skill'
   | 'reading-part'
   | 'writing-frame'
@@ -86,6 +88,8 @@ export interface Task {
   fix?: { topic: string; idx: number }[];
   /** writing-daily: the k-th essay of the path (Task 2 / Task 1 alternating) and which of its two days */
   essay?: { k: number; part: 0 | 1; task: 1 | 2 };
+  /** speaking-daily: the new answer of the day (`topic:section`), if any are left, then reviews only */
+  speaking?: { learn?: string };
   /** grammar-svo: today's set (labelling) and the set reused for ordering + writing */
   svo?: { set: number; prev: number };
   /** done only through the exercise itself (≥ 50 % first try, or the wrong sentences redone), not by ticking */
@@ -299,12 +303,17 @@ const vocabPerDay = (phase: Phase) => (phase === 1 ? 15 : phase === 2 ? 12 : 0);
 export const FRESH_START = '2026-12-05';
 export const NEW_WORDS_PER_DAY = 30;
 
+/** Speaking answers in the order they are learned (one a weekday from 07/12), then reviews only. */
+const SPEAKING_ORDER = (speakingJson as { topics: { id: string; title: string; sections: { id: string; question: string }[] }[] }).topics.flatMap((t) => t.sections.map((s) => ({ key: `${t.id}:${s.id}`, topic: t.title, question: s.question })));
+const SPEAKING_FROM = '2026-12-07';
+
 
 function build(): Day[] {
   const days: Day[] = [];
   let cursor = 0;
   let svoN = 0;
   let writingN = 0;
+  let speakingN = 0;
   const total = daysBetween(START, TARGET);
   for (let i = 0; i <= total; i++) {
     const date = addDays(START, i);
@@ -456,6 +465,18 @@ function build(): Day[] {
         essay: { k, part, task: wTask },
         gated: true,
       });
+      if (date >= SPEAKING_FROM && date < TARGET) {
+        const learn = SPEAKING_ORDER[speakingN++];
+        add('speaking-daily', {
+          title: learn ? `Speaking · ${learn.question}` : 'Speaking · ôn lại các câu đến hạn',
+          detail: learn
+            ? `Một câu trả lời mới (${learn.topic}): xếp dàn ý theo phương pháp tư duy, nghe chậm 0,7× gõ lại, dịch Việt → Anh. Cộng các câu đã học đến hạn ôn (sau 1, 3, 7, 14 ngày).`
+            : 'Ôn các câu trả lời Speaking đến hạn (sau 1, 3, 7, 14 ngày): xếp lại dàn ý, nghe và gõ lại câu từng sai. Không có câu nào đến hạn thì việc này tự xong.',
+          minutes: learn ? 15 : 5,
+          href: `/speaking-hom-nay/${date}`,
+          speaking: { learn: learn?.key },
+        });
+      }
       if (!day.tasks.length) add('rest', { title: 'Ngày về đích', detail: 'Hôm nay không có bài.', minutes: 0 });
     };
 

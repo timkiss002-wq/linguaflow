@@ -3,6 +3,7 @@ import { DAYS, FRESH_START, GRAMMAR_SEQUENCE, previousTopic, todayKey, wordsOf, 
 import { PRACTICE_KEY, practicePassed } from '@/lib/practice/results';
 import { sentencesOf } from './sentences';
 import { nothingToReview } from '@/lib/grammar-review';
+import { dueOn, learnedOn } from '@/lib/speaking/srs';
 
 /**
  * What is done on the path. Ticks and retest results are kept in this browser (like the grammar and Passage 3
@@ -160,6 +161,12 @@ export function isDone(task: Task, ctx: Context): boolean {
       return Boolean(s.done[task.id]) || s.placements.some((p) => p.date >= task.id.slice(0, 10));
     case 'grammar-weak':
       return practicePassed(task.id) || (task.id.slice(0, 10) <= todayKey() && nothingToReview(task.id.slice(0, 10)));
+    case 'speaking-daily': {
+      const date = task.id.slice(0, 10);
+      const learned = !task.speaking?.learn || Boolean(learnedOn(task.speaking.learn));
+      // reviews count only once the day has come; a past day is done when its new answer is learned
+      return learned && (date < todayKey() || (date === todayKey() && dueOn(date).length === 0) || date > todayKey());
+    }
     case 'rest':
       return true;
     default:
