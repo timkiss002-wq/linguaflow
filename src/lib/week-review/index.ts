@@ -1,13 +1,13 @@
-import { outlineItemByKey, outlineRunKey } from '@/lib/outline-daily';
 import type { WriteItem } from '@/lib/practice/items';
 import { readRunRaw } from '@/lib/practice/retry';
 import { addDays, toDate } from '@/lib/roadmap/plan';
 import { lineItem, runKey } from '@/lib/translate-daily';
+import { essayItemByKey, writingRunKey } from '@/lib/writing-daily';
 
 /**
  * Weekend review ("Xem lại lỗi sai trong tuần"): every sentence of the week (Monday–Friday before this Saturday or
  * Sunday) that was wrong on its first try and not redone right since — everyday-dialogue / story translation and the
- * Writing frame — to write again until right.
+ * daily Writing translation — to write again until right.
  */
 
 /** Monday to Friday of the week a weekend day closes. */
@@ -34,7 +34,7 @@ export function weekMistakeItems(date: string): WriteItem[] {
   for (const d of weekdaysBefore(date)) {
     for (const k of wrongKeys(runKey(d, 'dialogue'))) push(lineItem(k));
     for (const k of wrongKeys(runKey(d, 'story'))) push(lineItem(k));
-    for (const k of wrongKeys(outlineRunKey(d))) push(outlineItemByKey(k));
+    for (const k of wrongKeys(writingRunKey(d))) push(essayItemByKey(k));
   }
   return out;
 }

@@ -45,7 +45,8 @@ const SvoPage = lazy(() => import('@/pages/SvoPage'));
 const ComicsPage = lazy(() => import('@/pages/ComicsPage'));
 const DailyMcqPage = lazy(() => import('@/pages/DailyMcqPage'));
 const TranslateDialoguePage = lazy(() => import('@/pages/TranslateDialoguePage'));
-const WritingOutlinePage = lazy(() => import('@/pages/WritingOutlinePage'));
+const WritingDailyPage = lazy(() => import('@/pages/WritingDailyPage'));
+const WritingHubPage = lazy(() => import('@/pages/WritingHubPage'));
 const WeekMistakesPage = lazy(() => import('@/pages/WeekMistakesPage'));
 const TranslateStoryPage = lazy(() => import('@/pages/TranslateStoryPage'));
 const GrammarReviewPage = lazy(() => import('@/pages/GrammarReviewPage'));
@@ -101,7 +102,9 @@ export const router = createBrowserRouter([
           { path: '/trac-nghiem/:date', element: page(<DailyMcqPage />) },
           { path: '/tfng/:date', element: page(<TfngPage />) },
           { path: '/dich-hoi-thoai/:date', element: page(<TranslateDialoguePage />) },
-          { path: '/khung-bai/:date', element: page(<WritingOutlinePage />) },
+          { path: '/viet-bai/:date', element: page(<WritingDailyPage />) },
+          { path: '/luyen-viet', element: page(<WritingHubPage />) },
+          { path: '/luyen-viet/:essayId', element: page(<WritingDailyPage />) },
           { path: '/on-tap-tuan/:date', element: page(<WeekMistakesPage />) },
           { path: '/dich-truyen/:date', element: page(<TranslateStoryPage />) },
           { path: '/on-ngu-phap/:tag', element: page(<GrammarReviewPage />) },
