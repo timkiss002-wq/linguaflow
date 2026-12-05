@@ -85,7 +85,7 @@ export default function TodayPage() {
                 <Flame className="size-3.5" aria-hidden /> Chuỗi {streak} ngày
               </p>
               <Link to="/luyen-viet" className="ml-1.5 inline-flex items-center gap-1 rounded-full bg-amber-100 px-2.5 py-0.5 text-xs font-semibold text-amber-800 hover:underline dark:bg-amber-500/15 dark:text-amber-300" data-testid="writing-points">
-                {rankOf(totalPoints()).icon} {totalPoints()} điểm Writing
+                {rankOf(totalPoints()).icon} {totalPoints()} điểm
               </Link>
             </div>
           </div>

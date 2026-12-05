@@ -1,0 +1,810 @@
+{
+ "topics": [
+  {
+   "id": "person-volunteer",
+   "kind": "person",
+   "title": "Person · một người tốt làm tình nguyện",
+   "cue": "Describe a kind person you know who does volunteer work.",
+   "bullets": [
+    "who this person is",
+    "how you know him or her",
+    "what volunteer work he or she does",
+    "and explain why you think this person is kind"
+   ],
+   "sections": [
+    {
+     "id": "p2a",
+     "part": 2,
+     "question": "Who is this person and how do you know her?",
+     "questionVi": "Người đó là ai, bạn biết người đó thế nào?",
+     "method": "cue",
+     "outline": [
+      "Giới thiệu: cô Hoa, hàng xóm, giáo viên tiểu học về hưu",
+      "Biết cô từ nhỏ: sống cạnh nhà, hay sang nhà cô đọc sách"
+     ],
+     "lines": [
+      {
+       "role": "Giới thiệu",
+       "en": [
+        "I would like to talk about Ms Hoa, who is my neighbour."
+       ],
+       "vi": "Tôi muốn nói về cô Hoa, hàng xóm của tôi."
+      },
+      {
+       "role": "Thông tin",
+       "en": [
+        "She is a retired primary school teacher in her sixties."
+       ],
+       "vi": "Cô là một giáo viên tiểu học đã nghỉ hưu, khoảng sáu mươi tuổi."
+      },
+      {
+       "role": "Cách quen biết",
+       "en": [
+        "I have known her since I was a child because she lives right next to my house."
+       ],
+       "vi": "Tôi biết cô từ khi còn nhỏ vì cô sống ngay cạnh nhà tôi."
+      },
+      {
+       "role": "Chi tiết",
+       "en": [
+        "When I was young, I often went to her house to borrow books."
+       ],
+       "vi": "Khi còn nhỏ, tôi thường sang nhà cô để mượn sách."
+      }
+     ]
+    },
+    {
+     "id": "p2b",
+     "part": 2,
+     "question": "What volunteer work does she do?",
+     "questionVi": "Cô ấy làm công việc tình nguyện gì?",
+     "method": "cue",
+     "outline": [
+      "Việc làm: dạy tiếng Anh miễn phí cho trẻ em nghèo",
+      "Thời gian, địa điểm: tối thứ Bảy, nhà văn hóa",
+      "Thêm: quyên góp sách vở, quần áo"
+     ],
+     "lines": [
+      {
+       "role": "Việc làm",
+       "en": [
+        "Every Saturday evening, she teaches English for free to children from poor families."
+       ],
+       "vi": "Mỗi tối thứ Bảy, cô dạy tiếng Anh miễn phí cho trẻ em từ các gia đình nghèo."
+      },
+      {
+       "role": "Địa điểm",
+       "en": [
+        "The classes take place at the community centre in our neighbourhood."
+       ],
+       "vi": "Các lớp học diễn ra ở nhà văn hóa trong khu phố của chúng tôi."
+      },
+      {
+       "role": "Việc làm thêm",
+       "en": [
+        "She also collects old books and clothes and gives them to students in the countryside."
+       ],
+       "vi": "Cô cũng thu gom sách và quần áo cũ rồi tặng cho học sinh ở nông thôn."
+      },
+      {
+       "role": "Cảm nhận",
+       "en": [
+        "I joined her class a few times as a helper, and I really enjoyed it."
+       ],
+       "vi": "Tôi đã tham gia lớp của cô vài lần với vai trò người phụ giúp, và tôi thực sự rất thích."
+      }
+     ]
+    },
+    {
+     "id": "p2c",
+     "part": 2,
+     "question": "Why do you think she is kind?",
+     "questionVi": "Vì sao bạn nghĩ cô ấy là người tốt?",
+     "method": "cue",
+     "outline": [
+      "Lý do 1: dành thời gian rảnh giúp người khác, không nhận lại gì",
+      "Lý do 2: kiên nhẫn, quan tâm từng em",
+      "Kết: là tấm gương, truyền cảm hứng cho tôi"
+     ],
+     "lines": [
+      {
+       "role": "Lý do 1",
+       "en": [
+        "I think she is kind because she spends her free time helping others without expecting anything in return."
+       ],
+       "vi": "Tôi nghĩ cô tốt bụng vì cô dành thời gian rảnh để giúp người khác mà không mong nhận lại điều gì."
+      },
+      {
+       "role": "Lý do 2",
+       "en": [
+        "She is also very patient and always pays attention to each child."
+       ],
+       "vi": "Cô cũng rất kiên nhẫn và luôn quan tâm đến từng em nhỏ."
+      },
+      {
+       "role": "Ví dụ",
+       "en": [
+        "For example, she once stayed after class for an hour to help a boy who was struggling with his homework."
+       ],
+       "vi": "Ví dụ, có lần cô ở lại sau giờ học một tiếng để giúp một cậu bé đang gặp khó khăn với bài tập."
+      },
+      {
+       "role": "Kết",
+       "en": [
+        "To me, she is a great role model, and she has inspired me to do volunteer work too."
+       ],
+       "vi": "Với tôi, cô là một tấm gương tuyệt vời, và cô đã truyền cảm hứng cho tôi làm tình nguyện."
+      }
+     ]
+    },
+    {
+     "id": "p3-why",
+     "part": 3,
+     "question": "Why do people do volunteer work?",
+     "questionVi": "Vì sao mọi người làm tình nguyện?",
+     "method": "cause",
+     "outline": [
+      "Quan điểm: có nhiều lý do",
+      "Nguyên nhân 1: muốn giúp đỡ cộng đồng → cảm thấy hạnh phúc, có ý nghĩa",
+      "Nguyên nhân 2 (người trẻ): tích lũy kinh nghiệm, kỹ năng",
+      "Hệ quả: CV đẹp hơn, dễ xin việc"
+     ],
+     "lines": [
+      {
+       "role": "Quan điểm",
+       "en": [
+        "I think there are a few reasons why people do volunteer work."
+       ],
+       "vi": "Tôi nghĩ có một vài lý do khiến mọi người làm tình nguyện."
+      },
+      {
+       "role": "Nguyên nhân 1",
+       "en": [
+        "The main reason is that they want to help their community."
+       ],
+       "vi": "Lý do chính là họ muốn giúp đỡ cộng đồng của mình."
+      },
+      {
+       "role": "Hệ quả 1",
+       "en": [
+        "When they see that their work makes a difference, they feel happy and their lives become more meaningful."
+       ],
+       "vi": "Khi thấy công việc của mình tạo ra khác biệt, họ cảm thấy hạnh phúc và cuộc sống trở nên ý nghĩa hơn."
+      },
+      {
+       "role": "Nguyên nhân 2",
+       "en": [
+        "Another reason, especially for young people, is to gain experience and develop soft skills."
+       ],
+       "vi": "Một lý do khác, đặc biệt với người trẻ, là để tích lũy kinh nghiệm và phát triển kỹ năng mềm."
+      },
+      {
+       "role": "Hệ quả 2",
+       "en": [
+        "As a result, their CVs look better and it is easier for them to find a job later."
+       ],
+       "vi": "Kết quả là, CV của họ đẹp hơn và sau này họ dễ tìm việc hơn."
+      }
+     ],
+     "why": "Nguyên nhân – hệ quả: mỗi lý do đi kèm một hệ quả cụ thể, để câu trả lời không chỉ là một danh sách lý do."
+    },
+    {
+     "id": "p3-students",
+     "part": 3,
+     "question": "Is it necessary for students to do volunteer work?",
+     "questionVi": "Học sinh, sinh viên có cần làm tình nguyện không?",
+     "method": "aspects",
+     "outline": [
+      "Quan điểm: có, đó là trải nghiệm quan trọng",
+      "Khía cạnh việc học: áp dụng kiến thức vào thực tế",
+      "Khía cạnh cuộc sống cá nhân: biết chia sẻ, trưởng thành hơn",
+      "Kết: hữu ích cả ở trường lẫn ngoài đời"
+     ],
+     "lines": [
+      {
+       "role": "Quan điểm",
+       "en": [
+        "Yes, I think it is necessary, because volunteering is an important experience for students."
+       ],
+       "vi": "Có, tôi nghĩ là cần, vì làm tình nguyện là một trải nghiệm quan trọng với học sinh, sinh viên."
+      },
+      {
+       "role": "Khía cạnh 1",
+       "en": [
+        "In terms of their studies, it helps them apply what they learn at school to real life."
+       ],
+       "vi": "Về mặt học tập, nó giúp các bạn áp dụng những gì học ở trường vào cuộc sống thực."
+      },
+      {
+       "role": "Ví dụ",
+       "en": [
+        "For instance, students who teach younger children can practise their communication skills."
+       ],
+       "vi": "Chẳng hạn, những bạn dạy học cho các em nhỏ có thể luyện kỹ năng giao tiếp."
+      },
+      {
+       "role": "Khía cạnh 2",
+       "en": [
+        "In their personal lives, volunteering teaches them to share and makes them more mature."
+       ],
+       "vi": "Trong cuộc sống cá nhân, làm tình nguyện dạy các bạn biết chia sẻ và giúp các bạn trưởng thành hơn."
+      },
+      {
+       "role": "Kết",
+       "en": [
+        "So I would say it is useful both at school and in everyday life."
+       ],
+       "vi": "Vì vậy tôi cho rằng nó hữu ích cả ở trường lẫn trong cuộc sống hằng ngày."
+      }
+     ],
+     "why": "Quan điểm + các khía cạnh: nêu quan điểm (yes), rồi đi qua từng khía cạnh (việc học, cuộc sống cá nhân), cuối cùng gom lại một câu kết."
+    },
+    {
+     "id": "p3-compulsory",
+     "part": 3,
+     "question": "Should volunteer work be compulsory for students?",
+     "questionVi": "Có nên bắt buộc học sinh làm tình nguyện không?",
+     "method": "counter",
+     "outline": [
+      "Ý kiến phổ biến: nên bắt buộc để ai cũng được trải nghiệm",
+      "Phản biện: bị ép buộc → làm cho có, mất đi ý nghĩa",
+      "Giải thích: tình nguyện phải xuất phát từ mong muốn",
+      "Kết luận: khuyến khích, tạo cơ hội thay vì bắt buộc"
+     ],
+     "lines": [
+      {
+       "role": "Ý kiến phổ biến",
+       "en": [
+        "Many people believe that volunteer work should be compulsory so that every student can have this experience."
+       ],
+       "vi": "Nhiều người tin rằng nên bắt buộc làm tình nguyện để học sinh nào cũng có trải nghiệm này."
+      },
+      {
+       "role": "Phản biện",
+       "en": [
+        "However, I disagree, because if students are forced to do it, they might just do it for the sake of it."
+       ],
+       "vi": "Tuy nhiên, tôi không đồng ý, vì nếu bị ép buộc, học sinh có thể chỉ làm cho có."
+      },
+      {
+       "role": "Giải thích",
+       "en": [
+        "Volunteering should come from a genuine wish to help others, otherwise it loses its meaning."
+       ],
+       "vi": "Làm tình nguyện nên xuất phát từ mong muốn thật sự được giúp đỡ người khác, nếu không nó sẽ mất đi ý nghĩa."
+      },
+      {
+       "role": "Kết luận",
+       "en": [
+        "In my opinion, schools should encourage students and create more opportunities rather than make it compulsory."
+       ],
+       "vi": "Theo tôi, nhà trường nên khuyến khích và tạo thêm cơ hội cho học sinh thay vì bắt buộc."
+      }
+     ],
+     "why": "Phản biện: nêu ý kiến phổ biến trước (common view), rồi \"However\" đưa ra góc nhìn ngược lại, giải thích, và kết luận."
+    },
+    {
+     "id": "p3-kinder",
+     "part": 3,
+     "question": "Are people today less kind than people in the past?",
+     "questionVi": "Con người ngày nay có kém tốt bụng hơn ngày xưa không?",
+     "method": "compare",
+     "outline": [
+      "Quan điểm: không hẳn, chỉ là cách giúp đỡ khác đi",
+      "Ngày xưa: giúp hàng xóm trực tiếp, sống gần nhau",
+      "Ngày nay: bận rộn hơn, nhưng quyên góp online, mạng xã hội giúp lan tỏa",
+      "Kết: lòng tốt vẫn vậy, hình thức thay đổi"
+     ],
+     "lines": [
+      {
+       "role": "Quan điểm",
+       "en": [
+        "I don't think people are less kind; the way they help others has just changed."
+       ],
+       "vi": "Tôi không nghĩ con người kém tốt bụng hơn; chỉ là cách họ giúp đỡ người khác đã thay đổi."
+      },
+      {
+       "role": "Ngày xưa",
+       "en": [
+        "In the past, people lived close to their neighbours, so they helped each other directly."
+       ],
+       "vi": "Ngày xưa, mọi người sống gần hàng xóm nên họ giúp đỡ nhau trực tiếp."
+      },
+      {
+       "role": "Ngày nay",
+       "en": [
+        "Nowadays, people are busier, but they can donate money online in just a few minutes."
+       ],
+       "vi": "Ngày nay, mọi người bận rộn hơn, nhưng họ có thể quyên góp tiền trực tuyến chỉ trong vài phút."
+      },
+      {
+       "role": "Ví dụ",
+       "en": [
+        "For example, after the floods last year, thousands of people sent money through social media."
+       ],
+       "vi": "Ví dụ, sau trận lũ năm ngoái, hàng nghìn người đã gửi tiền qua mạng xã hội."
+      },
+      {
+       "role": "Kết",
+       "en": [
+        "So kindness is still there, but it takes a different form."
+       ],
+       "vi": "Vì vậy lòng tốt vẫn còn đó, chỉ là nó mang một hình thức khác."
+      }
+     ],
+     "why": "So sánh: đặt quá khứ và hiện tại cạnh nhau (In the past… / Nowadays…), rồi rút ra điểm giống và khác."
+    },
+    {
+     "id": "p3-future",
+     "part": 3,
+     "question": "Do you think more people will do volunteer work in the future?",
+     "questionVi": "Bạn có nghĩ trong tương lai sẽ có nhiều người làm tình nguyện hơn không?",
+     "method": "predict",
+     "outline": [
+      "Dự đoán: có, sẽ tăng",
+      "Lý do 1: mạng xã hội giúp dễ tìm hoạt động, kêu gọi",
+      "Lý do 2: công ty, trường học coi trọng kinh nghiệm tình nguyện",
+      "Kết: tình nguyện sẽ trở thành một phần bình thường của cuộc sống"
+     ],
+     "lines": [
+      {
+       "role": "Dự đoán",
+       "en": [
+        "Yes, I believe the number of volunteers will increase in the future."
+       ],
+       "vi": "Có, tôi tin rằng số người làm tình nguyện sẽ tăng trong tương lai."
+      },
+      {
+       "role": "Lý do 1",
+       "en": [
+        "Firstly, social media makes it much easier to find volunteer activities and invite friends to join."
+       ],
+       "vi": "Thứ nhất, mạng xã hội giúp việc tìm các hoạt động tình nguyện và rủ bạn bè tham gia dễ dàng hơn nhiều."
+      },
+      {
+       "role": "Lý do 2",
+       "en": [
+        "Secondly, more and more companies and universities value volunteer experience."
+       ],
+       "vi": "Thứ hai, ngày càng nhiều công ty và trường đại học coi trọng kinh nghiệm tình nguyện."
+      },
+      {
+       "role": "Kết",
+       "en": [
+        "So I think volunteering will become a normal part of people's lives."
+       ],
+       "vi": "Vì vậy tôi nghĩ làm tình nguyện sẽ trở thành một phần bình thường trong cuộc sống của mọi người."
+      }
+     ],
+     "why": "Dự đoán: nêu dự đoán rõ ràng (will increase / will become), rồi đưa lý do dựa trên xu hướng hiện tại."
+    },
+    {
+     "id": "p3-benefit",
+     "part": 3,
+     "question": "Does helping others benefit the helper too?",
+     "questionVi": "Giúp người khác có mang lại lợi ích cho chính người giúp không?",
+     "method": "example",
+     "outline": [
+      "Quan điểm: có, chắc chắn",
+      "Chứng minh bằng ví dụ cá nhân: dạy học cùng cô Hoa",
+      "Kết quả: tự tin hơn, nói trước đám đông tốt hơn",
+      "Kết: giúp người là giúp mình"
+     ],
+     "lines": [
+      {
+       "role": "Quan điểm",
+       "en": [
+        "Yes, definitely, helping others brings many benefits to the helper."
+       ],
+       "vi": "Có, chắc chắn, giúp đỡ người khác mang lại nhiều lợi ích cho chính người giúp."
+      },
+      {
+       "role": "Ví dụ",
+       "en": [
+        "In my case, when I helped Ms Hoa with her English class, I had to explain things to the children in front of the whole class."
+       ],
+       "vi": "Trong trường hợp của tôi, khi giúp cô Hoa ở lớp tiếng Anh, tôi phải giải thích bài cho các em trước cả lớp."
+      },
+      {
+       "role": "Kết quả",
+       "en": [
+        "Thanks to this, I became more confident and my public speaking skills improved a lot."
+       ],
+       "vi": "Nhờ vậy, tôi tự tin hơn và kỹ năng nói trước đám đông của tôi cải thiện rất nhiều."
+      },
+      {
+       "role": "Kết",
+       "en": [
+        "This shows that when we help others, we also help ourselves."
+       ],
+       "vi": "Điều này cho thấy khi giúp người khác, chúng ta cũng đang giúp chính mình."
+      }
+     ],
+     "why": "Chứng minh bằng ví dụ: quan điểm → một ví dụ cá nhân cụ thể → kết quả → \"This shows that…\" khái quát lên."
+    }
+   ]
+  },
+  {
+   "id": "object-computer",
+   "kind": "object",
+   "title": "Object · chiếc máy tính của tôi",
+   "cue": "Describe a piece of equipment that is important to you: your computer.",
+   "bullets": [
+    "what it is",
+    "when and how you got it",
+    "what you use it for",
+    "and explain why it is important to you"
+   ],
+   "sections": [
+    {
+     "id": "p2a",
+     "part": 2,
+     "question": "What is it and when did you get it?",
+     "questionVi": "Đó là gì, bạn có nó khi nào?",
+     "method": "cue",
+     "outline": [
+      "Giới thiệu: chiếc laptop",
+      "Có khi nào: năm nhất đại học, bố mẹ tặng",
+      "Mô tả: nhẹ, màu bạc, pin lâu"
+     ],
+     "lines": [
+      {
+       "role": "Giới thiệu",
+       "en": [
+        "I would like to talk about my laptop, which is one of the most important things I own."
+       ],
+       "vi": "Tôi muốn nói về chiếc laptop của mình, một trong những thứ quan trọng nhất mà tôi có."
+      },
+      {
+       "role": "Có khi nào",
+       "en": [
+        "My parents gave it to me when I started university two years ago."
+       ],
+       "vi": "Bố mẹ tặng nó cho tôi khi tôi bắt đầu học đại học hai năm trước."
+      },
+      {
+       "role": "Mô tả",
+       "en": [
+        "It is quite light and silver, and its battery can last for about eight hours."
+       ],
+       "vi": "Nó khá nhẹ, màu bạc, và pin có thể dùng được khoảng tám tiếng."
+      }
+     ]
+    },
+    {
+     "id": "p2b",
+     "part": 2,
+     "question": "What do you use it for?",
+     "questionVi": "Bạn dùng nó để làm gì?",
+     "method": "cue",
+     "outline": [
+      "Học tập: học online, làm bài tập lập trình, viết báo cáo",
+      "Ví dụ: học Python, phân tích dữ liệu",
+      "Giải trí: xem phim, nghe nhạc cuối tuần"
+     ],
+     "lines": [
+      {
+       "role": "Học tập",
+       "en": [
+        "I mainly use it for my studies, such as attending online classes and doing assignments."
+       ],
+       "vi": "Tôi chủ yếu dùng nó cho việc học, như tham gia lớp học trực tuyến và làm bài tập."
+      },
+      {
+       "role": "Ví dụ",
+       "en": [
+        "As I study computer science, I use it every day to write code and analyse data."
+       ],
+       "vi": "Vì tôi học khoa học máy tính, tôi dùng nó hằng ngày để viết code và phân tích dữ liệu."
+      },
+      {
+       "role": "Giải trí",
+       "en": [
+        "At the weekend, I also use it to watch films and listen to music to relax."
+       ],
+       "vi": "Vào cuối tuần, tôi cũng dùng nó để xem phim và nghe nhạc cho thư giãn."
+      }
+     ]
+    },
+    {
+     "id": "p2c",
+     "part": 2,
+     "question": "Why is it important to you?",
+     "questionVi": "Vì sao nó quan trọng với bạn?",
+     "method": "cue",
+     "outline": [
+      "Lý do 1: không có nó thì không học được (ngành của tôi)",
+      "Lý do 2: giúp tự học thêm, kể cả học IELTS",
+      "Kỷ niệm: món quà của bố mẹ",
+      "Kết: như một người bạn đồng hành"
+     ],
+     "lines": [
+      {
+       "role": "Lý do 1",
+       "en": [
+        "It is important to me because I could not complete my studies without it."
+       ],
+       "vi": "Nó quan trọng với tôi vì tôi không thể hoàn thành việc học nếu thiếu nó."
+      },
+      {
+       "role": "Lý do 2",
+       "en": [
+        "It also helps me learn new things by myself, including preparing for the IELTS test."
+       ],
+       "vi": "Nó cũng giúp tôi tự học những điều mới, kể cả việc ôn thi IELTS."
+      },
+      {
+       "role": "Kỷ niệm",
+       "en": [
+        "Moreover, it was a gift from my parents, so it reminds me of their support."
+       ],
+       "vi": "Hơn nữa, nó là món quà của bố mẹ, nên nó nhắc tôi về sự ủng hộ của họ."
+      },
+      {
+       "role": "Kết",
+       "en": [
+        "To me, it is like a companion that goes with me everywhere."
+       ],
+       "vi": "Với tôi, nó giống như một người bạn đồng hành đi cùng tôi khắp nơi."
+      }
+     ]
+    },
+    {
+     "id": "p3-why-important",
+     "part": 3,
+     "question": "Why have computers become so important in modern life?",
+     "questionVi": "Vì sao máy tính trở nên quan trọng trong cuộc sống hiện đại?",
+     "method": "essence",
+     "outline": [
+      "Bản chất: máy tính sinh ra để xử lý và lưu trữ thông tin rất nhanh",
+      "Lợi ích: làm việc nhanh hơn, chính xác hơn",
+      "Cơ chế lan rộng: kết nối internet → mọi thứ đều cần máy tính (học, làm việc, mua sắm)",
+      "Kết: khó sống thiếu nó"
+     ],
+     "lines": [
+      {
+       "role": "Bản chất",
+       "en": [
+        "Basically, computers were created to process and store information very quickly."
+       ],
+       "vi": "Về bản chất, máy tính được tạo ra để xử lý và lưu trữ thông tin rất nhanh."
+      },
+      {
+       "role": "Lợi ích",
+       "en": [
+        "This means that they help people do their work faster and more accurately."
+       ],
+       "vi": "Điều này có nghĩa là chúng giúp con người làm việc nhanh hơn và chính xác hơn."
+      },
+      {
+       "role": "Cơ chế",
+       "en": [
+        "When computers are connected to the internet, almost every activity, from studying to shopping, depends on them."
+       ],
+       "vi": "Khi máy tính được kết nối internet, hầu như mọi hoạt động, từ học tập đến mua sắm, đều phụ thuộc vào chúng."
+      },
+      {
+       "role": "Kết",
+       "en": [
+        "That is why it is very hard for us to live without computers nowadays."
+       ],
+       "vi": "Đó là lý do vì sao ngày nay chúng ta rất khó sống thiếu máy tính."
+      }
+     ],
+     "why": "Bản chất → lợi ích → cơ chế: bắt đầu từ việc thứ đó sinh ra để làm gì, suy ra lợi ích, rồi giải thích cơ chế khiến nó lan rộng (giống cách tư duy về advertising)."
+    },
+    {
+     "id": "p3-children",
+     "part": 3,
+     "question": "Is it necessary for children to learn computer skills at an early age?",
+     "questionVi": "Trẻ em có cần học kỹ năng máy tính từ sớm không?",
+     "method": "aspects",
+     "outline": [
+      "Quan điểm: có, là kỹ năng quan trọng",
+      "Khía cạnh trường học: tìm tài liệu, làm bài, học online",
+      "Khía cạnh cuộc sống/tương lai: hầu hết công việc cần máy tính",
+      "Kết: nhưng cần giới hạn thời gian"
+     ],
+     "lines": [
+      {
+       "role": "Quan điểm",
+       "en": [
+        "Yes, I think it is necessary, because computer skills are essential nowadays."
+       ],
+       "vi": "Có, tôi nghĩ là cần, vì kỹ năng máy tính ngày nay là thiết yếu."
+      },
+      {
+       "role": "Khía cạnh 1",
+       "en": [
+        "At school, children need computers to search for information and do their homework."
+       ],
+       "vi": "Ở trường, trẻ em cần máy tính để tìm thông tin và làm bài tập về nhà."
+      },
+      {
+       "role": "Khía cạnh 2",
+       "en": [
+        "In the future, most jobs will require basic computer skills."
+       ],
+       "vi": "Trong tương lai, hầu hết các công việc sẽ đòi hỏi kỹ năng máy tính cơ bản."
+      },
+      {
+       "role": "Kết",
+       "en": [
+        "However, parents should limit their screen time so that it does not harm their health."
+       ],
+       "vi": "Tuy nhiên, bố mẹ nên giới hạn thời gian dùng màn hình để không ảnh hưởng đến sức khỏe của trẻ."
+      }
+     ],
+     "why": "Quan điểm + các khía cạnh: yes → khía cạnh trường học → khía cạnh tương lai; câu cuối thêm một điều kiện để câu trả lời cân bằng."
+    },
+    {
+     "id": "p3-lazy",
+     "part": 3,
+     "question": "Do computers make people lazier?",
+     "questionVi": "Máy tính có khiến con người lười hơn không?",
+     "method": "counter",
+     "outline": [
+      "Ý kiến phổ biến: có, máy làm hết mọi việc",
+      "Phản biện: máy làm việc lặp lại → con người có thời gian cho việc sáng tạo",
+      "Ví dụ: Excel tính toán → tôi tập trung phân tích kết quả",
+      "Kết luận: lười hay không là do cách dùng"
+     ],
+     "lines": [
+      {
+       "role": "Ý kiến phổ biến",
+       "en": [
+        "Some people say that computers make us lazy because they do everything for us."
+       ],
+       "vi": "Một số người cho rằng máy tính khiến chúng ta lười vì chúng làm mọi thứ thay chúng ta."
+      },
+      {
+       "role": "Phản biện",
+       "en": [
+        "However, I believe computers only do the boring and repetitive tasks, so we have more time for creative work."
+       ],
+       "vi": "Tuy nhiên, tôi tin rằng máy tính chỉ làm những việc nhàm chán và lặp lại, nên chúng ta có nhiều thời gian hơn cho công việc sáng tạo."
+      },
+      {
+       "role": "Ví dụ",
+       "en": [
+        "For example, I let Excel do the calculations, so I can focus on analysing the results."
+       ],
+       "vi": "Ví dụ, tôi để Excel làm phần tính toán, nhờ đó tôi có thể tập trung phân tích kết quả."
+      },
+      {
+       "role": "Kết luận",
+       "en": [
+        "So whether we become lazy or not depends on how we use computers."
+       ],
+       "vi": "Vì vậy chúng ta có trở nên lười hay không là phụ thuộc vào cách chúng ta dùng máy tính."
+      }
+     ],
+     "why": "Phản biện: \"Some people say… However, I believe…\", có ví dụ đỡ cho lập luận phản biện, và kết luận chuyển trọng tâm sang cách sử dụng."
+    },
+    {
+     "id": "p3-books",
+     "part": 3,
+     "question": "How is studying with computers different from studying with books?",
+     "questionVi": "Học bằng máy tính khác học bằng sách như thế nào?",
+     "method": "compare",
+     "outline": [
+      "Máy tính: nhiều thông tin, cập nhật, video, bài tập tương tác",
+      "Sách: dễ tập trung, ít xao nhãng, tốt cho mắt",
+      "Kết: kết hợp cả hai"
+     ],
+     "lines": [
+      {
+       "role": "Máy tính",
+       "en": [
+        "With computers, students can find a huge amount of up-to-date information, including videos and interactive exercises."
+       ],
+       "vi": "Với máy tính, học sinh có thể tìm được rất nhiều thông tin cập nhật, kể cả video và bài tập tương tác."
+      },
+      {
+       "role": "Sách",
+       "en": [
+        "On the other hand, books help students concentrate better because there are no notifications or advertisements."
+       ],
+       "vi": "Mặt khác, sách giúp học sinh tập trung tốt hơn vì không có thông báo hay quảng cáo."
+      },
+      {
+       "role": "Thêm khác biệt",
+       "en": [
+        "Reading paper books is also better for our eyes than looking at a screen for hours."
+       ],
+       "vi": "Đọc sách giấy cũng tốt cho mắt hơn so với nhìn màn hình hàng giờ."
+      },
+      {
+       "role": "Kết",
+       "en": [
+        "In my opinion, the best way is to combine both of them."
+       ],
+       "vi": "Theo tôi, cách tốt nhất là kết hợp cả hai."
+      }
+     ],
+     "why": "So sánh: đặt hai thứ cạnh nhau theo cùng tiêu chí (lượng thông tin, sự tập trung, sức khỏe) với \"On the other hand\", rồi kết luận."
+    },
+    {
+     "id": "p3-work-future",
+     "part": 3,
+     "question": "How will computers change the way people work in the future?",
+     "questionVi": "Máy tính sẽ thay đổi cách con người làm việc trong tương lai như thế nào?",
+     "method": "predict",
+     "outline": [
+      "Dự đoán 1: làm việc từ xa nhiều hơn",
+      "Dự đoán 2: AI làm việc lặp lại, con người làm việc cần suy nghĩ",
+      "Hệ quả: người lao động phải liên tục học kỹ năng mới"
+     ],
+     "lines": [
+      {
+       "role": "Dự đoán 1",
+       "en": [
+        "I think more people will work from home, because computers allow them to have meetings online."
+       ],
+       "vi": "Tôi nghĩ sẽ có nhiều người làm việc ở nhà hơn, vì máy tính cho phép họ họp trực tuyến."
+      },
+      {
+       "role": "Dự đoán 2",
+       "en": [
+        "Also, artificial intelligence will probably do many routine tasks, such as entering data."
+       ],
+       "vi": "Ngoài ra, trí tuệ nhân tạo có lẽ sẽ làm nhiều việc thường ngày, như nhập dữ liệu."
+      },
+      {
+       "role": "Hệ quả",
+       "en": [
+        "As a result, workers will need to keep learning new skills to avoid losing their jobs."
+       ],
+       "vi": "Kết quả là, người lao động sẽ cần liên tục học kỹ năng mới để không bị mất việc."
+      }
+     ],
+     "why": "Dự đoán: dùng will / will probably cho từng thay đổi, rồi nói hệ quả với người lao động."
+    },
+    {
+     "id": "p3-problems",
+     "part": 3,
+     "question": "What problems can spending too much time on computers cause?",
+     "questionVi": "Dùng máy tính quá nhiều có thể gây ra vấn đề gì?",
+     "method": "cause",
+     "outline": [
+      "Nguyên nhân: ngồi trước màn hình hàng giờ",
+      "Hệ quả sức khỏe: đau mắt, đau lưng",
+      "Hệ quả xã hội: ít gặp gỡ, nói chuyện trực tiếp → cô đơn",
+      "Kết: nên nghỉ giải lao, ra ngoài"
+     ],
+     "lines": [
+      {
+       "role": "Nguyên nhân",
+       "en": [
+        "When people sit in front of a computer for hours, it can cause several problems."
+       ],
+       "vi": "Khi con người ngồi trước máy tính hàng giờ, điều đó có thể gây ra nhiều vấn đề."
+      },
+      {
+       "role": "Hệ quả 1",
+       "en": [
+        "The most common one is health problems, such as sore eyes and back pain."
+       ],
+       "vi": "Phổ biến nhất là các vấn đề sức khỏe, như mỏi mắt và đau lưng."
+      },
+      {
+       "role": "Hệ quả 2",
+       "en": [
+        "Moreover, they spend less time talking to people face to face, which can make them feel lonely."
+       ],
+       "vi": "Hơn nữa, họ dành ít thời gian nói chuyện trực tiếp với mọi người hơn, điều này có thể khiến họ cảm thấy cô đơn."
+      },
+      {
+       "role": "Kết",
+       "en": [
+        "That is why I always try to take a short break every hour."
+       ],
+       "vi": "Đó là lý do vì sao tôi luôn cố gắng nghỉ ngắn mỗi giờ."
+      }
+     ],
+     "why": "Nguyên nhân – hệ quả: một nguyên nhân dẫn đến chuỗi hệ quả (sức khỏe → xã hội), cuối cùng là cách bạn tự xử lý."
+    }
+   ]
+  }
+ ]
+}
