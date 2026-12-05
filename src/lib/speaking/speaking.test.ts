@@ -32,7 +32,7 @@ describe('Speaking content', () => {
 
   it('a wrong word fails the dictation but a missing full stop does not', () => {
     const l = TOPICS[0]!.sections[0]!.lines[0]!;
-    expect(checkDictation(l, 'I would like to talk about Ms Hoa who is my neighbour').isCorrect).toBe(true);
-    expect(checkDictation(l, 'I would like to talk about Ms Hoa who is my friend').isCorrect).toBe(false);
+    expect(checkDictation(l, 'I would like to talk about Minh who is the leader of a volunteer group').isCorrect).toBe(true);
+    expect(checkDictation(l, 'I would like to talk about Minh who is the leader of a football team').isCorrect).toBe(false);
   });
 });
