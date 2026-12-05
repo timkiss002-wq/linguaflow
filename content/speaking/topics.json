@@ -3,137 +3,140 @@
   {
    "id": "person-volunteer",
    "kind": "person",
-   "title": "Person · một người tốt làm tình nguyện",
-   "cue": "Describe a kind person you know who does volunteer work.",
+   "title": "Person · một tình nguyện viên giúp trẻ em vùng khó khăn",
+   "cue": "Describe a person who does volunteer work to help others.",
    "bullets": [
     "who this person is",
     "how you know him or her",
-    "what volunteer work he or she does",
-    "and explain why you think this person is kind"
+    "what volunteer and charity work he or she does",
+    "and explain how you feel about this person"
    ],
    "sections": [
     {
      "id": "p2a",
      "part": 2,
-     "question": "Who is this person and how do you know her?",
+     "question": "Who is this person and how do you know him?",
      "questionVi": "Người đó là ai, bạn biết người đó thế nào?",
      "method": "cue",
      "outline": [
-      "Giới thiệu: cô Hoa, hàng xóm, giáo viên tiểu học về hưu",
-      "Biết cô từ nhỏ: sống cạnh nhà, hay sang nhà cô đọc sách"
+      "Giới thiệu: anh Minh, trưởng một nhóm tình nguyện",
+      "Công việc chính: kỹ sư phần mềm, rảnh thì đi tình nguyện",
+      "Biết anh qua câu lạc bộ tình nguyện ở trường, đã đi cùng một chuyến"
      ],
      "lines": [
       {
        "role": "Giới thiệu",
        "en": [
-        "I would like to talk about Ms Hoa, who is my neighbour."
+        "I would like to talk about Minh, who is the leader of a volunteer group."
        ],
-       "vi": "Tôi muốn nói về cô Hoa, hàng xóm của tôi."
+       "vi": "Tôi muốn kể về anh Minh, trưởng một nhóm tình nguyện."
       },
       {
        "role": "Thông tin",
        "en": [
-        "She is a retired primary school teacher in her sixties."
+        "He is a software engineer, but he spends most of his free time doing charity work."
        ],
-       "vi": "Cô là một giáo viên tiểu học đã nghỉ hưu, khoảng sáu mươi tuổi."
+       "vi": "Anh ấy là kỹ sư phần mềm, nhưng anh dành phần lớn thời gian rảnh để làm từ thiện."
       },
       {
        "role": "Cách quen biết",
        "en": [
-        "I have known her since I was a child because she lives right next to my house."
+        "I got to know him through the volunteer club at my university."
        ],
-       "vi": "Tôi biết cô từ khi còn nhỏ vì cô sống ngay cạnh nhà tôi."
+       "vi": "Tôi quen anh qua câu lạc bộ tình nguyện ở trường đại học."
       },
       {
        "role": "Chi tiết",
        "en": [
-        "When I was young, I often went to her house to borrow books."
+        "Last year, I joined one of his trips to a mountainous area in the north of Vietnam."
        ],
-       "vi": "Khi còn nhỏ, tôi thường sang nhà cô để mượn sách."
+       "vi": "Năm ngoái, tôi đã tham gia một chuyến đi của anh đến một vùng núi ở phía bắc Việt Nam."
       }
      ]
     },
     {
      "id": "p2b",
      "part": 2,
-     "question": "What volunteer work does she do?",
-     "questionVi": "Cô ấy làm công việc tình nguyện gì?",
+     "question": "What volunteer and charity work does he do?",
+     "questionVi": "Anh ấy làm công việc tình nguyện, từ thiện gì?",
      "method": "cue",
      "outline": [
-      "Việc làm: dạy tiếng Anh miễn phí cho trẻ em nghèo",
-      "Thời gian, địa điểm: tối thứ Bảy, nhà văn hóa",
-      "Thêm: quyên góp sách vở, quần áo"
+      "Việc chính: giúp trẻ em ở vùng khó khăn",
+      "Quyên góp: áo ấm, sách vở, đồ ăn trước mùa đông",
+      "Xây dựng: thư viện nhỏ, sửa lớp học",
+      "Dạy học: dạy tiếng Anh, chơi trò chơi với các em"
      ],
      "lines": [
       {
-       "role": "Việc làm",
+       "role": "Việc chính",
        "en": [
-        "Every Saturday evening, she teaches English for free to children from poor families."
+        "He mainly helps children who live in poor and remote areas."
        ],
-       "vi": "Mỗi tối thứ Bảy, cô dạy tiếng Anh miễn phí cho trẻ em từ các gia đình nghèo."
+       "vi": "Anh chủ yếu giúp đỡ trẻ em sống ở những vùng nghèo và xa xôi."
       },
       {
-       "role": "Địa điểm",
+       "role": "Quyên góp",
        "en": [
-        "The classes take place at the community centre in our neighbourhood."
+        "Before every winter, his group raises money to buy warm clothes, books and food for these children."
        ],
-       "vi": "Các lớp học diễn ra ở nhà văn hóa trong khu phố của chúng tôi."
+       "vi": "Trước mỗi mùa đông, nhóm của anh quyên góp tiền để mua áo ấm, sách vở và đồ ăn cho các em."
       },
       {
-       "role": "Việc làm thêm",
+       "role": "Xây dựng",
        "en": [
-        "She also collects old books and clothes and gives them to students in the countryside."
+        "They have also built several small libraries and repaired old classrooms."
        ],
-       "vi": "Cô cũng thu gom sách và quần áo cũ rồi tặng cho học sinh ở nông thôn."
+       "vi": "Họ cũng đã xây vài thư viện nhỏ và sửa chữa những lớp học cũ."
       },
       {
-       "role": "Cảm nhận",
+       "role": "Dạy học",
        "en": [
-        "I joined her class a few times as a helper, and I really enjoyed it."
+        "During the trips, he teaches the children some English and plays games with them."
        ],
-       "vi": "Tôi đã tham gia lớp của cô vài lần với vai trò người phụ giúp, và tôi thực sự rất thích."
+       "vi": "Trong các chuyến đi, anh dạy các em một chút tiếng Anh và chơi trò chơi với các em."
       }
      ]
     },
     {
      "id": "p2c",
      "part": 2,
-     "question": "Why do you think she is kind?",
-     "questionVi": "Vì sao bạn nghĩ cô ấy là người tốt?",
+     "question": "How do you feel about him?",
+     "questionVi": "Bạn cảm thấy thế nào về anh ấy?",
      "method": "cue",
      "outline": [
-      "Lý do 1: dành thời gian rảnh giúp người khác, không nhận lại gì",
-      "Lý do 2: kiên nhẫn, quan tâm từng em",
-      "Kết: là tấm gương, truyền cảm hứng cho tôi"
+      "Cảm xúc: rất ngưỡng mộ",
+      "Lý do 1: dành thời gian, tiền bạc giúp người khác, không mong nhận lại",
+      "Ví dụ: đi đường núi nguy hiểm, mưa lạnh vẫn đến",
+      "Kết: tấm gương, truyền cảm hứng cho tôi tiếp tục làm tình nguyện"
      ],
      "lines": [
       {
-       "role": "Lý do 1",
+       "role": "Cảm xúc",
        "en": [
-        "I think she is kind because she spends her free time helping others without expecting anything in return."
+        "I really admire him for many reasons."
        ],
-       "vi": "Tôi nghĩ cô tốt bụng vì cô dành thời gian rảnh để giúp người khác mà không mong nhận lại điều gì."
+       "vi": "Tôi thực sự ngưỡng mộ anh vì nhiều lý do."
       },
       {
-       "role": "Lý do 2",
+       "role": "Lý do",
        "en": [
-        "She is also very patient and always pays attention to each child."
+        "He gives his time and money to help others without expecting anything in return."
        ],
-       "vi": "Cô cũng rất kiên nhẫn và luôn quan tâm đến từng em nhỏ."
+       "vi": "Anh dành thời gian và tiền bạc giúp đỡ người khác mà không mong nhận lại điều gì."
       },
       {
        "role": "Ví dụ",
        "en": [
-        "For example, she once stayed after class for an hour to help a boy who was struggling with his homework."
+        "For example, on our trip, we had to travel on dangerous mountain roads in the cold rain, but he never complained."
        ],
-       "vi": "Ví dụ, có lần cô ở lại sau giờ học một tiếng để giúp một cậu bé đang gặp khó khăn với bài tập."
+       "vi": "Ví dụ, trong chuyến đi của chúng tôi, cả nhóm phải đi trên những con đường núi nguy hiểm dưới mưa lạnh, nhưng anh không bao giờ than phiền."
       },
       {
        "role": "Kết",
        "en": [
-        "To me, she is a great role model, and she has inspired me to do volunteer work too."
+        "To me, he is a great role model, and he has inspired me to keep doing volunteer work."
        ],
-       "vi": "Với tôi, cô là một tấm gương tuyệt vời, và cô đã truyền cảm hứng cho tôi làm tình nguyện."
+       "vi": "Với tôi, anh là một tấm gương tuyệt vời, và anh đã truyền cảm hứng cho tôi tiếp tục làm tình nguyện."
       }
      ]
     },
@@ -386,8 +389,8 @@
      "method": "example",
      "outline": [
       "Quan điểm: có, chắc chắn",
-      "Chứng minh bằng ví dụ cá nhân: dạy học cùng cô Hoa",
-      "Kết quả: tự tin hơn, nói trước đám đông tốt hơn",
+      "Chứng minh bằng ví dụ cá nhân: chuyến tình nguyện lên vùng núi",
+      "Kết quả: biết trân trọng cuộc sống, tự tin hơn",
       "Kết: giúp người là giúp mình"
      ],
      "lines": [
@@ -401,16 +404,16 @@
       {
        "role": "Ví dụ",
        "en": [
-        "In my case, when I helped Ms Hoa with her English class, I had to explain things to the children in front of the whole class."
+        "In my case, when I joined a charity trip to a poor mountainous village, I saw how hard life was for the children there."
        ],
-       "vi": "Trong trường hợp của tôi, khi giúp cô Hoa ở lớp tiếng Anh, tôi phải giải thích bài cho các em trước cả lớp."
+       "vi": "Trong trường hợp của tôi, khi tham gia một chuyến từ thiện đến một bản làng nghèo vùng núi, tôi thấy cuộc sống của các em ở đó vất vả thế nào."
       },
       {
        "role": "Kết quả",
        "en": [
-        "Thanks to this, I became more confident and my public speaking skills improved a lot."
+        "Thanks to this, I appreciate what I have more, and I have also become more confident when talking to strangers."
        ],
-       "vi": "Nhờ vậy, tôi tự tin hơn và kỹ năng nói trước đám đông của tôi cải thiện rất nhiều."
+       "vi": "Nhờ vậy, tôi trân trọng những gì mình có hơn, và tôi cũng tự tin hơn khi nói chuyện với người lạ."
       },
       {
        "role": "Kết",
