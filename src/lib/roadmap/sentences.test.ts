@@ -1,7 +1,7 @@
 import { savePractice } from '@/lib/practice/results';
 import { describe, expect, it } from 'vitest';
 import { ACTIVE_PER_DAY, ACTIVE_TOPICS, DAYS, GRAMMAR_SEQUENCE, activeWordsOf } from './plan';
-import { backlog, dayLock, isDone, lessonsOf, nextOpenDay, setManualDone, tasksOf, type Context } from './progress';
+import { backlog, dayLock, examSpeakingKeys, isDone, lessonsOf, nextOpenDay, setManualDone, tasksOf, type Context } from './progress';
 import { checkSentences, saveSentences, usesPhrase } from './sentences';
 import { markLearned } from '@/lib/speaking/srs';
 
@@ -61,10 +61,13 @@ describe('linear unlock instead of a calendar lock', () => {
     localStorage.setItem('grammar:quiz', JSON.stringify(all));
     expect(dayLock(day(today), ctx, today)).toBeUndefined();
     expect(dayLock(day('2026-12-08'), ctx, today)).toBeDefined();
-    markLearned(day(today).tasks.find((t) => t.kind === 'speaking-daily')!.speaking!.learn!, today);
+    for (const d of ['2026-12-06', today]) {
+      const sp = day(d).tasks.find((t) => t.kind === 'exam-speaking')!.exam!.speaking!;
+      if ('learn' in sp) for (const k of examSpeakingKeys(sp.learn.topic, sp.learn.part)) markLearned(k, d);
+    }
     for (const t of ['2026-12-05', '2026-12-06', today].flatMap((d) => lessonsOf(day(d)))) {
       if (t.kind === 'vocab-active') saveSentences(today, { text: '', manual: [], savedAt: '', passed: true });
-      else if (t.kind === 'grammar-mcq' || t.kind === 'translate-dialogue' || t.kind === 'wordform-week' || t.kind === 'writing-daily') savePractice(t.id, 10, 10);
+      else if (t.kind === 'grammar-mcq' || t.kind === 'translate-dialogue' || t.kind === 'wordform-week' || t.kind === 'writing-daily' || t.kind === 'exam-writing' || t.kind === 'exam-mock' || t.kind === 'exam-phrases') savePractice(t.id, 10, 10);
       else if (!isDone(t, ctx)) setManualDone(t.id, true);
     }
     expect(lessonsOf(day(today)).every((t) => isDone(t, ctx))).toBe(true);
@@ -79,9 +82,11 @@ describe('linear unlock instead of a calendar lock', () => {
   });
 
   it('opens nothing ahead on Saturday and Sunday', () => {
-    expect(dayLock(day('2026-12-14'), ctx, '2026-12-12')).toMatch(/Cuối tuần/);
-    expect(dayLock(day('2026-12-14'), ctx, '2026-12-13')).toMatch(/Cuối tuần/);
-    expect(lessonsOf(day('2026-12-12'))).toHaveLength(0);
+    expect(dayLock(day('2026-12-28'), ctx, '2026-12-26')).toMatch(/Cuối tuần/);
+    expect(dayLock(day('2026-12-28'), ctx, '2026-12-27')).toMatch(/Cuối tuần/);
+    expect(lessonsOf(day('2026-12-26'))).toHaveLength(0);
+    // the exam sprint: weekends are ordinary study days
+    expect(lessonsOf(day('2026-12-12')).length).toBeGreaterThan(3);
   });
 
   it('forgives what was left unfinished before 05/12', () => {

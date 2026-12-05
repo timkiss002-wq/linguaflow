@@ -16,7 +16,18 @@ import { hintFor } from '@/lib/writing-daily';
  * mistake the sentence has to be typed correctly once before moving on.
  * listen: hear the sentence at 0.7 × the usual speed and type it · translate: write the Vietnamese line in English.
  */
-export function SpeakRunner({ lines, mode, onFinish }: { lines: SpeakLine[]; mode: 'listen' | 'translate'; onFinish: (score: number, total: number, wrong: number[]) => void }) {
+export function SpeakRunner({
+  lines,
+  mode,
+  onFinish,
+  hint: hintMode = 'request',
+}: {
+  lines: SpeakLine[];
+  mode: 'listen' | 'translate';
+  onFinish: (score: number, total: number, wrong: number[]) => void;
+  /** translate: the first letters only on request (default), always shown as initials (+ full on request), or never */
+  hint?: 'request' | 'initials' | 'none';
+}) {
   const [i, setI] = useState(0);
   const [typed, setTyped] = useState('');
   const [phase, setPhase] = useState<'answer' | 'retype' | 'right'>('answer');
@@ -138,7 +149,12 @@ export function SpeakRunner({ lines, mode, onFinish }: { lines: SpeakLine[]; mod
             spellCheck={false}
             aria-label="Câu của bạn"
           />
-          {mode === 'translate' && phase === 'answer' && (
+          {mode === 'translate' && phase === 'answer' && hintMode === 'initials' && !hint && (
+            <p className="rounded-md bg-muted px-3 py-1.5 font-mono text-sm tracking-wide text-muted-foreground" lang="en" data-testid="initials">
+              {hintFor(line!.en[0]!, 'initials')}
+            </p>
+          )}
+          {mode === 'translate' && phase === 'answer' && hintMode !== 'none' && (
             hint ? (
               <p className="rounded-md bg-muted px-3 py-1.5 font-mono text-sm tracking-wide text-muted-foreground" lang="en">
                 {hintFor(line!.en[0]!, 'full')}
@@ -167,7 +183,7 @@ export function SpeakRunner({ lines, mode, onFinish }: { lines: SpeakLine[]; mod
                 <CheckCircle2 className="size-5 text-emerald-600" aria-hidden /> Chính xác!
               </p>
               <p className="text-sm" lang="en">
-                {line!.en[0]}
+                <Highlight text={line!.en[0]!} words={line!.emo} />
               </p>
             </div>
           )}
@@ -185,5 +201,25 @@ export function SpeakRunner({ lines, mode, onFinish }: { lines: SpeakLine[]; mod
         </CardContent>
       </Card>
     </div>
+  );
+}
+
+/** The sentence with its emotion words marked. */
+export function Highlight({ text, words }: { text: string; words?: string[] }) {
+  if (!words?.length) return <>{text}</>;
+  const re = new RegExp(`\\b(${words.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})\\b`, 'gi');
+  const parts = text.split(re);
+  return (
+    <>
+      {parts.map((p, i) =>
+        i % 2 === 1 ? (
+          <mark key={i} className="rounded bg-amber-200/70 px-0.5 font-semibold text-inherit dark:bg-amber-500/30" title="Tính từ cảm xúc">
+            {p}
+          </mark>
+        ) : (
+          <span key={i}>{p}</span>
+        ),
+      )}
+    </>
   );
 }

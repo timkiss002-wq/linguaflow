@@ -5,6 +5,7 @@ import vocabJson from '../../../content/roadmap/vocab.json';
 import writingJson from '../../../content/roadmap/writing-weeks.json';
 import svoJson from '../../../content/svo.json';
 import speakingJson from '../../../content/speaking/topics.json';
+import { EXAM_DAY, MOCKS, SPEAKING_TOPICS, WRITING_REDO_DAYS, essayOn, inExam, phraseGroupOn, speakingOn, type SpeakingDay } from '@/lib/exam/schedule';
 import type { Pos } from '@/lib/vocab/pos';
 
 /**
@@ -56,6 +57,10 @@ export type TaskKind =
   | 'writing-daily'
   | 'week-mistakes'
   | 'speaking-daily'
+  | 'exam-writing'
+  | 'exam-mock'
+  | 'exam-speaking'
+  | 'exam-phrases'
   | 'reading-skill'
   | 'reading-part'
   | 'writing-frame'
@@ -90,6 +95,8 @@ export interface Task {
   essay?: { k: number; part: 0 | 1; task: 1 | 2 };
   /** speaking-daily: the new answer of the day (`topic:section`), if any are left, then reviews only */
   speaking?: { learn?: string };
+  /** exam sprint (06 → 18/12): the essay / mock / speaking topics / phrase group of the day */
+  exam?: { essay?: string; redo?: boolean; mock?: [string, string]; speaking?: SpeakingDay; phrases?: string };
   /** grammar-svo: today's set (labelling) and the set reused for ordering + writing */
   svo?: { set: number; prev: number };
   /** done only through the exercise itself (≥ 50 % first try, or the wrong sentences redone), not by ticking */
@@ -304,7 +311,9 @@ export const FRESH_START = '2026-12-05';
 export const NEW_WORDS_PER_DAY = 30;
 
 /** Speaking answers in the order they are learned (one a weekday from 07/12), then reviews only. */
-const SPEAKING_ORDER = (speakingJson as { topics: { id: string; title: string; sections: { id: string; question: string }[] }[] }).topics.flatMap((t) => t.sections.map((s) => ({ key: `${t.id}:${s.id}`, topic: t.title, question: s.question })));
+const SPEAKING_ORDER = (speakingJson as { topics: { id: string; title: string; sections: { id: string; question: string }[] }[] }).topics
+  .filter((t) => !SPEAKING_TOPICS.includes(t.id)) // the 5 exam topics are learned in the sprint before 19/12
+  .flatMap((t) => t.sections.map((s) => ({ key: `${t.id}:${s.id}`, topic: t.title, question: s.question })));
 const SPEAKING_FROM = '2026-12-07';
 
 
@@ -409,15 +418,74 @@ function build(): Day[] {
     };
     const review = (minutes = 10) => add('vocab-review', { title: 'Ôn thẻ từ đến hạn', detail: 'Ôn các từ đã học theo lịch lặp lại ngắt quãng. Làm hết số thẻ đến hạn hôm nay.', minutes, href: '/review' });
     const p3 = (detail = '4–5 câu Passage 3: ghép từng keyword với cụm đồng nghĩa trong bài rồi mới chọn đáp án.') => add('reading-p3', { title: 'Reading · Passage 3 ngắn', detail, minutes: 15, href: '/ielts/reading?format=p3' });
+    /** The exam sprint (06 → 18/12): full essays, mocks, the 5 Speaking topics and the phrase list, every day. */
+    const examTasks = () => {
+      const essay = essayOn(date);
+      if (essay)
+        add('exam-writing', {
+          title: `Ôn thi Writing · dịch trọn bài ${essay.includes('-t1-') ? 'Task 1' : 'Task 2'}`,
+          detail: 'Dịch cả bài Việt → Anh theo template của lớp, có gợi ý chữ cái đầu. Câu nào sai phải gõ lại câu đúng ngay mới qua; câu sai được giữ lại để dịch lại trước ngày thi.',
+          minutes: 35,
+          href: `/on-thi/writing/${date}`,
+          exam: { essay },
+          gated: true,
+        });
+      if (WRITING_REDO_DAYS.includes(date))
+        add('exam-writing', {
+          title: 'Ôn thi Writing · dịch lại các câu còn sai',
+          detail: 'Những câu trong 10 bài Writing ôn thi mà bạn vẫn còn sai, sai nhiều nhất trước. Không có gợi ý chữ cái.',
+          minutes: 25,
+          href: `/on-thi/writing/${date}`,
+          exam: { redo: true },
+          gated: true,
+        });
+      const mock = MOCKS[date];
+      if (mock)
+        add('exam-mock', {
+          title: 'Thi thử Writing · Task 1 (20 phút) + Task 2 (40 phút)',
+          detail: 'Dịch trọn 2 bài đã học như thi thật: có đồng hồ đếm ngược, không gợi ý. Sai câu nào phải gõ lại câu đúng ngay.',
+          minutes: 60,
+          href: `/on-thi/thi-thu/${date}`,
+          exam: { mock },
+          gated: true,
+        });
+      const sp = speakingOn(date);
+      if (sp)
+        add('exam-speaking', {
+          title: 'learn' in sp ? `Ôn thi Speaking · ${sp.learn.part === 'p12' ? 'Part 1 + Part 2' : 'Part 3'}` : 'Ôn thi Speaking · ôn cả chủ đề',
+          detail:
+            'learn' in sp
+              ? 'Mỗi câu trả lời: xếp dàn ý theo cách tư duy → nghe chậm 0,7× gõ lại → dịch Việt → Anh. Sai câu nào gõ lại câu đúng ngay.'
+              : 'Ôn lại các chủ đề đã học: tự nói từng câu hỏi theo dàn ý, mở câu mẫu để so; cộng các câu đến hạn ôn.',
+          minutes: 'learn' in sp ? 40 : 30,
+          href: `/on-thi/speaking/${date}`,
+          exam: { speaking: sp },
+        });
+      const ph = phraseGroupOn(date);
+      if (ph)
+        add('exam-phrases', {
+          title: 'Ôn thi · cụm từ Writing & Speaking',
+          detail: 'Một nhóm cụm từ mới + các cụm còn sai: dịch câu ví dụ Việt → Anh. Sai phải gõ lại ngay.',
+          minutes: 15,
+          href: `/cum-tu/hom-nay/${date}`,
+          exam: { phrases: ph },
+          gated: true,
+        });
+    };
     /** The four kinds of daily work kept from 05/12/2026. */
     const simpleDay = () => {
+      if (date === EXAM_DAY) {
+        day.note = 'Ngày kiểm tra ở trung tâm';
+        add('rest', { title: 'Kiểm tra Speaking + Writing ở trung tâm', detail: 'Hôm nay không có bài. Ngủ đủ, đọc lướt lại list cụm từ và dàn ý 5 chủ đề Speaking. Chúc bạn làm bài tốt!', minutes: 0 });
+        return;
+      }
       if (light) {
         day.note = 'Ngày nhẹ (Tết)';
         add('rest', { title: 'Nghỉ Tết', detail: 'Hôm nay không có bài. Nghỉ ngơi là một phần của lộ trình.', minutes: 0 });
         return;
       }
       // Saturday and Sunday: no new lessons, only the review of the week's mistakes (and what is owed, shown first).
-      if (weekday === 0 || weekday === 6) {
+      if ((weekday === 0 || weekday === 6) && !inExam(date)) {
         add('week-mistakes', {
           title: weekday === 6 ? 'Xem lại lỗi sai trong tuần' : 'Xem lại lỗi sai · lần 2',
           detail: 'Cuối tuần không học bài mới. Làm lại những câu dịch và câu khung Writing sai trong tuần (thứ Hai – thứ Sáu), xem điểm ngữ pháp hay sai, rồi làm bù các việc còn thiếu ở trang Hôm nay.',
@@ -453,6 +521,10 @@ function build(): Day[] {
           href: `/dich-hoi-thoai/${date}`,
           gated: true,
         });
+      if (inExam(date)) {
+        examTasks();
+        return;
+      }
       const k = Math.floor(writingN / 2);
       const part = (writingN++ % 2) as 0 | 1;
       const wTask: 1 | 2 = k % 2 === 0 ? 2 : 1;

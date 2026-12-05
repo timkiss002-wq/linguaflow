@@ -3,15 +3,133 @@
   {
    "id": "person-volunteer",
    "kind": "person",
-   "title": "Person · một tình nguyện viên giúp trẻ em vùng khó khăn",
-   "cue": "Describe a person who does volunteer work to help others.",
+   "title": "Person · anh Minh, người hay giúp đỡ người khác",
+   "cue": "Describe a kind person who often helps others.",
    "bullets": [
     "who this person is",
     "how you know him or her",
-    "what volunteer and charity work he or she does",
+    "what he or she does to help others",
     "and explain how you feel about this person"
    ],
    "sections": [
+    {
+     "id": "p1-helpful",
+     "part": 1,
+     "question": "Do you often help other people?",
+     "questionVi": "Bạn có hay giúp đỡ người khác không?",
+     "method": "short",
+     "outline": [
+      "Trả lời thẳng: có, khi có thể",
+      "Ví dụ nhỏ: chỉ đường, giúp bạn học"
+     ],
+     "lines": [
+      {
+       "role": "Trả lời",
+       "en": [
+        "Yes, I try to help others whenever I can."
+       ],
+       "vi": "Có, tôi cố gắng giúp người khác bất cứ khi nào có thể."
+      },
+      {
+       "role": "Ví dụ",
+       "en": [
+        "For example, I often help my classmates with their English homework, and it makes me feel useful."
+       ],
+       "vi": "Ví dụ, tôi thường giúp các bạn cùng lớp làm bài tập tiếng Anh, và điều đó khiến tôi cảm thấy mình có ích.",
+       "emo": [
+        "useful"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1-kind",
+     "part": 1,
+     "question": "Who is the kindest person in your family?",
+     "questionVi": "Ai là người tốt bụng nhất trong gia đình bạn?",
+     "method": "short",
+     "outline": [
+      "Trả lời: mẹ",
+      "Lý do: luôn quan tâm, giúp hàng xóm"
+     ],
+     "lines": [
+      {
+       "role": "Trả lời",
+       "en": [
+        "I would say my mother is the kindest person in my family."
+       ],
+       "vi": "Tôi cho rằng mẹ là người tốt bụng nhất trong gia đình tôi."
+      },
+      {
+       "role": "Lý do",
+       "en": [
+        "She always takes care of everyone and often helps our neighbours when they are in trouble."
+       ],
+       "vi": "Mẹ luôn chăm sóc mọi người và thường giúp đỡ hàng xóm khi họ gặp khó khăn."
+      }
+     ]
+    },
+    {
+     "id": "p1-volunteer",
+     "part": 1,
+     "question": "Have you ever done any volunteer work?",
+     "questionVi": "Bạn đã từng làm tình nguyện chưa?",
+     "method": "short",
+     "outline": [
+      "Trả lời: có, một chuyến lên vùng núi",
+      "Cảm xúc: mệt nhưng rất ý nghĩa"
+     ],
+     "lines": [
+      {
+       "role": "Trả lời",
+       "en": [
+        "Yes, I joined a volunteer trip to a mountainous area last year."
+       ],
+       "vi": "Có, năm ngoái tôi đã tham gia một chuyến tình nguyện lên vùng núi."
+      },
+      {
+       "role": "Cảm xúc",
+       "en": [
+        "It was exhausting, but I felt really fulfilled when I saw the children smile."
+       ],
+       "vi": "Chuyến đi rất mệt, nhưng tôi cảm thấy thực sự mãn nguyện khi thấy các em cười.",
+       "emo": [
+        "exhausting",
+        "fulfilled"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1-helped",
+     "part": 1,
+     "question": "Do you like being helped by others?",
+     "questionVi": "Bạn có thích được người khác giúp đỡ không?",
+     "method": "short",
+     "outline": [
+      "Trả lời: có, nhưng chỉ khi thật cần",
+      "Lý do: muốn tự lập, ngại làm phiền"
+     ],
+     "lines": [
+      {
+       "role": "Trả lời",
+       "en": [
+        "Yes, but only when I really need it."
+       ],
+       "vi": "Có, nhưng chỉ khi tôi thực sự cần."
+      },
+      {
+       "role": "Lý do",
+       "en": [
+        "I prefer to solve problems on my own, and I feel a bit uneasy when I have to bother other people."
+       ],
+       "vi": "Tôi thích tự giải quyết vấn đề, và tôi cảm thấy hơi không thoải mái khi phải làm phiền người khác.",
+       "emo": [
+        "uneasy"
+       ]
+      }
+     ]
+    },
     {
      "id": "p2a",
      "part": 2,
@@ -21,7 +139,7 @@
      "outline": [
       "Giới thiệu: anh Minh, trưởng một nhóm tình nguyện",
       "Công việc chính: kỹ sư phần mềm, rảnh thì đi tình nguyện",
-      "Biết anh qua câu lạc bộ tình nguyện ở trường, đã đi cùng một chuyến"
+      "Biết qua đâu: mạng xã hội (ảnh các chuyến từ thiện) → quen qua CLB tình nguyện ở trường"
      ],
      "lines": [
       {
@@ -41,9 +159,9 @@
       {
        "role": "Cách quen biết",
        "en": [
-        "I got to know him through the volunteer club at my university."
+        "I first heard about him on social media, where his group posts photos of their charity trips, and then I got to know him through the volunteer club at my university."
        ],
-       "vi": "Tôi quen anh qua câu lạc bộ tình nguyện ở trường đại học."
+       "vi": "Lần đầu tôi biết đến anh qua mạng xã hội, nơi nhóm anh đăng ảnh các chuyến từ thiện, rồi tôi quen anh qua câu lạc bộ tình nguyện ở trường."
       },
       {
        "role": "Chi tiết",
@@ -104,18 +222,22 @@
      "questionVi": "Bạn cảm thấy thế nào về anh ấy?",
      "method": "cue",
      "outline": [
-      "Cảm xúc: rất ngưỡng mộ",
-      "Lý do 1: dành thời gian, tiền bạc giúp người khác, không mong nhận lại",
-      "Ví dụ: đi đường núi nguy hiểm, mưa lạnh vẫn đến",
-      "Kết: tấm gương, truyền cảm hứng cho tôi tiếp tục làm tình nguyện"
+      "Cảm xúc: rất ngưỡng mộ, biết ơn",
+      "Lý do: dành thời gian, tiền bạc giúp người khác, không mong nhận lại",
+      "Ví dụ: đường núi nguy hiểm, mưa lạnh vẫn đến, không than phiền",
+      "Kết: tấm gương, truyền cảm hứng cho tôi"
      ],
      "lines": [
       {
        "role": "Cảm xúc",
        "en": [
-        "I really admire him for many reasons."
+        "Honestly, I really admire him, and I feel grateful to have met him."
        ],
-       "vi": "Tôi thực sự ngưỡng mộ anh vì nhiều lý do."
+       "vi": "Thật lòng, tôi rất ngưỡng mộ anh, và tôi cảm thấy biết ơn vì đã gặp anh.",
+       "emo": [
+        "admire",
+        "grateful"
+       ]
       },
       {
        "role": "Lý do",
@@ -127,16 +249,23 @@
       {
        "role": "Ví dụ",
        "en": [
-        "For example, on our trip, we had to travel on dangerous mountain roads in the cold rain, but he never complained."
+        "For example, on our trip, we had to travel on dangerous mountain roads in the cold rain, and I felt quite nervous, but he stayed calm and never complained."
        ],
-       "vi": "Ví dụ, trong chuyến đi của chúng tôi, cả nhóm phải đi trên những con đường núi nguy hiểm dưới mưa lạnh, nhưng anh không bao giờ than phiền."
+       "vi": "Ví dụ, trong chuyến đi, chúng tôi phải đi trên những con đường núi nguy hiểm dưới mưa lạnh, và tôi khá lo lắng, nhưng anh vẫn bình tĩnh và không bao giờ than phiền.",
+       "emo": [
+        "nervous",
+        "calm"
+       ]
       },
       {
        "role": "Kết",
        "en": [
         "To me, he is a great role model, and he has inspired me to keep doing volunteer work."
        ],
-       "vi": "Với tôi, anh là một tấm gương tuyệt vời, và anh đã truyền cảm hứng cho tôi tiếp tục làm tình nguyện."
+       "vi": "Với tôi, anh là một tấm gương tuyệt vời, và anh đã truyền cảm hứng cho tôi tiếp tục làm tình nguyện.",
+       "emo": [
+        "inspired"
+       ]
       }
      ]
     },
@@ -338,50 +467,6 @@
      "why": "So sánh: đặt quá khứ và hiện tại cạnh nhau (In the past… / Nowadays…), rồi rút ra điểm giống và khác."
     },
     {
-     "id": "p3-future",
-     "part": 3,
-     "question": "Do you think more people will do volunteer work in the future?",
-     "questionVi": "Bạn có nghĩ trong tương lai sẽ có nhiều người làm tình nguyện hơn không?",
-     "method": "predict",
-     "outline": [
-      "Dự đoán: có, sẽ tăng",
-      "Lý do 1: mạng xã hội giúp dễ tìm hoạt động, kêu gọi",
-      "Lý do 2: công ty, trường học coi trọng kinh nghiệm tình nguyện",
-      "Kết: tình nguyện sẽ trở thành một phần bình thường của cuộc sống"
-     ],
-     "lines": [
-      {
-       "role": "Dự đoán",
-       "en": [
-        "Yes, I believe the number of volunteers will increase in the future."
-       ],
-       "vi": "Có, tôi tin rằng số người làm tình nguyện sẽ tăng trong tương lai."
-      },
-      {
-       "role": "Lý do 1",
-       "en": [
-        "Firstly, social media makes it much easier to find volunteer activities and invite friends to join."
-       ],
-       "vi": "Thứ nhất, mạng xã hội giúp việc tìm các hoạt động tình nguyện và rủ bạn bè tham gia dễ dàng hơn nhiều."
-      },
-      {
-       "role": "Lý do 2",
-       "en": [
-        "Secondly, more and more companies and universities value volunteer experience."
-       ],
-       "vi": "Thứ hai, ngày càng nhiều công ty và trường đại học coi trọng kinh nghiệm tình nguyện."
-      },
-      {
-       "role": "Kết",
-       "en": [
-        "So I think volunteering will become a normal part of people's lives."
-       ],
-       "vi": "Vì vậy tôi nghĩ làm tình nguyện sẽ trở thành một phần bình thường trong cuộc sống của mọi người."
-      }
-     ],
-     "why": "Dự đoán: nêu dự đoán rõ ràng (will increase / will become), rồi đưa lý do dựa trên xu hướng hiện tại."
-    },
-    {
      "id": "p3-benefit",
      "part": 3,
      "question": "Does helping others benefit the helper too?",
@@ -413,7 +498,10 @@
        "en": [
         "Thanks to this, I appreciate what I have more, and I have also become more confident when talking to strangers."
        ],
-       "vi": "Nhờ vậy, tôi trân trọng những gì mình có hơn, và tôi cũng tự tin hơn khi nói chuyện với người lạ."
+       "vi": "Nhờ vậy, tôi trân trọng những gì mình có hơn, và tôi cũng tự tin hơn khi nói chuyện với người lạ.",
+       "emo": [
+        "confident"
+       ]
       },
       {
        "role": "Kết",
@@ -428,49 +516,1135 @@
    ]
   },
   {
-   "id": "object-computer",
-   "kind": "object",
-   "title": "Object · chiếc máy tính của tôi",
-   "cue": "Describe a piece of equipment that is important to you: your computer.",
+   "id": "education-business",
+   "kind": "education",
+   "title": "Education · ngành Quản trị kinh doanh",
+   "cue": "Describe the subject you are studying at university.",
    "bullets": [
-    "what it is",
-    "when and how you got it",
-    "what you use it for",
-    "and explain why it is important to you"
+    "what the subject is",
+    "why you chose it",
+    "what you learn in it",
+    "and explain how you feel about studying it"
    ],
    "sections": [
     {
+     "id": "p1-study",
+     "part": 1,
+     "question": "Do you work or are you a student?",
+     "questionVi": "Bạn đi làm hay là sinh viên?",
+     "method": "short",
+     "outline": [
+      "Trả lời: sinh viên năm 2",
+      "Ngành: Quản trị kinh doanh, ĐH Kinh tế Quốc dân"
+     ],
+     "lines": [
+      {
+       "role": "Trả lời",
+       "en": [
+        "I am a second-year student at the National Economics University in Hanoi."
+       ],
+       "vi": "Tôi là sinh viên năm hai tại Đại học Kinh tế Quốc dân ở Hà Nội."
+      },
+      {
+       "role": "Ngành",
+       "en": [
+        "My major is business administration."
+       ],
+       "vi": "Ngành của tôi là quản trị kinh doanh."
+      }
+     ]
+    },
+    {
+     "id": "p1-enjoy",
+     "part": 1,
+     "question": "Do you enjoy your studies?",
+     "questionVi": "Bạn có thích việc học của mình không?",
+     "method": "short",
+     "outline": [
+      "Trả lời: có, phần lớn thời gian",
+      "Nhưng: mùa thi áp lực"
+     ],
+     "lines": [
+      {
+       "role": "Trả lời",
+       "en": [
+        "Yes, I enjoy it most of the time, because the lessons are very practical."
+       ],
+       "vi": "Có, phần lớn thời gian tôi đều thích, vì các bài học rất thực tế."
+      },
+      {
+       "role": "Nhưng",
+       "en": [
+        "However, I sometimes feel overwhelmed during the exam season."
+       ],
+       "vi": "Tuy nhiên, đôi khi tôi cảm thấy quá tải vào mùa thi.",
+       "emo": [
+        "overwhelmed"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1-favourite",
+     "part": 1,
+     "question": "What was your favourite subject at school?",
+     "questionVi": "Môn học yêu thích của bạn ở trường phổ thông là gì?",
+     "method": "short",
+     "outline": [
+      "Trả lời: tiếng Anh",
+      "Lý do: thầy cô truyền cảm hứng, xem phim"
+     ],
+     "lines": [
+      {
+       "role": "Trả lời",
+       "en": [
+        "My favourite subject at school was English."
+       ],
+       "vi": "Môn học yêu thích của tôi ở trường là tiếng Anh."
+      },
+      {
+       "role": "Lý do",
+       "en": [
+        "My teacher was very inspiring, and I loved watching English films to practise listening."
+       ],
+       "vi": "Cô giáo của tôi rất truyền cảm hứng, và tôi rất thích xem phim tiếng Anh để luyện nghe.",
+       "emo": [
+        "inspiring"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1-future",
+     "part": 1,
+     "question": "What do you want to do after you graduate?",
+     "questionVi": "Bạn muốn làm gì sau khi tốt nghiệp?",
+     "method": "short",
+     "outline": [
+      "Mong muốn: làm marketing cho công ty đa quốc gia",
+      "Xa hơn: mở công ty riêng"
+     ],
+     "lines": [
+      {
+       "role": "Trả lời",
+       "en": [
+        "I hope to work in the marketing department of a multinational company."
+       ],
+       "vi": "Tôi hy vọng được làm việc ở phòng marketing của một công ty đa quốc gia."
+      },
+      {
+       "role": "Xa hơn",
+       "en": [
+        "In the long term, I would like to run my own business."
+       ],
+       "vi": "Về lâu dài, tôi muốn tự điều hành công việc kinh doanh của riêng mình."
+      }
+     ]
+    },
+    {
      "id": "p2a",
      "part": 2,
-     "question": "What is it and when did you get it?",
-     "questionVi": "Đó là gì, bạn có nó khi nào?",
+     "question": "What is the subject and why did you choose it?",
+     "questionVi": "Ngành đó là gì, vì sao bạn chọn?",
      "method": "cue",
      "outline": [
-      "Giới thiệu: chiếc laptop",
-      "Có khi nào: năm nhất đại học, bố mẹ tặng",
-      "Mô tả: nhẹ, màu bạc, pin lâu"
+      "Giới thiệu: Quản trị kinh doanh, năm 2",
+      "Biết qua đâu: chị họ học ngành này, xem video về khởi nghiệp trên mạng xã hội",
+      "Lý do chọn: thích làm việc với con người, muốn khởi nghiệp"
      ],
      "lines": [
       {
        "role": "Giới thiệu",
        "en": [
-        "I would like to talk about my laptop, which is one of the most important things I own."
+        "I would like to talk about business administration, which is my major at university."
        ],
-       "vi": "Tôi muốn nói về chiếc laptop của mình, một trong những thứ quan trọng nhất mà tôi có."
+       "vi": "Tôi muốn nói về ngành quản trị kinh doanh, ngành tôi đang học ở đại học."
       },
       {
-       "role": "Có khi nào",
+       "role": "Biết qua đâu",
        "en": [
-        "My parents gave it to me when I started university two years ago."
+        "I first became interested in it when I watched videos about young entrepreneurs on social media."
        ],
-       "vi": "Bố mẹ tặng nó cho tôi khi tôi bắt đầu học đại học hai năm trước."
+       "vi": "Lần đầu tôi thấy hứng thú với ngành này khi xem các video về những doanh nhân trẻ trên mạng xã hội."
       },
       {
-       "role": "Mô tả",
+       "role": "Lý do",
        "en": [
-        "It is quite light and silver, and its battery can last for about eight hours."
+        "My cousin also studied this subject, and she encouraged me to choose it because I enjoy working with people."
        ],
-       "vi": "Nó khá nhẹ, màu bạc, và pin có thể dùng được khoảng tám tiếng."
+       "vi": "Chị họ tôi cũng học ngành này, và chị khuyến khích tôi chọn nó vì tôi thích làm việc với con người."
+      },
+      {
+       "role": "Cảm xúc",
+       "en": [
+        "At first, I was a little worried about the maths, but I was determined to try."
+       ],
+       "vi": "Lúc đầu, tôi hơi lo về môn toán, nhưng tôi đã quyết tâm thử sức.",
+       "emo": [
+        "worried",
+        "determined"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p2b",
+     "part": 2,
+     "question": "What do you learn in it?",
+     "questionVi": "Bạn học được gì trong ngành đó?",
+     "method": "cue",
+     "outline": [
+      "Kiến thức: marketing, tài chính, quản lý nhân sự",
+      "Hoạt động: dự án nhóm, thuyết trình, tình huống thực tế",
+      "Ví dụ: dự án lập kế hoạch kinh doanh cho quán cà phê"
+     ],
+     "lines": [
+      {
+       "role": "Kiến thức",
+       "en": [
+        "We learn about many areas, such as marketing, finance and human resource management."
+       ],
+       "vi": "Chúng tôi học về nhiều lĩnh vực, như marketing, tài chính và quản trị nhân sự."
+      },
+      {
+       "role": "Hoạt động",
+       "en": [
+        "Most of our classes include group projects and presentations based on real business cases."
+       ],
+       "vi": "Hầu hết các lớp học đều có dự án nhóm và thuyết trình dựa trên các tình huống kinh doanh thực tế."
+      },
+      {
+       "role": "Ví dụ",
+       "en": [
+        "Last semester, my team created a business plan for a small coffee shop, and we presented it to real investors."
+       ],
+       "vi": "Học kỳ trước, nhóm tôi đã lập kế hoạch kinh doanh cho một quán cà phê nhỏ, và chúng tôi đã trình bày nó trước các nhà đầu tư thật."
+      },
+      {
+       "role": "Cảm xúc",
+       "en": [
+        "I was extremely nervous before the presentation, but I felt so proud when they praised our idea."
+       ],
+       "vi": "Tôi cực kỳ hồi hộp trước buổi thuyết trình, nhưng tôi cảm thấy rất tự hào khi họ khen ý tưởng của chúng tôi.",
+       "emo": [
+        "nervous",
+        "proud"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p2c",
+     "part": 2,
+     "question": "How do you feel about studying it?",
+     "questionVi": "Bạn cảm thấy thế nào khi học ngành này?",
+     "method": "cue",
+     "outline": [
+      "Cảm xúc chung: hài lòng với lựa chọn",
+      "Khó khăn: nhiều bài tập nhóm, đôi khi bực bội khi thành viên không hợp tác",
+      "Kết: trưởng thành, tự tin hơn"
+     ],
+     "lines": [
+      {
+       "role": "Cảm xúc",
+       "en": [
+        "Overall, I am very satisfied with my choice."
+       ],
+       "vi": "Nhìn chung, tôi rất hài lòng với lựa chọn của mình.",
+       "emo": [
+        "satisfied"
+       ]
+      },
+      {
+       "role": "Khó khăn",
+       "en": [
+        "Of course, there are challenges, and I sometimes feel frustrated when team members do not cooperate."
+       ],
+       "vi": "Tất nhiên, có những thử thách, và đôi khi tôi cảm thấy bực bội khi các thành viên trong nhóm không hợp tác.",
+       "emo": [
+        "frustrated"
+       ]
+      },
+      {
+       "role": "Kết",
+       "en": [
+        "However, these experiences have made me more confident and more mature."
+       ],
+       "vi": "Tuy nhiên, những trải nghiệm này đã giúp tôi tự tin và trưởng thành hơn.",
+       "emo": [
+        "confident"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p3-university",
+     "part": 3,
+     "question": "Is it necessary for everyone to go to university?",
+     "questionVi": "Có cần thiết để ai cũng học đại học không?",
+     "method": "counter",
+     "outline": [
+      "Ý kiến phổ biến: ai cũng nên học đại học để có việc tốt",
+      "Phản biện: không phải ai cũng hợp, học nghề cũng thành công",
+      "Ví dụ: thợ điện, đầu bếp giỏi lương cao",
+      "Kết luận: chọn con đường phù hợp với bản thân"
+     ],
+     "lines": [
+      {
+       "role": "Ý kiến phổ biến",
+       "en": [
+        "Many people believe that everyone should go to university in order to get a good job."
+       ],
+       "vi": "Nhiều người tin rằng ai cũng nên học đại học để có được một công việc tốt."
+      },
+      {
+       "role": "Phản biện",
+       "en": [
+        "However, I don't think it is necessary for everyone, because not all people are suited to academic study."
+       ],
+       "vi": "Tuy nhiên, tôi không nghĩ điều đó cần thiết cho tất cả mọi người, vì không phải ai cũng phù hợp với việc học thuật."
+      },
+      {
+       "role": "Ví dụ",
+       "en": [
+        "For instance, skilled electricians and chefs can earn a high income without a degree."
+       ],
+       "vi": "Chẳng hạn, những thợ điện và đầu bếp lành nghề có thể có thu nhập cao mà không cần bằng đại học."
+      },
+      {
+       "role": "Kết luận",
+       "en": [
+        "So I believe young people should choose the path that suits their abilities."
+       ],
+       "vi": "Vì vậy tôi tin rằng người trẻ nên chọn con đường phù hợp với khả năng của mình."
+      }
+     ],
+     "why": "Phản biện: nêu ý kiến phổ biến, \"However\" đưa góc nhìn ngược lại, có ví dụ đỡ, rồi kết luận."
+    },
+    {
+     "id": "p3-practical",
+     "part": 3,
+     "question": "Should universities focus more on practical skills or theory?",
+     "questionVi": "Đại học nên tập trung vào kỹ năng thực hành hay lý thuyết?",
+     "method": "aspects",
+     "outline": [
+      "Quan điểm: kỹ năng thực hành quan trọng hơn, nhưng cần cả hai",
+      "Khía cạnh việc làm: nhà tuyển dụng cần người làm được việc ngay",
+      "Khía cạnh học tập: lý thuyết là nền tảng để hiểu sâu",
+      "Kết: kết hợp cả hai"
+     ],
+     "lines": [
+      {
+       "role": "Quan điểm",
+       "en": [
+        "In my opinion, universities should focus more on practical skills, but theory is still necessary."
+       ],
+       "vi": "Theo tôi, các trường đại học nên tập trung nhiều hơn vào kỹ năng thực hành, nhưng lý thuyết vẫn cần thiết."
+      },
+      {
+       "role": "Khía cạnh 1",
+       "en": [
+        "In terms of jobs, employers prefer graduates who can start working immediately."
+       ],
+       "vi": "Về mặt việc làm, nhà tuyển dụng thích những sinh viên tốt nghiệp có thể bắt đầu làm việc ngay."
+      },
+      {
+       "role": "Khía cạnh 2",
+       "en": [
+        "In terms of learning, theory gives students a solid foundation to understand problems deeply."
+       ],
+       "vi": "Về mặt học tập, lý thuyết cho sinh viên một nền tảng vững chắc để hiểu sâu vấn đề."
+      },
+      {
+       "role": "Kết",
+       "en": [
+        "So the best approach is to combine both of them."
+       ],
+       "vi": "Vì vậy cách tốt nhất là kết hợp cả hai."
+      }
+     ],
+     "why": "Quan điểm + các khía cạnh: nêu quan điểm, rồi đi qua khía cạnh việc làm và khía cạnh học tập, gom lại một câu kết."
+    },
+    {
+     "id": "p3-past",
+     "part": 3,
+     "question": "How has education changed compared to the past?",
+     "questionVi": "Giáo dục đã thay đổi thế nào so với ngày xưa?",
+     "method": "compare",
+     "outline": [
+      "Ngày xưa: học thuộc lòng, giáo viên là trung tâm",
+      "Ngày nay: học qua dự án, công nghệ, học sinh chủ động",
+      "Kết: tích cực hơn, nhưng áp lực cũng nhiều hơn"
+     ],
+     "lines": [
+      {
+       "role": "Ngày xưa",
+       "en": [
+        "In the past, students mainly learned by heart, and teachers were the centre of the classroom."
+       ],
+       "vi": "Ngày xưa, học sinh chủ yếu học thuộc lòng, và giáo viên là trung tâm của lớp học."
+      },
+      {
+       "role": "Ngày nay",
+       "en": [
+        "Nowadays, students learn through projects and technology, so they are much more active."
+       ],
+       "vi": "Ngày nay, học sinh học qua các dự án và công nghệ, nên các em chủ động hơn nhiều."
+      },
+      {
+       "role": "Kết",
+       "en": [
+        "This change is positive, although students today face more pressure than before."
+       ],
+       "vi": "Thay đổi này là tích cực, mặc dù học sinh ngày nay phải chịu nhiều áp lực hơn trước."
+      }
+     ],
+     "why": "So sánh: In the past… / Nowadays… theo cùng tiêu chí (cách học, vai trò giáo viên), rồi đánh giá."
+    },
+    {
+     "id": "p3-ai",
+     "part": 3,
+     "question": "Will technology replace teachers in the future?",
+     "questionVi": "Công nghệ có thay thế giáo viên trong tương lai không?",
+     "method": "predict",
+     "outline": [
+      "Dự đoán: không thay thế hoàn toàn",
+      "Lý do: AI giúp chấm bài, trả lời câu hỏi",
+      "Nhưng: giáo viên truyền cảm hứng, hiểu cảm xúc học sinh",
+      "Kết: giáo viên dùng công nghệ như công cụ"
+     ],
+     "lines": [
+      {
+       "role": "Dự đoán",
+       "en": [
+        "I don't think technology will completely replace teachers."
+       ],
+       "vi": "Tôi không nghĩ công nghệ sẽ thay thế hoàn toàn giáo viên."
+      },
+      {
+       "role": "Lý do",
+       "en": [
+        "It is true that AI will probably mark homework and answer simple questions."
+       ],
+       "vi": "Đúng là AI có lẽ sẽ chấm bài tập và trả lời những câu hỏi đơn giản."
+      },
+      {
+       "role": "Nhưng",
+       "en": [
+        "However, only teachers can inspire students and understand how they feel."
+       ],
+       "vi": "Tuy nhiên, chỉ giáo viên mới có thể truyền cảm hứng cho học sinh và hiểu được cảm xúc của các em."
+      },
+      {
+       "role": "Kết",
+       "en": [
+        "So in the future, teachers will use technology as a tool rather than be replaced by it."
+       ],
+       "vi": "Vì vậy trong tương lai, giáo viên sẽ dùng công nghệ như một công cụ thay vì bị nó thay thế."
+      }
+     ],
+     "why": "Dự đoán: nêu dự đoán rõ (will / will probably), thừa nhận một phần, rồi \"However\" giải thích vì sao."
+    },
+    {
+     "id": "p3-why-business",
+     "part": 3,
+     "question": "Why do so many young people choose to study business?",
+     "questionVi": "Vì sao nhiều người trẻ chọn học kinh doanh?",
+     "method": "cause",
+     "outline": [
+      "Nguyên nhân 1: nhiều cơ hội việc làm → dễ xin việc",
+      "Nguyên nhân 2: mơ khởi nghiệp, ảnh hưởng từ mạng xã hội",
+      "Hệ quả: cạnh tranh cao, phải có thêm kỹ năng"
+     ],
+     "lines": [
+      {
+       "role": "Nguyên nhân 1",
+       "en": [
+        "The main reason is that business graduates can work in almost every industry."
+       ],
+       "vi": "Lý do chính là sinh viên tốt nghiệp ngành kinh doanh có thể làm việc ở hầu hết mọi ngành."
+      },
+      {
+       "role": "Hệ quả 1",
+       "en": [
+        "As a result, they feel more secure about finding a job."
+       ],
+       "vi": "Kết quả là, họ cảm thấy yên tâm hơn về việc tìm việc làm.",
+       "emo": [
+        "secure"
+       ]
+      },
+      {
+       "role": "Nguyên nhân 2",
+       "en": [
+        "Another reason is that many young people dream of starting their own business after seeing successful entrepreneurs online."
+       ],
+       "vi": "Một lý do khác là nhiều người trẻ mơ ước khởi nghiệp sau khi thấy những doanh nhân thành công trên mạng."
+      },
+      {
+       "role": "Hệ quả 2",
+       "en": [
+        "However, this also means that the competition is very high, so students need extra skills to stand out."
+       ],
+       "vi": "Tuy nhiên, điều này cũng có nghĩa là sự cạnh tranh rất cao, nên sinh viên cần thêm kỹ năng để nổi bật."
+      }
+     ],
+     "why": "Nguyên nhân – hệ quả: mỗi nguyên nhân kéo theo một hệ quả, cuối cùng nêu mặt trái."
+    }
+   ]
+  },
+  {
+   "id": "city-danang",
+   "kind": "city",
+   "title": "City · Đà Nẵng, chuyến đi cùng bạn bè",
+   "cue": "Describe a city you have visited that you enjoyed.",
+   "bullets": [
+    "which city it was",
+    "how you first knew about it",
+    "what you did there",
+    "and explain how you felt about the trip"
+   ],
+   "sections": [
+    {
+     "id": "p1-hometown",
+     "part": 1,
+     "question": "Where is your hometown?",
+     "questionVi": "Quê bạn ở đâu?",
+     "method": "short",
+     "outline": [
+      "Trả lời: Hà Nội",
+      "Thêm: sống từ nhỏ, náo nhiệt"
+     ],
+     "lines": [
+      {
+       "role": "Trả lời",
+       "en": [
+        "I come from Hanoi, the capital of Vietnam."
+       ],
+       "vi": "Tôi đến từ Hà Nội, thủ đô của Việt Nam."
+      },
+      {
+       "role": "Thêm",
+       "en": [
+        "I have lived there since I was born, and I love how lively it is."
+       ],
+       "vi": "Tôi sống ở đó từ khi sinh ra, và tôi rất thích sự náo nhiệt của nó.",
+       "emo": [
+        "lively"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1-city-country",
+     "part": 1,
+     "question": "Do you prefer living in a city or in the countryside?",
+     "questionVi": "Bạn thích sống ở thành phố hay nông thôn hơn?",
+     "method": "short",
+     "outline": [
+      "Trả lời: thành phố",
+      "Lý do: tiện lợi, nhiều cơ hội; nhưng đôi khi ngột ngạt"
+     ],
+     "lines": [
+      {
+       "role": "Trả lời",
+       "en": [
+        "I prefer living in a city because everything is convenient and there are more opportunities."
+       ],
+       "vi": "Tôi thích sống ở thành phố hơn vì mọi thứ đều tiện lợi và có nhiều cơ hội hơn."
+      },
+      {
+       "role": "Nhưng",
+       "en": [
+        "However, I sometimes feel stressed because of the noise and traffic jams."
+       ],
+       "vi": "Tuy nhiên, đôi khi tôi cảm thấy căng thẳng vì tiếng ồn và tắc đường.",
+       "emo": [
+        "stressed"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1-travel",
+     "part": 1,
+     "question": "Do you like travelling?",
+     "questionVi": "Bạn có thích đi du lịch không?",
+     "method": "short",
+     "outline": [
+      "Trả lời: rất thích",
+      "Lý do: thoát khỏi áp lực, nạp lại năng lượng"
+     ],
+     "lines": [
+      {
+       "role": "Trả lời",
+       "en": [
+        "Yes, I love travelling, especially with my friends."
+       ],
+       "vi": "Có, tôi rất thích đi du lịch, đặc biệt là với bạn bè."
+      },
+      {
+       "role": "Lý do",
+       "en": [
+        "It helps me escape from the pressure of studying and I always come back feeling refreshed."
+       ],
+       "vi": "Nó giúp tôi thoát khỏi áp lực học tập và tôi luôn trở về với cảm giác sảng khoái.",
+       "emo": [
+        "refreshed"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1-beach",
+     "part": 1,
+     "question": "Do you prefer the beach or the mountains?",
+     "questionVi": "Bạn thích biển hay núi hơn?",
+     "method": "short",
+     "outline": [
+      "Trả lời: biển",
+      "Lý do: thư giãn, thích ngắm hoàng hôn"
+     ],
+     "lines": [
+      {
+       "role": "Trả lời",
+       "en": [
+        "I definitely prefer the beach."
+       ],
+       "vi": "Tôi chắc chắn thích biển hơn."
+      },
+      {
+       "role": "Lý do",
+       "en": [
+        "Listening to the waves makes me feel calm and relaxed."
+       ],
+       "vi": "Nghe tiếng sóng khiến tôi cảm thấy bình yên và thư thái.",
+       "emo": [
+        "calm",
+        "relaxed"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p2a",
+     "part": 2,
+     "question": "Which city was it and how did you know about it?",
+     "questionVi": "Đó là thành phố nào, bạn biết đến nó qua đâu?",
+     "method": "cue",
+     "outline": [
+      "Giới thiệu: Đà Nẵng, đi cùng ba người bạn hè năm ngoái",
+      "Biết qua đâu: mạng xã hội, rất nhiều ảnh biển, cầu Rồng",
+      "Cảm xúc trước chuyến đi: háo hức"
+     ],
+     "lines": [
+      {
+       "role": "Giới thiệu",
+       "en": [
+        "I would like to talk about Da Nang, a coastal city in central Vietnam, which I visited with three close friends last summer."
+       ],
+       "vi": "Tôi muốn kể về Đà Nẵng, một thành phố biển ở miền Trung Việt Nam, nơi tôi đã đến cùng ba người bạn thân vào mùa hè năm ngoái."
+      },
+      {
+       "role": "Biết qua đâu",
+       "en": [
+        "I first knew about it through social media, where I saw countless photos of its beautiful beaches and the famous Dragon Bridge."
+       ],
+       "vi": "Lần đầu tôi biết đến nó qua mạng xã hội, nơi tôi thấy vô số bức ảnh về những bãi biển đẹp và cây cầu Rồng nổi tiếng."
+      },
+      {
+       "role": "Cảm xúc",
+       "en": [
+        "Because of those pictures, I was really excited and could hardly wait for the trip."
+       ],
+       "vi": "Vì những bức ảnh đó, tôi đã rất háo hức và gần như không thể chờ đến chuyến đi.",
+       "emo": [
+        "excited"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p2b",
+     "part": 2,
+     "question": "What did you do there?",
+     "questionVi": "Bạn đã làm gì ở đó?",
+     "method": "cue",
+     "outline": [
+      "Không liệt kê địa điểm — kể hoạt động trong một ngày",
+      "Sáng sớm: dậy lúc 5 giờ, ngắm bình minh trên biển",
+      "Trưa: tắm biển, tắm nắng, ăn hải sản",
+      "Chiều: ngồi trên cát trò chuyện đến hoàng hôn"
+     ],
+     "lines": [
+      {
+       "role": "Sáng sớm",
+       "en": [
+        "What I remember most is one particular day. We woke up at five o'clock to watch the sunrise on My Khe Beach."
+       ],
+       "vi": "Điều tôi nhớ nhất là một ngày đặc biệt. Chúng tôi dậy lúc năm giờ sáng để ngắm bình minh trên biển Mỹ Khê."
+      },
+      {
+       "role": "Cảm xúc",
+       "en": [
+        "The sky slowly turned orange, and I felt completely peaceful."
+       ],
+       "vi": "Bầu trời dần chuyển sang màu cam, và tôi cảm thấy hoàn toàn bình yên.",
+       "emo": [
+        "peaceful"
+       ]
+      },
+      {
+       "role": "Trưa",
+       "en": [
+        "After that, we swam in the sea, sunbathed and had a seafood lunch at a small local restaurant."
+       ],
+       "vi": "Sau đó, chúng tôi bơi ở biển, tắm nắng và ăn trưa hải sản ở một nhà hàng địa phương nhỏ."
+      },
+      {
+       "role": "Chiều",
+       "en": [
+        "In the afternoon, we just sat on the sand and chatted until the sun went down."
+       ],
+       "vi": "Buổi chiều, chúng tôi chỉ ngồi trên cát và trò chuyện cho đến khi mặt trời lặn."
+      }
+     ]
+    },
+    {
+     "id": "p2c",
+     "part": 2,
+     "question": "How did you feel about the trip?",
+     "questionVi": "Bạn cảm thấy thế nào về chuyến đi?",
+     "method": "cue",
+     "outline": [
+      "Cảm xúc: thư giãn, sảng khoái, như nạp lại năng lượng",
+      "Lý do: tạm quên áp lực học hành, gắn kết với bạn bè",
+      "Tiếc nuối: hơi buồn khi phải về",
+      "Kết: muốn quay lại"
+     ],
+     "lines": [
+      {
+       "role": "Cảm xúc",
+       "en": [
+        "The trip made me feel truly relaxed and refreshed."
+       ],
+       "vi": "Chuyến đi khiến tôi cảm thấy thực sự thư giãn và sảng khoái.",
+       "emo": [
+        "relaxed",
+        "refreshed"
+       ]
+      },
+      {
+       "role": "Lý do",
+       "en": [
+        "For a few days, I could forget all the pressure of my studies and spend quality time with my friends."
+       ],
+       "vi": "Trong vài ngày, tôi có thể quên hết áp lực học tập và dành thời gian ý nghĩa bên bạn bè."
+      },
+      {
+       "role": "Tiếc nuối",
+       "en": [
+        "I felt a bit down when we had to leave."
+       ],
+       "vi": "Tôi cảm thấy hơi buồn khi chúng tôi phải ra về.",
+       "emo": [
+        "down"
+       ]
+      },
+      {
+       "role": "Kết",
+       "en": [
+        "It was one of the most memorable trips of my life, and I am eager to go back there one day."
+       ],
+       "vi": "Đó là một trong những chuyến đi đáng nhớ nhất cuộc đời tôi, và tôi rất mong một ngày được quay lại.",
+       "emo": [
+        "memorable",
+        "eager"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p3-tourism",
+     "part": 3,
+     "question": "What are the benefits of tourism for a city?",
+     "questionVi": "Du lịch mang lại lợi ích gì cho một thành phố?",
+     "method": "essence",
+     "outline": [
+      "Bản chất: du lịch là việc người từ nơi khác đến chi tiêu",
+      "Lợi ích: tiền đổ vào khách sạn, nhà hàng, cửa hàng",
+      "Cơ chế lan rộng: tạo việc làm → thu nhập → đầu tư hạ tầng",
+      "Kết: thành phố phát triển nhanh hơn"
+     ],
+     "lines": [
+      {
+       "role": "Bản chất",
+       "en": [
+        "Basically, tourism means people from other places come and spend money in a city."
+       ],
+       "vi": "Về bản chất, du lịch nghĩa là người từ nơi khác đến và chi tiêu tiền ở một thành phố."
+      },
+      {
+       "role": "Lợi ích",
+       "en": [
+        "This money goes to local hotels, restaurants and shops."
+       ],
+       "vi": "Số tiền này đổ vào các khách sạn, nhà hàng và cửa hàng địa phương."
+      },
+      {
+       "role": "Cơ chế",
+       "en": [
+        "As these businesses grow, they create more jobs, and the government can invest in better infrastructure."
+       ],
+       "vi": "Khi các doanh nghiệp này phát triển, họ tạo ra nhiều việc làm hơn, và chính quyền có thể đầu tư vào cơ sở hạ tầng tốt hơn."
+      },
+      {
+       "role": "Kết",
+       "en": [
+        "That is why cities like Da Nang have developed so quickly."
+       ],
+       "vi": "Đó là lý do các thành phố như Đà Nẵng phát triển nhanh như vậy."
+      }
+     ],
+     "why": "Bản chất → lợi ích → cơ chế: du lịch là gì → tiền đi đâu → cơ chế lan rộng (việc làm, hạ tầng) → kết luận."
+    },
+    {
+     "id": "p3-problems",
+     "part": 3,
+     "question": "What problems can too many tourists cause?",
+     "questionVi": "Quá nhiều khách du lịch có thể gây ra vấn đề gì?",
+     "method": "cause",
+     "outline": [
+      "Nguyên nhân: quá nhiều khách cùng lúc",
+      "Hệ quả 1: rác thải, ô nhiễm bãi biển",
+      "Hệ quả 2: giá cả tăng → người dân khó khăn",
+      "Kết: cần quản lý"
+     ],
+     "lines": [
+      {
+       "role": "Nguyên nhân",
+       "en": [
+        "When too many tourists visit a city at the same time, it can cause several problems."
+       ],
+       "vi": "Khi quá nhiều khách du lịch đến một thành phố cùng lúc, điều đó có thể gây ra nhiều vấn đề."
+      },
+      {
+       "role": "Hệ quả 1",
+       "en": [
+        "The most obvious one is pollution, because beaches and streets are often full of rubbish."
+       ],
+       "vi": "Rõ ràng nhất là ô nhiễm, vì các bãi biển và đường phố thường đầy rác."
+      },
+      {
+       "role": "Hệ quả 2",
+       "en": [
+        "Moreover, prices go up, which makes life more difficult for local people."
+       ],
+       "vi": "Hơn nữa, giá cả tăng lên, điều này khiến cuộc sống của người dân địa phương khó khăn hơn."
+      },
+      {
+       "role": "Kết",
+       "en": [
+        "So the local government needs to manage tourism carefully."
+       ],
+       "vi": "Vì vậy chính quyền địa phương cần quản lý du lịch một cách cẩn thận."
+      }
+     ],
+     "why": "Nguyên nhân – hệ quả: một nguyên nhân (quá đông) dẫn đến chuỗi hệ quả (môi trường → đời sống), rồi giải pháp ngắn."
+    },
+    {
+     "id": "p3-compare",
+     "part": 3,
+     "question": "What are the differences between living in a big city and a small town?",
+     "questionVi": "Sống ở thành phố lớn và thị trấn nhỏ khác nhau thế nào?",
+     "method": "compare",
+     "outline": [
+      "Thành phố lớn: nhiều cơ hội, tiện nghi, nhưng đắt đỏ, ồn ào",
+      "Thị trấn nhỏ: yên bình, rẻ, gần gũi, nhưng ít việc làm",
+      "Kết: người trẻ thích thành phố, người già thích thị trấn"
+     ],
+     "lines": [
+      {
+       "role": "Thành phố lớn",
+       "en": [
+        "In a big city, people have more job opportunities and better services, but life is expensive and noisy."
+       ],
+       "vi": "Ở thành phố lớn, con người có nhiều cơ hội việc làm và dịch vụ tốt hơn, nhưng cuộc sống đắt đỏ và ồn ào."
+      },
+      {
+       "role": "Thị trấn nhỏ",
+       "en": [
+        "On the other hand, small towns are peaceful and cheaper, and neighbours know each other well."
+       ],
+       "vi": "Mặt khác, các thị trấn nhỏ yên bình và rẻ hơn, và hàng xóm biết rõ nhau.",
+       "emo": [
+        "peaceful"
+       ]
+      },
+      {
+       "role": "Kết",
+       "en": [
+        "So I think young people usually prefer big cities, while older people prefer small towns."
+       ],
+       "vi": "Vì vậy tôi nghĩ người trẻ thường thích thành phố lớn, còn người lớn tuổi thích thị trấn nhỏ."
+      }
+     ],
+     "why": "So sánh: đặt hai nơi cạnh nhau theo cùng tiêu chí (cơ hội, chi phí, không khí), \"On the other hand\", rồi kết luận."
+    },
+    {
+     "id": "p3-social",
+     "part": 3,
+     "question": "Why do many people choose a travel destination based on social media?",
+     "questionVi": "Vì sao nhiều người chọn điểm du lịch dựa trên mạng xã hội?",
+     "method": "example",
+     "outline": [
+      "Quan điểm: vì hình ảnh thật, dễ hình dung",
+      "Ví dụ cá nhân: tôi chọn Đà Nẵng nhờ ảnh trên mạng",
+      "Kết quả: chuyến đi đúng như mong đợi",
+      "Khái quát: mạng xã hội là cẩm nang du lịch mới"
+     ],
+     "lines": [
+      {
+       "role": "Quan điểm",
+       "en": [
+        "I think it is because social media shows real pictures, so people can imagine what a place is like."
+       ],
+       "vi": "Tôi nghĩ đó là vì mạng xã hội cho thấy những bức ảnh thật, nên mọi người có thể hình dung một nơi trông như thế nào."
+      },
+      {
+       "role": "Ví dụ",
+       "en": [
+        "In my case, I chose Da Nang after seeing hundreds of photos of its beaches online."
+       ],
+       "vi": "Trong trường hợp của tôi, tôi chọn Đà Nẵng sau khi thấy hàng trăm bức ảnh về các bãi biển của nó trên mạng."
+      },
+      {
+       "role": "Kết quả",
+       "en": [
+        "Thanks to this, the trip was exactly what I expected, and I was not disappointed at all."
+       ],
+       "vi": "Nhờ vậy, chuyến đi đúng như tôi mong đợi, và tôi không hề thất vọng.",
+       "emo": [
+        "disappointed"
+       ]
+      },
+      {
+       "role": "Khái quát",
+       "en": [
+        "This shows that social media has become a new kind of travel guide."
+       ],
+       "vi": "Điều này cho thấy mạng xã hội đã trở thành một kiểu cẩm nang du lịch mới."
+      }
+     ],
+     "why": "Chứng minh bằng ví dụ: quan điểm → ví dụ cá nhân (chọn Đà Nẵng qua mạng) → kết quả → \"This shows that…\"."
+    },
+    {
+     "id": "p3-future",
+     "part": 3,
+     "question": "How do you think cities will change in the future?",
+     "questionVi": "Bạn nghĩ các thành phố sẽ thay đổi thế nào trong tương lai?",
+     "method": "predict",
+     "outline": [
+      "Dự đoán 1: nhiều cây xanh, phương tiện điện",
+      "Dự đoán 2: công nghệ thông minh quản lý giao thông",
+      "Hệ quả: sống dễ chịu hơn"
+     ],
+     "lines": [
+      {
+       "role": "Dự đoán 1",
+       "en": [
+        "I believe cities will become greener, with more parks and electric vehicles."
+       ],
+       "vi": "Tôi tin rằng các thành phố sẽ trở nên xanh hơn, với nhiều công viên và xe điện hơn."
+      },
+      {
+       "role": "Dự đoán 2",
+       "en": [
+        "Smart technology will probably be used to control traffic and reduce traffic jams."
+       ],
+       "vi": "Công nghệ thông minh có lẽ sẽ được dùng để điều khiển giao thông và giảm tắc đường."
+      },
+      {
+       "role": "Hệ quả",
+       "en": [
+        "As a result, city life will be much more pleasant than it is now."
+       ],
+       "vi": "Kết quả là, cuộc sống thành phố sẽ dễ chịu hơn nhiều so với bây giờ.",
+       "emo": [
+        "pleasant"
+       ]
+      }
+     ],
+     "why": "Dự đoán: will / will probably cho từng thay đổi, rồi nêu hệ quả."
+    }
+   ]
+  },
+  {
+   "id": "object-computer",
+   "kind": "object",
+   "title": "Object · chiếc máy tính mua bằng tiền tiết kiệm",
+   "cue": "Describe an expensive thing you saved money to buy.",
+   "bullets": [
+    "what it is",
+    "how long you saved money for it",
+    "what you use it for",
+    "and explain how you felt when you bought it"
+   ],
+   "sections": [
+    {
+     "id": "p1-shopping",
+     "part": 1,
+     "question": "Do you like shopping?",
+     "questionVi": "Bạn có thích mua sắm không?",
+     "method": "short",
+     "outline": [
+      "Trả lời: không nhiều",
+      "Lý do: chỉ mua thứ cần, thích tiết kiệm"
+     ],
+     "lines": [
+      {
+       "role": "Trả lời",
+       "en": [
+        "Not really, I only buy things when I really need them."
+       ],
+       "vi": "Không hẳn, tôi chỉ mua đồ khi thực sự cần."
+      },
+      {
+       "role": "Lý do",
+       "en": [
+        "I prefer to save money for something important."
+       ],
+       "vi": "Tôi thích tiết kiệm tiền cho những thứ quan trọng hơn."
+      }
+     ]
+    },
+    {
+     "id": "p1-save",
+     "part": 1,
+     "question": "Is it easy for you to save money?",
+     "questionVi": "Bạn có dễ tiết kiệm tiền không?",
+     "method": "short",
+     "outline": [
+      "Trả lời: không dễ",
+      "Cách làm: đặt mục tiêu, cắt chi tiêu cà phê"
+     ],
+     "lines": [
+      {
+       "role": "Trả lời",
+       "en": [
+        "Honestly, it is not easy, because there are so many temptations."
+       ],
+       "vi": "Thật lòng thì không dễ, vì có quá nhiều cám dỗ."
+      },
+      {
+       "role": "Cách làm",
+       "en": [
+        "But when I have a clear goal, I can cut down on things like coffee and eating out."
+       ],
+       "vi": "Nhưng khi có mục tiêu rõ ràng, tôi có thể cắt giảm những thứ như cà phê và ăn ngoài."
+      }
+     ]
+    },
+    {
+     "id": "p1-technology",
+     "part": 1,
+     "question": "What electronic devices do you use every day?",
+     "questionVi": "Bạn dùng những thiết bị điện tử nào hằng ngày?",
+     "method": "short",
+     "outline": [
+      "Trả lời: điện thoại và laptop",
+      "Dùng để: học, làm thêm, liên lạc"
+     ],
+     "lines": [
+      {
+       "role": "Trả lời",
+       "en": [
+        "I use my phone and my laptop every day."
+       ],
+       "vi": "Tôi dùng điện thoại và laptop hằng ngày."
+      },
+      {
+       "role": "Dùng để",
+       "en": [
+        "I use them for studying, working and keeping in touch with my family."
+       ],
+       "vi": "Tôi dùng chúng để học, làm việc và giữ liên lạc với gia đình."
+      }
+     ]
+    },
+    {
+     "id": "p1-without",
+     "part": 1,
+     "question": "Could you live without a computer?",
+     "questionVi": "Bạn có thể sống thiếu máy tính không?",
+     "method": "short",
+     "outline": [
+      "Trả lời: khó",
+      "Lý do: việc học và việc làm thêm đều cần; mất máy là hoảng"
+     ],
+     "lines": [
+      {
+       "role": "Trả lời",
+       "en": [
+        "I don't think I could, because both my studies and my part-time job depend on it."
+       ],
+       "vi": "Tôi không nghĩ là được, vì cả việc học lẫn việc làm thêm của tôi đều phụ thuộc vào nó."
+      },
+      {
+       "role": "Cảm xúc",
+       "en": [
+        "Whenever my laptop has a problem, I feel really anxious."
+       ],
+       "vi": "Mỗi khi laptop gặp sự cố, tôi cảm thấy rất lo lắng.",
+       "emo": [
+        "anxious"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p2a",
+     "part": 2,
+     "question": "What is it and how long did you save for it?",
+     "questionVi": "Đó là gì, bạn tiết kiệm bao lâu để mua?",
+     "method": "cue",
+     "outline": [
+      "Giới thiệu: chiếc laptop — món đồ đắt nhất tôi từng mua",
+      "Tiết kiệm: 8 tháng từ tiền làm thêm (gia sư, bán hàng online)",
+      "Cách tiết kiệm: cắt ăn ngoài, trà sữa",
+      "Cảm xúc khi tiết kiệm: có lúc nản"
+     ],
+     "lines": [
+      {
+       "role": "Giới thiệu",
+       "en": [
+        "I would like to talk about my laptop, which is the most expensive thing I have ever bought."
+       ],
+       "vi": "Tôi muốn nói về chiếc laptop của mình, món đồ đắt nhất mà tôi từng mua."
+      },
+      {
+       "role": "Tiết kiệm",
+       "en": [
+        "It cost about twenty million dong, so I had to save money from my part-time job for eight months."
+       ],
+       "vi": "Nó có giá khoảng hai mươi triệu đồng, nên tôi đã phải tiết kiệm tiền từ công việc làm thêm trong tám tháng."
+      },
+      {
+       "role": "Công việc",
+       "en": [
+        "At that time, I worked as a tutor and also sold clothes online."
+       ],
+       "vi": "Lúc đó, tôi làm gia sư và bán quần áo trên mạng."
+      },
+      {
+       "role": "Cách tiết kiệm",
+       "en": [
+        "I stopped eating out and buying bubble tea, which was quite frustrating at first."
+       ],
+       "vi": "Tôi ngừng ăn ngoài và mua trà sữa, điều này lúc đầu khá bực bội.",
+       "emo": [
+        "frustrating"
+       ]
       }
      ]
     },
@@ -481,74 +1655,88 @@
      "questionVi": "Bạn dùng nó để làm gì?",
      "method": "cue",
      "outline": [
-      "Học tập: học online, làm bài tập lập trình, viết báo cáo",
-      "Ví dụ: học Python, phân tích dữ liệu",
-      "Giải trí: xem phim, nghe nhạc cuối tuần"
+      "Công việc làm thêm: thiết kế bài đăng, quản lý đơn hàng online",
+      "Học tập: làm bài tập, thuyết trình",
+      "Nhờ máy mới: làm nhanh hơn, nhận thêm việc → thu nhập tăng"
      ],
      "lines": [
       {
+       "role": "Công việc",
+       "en": [
+        "I mainly use it for my part-time job, such as designing posts and managing online orders."
+       ],
+       "vi": "Tôi chủ yếu dùng nó cho công việc làm thêm, như thiết kế bài đăng và quản lý đơn hàng trực tuyến."
+      },
+      {
        "role": "Học tập",
        "en": [
-        "I mainly use it for my studies, such as attending online classes and doing assignments."
+        "I also use it to do assignments and prepare presentations for university."
        ],
-       "vi": "Tôi chủ yếu dùng nó cho việc học, như tham gia lớp học trực tuyến và làm bài tập."
+       "vi": "Tôi cũng dùng nó để làm bài tập và chuẩn bị thuyết trình ở trường."
       },
       {
-       "role": "Ví dụ",
+       "role": "Lợi ích",
        "en": [
-        "As I study computer science, I use it every day to write code and analyse data."
+        "Because it is much faster than my old one, I can finish my work quickly and take on more orders."
        ],
-       "vi": "Vì tôi học khoa học máy tính, tôi dùng nó hằng ngày để viết code và phân tích dữ liệu."
+       "vi": "Vì nó nhanh hơn nhiều so với chiếc cũ, tôi có thể hoàn thành công việc nhanh chóng và nhận thêm nhiều đơn hàng hơn."
       },
       {
-       "role": "Giải trí",
+       "role": "Kết quả",
        "en": [
-        "At the weekend, I also use it to watch films and listen to music to relax."
+        "As a result, my income has increased a lot."
        ],
-       "vi": "Vào cuối tuần, tôi cũng dùng nó để xem phim và nghe nhạc cho thư giãn."
+       "vi": "Kết quả là, thu nhập của tôi đã tăng lên đáng kể."
       }
      ]
     },
     {
      "id": "p2c",
      "part": 2,
-     "question": "Why is it important to you?",
-     "questionVi": "Vì sao nó quan trọng với bạn?",
+     "question": "How did you feel when you bought it?",
+     "questionVi": "Bạn cảm thấy thế nào khi mua nó?",
      "method": "cue",
      "outline": [
-      "Lý do 1: không có nó thì không học được (ngành của tôi)",
-      "Lý do 2: giúp tự học thêm, kể cả học IELTS",
-      "Kỷ niệm: món quà của bố mẹ",
-      "Kết: như một người bạn đồng hành"
+      "Lúc mua: hồi hộp, phấn khích",
+      "Cảm xúc sau: tự hào vì tự mua bằng tiền mình kiếm",
+      "Bài học: biết giá trị đồng tiền",
+      "Kết: quý chiếc máy hơn mọi món đồ khác"
      ],
      "lines": [
       {
-       "role": "Lý do 1",
+       "role": "Lúc mua",
        "en": [
-        "It is important to me because I could not complete my studies without it."
+        "When I finally walked into the shop to buy it, I was both nervous and thrilled."
        ],
-       "vi": "Nó quan trọng với tôi vì tôi không thể hoàn thành việc học nếu thiếu nó."
+       "vi": "Khi cuối cùng bước vào cửa hàng để mua nó, tôi vừa hồi hộp vừa phấn khích.",
+       "emo": [
+        "nervous",
+        "thrilled"
+       ]
       },
       {
-       "role": "Lý do 2",
+       "role": "Tự hào",
        "en": [
-        "It also helps me learn new things by myself, including preparing for the IELTS test."
+        "I felt extremely proud because I paid for it with my own money."
        ],
-       "vi": "Nó cũng giúp tôi tự học những điều mới, kể cả việc ôn thi IELTS."
+       "vi": "Tôi cảm thấy cực kỳ tự hào vì tôi đã trả bằng chính tiền của mình.",
+       "emo": [
+        "proud"
+       ]
       },
       {
-       "role": "Kỷ niệm",
+       "role": "Bài học",
        "en": [
-        "Moreover, it was a gift from my parents, so it reminds me of their support."
+        "This experience taught me the value of money and the importance of patience."
        ],
-       "vi": "Hơn nữa, nó là món quà của bố mẹ, nên nó nhắc tôi về sự ủng hộ của họ."
+       "vi": "Trải nghiệm này dạy tôi giá trị của đồng tiền và tầm quan trọng của sự kiên nhẫn."
       },
       {
        "role": "Kết",
        "en": [
-        "To me, it is like a companion that goes with me everywhere."
+        "That is why I treasure this laptop more than anything else I own."
        ],
-       "vi": "Với tôi, nó giống như một người bạn đồng hành đi cùng tôi khắp nơi."
+       "vi": "Đó là lý do tôi trân trọng chiếc laptop này hơn bất cứ thứ gì khác mà tôi có."
       }
      ]
     },
@@ -762,50 +1950,484 @@
       }
      ],
      "why": "Dự đoán: dùng will / will probably cho từng thay đổi, rồi nói hệ quả với người lao động."
-    },
+    }
+   ]
+  },
+  {
+   "id": "event-food-festival",
+   "kind": "event",
+   "title": "Event · lễ hội ẩm thực đường phố",
+   "cue": "Describe an interesting event you attended.",
+   "bullets": [
+    "what the event was",
+    "when and where it took place",
+    "what you did there",
+    "and explain how you felt about it"
+   ],
+   "sections": [
     {
-     "id": "p3-problems",
-     "part": 3,
-     "question": "What problems can spending too much time on computers cause?",
-     "questionVi": "Dùng máy tính quá nhiều có thể gây ra vấn đề gì?",
-     "method": "cause",
+     "id": "p1-food",
+     "part": 1,
+     "question": "What kind of food do you like?",
+     "questionVi": "Bạn thích loại đồ ăn nào?",
+     "method": "short",
      "outline": [
-      "Nguyên nhân: ngồi trước màn hình hàng giờ",
-      "Hệ quả sức khỏe: đau mắt, đau lưng",
-      "Hệ quả xã hội: ít gặp gỡ, nói chuyện trực tiếp → cô đơn",
-      "Kết: nên nghỉ giải lao, ra ngoài"
+      "Trả lời: đồ ăn đường phố Việt Nam",
+      "Ví dụ: bún chả, bánh mì — rẻ, ngon"
      ],
      "lines": [
       {
-       "role": "Nguyên nhân",
+       "role": "Trả lời",
        "en": [
-        "When people sit in front of a computer for hours, it can cause several problems."
+        "I am a big fan of Vietnamese street food."
        ],
-       "vi": "Khi con người ngồi trước máy tính hàng giờ, điều đó có thể gây ra nhiều vấn đề."
+       "vi": "Tôi rất mê đồ ăn đường phố Việt Nam."
       },
       {
-       "role": "Hệ quả 1",
+       "role": "Ví dụ",
        "en": [
-        "The most common one is health problems, such as sore eyes and back pain."
+        "Dishes like bun cha and banh mi are cheap, tasty and always make me feel satisfied."
        ],
-       "vi": "Phổ biến nhất là các vấn đề sức khỏe, như mỏi mắt và đau lưng."
+       "vi": "Những món như bún chả và bánh mì vừa rẻ, vừa ngon và luôn khiến tôi cảm thấy thỏa mãn.",
+       "emo": [
+        "satisfied"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1-cook",
+     "part": 1,
+     "question": "Do you like cooking?",
+     "questionVi": "Bạn có thích nấu ăn không?",
+     "method": "short",
+     "outline": [
+      "Trả lời: có, cuối tuần",
+      "Cảm xúc: thư giãn sau tuần học"
+     ],
+     "lines": [
+      {
+       "role": "Trả lời",
+       "en": [
+        "Yes, I usually cook at the weekend."
+       ],
+       "vi": "Có, tôi thường nấu ăn vào cuối tuần."
       },
       {
-       "role": "Hệ quả 2",
+       "role": "Cảm xúc",
        "en": [
-        "Moreover, they spend less time talking to people face to face, which can make them feel lonely."
+        "Cooking helps me unwind after a stressful week at university."
        ],
-       "vi": "Hơn nữa, họ dành ít thời gian nói chuyện trực tiếp với mọi người hơn, điều này có thể khiến họ cảm thấy cô đơn."
+       "vi": "Nấu ăn giúp tôi thư giãn sau một tuần học căng thẳng.",
+       "emo": [
+        "stressful"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1-festival",
+     "part": 1,
+     "question": "Do you like going to festivals?",
+     "questionVi": "Bạn có thích đi lễ hội không?",
+     "method": "short",
+     "outline": [
+      "Trả lời: có",
+      "Lý do: không khí sôi động, gặp nhiều người"
+     ],
+     "lines": [
+      {
+       "role": "Trả lời",
+       "en": [
+        "Yes, I do, especially festivals with music and food."
+       ],
+       "vi": "Có, đặc biệt là những lễ hội có âm nhạc và đồ ăn."
+      },
+      {
+       "role": "Lý do",
+       "en": [
+        "I love the lively atmosphere and the chance to meet new people."
+       ],
+       "vi": "Tôi thích bầu không khí sôi động và cơ hội gặp gỡ người mới.",
+       "emo": [
+        "lively"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1-eat-out",
+     "part": 1,
+     "question": "How often do you eat out?",
+     "questionVi": "Bạn có hay ăn ngoài không?",
+     "method": "short",
+     "outline": [
+      "Trả lời: khoảng hai lần một tuần",
+      "Thường với bạn bè"
+     ],
+     "lines": [
+      {
+       "role": "Trả lời",
+       "en": [
+        "I eat out about twice a week, usually with my friends."
+       ],
+       "vi": "Tôi ăn ngoài khoảng hai lần một tuần, thường là với bạn bè."
+      },
+      {
+       "role": "Thêm",
+       "en": [
+        "It is a good way to relax and catch up after classes."
+       ],
+       "vi": "Đó là một cách tốt để thư giãn và trò chuyện sau giờ học."
+      }
+     ]
+    },
+    {
+     "id": "p2a",
+     "part": 2,
+     "question": "What was the event and how did you know about it?",
+     "questionVi": "Đó là sự kiện gì, bạn biết đến nó qua đâu?",
+     "method": "cue",
+     "outline": [
+      "Giới thiệu: lễ hội ẩm thực đường phố ở phố đi bộ Hồ Gươm, tháng 10 năm ngoái",
+      "Biết qua đâu: bài đăng trên mạng xã hội, bạn bè chia sẻ",
+      "Đi cùng: hai người bạn thân; cảm xúc: tò mò, háo hức"
+     ],
+     "lines": [
+      {
+       "role": "Giới thiệu",
+       "en": [
+        "I would like to talk about a street food festival that I attended in Hanoi last October."
+       ],
+       "vi": "Tôi muốn kể về một lễ hội ẩm thực đường phố mà tôi đã tham dự ở Hà Nội vào tháng Mười năm ngoái."
+      },
+      {
+       "role": "Địa điểm",
+       "en": [
+        "It took place on the walking street around Hoan Kiem Lake and lasted for three days."
+       ],
+       "vi": "Nó diễn ra trên phố đi bộ quanh hồ Hoàn Kiếm và kéo dài ba ngày."
+      },
+      {
+       "role": "Biết qua đâu",
+       "en": [
+        "I first saw it on social media, where many of my friends shared photos of the colourful food stalls."
+       ],
+       "vi": "Lần đầu tôi thấy nó trên mạng xã hội, nơi nhiều bạn bè của tôi chia sẻ ảnh về những gian hàng đồ ăn đầy màu sắc."
+      },
+      {
+       "role": "Cảm xúc",
+       "en": [
+        "I was so curious that I invited two close friends to go with me."
+       ],
+       "vi": "Tôi tò mò đến mức đã rủ hai người bạn thân đi cùng.",
+       "emo": [
+        "curious"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p2b",
+     "part": 2,
+     "question": "What did you do there?",
+     "questionVi": "Bạn đã làm gì ở đó?",
+     "method": "cue",
+     "outline": [
+      "Không liệt kê — kể theo trải nghiệm: đến lúc chiều tối, đèn lồng sáng",
+      "Thử món ba miền: bánh xèo, bún bò Huế, chè",
+      "Xem đầu bếp nấu trực tiếp, chơi trò chơi",
+      "Chi tiết cảm xúc: đông người, hơi ngột ngạt nhưng vui"
+     ],
+     "lines": [
+      {
+       "role": "Không khí",
+       "en": [
+        "We arrived in the early evening, when hundreds of lanterns were lit up along the street."
+       ],
+       "vi": "Chúng tôi đến vào lúc chiều tối, khi hàng trăm chiếc đèn lồng được thắp sáng dọc con phố."
+      },
+      {
+       "role": "Hoạt động",
+       "en": [
+        "We tried dishes from all three regions of Vietnam, from crispy pancakes to spicy Hue noodle soup."
+       ],
+       "vi": "Chúng tôi thử các món ăn của cả ba miền Việt Nam, từ bánh xèo giòn đến bún bò Huế cay."
+      },
+      {
+       "role": "Hoạt động 2",
+       "en": [
+        "We also watched chefs cooking live and joined a small game to win free desserts."
+       ],
+       "vi": "Chúng tôi cũng xem các đầu bếp nấu trực tiếp và tham gia một trò chơi nhỏ để giành món tráng miệng miễn phí."
+      },
+      {
+       "role": "Cảm xúc",
+       "en": [
+        "It was extremely crowded, so I felt a little overwhelmed at first, but the atmosphere was fantastic."
+       ],
+       "vi": "Lễ hội cực kỳ đông người, nên lúc đầu tôi cảm thấy hơi choáng ngợp, nhưng bầu không khí thật tuyệt vời.",
+       "emo": [
+        "overwhelmed",
+        "fantastic"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p2c",
+     "part": 2,
+     "question": "How did you feel about it?",
+     "questionVi": "Bạn cảm thấy thế nào về nó?",
+     "method": "cue",
+     "outline": [
+      "Cảm xúc chung: thích thú, thỏa mãn",
+      "Ý nghĩa: hiểu thêm văn hóa ẩm thực ba miền",
+      "Kỷ niệm với bạn bè",
+      "Kết: mong chờ lễ hội năm sau"
+     ],
+     "lines": [
+      {
+       "role": "Cảm xúc",
+       "en": [
+        "Overall, I was absolutely delighted with the event."
+       ],
+       "vi": "Nhìn chung, tôi thực sự rất thích thú với sự kiện này.",
+       "emo": [
+        "delighted"
+       ]
+      },
+      {
+       "role": "Ý nghĩa",
+       "en": [
+        "It gave me a chance to learn more about the food culture of different regions."
+       ],
+       "vi": "Nó cho tôi cơ hội tìm hiểu thêm về văn hóa ẩm thực của các vùng miền khác nhau."
+      },
+      {
+       "role": "Kỷ niệm",
+       "en": [
+        "More importantly, I shared a wonderful evening with my best friends."
+       ],
+       "vi": "Quan trọng hơn, tôi đã có một buổi tối tuyệt vời bên những người bạn thân nhất."
       },
       {
        "role": "Kết",
        "en": [
-        "That is why I always try to take a short break every hour."
+        "I left the festival feeling full and content, and I am really looking forward to next year's event."
        ],
-       "vi": "Đó là lý do vì sao tôi luôn cố gắng nghỉ ngắn mỗi giờ."
+       "vi": "Tôi rời lễ hội với cảm giác no nê và mãn nguyện, và tôi thực sự mong chờ sự kiện năm sau.",
+       "emo": [
+        "content"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p3-why-popular",
+     "part": 3,
+     "question": "Why are food festivals so popular nowadays?",
+     "questionVi": "Vì sao lễ hội ẩm thực ngày nay lại phổ biến?",
+     "method": "cause",
+     "outline": [
+      "Nguyên nhân 1: thử nhiều món ở một nơi → tiết kiệm thời gian",
+      "Nguyên nhân 2: mạng xã hội — chụp ảnh, chia sẻ",
+      "Hệ quả: thu hút giới trẻ, ngày càng nhiều lễ hội"
+     ],
+     "lines": [
+      {
+       "role": "Nguyên nhân 1",
+       "en": [
+        "The main reason is that people can try many different dishes in one place."
+       ],
+       "vi": "Lý do chính là mọi người có thể thử nhiều món khác nhau ở cùng một nơi."
+      },
+      {
+       "role": "Hệ quả 1",
+       "en": [
+        "This saves them time and makes the experience more exciting."
+       ],
+       "vi": "Điều này giúp họ tiết kiệm thời gian và khiến trải nghiệm thú vị hơn."
+      },
+      {
+       "role": "Nguyên nhân 2",
+       "en": [
+        "Another reason is social media, because young people love taking photos of colourful food and sharing them online."
+       ],
+       "vi": "Một lý do khác là mạng xã hội, vì người trẻ thích chụp ảnh những món ăn đầy màu sắc và chia sẻ lên mạng."
+      },
+      {
+       "role": "Hệ quả 2",
+       "en": [
+        "As a result, more and more food festivals are organised every year."
+       ],
+       "vi": "Kết quả là, ngày càng có nhiều lễ hội ẩm thực được tổ chức mỗi năm."
       }
      ],
-     "why": "Nguyên nhân – hệ quả: một nguyên nhân dẫn đến chuỗi hệ quả (sức khỏe → xã hội), cuối cùng là cách bạn tự xử lý."
+     "why": "Nguyên nhân – hệ quả: mỗi nguyên nhân đi kèm hệ quả của nó."
+    },
+    {
+     "id": "p3-traditional",
+     "part": 3,
+     "question": "Do young people today still like traditional food?",
+     "questionVi": "Người trẻ ngày nay có còn thích đồ ăn truyền thống không?",
+     "method": "counter",
+     "outline": [
+      "Ý kiến phổ biến: người trẻ chỉ thích đồ ăn nhanh, đồ Tây",
+      "Phản biện: vẫn yêu món truyền thống, chỉ là theo cách mới",
+      "Ví dụ: quán bún chả, phở luôn đông người trẻ",
+      "Kết luận: món truyền thống vẫn có chỗ đứng"
+     ],
+     "lines": [
+      {
+       "role": "Ý kiến phổ biến",
+       "en": [
+        "Some people say that young people only like fast food and Western dishes."
+       ],
+       "vi": "Một số người cho rằng người trẻ chỉ thích đồ ăn nhanh và các món phương Tây."
+      },
+      {
+       "role": "Phản biện",
+       "en": [
+        "However, I believe they still love traditional food, but they enjoy it in new ways."
+       ],
+       "vi": "Tuy nhiên, tôi tin rằng họ vẫn yêu thích đồ ăn truyền thống, chỉ là họ thưởng thức nó theo những cách mới."
+      },
+      {
+       "role": "Ví dụ",
+       "en": [
+        "For example, many modern pho restaurants in Hanoi are always full of students."
+       ],
+       "vi": "Ví dụ, nhiều quán phở hiện đại ở Hà Nội lúc nào cũng đông sinh viên."
+      },
+      {
+       "role": "Kết luận",
+       "en": [
+        "So traditional food is still an important part of young people's lives."
+       ],
+       "vi": "Vì vậy đồ ăn truyền thống vẫn là một phần quan trọng trong cuộc sống của người trẻ."
+      }
+     ],
+     "why": "Phản biện: \"Some people say… However, I believe…\", có ví dụ, rồi kết luận."
+    },
+    {
+     "id": "p3-events-benefit",
+     "part": 3,
+     "question": "What are the benefits of public events for a community?",
+     "questionVi": "Các sự kiện công cộng mang lại lợi ích gì cho cộng đồng?",
+     "method": "aspects",
+     "outline": [
+      "Quan điểm: nhiều lợi ích",
+      "Khía cạnh kinh tế: người bán hàng tăng thu nhập, thu hút du khách",
+      "Khía cạnh xã hội: gắn kết mọi người, giữ gìn văn hóa",
+      "Kết: nên tổ chức thường xuyên hơn"
+     ],
+     "lines": [
+      {
+       "role": "Quan điểm",
+       "en": [
+        "I think public events bring many benefits to a community."
+       ],
+       "vi": "Tôi nghĩ các sự kiện công cộng mang lại nhiều lợi ích cho cộng đồng."
+      },
+      {
+       "role": "Khía cạnh 1",
+       "en": [
+        "Economically, local sellers can earn more money, and the events attract tourists."
+       ],
+       "vi": "Về kinh tế, người bán hàng địa phương có thể kiếm thêm tiền, và các sự kiện thu hút du khách."
+      },
+      {
+       "role": "Khía cạnh 2",
+       "en": [
+        "Socially, they bring people together and help to preserve local culture."
+       ],
+       "vi": "Về xã hội, chúng gắn kết mọi người và giúp giữ gìn văn hóa địa phương."
+      },
+      {
+       "role": "Kết",
+       "en": [
+        "So I believe cities should organise them more often."
+       ],
+       "vi": "Vì vậy tôi tin rằng các thành phố nên tổ chức chúng thường xuyên hơn."
+      }
+     ],
+     "why": "Quan điểm + các khía cạnh: kinh tế → xã hội → câu kết."
+    },
+    {
+     "id": "p3-compare-home",
+     "part": 3,
+     "question": "Is eating at a festival different from eating at home?",
+     "questionVi": "Ăn ở lễ hội có khác ăn ở nhà không?",
+     "method": "compare",
+     "outline": [
+      "Ở lễ hội: đa dạng, sôi động, nhưng đắt và đông",
+      "Ở nhà: rẻ, sạch, ấm cúng",
+      "Kết: mỗi kiểu có giá trị riêng"
+     ],
+     "lines": [
+      {
+       "role": "Ở lễ hội",
+       "en": [
+        "At a festival, there is a wide variety of food and a lively atmosphere, but it is often expensive and crowded."
+       ],
+       "vi": "Ở lễ hội, có rất nhiều món ăn đa dạng và không khí sôi động, nhưng thường đắt và đông đúc."
+      },
+      {
+       "role": "Ở nhà",
+       "en": [
+        "On the other hand, eating at home is cheaper and healthier, and it feels cosy."
+       ],
+       "vi": "Mặt khác, ăn ở nhà rẻ hơn, lành mạnh hơn, và có cảm giác ấm cúng.",
+       "emo": [
+        "cosy"
+       ]
+      },
+      {
+       "role": "Kết",
+       "en": [
+        "So I think both of them have their own value."
+       ],
+       "vi": "Vì vậy tôi nghĩ mỗi kiểu đều có giá trị riêng."
+      }
+     ],
+     "why": "So sánh: cùng tiêu chí (đa dạng, giá, không khí), \"On the other hand\", rồi kết luận."
+    },
+    {
+     "id": "p3-future-food",
+     "part": 3,
+     "question": "How do you think people's eating habits will change in the future?",
+     "questionVi": "Bạn nghĩ thói quen ăn uống sẽ thay đổi thế nào trong tương lai?",
+     "method": "predict",
+     "outline": [
+      "Dự đoán 1: đặt đồ ăn qua ứng dụng nhiều hơn",
+      "Dự đoán 2: quan tâm sức khỏe, ăn nhiều rau hơn",
+      "Hệ quả: nhà hàng phải thay đổi thực đơn"
+     ],
+     "lines": [
+      {
+       "role": "Dự đoán 1",
+       "en": [
+        "I think more people will order food through apps because they are busier."
+       ],
+       "vi": "Tôi nghĩ sẽ có nhiều người đặt đồ ăn qua ứng dụng hơn vì họ bận rộn hơn."
+      },
+      {
+       "role": "Dự đoán 2",
+       "en": [
+        "At the same time, people will probably pay more attention to their health and eat more vegetables."
+       ],
+       "vi": "Đồng thời, mọi người có lẽ sẽ quan tâm hơn đến sức khỏe và ăn nhiều rau hơn."
+      },
+      {
+       "role": "Hệ quả",
+       "en": [
+        "As a result, restaurants will need to offer healthier menus."
+       ],
+       "vi": "Kết quả là, các nhà hàng sẽ cần đưa ra thực đơn lành mạnh hơn."
+      }
+     ],
+     "why": "Dự đoán: will / will probably, rồi nêu hệ quả."
     }
    ]
   }

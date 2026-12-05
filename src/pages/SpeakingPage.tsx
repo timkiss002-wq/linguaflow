@@ -7,7 +7,7 @@ import { PageHeader } from '@/components/PageHeader';
 import { Button } from '@/components/ui/button';
 import { useSpeech } from '@/features/audio/useSpeech';
 import { OutlineOrder } from '@/features/speaking/OutlineOrder';
-import { SpeakRunner } from '@/features/speaking/SpeakRunner';
+import { Highlight, SpeakRunner } from '@/features/speaking/SpeakRunner';
 import { METHODS, STEPS, TOPICS, progressOf, saveStep, sectionDone, stepPoints, topicById, topicProgress, type SpeakSection, type SpeakTopic, type Step } from '@/lib/speaking';
 import { cn } from '@/lib/utils';
 import { award } from '@/lib/writing-daily';
@@ -70,7 +70,7 @@ function Hub() {
         </h2>
         <ul className="grid gap-2 text-sm md:grid-cols-2">
           {Object.entries(METHODS)
-            .filter(([k]) => k !== 'cue')
+            .filter(([k]) => k !== 'cue' && k !== 'short')
             .map(([k, m]) => (
               <li key={k}>
                 <b>{m.name}:</b> <span className="text-muted-foreground">{m.how}</span>
@@ -83,7 +83,7 @@ function Hub() {
 }
 
 function TopicView({ topic }: { topic: SpeakTopic }) {
-  const parts = [2, 3] as const;
+  const parts = [1, 2, 3] as const;
   return (
     <div className="mx-auto max-w-3xl space-y-5">
       <Link to="/speaking" className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground hover:underline">
@@ -114,7 +114,7 @@ function TopicView({ topic }: { topic: SpeakTopic }) {
       {parts.map((part) => (
         <section key={part} className="space-y-2" aria-labelledby={`part-${part}`}>
           <h2 id={`part-${part}`} className="text-sm font-semibold">
-            {part === 2 ? 'Part 2 · câu trả lời mẫu chia theo gợi ý' : 'Part 3 · mỗi câu hỏi một phương pháp tư duy'}
+            {part === 1 ? 'Part 1 · câu hỏi ngắn' : part === 2 ? 'Part 2 · câu trả lời mẫu chia theo gợi ý' : 'Part 3 · mỗi câu hỏi một phương pháp tư duy'}
           </h2>
           <ul className="space-y-2">
             {topic.sections
@@ -226,8 +226,13 @@ function Practice({ topic, section }: { topic: SpeakTopic; section: SpeakSection
             Cuối cùng: đọc to cả câu trả lời 2–3 lần, rồi thử nói lại theo dàn ý mà không nhìn
           </h2>
           <p className="leading-relaxed" lang="en">
-            {full}
+            {section.lines.map((l, i) => (
+              <span key={i}>
+                <Highlight text={l.en[0]!} words={l.emo} />{' '}
+              </span>
+            ))}
           </p>
+          {section.lines.some((l) => l.emo?.length) && <p className="text-xs text-muted-foreground">Từ tô vàng: tính từ cảm xúc — nhớ đưa cảm nhận cá nhân vào bài nói.</p>}
           <Button size="sm" variant="outline" onClick={() => speech.play('full', full, speech.defaultRate)}>
             <Volume2 /> Nghe cả câu trả lời
           </Button>

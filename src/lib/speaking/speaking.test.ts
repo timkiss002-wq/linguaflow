@@ -3,9 +3,11 @@ import { METHODS, TOPICS, checkDictation, checkSpeakTranslation, dictationRate, 
 
 describe('Speaking content', () => {
   it('has the person (volunteer) and object (computer) topics, Part 2 and Part 3, every Part 3 thinking method used', () => {
-    expect(TOPICS.map((t) => t.id)).toEqual(['person-volunteer', 'object-computer']);
+    expect(TOPICS.map((t) => t.id)).toEqual(['person-volunteer', 'education-business', 'city-danang', 'object-computer', 'event-food-festival']);
     for (const t of TOPICS) {
+      expect(t.sections.filter((s) => s.part === 1).length, t.id).toBeGreaterThanOrEqual(4);
       expect(t.sections.filter((s) => s.part === 2).length, t.id).toBe(3);
+      expect(t.sections.filter((s) => s.part === 2).some((s) => s.lines.some((l) => l.emo?.length)), t.id).toBe(true);
       expect(t.sections.filter((s) => s.part === 3).length, t.id).toBeGreaterThanOrEqual(5);
       for (const s of t.sections) {
         expect(METHODS[s.method], s.id).toBeDefined();
@@ -31,7 +33,7 @@ describe('Speaking content', () => {
   });
 
   it('a wrong word fails the dictation but a missing full stop does not', () => {
-    const l = TOPICS[0]!.sections[0]!.lines[0]!;
+    const l = TOPICS[0]!.sections.find((s) => s.id === 'p2a')!.lines[0]!;
     expect(checkDictation(l, 'I would like to talk about Minh who is the leader of a volunteer group').isCorrect).toBe(true);
     expect(checkDictation(l, 'I would like to talk about Minh who is the leader of a football team').isCorrect).toBe(false);
   });
