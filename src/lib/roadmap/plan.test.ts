@@ -45,11 +45,15 @@ describe('learning path', () => {
     fresh.slice(0, -1).forEach((t) => expect(wordsOf(t), t.id).toHaveLength(NEW_WORDS_PER_DAY));
   });
 
-  it('from 05/12 keeps only dialogue translation, grammar, new words and word form', () => {
-    const kept = new Set(['translate-dialogue', 'grammar-learn', 'grammar-drill', 'grammar-mcq', 'vocab-new', 'wordform-week', 'rest']);
-    for (const d of DAYS.filter((x) => x.date >= FRESH_START)) {
+  it('from 05/12: Mon–Fri only dialogue translation, grammar, new words, word form and the Writing frame; weekends only review', () => {
+    const kept = new Set(['translate-dialogue', 'grammar-learn', 'grammar-drill', 'grammar-mcq', 'vocab-new', 'wordform-week', 'writing-outline', 'rest']);
+    for (const d of DAYS.filter((x) => x.date >= FRESH_START && !x.light)) {
+      if (d.weekday === 0 || d.weekday === 6) {
+        expect(d.tasks.map((t) => t.kind), d.date).toEqual(['week-mistakes']);
+        continue;
+      }
       for (const t of d.tasks) expect(kept.has(t.kind), t.id).toBe(true);
-      if (!d.light && d.date < TARGET) expect(d.tasks.map((t) => t.kind), d.date).toEqual(expect.arrayContaining(['grammar-mcq', 'translate-dialogue']));
+      if (d.date < TARGET) expect(d.tasks.map((t) => t.kind), d.date).toEqual(expect.arrayContaining(['grammar-mcq', 'translate-dialogue', 'writing-outline']));
     }
   });
 

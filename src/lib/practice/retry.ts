@@ -115,3 +115,9 @@ export function saveRun(id: string, st: RunState) {
     /* private mode */
   }
 }
+
+/** The saved run of an exercise as it is, without checking its sentences (weekend review of the week's mistakes). */
+export function readRunRaw(id: string): RunState | undefined {
+  const st = readAll()[id];
+  return st && st.first && Array.isArray(st.fixed) ? st : undefined;
+}

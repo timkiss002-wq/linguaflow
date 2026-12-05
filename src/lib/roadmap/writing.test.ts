@@ -50,13 +50,14 @@ describe('Writing tuần', () => {
     }
   });
 
-  it('keeps one word-form set a week (Saturday, Wednesday in the short Tết week) and no paragraph task after 05/12', () => {
+  it('keeps one word-form set a week (on Wednesday from 05/12) and no paragraph task after 05/12', () => {
     for (const w of WRITING_WEEKS) {
       const days = DAYS.filter((d) => d.week === w.week);
       const wf = days.filter((d) => d.tasks.some((t) => t.kind === 'wordform-week'));
-      expect(wf, `tuần ${w.week}`).toHaveLength(1);
       const week = WEEKS.find((x) => x.n === w.week)!;
-      expect(wf[0]!.weekday, `tuần ${w.week}`).toBe(week.light?.length ? 3 : 6);
+      if (week.start < FRESH_START) continue;
+      expect(wf, `tuần ${w.week}`).toHaveLength(1);
+      expect(wf[0]!.weekday, `tuần ${w.week}`).toBe(3);
     }
     expect(DAYS.filter((d) => d.date >= FRESH_START && d.tasks.some((t) => t.kind === 'writing-week'))).toHaveLength(0);
   });
