@@ -24,7 +24,7 @@ describe('SpeakRunner', () => {
     fireEvent.click(screen.getByRole('button', { name: /Câu tiếp/ }));
     type('They are useful.');
     fireEvent.click(screen.getByRole('button', { name: /Xong/ }));
-    expect(onFinish).toHaveBeenCalledWith(1, 2);
+    expect(onFinish).toHaveBeenCalledWith(1, 2, [0]);
   });
 
   it('dictation shows the speed and a listen button, not the Vietnamese, before answering', () => {

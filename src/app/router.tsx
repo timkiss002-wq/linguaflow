@@ -48,6 +48,7 @@ const TranslateDialoguePage = lazy(() => import('@/pages/TranslateDialoguePage')
 const WritingDailyPage = lazy(() => import('@/pages/WritingDailyPage'));
 const WritingHubPage = lazy(() => import('@/pages/WritingHubPage'));
 const SpeakingPage = lazy(() => import('@/pages/SpeakingPage'));
+const SpeakingDayPage = lazy(() => import('@/pages/SpeakingDayPage'));
 const WeekMistakesPage = lazy(() => import('@/pages/WeekMistakesPage'));
 const TranslateStoryPage = lazy(() => import('@/pages/TranslateStoryPage'));
 const GrammarReviewPage = lazy(() => import('@/pages/GrammarReviewPage'));
@@ -106,6 +107,7 @@ export const router = createBrowserRouter([
           { path: '/viet-bai/:date', element: page(<WritingDailyPage />) },
           { path: '/luyen-viet', element: page(<WritingHubPage />) },
           { path: '/speaking', element: page(<SpeakingPage />) },
+          { path: '/speaking-hom-nay/:date', element: page(<SpeakingDayPage />) },
           { path: '/speaking/:topicId', element: page(<SpeakingPage />) },
           { path: '/speaking/:topicId/:sectionId', element: page(<SpeakingPage />) },
           { path: '/luyen-viet/:essayId', element: page(<WritingDailyPage />) },

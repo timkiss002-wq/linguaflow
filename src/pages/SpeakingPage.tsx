@@ -1,6 +1,6 @@
-import { ArrowLeft, ArrowRight, Brain, CheckCircle2, Circle, Mic, Volume2 } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Brain, CalendarClock, CheckCircle2, Circle, Eye, Mic, Repeat, Volume2 } from 'lucide-react';
 import { useState } from 'react';
-import { Link, useParams } from 'react-router-dom';
+import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { toast } from 'sonner';
 import { EmptyState } from '@/components/EmptyState';
 import { PageHeader } from '@/components/PageHeader';
@@ -11,10 +11,13 @@ import { SpeakRunner } from '@/features/speaking/SpeakRunner';
 import { METHODS, STEPS, TOPICS, progressOf, saveStep, sectionDone, stepPoints, topicById, topicProgress, type SpeakSection, type SpeakTopic, type Step } from '@/lib/speaking';
 import { cn } from '@/lib/utils';
 import { award } from '@/lib/writing-daily';
+import { todayKey } from '@/lib/roadmap/plan';
+import { clearWrong, markLearned, markReviewed, nextReview, recordWrong, stageOf, wrongLines, INTERVALS } from '@/lib/speaking/srs';
 
 /** /speaking — topics · /speaking/:topicId — cue card and questions · /speaking/:topicId/:sectionId — the 3 steps of one answer. */
 export default function SpeakingPage() {
   const { topicId, sectionId } = useParams();
+  const [search] = useSearchParams();
   if (!topicId) return <Hub />;
   const topic = topicById(topicId);
   if (!topic)
@@ -29,7 +32,9 @@ export default function SpeakingPage() {
         }
       />
     );
+  if (sectionId === 'on-tap-chu-de') return <TopicReview topic={topic} />;
   const section = sectionId ? topic.sections.find((s) => s.id === sectionId) : undefined;
+  if (section && search.has('on-tap')) return <Review key={section.id} topic={topic} section={section} />;
   return section ? <Practice key={section.id} topic={topic} section={section} /> : <TopicView topic={topic} />;
 }
 
@@ -96,6 +101,16 @@ function TopicView({ topic }: { topic: SpeakTopic }) {
           ))}
         </ul>
       </header>
+      {topicProgress(topic).done === topicProgress(topic).total && (
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-success/40 bg-success/5 p-4">
+          <p className="text-sm font-medium">Đã học xong cả chủ đề — tự nói lại toàn bộ để ôn.</p>
+          <Button asChild>
+            <Link to={`/speaking/${topic.id}/on-tap-chu-de`}>
+              <Repeat /> Ôn cả chủ đề
+            </Link>
+          </Button>
+        </div>
+      )}
       {parts.map((part) => (
         <section key={part} className="space-y-2" aria-labelledby={`part-${part}`}>
           <h2 id={`part-${part}`} className="text-sm font-semibold">
@@ -116,6 +131,7 @@ function TopicView({ topic }: { topic: SpeakTopic }) {
                         </span>
                         <span className="block text-xs text-muted-foreground">
                           {METHODS[s.method].name} · {STEPS.filter((x) => pr[x.id]).length}/3 bước
+                          {nextReview(`${topic.id}:${s.id}`) && ` · ôn lần ${stageOf(`${topic.id}:${s.id}`) + 1}/${INTERVALS.length} ngày ${nextReview(`${topic.id}:${s.id}`)!.slice(8, 10)}/${nextReview(`${topic.id}:${s.id}`)!.slice(5, 7)}`}
                         </span>
                       </span>
                       <ArrowRight className="mt-0.5 size-4 shrink-0 text-muted-foreground" aria-hidden />
@@ -140,8 +156,11 @@ function Practice({ topic, section }: { topic: SpeakTopic; section: SpeakSection
   const nextSection = topic.sections[idx + 1];
   const full = section.lines.map((l) => l.en[0]).join(' ');
 
-  const finish = (s: Step) => (score: number, total: number) => {
+  const finish = (s: Step) => (score: number, total: number, wrong: number[] = []) => {
     saveStep(topic.id, section.id, s, score, total);
+    const key = `${topic.id}:${section.id}`;
+    recordWrong(key, wrong, todayKey());
+    if (sectionDone(topic.id, section.id)) markLearned(key, todayKey());
     const got = award(`speak:${topic.id}:${section.id}:${s}`, { sentences: score * 5, done: 10, perfect: 0, streak: 0, total: stepPoints(score) });
     if (got) toast.success(`+${got} điểm`, { description: `${score}/${total} đúng ngay lần đầu` });
     setRound((n) => n + 1);
@@ -214,6 +233,123 @@ function Practice({ topic, section }: { topic: SpeakTopic; section: SpeakSection
           </Button>
         </section>
       )}
+    </div>
+  );
+}
+
+/**
+ * A review of a learned answer (1, 3, 7, 14 days after): order the outline again, then listen and type the
+ * sentences that were wrong before (all of them if none was wrong). Sentences right now leave the mistake list.
+ */
+function Review({ topic, section }: { topic: SpeakTopic; section: SpeakSection }) {
+  const key = `${topic.id}:${section.id}`;
+  const before = wrongLines(key);
+  const idx = before.length ? before : section.lines.map((_, i) => i);
+  const [step, setStep] = useState<'think' | 'listen' | 'done'>('think');
+  const due = nextReview(key);
+  const today = todayKey();
+  const finishListen = (score: number, _total: number, wrong: number[]) => {
+    const wrongReal = wrong.map((w) => idx[w]!);
+    clearWrong(key, idx.filter((i) => !wrongReal.includes(i)));
+    if (due && due <= today) markReviewed(key, today);
+    const got = award(`speak-review:${key}:${stageOf(key)}`, { sentences: score * 5, done: 10, perfect: 0, streak: 0, total: stepPoints(score) });
+    if (got) toast.success(`+${got} điểm ôn tập`);
+    setStep('done');
+  };
+  return (
+    <div className="mx-auto max-w-3xl space-y-5">
+      <Link to={`/speaking/${topic.id}`} className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground hover:underline">
+        <ArrowLeft className="size-3.5" aria-hidden /> {topic.title}
+      </Link>
+      <header>
+        <p className="flex items-center gap-1.5 text-xs font-medium text-muted-foreground">
+          <CalendarClock className="size-3.5" aria-hidden /> Ôn lại · lần {Math.min(stageOf(key) + 1, INTERVALS.length)}/{INTERVALS.length} · {METHODS[section.method].name}
+        </p>
+        <h1 className="mt-1 text-2xl font-bold tracking-tight" lang="en">
+          {section.question}
+        </h1>
+        <p className="text-sm text-muted-foreground">{section.questionVi}</p>
+      </header>
+      {step === 'think' && <OutlineOrder section={{ ...section, key: `${key}:review` }} onDone={() => setStep('listen')} />}
+      {step === 'think' && (
+        <p className="text-xs text-muted-foreground">Xếp xong dàn ý sẽ sang phần nghe và gõ lại {before.length ? `${before.length} câu từng sai` : 'cả câu trả lời'}.</p>
+      )}
+      {step === 'listen' && <SpeakRunner lines={idx.map((i) => section.lines[i]!)} mode="listen" onFinish={finishListen} />}
+      {step === 'done' && (
+        <section className="space-y-2 rounded-xl border border-success/40 bg-success/5 p-4">
+          <p className="flex items-center gap-1.5 font-semibold">
+            <CheckCircle2 className="size-5 text-success" aria-hidden /> Đã ôn xong{nextReview(key) ? ` · lần ôn tiếp: ${nextReview(key)!.slice(8, 10)}/${nextReview(key)!.slice(5, 7)}` : ' · đã thuộc câu trả lời này'}
+          </p>
+          <p className="text-sm">Đọc to cả câu trả lời một lần nữa:</p>
+          <p className="leading-relaxed" lang="en">
+            {section.lines.map((l) => l.en[0]).join(' ')}
+          </p>
+        </section>
+      )}
+    </div>
+  );
+}
+
+/** "Ôn cả chủ đề": every question with its outline hidden; say the whole answer, then check against the model. */
+function TopicReview({ topic }: { topic: SpeakTopic }) {
+  const speech = useSpeech('en');
+  const [open, setOpen] = useState<Record<string, 'outline' | 'answer' | undefined>>({});
+  const [said, setSaid] = useState<string[]>([]);
+  return (
+    <div className="mx-auto max-w-3xl space-y-5">
+      <Link to={`/speaking/${topic.id}`} className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground hover:underline">
+        <ArrowLeft className="size-3.5" aria-hidden /> {topic.title}
+      </Link>
+      <header>
+        <h1 className="text-2xl font-bold tracking-tight">Ôn cả chủ đề</h1>
+        <p className="mt-1 text-sm text-muted-foreground">
+          Với từng câu hỏi: tự nói câu trả lời thành tiếng (nhớ phương pháp tư duy). Bí thì mở dàn ý; nói xong mở câu trả lời mẫu để so. Đánh dấu những câu đã nói trôi chảy.
+        </p>
+        <p className="mt-1 text-sm font-medium tabular-nums">
+          Đã nói được {said.length}/{topic.sections.length}
+        </p>
+      </header>
+      <ol className="space-y-3">
+        {topic.sections.map((s, n) => {
+          const k = s.id;
+          return (
+            <li key={k} className="space-y-2 rounded-xl border bg-card p-4">
+              <p className="text-xs text-muted-foreground">
+                {n + 1}. Part {s.part} · {METHODS[s.method].name}
+              </p>
+              <p className="font-medium" lang="en">
+                {s.question}
+              </p>
+              <div className="flex flex-wrap gap-2">
+                <Button size="sm" variant="outline" onClick={() => setOpen((o) => ({ ...o, [k]: o[k] === 'outline' ? undefined : 'outline' }))}>
+                  <Brain /> Dàn ý
+                </Button>
+                <Button size="sm" variant="outline" onClick={() => setOpen((o) => ({ ...o, [k]: o[k] === 'answer' ? undefined : 'answer' }))}>
+                  <Eye /> Câu trả lời mẫu
+                </Button>
+                <Button size="sm" variant="ghost" onClick={() => speech.play(k, s.lines.map((l) => l.en[0]).join(' '), speech.defaultRate)}>
+                  <Volume2 /> Nghe
+                </Button>
+                <Button size="sm" variant={said.includes(k) ? 'default' : 'ghost'} onClick={() => setSaid((x) => (x.includes(k) ? x.filter((y) => y !== k) : [...x, k]))} aria-pressed={said.includes(k)}>
+                  <CheckCircle2 /> Đã nói được
+                </Button>
+              </div>
+              {open[k] === 'outline' && (
+                <ol className="list-decimal space-y-0.5 pl-5 text-sm text-muted-foreground">
+                  {s.outline.map((o) => (
+                    <li key={o}>{o}</li>
+                  ))}
+                </ol>
+              )}
+              {open[k] === 'answer' && (
+                <p className="text-sm leading-relaxed" lang="en">
+                  {s.lines.map((l) => l.en[0]).join(' ')}
+                </p>
+              )}
+            </li>
+          );
+        })}
+      </ol>
     </div>
   );
 }

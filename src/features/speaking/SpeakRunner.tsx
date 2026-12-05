@@ -16,12 +16,13 @@ import { hintFor } from '@/lib/writing-daily';
  * mistake the sentence has to be typed correctly once before moving on.
  * listen: hear the sentence at 0.7 × the usual speed and type it · translate: write the Vietnamese line in English.
  */
-export function SpeakRunner({ lines, mode, onFinish }: { lines: SpeakLine[]; mode: 'listen' | 'translate'; onFinish: (score: number, total: number) => void }) {
+export function SpeakRunner({ lines, mode, onFinish }: { lines: SpeakLine[]; mode: 'listen' | 'translate'; onFinish: (score: number, total: number, wrong: number[]) => void }) {
   const [i, setI] = useState(0);
   const [typed, setTyped] = useState('');
   const [phase, setPhase] = useState<'answer' | 'retype' | 'right'>('answer');
   const [diff, setDiff] = useState<CompareResult | null>(null);
   const [score, setScore] = useState(0);
+  const [wrong, setWrong] = useState<number[]>([]);
   const [hint, setHint] = useState(false);
   const input = useRef<HTMLInputElement>(null);
   const speech = useSpeech('en');
@@ -35,7 +36,7 @@ export function SpeakRunner({ lines, mode, onFinish }: { lines: SpeakLine[]; mod
     // eslint-disable-next-line react-hooks/exhaustive-deps -- once per sentence
   }, [i]);
   useEffect(() => {
-    if (finished) onFinish(score, lines.length);
+    if (finished) onFinish(score, lines.length, wrong);
     // eslint-disable-next-line react-hooks/exhaustive-deps -- once at the end
   }, [finished]);
 
@@ -61,6 +62,7 @@ export function SpeakRunner({ lines, mode, onFinish }: { lines: SpeakLine[]; mod
     setDiff(d);
     if (phase === 'answer') {
       if (ok) setScore((s) => s + 1);
+      else setWrong((w) => [...w, i]);
       setPhase(ok ? 'right' : 'retype');
       if (!ok) setTyped('');
     } else if (ok) setPhase('right');
