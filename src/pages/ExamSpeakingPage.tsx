@@ -5,6 +5,7 @@ import { PracticeShell } from '@/features/practice/PracticeShell';
 import { examSpeakingKeys } from '@/lib/roadmap/progress';
 import { METHODS, STEPS, progressOf, sectionByKey, topicById } from '@/lib/speaking';
 import { dueOn, learnedOn } from '@/lib/speaking/srs';
+import { memorizedOf, unitsOf } from '@/lib/speaking/memorize';
 import { practicePassed } from '@/lib/practice/results';
 import { todayKey } from '@/lib/roadmap/plan';
 
@@ -53,6 +54,19 @@ export default function ExamSpeakingPage() {
                   );
                 })}
               </ul>
+              <div className="space-y-1.5 rounded-xl border border-dashed p-3">
+                <p className="text-sm font-semibold">Sau đó: học thuộc (chữ biến mất dần)</p>
+                <div className="flex flex-wrap gap-2">
+                  {unitsOf(topic)
+                    .filter((u) => (sp.learn.part === 'p12' ? u.part <= 2 : u.part === 3))
+                    .map((u) => (
+                      <Link key={u.id} to={`/speaking/${topic.id}/thuoc/${u.id}`} className="inline-flex items-center gap-1 rounded-full border bg-card px-3 py-1 text-sm hover:border-primary/40">
+                        {memorizedOf(topic.id, u.id) && <CheckCircle2 className="size-3.5 text-success" aria-label="đã học thuộc" />}
+                        {u.id === 'p2' ? 'Part 2 (cả bài)' : `Part ${u.part} · ${u.title.slice(0, 30)}${u.title.length > 30 ? '…' : ''}`}
+                      </Link>
+                    ))}
+                </div>
+              </div>
             </div>
           );
         }

@@ -1,4 +1,6 @@
-import { ArrowLeft, ArrowRight, Brain, CalendarClock, CheckCircle2, Circle, Eye, Mic, Repeat, Volume2 } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Brain, CalendarClock, CheckCircle2, Circle, Eye, EyeOff, Mic, Repeat, Volume2 } from 'lucide-react';
+import { Memorize } from '@/features/speaking/Memorize';
+import { memorizedOf, unitById, unitsOf } from '@/lib/speaking/memorize';
 import { useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { toast } from 'sonner';
@@ -16,7 +18,7 @@ import { clearWrong, markLearned, markReviewed, nextReview, recordWrong, stageOf
 
 /** /speaking — topics · /speaking/:topicId — cue card and questions · /speaking/:topicId/:sectionId — the 3 steps of one answer. */
 export default function SpeakingPage() {
-  const { topicId, sectionId } = useParams();
+  const { topicId, sectionId, unitId } = useParams();
   const [search] = useSearchParams();
   if (!topicId) return <Hub />;
   const topic = topicById(topicId);
@@ -32,6 +34,10 @@ export default function SpeakingPage() {
         }
       />
     );
+  if (unitId) {
+    const unit = unitById(topic.id, unitId);
+    if (unit) return <MemorizePage key={unit.id} topic={topic} unitId={unit.id} />;
+  }
   if (sectionId === 'on-tap-chu-de') return <TopicReview topic={topic} />;
   const section = sectionId ? topic.sections.find((s) => s.id === sectionId) : undefined;
   if (section && search.has('on-tap')) return <Review key={section.id} topic={topic} section={section} />;
@@ -111,6 +117,30 @@ function TopicView({ topic }: { topic: SpeakTopic }) {
           </Button>
         </div>
       )}
+      <section className="space-y-2" aria-labelledby="memorize">
+        <h2 id="memorize" className="flex items-center gap-1.5 text-sm font-semibold">
+          <EyeOff className="size-4" aria-hidden /> Học thuộc · chữ biến mất dần
+        </h2>
+        <p className="text-xs text-muted-foreground">Lượt 1 đọc câu mẫu đầy đủ, các lượt sau chữ bị ẩn dần (30% → 60% → chữ cái đầu → chỉ còn dàn ý); bạn tự nhớ và nói to.</p>
+        <ul className="flex flex-wrap gap-2">
+          {unitsOf(topic).map((u) => {
+            const m = memorizedOf(topic.id, u.id);
+            return (
+              <li key={u.id}>
+                <Link
+                  to={`/speaking/${topic.id}/thuoc/${u.id}`}
+                  className={cn('inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-sm hover:border-primary/40', m && 'border-success/50 bg-success/5')}
+                  title={u.title}
+                >
+                  {m && <CheckCircle2 className="size-3.5 text-success" aria-label="đã học thuộc" />}
+                  {u.id === 'p2' ? 'Part 2 (cả bài)' : `Part ${u.part} · ${u.title.length > 38 ? `${u.title.slice(0, 36)}…` : u.title}`}
+                  {m && m.times > 1 && <span className="text-xs text-muted-foreground">×{m.times}</span>}
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
       {parts.map((part) => (
         <section key={part} className="space-y-2" aria-labelledby={`part-${part}`}>
           <h2 id={`part-${part}`} className="text-sm font-semibold">
@@ -233,9 +263,16 @@ function Practice({ topic, section }: { topic: SpeakTopic; section: SpeakSection
             ))}
           </p>
           {section.lines.some((l) => l.emo?.length) && <p className="text-xs text-muted-foreground">Từ tô vàng: tính từ cảm xúc — nhớ đưa cảm nhận cá nhân vào bài nói.</p>}
-          <Button size="sm" variant="outline" onClick={() => speech.play('full', full, speech.defaultRate)}>
-            <Volume2 /> Nghe cả câu trả lời
-          </Button>
+          <div className="flex flex-wrap gap-2">
+            <Button size="sm" variant="outline" onClick={() => speech.play('full', full, speech.defaultRate)}>
+              <Volume2 /> Nghe cả câu trả lời
+            </Button>
+            <Button asChild size="sm">
+              <Link to={`/speaking/${topic.id}/thuoc/${section.part === 2 ? 'p2' : section.id}`}>
+                <EyeOff /> Học thuộc (chữ biến mất dần)
+              </Link>
+            </Button>
+          </div>
         </section>
       )}
     </div>
@@ -355,6 +392,35 @@ function TopicReview({ topic }: { topic: SpeakTopic }) {
           );
         })}
       </ol>
+    </div>
+  );
+}
+
+/** /speaking/:topicId/thuoc/:unitId — learn one answer (or the whole Part 2) by heart, the text disappearing round by round. */
+function MemorizePage({ topic, unitId }: { topic: SpeakTopic; unitId: string }) {
+  const unit = unitById(topic.id, unitId)!;
+  const units = unitsOf(topic);
+  const next = units[units.findIndex((u) => u.id === unitId) + 1];
+  const [done, setDone] = useState(false);
+  return (
+    <div className="mx-auto max-w-3xl space-y-5">
+      <Link to={`/speaking/${topic.id}`} className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground hover:underline">
+        <ArrowLeft className="size-3.5" aria-hidden /> {topic.title}
+      </Link>
+      <header>
+        <p className="text-xs font-medium text-muted-foreground">Học thuộc · Part {unit.part}</p>
+        <h1 className="mt-1 text-2xl font-bold tracking-tight" lang="en">
+          {unit.id === 'p2' ? topic.cue : unit.title}
+        </h1>
+      </header>
+      <Memorize unit={unit} onDone={() => setDone(true)} />
+      {done && next && (
+        <Button asChild autoFocus>
+          <Link to={`/speaking/${topic.id}/thuoc/${next.id}`}>
+            Học thuộc câu tiếp <ArrowRight />
+          </Link>
+        </Button>
+      )}
     </div>
   );
 }
