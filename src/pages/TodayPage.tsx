@@ -10,6 +10,7 @@ import { useRoadmapContext } from '@/features/roadmap/useRoadmap';
 import { DAYS, START, TARGET, WEEKDAY_VI, daysBetween, dayByDate, daysOfWeek, formatDay, phaseOf, toDate, todayKey, weekByNumber } from '@/lib/roadmap/plan';
 import { backlog, dayStatus, hrefFor, isStartable, lessonsOf, isDone, nextOpenDay, type Context, type DayStatus } from '@/lib/roadmap/progress';
 import { cn } from '@/lib/utils';
+import { rankOf, totalPoints } from '@/lib/writing-daily';
 
 function greeting(hour: number) {
   if (hour < 11) return 'Chào buổi sáng';
@@ -83,6 +84,9 @@ export default function TodayPage() {
               <p className="inline-flex items-center gap-1.5 rounded-full bg-warm-soft px-2.5 py-0.5 text-xs font-semibold text-warm-foreground" data-testid="streak">
                 <Flame className="size-3.5" aria-hidden /> Chuỗi {streak} ngày
               </p>
+              <Link to="/luyen-viet" className="ml-1.5 inline-flex items-center gap-1 rounded-full bg-amber-100 px-2.5 py-0.5 text-xs font-semibold text-amber-800 hover:underline dark:bg-amber-500/15 dark:text-amber-300" data-testid="writing-points">
+                {rankOf(totalPoints()).icon} {totalPoints()} điểm Writing
+              </Link>
             </div>
           </div>
 

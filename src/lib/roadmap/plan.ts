@@ -4,7 +4,6 @@ import exampleViJson from '../../../content/roadmap/example-vi.json';
 import vocabJson from '../../../content/roadmap/vocab.json';
 import writingJson from '../../../content/roadmap/writing-weeks.json';
 import svoJson from '../../../content/svo.json';
-import { outlineForIndex } from '@/lib/outline-daily';
 import type { Pos } from '@/lib/vocab/pos';
 
 /**
@@ -22,8 +21,8 @@ export type Phase = 0 | 1 | 2 | 3;
 export const PHASES: { id: Phase; name: string; short: string; from: string; to: string; goal: string }[] = [
   { id: 0, name: 'Khởi động', short: 'Khởi động', from: '2026-11-14', to: '2026-11-15', goal: 'Kiểm tra trình độ, làm quen lộ trình và sổ từ.' },
   { id: 1, name: 'Giai đoạn 1 · Nền tảng', short: 'Nền tảng', from: '2026-11-16', to: '2027-01-10', goal: '16 chủ điểm ngữ pháp theo đúng thứ tự lỗi gốc → lỗi phức tạp, 30 từ mới mỗi ngày (từ 05/12), cuối tuần chỉ ôn lỗi sai. Mục tiêu: viết câu đúng, hết lỗi số nhiều, chia động từ, trật tự từ.' },
-  { id: 2, name: 'Giai đoạn 2 · Luyện tập', short: 'Luyện tập', from: '2027-01-11', to: '2027-03-07', goal: 'Thứ Hai – thứ Sáu: 30 từ mới, trắc nghiệm ngữ pháp + word form, dịch hội thoại, khung bài Writing; word form tuần vào thứ Tư. Cuối tuần ôn lỗi sai.' },
-  { id: 3, name: 'Giai đoạn 3 · Thi thử', short: 'Thi thử', from: '2027-03-08', to: '2027-04-15', goal: 'Giữ nhịp thứ Hai – thứ Sáu: trắc nghiệm ngữ pháp + word form, dịch hội thoại, khung bài Writing. Cuối tuần ôn lỗi sai.' },
+  { id: 2, name: 'Giai đoạn 2 · Luyện tập', short: 'Luyện tập', from: '2027-01-11', to: '2027-03-07', goal: 'Thứ Hai – thứ Sáu: 30 từ mới, trắc nghiệm ngữ pháp + word form, dịch hội thoại, Writing luyện dịch; word form tuần vào thứ Tư. Cuối tuần ôn lỗi sai.' },
+  { id: 3, name: 'Giai đoạn 3 · Thi thử', short: 'Thi thử', from: '2027-03-08', to: '2027-04-15', goal: 'Giữ nhịp thứ Hai – thứ Sáu: trắc nghiệm ngữ pháp + word form, dịch hội thoại, Writing luyện dịch. Cuối tuần ôn lỗi sai.' },
 ];
 
 /** Baseline from the placement test, for the comparison after each retest. */
@@ -53,7 +52,7 @@ export type TaskKind =
   | 'linking'
   | 'questions'
   | 'argue'
-  | 'writing-outline'
+  | 'writing-daily'
   | 'week-mistakes'
   | 'reading-skill'
   | 'reading-part'
@@ -85,8 +84,8 @@ export interface Task {
   active?: { topic: string; from: number; to: number; prompt: string };
   /** grammar-fix: the error-correction items of the day, as (topic, index into that topic's list) */
   fix?: { topic: string; idx: number }[];
-  /** writing-outline: the id of the day's frame (content/daily/outlines.json) */
-  outline?: string;
+  /** writing-daily: the k-th essay of the path (Task 2 / Task 1 alternating) and which of its two days */
+  essay?: { k: number; part: 0 | 1; task: 1 | 2 };
   /** grammar-svo: today's set (labelling) and the set reused for ordering + writing */
   svo?: { set: number; prev: number };
   /** done only through the exercise itself (≥ 50 % first try, or the wrong sentences redone), not by ticking */
@@ -294,7 +293,7 @@ const vocabPerDay = (phase: Phase) => (phase === 1 ? 15 : phase === 2 ? 12 : 0);
 /**
  * From 05/12/2026 the path is cut down. Monday–Friday: everyday-dialogue translation, grammar (the topic lessons of
  * phase 1 + the daily multiple choice), 30 new words, word form (daily multiple choice + the weekly set on Wednesday)
- * and a Writing frame (Main idea + Explanation). Saturday and Sunday: no new lessons — review the week's mistakes and
+ * and Writing as translation (one essay over two days, Task 1 and Task 2 alternating). Saturday and Sunday: no new lessons — review the week's mistakes and
  * make up what is owed. Unfinished tasks of the days before 05/12 are forgiven (not owed any more).
  */
 export const FRESH_START = '2026-12-05';
@@ -305,7 +304,7 @@ function build(): Day[] {
   const days: Day[] = [];
   let cursor = 0;
   let svoN = 0;
-  let outlineN = 0;
+  let writingN = 0;
   const total = daysBetween(START, TARGET);
   for (let i = 0; i <= total; i++) {
     const date = addDays(START, i);
@@ -445,13 +444,16 @@ function build(): Day[] {
           href: `/dich-hoi-thoai/${date}`,
           gated: true,
         });
-      const outline = outlineForIndex(outlineN++);
-      add('writing-outline', {
-        title: `Khung bài Writing · ${outline.topic}`,
-        detail: 'Một đề Task 2, chỉ viết khung: câu quan điểm + Main idea và Explanation cho 2 đoạn thân bài (5 câu). Dịch Việt → Anh, có gợi ý chữ cái đầu mỗi từ. Cần đúng ngay lần đầu ≥ 50%; chưa đạt thì chỉ dịch lại câu sai.',
+      const k = Math.floor(writingN / 2);
+      const part = (writingN++ % 2) as 0 | 1;
+      const wTask: 1 | 2 = k % 2 === 0 ? 2 : 1;
+      const partLabel = wTask === 2 ? (part === 0 ? 'Intro + Body 1' : 'Body 2 + Conclusion') : part === 0 ? 'Intro + Overview + Details 1' : 'Details 2';
+      add('writing-daily', {
+        title: `Writing Task ${wTask} · ${partLabel}`,
+        detail: `Luyện dịch Việt → Anh một bài Writing hoàn chỉnh, chia 2 ngày (${part === 0 ? 'hôm nay nửa đầu, mai nửa sau' : 'hôm nay nửa sau của bài hôm trước'}). Theo đúng template của lớp, có gợi ý chữ cái đầu tùy cấp độ. Cần đúng ngay lần đầu ≥ 50%; chưa đạt thì chỉ dịch lại câu sai. Đúng ≥ 80% cả tuần thì tuần sau lên cấp.`,
         minutes: 15,
-        href: `/khung-bai/${date}`,
-        outline: outline.id,
+        href: `/viet-bai/${date}`,
+        essay: { k, part, task: wTask },
         gated: true,
       });
       if (!day.tasks.length) add('rest', { title: 'Ngày về đích', detail: 'Hôm nay không có bài.', minutes: 0 });

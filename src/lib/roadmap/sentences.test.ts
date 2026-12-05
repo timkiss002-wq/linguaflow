@@ -62,7 +62,7 @@ describe('linear unlock instead of a calendar lock', () => {
     expect(dayLock(day('2026-12-08'), ctx, today)).toBeDefined();
     for (const t of ['2026-12-05', '2026-12-06', today].flatMap((d) => lessonsOf(day(d)))) {
       if (t.kind === 'vocab-active') saveSentences(today, { text: '', manual: [], savedAt: '', passed: true });
-      else if (t.kind === 'grammar-mcq' || t.kind === 'translate-dialogue' || t.kind === 'wordform-week' || t.kind === 'writing-outline') savePractice(t.id, 10, 10);
+      else if (t.kind === 'grammar-mcq' || t.kind === 'translate-dialogue' || t.kind === 'wordform-week' || t.kind === 'writing-daily') savePractice(t.id, 10, 10);
       else if (!isDone(t, ctx)) setManualDone(t.id, true);
     }
     expect(lessonsOf(day(today)).every((t) => isDone(t, ctx))).toBe(true);

@@ -151,7 +151,7 @@ export function isDone(task: Task, ctx: Context): boolean {
     case 'linking':
     case 'questions':
     case 'argue':
-    case 'writing-outline':
+    case 'writing-daily':
     case 'week-mistakes':
       return practicePassed(task.id);
     case 'reading-p3':

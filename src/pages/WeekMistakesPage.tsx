@@ -13,7 +13,7 @@ import { weekMistakeItems, weekReviewRunKey, weekdaysBefore } from '@/lib/week-r
 
 const INTRO = (
   <>
-    Cuối tuần không học bài mới. Hôm nay: <b>làm lại các câu sai trong tuần</b> (dịch hội thoại, khung bài Writing) cho đến khi đúng, xem lại điểm ngữ pháp hay sai, rồi{' '}
+    Cuối tuần không học bài mới. Hôm nay: <b>làm lại các câu sai trong tuần</b> (dịch hội thoại, Writing) cho đến khi đúng, xem lại điểm ngữ pháp hay sai, rồi{' '}
     <b>làm bù</b> những việc còn thiếu.
   </>
 );
