@@ -180,6 +180,8 @@ function Practice({ topic, section }: { topic: SpeakTopic; section: SpeakSection
   const firstOpen = STEPS.find((s) => !progressOf(topic.id, section.id)[s.id])?.id ?? 'think';
   const [step, setStep] = useState<Step>(firstOpen);
   const [round, setRound] = useState(0);
+  /** steps the learner chose to do again; a finished step otherwise shows its result instead of starting over */
+  const [redo, setRedo] = useState<Step[]>([]);
   const speech = useSpeech('en');
   const pr = progressOf(topic.id, section.id);
   const idx = topic.sections.indexOf(section);
@@ -193,8 +195,10 @@ function Practice({ topic, section }: { topic: SpeakTopic; section: SpeakSection
     if (sectionDone(topic.id, section.id)) markLearned(key, todayKey());
     const got = award(`speak:${topic.id}:${section.id}:${s}`, { sentences: score * 5, done: 10, perfect: 0, streak: 0, total: stepPoints(score) });
     if (got) toast.success(`+${got} điểm`, { description: `${score}/${total} đúng ngay lần đầu` });
+    setRedo((r) => r.filter((x) => x !== s));
     setRound((n) => n + 1);
   };
+  const showDone = !!pr[step] && !redo.includes(step);
 
   return (
     <div className="mx-auto max-w-3xl space-y-5">
@@ -226,10 +230,22 @@ function Practice({ topic, section }: { topic: SpeakTopic; section: SpeakSection
         ))}
       </nav>
 
-      <div key={`${step}:${round}`}>
-        {step === 'think' && <OutlineOrder section={{ ...section, key: `${topic.id}:${section.id}` }} onDone={finish('think')} />}
-        {step === 'listen' && <SpeakRunner lines={section.lines} mode="listen" onFinish={finish('listen')} />}
-        {step === 'translate' && <SpeakRunner lines={section.lines} mode="translate" onFinish={finish('translate')} />}
+      {showDone && (
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-success/40 bg-success/5 p-4">
+          <p className="flex items-center gap-1.5 font-medium">
+            <CheckCircle2 className="size-5 text-success" aria-hidden /> Đã xong bước này · {pr[step]!.score}/{pr[step]!.total} câu đúng ngay lần đầu
+            {sectionDone(topic.id, section.id) && ' · xong cả câu hỏi'}
+          </p>
+          <Button variant="outline" size="sm" onClick={() => setRedo((r) => [...r, step])}>
+            <Repeat /> Làm lại bước này
+          </Button>
+        </div>
+      )}
+
+      <div key={`${step}:${round}`} hidden={showDone}>
+        {!showDone && step === 'think' && <OutlineOrder section={{ ...section, key: `${topic.id}:${section.id}` }} onDone={finish('think')} />}
+        {!showDone && step === 'listen' && <SpeakRunner lines={section.lines} mode="listen" onFinish={finish('listen')} />}
+        {!showDone && step === 'translate' && <SpeakRunner lines={section.lines} mode="translate" onFinish={finish('translate')} />}
       </div>
 
       {pr[step] && (
