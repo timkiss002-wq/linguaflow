@@ -8,6 +8,7 @@ import { StudyLanguageProvider } from '@/features/study/StudyLanguageProvider';
 import { BottomNav } from './BottomNav';
 import { isFocusRoute, sectionFor } from './nav';
 import { Rail } from './Rail';
+import { SiteSwitch } from './SiteSwitch';
 import { TopBar } from './SectionTabs';
 import { UserMenu } from './UserMenu';
 
@@ -55,7 +56,10 @@ function Shell() {
       {/* phones and tablets: logo and account on top, the areas in the bottom bar */}
       <header className="flex h-14 items-center gap-3 border-b bg-card px-4 sm:px-6 lg:hidden" data-testid="app-header">
         <Logo to="/dashboard" />
-        <div className="ml-auto w-10">
+        <div className="ml-auto">
+          <SiteSwitch />
+        </div>
+        <div className="w-10">
           <UserMenu compact />
         </div>
       </header>

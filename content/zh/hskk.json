@@ -1,0 +1,3989 @@
+{
+"$comment": "Đề nói HSKK theo cấp HSK của người học. Đề và câu gợi ý chỉ dùng từ trong sheet đến cấp đó (+ HSK1–3 cơ bản); từ ngoài có ghi chú. Từ nên dùng lấy từ sheet.",
+"prompts": [
+{
+"id": "hskk-4-01",
+"level": 4,
+"topic": "Sở thích",
+"steps": [
+{
+"vi": "Nói sở thích là gì, bắt đầu từ khi nào",
+"zh": "我的爱好是……，我从……的时候开始……"
+},
+{
+"vi": "Vì sao thích nó",
+"zh": "我之所以喜欢……，是因为……"
+},
+{
+"vi": "Hai điều nó mang lại",
+"zh": "首先，……；其次，……"
+},
+{
+"vi": "Kết lại",
+"zh": "总之，这个爱好让我的生活更丰富。"
+}
+],
+"ideas": [
+"Ví dụ chạy bộ: giảm áp lực, ngủ ngon hơn, quen thêm bạn mới",
+"Ví dụ đọc sách: tăng kiến thức, học được cách suy nghĩ"
+],
+"words": [
+{
+"hz": "放松",
+"py": "fàng sōng",
+"vi": "thư giãn",
+"level": 4
+},
+{
+"hz": "压力",
+"py": "yā lì",
+"vi": "áp lực",
+"level": 4
+},
+{
+"hz": "坚持",
+"py": "jiān chí",
+"vi": "kiên trì",
+"level": 4
+},
+{
+"hz": "丰富",
+"py": "fēng fù",
+"vi": "phong phú",
+"level": 4
+},
+{
+"hz": "积极",
+"py": "jī jí",
+"vi": "tích cực",
+"level": 4
+},
+{
+"hz": "好处",
+"py": "hǎo chù",
+"vi": "cái tốt",
+"level": 4
+},
+{
+"hz": "兴趣",
+"py": "xìngqù",
+"vi": "hứng thú",
+"level": 3
+}
+],
+"q": "你平时有什么爱好？这个爱好给你带来了什么？",
+"qvi": "Bình thường bạn có sở thích gì? Sở thích đó mang lại cho bạn điều gì?"
+},
+{
+"id": "hskk-4-02",
+"level": 4,
+"topic": "Du lịch",
+"steps": [
+{
+"vi": "Đi đâu, khi nào, với ai",
+"zh": "我最难忘的一次旅行是……年和……一起去……"
+},
+{
+"vi": "Đã làm gì, thấy gì",
+"zh": "我们参观了……，那里的景色……"
+},
+{
+"vi": "Chuyện đặc biệt xảy ra",
+"zh": "让我印象最深的是……"
+},
+{
+"vi": "Cảm nhận",
+"zh": "这次旅行让我……，我永远不会忘记。"
+}
+],
+"ideas": [
+"Cảnh đẹp, món ăn đặc sản, một lần lạc đường được người dân giúp"
+],
+"words": [
+{
+"hz": "旅行",
+"py": "lǚ xíng",
+"vi": "du lịch",
+"level": 4
+},
+{
+"hz": "景色",
+"py": "jǐng sè",
+"vi": "cảnh sắc",
+"level": 4
+},
+{
+"hz": "印象",
+"py": "yìn xiàng",
+"vi": "ấn tượng",
+"level": 4
+},
+{
+"hz": "参观",
+"py": "cān guān",
+"vi": "tham quan",
+"level": 4
+},
+{
+"hz": "导游",
+"py": "dǎo yóu",
+"vi": "hướng dẫn viên du lịch",
+"level": 4
+},
+{
+"hz": "迷路",
+"py": "mí lù",
+"vi": "lạc đường",
+"level": 4
+},
+{
+"hz": "经历",
+"py": "jīng lì",
+"vi": "trải qua, kinh qua",
+"level": 4
+}
+],
+"q": "你最难忘的一次旅行是什么时候？请谈谈这次旅行。",
+"qvi": "Chuyến du lịch khó quên nhất của bạn là khi nào? Hãy kể về chuyến đi đó."
+},
+{
+"id": "hskk-4-03",
+"level": 4,
+"topic": "Bạn bè",
+"steps": [
+{
+"vi": "Nêu quan điểm",
+"zh": "我认为，好朋友应该是……的人。"
+},
+{
+"vi": "Đặc điểm 1 + ví dụ",
+"zh": "第一，好朋友要诚实，比如……"
+},
+{
+"vi": "Đặc điểm 2 + ví dụ",
+"zh": "第二，遇到困难的时候，他会……"
+},
+{
+"vi": "Kết",
+"zh": "所以，有这样的朋友是一件很幸福的事。"
+}
+],
+"ideas": [
+"Trung thực, biết giúp đỡ, tôn trọng nhau, có chung sở thích"
+],
+"words": [
+{
+"hz": "诚实",
+"py": "chéng shí",
+"vi": "trung thực",
+"level": 4
+},
+{
+"hz": "互相",
+"py": "hù xiāng",
+"vi": "lẫn nhau",
+"level": 4
+},
+{
+"hz": "支持",
+"py": "zhī chí",
+"vi": "ủng hộ",
+"level": 4
+},
+{
+"hz": "理解",
+"py": "lǐ jiě",
+"vi": "lý giải, hiểu",
+"level": 4
+},
+{
+"hz": "尊重",
+"py": "zūn zhòng",
+"vi": "tôn trọng",
+"level": 4
+},
+{
+"hz": "共同",
+"py": "gòng tóng",
+"vi": "giống nhau",
+"level": 4
+},
+{
+"hz": "友谊",
+"py": "yǒu yì",
+"vi": "hữu nghị",
+"level": 4
+}
+],
+"q": "你觉得什么样的人可以成为好朋友？",
+"qvi": "Bạn nghĩ người như thế nào có thể trở thành bạn tốt?"
+},
+{
+"id": "hskk-4-04",
+"level": 4,
+"topic": "Học ngoại ngữ",
+"steps": [
+{
+"vi": "Cái khó nhất",
+"zh": "我觉得学习汉语最难的是……"
+},
+{
+"vi": "Vì sao khó",
+"zh": "因为……，所以我常常……"
+},
+{
+"vi": "Cách giải quyết",
+"zh": "为了解决这个问题，我……"
+},
+{
+"vi": "Kết quả + lời khuyên",
+"zh": "现在我……，我觉得只要坚持，就……"
+}
+],
+"ideas": [
+"Nhớ mặt chữ Hán, thanh điệu; cách: gõ lại chữ mỗi ngày, ôn theo lịch, nghe nhiều"
+],
+"words": [
+{
+"hz": "语法",
+"py": "yǔ fǎ",
+"vi": "ngữ pháp",
+"level": 4
+},
+{
+"hz": "词语",
+"py": "cíyǔ",
+"vi": "từ ngữ",
+"level": 3
+},
+{
+"hz": "方法",
+"py": "fāng fǎ",
+"vi": "phương pháp",
+"level": 4
+},
+{
+"hz": "坚持",
+"py": "jiān chí",
+"vi": "kiên trì",
+"level": 4
+},
+{
+"hz": "复习",
+"py": "fùxí",
+"vi": "ôn tập",
+"level": 3
+},
+{
+"hz": "预习",
+"py": "yù xí",
+"vi": "chuẩn bị trước",
+"level": 4
+},
+{
+"hz": "流利",
+"py": "liú lì",
+"vi": "lưu loát",
+"level": 4
+},
+{
+"hz": "积累",
+"py": "jī lěi",
+"vi": "tích lũy",
+"level": 4
+}
+],
+"q": "你觉得学习汉语最难的是什么？你是怎么解决的？",
+"qvi": "Bạn thấy học tiếng Trung khó nhất là gì? Bạn giải quyết thế nào?"
+},
+{
+"id": "hskk-4-05",
+"level": 4,
+"topic": "Sức khỏe",
+"steps": [
+{
+"vi": "Mở bài",
+"zh": "健康对每个人来说都很重要，我平时……"
+},
+{
+"vi": "Ăn uống",
+"zh": "在吃的方面，我……"
+},
+{
+"vi": "Vận động, ngủ nghỉ",
+"zh": "另外，我每天坚持……"
+},
+{
+"vi": "Kết",
+"zh": "我觉得只要养成好习惯，身体就会越来越好。"
+}
+],
+"ideas": [
+"Ăn ít đồ ngọt, nhiều rau; chạy bộ 30 phút; ngủ trước 11 giờ; không thức khuya"
+],
+"words": [
+{
+"hz": "健康",
+"py": "jiànkāng",
+"vi": "khỏe mạnh",
+"level": 3
+},
+{
+"hz": "养成",
+"py": "yǎng chéng",
+"vi": "nuôi dưỡng, hình thành",
+"level": 4
+},
+{
+"hz": "习惯",
+"py": "xíguàn",
+"vi": "thói quen, quen",
+"level": 3
+},
+{
+"hz": "坚持",
+"py": "jiān chí",
+"vi": "kiên trì",
+"level": 4
+},
+{
+"hz": "减肥",
+"py": "jiǎn féi",
+"vi": "giảm béo",
+"level": 4
+},
+{
+"hz": "按时",
+"py": "àn shí",
+"vi": "đúng hạn",
+"level": 4
+},
+{
+"hz": "放松",
+"py": "fàng sōng",
+"vi": "thư giãn",
+"level": 4
+}
+],
+"q": "你平时是怎么保持身体健康的？",
+"qvi": "Bình thường bạn giữ gìn sức khỏe như thế nào?"
+},
+{
+"id": "hskk-4-06",
+"level": 4,
+"topic": "Mua sắm qua mạng",
+"steps": [
+{
+"vi": "Nêu quan điểm",
+"zh": "我觉得网上购物有好处，也有缺点。"
+},
+{
+"vi": "Ưu điểm",
+"zh": "好处是……，比如……"
+},
+{
+"vi": "Nhược điểm",
+"zh": "但是，……"
+},
+{
+"vi": "Kết + lời khuyên",
+"zh": "所以，我们在网上购物的时候应该……"
+}
+],
+"ideas": [
+"Tiện, rẻ, nhiều lựa chọn; nhưng không thử được, chất lượng có khi kém, dễ mua quá nhiều"
+],
+"words": [
+{
+"hz": "购物",
+"py": "gòu wù",
+"vi": "mua sắm",
+"level": 4
+},
+{
+"hz": "方便",
+"py": "fāngbiàn",
+"vi": "thuận tiện, tiện lợi",
+"level": 3
+},
+{
+"hz": "价格",
+"py": "jià gé",
+"vi": "giá cả",
+"level": 4
+},
+{
+"hz": "质量",
+"py": "zhì liàng",
+"vi": "chất lượng",
+"level": 4
+},
+{
+"hz": "缺点",
+"py": "quē diǎn",
+"vi": "khuyết điểm",
+"level": 4
+},
+{
+"hz": "浪费",
+"py": "làng fèi",
+"vi": "lãng phí",
+"level": 4
+},
+{
+"hz": "互联网",
+"py": "hù lián wǎng",
+"vi": "mạng internet",
+"level": 4
+}
+],
+"q": "现在很多人喜欢在网上购物，你怎么看？",
+"qvi": "Bây giờ nhiều người thích mua sắm trên mạng, bạn nghĩ sao?"
+},
+{
+"id": "hskk-4-07",
+"level": 4,
+"topic": "Công việc mơ ước",
+"steps": [
+{
+"vi": "Công việc đó là gì",
+"zh": "我理想的工作是……"
+},
+{
+"vi": "Lý do 1",
+"zh": "我想做这个工作，一是因为……"
+},
+{
+"vi": "Lý do 2",
+"zh": "二是因为……"
+},
+{
+"vi": "Mình đang chuẩn bị gì",
+"zh": "为了实现这个理想，我现在……"
+}
+],
+"ideas": [
+"Lập trình viên / làm ở công ty nước ngoài; dùng được chuyên ngành, thu nhập tốt, được học hỏi"
+],
+"words": [
+{
+"hz": "理想",
+"py": "lǐ xiǎng",
+"vi": "lý tưởng",
+"level": 4
+},
+{
+"hz": "职业",
+"py": "zhí yè",
+"vi": "nghề nghiệp",
+"level": 4
+},
+{
+"hz": "专业",
+"py": "zhuān yè",
+"vi": "chuyên ngành",
+"level": 4
+},
+{
+"hz": "收入",
+"py": "shōu rù",
+"vi": "thu nhập",
+"level": 4
+},
+{
+"hz": "经验",
+"py": "jīng yàn",
+"vi": "kinh nghiệm",
+"level": 4
+},
+{
+"hz": "能力",
+"py": "néng lì",
+"vi": "năng lực",
+"level": 4
+},
+{
+"hz": "积累",
+"py": "jī lěi",
+"vi": "tích lũy",
+"level": 4
+}
+],
+"q": "你理想的工作是什么？为什么？",
+"qvi": "Công việc lý tưởng của bạn là gì? Tại sao?"
+},
+{
+"id": "hskk-4-08",
+"level": 4,
+"topic": "Điện thoại di động",
+"steps": [
+{
+"vi": "Mở bài",
+"zh": "现在手机已经成为我们生活中很重要的一部分。"
+},
+{
+"vi": "Thay đổi tích cực",
+"zh": "首先，手机让生活更方便，比如……"
+},
+{
+"vi": "Mặt tiêu cực",
+"zh": "但是，手机也带来了一些问题……"
+},
+{
+"vi": "Kết",
+"zh": "所以，我们要正确地使用手机。"
+}
+],
+"ideas": [
+"Thanh toán, học online, liên lạc; nhưng lãng phí thời gian, hại mắt, ít nói chuyện trực tiếp"
+],
+"words": [
+{
+"hz": "改变",
+"py": "gǎi biàn",
+"vi": "thay đổi",
+"level": 4
+},
+{
+"hz": "使用",
+"py": "shǐ yòng",
+"vi": "sử dụng",
+"level": 4
+},
+{
+"hz": "方便",
+"py": "fāngbiàn",
+"vi": "thuận tiện, tiện lợi",
+"level": 3
+},
+{
+"hz": "付款",
+"py": "fù kuǎn",
+"vi": "thanh toán",
+"level": 4
+},
+{
+"hz": "浪费",
+"py": "làng fèi",
+"vi": "lãng phí",
+"level": 4
+},
+{
+"hz": "联系",
+"py": "lián xì",
+"vi": "liên hệ",
+"level": 4
+},
+{
+"hz": "信息",
+"py": "xìn xī",
+"vi": "thông tin",
+"level": 4
+}
+],
+"q": "手机给我们的生活带来了哪些改变？",
+"qvi": "Điện thoại di động đã mang lại những thay đổi gì cho cuộc sống của chúng ta?"
+},
+{
+"id": "hskk-4-09",
+"level": 4,
+"topic": "Bảo vệ môi trường",
+"steps": [
+{
+"vi": "Mở bài",
+"zh": "现在环境污染越来越严重，每个人都有责任保护环境。"
+},
+{
+"vi": "Việc 1",
+"zh": "第一，我们可以少用塑料袋……"
+},
+{
+"vi": "Việc 2",
+"zh": "第二，……"
+},
+{
+"vi": "Kết",
+"zh": "只要每个人都做一点儿，我们的地球就会更美丽。"
+}
+],
+"ideas": [
+"Ít dùng túi ni lông, tiết kiệm điện nước, đi xe buýt, phân loại rác"
+],
+"words": [
+{
+"hz": "保护",
+"py": "bǎo hù",
+"vi": "che chở, bảo vệ",
+"level": 4
+},
+{
+"hz": "污染",
+"py": "wū rǎn",
+"vi": "ô nhiễm",
+"level": 4
+},
+{
+"hz": "严重",
+"py": "yán zhòng",
+"vi": "nghiêm trọng",
+"level": 4
+},
+{
+"hz": "责任",
+"py": "zé rèn",
+"vi": "trách nhiệm",
+"level": 4
+},
+{
+"hz": "节约",
+"py": "jié yuē",
+"vi": "tiết kiệm",
+"level": 4
+},
+{
+"hz": "塑料袋",
+"py": "sù liào dài",
+"vi": "túi ni lông",
+"level": 4
+},
+{
+"hz": "减少",
+"py": "jiǎn shǎo",
+"vi": "cắt giảm",
+"level": 4
+},
+{
+"hz": "地球",
+"py": "dì qiú",
+"vi": "địa cầu",
+"level": 4
+}
+],
+"q": "为了保护环境，我们每个人可以做些什么？",
+"qvi": "Để bảo vệ môi trường, mỗi người chúng ta có thể làm gì?"
+},
+{
+"id": "hskk-4-10",
+"level": 4,
+"topic": "Giao thông thành phố",
+"steps": [
+{
+"vi": "Giới thiệu chung",
+"zh": "我住在……，那里的交通……"
+},
+{
+"vi": "Vấn đề",
+"zh": "最大的问题是堵车，特别是……"
+},
+{
+"vi": "Nguyên nhân",
+"zh": "我觉得原因是……"
+},
+{
+"vi": "Giải pháp",
+"zh": "我建议……"
+}
+],
+"ideas": [
+"Hà Nội, giờ cao điểm tắc đường, xe máy nhiều; nên đi xe buýt, tàu điện"
+],
+"words": [
+{
+"hz": "交通",
+"py": "jiāo tōng",
+"vi": "giao thông",
+"level": 4
+},
+{
+"hz": "堵车",
+"py": "dǔ chē",
+"vi": "tắc đường",
+"level": 4
+},
+{
+"hz": "严重",
+"py": "yán zhòng",
+"vi": "nghiêm trọng",
+"level": 4
+},
+{
+"hz": "原因",
+"py": "yuán yīn",
+"vi": "nguyên nhân",
+"level": 4
+},
+{
+"hz": "建议",
+"py": "jiàn yì",
+"vi": "kiến nghị",
+"level": 4
+},
+{
+"hz": "乘坐",
+"py": "chéng zuò",
+"vi": "ngồi xe",
+"level": 4
+},
+{
+"hz": "污染",
+"py": "wū rǎn",
+"vi": "ô nhiễm",
+"level": 4
+}
+],
+"q": "你住的城市交通怎么样？有什么问题？",
+"qvi": "Giao thông ở thành phố bạn sống thế nào? Có vấn đề gì?"
+},
+{
+"id": "hskk-4-11",
+"level": 4,
+"topic": "Áp lực",
+"steps": [
+{
+"vi": "Áp lực đến từ đâu",
+"zh": "我的压力主要来自……"
+},
+{
+"vi": "Cách 1",
+"zh": "压力大的时候，我一般会……"
+},
+{
+"vi": "Cách 2",
+"zh": "另外，我还会……"
+},
+{
+"vi": "Kết",
+"zh": "我觉得压力不可怕，关键是……"
+}
+],
+"ideas": [
+"Áp lực thi cử, deadline; nghe nhạc, chạy bộ, nói chuyện với bạn, lên kế hoạch"
+],
+"words": [
+{
+"hz": "压力",
+"py": "yā lì",
+"vi": "áp lực",
+"level": 4
+},
+{
+"hz": "放松",
+"py": "fàng sōng",
+"vi": "thư giãn",
+"level": 4
+},
+{
+"hz": "紧张",
+"py": "jǐn zhāng",
+"vi": "căng thẳng",
+"level": 4
+},
+{
+"hz": "心情",
+"py": "xīn qíng",
+"vi": "tâm trạng",
+"level": 4
+},
+{
+"hz": "关键",
+"py": "guān jiàn",
+"vi": "mấu chốt",
+"level": 4
+},
+{
+"hz": "计划",
+"py": "jì huà",
+"vi": "kế hoạch",
+"level": 4
+},
+{
+"hz": "聊天",
+"py": "liáotiān",
+"vi": "tán gẫu, trò chuyện",
+"level": 3
+}
+],
+"q": "当你压力很大的时候，你一般怎么办？",
+"qvi": "Khi áp lực rất lớn, bạn thường làm gì?"
+},
+{
+"id": "hskk-4-12",
+"level": 4,
+"topic": "Thời gian",
+"steps": [
+{
+"vi": "Mở bài",
+"zh": "我觉得时间很重要，所以我……"
+},
+{
+"vi": "Một ngày của mình",
+"zh": "每天早上……，下午……，晚上……"
+},
+{
+"vi": "Mẹo",
+"zh": "我的方法是……"
+},
+{
+"vi": "Kết",
+"zh": "安排好时间以后，我……"
+}
+],
+"ideas": [
+"Viết kế hoạch tối hôm trước, việc quan trọng làm trước, tắt điện thoại khi học"
+],
+"words": [
+{
+"hz": "安排",
+"py": "ān pái",
+"vi": "sắp xếp",
+"level": 4
+},
+{
+"hz": "计划",
+"py": "jì huà",
+"vi": "kế hoạch",
+"level": 4
+},
+{
+"hz": "按时",
+"py": "àn shí",
+"vi": "đúng hạn",
+"level": 4
+},
+{
+"hz": "提前",
+"py": "tí qián",
+"vi": "trước thời hạn",
+"level": 4
+},
+{
+"hz": "重点",
+"py": "zhòng diǎn",
+"vi": "trọng điểm",
+"level": 4
+},
+{
+"hz": "浪费",
+"py": "làng fèi",
+"vi": "lãng phí",
+"level": 4
+},
+{
+"hz": "效果",
+"py": "xiào guǒ",
+"vi": "hiệu quả",
+"level": 4
+}
+],
+"q": "你是怎么安排自己的时间的？",
+"qvi": "Bạn sắp xếp thời gian của mình như thế nào?"
+},
+{
+"id": "hskk-4-13",
+"level": 4,
+"topic": "Gia đình",
+"steps": [
+{
+"vi": "Giới thiệu chung",
+"zh": "我家有……口人，……"
+},
+{
+"vi": "Người thân nhất",
+"zh": "我和……的关系最好，因为……"
+},
+{
+"vi": "Một kỷ niệm",
+"zh": "我记得有一次……"
+},
+{
+"vi": "Kết",
+"zh": "我很感谢我的家人……"
+}
+],
+"ideas": [
+"Bố mẹ, em; mẹ hay động viên, có lần mẹ thức đêm chăm mình ốm"
+],
+"words": [
+{
+"hz": "父亲",
+"py": "fù qīn",
+"vi": "bố",
+"level": 4
+},
+{
+"hz": "母亲",
+"py": "mǔ qin",
+"vi": "mẹ",
+"level": 4
+},
+{
+"hz": "性格",
+"py": "xìng gé",
+"vi": "tính cách",
+"level": 4
+},
+{
+"hz": "鼓励",
+"py": "gǔ lì",
+"vi": "cổ vũ",
+"level": 4
+},
+{
+"hz": "感动",
+"py": "gǎn dòng",
+"vi": "cảm động",
+"level": 4
+},
+{
+"hz": "关心",
+"py": "guānxīn",
+"vi": "quan tâm",
+"level": 3
+},
+{
+"hz": "幸福",
+"py": "xìng fú",
+"vi": "hạnh phúc",
+"level": 4
+}
+],
+"q": "请介绍一下你的家人，你和谁的关系最好？",
+"qvi": "Hãy giới thiệu về gia đình bạn, bạn thân với ai nhất?"
+},
+{
+"id": "hskk-4-14",
+"level": 4,
+"topic": "Người bạn ngưỡng mộ",
+"steps": [
+{
+"vi": "Người đó là ai",
+"zh": "我最羡慕的人是……"
+},
+{
+"vi": "Họ có gì đặc biệt",
+"zh": "他（她）……"
+},
+{
+"vi": "Ví dụ",
+"zh": "比如，……"
+},
+{
+"vi": "Mình học được gì",
+"zh": "我希望以后也能像他（她）一样……"
+}
+],
+"ideas": [
+"Một người anh/chị: giỏi ngoại ngữ, kiên trì, tự tin, giúp đỡ người khác"
+],
+"words": [
+{
+"hz": "羡慕",
+"py": "xiàn mù",
+"vi": "ngưỡng mộ",
+"level": 4
+},
+{
+"hz": "优秀",
+"py": "yōu xiù",
+"vi": "ưu tú",
+"level": 4
+},
+{
+"hz": "自信",
+"py": "zì xìn",
+"vi": "tự tin",
+"level": 4
+},
+{
+"hz": "坚持",
+"py": "jiān chí",
+"vi": "kiên trì",
+"level": 4
+},
+{
+"hz": "勇敢",
+"py": "yǒng gǎn",
+"vi": "dũng cảm",
+"level": 4
+},
+{
+"hz": "优点",
+"py": "yōu diǎn",
+"vi": "ưu điểm",
+"level": 4
+},
+{
+"hz": "值得",
+"py": "zhí dé",
+"vi": "đáng",
+"level": 4
+}
+],
+"q": "你最羡慕的人是谁？为什么？",
+"qvi": "Người bạn ngưỡng mộ nhất là ai? Tại sao?"
+},
+{
+"id": "hskk-4-15",
+"level": 4,
+"topic": "Thành công và thất bại",
+"steps": [
+{
+"vi": "Quan điểm",
+"zh": "我认为失败不一定是坏事。"
+},
+{
+"vi": "Lý do",
+"zh": "因为从失败中我们可以……"
+},
+{
+"vi": "Ví dụ bản thân",
+"zh": "比如，我有一次……"
+},
+{
+"vi": "Kết",
+"zh": "所以，失败是成功之母。"
+}
+],
+"ideas": [
+"Thi trượt một lần → biết phương pháp sai → lần sau đỗ"
+],
+"words": [
+{
+"hz": "失败",
+"py": "shī bài",
+"vi": "thất bại",
+"level": 4
+},
+{
+"hz": "成功",
+"py": "chéng gōng",
+"vi": "thành công",
+"level": 4
+},
+{
+"hz": "经验",
+"py": "jīng yàn",
+"vi": "kinh nghiệm",
+"level": 4
+},
+{
+"hz": "总结",
+"py": "zǒng jié",
+"vi": "tổng kết",
+"level": 4
+},
+{
+"hz": "放弃",
+"py": "fàng qì",
+"vi": "vứt bỏ, từ bỏ",
+"level": 4
+},
+{
+"hz": "坚持",
+"py": "jiān chí",
+"vi": "kiên trì",
+"level": 4
+},
+{
+"hz": "原因",
+"py": "yuán yīn",
+"vi": "nguyên nhân",
+"level": 4
+}
+],
+"q": "你认为失败是一件坏事吗？为什么？",
+"qvi": "Bạn có cho rằng thất bại là chuyện xấu không? Vì sao?"
+},
+{
+"id": "hskk-4-16",
+"level": 4,
+"topic": "Lễ Tết",
+"steps": [
+{
+"vi": "Tên lễ, thời gian",
+"zh": "我们国家最重要的节日是春节，一般在……"
+},
+{
+"vi": "Trước Tết",
+"zh": "春节以前，人们会……"
+},
+{
+"vi": "Trong Tết",
+"zh": "春节的时候，……"
+},
+{
+"vi": "Cảm nhận",
+"zh": "我最喜欢春节，因为……"
+}
+],
+"ideas": [
+"Dọn nhà, gói bánh chưng, đi thăm họ hàng, lì xì, không khí náo nhiệt"
+],
+"words": [
+{
+"hz": "节日",
+"py": "jiérì",
+"vi": "ngày lễ",
+"level": 3
+},
+{
+"hz": "亲戚",
+"py": "qīn qi",
+"vi": "họ hàng",
+"level": 4
+},
+{
+"hz": "热闹",
+"py": "rè nào",
+"vi": "náo nhiệt",
+"level": 4
+},
+{
+"hz": "打扫",
+"py": "dǎsǎo",
+"vi": "dọn dẹp, quét dọn",
+"level": 3
+},
+{
+"hz": "收拾",
+"py": "shōu shí",
+"vi": "dọn dẹp",
+"level": 4
+},
+{
+"hz": "愉快",
+"py": "yú kuài",
+"vi": "vui vẻ",
+"level": 4
+},
+{
+"hz": "饺子",
+"py": "jiǎo zi",
+"vi": "sủi cảo",
+"level": 4
+}
+],
+"q": "你们国家最重要的节日是什么？人们一般怎么过？",
+"qvi": "Ngày lễ quan trọng nhất ở nước bạn là gì? Mọi người thường đón thế nào?"
+},
+{
+"id": "hskk-4-17",
+"level": 4,
+"topic": "Mạng internet",
+"steps": [
+{
+"vi": "Mở bài",
+"zh": "互联网让我们的学习变得更方便了。"
+},
+{
+"vi": "Giúp 1",
+"zh": "首先，我们可以在网上找到很多材料……"
+},
+{
+"vi": "Giúp 2",
+"zh": "其次，……"
+},
+{
+"vi": "Lưu ý",
+"zh": "不过，我们也要注意……"
+}
+],
+"ideas": [
+"Tài liệu, video bài giảng, học từ vựng bằng app; cẩn thận thông tin sai, mất tập trung"
+],
+"words": [
+{
+"hz": "互联网",
+"py": "hù lián wǎng",
+"vi": "mạng internet",
+"level": 4
+},
+{
+"hz": "网站",
+"py": "wǎng zhàn",
+"vi": "trang mạng",
+"level": 4
+},
+{
+"hz": "材料",
+"py": "cái liào",
+"vi": "tài liệu",
+"level": 4
+},
+{
+"hz": "信息",
+"py": "xìn xī",
+"vi": "thông tin",
+"level": 4
+},
+{
+"hz": "提供",
+"py": "tí gōng",
+"vi": "cung cấp",
+"level": 4
+},
+{
+"hz": "知识",
+"py": "zhī shí",
+"vi": "tri thức, kiến thức",
+"level": 4
+},
+{
+"hz": "交流",
+"py": "jiāo liú",
+"vi": "giao lưu",
+"level": 4
+}
+],
+"q": "互联网对学习有什么帮助？",
+"qvi": "Internet giúp ích gì cho việc học?"
+},
+{
+"id": "hskk-4-18",
+"level": 4,
+"topic": "Thói quen tốt",
+"steps": [
+{
+"vi": "Mở bài",
+"zh": "好习惯对年轻人非常重要。"
+},
+{
+"vi": "Thói quen 1",
+"zh": "第一是……，因为……"
+},
+{
+"vi": "Thói quen 2",
+"zh": "第二是……"
+},
+{
+"vi": "Kết",
+"zh": "养成好习惯不容易，但是只要坚持……"
+}
+],
+"ideas": [
+"Ngủ sớm dậy sớm, đọc sách mỗi ngày, tiết kiệm tiền, đúng giờ"
+],
+"words": [
+{
+"hz": "养成",
+"py": "yǎng chéng",
+"vi": "nuôi dưỡng, hình thành",
+"level": 4
+},
+{
+"hz": "习惯",
+"py": "xíguàn",
+"vi": "thói quen, quen",
+"level": 3
+},
+{
+"hz": "准时",
+"py": "zhǔn shí",
+"vi": "đúng giờ",
+"level": 4
+},
+{
+"hz": "节约",
+"py": "jié yuē",
+"vi": "tiết kiệm",
+"level": 4
+},
+{
+"hz": "阅读",
+"py": "yuè dú",
+"vi": "đọc hiểu",
+"level": 4
+},
+{
+"hz": "坚持",
+"py": "jiān chí",
+"vi": "kiên trì",
+"level": 4
+},
+{
+"hz": "年轻",
+"py": "niánqīng",
+"vi": "trẻ tuổi",
+"level": 3
+}
+],
+"q": "你觉得年轻人应该养成哪些好习惯？",
+"qvi": "Bạn nghĩ người trẻ nên hình thành những thói quen tốt nào?"
+},
+{
+"id": "hskk-4-19",
+"level": 4,
+"topic": "Đi du học",
+"steps": [
+{
+"vi": "Quan điểm",
+"zh": "我觉得出国留学是一个很好的机会。"
+},
+{
+"vi": "Lợi ích",
+"zh": "留学可以……，还可以……"
+},
+{
+"vi": "Khó khăn",
+"zh": "当然，留学也有困难，比如……"
+},
+{
+"vi": "Kết",
+"zh": "所以，出国以前要做好准备。"
+}
+],
+"ideas": [
+"Học ngôn ngữ, mở mang hiểu biết, tự lập; nhưng tốn tiền, nhớ nhà, khó thích nghi"
+],
+"words": [
+{
+"hz": "留学",
+"py": "liúxué",
+"vi": "du học",
+"level": 3
+},
+{
+"hz": "机会",
+"py": "jīhuì",
+"vi": "cơ hội",
+"level": 3
+},
+{
+"hz": "适应",
+"py": "shì yìng",
+"vi": "thích nghi",
+"level": 4
+},
+{
+"hz": "经验",
+"py": "jīng yàn",
+"vi": "kinh nghiệm",
+"level": 4
+},
+{
+"hz": "困难",
+"py": "kùn nán",
+"vi": "khó khăn",
+"level": 4
+},
+{
+"hz": "申请",
+"py": "shēn qǐng",
+"vi": "xin",
+"level": 4
+},
+{
+"hz": "签证",
+"py": "qiān zhèng",
+"vi": "visa",
+"level": 4
+}
+],
+"q": "很多年轻人想出国留学，你怎么看？",
+"qvi": "Nhiều bạn trẻ muốn đi du học, bạn nghĩ sao?"
+},
+{
+"id": "hskk-4-20",
+"level": 4,
+"topic": "Sống ở thành phố hay nông thôn",
+"steps": [
+{
+"vi": "Lựa chọn",
+"zh": "我更喜欢住在……"
+},
+{
+"vi": "Lý do 1",
+"zh": "一方面，……"
+},
+{
+"vi": "Lý do 2",
+"zh": "另外，……"
+},
+{
+"vi": "Kết",
+"zh": "当然，……也有它的好处，但是……"
+}
+],
+"ideas": [
+"Thành phố lớn: nhiều cơ hội việc làm, tiện; nhỏ: không khí trong lành, yên tĩnh, ít tắc đường"
+],
+"words": [
+{
+"hz": "城市",
+"py": "chéngshì",
+"vi": "thành phố",
+"level": 3
+},
+{
+"hz": "机会",
+"py": "jīhuì",
+"vi": "cơ hội",
+"level": 3
+},
+{
+"hz": "方便",
+"py": "fāngbiàn",
+"vi": "thuận tiện, tiện lợi",
+"level": 3
+},
+{
+"hz": "空气",
+"py": "kōng qì",
+"vi": "không khí",
+"level": 4
+},
+{
+"hz": "安静",
+"py": "Ānjìng",
+"vi": "yên tĩnh",
+"level": 3
+},
+{
+"hz": "热闹",
+"py": "rè nào",
+"vi": "náo nhiệt",
+"level": 4
+},
+{
+"hz": "郊区",
+"py": "jiāo qū",
+"vi": "ngoại ô",
+"level": 4
+}
+],
+"q": "你更喜欢住在大城市还是小城市？为什么？",
+"qvi": "Bạn thích sống ở thành phố lớn hay thành phố nhỏ hơn? Vì sao?"
+},
+{
+"id": "hskk-4-21",
+"level": 4,
+"topic": "Đọc sách",
+"steps": [
+{
+"vi": "Loại sách",
+"zh": "我喜欢看……的书。"
+},
+{
+"vi": "Giới thiệu cuốn sách",
+"zh": "我最喜欢的一本书是……，作者是……"
+},
+{
+"vi": "Nội dung chính",
+"zh": "这本书讲的是……"
+},
+{
+"vi": "Học được gì",
+"zh": "读了这本书以后，我……"
+}
+],
+"ideas": [
+"Tiểu thuyết, sách tâm lý; nhân vật kiên trì vượt khó"
+],
+"words": [
+{
+"hz": "小说",
+"py": "xiǎo shuō",
+"vi": "tiểu thuyết",
+"level": 4
+},
+{
+"hz": "作者",
+"py": "zuò zhě",
+"vi": "tác giả",
+"level": 4
+},
+{
+"hz": "内容",
+"py": "nèi róng",
+"vi": "nội dung",
+"level": 4
+},
+{
+"hz": "印象",
+"py": "yìn xiàng",
+"vi": "ấn tượng",
+"level": 4
+},
+{
+"hz": "吸引",
+"py": "xī yǐn",
+"vi": "thu hút",
+"level": 4
+},
+{
+"hz": "知识",
+"py": "zhī shí",
+"vi": "tri thức, kiến thức",
+"level": 4
+},
+{
+"hz": "值得",
+"py": "zhí dé",
+"vi": "đáng",
+"level": 4
+}
+],
+"q": "你喜欢看什么样的书？请介绍一本你喜欢的书。",
+"qvi": "Bạn thích đọc loại sách nào? Hãy giới thiệu một cuốn sách bạn thích."
+},
+{
+"id": "hskk-4-22",
+"level": 4,
+"topic": "Phim ảnh",
+"steps": [
+{
+"vi": "Tên phim",
+"zh": "我最近看了一部电影，叫……"
+},
+{
+"vi": "Nội dung",
+"zh": "电影讲的是……"
+},
+{
+"vi": "Điểm hay",
+"zh": "我觉得这部电影最精彩的地方是……"
+},
+{
+"vi": "Gợi ý",
+"zh": "如果你有时间，……"
+}
+],
+"ideas": [
+"Phim tình cảm / hoạt hình; diễn viên giỏi, câu chuyện cảm động"
+],
+"words": [
+{
+"hz": "演员",
+"py": "yǎn yuán",
+"vi": "diễn viên",
+"level": 4
+},
+{
+"hz": "精彩",
+"py": "jīng cǎi",
+"vi": "hấp dẫn",
+"level": 4
+},
+{
+"hz": "感动",
+"py": "gǎn dòng",
+"vi": "cảm động",
+"level": 4
+},
+{
+"hz": "浪漫",
+"py": "làng màn",
+"vi": "lãng mạn",
+"level": 4
+},
+{
+"hz": "故事",
+"py": "gùshì",
+"vi": "câu chuyện",
+"level": 3
+},
+{
+"hz": "印象",
+"py": "yìn xiàng",
+"vi": "ấn tượng",
+"level": 4
+},
+{
+"hz": "值得",
+"py": "zhí dé",
+"vi": "đáng",
+"level": 4
+}
+],
+"q": "你最近看过什么好电影？请简单介绍一下。",
+"qvi": "Gần đây bạn xem bộ phim hay nào? Hãy giới thiệu ngắn gọn."
+},
+{
+"id": "hskk-4-23",
+"level": 4,
+"topic": "Phỏng vấn xin việc",
+"steps": [
+{
+"vi": "Mở bài",
+"zh": "应聘的时候，第一印象很重要。"
+},
+{
+"vi": "Trước phỏng vấn",
+"zh": "去以前，要……"
+},
+{
+"vi": "Trong phỏng vấn",
+"zh": "回答问题的时候，……"
+},
+{
+"vi": "Kết",
+"zh": "只要准备得好，就有机会成功。"
+}
+],
+"ideas": [
+"Tìm hiểu công ty, mặc lịch sự, đến đúng giờ, tự tin, trung thực"
+],
+"words": [
+{
+"hz": "应聘",
+"py": "yìng pìn",
+"vi": "ứng tuyển",
+"level": 4
+},
+{
+"hz": "印象",
+"py": "yìn xiàng",
+"vi": "ấn tượng",
+"level": 4
+},
+{
+"hz": "准时",
+"py": "zhǔn shí",
+"vi": "đúng giờ",
+"level": 4
+},
+{
+"hz": "正式",
+"py": "zhèng shì",
+"vi": "chính thức",
+"level": 4
+},
+{
+"hz": "自信",
+"py": "zì xìn",
+"vi": "tự tin",
+"level": 4
+},
+{
+"hz": "诚实",
+"py": "chéng shí",
+"vi": "trung thực",
+"level": 4
+},
+{
+"hz": "态度",
+"py": "tài dù",
+"vi": "thái độ",
+"level": 4
+}
+],
+"q": "去公司应聘的时候，应该注意什么？",
+"qvi": "Khi đến công ty ứng tuyển, nên chú ý điều gì?"
+},
+{
+"id": "hskk-4-24",
+"level": 4,
+"topic": "Tiết kiệm tiền",
+"steps": [
+{
+"vi": "Quan điểm",
+"zh": "我认为年轻人应该存钱。"
+},
+{
+"vi": "Lý do",
+"zh": "因为……"
+},
+{
+"vi": "Cách tiết kiệm",
+"zh": "我自己的方法是……"
+},
+{
+"vi": "Kết",
+"zh": "当然，存钱不是不花钱，而是……"
+}
+],
+"ideas": [
+"Phòng khi ốm, muốn đi du học; ghi chép chi tiêu, không mua đồ không cần"
+],
+"words": [
+{
+"hz": "存",
+"py": "cún",
+"vi": "giữ, tiết kiệm, tồn",
+"level": 4
+},
+{
+"hz": "节约",
+"py": "jié yuē",
+"vi": "tiết kiệm",
+"level": 4
+},
+{
+"hz": "浪费",
+"py": "làng fèi",
+"vi": "lãng phí",
+"level": 4
+},
+{
+"hz": "收入",
+"py": "shōu rù",
+"vi": "thu nhập",
+"level": 4
+},
+{
+"hz": "计划",
+"py": "jì huà",
+"vi": "kế hoạch",
+"level": 4
+},
+{
+"hz": "将来",
+"py": "jiāng lái",
+"vi": "tương lai",
+"level": 4
+},
+{
+"hz": "需要",
+"py": "xūyào",
+"vi": "cần",
+"level": 3
+}
+],
+"q": "你觉得年轻人应该存钱吗？为什么？",
+"qvi": "Bạn nghĩ người trẻ có nên tiết kiệm tiền không? Vì sao?"
+},
+{
+"id": "hskk-4-25",
+"level": 4,
+"topic": "Lễ phép",
+"steps": [
+{
+"vi": "Quan điểm",
+"zh": "我认为礼貌非常重要。"
+},
+{
+"vi": "Lý do",
+"zh": "有礼貌的人……"
+},
+{
+"vi": "Ví dụ",
+"zh": "比如，……"
+},
+{
+"vi": "Kết",
+"zh": "所以，我们要从小……"
+}
+],
+"ideas": [
+"Chào hỏi, nói cảm ơn/xin lỗi, xếp hàng; người lịch sự được người khác tôn trọng"
+],
+"words": [
+{
+"hz": "礼貌",
+"py": "lǐ mào",
+"vi": "lễ phép, lịch sự",
+"level": 4
+},
+{
+"hz": "尊重",
+"py": "zūn zhòng",
+"vi": "tôn trọng",
+"level": 4
+},
+{
+"hz": "打招呼",
+"py": "dǎ zhāo hū",
+"vi": "chào hỏi",
+"level": 4
+},
+{
+"hz": "排队",
+"py": "pái duì",
+"vi": "xếp hàng",
+"level": 4
+},
+{
+"hz": "道歉",
+"py": "dào qiàn",
+"vi": "xin lỗi",
+"level": 4
+},
+{
+"hz": "感谢",
+"py": "gǎn xiè",
+"vi": "cảm ơn",
+"level": 4
+},
+{
+"hz": "印象",
+"py": "yìn xiàng",
+"vi": "ấn tượng",
+"level": 4
+}
+],
+"q": "你认为礼貌重要吗？请举例说明。",
+"qvi": "Bạn có cho rằng lịch sự là quan trọng không? Hãy nêu ví dụ."
+},
+{
+"id": "hskk-4-26",
+"level": 4,
+"topic": "Học online",
+"steps": [
+{
+"vi": "Quan điểm",
+"zh": "我觉得……更好。"
+},
+{
+"vi": "Ưu điểm học online",
+"zh": "在网上上课……"
+},
+{
+"vi": "Ưu điểm học trên lớp",
+"zh": "在教室上课……"
+},
+{
+"vi": "Kết",
+"zh": "所以，最好的方法是……"
+}
+],
+"ideas": [
+"Online tiết kiệm thời gian đi lại, xem lại được; trên lớp dễ tập trung, giao lưu với thầy cô"
+],
+"words": [
+{
+"hz": "方便",
+"py": "fāngbiàn",
+"vi": "thuận tiện, tiện lợi",
+"level": 3
+},
+{
+"hz": "交流",
+"py": "jiāo liú",
+"vi": "giao lưu",
+"level": 4
+},
+{
+"hz": "效果",
+"py": "xiào guǒ",
+"vi": "hiệu quả",
+"level": 4
+},
+{
+"hz": "节约",
+"py": "jié yuē",
+"vi": "tiết kiệm",
+"level": 4
+},
+{
+"hz": "互相",
+"py": "hù xiāng",
+"vi": "lẫn nhau",
+"level": 4
+},
+{
+"hz": "讨论",
+"py": "tǎo lùn",
+"vi": "thảo luận",
+"level": 4
+},
+{
+"hz": "适合",
+"py": "shì hé",
+"vi": "thích hợp",
+"level": 4
+}
+],
+"q": "你觉得在网上上课和在教室上课，哪个更好？",
+"qvi": "Bạn thấy học trên mạng và học trên lớp, cái nào tốt hơn?"
+},
+{
+"id": "hskk-4-27",
+"level": 4,
+"topic": "Nấu ăn",
+"steps": [
+{
+"vi": "Mở bài",
+"zh": "我会做一些简单的菜，我最拿手的是……",
+"notes": [
+{
+"w": "拿手",
+"py": "náshǒu",
+"vi": "giỏi, sở trường"
+}
+]
+},
+{
+"vi": "Nguyên liệu",
+"zh": "做这个菜需要……"
+},
+{
+"vi": "Các bước",
+"zh": "首先……，然后……，最后……"
+},
+{
+"vi": "Mùi vị",
+"zh": "这个菜的味道……，我的家人都很喜欢。"
+}
+],
+"ideas": [
+"Cà chua xào trứng: cắt cà chua, đánh trứng, xào, cho chút muối và đường"
+],
+"words": [
+{
+"hz": "西红柿",
+"py": "xī hóng shì",
+"vi": "cà chua",
+"level": 4
+},
+{
+"hz": "味道",
+"py": "wèi dào",
+"vi": "mùi vị",
+"level": 4
+},
+{
+"hz": "盐",
+"py": "yán",
+"vi": "muối",
+"level": 4
+},
+{
+"hz": "糖",
+"py": "táng",
+"vi": "đường",
+"level": 4
+},
+{
+"hz": "厨房",
+"py": "chú fáng",
+"vi": "phòng bếp",
+"level": 4
+},
+{
+"hz": "香",
+"py": "xiāng",
+"vi": "thơm",
+"level": 4
+},
+{
+"hz": "尝",
+"py": "cháng",
+"vi": "nếm thử",
+"level": 4
+}
+],
+"q": "你会做饭吗？请介绍一个你会做的菜。",
+"qvi": "Bạn có biết nấu ăn không? Hãy giới thiệu một món bạn biết làm."
+},
+{
+"id": "hskk-4-28",
+"level": 4,
+"topic": "Kỳ nghỉ",
+"steps": [
+{
+"vi": "Mở bài",
+"zh": "暑假的时间比较长，我一般……"
+},
+{
+"vi": "Hoạt động 1",
+"zh": "首先，……"
+},
+{
+"vi": "Hoạt động 2",
+"zh": "另外，我还……"
+},
+{
+"vi": "Kế hoạch hè tới",
+"zh": "今年暑假，我打算……"
+}
+],
+"ideas": [
+"Về quê, đi làm thêm, học thêm kỹ năng, đi du lịch với gia đình"
+],
+"words": [
+{
+"hz": "放暑假",
+"py": "fàng shǔ jià",
+"vi": "nghỉ hè",
+"level": 4
+},
+{
+"hz": "旅行",
+"py": "lǚ xíng",
+"vi": "du lịch",
+"level": 4
+},
+{
+"hz": "打算",
+"py": "dǎsuàn",
+"vi": "dự định",
+"level": 3
+},
+{
+"hz": "计划",
+"py": "jì huà",
+"vi": "kế hoạch",
+"level": 4
+},
+{
+"hz": "轻松",
+"py": "qīng sōng",
+"vi": "thoải mái",
+"level": 4
+},
+{
+"hz": "经历",
+"py": "jīng lì",
+"vi": "trải qua, kinh qua",
+"level": 4
+},
+{
+"hz": "加班",
+"py": "jiā bān",
+"vi": "tăng ca",
+"level": 4
+}
+],
+"q": "放暑假的时候，你一般做什么？",
+"qvi": "Khi nghỉ hè, bạn thường làm gì?"
+},
+{
+"id": "hskk-4-29",
+"level": 4,
+"topic": "Hàng xóm, nơi ở",
+"steps": [
+{
+"vi": "Ở đâu",
+"zh": "我住在……，离学校……"
+},
+{
+"vi": "Xung quanh có gì",
+"zh": "我家周围有……"
+},
+{
+"vi": "Thích và không thích",
+"zh": "我喜欢那里的……，但是……"
+},
+{
+"vi": "Kết",
+"zh": "总的来说，我……"
+}
+],
+"ideas": [
+"Gần trường, nhiều quán ăn, siêu thị; hơi ồn, tắc đường giờ cao điểm"
+],
+"words": [
+{
+"hz": "周围",
+"py": "zhōu wéi",
+"vi": "xung quanh",
+"level": 4
+},
+{
+"hz": "附近",
+"py": "fùjìn",
+"vi": "gần đây, vùng lân cận",
+"level": 3
+},
+{
+"hz": "距离",
+"py": "jù lí",
+"vi": "khoảng cách",
+"level": 4
+},
+{
+"hz": "方便",
+"py": "fāngbiàn",
+"vi": "thuận tiện, tiện lợi",
+"level": 3
+},
+{
+"hz": "热闹",
+"py": "rè nào",
+"vi": "náo nhiệt",
+"level": 4
+},
+{
+"hz": "安静",
+"py": "Ānjìng",
+"vi": "yên tĩnh",
+"level": 3
+},
+{
+"hz": "对面",
+"py": "duì miàn",
+"vi": "đối diện",
+"level": 4
+}
+],
+"q": "请介绍一下你住的地方。",
+"qvi": "Hãy giới thiệu nơi bạn đang sống."
+},
+{
+"id": "hskk-4-30",
+"level": 4,
+"topic": "Tình yêu và hôn nhân",
+"steps": [
+{
+"vi": "Quan điểm",
+"zh": "我觉得结婚以前最重要的是……"
+},
+{
+"vi": "Giải thích",
+"zh": "因为……"
+},
+{
+"vi": "Ý thứ hai",
+"zh": "另外，两个人还要……"
+},
+{
+"vi": "Kết",
+"zh": "只有这样，以后的生活才会幸福。"
+}
+],
+"ideas": [
+"Hiểu nhau, cùng mục tiêu, có công việc ổn định, tôn trọng gia đình hai bên"
+],
+"words": [
+{
+"hz": "爱情",
+"py": "ài qíng",
+"vi": "tình yêu",
+"level": 4
+},
+{
+"hz": "互相",
+"py": "hù xiāng",
+"vi": "lẫn nhau",
+"level": 4
+},
+{
+"hz": "理解",
+"py": "lǐ jiě",
+"vi": "lý giải, hiểu",
+"level": 4
+},
+{
+"hz": "尊重",
+"py": "zūn zhòng",
+"vi": "tôn trọng",
+"level": 4
+},
+{
+"hz": "共同",
+"py": "gòng tóng",
+"vi": "giống nhau",
+"level": 4
+},
+{
+"hz": "责任",
+"py": "zé rèn",
+"vi": "trách nhiệm",
+"level": 4
+},
+{
+"hz": "幸福",
+"py": "xìng fú",
+"vi": "hạnh phúc",
+"level": 4
+}
+],
+"q": "你觉得结婚以前最重要的是什么？",
+"qvi": "Bạn nghĩ trước khi kết hôn điều quan trọng nhất là gì?"
+},
+{
+"id": "hskk-5-01",
+"level": 5,
+"topic": "Ảnh hưởng của mạng xã hội",
+"steps": [
+{
+"vi": "Nêu quan điểm hai mặt",
+"zh": "在我看来，网络对人际关系的影响有好有坏。"
+},
+{
+"vi": "Mặt tích cực",
+"zh": "一方面，网络让人们……"
+},
+{
+"vi": "Mặt tiêu cực",
+"zh": "另一方面，……"
+},
+{
+"vi": "Kết + đề xuất",
+"zh": "因此，我们应该……"
+}
+],
+"ideas": [
+"Giữ liên lạc với bạn ở xa; nhưng ít gặp mặt, hiểu lầm qua tin nhắn, so sánh bản thân"
+],
+"words": [
+{
+"hz": "网络",
+"py": "wǎng luò",
+"vi": "mạng internet",
+"level": 5
+},
+{
+"hz": "沟通",
+"py": "gōu tōng",
+"vi": "trao đổi, thấu hiểu",
+"level": 5
+},
+{
+"hz": "距离",
+"py": "jù lí",
+"vi": "khoảng cách",
+"level": 4
+},
+{
+"hz": "误会",
+"py": "wù huì",
+"vi": "hiểu lầm",
+"level": 4
+},
+{
+"hz": "平衡",
+"py": "píng héng",
+"vi": "cân bằng",
+"level": 5
+},
+{
+"hz": "影响",
+"py": "yǐngxiǎng",
+"vi": "ảnh hướng, tác động",
+"level": 3
+}
+],
+"q": "你认为网络对人际关系有什么影响？",
+"qvi": "Bạn cho rằng mạng internet có ảnh hưởng gì đến quan hệ giữa người với người?"
+},
+{
+"id": "hskk-5-02",
+"level": 5,
+"topic": "Làm thêm khi đi học",
+"steps": [
+{
+"vi": "Quan điểm",
+"zh": "我赞成大学生适当地打工。"
+},
+{
+"vi": "Lợi ích",
+"zh": "打工可以积累社会经验，还能……"
+},
+{
+"vi": "Điều kiện",
+"zh": "不过，前提是……"
+},
+{
+"vi": "Kết",
+"zh": "总而言之，……"
+}
+],
+"ideas": [
+"Kinh nghiệm, kỹ năng giao tiếp, tự lập tài chính; nhưng không ảnh hưởng việc học"
+],
+"words": [
+{
+"hz": "赞成",
+"py": "zàn chéng",
+"vi": "tán thành",
+"level": 5
+},
+{
+"hz": "打工",
+"py": "dǎ gōng",
+"vi": "làm thêm",
+"level": 5
+},
+{
+"hz": "独立",
+"py": "dú lì",
+"vi": "độc lập",
+"level": 5
+},
+{
+"hz": "社会",
+"py": "shè huì",
+"vi": "xã hội",
+"level": 4
+},
+{
+"hz": "积累",
+"py": "jī lěi",
+"vi": "tích lũy",
+"level": 4
+},
+{
+"hz": "期间",
+"py": "qī jiān",
+"vi": "khoảng thời gian",
+"level": 5
+}
+],
+"q": "大学生在读书期间打工，你赞成吗？",
+"qvi": "Sinh viên đi làm thêm trong thời gian học, bạn có tán thành không?"
+},
+{
+"id": "hskk-5-03",
+"level": 5,
+"topic": "Thành công cần gì",
+"steps": [
+{
+"vi": "Quan điểm",
+"zh": "我认为成功最重要的因素是……"
+},
+{
+"vi": "Giải thích",
+"zh": "这是因为……"
+},
+{
+"vi": "Ví dụ",
+"zh": "举个例子，……"
+},
+{
+"vi": "Kết",
+"zh": "所以，……比天赋更重要。",
+"notes": [
+{
+"w": "天赋",
+"py": "tiānfù",
+"vi": "năng khiếu"
+}
+]
+}
+],
+"ideas": [
+"Nỗ lực, kiên trì, thái độ; ví dụ một người bình thường kiên trì luyện tập mà thành công"
+],
+"words": [
+{
+"hz": "因素",
+"py": "yīn sù",
+"vi": "nhân tố",
+"level": 5
+},
+{
+"hz": "努力",
+"py": "nǔlì",
+"vi": "nỗ lực, cố gắng",
+"level": 3
+},
+{
+"hz": "坚持",
+"py": "jiān chí",
+"vi": "kiên trì",
+"level": 4
+},
+{
+"hz": "态度",
+"py": "tài dù",
+"vi": "thái độ",
+"level": 4
+},
+{
+"hz": "机会",
+"py": "jīhuì",
+"vi": "cơ hội",
+"level": 3
+},
+{
+"hz": "目标",
+"py": "mù biāo",
+"vi": "mục tiêu",
+"level": 5
+},
+{
+"hz": "实现",
+"py": "shí xiàn",
+"vi": "thực hiện (kế hoạch, nguyện vọng, ước mơ)",
+"level": 5
+}
+],
+"q": "你认为一个人成功最重要的因素是什么？",
+"qvi": "Bạn cho rằng yếu tố quan trọng nhất để một người thành công là gì?"
+},
+{
+"id": "hskk-5-04",
+"level": 5,
+"topic": "Người già và người trẻ",
+"steps": [
+{
+"vi": "Mở bài",
+"zh": "老人和年轻人之间存在代沟是很常见的现象。",
+"notes": [
+{
+"w": "代沟",
+"py": "dàigōu",
+"vi": "khoảng cách thế hệ"
+}
+]
+},
+{
+"vi": "Nguyên nhân 1",
+"zh": "首先，他们成长的环境不同……"
+},
+{
+"vi": "Nguyên nhân 2",
+"zh": "其次，……"
+},
+{
+"vi": "Giải pháp",
+"zh": "要减少代沟，双方都应该……",
+"notes": [
+{
+"w": "代沟",
+"py": "dàigōu",
+"vi": "khoảng cách thế hệ"
+}
+]
+}
+],
+"ideas": [
+"Môi trường lớn lên khác, quan niệm khác, ít trò chuyện; nên lắng nghe, tôn trọng"
+],
+"words": [
+{
+"hz": "存在",
+"py": "cún zài",
+"vi": "tồn tại",
+"level": 5
+},
+{
+"hz": "现象",
+"py": "xiàn xiàng",
+"vi": "hiện tượng",
+"level": 5
+},
+{
+"hz": "成长",
+"py": "chéng zhǎng",
+"vi": "trưởng thành",
+"level": 5
+},
+{
+"hz": "观念",
+"py": "guān niàn",
+"vi": "quan niệm",
+"level": 5
+},
+{
+"hz": "沟通",
+"py": "gōu tōng",
+"vi": "trao đổi, thấu hiểu",
+"level": 5
+},
+{
+"hz": "双方",
+"py": "shuāng fāng",
+"vi": "hai bên, song phương",
+"level": 5
+},
+{
+"hz": "理解",
+"py": "lǐ jiě",
+"vi": "lý giải, hiểu",
+"level": 4
+}
+],
+"q": "你觉得老人和年轻人之间为什么会有代沟？",
+"qNotes": [
+{
+"w": "代沟",
+"py": "dàigōu",
+"vi": "khoảng cách thế hệ"
+}
+],
+"qvi": "Bạn nghĩ vì sao giữa người già và người trẻ có khoảng cách thế hệ?"
+},
+{
+"id": "hskk-5-05",
+"level": 5,
+"topic": "Học suốt đời",
+"steps": [
+{
+"vi": "Quan điểm",
+"zh": "我完全同意这个说法。"
+},
+{
+"vi": "Lý do: xã hội thay đổi",
+"zh": "现在社会发展得很快，……"
+},
+{
+"vi": "Lý do: bản thân",
+"zh": "对个人来说，学习可以……"
+},
+{
+"vi": "Kết",
+"zh": "所以，无论多大年纪，……"
+}
+],
+"ideas": [
+"Công nghệ mới liên tục; học giúp đầu óc minh mẫn, cuộc sống phong phú"
+],
+"words": [
+{
+"hz": "社会",
+"py": "shè huì",
+"vi": "xã hội",
+"level": 4
+},
+{
+"hz": "发展",
+"py": "fā zhǎn",
+"vi": "phát triển",
+"level": 4
+},
+{
+"hz": "个人",
+"py": "gè rén",
+"vi": "cá nhân",
+"level": 5
+},
+{
+"hz": "知识",
+"py": "zhī shí",
+"vi": "tri thức, kiến thức",
+"level": 4
+},
+{
+"hz": "不断",
+"py": "bú duàn",
+"vi": "không ngừng",
+"level": 5
+},
+{
+"hz": "年纪",
+"py": "nián jì",
+"vi": "tuổi tác",
+"level": 5
+},
+{
+"hz": "进步",
+"py": "jìn bù",
+"vi": "tiến bộ",
+"level": 5
+}
+],
+"q": "有人说“活到老，学到老”，你同意吗？",
+"qvi": "Có người nói \"sống đến già, học đến già\", bạn có đồng ý không?"
+},
+{
+"id": "hskk-5-06",
+"level": 5,
+"topic": "Đi làm hay tiếp tục học",
+"steps": [
+{
+"vi": "Lựa chọn",
+"zh": "本科毕业以后，我打算……"
+},
+{
+"vi": "Lý do",
+"zh": "我这样选择主要有两个原因……"
+},
+{
+"vi": "Kế hoạch cụ thể",
+"zh": "具体来说，……"
+},
+{
+"vi": "Kết",
+"zh": "当然，计划可能会改变，但……"
+}
+],
+"ideas": [
+"Đi làm 2 năm lấy kinh nghiệm rồi học thạc sĩ; hoặc học tiếp ngay để chuyên sâu"
+],
+"words": [
+{
+"hz": "本科",
+"py": "běn kē",
+"vi": "trình độ đại học",
+"level": 5
+},
+{
+"hz": "具体",
+"py": "jù tǐ",
+"vi": "cụ thể",
+"level": 5
+},
+{
+"hz": "选择",
+"py": "xuǎnzé",
+"vi": "chọn, lựa chọn",
+"level": 3
+},
+{
+"hz": "经验",
+"py": "jīng yàn",
+"vi": "kinh nghiệm",
+"level": 4
+},
+{
+"hz": "专业",
+"py": "zhuān yè",
+"vi": "chuyên ngành",
+"level": 4
+},
+{
+"hz": "目标",
+"py": "mù biāo",
+"vi": "mục tiêu",
+"level": 5
+}
+],
+"q": "本科毕业以后，你打算工作还是继续读研究生？",
+"qNotes": [
+{
+"w": "研究生",
+"py": "yánjiūshēng",
+"vi": "học cao học"
+}
+],
+"qvi": "Tốt nghiệp đại học xong, bạn định đi làm hay học tiếp cao học?"
+},
+{
+"id": "hskk-5-07",
+"level": 5,
+"topic": "Quảng cáo",
+"steps": [
+{
+"vi": "Quan điểm",
+"zh": "我对广告的态度是：不完全相信。"
+},
+{
+"vi": "Tác dụng tốt",
+"zh": "广告可以让我们了解……"
+},
+{
+"vi": "Mặt xấu",
+"zh": "但是有些广告……"
+},
+{
+"vi": "Kết",
+"zh": "所以，买东西的时候要……"
+}
+],
+"ideas": [
+"Biết sản phẩm mới; nhưng phóng đại, khiến mua thứ không cần"
+],
+"words": [
+{
+"hz": "广告",
+"py": "guǎng gào",
+"vi": "quảng cáo",
+"level": 4
+},
+{
+"hz": "产品",
+"py": "chǎn pǐn",
+"vi": "sản phẩm",
+"level": 5
+},
+{
+"hz": "夸张",
+"py": "kuā zhāng",
+"vi": "phóng đại",
+"level": 5
+},
+{
+"hz": "消费",
+"py": "xiāo fèi",
+"vi": "tiêu dùng",
+"level": 5
+},
+{
+"hz": "判断",
+"py": "pàn duàn",
+"vi": "phán đoán",
+"level": 4
+},
+{
+"hz": "影响",
+"py": "yǐngxiǎng",
+"vi": "ảnh hướng, tác động",
+"level": 3
+}
+],
+"q": "你相信广告吗？广告对我们有什么影响？",
+"qvi": "Bạn có tin quảng cáo không? Quảng cáo ảnh hưởng gì đến chúng ta?"
+},
+{
+"id": "hskk-5-08",
+"level": 5,
+"topic": "Áp lực đô thị",
+"steps": [
+{
+"vi": "Quan điểm",
+"zh": "我觉得是值得的，但是要……"
+},
+{
+"vi": "Lợi ích",
+"zh": "大城市有更多的机会……"
+},
+{
+"vi": "Cái giá phải trả",
+"zh": "当然，在大城市生活，房租高、竞争……"
+},
+{
+"vi": "Kết",
+"zh": "关键是要找到……的平衡。"
+}
+],
+"ideas": [
+"Cơ hội, mở rộng tầm nhìn; giá nhà cao, cạnh tranh; cân bằng công việc–cuộc sống"
+],
+"words": [
+{
+"hz": "值得",
+"py": "zhí dé",
+"vi": "đáng",
+"level": 4
+},
+{
+"hz": "竞争",
+"py": "jìng zhēng",
+"vi": "cạnh tranh",
+"level": 4
+},
+{
+"hz": "平衡",
+"py": "píng héng",
+"vi": "cân bằng",
+"level": 5
+},
+{
+"hz": "机会",
+"py": "jīhuì",
+"vi": "cơ hội",
+"level": 3
+},
+{
+"hz": "压力",
+"py": "yā lì",
+"vi": "áp lực",
+"level": 4
+}
+],
+"q": "很多年轻人在大城市工作，压力很大，你觉得值得吗？",
+"qvi": "Nhiều người trẻ làm việc ở thành phố lớn, áp lực rất lớn, bạn thấy có đáng không?"
+},
+{
+"id": "hskk-5-09",
+"level": 5,
+"topic": "Bảo vệ động vật",
+"steps": [
+{
+"vi": "Mở bài",
+"zh": "野生动物是地球上重要的一部分。",
+"notes": [
+{
+"w": "野生",
+"py": "yěshēng",
+"vi": "hoang dã"
+}
+]
+},
+{
+"vi": "Hiện trạng",
+"zh": "现在，很多野生动物……",
+"notes": [
+{
+"w": "野生",
+"py": "yěshēng",
+"vi": "hoang dã"
+}
+]
+},
+{
+"vi": "Biện pháp",
+"zh": "我认为，首先……，其次……"
+},
+{
+"vi": "Kết",
+"zh": "保护动物，就是保护我们自己。"
+}
+],
+"ideas": [
+"Mất rừng, săn bắt; lập khu bảo tồn, không mua sản phẩm từ động vật, luật nghiêm"
+],
+"words": [
+{
+"hz": "动物",
+"py": "dòngwù",
+"vi": "động vật",
+"level": 3
+},
+{
+"hz": "人类",
+"py": "rén lèi",
+"vi": "loài người",
+"level": 5
+},
+{
+"hz": "资源",
+"py": "zī yuán",
+"vi": "nguồn tài nguyên",
+"level": 5
+},
+{
+"hz": "措施",
+"py": "cuò shī",
+"vi": "sách lược, chính sách",
+"level": 5
+},
+{
+"hz": "法律",
+"py": "fǎ lǜ",
+"vi": "pháp luật",
+"level": 4
+},
+{
+"hz": "破坏",
+"py": "pò huài",
+"vi": "phá hoại",
+"level": 5
+}
+],
+"q": "你认为人类应该怎样保护野生动物？",
+"qNotes": [
+{
+"w": "野生",
+"py": "yěshēng",
+"vi": "hoang dã"
+}
+],
+"qvi": "Bạn cho rằng con người nên bảo vệ động vật hoang dã như thế nào?"
+},
+{
+"id": "hskk-5-10",
+"level": 5,
+"topic": "Tự lập",
+"steps": [
+{
+"vi": "Quan điểm",
+"zh": "我认为……的时候比较合适。"
+},
+{
+"vi": "Lý do",
+"zh": "因为……"
+},
+{
+"vi": "Lợi ích tự lập",
+"zh": "独立生活可以让年轻人……"
+},
+{
+"vi": "Kết",
+"zh": "当然，独立并不意味着……",
+"notes": [
+{
+"w": "意味着",
+"py": "yìwèizhe",
+"vi": "có nghĩa là"
+}
+]
+}
+],
+"ideas": [
+"Khi có việc làm, tự lo tài chính; học cách quản lý thời gian, tiền; vẫn quan tâm bố mẹ"
+],
+"words": [
+{
+"hz": "独立",
+"py": "dú lì",
+"vi": "độc lập",
+"level": 5
+},
+{
+"hz": "承担",
+"py": "chéng dān",
+"vi": "chịu trách nhiệm",
+"level": 5
+},
+{
+"hz": "责任",
+"py": "zé rèn",
+"vi": "trách nhiệm",
+"level": 4
+},
+{
+"hz": "生活",
+"py": "shēnghuó",
+"vi": "cuộc sống",
+"level": 3
+},
+{
+"hz": "能力",
+"py": "néng lì",
+"vi": "năng lực",
+"level": 4
+}
+],
+"q": "你觉得年轻人应该什么时候离开父母独立生活？",
+"qvi": "Bạn nghĩ người trẻ nên rời bố mẹ sống tự lập khi nào?"
+},
+{
+"id": "hskk-5-11",
+"level": 5,
+"topic": "Thể thao",
+"steps": [
+{
+"vi": "Mở bài",
+"zh": "体育运动对成长有很大的作用。"
+},
+{
+"vi": "Thể chất",
+"zh": "首先，运动能增强体质……",
+"notes": [
+{
+"w": "增强",
+"py": "zēngqiáng",
+"vi": "tăng cường"
+},
+{
+"w": "体质",
+"py": "tǐzhì",
+"vi": "thể chất"
+}
+]
+},
+{
+"vi": "Tính cách",
+"zh": "其次，运动可以培养……"
+},
+{
+"vi": "Kết",
+"zh": "所以，学校应该……"
+}
+],
+"ideas": [
+"Khỏe mạnh; rèn ý chí, tinh thần đồng đội, biết chấp nhận thua"
+],
+"words": [
+{
+"hz": "成长",
+"py": "chéng zhǎng",
+"vi": "trưởng thành",
+"level": 5
+},
+{
+"hz": "培养",
+"py": "péi yǎng",
+"vi": "nuôi dưỡng, hình thành",
+"level": 5
+},
+{
+"hz": "精神",
+"py": "jīng shén",
+"vi": "tinh thần",
+"level": 5
+},
+{
+"hz": "坚持",
+"py": "jiān chí",
+"vi": "kiên trì",
+"level": 4
+},
+{
+"hz": "作用",
+"py": "zuò yòng",
+"vi": "tác dụng",
+"level": 4
+}
+],
+"q": "你认为体育运动对一个人的成长有什么作用？",
+"qvi": "Bạn cho rằng thể thao có tác dụng gì đối với sự trưởng thành của một người?"
+},
+{
+"id": "hskk-5-12",
+"level": 5,
+"topic": "Kỹ năng quan trọng",
+"steps": [
+{
+"vi": "Quan điểm",
+"zh": "我认为工作中最需要的是……能力。"
+},
+{
+"vi": "Giải thích",
+"zh": "因为……"
+},
+{
+"vi": "Ví dụ",
+"zh": "比如，……"
+},
+{
+"vi": "Kết",
+"zh": "因此，我现在就在努力培养……"
+}
+],
+"ideas": [
+"Giao tiếp, hợp tác nhóm, giải quyết vấn đề"
+],
+"words": [
+{
+"hz": "沟通",
+"py": "gōu tōng",
+"vi": "trao đổi, thấu hiểu",
+"level": 5
+},
+{
+"hz": "合作",
+"py": "hé zuò",
+"vi": "hợp tác",
+"level": 5
+},
+{
+"hz": "解决",
+"py": "jiějué",
+"vi": "giải quyết",
+"level": 3
+},
+{
+"hz": "培养",
+"py": "péi yǎng",
+"vi": "nuôi dưỡng, hình thành",
+"level": 5
+},
+{
+"hz": "效率",
+"py": "xiào lǜ",
+"vi": "hiệu suất",
+"level": 5
+},
+{
+"hz": "能力",
+"py": "néng lì",
+"vi": "năng lực",
+"level": 4
+}
+],
+"q": "你认为在工作中最需要的能力是什么？",
+"qvi": "Bạn cho rằng trong công việc năng lực cần nhất là gì?"
+},
+{
+"id": "hskk-5-13",
+"level": 5,
+"topic": "Quà tặng",
+"steps": [
+{
+"vi": "Quan điểm",
+"zh": "我觉得送礼物最重要的是心意。"
+},
+{
+"vi": "Giải thích",
+"zh": "礼物的价格不一定……"
+},
+{
+"vi": "Ví dụ",
+"zh": "记得有一次，……"
+},
+{
+"vi": "Kết",
+"zh": "所以，……"
+}
+],
+"ideas": [
+"Hiểu sở thích người nhận; một món tự làm có ý nghĩa hơn đồ đắt"
+],
+"words": [
+{
+"hz": "礼物",
+"py": "lǐwù",
+"vi": "quà tặng, lễ vật",
+"level": 3
+},
+{
+"hz": "价值",
+"py": "jià zhí",
+"vi": "giá trị",
+"level": 5
+},
+{
+"hz": "珍惜",
+"py": "zhēn xī",
+"vi": "trân trọng",
+"level": 5
+},
+{
+"hz": "感动",
+"py": "gǎn dòng",
+"vi": "cảm động",
+"level": 4
+},
+{
+"hz": "意义",
+"py": "yì yì",
+"vi": "ý nghĩa",
+"level": 5
+},
+{
+"hz": "表达",
+"py": "biǎo dá",
+"vi": "diễn đạt",
+"level": 5
+}
+],
+"q": "送礼物的时候，你觉得什么最重要？",
+"qvi": "Khi tặng quà, bạn nghĩ điều gì quan trọng nhất?"
+},
+{
+"id": "hskk-5-14",
+"level": 5,
+"topic": "Chọn nghề",
+"steps": [
+{
+"vi": "Quan điểm",
+"zh": "我认为……更重要。"
+},
+{
+"vi": "Lý do 1",
+"zh": "首先，……"
+},
+{
+"vi": "Thừa nhận mặt kia",
+"zh": "当然，……也很重要，因为……"
+},
+{
+"vi": "Kết",
+"zh": "最理想的是……"
+}
+],
+"ideas": [
+"Thích thì làm lâu dài, có động lực; nhưng thu nhập quyết định cuộc sống"
+],
+"words": [
+{
+"hz": "兴趣",
+"py": "xìngqù",
+"vi": "hứng thú",
+"level": 3
+},
+{
+"hz": "收入",
+"py": "shōu rù",
+"vi": "thu nhập",
+"level": 4
+},
+{
+"hz": "职业",
+"py": "zhí yè",
+"vi": "nghề nghiệp",
+"level": 4
+},
+{
+"hz": "现实",
+"py": "xiàn shí",
+"vi": "hiện thực",
+"level": 5
+},
+{
+"hz": "选择",
+"py": "xuǎnzé",
+"vi": "chọn, lựa chọn",
+"level": 3
+}
+],
+"q": "选择职业的时候，兴趣和收入哪个更重要？",
+"qvi": "Khi chọn nghề, sở thích và thu nhập cái nào quan trọng hơn?"
+},
+{
+"id": "hskk-5-15",
+"level": 5,
+"topic": "Công nghệ và cuộc sống",
+"steps": [
+{
+"vi": "Quan điểm",
+"zh": "总的来说，科技让生活变得更好了。"
+},
+{
+"vi": "Ví dụ tích cực",
+"zh": "比如，……"
+},
+{
+"vi": "Vấn đề mới",
+"zh": "不过，科技也带来了新的问题……"
+},
+{
+"vi": "Kết",
+"zh": "我们应该合理地利用科技。"
+}
+],
+"ideas": [
+"Y tế, giao thông, học online; nghiện điện thoại, mất việc vì máy móc, quyền riêng tư"
+],
+"words": [
+{
+"hz": "合理",
+"py": "hé lǐ",
+"vi": "hợp lý",
+"level": 5
+},
+{
+"hz": "利用",
+"py": "lì yòng",
+"vi": "tận dụng, lợi dụng",
+"level": 5
+},
+{
+"hz": "提高",
+"py": "tígāo",
+"vi": "nâng cao",
+"level": 3
+},
+{
+"hz": "方式",
+"py": "fāng shì",
+"vi": "phương thức",
+"level": 5
+},
+{
+"hz": "技术",
+"py": "jì shù",
+"vi": "kỹ thuật",
+"level": 4
+},
+{
+"hz": "网络",
+"py": "wǎng luò",
+"vi": "mạng internet",
+"level": 5
+},
+{
+"hz": "效率",
+"py": "xiào lǜ",
+"vi": "hiệu suất",
+"level": 5
+}
+],
+"q": "科技的发展让生活更好了吗？",
+"qvi": "Sự phát triển của khoa học công nghệ có làm cuộc sống tốt hơn không?"
+},
+{
+"id": "hskk-6-01",
+"level": 6,
+"topic": "Hạnh phúc là gì",
+"steps": [
+{
+"vi": "Quan điểm",
+"zh": "在我看来，幸福并没有统一的标准。"
+},
+{
+"vi": "Ý chính",
+"zh": "对我而言，幸福意味着……",
+"notes": [
+{
+"w": "意味着",
+"py": "yìwèizhe",
+"vi": "có nghĩa là"
+}
+]
+},
+{
+"vi": "Phản biện quan niệm khác",
+"zh": "有人认为……，但我觉得……"
+},
+{
+"vi": "Kết",
+"zh": "归根到底，幸福取决于……",
+"notes": [
+{
+"w": "取决于",
+"py": "qǔjuéyú",
+"vi": "phụ thuộc vào"
+}
+]
+}
+],
+"ideas": [
+"Sức khỏe, gia đình, làm việc mình thích; tiền không phải tất cả; biết đủ"
+],
+"words": [
+{
+"hz": "统一",
+"py": "tǒng yī",
+"vi": "thống nhất",
+"level": 5
+},
+{
+"hz": "心态",
+"py": "xīntài",
+"vi": "Tâm lý",
+"level": 6
+},
+{
+"hz": "知足常乐",
+"py": "zhīzú chánglè",
+"vi": "Biết đủ thì luôn vui",
+"level": 6
+},
+{
+"hz": "物质",
+"py": "wù zhì",
+"vi": "vật chất",
+"level": 5
+},
+{
+"hz": "精神",
+"py": "jīng shén",
+"vi": "tinh thần",
+"level": 5
+},
+{
+"hz": "追求",
+"py": "zhuī qiú",
+"vi": "theo đuổi",
+"level": 5
+}
+],
+"q": "你认为幸福的标准是什么？",
+"qvi": "Bạn cho rằng tiêu chuẩn của hạnh phúc là gì?"
+},
+{
+"id": "hskk-6-02",
+"level": 6,
+"topic": "Trí tuệ nhân tạo",
+"steps": [
+{
+"vi": "Quan điểm",
+"zh": "我认为人工智能会取代一部分工作，但不会完全取代人类。",
+"notes": [
+{
+"w": "取代",
+"py": "qǔdài",
+"vi": "thay thế"
+},
+{
+"w": "取代",
+"py": "qǔdài",
+"vi": "thay thế"
+}
+]
+},
+{
+"vi": "Những việc bị thay",
+"zh": "那些重复性的工作……"
+},
+{
+"vi": "Những việc khó thay",
+"zh": "而需要创造力和情感的工作……"
+},
+{
+"vi": "Kết",
+"zh": "因此，我们应该不断提升自己……"
+}
+],
+"ideas": [
+"Việc lặp lại bị máy làm; sáng tạo, chăm sóc con người khó thay; học kỹ năng mới"
+],
+"words": [
+{
+"hz": "人类",
+"py": "rén lèi",
+"vi": "loài người",
+"level": 5
+},
+{
+"hz": "重复",
+"py": "chóng fù",
+"vi": "lặp lại",
+"level": 5
+},
+{
+"hz": "创造",
+"py": "chuàng zào",
+"vi": "sáng tạo",
+"level": 5
+},
+{
+"hz": "时代",
+"py": "shí dài",
+"vi": "thời đại",
+"level": 5
+},
+{
+"hz": "机器",
+"py": "jī qì",
+"vi": "máy móc",
+"level": 5
+},
+{
+"hz": "技能",
+"py": "jì néng",
+"vi": "kỹ năng",
+"level": 6
+},
+{
+"hz": "淘汰",
+"py": "táotài",
+"vi": "Loại bỏ",
+"level": 6
+}
+],
+"q": "人工智能会取代人类的工作吗？",
+"qNotes": [
+{
+"w": "人工智能",
+"py": "réngōng zhìnéng",
+"vi": "trí tuệ nhân tạo"
+},
+{
+"w": "取代",
+"py": "qǔdài",
+"vi": "thay thế"
+}
+],
+"qvi": "Trí tuệ nhân tạo có thay thế công việc của con người không?"
+},
+{
+"id": "hskk-6-03",
+"level": 6,
+"topic": "Danh tiếng và tiền bạc",
+"steps": [
+{
+"vi": "Giải thích câu nói",
+"zh": "这句话的意思是……"
+},
+{
+"vi": "Đồng ý",
+"zh": "我很赞同这句话，因为……"
+},
+{
+"vi": "Thừa nhận vai trò của tiền",
+"zh": "当然，金钱也很重要，……"
+},
+{
+"vi": "Kết",
+"zh": "所以，我们应该正确对待金钱。"
+}
+],
+"ideas": [
+"Tiền không mua được sức khỏe, tình cảm, thời gian; nhưng thiếu tiền thì khó sống"
+],
+"words": [
+{
+"hz": "对待",
+"py": "duì dài",
+"vi": "đối đãi",
+"level": 5
+},
+{
+"hz": "健康",
+"py": "jiànkāng",
+"vi": "khỏe mạnh",
+"level": 3
+},
+{
+"hz": "感情",
+"py": "gǎn qíng",
+"vi": "tình cảm",
+"level": 4
+},
+{
+"hz": "物质",
+"py": "wù zhì",
+"vi": "vật chất",
+"level": 5
+},
+{
+"hz": "财富",
+"py": "cái fù",
+"vi": "tài sản",
+"level": 6
+},
+{
+"hz": "价值",
+"py": "jià zhí",
+"vi": "giá trị",
+"level": 5
+},
+{
+"hz": "满足",
+"py": "mǎn zú",
+"vi": "đáp ứng (yêu cầu, điều kiện, tính tò mò, lòng tham)",
+"level": 5
+}
+],
+"q": "有人说“金钱不是万能的”，你怎么理解这句话？",
+"qvi": "Có người nói \"tiền không phải vạn năng\", bạn hiểu câu này thế nào?"
+},
+{
+"id": "hskk-6-04",
+"level": 6,
+"topic": "Truyền thống và hiện đại",
+"steps": [
+{
+"vi": "Quan điểm",
+"zh": "我认为传统文化在现代社会依然重要。"
+},
+{
+"vi": "Lý do",
+"zh": "传统文化是一个民族的……"
+},
+{
+"vi": "Thực trạng",
+"zh": "然而，现在很多年轻人……"
+},
+{
+"vi": "Đề xuất",
+"zh": "为了传承传统文化，我们可以……",
+"notes": [
+{
+"w": "传承",
+"py": "chuánchéng",
+"vi": "kế thừa"
+}
+]
+}
+],
+"ideas": [
+"Bản sắc dân tộc; giới trẻ ít quan tâm; đưa vào trường học, dùng mạng xã hội để quảng bá"
+],
+"words": [
+{
+"hz": "传统",
+"py": "chuán tǒng",
+"vi": "truyền thống",
+"level": 5
+},
+{
+"hz": "依然",
+"py": "yī rán",
+"vi": "vẫn như xưa",
+"level": 5
+},
+{
+"hz": "民族",
+"py": "mín zú",
+"vi": "dân tộc",
+"level": 4
+},
+{
+"hz": "现代",
+"py": "xiàn dài",
+"vi": "hiện đại",
+"level": 5
+},
+{
+"hz": "根本",
+"py": "gēn běn",
+"vi": "vốn",
+"level": 5
+}
+],
+"q": "在现代社会，传统文化还重要吗？",
+"qvi": "Trong xã hội hiện đại, văn hóa truyền thống còn quan trọng không?"
+},
+{
+"id": "hskk-6-05",
+"level": 6,
+"topic": "Giáo dục con cái",
+"steps": [
+{
+"vi": "Quan điểm",
+"zh": "我认为教育孩子最重要的是以身作则。",
+"notes": [
+{
+"w": "以身作则",
+"py": "yǐ shēn zuò zé",
+"vi": "làm gương"
+}
+]
+},
+{
+"vi": "Ý 1",
+"zh": "其次，父母要尊重孩子的……"
+},
+{
+"vi": "Ý 2",
+"zh": "此外，不应该把自己的愿望强加给孩子……",
+"notes": [
+{
+"w": "强加",
+"py": "qiángjiā",
+"vi": "áp đặt"
+}
+]
+},
+{
+"vi": "Kết",
+"zh": "只有这样，孩子才能健康地成长。"
+}
+],
+"ideas": [
+"Làm gương, tôn trọng sở thích của con, khen ngợi đúng lúc, không so sánh với con nhà người ta"
+],
+"words": [
+{
+"hz": "榜样",
+"py": "bǎng yàng",
+"vi": "tấm gương, mẫu mực",
+"level": 6
+},
+{
+"hz": "尊重",
+"py": "zūn zhòng",
+"vi": "tôn trọng",
+"level": 4
+},
+{
+"hz": "个性",
+"py": "gè xìng",
+"vi": "cá tính",
+"level": 5
+},
+{
+"hz": "愿望",
+"py": "yuàn wàng",
+"vi": "nguyện vọng",
+"level": 5
+},
+{
+"hz": "成长",
+"py": "chéng zhǎng",
+"vi": "trưởng thành",
+"level": 5
+},
+{
+"hz": "沟通",
+"py": "gōu tōng",
+"vi": "trao đổi, thấu hiểu",
+"level": 5
+},
+{
+"hz": "培养",
+"py": "péi yǎng",
+"vi": "nuôi dưỡng, hình thành",
+"level": 5
+}
+],
+"q": "你认为父母应该怎样教育孩子？",
+"qvi": "Bạn cho rằng bố mẹ nên giáo dục con cái như thế nào?"
+},
+{
+"id": "hskk-6-06",
+"level": 6,
+"topic": "Áp lực cạnh tranh",
+"steps": [
+{
+"vi": "Quan điểm",
+"zh": "我认为竞争是一把双刃剑。",
+"notes": [
+{
+"w": "双刃剑",
+"py": "shuāngrènjiàn",
+"vi": "con dao hai lưỡi"
+}
+]
+},
+{
+"vi": "Mặt tích cực",
+"zh": "一方面，竞争能激发……"
+},
+{
+"vi": "Mặt tiêu cực",
+"zh": "另一方面，过度的竞争……"
+},
+{
+"vi": "Kết",
+"zh": "关键在于……"
+}
+],
+"ideas": [
+"Thúc đẩy sáng tạo, nỗ lực; nhưng gây lo âu, ích kỷ; cạnh tranh lành mạnh"
+],
+"words": [
+{
+"hz": "竞争",
+"py": "jìng zhēng",
+"vi": "cạnh tranh",
+"level": 4
+},
+{
+"hz": "激发",
+"py": "jī fā",
+"vi": "kích thích, khơi dậy",
+"level": 6
+},
+{
+"hz": "过度",
+"py": "guò dù",
+"vi": "quá mức, quá độ",
+"level": 6
+},
+{
+"hz": "进步",
+"py": "jìn bù",
+"vi": "tiến bộ",
+"level": 5
+},
+{
+"hz": "关键",
+"py": "guān jiàn",
+"vi": "mấu chốt",
+"level": 4
+}
+],
+"q": "有人说竞争让社会进步，也有人说竞争让人压力太大。你怎么看？",
+"qvi": "Có người nói cạnh tranh giúp xã hội tiến bộ, cũng có người nói cạnh tranh khiến con người quá áp lực. Bạn nghĩ sao?"
+},
+{
+"id": "hskk-6-07",
+"level": 6,
+"topic": "Đọc sách giấy hay sách điện tử",
+"steps": [
+{
+"vi": "Quan điểm",
+"zh": "我认为纸质书不会消失。"
+},
+{
+"vi": "Ưu điểm sách điện tử",
+"zh": "不可否认，电子书……"
+},
+{
+"vi": "Giá trị sách giấy",
+"zh": "但是，纸质书有它独特的……"
+},
+{
+"vi": "Kết",
+"zh": "两者会长期共存。"
+}
+],
+"ideas": [
+"Điện tử: tiện, rẻ, nhẹ; giấy: cảm giác cầm, tốt cho mắt, có giá trị sưu tầm"
+],
+"words": [
+{
+"hz": "普遍",
+"py": "pǔ biàn",
+"vi": "phổ biến",
+"level": 4
+},
+{
+"hz": "消失",
+"py": "xiāo shī",
+"vi": "biến mất",
+"level": 5
+},
+{
+"hz": "独特",
+"py": "dú tè",
+"vi": "độc đáo",
+"level": 5
+},
+{
+"hz": "否认",
+"py": "fǒu rèn",
+"vi": "phủ nhận",
+"level": 5
+},
+{
+"hz": "阅读",
+"py": "yuè dú",
+"vi": "đọc hiểu",
+"level": 4
+}
+],
+"q": "电子书越来越普遍，纸质书会消失吗？",
+"qvi": "Sách điện tử ngày càng phổ biến, sách giấy có biến mất không?"
+},
+{
+"id": "hskk-6-08",
+"level": 6,
+"topic": "Du lịch có trách nhiệm",
+"steps": [
+{
+"vi": "Mở bài",
+"zh": "旅游业的发展对当地的影响是多方面的。"
+},
+{
+"vi": "Kinh tế",
+"zh": "从经济上看，……"
+},
+{
+"vi": "Môi trường – văn hóa",
+"zh": "但是，游客太多也会……",
+"notes": [
+{
+"w": "游客",
+"py": "yóukè",
+"vi": "du khách"
+}
+]
+},
+{
+"vi": "Kết",
+"zh": "因此，发展旅游业的同时，必须……"
+}
+],
+"ideas": [
+"Việc làm, thu nhập; nhưng rác thải, mất bản sắc, giá cả tăng; phát triển bền vững"
+],
+"words": [
+{
+"hz": "当地",
+"py": "dāng dì",
+"vi": "địa phương",
+"level": 5
+},
+{
+"hz": "经济",
+"py": "jīng jì",
+"vi": "kinh tế",
+"level": 4
+},
+{
+"hz": "破坏",
+"py": "pò huài",
+"vi": "phá hoại",
+"level": 5
+},
+{
+"hz": "环境",
+"py": "huánjìng",
+"vi": "môi trường",
+"level": 3
+},
+{
+"hz": "收益",
+"py": "shōuyì",
+"vi": "Lợi nhuận",
+"level": 6
+},
+{
+"hz": "平衡",
+"py": "píng héng",
+"vi": "cân bằng",
+"level": 5
+}
+],
+"q": "旅游业的发展给当地带来了哪些影响？",
+"qvi": "Sự phát triển ngành du lịch mang lại những ảnh hưởng gì cho địa phương?"
+},
+{
+"id": "hskk-6-09",
+"level": 6,
+"topic": "Sống chậm",
+"steps": [
+{
+"vi": "Quan điểm",
+"zh": "我觉得很有必要。"
+},
+{
+"vi": "Hệ quả của nhịp nhanh",
+"zh": "生活节奏太快，人们容易……"
+},
+{
+"vi": "Lợi ích của sống chậm",
+"zh": "适当慢下来，可以……"
+},
+{
+"vi": "Cách làm",
+"zh": "比如，……"
+}
+],
+"ideas": [
+"Căng thẳng, bỏ qua gia đình, sức khỏe kém; tắt điện thoại, đi dạo, ăn cùng gia đình"
+],
+"words": [
+{
+"hz": "节奏",
+"py": "jié zòu",
+"vi": "nhịp điệu, tiết tấu",
+"level": 6
+},
+{
+"hz": "必要",
+"py": "bì yào",
+"vi": "cần thiết, cần",
+"level": 5
+},
+{
+"hz": "疲惫",
+"py": "píbèi",
+"vi": "Mệt mỏi, mệt lả",
+"level": 6
+},
+{
+"hz": "享受",
+"py": "xiǎng shòu",
+"vi": "hưởng thụ",
+"level": 5
+},
+{
+"hz": "心态",
+"py": "xīntài",
+"vi": "Tâm lý",
+"level": 6
+},
+{
+"hz": "忽视",
+"py": "hū shì",
+"vi": "không coi trọng (kinh tế, ngành nghề, vấn đề nhỏ, nghiên cứu)",
+"level": 5
+}
+],
+"q": "现代人生活节奏很快，你觉得有必要“慢下来”吗？",
+"qvi": "Nhịp sống người hiện đại rất nhanh, bạn nghĩ có cần \"sống chậm lại\" không?"
+},
+{
+"id": "hskk-6-10",
+"level": 6,
+"topic": "Thất bại là gì",
+"steps": [
+{
+"vi": "Giải thích",
+"zh": "这句话告诉我们，……"
+},
+{
+"vi": "Điều kiện",
+"zh": "不过，失败本身并不会自动带来成功，关键是……"
+},
+{
+"vi": "Ví dụ",
+"zh": "例如，……"
+},
+{
+"vi": "Kết",
+"zh": "所以，面对失败，我们应该……"
+}
+],
+"ideas": [
+"Rút kinh nghiệm, không bỏ cuộc; ví dụ Edison thử nhiều lần; thái độ tích cực"
+],
+"words": [
+{
+"hz": "本身",
+"py": "běn shēn",
+"vi": "bản thân",
+"level": 6
+},
+{
+"hz": "面对",
+"py": "miàn duì",
+"vi": "đối mặt (chứng cứ, tương lai, khủng hoảng, thách thức), đối diện",
+"level": 5
+},
+{
+"hz": "吸取",
+"py": "xī qǔ",
+"vi": "hút, rút ra (bài học kinh nghiệm)",
+"level": 5
+},
+{
+"hz": "教训",
+"py": "jiào xùn",
+"vi": "giáo huấn, bài học",
+"level": 5
+},
+{
+"hz": "反思",
+"py": "fǎn sī",
+"vi": "suy nghĩ lại, ngẫm lại",
+"level": 6
+},
+{
+"hz": "挫折",
+"py": "cuò zhé",
+"vi": "trở ngại, thất bại",
+"level": 6
+},
+{
+"hz": "态度",
+"py": "tài dù",
+"vi": "thái độ",
+"level": 4
+}
+],
+"q": "请谈谈你对“失败是成功之母”这句话的理解。",
+"qvi": "Hãy nói cách hiểu của bạn về câu \"Thất bại là mẹ thành công\"."
+}
+]
+}

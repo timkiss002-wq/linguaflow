@@ -6,6 +6,7 @@ import LandingPage from '@/pages/LandingPage';
 import NotFoundPage from '@/pages/NotFoundPage';
 import RouteErrorPage from '@/pages/RouteErrorPage';
 import { AppLayout } from './layout/AppLayout';
+import { ZhLayout } from './layout/ZhLayout';
 
 const LoginPage = lazy(() => import('@/pages/LoginPage'));
 const RegisterPage = lazy(() => import('@/pages/RegisterPage'));
@@ -63,6 +64,11 @@ const ArguePage = lazy(() => import('@/pages/ArguePage'));
 const QuestionsPage = lazy(() => import('@/pages/QuestionsPage'));
 const TfngPage = lazy(() => import('@/pages/TfngPage'));
 const ComicChapterPage = lazy(() => import('@/pages/ComicChapterPage'));
+const ZhHomePage = lazy(() => import('@/pages/zh/ZhHomePage'));
+const ZhStudyPage = lazy(() => import('@/pages/zh/ZhStudyPage'));
+const ZhWordsPage = lazy(() => import('@/pages/zh/ZhWordsPage'));
+const HskkPage = lazy(() => import('@/pages/zh/HskkPage'));
+const HskkRoomPage = lazy(() => import('@/pages/zh/HskkRoomPage'));
 
 const page = (el: ReactNode) => <Suspense fallback={<FullPageSpinner />}>{el}</Suspense>;
 
@@ -77,6 +83,21 @@ export const router = createBrowserRouter([
       { path: '/forgot-password', element: <GuestOnly>{page(<ForgotPasswordPage />)}</GuestOnly> },
       // Not GuestOnly: the email link signs the user in, then they set a new password here.
       { path: '/reset-password', element: page(<ResetPasswordPage />) },
+      // Chinese site: its own menu and pages (HSK4–6 characters), switched to with EN / 中文 in the rail.
+      {
+        element: (
+          <RequireAuth>
+            <ZhLayout />
+          </RequireAuth>
+        ),
+        children: [
+          { path: '/zh', element: page(<ZhHomePage />) },
+          { path: '/zh/tu-vung', element: page(<ZhWordsPage />) },
+          { path: '/zh/hoc/:kind', element: page(<ZhStudyPage />) },
+          { path: '/zh/hskk', element: page(<HskkPage />) },
+          { path: '/zh/hskk/lam/:promptId', element: page(<HskkRoomPage />) },
+        ],
+      },
       {
         element: (
           <RequireAuth>
