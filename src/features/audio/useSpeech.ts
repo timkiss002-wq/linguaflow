@@ -27,7 +27,7 @@ export function useSpeech(language: SpeechLanguage, overrides: { volume?: number
           language,
           rate,
           volume: (overrides.volume ?? settings.volume) / 100,
-          voiceName: language === 'zh' ? settings.voiceZh : settings.voiceEn,
+          voiceName: language === 'zh' ? settings.voiceZh : language === 'ko' ? null : settings.voiceEn,
         });
       } catch (e) {
         if (id === runId.current) setError(e instanceof SpeechError ? e : new SpeechError('failed', String(e)));

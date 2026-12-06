@@ -19,7 +19,7 @@ const TOGGLES: { key: 'ignorePunctuation' | 'showPinyin' | 'autoNext'; label: st
   { key: 'autoNext', label: 'Auto Next', description: 'Move to the next sentence automatically after a correct answer.' },
 ];
 
-const SAMPLE: Record<SpeechLanguage, string> = { en: 'Practice makes perfect.', zh: '你好，今天我们一起练习听力吧。' };
+const SAMPLE: Record<SpeechLanguage, string> = { en: 'Practice makes perfect.', zh: '你好，今天我们一起练习听力吧。', ko: '안녕하세요' };
 
 /** Saves each change immediately; lessons and the Dictation Room read these as defaults. */
 export function LearningPreferences({ profile }: { profile: Profile }) {
