@@ -18,13 +18,13 @@ const ITEMS = [
 
 export function ZhLayout() {
   const { pathname } = useLocation();
-  if (pathname.startsWith('/zh/hoc') || pathname.startsWith('/zh/hskk/lam/')) {
+  if (pathname.startsWith('/zh/hoc') || pathname.startsWith('/zh/hskk/lam/') || pathname.startsWith('/zh/tu-vung/luyen')) {
     return (
       <div className="min-h-screen" data-site="zh">
         <header className="sticky top-0 z-40 flex h-14 items-center justify-between border-b bg-background/90 px-4 backdrop-blur sm:px-6">
           <Logo to="/zh" />
           <Button asChild variant="ghost" size="sm">
-            <Link to={pathname.startsWith('/zh/hskk') ? '/zh/hskk' : pathname.startsWith('/zh/hoc/luyen') ? '/zh/tu-vung' : '/zh'} aria-label="Thoát chế độ tập trung">
+            <Link to={pathname.startsWith('/zh/hskk') ? '/zh/hskk' : pathname.startsWith('/zh/tu-vung') ? '/zh/tu-vung' : '/zh'} aria-label="Thoát chế độ tập trung">
               <X /> Thoát
             </Link>
           </Button>

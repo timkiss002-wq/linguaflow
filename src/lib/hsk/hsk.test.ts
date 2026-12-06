@@ -140,3 +140,23 @@ describe('listening homophones', () => {
     expect(checkTyped('再见', '在见', () => false).mark).toBe('wrong');
   });
 });
+
+describe('typing practice (like the English notebook)', () => {
+  it('queues 15 words: wrong last time, then never typed in sheet order, then least recent; skips level 4', async () => {
+    const { buildQueue, afterTyping, exerciseFor } = await import('./typing');
+    const pool = h4.slice(0, 40);
+    const state = new Map([
+      ['h4-0005', { word_id: 'h4-0005', typing_level: 1, typing_streak: 0, last_typed_at: '2026-12-06T01:00:00Z' }],
+      ['h4-0001', { word_id: 'h4-0001', typing_level: 4, typing_streak: 4, last_typed_at: '2026-12-06T01:00:00Z' }],
+    ]);
+    const q = buildQueue(pool, state);
+    expect(q).toHaveLength(15);
+    expect(q[0]!.id).toBe('h4-0005');
+    expect(q.map((w) => w.id)).not.toContain('h4-0001');
+    expect(q[1]!.id).toBe('h4-0002');
+    expect(buildQueue(pool, state, { ids: ['h4-0003', 'h4-0001'] }).map((w) => w.id)).toEqual(['h4-0003', 'h4-0001']);
+    expect(afterTyping(undefined, 'x', true).typing_level).toBe(1);
+    expect(afterTyping({ word_id: 'x', typing_level: 2, typing_streak: 2, last_typed_at: null }, 'x', false)).toMatchObject({ typing_level: 1, typing_streak: 0 });
+    expect(['listen', 'meaning', 'copy', 'cloze'].map((_, l) => exerciseFor(h4[1]!, l).mode)).toEqual(['listen', 'meaning', 'copy', 'cloze']);
+  });
+});
