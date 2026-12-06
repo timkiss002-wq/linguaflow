@@ -3,6 +3,7 @@ import { useUser } from '@/features/auth/useAuth';
 import { useProfile } from '@/features/profile/api';
 import { DEFAULT_SETTINGS } from '@/features/profile/schemas';
 import { DEFAULT_HSK_SETTINGS, seedRows, unlockMore, type HskCard, type HskSettings } from '@/lib/hsk/plan';
+import type { TypingState } from '@/lib/hsk/typing';
 import { loadBook } from '@/lib/hsk/words';
 import type { SrsMode } from '@/lib/srs/sm2';
 import { getSupabase } from '@/lib/supabase';
@@ -175,15 +176,18 @@ export interface HskReviewInput {
   correct: boolean;
 }
 
+/** A row of the word list: "Ôn từ vựng" cell + typing progress. */
+export type HskSheetRow = HskReviewInput & TypingState;
+
 /** The "Ôn từ vựng" column of the word list (typed characters + Check TRUE/FALSE), all words. */
 export function useHskReviewInputs() {
   const user = useUser();
   return useQuery({
     queryKey: ['hsk-review-inputs', user.id],
     queryFn: async () => {
-      const out: HskReviewInput[] = [];
+      const out: HskSheetRow[] = [];
       for (let from = 0; ; from += PAGE) {
-        const { data, error } = await getSupabase().from('hsk_review_inputs').select('word_id,input,correct').order('word_id').range(from, from + PAGE - 1);
+        const { data, error } = await getSupabase().from('hsk_review_inputs').select('word_id,input,correct,typing_level,typing_streak,last_typed_at').order('word_id').range(from, from + PAGE - 1);
         if (error) throw error;
         out.push(...data);
         if (data.length < PAGE) return out;
@@ -203,7 +207,31 @@ export function useSaveReviewInput() {
       if (error) throw error;
       return row;
     },
-    onMutate: (row) =>
-      qc.setQueryData<HskReviewInput[]>(['hsk-review-inputs', user.id], (old) => [...(old ?? []).filter((r) => r.word_id !== row.word_id), row]),
+    onMutate: (row) => patchRow(qc, user.id, row),
+  });
+}
+
+function patchRow(qc: ReturnType<typeof useQueryClient>, userId: string, patch: Partial<HskSheetRow> & { word_id: string }) {
+  qc.setQueryData<HskSheetRow[]>(['hsk-review-inputs', userId], (old) => {
+    const prev = old?.find((r) => r.word_id === patch.word_id);
+    const base: HskSheetRow = prev ?? { word_id: patch.word_id, input: '', correct: false, typing_level: 0, typing_streak: 0, last_typed_at: null };
+    return [...(old ?? []).filter((r) => r.word_id !== patch.word_id), { ...base, ...patch }];
+  });
+}
+
+/** Save one typing answer (level, run of right answers, time) without touching the "Ôn từ vựng" cell. */
+export function useRecordHskTyping() {
+  const user = useUser();
+  const qc = useQueryClient();
+  return useMutation({
+    scope: { id: 'hsk-typing' },
+    mutationFn: async (next: TypingState) => {
+      const { error } = await getSupabase()
+        .from('hsk_review_inputs')
+        .upsert({ ...next, updated_at: new Date().toISOString() }, { onConflict: 'user_id,word_id' });
+      if (error) throw error;
+      return next;
+    },
+    onMutate: (next) => patchRow(qc, user.id, next),
   });
 }

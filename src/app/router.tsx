@@ -68,6 +68,7 @@ const ZhHomePage = lazy(() => import('@/pages/zh/ZhHomePage'));
 const ZhStudyPage = lazy(() => import('@/pages/zh/ZhStudyPage'));
 const ZhWordsPage = lazy(() => import('@/pages/zh/ZhWordsPage'));
 const HskkPage = lazy(() => import('@/pages/zh/HskkPage'));
+const ZhTypingPage = lazy(() => import('@/pages/zh/ZhTypingPage'));
 const HskkRoomPage = lazy(() => import('@/pages/zh/HskkRoomPage'));
 
 const page = (el: ReactNode) => <Suspense fallback={<FullPageSpinner />}>{el}</Suspense>;
@@ -93,6 +94,7 @@ export const router = createBrowserRouter([
         children: [
           { path: '/zh', element: page(<ZhHomePage />) },
           { path: '/zh/tu-vung', element: page(<ZhWordsPage />) },
+          { path: '/zh/tu-vung/luyen', element: page(<ZhTypingPage />) },
           { path: '/zh/hoc/:kind', element: page(<ZhStudyPage />) },
           { path: '/zh/hskk', element: page(<HskkPage />) },
           { path: '/zh/hskk/lam/:promptId', element: page(<HskkRoomPage />) },

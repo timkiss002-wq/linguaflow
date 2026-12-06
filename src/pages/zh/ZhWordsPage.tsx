@@ -11,11 +11,12 @@ import { Skeleton } from '@/components/ui/skeleton';
 import { useSpeech } from '@/features/audio/useSpeech';
 import { Annotated } from '@/features/hsk/Annotated';
 import { useHskBook, useHskCards, useHskReviewInputs, useSaveReviewInput, type HskReviewInput } from '@/features/hsk/api';
+import { MAX_PICKED } from '@/lib/hsk/typing';
 import { CheckBadge } from '@/features/vocabulary/ReviewCell';
-import { StatusBadge } from '@/features/vocabulary/TypingDots';
+import { StatusBadge, TypingDots } from '@/features/vocabulary/TypingDots';
 import { toPinyin } from '@/lib/chinese/pinyin';
 import { toUserMessage } from '@/lib/errors';
-import { localDay, MAX_PRACTICE, type HskCard } from '@/lib/hsk/plan';
+import { localDay, type HskCard } from '@/lib/hsk/plan';
 import { normalizeHan } from '@/lib/hsk/session';
 import { LEVELS, levelOf, type HskLevel, type HskWord } from '@/lib/hsk/words';
 import { cn } from '@/lib/utils';
@@ -23,7 +24,7 @@ import { cn } from '@/lib/utils';
 /**
  * The HSK word list laid out like the English "Sổ từ": a sheet with status chips and counts, an "Ôn từ vựng"
  * column to type each word from memory with Check TRUE / FALSE, hide-the-word mode, ticks to pick words, and
- * typing practice of the picked or filtered words. Plus the review schedule: next review and times forgotten.
+ * "Luyện gõ từ" (15 a round, typing level dots) and practice of the picked words. Plus next review and times forgotten.
  */
 type Status = 'none' | 'learning' | 'reviewing' | 'mastered';
 const STATUSES: { value: Status | 'due'; label: string }[] = [
@@ -97,7 +98,7 @@ export default function ZhWordsPage() {
     });
   const shown = words.slice(0, limit);
   const selectedIds = [...selected].filter((id) => book.data!.byId.has(id));
-  const practiceHref = (ids: string[]) => `/zh/hoc/luyen?ids=${ids.slice(0, MAX_PRACTICE).join(',')}`;
+  const practiceHref = (ids: string[]) => (ids.length ? `/zh/tu-vung/luyen?ids=${ids.slice(0, MAX_PICKED).join(',')}` : '/zh/tu-vung/luyen');
   const allOn = shown.length > 0 && shown.every((w) => selected.has(w.id));
   const onSelect = (ids: string[], on: boolean) =>
     setSelected((prev) => {
@@ -166,13 +167,11 @@ export default function ZhWordsPage() {
               </button>
             ))}
           </div>
-          {words.length > 0 && (
-            <Button size="sm" variant="outline" className="ml-auto" asChild>
-              <Link to={practiceHref(words.map((w) => w.id))}>
-                <Keyboard /> Luyện gõ {Math.min(words.length, MAX_PRACTICE)} từ{words.length > MAX_PRACTICE ? ' đầu' : ''}
-              </Link>
-            </Button>
-          )}
+          <Button size="sm" variant="outline" className="ml-auto" asChild>
+            <Link to={practiceHref([])}>
+              <Keyboard /> Luyện gõ từ
+            </Link>
+          </Button>
         </div>
 
         <div className="grid grid-cols-2 gap-2 md:grid-cols-[1fr_220px]">
@@ -201,7 +200,7 @@ export default function ZhWordsPage() {
             <span className="font-medium">Đã chọn {selectedIds.length} từ</span>
             <Button size="sm" asChild>
               <Link to={practiceHref(selectedIds)}>
-                <Keyboard /> Luyện các từ này{selectedIds.length > MAX_PRACTICE ? ` (${MAX_PRACTICE} từ đầu)` : ''}
+                <Keyboard /> Luyện các từ này
               </Link>
             </Button>
             <Button size="sm" variant="ghost" onClick={() => setSelected(new Set())} className="ml-auto">
@@ -218,7 +217,6 @@ export default function ZhWordsPage() {
                 · Check TRUE {trueCount}/{checkBase.length} ({Math.round((trueCount / checkBase.length) * 100)}%)
               </span>
             )}
-            <span className="ml-2">· Luyện gõ ở đây là luyện thêm, không đổi lịch ôn.</span>
           </p>
           <Button size="sm" variant="ghost" aria-pressed={hideWords} onClick={() => setHideWords((h) => !h)}>
             {hideWords ? <Eye /> : <EyeOff />} {hideWords ? 'Hiện chữ Hán' : 'Ẩn chữ Hán (ôn từ trí nhớ)'}
@@ -240,6 +238,7 @@ export default function ZhWordsPage() {
                 <th className="w-14 p-2 text-center">Ví dụ</th>
                 <th className="min-w-36 p-2">Ôn từ vựng</th>
                 <th className="w-20 p-2">Check</th>
+                <th className="w-20 p-2">Typing</th>
                 <th className="w-24 p-2">Status</th>
                 <th className="w-28 whitespace-nowrap p-2">Ôn tiếp</th>
                 <th className="w-14 p-2 text-right">Quên</th>
@@ -285,7 +284,10 @@ export default function ZhWordsPage() {
                       <td className="p-1">
                         <ReviewInput word={w} saved={inputById.get(w.id)} />
                       </td>
-                      <td className="p-2">{inputById.has(w.id) ? <CheckBadge correct={inputById.get(w.id)!.correct} /> : <span className="text-muted-foreground/50">—</span>}</td>
+                      <td className="p-2">{inputById.get(w.id)?.input ? <CheckBadge correct={inputById.get(w.id)!.correct} /> : <span className="text-muted-foreground/50">—</span>}</td>
+                      <td className="p-2">
+                        <TypingDots level={inputById.get(w.id)?.typing_level ?? 0} />
+                      </td>
                       <td className="p-2">{st === 'none' ? <span className="rounded px-1.5 py-0.5 text-xs font-medium text-muted-foreground">Chưa học</span> : <StatusBadge status={st} />}</td>
                       <td className={cn('whitespace-nowrap p-2 text-xs tabular-nums', next === 'Đến hạn' ? 'font-semibold text-destructive' : 'text-muted-foreground')}>{next}</td>
                       <td className={cn('p-2 text-right tabular-nums', c && c.lapses > 0 ? 'font-semibold text-destructive' : 'text-muted-foreground')}>{c ? c.lapses : '—'}</td>
@@ -293,7 +295,7 @@ export default function ZhWordsPage() {
                     {isOpen && (
                       <tr className="bg-muted/20">
                         <td colSpan={3} />
-                        <td colSpan={9} className="space-y-3 p-3">
+                        <td colSpan={10} className="space-y-3 p-3">
                           <div className="flex flex-wrap items-center gap-2">
                             <Button variant="outline" size="sm" asChild>
                               <Link to={practiceHref([w.id])}>

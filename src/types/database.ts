@@ -211,14 +211,14 @@ isOneToOne: false
                   ]
                 },"hsk_review_inputs": {
                   Row: {
-                    "correct": boolean,"input": string,"updated_at": string,"user_id": string,"word_id": string
+                    "correct": boolean,"input": string,"last_typed_at": string | null,"typing_level": number,"typing_streak": number,"updated_at": string,"user_id": string,"word_id": string
                   }
                   ComputedFields: never
                   Insert: {
-                    "correct": boolean,"input": string,"updated_at"?: string,"user_id"?: string,"word_id": string
+                    "correct"?: boolean,"input"?: string,"last_typed_at"?: string | null,"typing_level"?: number,"typing_streak"?: number,"updated_at"?: string,"user_id"?: string,"word_id": string
                   }
                   Update: {
-                    "correct"?: boolean,"input"?: string,"updated_at"?: string,"user_id"?: string,"word_id"?: string
+                    "correct"?: boolean,"input"?: string,"last_typed_at"?: string | null,"typing_level"?: number,"typing_streak"?: number,"updated_at"?: string,"user_id"?: string,"word_id"?: string
                   }
                   Relationships: [
                     {
