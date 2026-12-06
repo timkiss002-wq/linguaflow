@@ -1,0 +1,1608 @@
+{
+"$comment": "Câu nghe – nói lại: câu đời thường mức IELTS khoảng 5.0–5.5 (tier 1 ≈ 11 từ, tier 2 ≈ 14 từ), trộn hai mức và nhiều chủ đề, mỗi câu có bản dịch. Claude viết riêng cho LinguaFlow.",
+"sentences": [
+{
+"id": "s223",
+"tier": 2,
+"topic": "Ý kiến đời thường",
+"en": "Some people believe money brings happiness, but I think good health and family matter more.",
+"vi": "Có người tin tiền mang lại hạnh phúc, nhưng tôi nghĩ sức khỏe và gia đình quan trọng hơn."
+},
+{
+"id": "s052",
+"tier": 1,
+"topic": "Sức khỏe",
+"en": "The doctor told me to drink more water and get more rest.",
+"vi": "Bác sĩ bảo tôi uống nhiều nước hơn và nghỉ ngơi nhiều hơn."
+},
+{
+"id": "s198",
+"tier": 2,
+"topic": "Công nghệ",
+"en": "Online banking is very convenient, but you have to be careful with your personal information.",
+"vi": "Ngân hàng trực tuyến rất tiện nhưng phải cẩn thận với thông tin cá nhân."
+},
+{
+"id": "s011",
+"tier": 1,
+"topic": "Học tập",
+"en": "I have an important exam next week, so I'm studying every evening.",
+"vi": "Tuần sau tôi có kỳ thi quan trọng nên tối nào tôi cũng học."
+},
+{
+"id": "s224",
+"tier": 2,
+"topic": "Ý kiến đời thường",
+"en": "It's true that cities offer more jobs, but life in the countryside is much less stressful.",
+"vi": "Đúng là thành phố có nhiều việc hơn, nhưng sống ở nông thôn ít căng thẳng hơn nhiều."
+},
+{
+"id": "s101",
+"tier": 1,
+"topic": "Thời tiết & cuối tuần",
+"en": "It's going to rain this afternoon, so don't forget your umbrella.",
+"vi": "Chiều nay trời sẽ mưa nên đừng quên ô nhé."
+},
+{
+"id": "s218",
+"tier": 2,
+"topic": "Du lịch & khách sạn",
+"en": "We decided to travel by train so that we could enjoy the view along the coast.",
+"vi": "Chúng tôi quyết định đi tàu để ngắm cảnh dọc bờ biển."
+},
+{
+"id": "s120",
+"tier": 1,
+"topic": "Du lịch & khách sạn",
+"en": "We took a lot of photos and tried lots of local food.",
+"vi": "Chúng tôi chụp rất nhiều ảnh và thử nhiều món địa phương."
+},
+{
+"id": "s185",
+"tier": 2,
+"topic": "Nhà ở",
+"en": "It's difficult to find a place that is cheap, safe and close to work at the same time.",
+"vi": "Khó tìm được chỗ vừa rẻ, vừa an toàn, lại gần chỗ làm."
+},
+{
+"id": "s116",
+"tier": 1,
+"topic": "Du lịch & khách sạn",
+"en": "Can you recommend a good place to eat around here?",
+"vi": "Bạn có thể gợi ý chỗ ăn ngon quanh đây không?"
+},
+{
+"id": "s219",
+"tier": 2,
+"topic": "Du lịch & khách sạn",
+"en": "Travelling alone can be a bit lonely, but it teaches you to be independent.",
+"vi": "Đi du lịch một mình có thể hơi cô đơn nhưng nó dạy bạn tự lập."
+},
+{
+"id": "s124",
+"tier": 1,
+"topic": "Ý kiến đời thường",
+"en": "It depends on the situation, but usually I prefer to plan ahead.",
+"vi": "Còn tùy tình huống, nhưng thường thì tôi thích lên kế hoạch trước."
+},
+{
+"id": "s228",
+"tier": 2,
+"topic": "Ý kiến đời thường",
+"en": "The main reason why I chose this university is that it has a good reputation for IT.",
+"vi": "Lý do chính tôi chọn trường này là vì nó có tiếng về công nghệ thông tin."
+},
+{
+"id": "s016",
+"tier": 1,
+"topic": "Học tập",
+"en": "We have to hand in our assignment before Friday.",
+"vi": "Chúng tôi phải nộp bài trước thứ Sáu."
+},
+{
+"id": "s126",
+"tier": 2,
+"topic": "Công việc",
+"en": "I've been asked to give a short presentation about our sales results next Monday.",
+"vi": "Tôi được giao thuyết trình ngắn về kết quả bán hàng vào thứ Hai tới."
+},
+{
+"id": "s097",
+"tier": 1,
+"topic": "Tiền bạc & ngân hàng",
+"en": "I always check my bank account at the end of the month.",
+"vi": "Cuối tháng tôi luôn kiểm tra tài khoản ngân hàng."
+},
+{
+"id": "s190",
+"tier": 2,
+"topic": "Bạn bè & gia đình",
+"en": "We're organising a surprise party for my mother's fiftieth birthday.",
+"vi": "Chúng tôi đang tổ chức một bữa tiệc bất ngờ mừng sinh nhật năm mươi tuổi của mẹ."
+},
+{
+"id": "s029",
+"tier": 1,
+"topic": "Mua sắm",
+"en": "These apples look fresh. I'll take a kilo, please.",
+"vi": "Táo này trông tươi. Cho tôi một cân."
+},
+{
+"id": "s193",
+"tier": 2,
+"topic": "Bạn bè & gia đình",
+"en": "I really appreciate it when my friends listen to me without judging.",
+"vi": "Tôi rất trân trọng khi bạn bè lắng nghe tôi mà không phán xét."
+},
+{
+"id": "s051",
+"tier": 1,
+"topic": "Sức khỏe",
+"en": "I've had a headache since this morning, so I'm going home early.",
+"vi": "Tôi bị đau đầu từ sáng nên tôi về sớm."
+},
+{
+"id": "s140",
+"tier": 2,
+"topic": "Học tập",
+"en": "The more I practise speaking, the more confident I feel.",
+"vi": "Càng luyện nói nhiều, tôi càng thấy tự tin."
+},
+{
+"id": "s099",
+"tier": 1,
+"topic": "Tiền bạc & ngân hàng",
+"en": "I spent too much money last month, so I have to be careful now.",
+"vi": "Tháng trước tôi tiêu quá nhiều nên giờ phải cẩn thận."
+},
+{
+"id": "s192",
+"tier": 2,
+"topic": "Bạn bè & gia đình",
+"en": "My younger brother takes after my father; they are both quiet and patient.",
+"vi": "Em trai tôi giống bố; cả hai đều trầm tính và kiên nhẫn."
+},
+{
+"id": "s090",
+"tier": 1,
+"topic": "Công nghệ",
+"en": "Most of my friends prefer texting to talking on the phone.",
+"vi": "Phần lớn bạn tôi thích nhắn tin hơn gọi điện."
+},
+{
+"id": "s229",
+"tier": 2,
+"topic": "Ý kiến đời thường",
+"en": "On the one hand, working from home saves time; on the other hand, it can feel quite lonely.",
+"vi": "Một mặt, làm ở nhà tiết kiệm thời gian; mặt khác, nó có thể khá cô đơn."
+},
+{
+"id": "s030",
+"tier": 1,
+"topic": "Mua sắm",
+"en": "Sorry, I think you've given me the wrong change.",
+"vi": "Xin lỗi, hình như bạn trả lại tôi nhầm tiền thừa."
+},
+{
+"id": "s138",
+"tier": 2,
+"topic": "Học tập",
+"en": "I wish I had started learning English when I was younger.",
+"vi": "Ước gì tôi bắt đầu học tiếng Anh từ khi còn nhỏ."
+},
+{
+"id": "s059",
+"tier": 1,
+"topic": "Sức khỏe",
+"en": "I sprained my ankle while I was playing football yesterday.",
+"vi": "Hôm qua tôi bị trẹo mắt cá chân khi đang đá bóng."
+},
+{
+"id": "s199",
+"tier": 2,
+"topic": "Công nghệ",
+"en": "My computer crashed in the middle of my presentation, which was really embarrassing.",
+"vi": "Máy tính của tôi bị treo giữa lúc thuyết trình, thật là ngại."
+},
+{
+"id": "s013",
+"tier": 1,
+"topic": "Học tập",
+"en": "I find listening harder than reading because people speak so fast.",
+"vi": "Tôi thấy nghe khó hơn đọc vì người ta nói nhanh quá."
+},
+{
+"id": "s141",
+"tier": 2,
+"topic": "Học tập",
+"en": "I'm going to take the IELTS test in April, so I need to improve my writing quickly.",
+"vi": "Tháng Tư tôi sẽ thi IELTS nên cần cải thiện kỹ năng viết thật nhanh."
+},
+{
+"id": "s009",
+"tier": 1,
+"topic": "Công việc",
+"en": "Do you prefer working from home or going to the office?",
+"vi": "Bạn thích làm ở nhà hay đến văn phòng hơn?"
+},
+{
+"id": "s134",
+"tier": 2,
+"topic": "Công việc",
+"en": "I'm applying for a job that requires a good level of English.",
+"vi": "Tôi đang ứng tuyển một công việc đòi hỏi tiếng Anh tốt."
+},
+{
+"id": "s042",
+"tier": 1,
+"topic": "Đi lại",
+"en": "How long does it take to get to the airport by taxi?",
+"vi": "Đi taxi ra sân bay mất bao lâu?"
+},
+{
+"id": "s154",
+"tier": 2,
+"topic": "Mua sắm",
+"en": "The traditional market is cheaper, but the supermarket is cleaner and more convenient.",
+"vi": "Chợ truyền thống rẻ hơn nhưng siêu thị sạch và tiện hơn."
+},
+{
+"id": "s055",
+"tier": 1,
+"topic": "Sức khỏe",
+"en": "You should take this medicine twice a day after meals.",
+"vi": "Bạn nên uống thuốc này hai lần một ngày sau bữa ăn."
+},
+{
+"id": "s149",
+"tier": 2,
+"topic": "Mua sắm",
+"en": "Shopping online saves a lot of time, but you can't try things on before you buy them.",
+"vi": "Mua sắm trên mạng tiết kiệm nhiều thời gian nhưng không thử được đồ trước khi mua."
+},
+{
+"id": "s076",
+"tier": 1,
+"topic": "Bạn bè & gia đình",
+"en": "I've known her since we were in primary school together.",
+"vi": "Tôi quen cô ấy từ hồi hai đứa học tiểu học cùng nhau."
+},
+{
+"id": "s167",
+"tier": 2,
+"topic": "Đi lại",
+"en": "We got lost on the way because the map on my phone wasn't working.",
+"vi": "Chúng tôi bị lạc giữa đường vì bản đồ trên điện thoại không chạy."
+},
+{
+"id": "s087",
+"tier": 1,
+"topic": "Công nghệ",
+"en": "I usually watch English videos with subtitles to improve my listening.",
+"vi": "Tôi thường xem video tiếng Anh có phụ đề để luyện nghe."
+},
+{
+"id": "s127",
+"tier": 2,
+"topic": "Công việc",
+"en": "If we don't finish the project on time, the client might cancel the contract.",
+"vi": "Nếu không xong dự án đúng hạn, khách hàng có thể hủy hợp đồng."
+},
+{
+"id": "s008",
+"tier": 1,
+"topic": "Công việc",
+"en": "She has just been promoted to team leader, so she is really busy.",
+"vi": "Cô ấy vừa được thăng chức trưởng nhóm nên rất bận."
+},
+{
+"id": "s175",
+"tier": 2,
+"topic": "Sức khỏe",
+"en": "I used to drink a lot of soft drinks, but now I only drink water and tea.",
+"vi": "Tôi từng uống nhiều nước ngọt nhưng giờ chỉ uống nước lọc và trà."
+},
+{
+"id": "s040",
+"tier": 1,
+"topic": "Nhà hàng",
+"en": "Let's split the bill. I'll pay for the drinks.",
+"vi": "Mình chia tiền nhé. Mình trả tiền đồ uống."
+},
+{
+"id": "s221",
+"tier": 2,
+"topic": "Du lịch & khách sạn",
+"en": "The best thing about the trip was trying the local food and talking to the people there.",
+"vi": "Điều tuyệt nhất của chuyến đi là thử đồ ăn địa phương và nói chuyện với người dân."
+},
+{
+"id": "s109",
+"tier": 1,
+"topic": "Thời tiết & cuối tuần",
+"en": "We were planning to go hiking, but it started raining heavily.",
+"vi": "Chúng tôi định đi leo núi nhưng trời bắt đầu mưa to."
+},
+{
+"id": "s209",
+"tier": 2,
+"topic": "Tiền bạc & ngân hàng",
+"en": "If you set aside a small amount every month, it adds up surprisingly quickly.",
+"vi": "Nếu mỗi tháng để dành một ít thì nó tích lại nhanh bất ngờ."
+},
+{
+"id": "s106",
+"tier": 1,
+"topic": "Thời tiết & cuối tuần",
+"en": "The weather in Hanoi changes a lot at this time of year.",
+"vi": "Thời tiết Hà Nội thay đổi nhiều vào thời điểm này trong năm."
+},
+{
+"id": "s128",
+"tier": 2,
+"topic": "Công việc",
+"en": "The company is looking for someone who has experience in customer service.",
+"vi": "Công ty đang tìm người có kinh nghiệm chăm sóc khách hàng."
+},
+{
+"id": "s006",
+"tier": 1,
+"topic": "Công việc",
+"en": "What time does your shift finish on Saturdays?",
+"vi": "Thứ Bảy ca làm của bạn kết thúc lúc mấy giờ?"
+},
+{
+"id": "s164",
+"tier": 2,
+"topic": "Đi lại",
+"en": "The traffic in Hanoi is getting worse because there are more and more cars.",
+"vi": "Giao thông ở Hà Nội ngày càng tệ vì ô tô ngày càng nhiều."
+},
+{
+"id": "s037",
+"tier": 1,
+"topic": "Nhà hàng",
+"en": "I'd like to book a table for Saturday evening at seven.",
+"vi": "Tôi muốn đặt bàn vào bảy giờ tối thứ Bảy."
+},
+{
+"id": "s169",
+"tier": 2,
+"topic": "Đi lại",
+"en": "It's much cheaper to book flights a few months in advance.",
+"vi": "Đặt vé máy bay trước vài tháng thì rẻ hơn nhiều."
+},
+{
+"id": "s035",
+"tier": 1,
+"topic": "Nhà hàng",
+"en": "The food was delicious, but we waited almost forty minutes.",
+"vi": "Đồ ăn rất ngon nhưng chúng tôi đợi gần bốn mươi phút."
+},
+{
+"id": "s153",
+"tier": 2,
+"topic": "Mua sắm",
+"en": "I don't mind paying a little more if the quality is much better.",
+"vi": "Tôi không ngại trả thêm một chút nếu chất lượng tốt hơn nhiều."
+},
+{
+"id": "s107",
+"tier": 1,
+"topic": "Thời tiết & cuối tuần",
+"en": "If the weather is nice tomorrow, let's have a picnic in the park.",
+"vi": "Nếu mai trời đẹp thì mình đi dã ngoại ở công viên nhé."
+},
+{
+"id": "s204",
+"tier": 2,
+"topic": "Tiền bạc & ngân hàng",
+"en": "I've decided to keep a record of everything I spend so that I can save more.",
+"vi": "Tôi quyết định ghi lại mọi khoản chi để tiết kiệm được nhiều hơn."
+},
+{
+"id": "s056",
+"tier": 1,
+"topic": "Sức khỏe",
+"en": "I didn't sleep well last night, so I feel really tired today.",
+"vi": "Tối qua tôi ngủ không ngon nên hôm nay thấy rất mệt."
+},
+{
+"id": "s197",
+"tier": 2,
+"topic": "Công nghệ",
+"en": "I've stopped using my phone in bed because it was affecting my sleep.",
+"vi": "Tôi đã bỏ dùng điện thoại trên giường vì nó ảnh hưởng tới giấc ngủ."
+},
+{
+"id": "s034",
+"tier": 1,
+"topic": "Nhà hàng",
+"en": "I'm allergic to peanuts, so could you check the sauce for me?",
+"vi": "Tôi bị dị ứng lạc, bạn kiểm tra giúp tôi nước sốt được không?"
+},
+{
+"id": "s210",
+"tier": 2,
+"topic": "Thời tiết & cuối tuần",
+"en": "The heavy rain last night flooded several streets in the city centre.",
+"vi": "Trận mưa to tối qua làm ngập nhiều tuyến phố ở trung tâm."
+},
+{
+"id": "s064",
+"tier": 1,
+"topic": "Nhà ở",
+"en": "My neighbours are very noisy, especially late at night.",
+"vi": "Hàng xóm của tôi rất ồn, nhất là lúc khuya."
+},
+{
+"id": "s171",
+"tier": 2,
+"topic": "Đi lại",
+"en": "Riding a bicycle to school is good for your health and the environment.",
+"vi": "Đạp xe đi học tốt cho sức khỏe và môi trường."
+},
+{
+"id": "s025",
+"tier": 1,
+"topic": "Mua sắm",
+"en": "Is there a discount if I buy two of them?",
+"vi": "Mua hai cái thì có giảm giá không?"
+},
+{
+"id": "s162",
+"tier": 2,
+"topic": "Nhà hàng",
+"en": "I usually cook at home because eating out every day costs too much.",
+"vi": "Tôi thường nấu ở nhà vì ngày nào cũng ăn ngoài thì tốn quá."
+},
+{
+"id": "s072",
+"tier": 1,
+"topic": "Bạn bè & gia đình",
+"en": "I haven't seen my grandparents since last Tet holiday.",
+"vi": "Từ Tết năm ngoái tôi chưa gặp ông bà."
+},
+{
+"id": "s131",
+"tier": 2,
+"topic": "Công việc",
+"en": "Could you let me know as soon as you hear back from the customer?",
+"vi": "Khi nào khách hàng trả lời thì báo tôi ngay được không?"
+},
+{
+"id": "s073",
+"tier": 1,
+"topic": "Bạn bè & gia đình",
+"en": "My sister is getting married in March, and I'm her bridesmaid.",
+"vi": "Chị tôi cưới vào tháng Ba và tôi làm phù dâu."
+},
+{
+"id": "s163",
+"tier": 2,
+"topic": "Nhà hàng",
+"en": "Could you make it less spicy? I can't eat very hot food.",
+"vi": "Làm bớt cay được không? Tôi không ăn được đồ cay lắm."
+},
+{
+"id": "s086",
+"tier": 1,
+"topic": "Công nghệ",
+"en": "My battery is almost dead. Do you have a charger?",
+"vi": "Pin tôi sắp hết rồi. Bạn có sạc không?"
+},
+{
+"id": "s191",
+"tier": 2,
+"topic": "Bạn bè & gia đình",
+"en": "It's hard to keep in touch with old friends when everyone is so busy.",
+"vi": "Thật khó giữ liên lạc với bạn cũ khi ai cũng bận rộn."
+},
+{
+"id": "s071",
+"tier": 1,
+"topic": "Bạn bè & gia đình",
+"en": "Are you free this weekend? Let's go to the cinema.",
+"vi": "Cuối tuần này bạn rảnh không? Mình đi xem phim đi."
+},
+{
+"id": "s176",
+"tier": 2,
+"topic": "Sức khỏe",
+"en": "If you sit in front of a computer all day, you should take a short break every hour.",
+"vi": "Nếu ngồi máy tính cả ngày thì cứ mỗi tiếng bạn nên nghỉ một chút."
+},
+{
+"id": "s103",
+"tier": 1,
+"topic": "Thời tiết & cuối tuần",
+"en": "What did you do last weekend? Anything interesting?",
+"vi": "Cuối tuần trước bạn làm gì? Có gì thú vị không?"
+},
+{
+"id": "s226",
+"tier": 2,
+"topic": "Ý kiến đời thường",
+"en": "If I could change one thing about my city, I would build more parks and green spaces.",
+"vi": "Nếu được thay đổi một điều ở thành phố mình, tôi sẽ xây thêm công viên và không gian xanh."
+},
+{
+"id": "s098",
+"tier": 1,
+"topic": "Tiền bạc & ngân hàng",
+"en": "Is there an ATM near here? I need to take out some cash.",
+"vi": "Gần đây có cây ATM không? Tôi cần rút ít tiền mặt."
+},
+{
+"id": "s160",
+"tier": 2,
+"topic": "Nhà hàng",
+"en": "I'd like to cancel my booking for tonight because something urgent has come up.",
+"vi": "Tôi muốn hủy đặt bàn tối nay vì có việc gấp."
+},
+{
+"id": "s063",
+"tier": 1,
+"topic": "Nhà ở",
+"en": "The air conditioner in my room has stopped working again.",
+"vi": "Điều hòa trong phòng tôi lại hỏng nữa rồi."
+},
+{
+"id": "s150",
+"tier": 2,
+"topic": "Mua sắm",
+"en": "Could you tell me whether this laptop comes with a warranty?",
+"vi": "Bạn cho tôi biết laptop này có bảo hành không?"
+},
+{
+"id": "s115",
+"tier": 1,
+"topic": "Du lịch & khách sạn",
+"en": "We're planning to spend three days in Hoi An and two days in Hue.",
+"vi": "Chúng tôi định ở Hội An ba ngày và Huế hai ngày."
+},
+{
+"id": "s200",
+"tier": 2,
+"topic": "Công nghệ",
+"en": "More and more people are working online, so they don't need to go to the office.",
+"vi": "Ngày càng nhiều người làm việc trực tuyến nên họ không cần đến văn phòng."
+},
+{
+"id": "s066",
+"tier": 1,
+"topic": "Nhà ở",
+"en": "Who is going to do the washing-up tonight?",
+"vi": "Tối nay ai rửa bát?"
+},
+{
+"id": "s183",
+"tier": 2,
+"topic": "Nhà ở",
+"en": "I've just redecorated my bedroom, and now it feels much brighter and bigger.",
+"vi": "Tôi vừa trang trí lại phòng ngủ và giờ nó sáng và rộng hơn hẳn."
+},
+{
+"id": "s043",
+"tier": 1,
+"topic": "Đi lại",
+"en": "I missed the last train, so I had to take a taxi home.",
+"vi": "Tôi lỡ chuyến tàu cuối nên phải đi taxi về nhà."
+},
+{
+"id": "s151",
+"tier": 2,
+"topic": "Mua sắm",
+"en": "I usually compare prices on different websites before I buy anything expensive.",
+"vi": "Tôi thường so sánh giá trên nhiều trang trước khi mua món gì đắt."
+},
+{
+"id": "s067",
+"tier": 1,
+"topic": "Nhà ở",
+"en": "I share a flat with two friends from my hometown.",
+"vi": "Tôi ở chung căn hộ với hai người bạn cùng quê."
+},
+{
+"id": "s174",
+"tier": 2,
+"topic": "Sức khỏe",
+"en": "It's important to get enough sleep, especially when you're under a lot of pressure.",
+"vi": "Ngủ đủ giấc rất quan trọng, nhất là khi bạn chịu nhiều áp lực."
+},
+{
+"id": "s012",
+"tier": 1,
+"topic": "Học tập",
+"en": "Our teacher gave us a lot of homework for the weekend.",
+"vi": "Thầy giáo giao cho chúng tôi rất nhiều bài tập cuối tuần."
+},
+{
+"id": "s203",
+"tier": 2,
+"topic": "Công nghệ",
+"en": "Could you help me set up the printer? It isn't connecting to my laptop.",
+"vi": "Bạn giúp tôi cài máy in được không? Nó không kết nối với laptop của tôi."
+},
+{
+"id": "s091",
+"tier": 1,
+"topic": "Tiền bạc & ngân hàng",
+"en": "I'd like to open a savings account, please.",
+"vi": "Tôi muốn mở một tài khoản tiết kiệm."
+},
+{
+"id": "s143",
+"tier": 2,
+"topic": "Học tập",
+"en": "If I had more free time, I would join an English speaking club.",
+"vi": "Nếu có nhiều thời gian rảnh hơn, tôi sẽ tham gia câu lạc bộ nói tiếng Anh."
+},
+{
+"id": "s045",
+"tier": 1,
+"topic": "Đi lại",
+"en": "Could you tell me when we get to the next stop?",
+"vi": "Đến điểm dừng tiếp theo thì bạn báo tôi được không?"
+},
+{
+"id": "s207",
+"tier": 2,
+"topic": "Tiền bạc & ngân hàng",
+"en": "It would be nice to earn more, but I care more about having free time.",
+"vi": "Kiếm nhiều hơn thì tốt nhưng tôi quan tâm hơn đến việc có thời gian rảnh."
+},
+{
+"id": "s031",
+"tier": 1,
+"topic": "Nhà hàng",
+"en": "Could we have a table for four near the window, please?",
+"vi": "Cho chúng tôi một bàn bốn người gần cửa sổ được không?"
+},
+{
+"id": "s217",
+"tier": 2,
+"topic": "Du lịch & khách sạn",
+"en": "I'd like to complain about the noise; there has been a party next door all night.",
+"vi": "Tôi muốn phàn nàn về tiếng ồn; phòng bên cạnh tiệc tùng cả đêm."
+},
+{
+"id": "s112",
+"tier": 1,
+"topic": "Du lịch & khách sạn",
+"en": "What time is breakfast served in the morning?",
+"vi": "Bữa sáng được phục vụ lúc mấy giờ?"
+},
+{
+"id": "s172",
+"tier": 2,
+"topic": "Sức khỏe",
+"en": "I've been feeling stressed lately, so I've started doing yoga in the evenings.",
+"vi": "Dạo này tôi thấy căng thẳng nên đã bắt đầu tập yoga buổi tối."
+},
+{
+"id": "s023",
+"tier": 1,
+"topic": "Mua sắm",
+"en": "Can I pay by card, or do you only take cash?",
+"vi": "Tôi trả bằng thẻ được không, hay bên bạn chỉ nhận tiền mặt?"
+},
+{
+"id": "s205",
+"tier": 2,
+"topic": "Tiền bạc & ngân hàng",
+"en": "Someone has used my card to buy things online, so I need to cancel it immediately.",
+"vi": "Có người đã dùng thẻ của tôi mua đồ trên mạng nên tôi cần hủy thẻ ngay."
+},
+{
+"id": "s113",
+"tier": 1,
+"topic": "Du lịch & khách sạn",
+"en": "Could I have a room with a view of the sea?",
+"vi": "Cho tôi phòng nhìn ra biển được không?"
+},
+{
+"id": "s157",
+"tier": 2,
+"topic": "Nhà hàng",
+"en": "The steak was overcooked, so I asked the waiter to change it.",
+"vi": "Miếng bít tết bị chín quá nên tôi nhờ phục vụ đổi."
+},
+{
+"id": "s062",
+"tier": 1,
+"topic": "Nhà ở",
+"en": "The rent is four million a month, including electricity and water.",
+"vi": "Tiền thuê là bốn triệu một tháng, đã gồm điện nước."
+},
+{
+"id": "s182",
+"tier": 2,
+"topic": "Nhà ở",
+"en": "The landlord says he will increase the rent next year, so we might have to move out.",
+"vi": "Chủ nhà nói năm sau sẽ tăng tiền thuê nên có thể chúng tôi phải chuyển đi."
+},
+{
+"id": "s105",
+"tier": 1,
+"topic": "Thời tiết & cuối tuần",
+"en": "I'm going to stay at home and relax this weekend.",
+"vi": "Cuối tuần này tôi sẽ ở nhà nghỉ ngơi."
+},
+{
+"id": "s159",
+"tier": 2,
+"topic": "Nhà hàng",
+"en": "Would you mind if we sat outside? It's a lovely evening.",
+"vi": "Chúng tôi ngồi ngoài trời được không? Tối nay đẹp trời quá."
+},
+{
+"id": "s122",
+"tier": 1,
+"topic": "Ý kiến đời thường",
+"en": "I don't really agree with you, but I understand your point.",
+"vi": "Tôi không hẳn đồng ý với bạn nhưng tôi hiểu ý bạn."
+},
+{
+"id": "s212",
+"tier": 2,
+"topic": "Thời tiết & cuối tuần",
+"en": "We were going to have a barbecue, but we had to cancel it because of the storm.",
+"vi": "Chúng tôi định nướng thịt ngoài trời nhưng phải hủy vì bão."
+},
+{
+"id": "s044",
+"tier": 1,
+"topic": "Đi lại",
+"en": "The bus was so crowded that I had to stand all the way.",
+"vi": "Xe buýt đông đến nỗi tôi phải đứng suốt đường."
+},
+{
+"id": "s186",
+"tier": 2,
+"topic": "Nhà ở",
+"en": "Our washing machine broke down, so we have to take our clothes to the laundry.",
+"vi": "Máy giặt nhà tôi hỏng nên phải mang quần áo ra tiệm giặt."
+},
+{
+"id": "s058",
+"tier": 1,
+"topic": "Sức khỏe",
+"en": "If you still have a fever tomorrow, you should see a doctor.",
+"vi": "Nếu mai vẫn sốt thì bạn nên đi khám."
+},
+{
+"id": "s216",
+"tier": 2,
+"topic": "Du lịch & khách sạn",
+"en": "The room was smaller than it looked in the photos, but the staff were very friendly.",
+"vi": "Phòng nhỏ hơn trong ảnh nhưng nhân viên rất thân thiện."
+},
+{
+"id": "s082",
+"tier": 1,
+"topic": "Công nghệ",
+"en": "Could you send me the photos you took at the party?",
+"vi": "Bạn gửi tôi mấy tấm ảnh bạn chụp ở bữa tiệc được không?"
+},
+{
+"id": "s155",
+"tier": 2,
+"topic": "Mua sắm",
+"en": "I was going to buy a new phone, but I decided to wait for the sale.",
+"vi": "Tôi định mua điện thoại mới nhưng quyết định đợi đợt giảm giá."
+},
+{
+"id": "s077",
+"tier": 1,
+"topic": "Bạn bè & gia đình",
+"en": "My parents want me to come home more often.",
+"vi": "Bố mẹ muốn tôi về nhà thường xuyên hơn."
+},
+{
+"id": "s188",
+"tier": 2,
+"topic": "Bạn bè & gia đình",
+"en": "My best friend has moved to Australia, but we still talk to each other every week.",
+"vi": "Bạn thân tôi đã chuyển sang Úc nhưng chúng tôi vẫn nói chuyện mỗi tuần."
+},
+{
+"id": "s069",
+"tier": 1,
+"topic": "Nhà ở",
+"en": "The landlord promised to fix the leaking tap by Monday.",
+"vi": "Chủ nhà hứa sửa vòi nước bị rò trước thứ Hai."
+},
+{
+"id": "s201",
+"tier": 2,
+"topic": "Công nghệ",
+"en": "I'd like to learn how to design websites because it seems like a useful skill.",
+"vi": "Tôi muốn học thiết kế web vì đó có vẻ là kỹ năng hữu ích."
+},
+{
+"id": "s118",
+"tier": 1,
+"topic": "Du lịch & khách sạn",
+"en": "The hotel was nice, but it was a long way from the beach.",
+"vi": "Khách sạn đẹp nhưng xa biển."
+},
+{
+"id": "s196",
+"tier": 2,
+"topic": "Công nghệ",
+"en": "Social media helps us stay connected, but it can also waste a lot of our time.",
+"vi": "Mạng xã hội giúp ta giữ kết nối nhưng cũng có thể làm tốn nhiều thời gian."
+},
+{
+"id": "s020",
+"tier": 1,
+"topic": "Học tập",
+"en": "I'm not very good at speaking, but I'm getting better.",
+"vi": "Tôi nói chưa giỏi lắm nhưng đang tiến bộ dần."
+},
+{
+"id": "s180",
+"tier": 2,
+"topic": "Nhà ở",
+"en": "We're looking for an apartment that is close to a park and a good school.",
+"vi": "Chúng tôi đang tìm căn hộ gần công viên và trường học tốt."
+},
+{
+"id": "s065",
+"tier": 1,
+"topic": "Nhà ở",
+"en": "We're moving to a bigger flat next month because we need more space.",
+"vi": "Tháng sau chúng tôi chuyển sang căn hộ rộng hơn vì cần thêm chỗ."
+},
+{
+"id": "s129",
+"tier": 2,
+"topic": "Công việc",
+"en": "I'd rather work for a small company where I can learn many different skills.",
+"vi": "Tôi thà làm cho một công ty nhỏ, nơi tôi học được nhiều kỹ năng khác nhau."
+},
+{
+"id": "s005",
+"tier": 1,
+"topic": "Công việc",
+"en": "I'm sorry, I can't make it to the meeting this afternoon.",
+"vi": "Xin lỗi, chiều nay tôi không đến cuộc họp được."
+},
+{
+"id": "s135",
+"tier": 2,
+"topic": "Công việc",
+"en": "One of the things I like most about my job is meeting new people.",
+"vi": "Một trong những điều tôi thích nhất ở công việc là được gặp người mới."
+},
+{
+"id": "s110",
+"tier": 1,
+"topic": "Thời tiết & cuối tuần",
+"en": "On Sunday mornings I usually have coffee with my friends.",
+"vi": "Sáng Chủ nhật tôi thường đi cà phê với bạn bè."
+},
+{
+"id": "s173",
+"tier": 2,
+"topic": "Sức khỏe",
+"en": "The doctor said it was nothing serious, but I should avoid heavy exercise for a week.",
+"vi": "Bác sĩ nói không có gì nghiêm trọng nhưng tôi nên tránh tập nặng một tuần."
+},
+{
+"id": "s019",
+"tier": 1,
+"topic": "Học tập",
+"en": "My friend helped me with the maths problems I couldn't solve.",
+"vi": "Bạn tôi giúp tôi mấy bài toán tôi không giải được."
+},
+{
+"id": "s181",
+"tier": 2,
+"topic": "Nhà ở",
+"en": "Living in the city centre is convenient, but it's also very noisy and expensive.",
+"vi": "Sống ở trung tâm thành phố tiện nhưng cũng rất ồn và đắt đỏ."
+},
+{
+"id": "s078",
+"tier": 1,
+"topic": "Bạn bè & gia đình",
+"en": "Let me know when you arrive so I can pick you up.",
+"vi": "Đến nơi thì báo tớ để tớ ra đón."
+},
+{
+"id": "s147",
+"tier": 2,
+"topic": "Học tập",
+"en": "I keep forgetting new words unless I use them in my own sentences.",
+"vi": "Tôi cứ quên từ mới trừ khi tôi dùng chúng trong câu của chính mình."
+},
+{
+"id": "s054",
+"tier": 1,
+"topic": "Sức khỏe",
+"en": "I'd like to make an appointment with the dentist, please.",
+"vi": "Tôi muốn đặt lịch hẹn với nha sĩ."
+},
+{
+"id": "s139",
+"tier": 2,
+"topic": "Học tập",
+"en": "Although the course was expensive, it was definitely worth the money.",
+"vi": "Dù khóa học đắt nhưng chắc chắn là đáng tiền."
+},
+{
+"id": "s047",
+"tier": 1,
+"topic": "Đi lại",
+"en": "Is it far from here? Can I walk there?",
+"vi": "Chỗ đó có xa đây không? Tôi đi bộ được không?"
+},
+{
+"id": "s178",
+"tier": 2,
+"topic": "Sức khỏe",
+"en": "Eating more vegetables and less sugar has made me feel much more energetic.",
+"vi": "Ăn nhiều rau hơn và ít đường hơn khiến tôi thấy khỏe khoắn hơn hẳn."
+},
+{
+"id": "s003",
+"tier": 1,
+"topic": "Công việc",
+"en": "I've been working on this project for about three months now.",
+"vi": "Tôi làm dự án này được khoảng ba tháng rồi."
+},
+{
+"id": "s227",
+"tier": 2,
+"topic": "Ý kiến đời thường",
+"en": "Personally, I prefer reading paper books because it's easier on my eyes.",
+"vi": "Cá nhân tôi thích đọc sách giấy vì đỡ mỏi mắt hơn."
+},
+{
+"id": "s039",
+"tier": 1,
+"topic": "Nhà hàng",
+"en": "This isn't what I ordered. I asked for chicken, not beef.",
+"vi": "Đây không phải món tôi gọi. Tôi gọi gà chứ không phải bò."
+},
+{
+"id": "s142",
+"tier": 2,
+"topic": "Học tập",
+"en": "Our teacher encourages us to read English news for at least fifteen minutes a day.",
+"vi": "Giáo viên khuyến khích chúng tôi đọc tin tiếng Anh ít nhất mười lăm phút mỗi ngày."
+},
+{
+"id": "s092",
+"tier": 1,
+"topic": "Tiền bạc & ngân hàng",
+"en": "How much does it cost to send money abroad?",
+"vi": "Chuyển tiền ra nước ngoài mất phí bao nhiêu?"
+},
+{
+"id": "s152",
+"tier": 2,
+"topic": "Mua sắm",
+"en": "The shop assistant was very helpful and explained all the differences between the two models.",
+"vi": "Nhân viên cửa hàng rất nhiệt tình và giải thích hết sự khác nhau giữa hai mẫu."
+},
+{
+"id": "s075",
+"tier": 1,
+"topic": "Bạn bè & gia đình",
+"en": "Sorry I'm late. I couldn't find a place to park.",
+"vi": "Xin lỗi tớ đến muộn. Tớ không tìm được chỗ đỗ xe."
+},
+{
+"id": "s168",
+"tier": 2,
+"topic": "Đi lại",
+"en": "By the time we arrived at the station, the train had already left.",
+"vi": "Lúc chúng tôi đến ga thì tàu đã chạy mất rồi."
+},
+{
+"id": "s093",
+"tier": 1,
+"topic": "Tiền bạc & ngân hàng",
+"en": "I'm trying to save money for a trip to Japan next summer.",
+"vi": "Tôi đang cố tiết kiệm tiền cho chuyến đi Nhật hè tới."
+},
+{
+"id": "s189",
+"tier": 2,
+"topic": "Bạn bè & gia đình",
+"en": "My parents have always supported me, even when I made the wrong decisions.",
+"vi": "Bố mẹ luôn ủng hộ tôi, kể cả khi tôi quyết định sai."
+},
+{
+"id": "s081",
+"tier": 1,
+"topic": "Công nghệ",
+"en": "My laptop is very slow, so I'm thinking of buying a new one.",
+"vi": "Laptop của tôi chậm lắm nên tôi đang tính mua cái mới."
+},
+{
+"id": "s208",
+"tier": 2,
+"topic": "Tiền bạc & ngân hàng",
+"en": "I transferred the money yesterday, but it still hasn't arrived in your account.",
+"vi": "Tôi chuyển tiền hôm qua rồi mà vẫn chưa vào tài khoản của bạn."
+},
+{
+"id": "s121",
+"tier": 1,
+"topic": "Ý kiến đời thường",
+"en": "In my opinion, it's better to live near your workplace.",
+"vi": "Theo tôi, sống gần chỗ làm thì tốt hơn."
+},
+{
+"id": "s133",
+"tier": 2,
+"topic": "Công việc",
+"en": "The new manager has made a lot of changes since she joined the company.",
+"vi": "Quản lý mới đã thay đổi rất nhiều từ khi cô ấy vào công ty."
+},
+{
+"id": "s026",
+"tier": 1,
+"topic": "Mua sắm",
+"en": "I bought this phone online, and it arrived two days later.",
+"vi": "Tôi mua chiếc điện thoại này trên mạng và hai ngày sau là nó đến."
+},
+{
+"id": "s144",
+"tier": 2,
+"topic": "Học tập",
+"en": "It's not easy to concentrate when you're studying in a noisy café.",
+"vi": "Học ở quán cà phê ồn ào thì không dễ tập trung."
+},
+{
+"id": "s041",
+"tier": 1,
+"topic": "Đi lại",
+"en": "Excuse me, which bus goes to the city centre?",
+"vi": "Xin lỗi, xe buýt nào đi vào trung tâm thành phố?"
+},
+{
+"id": "s179",
+"tier": 2,
+"topic": "Sức khỏe",
+"en": "I need to see a doctor about the pain in my back, which has lasted for two weeks.",
+"vi": "Tôi cần đi khám vì cơn đau lưng đã kéo dài hai tuần."
+},
+{
+"id": "s038",
+"tier": 1,
+"topic": "Nhà hàng",
+"en": "Is service included, or should we leave a tip?",
+"vi": "Đã gồm phí phục vụ chưa, hay chúng tôi nên để lại tiền boa?"
+},
+{
+"id": "s184",
+"tier": 2,
+"topic": "Nhà ở",
+"en": "When I was a child, we lived in a small house in the countryside.",
+"vi": "Hồi nhỏ, nhà tôi sống trong một ngôi nhà nhỏ ở nông thôn."
+},
+{
+"id": "s079",
+"tier": 1,
+"topic": "Bạn bè & gia đình",
+"en": "We had a big argument, but we made up the next day.",
+"vi": "Chúng tôi cãi nhau to nhưng hôm sau đã làm lành."
+},
+{
+"id": "s158",
+"tier": 2,
+"topic": "Nhà hàng",
+"en": "This is the best pho I've ever eaten, and it's surprisingly cheap.",
+"vi": "Đây là bát phở ngon nhất tôi từng ăn mà lại rẻ bất ngờ."
+},
+{
+"id": "s022",
+"tier": 1,
+"topic": "Mua sắm",
+"en": "How much is this jacket? It doesn't have a price tag.",
+"vi": "Cái áo khoác này bao nhiêu tiền? Nó không có mác giá."
+},
+{
+"id": "s170",
+"tier": 2,
+"topic": "Đi lại",
+"en": "I'm afraid there's been a mistake with my booking. I paid for two seats, not one.",
+"vi": "E là có nhầm lẫn trong đặt chỗ của tôi. Tôi trả tiền hai ghế chứ không phải một."
+},
+{
+"id": "s096",
+"tier": 1,
+"topic": "Tiền bạc & ngân hàng",
+"en": "Everything is getting more expensive, especially food and rent.",
+"vi": "Mọi thứ ngày càng đắt, nhất là đồ ăn và tiền thuê nhà."
+},
+{
+"id": "s211",
+"tier": 2,
+"topic": "Thời tiết & cuối tuần",
+"en": "I'd rather spend my weekend in the countryside than stay in the busy city.",
+"vi": "Tôi thà ở quê cuối tuần còn hơn ở lại thành phố đông đúc."
+},
+{
+"id": "s027",
+"tier": 1,
+"topic": "Mua sắm",
+"en": "Could you keep it for me? I'll come back this evening.",
+"vi": "Bạn giữ giúp tôi được không? Tối nay tôi quay lại."
+},
+{
+"id": "s156",
+"tier": 2,
+"topic": "Nhà hàng",
+"en": "We had to wait for a table because the restaurant was fully booked.",
+"vi": "Chúng tôi phải đợi bàn vì nhà hàng kín chỗ."
+},
+{
+"id": "s083",
+"tier": 1,
+"topic": "Công nghệ",
+"en": "I forgot my password, so I can't log in to my account.",
+"vi": "Tôi quên mật khẩu nên không đăng nhập được tài khoản."
+},
+{
+"id": "s130",
+"tier": 2,
+"topic": "Công việc",
+"en": "Working overtime every day has made it difficult for me to spend time with my family.",
+"vi": "Ngày nào cũng làm thêm giờ khiến tôi khó dành thời gian cho gia đình."
+},
+{
+"id": "s001",
+"tier": 1,
+"topic": "Công việc",
+"en": "I usually get to work at half past eight, but today the traffic was terrible.",
+"vi": "Tôi thường đến chỗ làm lúc tám rưỡi, nhưng hôm nay giao thông tệ quá."
+},
+{
+"id": "s177",
+"tier": 2,
+"topic": "Sức khỏe",
+"en": "She caught a cold because she went out in the rain without a coat.",
+"vi": "Cô ấy bị cảm vì ra ngoài trời mưa mà không mặc áo khoác."
+},
+{
+"id": "s085",
+"tier": 1,
+"topic": "Công nghệ",
+"en": "I spend too much time on my phone, especially before bed.",
+"vi": "Tôi dùng điện thoại quá nhiều, nhất là trước khi ngủ."
+},
+{
+"id": "s194",
+"tier": 2,
+"topic": "Bạn bè & gia đình",
+"en": "During Tet, my whole family gets together and we cook traditional food.",
+"vi": "Dịp Tết, cả gia đình tôi quây quần và cùng nấu món truyền thống."
+},
+{
+"id": "s017",
+"tier": 1,
+"topic": "Học tập",
+"en": "If I pass this test, I will be able to apply for the scholarship.",
+"vi": "Nếu qua bài kiểm tra này, tôi sẽ có thể nộp đơn xin học bổng."
+},
+{
+"id": "s202",
+"tier": 2,
+"topic": "Công nghệ",
+"en": "Children nowadays spend too much time playing games instead of playing outside.",
+"vi": "Trẻ con bây giờ dành quá nhiều thời gian chơi game thay vì chơi ngoài trời."
+},
+{
+"id": "s057",
+"tier": 1,
+"topic": "Sức khỏe",
+"en": "He has stopped eating fast food because he wants to lose weight.",
+"vi": "Anh ấy đã bỏ đồ ăn nhanh vì muốn giảm cân."
+},
+{
+"id": "s220",
+"tier": 2,
+"topic": "Du lịch & khách sạn",
+"en": "Before you travel abroad, make sure you have travel insurance and a copy of your passport.",
+"vi": "Trước khi ra nước ngoài, hãy chắc là bạn có bảo hiểm du lịch và bản sao hộ chiếu."
+},
+{
+"id": "s088",
+"tier": 1,
+"topic": "Công nghệ",
+"en": "Can you show me how to use this app? It looks complicated.",
+"vi": "Bạn chỉ tôi cách dùng ứng dụng này được không? Trông phức tạp quá."
+},
+{
+"id": "s132",
+"tier": 2,
+"topic": "Công việc",
+"en": "I'm used to working under pressure, so tight deadlines don't worry me too much.",
+"vi": "Tôi quen làm việc dưới áp lực nên hạn chót gấp không làm tôi quá lo."
+},
+{
+"id": "s125",
+"tier": 1,
+"topic": "Ý kiến đời thường",
+"en": "To be honest, I'm not very interested in football.",
+"vi": "Thật ra tôi không hứng thú lắm với bóng đá."
+},
+{
+"id": "s146",
+"tier": 2,
+"topic": "Học tập",
+"en": "Many students choose to study abroad because they want to experience a different culture.",
+"vi": "Nhiều sinh viên chọn đi du học vì muốn trải nghiệm một nền văn hóa khác."
+},
+{
+"id": "s018",
+"tier": 1,
+"topic": "Học tập",
+"en": "I usually study in the library because it's quiet there.",
+"vi": "Tôi thường học ở thư viện vì ở đó yên tĩnh."
+},
+{
+"id": "s187",
+"tier": 2,
+"topic": "Nhà ở",
+"en": "I prefer living alone because I can do whatever I want without disturbing anyone.",
+"vi": "Tôi thích sống một mình vì có thể làm gì tùy ý mà không phiền ai."
+},
+{
+"id": "s010",
+"tier": 1,
+"topic": "Công việc",
+"en": "I need to finish these emails before I can go for lunch.",
+"vi": "Tôi cần làm xong mấy email này rồi mới đi ăn trưa được."
+},
+{
+"id": "s222",
+"tier": 2,
+"topic": "Ý kiến đời thường",
+"en": "I think it's a good idea for students to have a part-time job, as long as it doesn't affect their studies.",
+"vi": "Tôi nghĩ sinh viên đi làm thêm là ý hay, miễn là không ảnh hưởng việc học."
+},
+{
+"id": "s114",
+"tier": 1,
+"topic": "Du lịch & khách sạn",
+"en": "Is it possible to leave our luggage here after we check out?",
+"vi": "Trả phòng xong chúng tôi gửi hành lý ở đây được không?"
+},
+{
+"id": "s214",
+"tier": 2,
+"topic": "Thời tiết & cuối tuần",
+"en": "I spent the whole of Saturday catching up on sleep after a busy week.",
+"vi": "Tôi dành cả thứ Bảy ngủ bù sau một tuần bận rộn."
+},
+{
+"id": "s050",
+"tier": 1,
+"topic": "Đi lại",
+"en": "I'd like a return ticket to Da Nang for next Friday.",
+"vi": "Tôi muốn mua vé khứ hồi đi Đà Nẵng cho thứ Sáu tuần sau."
+},
+{
+"id": "s145",
+"tier": 2,
+"topic": "Học tập",
+"en": "I've already finished the first part of the assignment, but the second part is much harder.",
+"vi": "Tôi đã làm xong phần đầu của bài tập nhưng phần hai khó hơn nhiều."
+},
+{
+"id": "s024",
+"tier": 1,
+"topic": "Mua sắm",
+"en": "I'd like to return these shoes because they're too tight.",
+"vi": "Tôi muốn trả lại đôi giày này vì nó chật quá."
+},
+{
+"id": "s206",
+"tier": 2,
+"topic": "Tiền bạc & ngân hàng",
+"en": "Young people today find it hard to buy a house because prices are so high.",
+"vi": "Người trẻ ngày nay khó mua nhà vì giá quá cao."
+},
+{
+"id": "s036",
+"tier": 1,
+"topic": "Nhà hàng",
+"en": "Could I have some more water, please? And no ice this time.",
+"vi": "Cho tôi thêm ít nước nhé. Lần này không cho đá."
+},
+{
+"id": "s136",
+"tier": 2,
+"topic": "Công việc",
+"en": "He was offered a better position, but he turned it down because it was too far away.",
+"vi": "Anh ấy được mời vị trí tốt hơn nhưng đã từ chối vì xa quá."
+},
+{
+"id": "s053",
+"tier": 1,
+"topic": "Sức khỏe",
+"en": "I try to go jogging three times a week to stay healthy.",
+"vi": "Tôi cố gắng chạy bộ ba lần một tuần để giữ sức khỏe."
+},
+{
+"id": "s148",
+"tier": 2,
+"topic": "Mua sắm",
+"en": "I ordered a dress online, but the colour was completely different from the picture.",
+"vi": "Tôi đặt một chiếc váy trên mạng nhưng màu khác hẳn trong ảnh."
+},
+{
+"id": "s028",
+"tier": 1,
+"topic": "Mua sắm",
+"en": "I usually go to the supermarket once a week on Sunday morning.",
+"vi": "Tôi thường đi siêu thị mỗi tuần một lần vào sáng Chủ nhật."
+},
+{
+"id": "s225",
+"tier": 2,
+"topic": "Ý kiến đời thường",
+"en": "I used to think learning English was boring, but now I really enjoy it.",
+"vi": "Tôi từng nghĩ học tiếng Anh chán nhưng giờ tôi rất thích."
+},
+{
+"id": "s094",
+"tier": 1,
+"topic": "Tiền bạc & ngân hàng",
+"en": "My card was blocked because I entered the wrong PIN three times.",
+"vi": "Thẻ tôi bị khóa vì tôi nhập sai mã PIN ba lần."
+},
+{
+"id": "s166",
+"tier": 2,
+"topic": "Đi lại",
+"en": "I would take the bus more often if it were faster and more comfortable.",
+"vi": "Tôi sẽ đi xe buýt thường xuyên hơn nếu nó nhanh và thoải mái hơn."
+},
+{
+"id": "s002",
+"tier": 1,
+"topic": "Công việc",
+"en": "Could you send me the report by the end of the day, please?",
+"vi": "Bạn có thể gửi tôi bản báo cáo trước cuối ngày được không?"
+},
+{
+"id": "s213",
+"tier": 2,
+"topic": "Thời tiết & cuối tuần",
+"en": "Summer in the south is hot all year, while the north has four different seasons.",
+"vi": "Miền Nam nóng quanh năm, còn miền Bắc có bốn mùa khác nhau."
+},
+{
+"id": "s104",
+"tier": 1,
+"topic": "Thời tiết & cuối tuần",
+"en": "We went to the beach, but it was too windy to swim.",
+"vi": "Chúng tôi ra biển nhưng gió to quá không bơi được."
+},
+{
+"id": "s165",
+"tier": 2,
+"topic": "Đi lại",
+"en": "If the metro line opens next year, it will be much easier to get to work.",
+"vi": "Nếu tuyến tàu điện mở năm sau thì đi làm sẽ dễ hơn nhiều."
+},
+{
+"id": "s074",
+"tier": 1,
+"topic": "Bạn bè & gia đình",
+"en": "We usually have dinner together as a family on Sunday evenings.",
+"vi": "Cả nhà tôi thường ăn tối cùng nhau vào tối Chủ nhật."
+},
+{
+"id": "s137",
+"tier": 2,
+"topic": "Công việc",
+"en": "We need to find a way to reduce costs without affecting the quality of our products.",
+"vi": "Chúng ta cần tìm cách giảm chi phí mà không ảnh hưởng chất lượng sản phẩm."
+},
+{
+"id": "s014",
+"tier": 1,
+"topic": "Học tập",
+"en": "Could you explain that again? I didn't quite understand.",
+"vi": "Bạn giải thích lại được không? Tôi chưa hiểu lắm."
+},
+{
+"id": "s195",
+"tier": 2,
+"topic": "Bạn bè & gia đình",
+"en": "I'm going to visit my grandparents in the countryside as soon as my exams are over.",
+"vi": "Thi xong là tôi sẽ về quê thăm ông bà."
+},
+{
+"id": "s070",
+"tier": 1,
+"topic": "Nhà ở",
+"en": "I clean my room every weekend, but it gets messy again quickly.",
+"vi": "Cuối tuần nào tôi cũng dọn phòng nhưng nó lại bừa nhanh lắm."
+},
+{
+"id": "s215",
+"tier": 2,
+"topic": "Thời tiết & cuối tuần",
+"en": "Whenever I have a long weekend, I try to go somewhere I've never been before.",
+"vi": "Mỗi khi được nghỉ cuối tuần dài, tôi cố đi đâu đó chưa từng đến."
+},
+{
+"id": "s049",
+"tier": 1,
+"topic": "Đi lại",
+"en": "Turn left at the traffic lights and the bank is on your right.",
+"vi": "Đến đèn giao thông rẽ trái, ngân hàng ở bên phải bạn."
+},
+{
+"id": "s161",
+"tier": 2,
+"topic": "Nhà hàng",
+"en": "Street food in Vietnam is not only delicious but also very cheap.",
+"vi": "Đồ ăn đường phố ở Việt Nam không chỉ ngon mà còn rất rẻ."
+},
+{
+"id": "s111",
+"tier": 1,
+"topic": "Du lịch & khách sạn",
+"en": "I'd like to check in, please. I have a reservation under the name Hang.",
+"vi": "Tôi muốn nhận phòng. Tôi đặt phòng dưới tên Hằng."
+},
+{
+"id": "s061",
+"tier": 1,
+"topic": "Nhà ở",
+"en": "I'm looking for a room to rent near the university.",
+"vi": "Tôi đang tìm phòng trọ gần trường đại học."
+},
+{
+"id": "s048",
+"tier": 1,
+"topic": "Đi lại",
+"en": "Our flight was delayed for three hours because of the storm.",
+"vi": "Chuyến bay của chúng tôi bị hoãn ba tiếng vì bão."
+},
+{
+"id": "s015",
+"tier": 1,
+"topic": "Học tập",
+"en": "I'm trying to learn ten new words every day.",
+"vi": "Tôi đang cố học mười từ mới mỗi ngày."
+},
+{
+"id": "s021",
+"tier": 1,
+"topic": "Mua sắm",
+"en": "Excuse me, do you have this shirt in a smaller size?",
+"vi": "Xin lỗi, áo này có cỡ nhỏ hơn không?"
+},
+{
+"id": "s007",
+"tier": 1,
+"topic": "Công việc",
+"en": "I'm thinking about changing jobs because the salary is quite low.",
+"vi": "Tôi đang nghĩ đến chuyện đổi việc vì lương khá thấp."
+},
+{
+"id": "s117",
+"tier": 1,
+"topic": "Du lịch & khách sạn",
+"en": "I lost my passport, so I need to go to the embassy.",
+"vi": "Tôi làm mất hộ chiếu nên cần đến đại sứ quán."
+},
+{
+"id": "s032",
+"tier": 1,
+"topic": "Nhà hàng",
+"en": "What would you recommend? It's our first time here.",
+"vi": "Bạn gợi ý món gì? Đây là lần đầu chúng tôi đến đây."
+},
+{
+"id": "s100",
+"tier": 1,
+"topic": "Tiền bạc & ngân hàng",
+"en": "Could you change this into smaller notes, please?",
+"vi": "Bạn đổi giúp tôi sang tiền mệnh giá nhỏ hơn được không?"
+},
+{
+"id": "s060",
+"tier": 1,
+"topic": "Sức khỏe",
+"en": "Do I need a prescription for this, or can I buy it here?",
+"vi": "Thuốc này có cần đơn không, hay tôi mua ở đây được?"
+},
+{
+"id": "s119",
+"tier": 1,
+"topic": "Du lịch & khách sạn",
+"en": "Do I need a visa to travel to Korea?",
+"vi": "Đi Hàn Quốc tôi có cần visa không?"
+},
+{
+"id": "s004",
+"tier": 1,
+"topic": "Công việc",
+"en": "My manager asked me to stay late because we have a deadline tomorrow.",
+"vi": "Quản lý bảo tôi ở lại muộn vì mai chúng tôi có hạn chót."
+},
+{
+"id": "s068",
+"tier": 1,
+"topic": "Nhà ở",
+"en": "Could you turn the music down a little? I'm trying to study.",
+"vi": "Bạn vặn nhỏ nhạc một chút được không? Tôi đang học."
+},
+{
+"id": "s084",
+"tier": 1,
+"topic": "Công nghệ",
+"en": "The Wi-Fi here is really weak. I can't even open my emails.",
+"vi": "Wi-Fi ở đây yếu quá. Tôi còn không mở nổi email."
+},
+{
+"id": "s123",
+"tier": 1,
+"topic": "Ý kiến đời thường",
+"en": "I think young people should learn how to cook for themselves.",
+"vi": "Tôi nghĩ người trẻ nên học tự nấu ăn."
+},
+{
+"id": "s108",
+"tier": 1,
+"topic": "Thời tiết & cuối tuần",
+"en": "I love autumn because it's cool and not too humid.",
+"vi": "Tôi thích mùa thu vì trời mát và không quá ẩm."
+},
+{
+"id": "s089",
+"tier": 1,
+"topic": "Công nghệ",
+"en": "I deleted the file by mistake, and now I can't find it.",
+"vi": "Tôi lỡ xóa tệp đó và giờ không tìm thấy nữa."
+},
+{
+"id": "s102",
+"tier": 1,
+"topic": "Thời tiết & cuối tuần",
+"en": "It was so hot yesterday that I stayed inside all day.",
+"vi": "Hôm qua nóng đến mức tôi ở trong nhà cả ngày."
+},
+{
+"id": "s046",
+"tier": 1,
+"topic": "Đi lại",
+"en": "I usually ride my motorbike to work because it's faster.",
+"vi": "Tôi thường đi xe máy đi làm vì nhanh hơn."
+},
+{
+"id": "s095",
+"tier": 1,
+"topic": "Tiền bạc & ngân hàng",
+"en": "Can I borrow some money? I'll pay you back tomorrow.",
+"vi": "Cho tớ mượn ít tiền được không? Mai tớ trả."
+},
+{
+"id": "s033",
+"tier": 1,
+"topic": "Nhà hàng",
+"en": "Can I have the bill, please? We're in a bit of a hurry.",
+"vi": "Cho tôi thanh toán nhé. Chúng tôi hơi vội."
+},
+{
+"id": "s080",
+"tier": 1,
+"topic": "Bạn bè & gia đình",
+"en": "Happy birthday! I hope all your wishes come true.",
+"vi": "Chúc mừng sinh nhật! Mong mọi điều ước của bạn thành sự thật."
+}
+]
+}
