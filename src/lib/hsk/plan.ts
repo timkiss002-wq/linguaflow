@@ -25,6 +25,8 @@ export interface HskSettings {
 export const DEFAULT_HSK_SETTINGS: HskSettings = { daily_new: 20, bonus_day: null, bonus: 0 };
 /** Words are learnt and reviewed 10 at a time, like the English review. */
 export const BATCH = 10;
+/** most words one extra-typing session from the word list takes */
+export const MAX_PRACTICE = 50;
 /** "Mở khóa thêm": one more day's worth of new words. */
 export const unlockStep = (s: HskSettings) => s.daily_new;
 
