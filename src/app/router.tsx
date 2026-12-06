@@ -46,7 +46,7 @@ const SvoPage = lazy(() => import('@/pages/SvoPage'));
 const ComicsPage = lazy(() => import('@/pages/ComicsPage'));
 const DailyMcqPage = lazy(() => import('@/pages/DailyMcqPage'));
 const TranslateDialoguePage = lazy(() => import('@/pages/TranslateDialoguePage'));
-const ShadowingPage = lazy(() => import('@/pages/ShadowingPage'));
+const AnswerDayPage = lazy(() => import('@/pages/AnswerDayPage'));
 const WritingDailyPage = lazy(() => import('@/pages/WritingDailyPage'));
 const WritingHubPage = lazy(() => import('@/pages/WritingHubPage'));
 const SpeakingPage = lazy(() => import('@/pages/SpeakingPage'));
@@ -150,7 +150,8 @@ export const router = createBrowserRouter([
           { path: '/trac-nghiem/:date', element: page(<DailyMcqPage />) },
           { path: '/tfng/:date', element: page(<TfngPage />) },
           { path: '/dich-hoi-thoai/:date', element: page(<TranslateDialoguePage />) },
-          { path: '/noi-lai/:date', element: page(<ShadowingPage />) },
+          { path: '/dich-tra-loi/:date', element: page(<AnswerDayPage />) },
+          { path: '/noi-lai/:date', element: page(<AnswerDayPage />) },
           { path: '/viet-bai/:date', element: page(<WritingDailyPage />) },
           { path: '/luyen-viet', element: page(<WritingHubPage />) },
           { path: '/speaking', element: page(<SpeakingPage />) },

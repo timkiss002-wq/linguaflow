@@ -65,7 +65,7 @@ const ICON: Record<TaskKind, LucideIcon> = {
   'grammar-mcq': ListChecks,
   'reading-tfng': BookOpenCheck,
   'translate-dialogue': MessagesSquare,
-  shadowing: Mic,
+  'answer-daily': Languages,
   'translate-story': BookText,
   'grammar-weak': Repeat,
   linking: Link2,
@@ -112,7 +112,7 @@ export const AREA: Record<TaskKind, string> = {
   'grammar-mcq': 'Ngữ pháp · trắc nghiệm',
   'reading-tfng': 'Reading · True / False / Not Given',
   'translate-dialogue': 'Dịch · hội thoại',
-  shadowing: 'Nghe – nói lại',
+  'answer-daily': 'Dịch · câu trả lời Speaking',
   'translate-story': 'Dịch · truyện ngắn',
   'grammar-weak': 'Ngữ pháp · ôn theo lỗi',
   linking: 'Writing · từ nối',
@@ -154,9 +154,9 @@ function toneOf(kind: TaskKind): Tone {
 }
 
 /** Tasks that only the exercise itself can tick (grammar ≥ 50 %, retest saved…). */
-const AUTO_ONLY: TaskKind[] = ['grammar-learn', 'grammar-drill', 'vocab-active', 'vocab-translate', 'grammar-fix', 'grammar-svo', 'wordform-week', 'writing-week', 'placement', 'retest', 'rest', 'grammar-mcq', 'reading-tfng', 'translate-dialogue', 'shadowing', 'translate-story', 'grammar-weak', 'linking', 'questions', 'argue', 'writing-daily', 'week-mistakes', 'speaking-daily', 'exam-writing', 'exam-mock', 'exam-speaking', 'exam-phrases'];
+const AUTO_ONLY: TaskKind[] = ['grammar-learn', 'grammar-drill', 'vocab-active', 'vocab-translate', 'grammar-fix', 'grammar-svo', 'wordform-week', 'writing-week', 'placement', 'retest', 'rest', 'grammar-mcq', 'reading-tfng', 'translate-dialogue', 'answer-daily', 'translate-story', 'grammar-weak', 'linking', 'questions', 'argue', 'writing-daily', 'week-mistakes', 'speaking-daily', 'exam-writing', 'exam-mock', 'exam-speaking', 'exam-phrases'];
 
-const PRACTICE_KINDS: TaskKind[] = ['vocab-translate', 'grammar-fix', 'grammar-svo', 'wordform-week', 'writing-week', 'grammar-mcq', 'reading-tfng', 'translate-dialogue', 'shadowing', 'translate-story', 'grammar-weak', 'linking', 'questions', 'argue', 'writing-daily'];
+const PRACTICE_KINDS: TaskKind[] = ['vocab-translate', 'grammar-fix', 'grammar-svo', 'wordform-week', 'writing-week', 'grammar-mcq', 'reading-tfng', 'translate-dialogue', 'answer-daily', 'translate-story', 'grammar-weak', 'linking', 'questions', 'argue', 'writing-daily'];
 
 /**
  * `nextId`: the one task to do next. When given, only that card gets the filled button and the other open tasks get

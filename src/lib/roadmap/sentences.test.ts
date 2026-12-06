@@ -68,7 +68,7 @@ describe('linear unlock instead of a calendar lock', () => {
     }
     for (const t of dates.flatMap((d) => lessonsOf(day(d)))) {
       if (t.kind === 'vocab-active') saveSentences(today, { text: '', manual: [], savedAt: '', passed: true });
-      else if (['grammar-mcq', 'translate-dialogue', 'shadowing', 'wordform-week', 'writing-daily', 'exam-writing', 'exam-mock', 'exam-phrases', 'exam-speaking'].includes(t.kind)) savePractice(t.id, 10, 10);
+      else if (['grammar-mcq', 'translate-dialogue', 'answer-daily', 'wordform-week', 'writing-daily', 'exam-writing', 'exam-mock', 'exam-phrases', 'exam-speaking'].includes(t.kind)) savePractice(t.id, 10, 10);
       else if (!isDone(t, ctx)) setManualDone(t.id, true);
     }
     expect(lessonsOf(day(today)).every((t) => isDone(t, ctx))).toBe(true);
