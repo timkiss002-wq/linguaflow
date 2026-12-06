@@ -1,12 +1,14 @@
 import { SHADOW_FROM as FROM, SHADOW_PER_DAY } from '@/lib/roadmap/plan';
-import { DIALOGUES, dayIndexOf, levelOf, lineKey } from '@/lib/translate-daily';
+import bank from '../../../content/daily/shadowing.json';
+import { DIALOGUES, lineKey } from '@/lib/translate-daily';
 
 /**
  * Daily listen-and-repeat (replaces the daily dialogue translation from 07/12/2026): 30 English sentences, heard at
  * 0.8× with no script; the learner says each one back, the browser's speech recognition turns it into text and every
  * word of the sentence is checked. Under 50 % of the words right → say it again; "Bỏ qua" when it just won't come out.
- * Sentences: the everyday dialogues (same levels as the translation — the level rises every 2 weeks). Sentences said
- * badly or skipped come back first on the next days.
+ * Sentences: an everyday bank written for this at about IELTS 5.0–5.5 (content/daily/shadowing.json: work, study,
+ * shopping, restaurants, transport, health, housing, money, travel, opinions…), then the harder dialogue lines
+ * (levels 4–6). Sentences said badly or skipped come back first on the next days.
  */
 export const SHADOW_FROM = FROM;
 export const PER_DAY = SHADOW_PER_DAY;
@@ -23,9 +25,14 @@ export interface ShadowLine {
   title: string;
 }
 
-export const LINES: ShadowLine[] = DIALOGUES.flatMap((d) =>
-  d.lines.map((l, i) => ({ key: lineKey('d', d.id, i), text: l.en[0]!, alt: l.en.slice(1), vi: l.vi, level: d.level, title: d.title })),
-);
+const BANK = (bank as { sentences: { id: string; tier: number; topic: string; en: string; vi: string }[] }).sentences;
+
+export const LINES: ShadowLine[] = [
+  ...BANK.map((b) => ({ key: `sh:${b.id}`, text: b.en, alt: [], vi: b.vi, level: b.tier, title: b.topic })),
+  ...DIALOGUES.filter((d) => d.level >= 4).flatMap((d) =>
+    d.lines.map((l, i) => ({ key: lineKey('d', d.id, i), text: l.en[0]!, alt: l.en.slice(1), vi: l.vi, level: 3, title: d.title })),
+  ),
+];
 const BY_KEY = new Map(LINES.map((l) => [l.key, l]));
 export const lineByKey = (k: string) => BY_KEY.get(k);
 
@@ -148,8 +155,7 @@ const daysSince = (from: string, to: string) => Math.round((Date.parse(`${to}T00
  * days), then new sentences of the current level and below in order, then the longest unseen.
  */
 export function pick(date: string, log: Log = readLog()): string[] {
-  const level = levelOf(dayIndexOf(date));
-  const pool = LINES.filter((l) => l.level <= level);
+  const pool = LINES;
   const gap = (streak: number) => [1, 3, 7, 14, 30][Math.min(streak, 4)]!;
   const again = pool
     .filter((l) => {
@@ -173,7 +179,7 @@ export function pick(date: string, log: Log = readLog()): string[] {
 
 /** The set chosen the first time a day is opened stays the same for that day. */
 export function setFor(date: string): string[] {
-  const key = `shadow:set:${date}`;
+  const key = `shadow:set:v2:${date}`;
   try {
     const saved = localStorage.getItem(key);
     if (saved) return JSON.parse(saved) as string[];
@@ -192,7 +198,7 @@ export interface DayRun {
   /** sentences finished (passed or skipped) */
   done: string[];
 }
-export const runKey = (date: string) => `shadow:run:${date}`;
+export const runKey = (date: string) => `shadow:run:v2:${date}`;
 export function readRun(date: string): DayRun {
   try {
     return { first: {}, done: [], ...(JSON.parse(localStorage.getItem(runKey(date)) ?? '{}') as Partial<DayRun>) };
