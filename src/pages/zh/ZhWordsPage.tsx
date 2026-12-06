@@ -1,6 +1,6 @@
-import { ChevronDown, ChevronRight, Eye, EyeOff, Keyboard, Search, Volume2 } from 'lucide-react';
+import { ChevronDown, ChevronRight, Eye, EyeOff, Keyboard, Plus, Search, Volume2 } from 'lucide-react';
 import { Fragment, useMemo, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { toast } from 'sonner';
 import { ErrorState } from '@/components/ErrorState';
 import { PageHeader } from '@/components/PageHeader';
@@ -10,25 +10,26 @@ import { NativeSelect } from '@/components/ui/native-select';
 import { Skeleton } from '@/components/ui/skeleton';
 import { useSpeech } from '@/features/audio/useSpeech';
 import { Annotated } from '@/features/hsk/Annotated';
-import { useHskBook, useHskCards, useHskReviewInputs, useSaveReviewInput, type HskReviewInput } from '@/features/hsk/api';
+import { useHskBook, useHskCards, useHskReviewInputs, useHskSettings, useSaveReviewInput, useUpdateHskSettings, type HskReviewInput } from '@/features/hsk/api';
 import { MAX_PICKED } from '@/lib/hsk/typing';
 import { CheckBadge } from '@/features/vocabulary/ReviewCell';
 import { StatusBadge, TypingDots } from '@/features/vocabulary/TypingDots';
 import { toPinyin } from '@/lib/chinese/pinyin';
 import { toUserMessage } from '@/lib/errors';
-import { localDay, type HskCard } from '@/lib/hsk/plan';
+import { localDay, nextNewInLevel, today, type HskCard } from '@/lib/hsk/plan';
 import { normalizeHan } from '@/lib/hsk/session';
 import { LEVELS, levelOf, type HskLevel, type HskWord } from '@/lib/hsk/words';
 import { cn } from '@/lib/utils';
 
 /**
- * The HSK word list laid out like the English "Sổ từ": a sheet with status chips and counts, an "Ôn từ vựng"
+ * The HSK word list laid out like the English "Sổ từ". It only holds the words already started (learnt or in review);
+ * "Thêm 20 từ" opens the next 20 words of that level for learning, and once learnt they appear here. a sheet with status chips and counts, an "Ôn từ vựng"
  * column to type each word from memory with Check TRUE / FALSE, hide-the-word mode, ticks to pick words, and
  * "Luyện gõ từ" (15 a round, typing level dots) and practice of the picked words. Plus next review and times forgotten.
  */
 type Status = 'none' | 'learning' | 'reviewing' | 'mastered';
+const ADD = 20;
 const STATUSES: { value: Status | 'due'; label: string }[] = [
-  { value: 'none', label: 'Chưa học' },
   { value: 'learning', label: 'Learning' },
   { value: 'reviewing', label: 'Reviewing' },
   { value: 'mastered', label: 'Mastered' },
@@ -55,6 +56,9 @@ export default function ZhWordsPage() {
   const book = useHskBook();
   const cards = useHskCards();
   const inputs = useHskReviewInputs();
+  const settings = useHskSettings();
+  const updateSettings = useUpdateHskSettings();
+  const navigate = useNavigate();
   const [level, setLevel] = useState<HskLevel>(4);
   const [status, setStatus] = useState<Status | 'due' | null>(null);
   const [check, setCheck] = useState<'true' | 'false' | null>(null);
@@ -69,14 +73,29 @@ export default function ZhWordsPage() {
   const byId = useMemo(() => new Map((cards.data ?? []).map((c) => [c.word_id, c])), [cards.data]);
   const inputById = useMemo(() => new Map((inputs.data ?? []).map((r) => [r.word_id, r])), [inputs.data]);
 
-  const failed = book.error ?? cards.error ?? inputs.error;
-  if (failed) return <ErrorState error={failed} onRetry={() => void Promise.all([book.refetch(), cards.refetch(), inputs.refetch()])} />;
-  if (!book.data || !cards.data || !inputs.data) return <Skeleton className="h-96" />;
+  const failed = book.error ?? cards.error ?? inputs.error ?? settings.error;
+  if (failed) return <ErrorState error={failed} onRetry={() => void Promise.all([book.refetch(), cards.refetch(), inputs.refetch(), settings.refetch()])} />;
+  if (!book.data || !cards.data || !inputs.data || settings.data === undefined) return <Skeleton className="h-96" />;
 
   const now = new Date();
   const needle = q.trim().toLowerCase();
   const plain = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\s+/g, '').toLowerCase();
-  const inLevel = book.data.all.filter((w) => levelOf(w.id) === level);
+  const levelTotal = book.data.count[level];
+  // only the words already started: the sheet grows 20 words at a time
+  const inLevel = book.data.all.filter((w) => levelOf(w.id) === level && byId.has(w.id));
+  const startedIn = (l: HskLevel) => cards.data!.filter((c) => levelOf(c.word_id) === l).length;
+  const nextToAdd = settings.data ? nextNewInLevel(book.data, cards.data, level, ADD) : [];
+  const addWords = () => {
+    const s = settings.data;
+    if (!s) return navigate('/zh');
+    const left = today(book.data!, cards.data!, s).newLeft;
+    const go = () => navigate(`/zh/hoc/moi?level=${level}`);
+    if (left >= ADD) return go();
+    // make room for 20 more new words today, the same as "Mở khóa thêm"
+    const day = localDay();
+    const bonus = (s.bonus_day === day ? s.bonus : 0) + (ADD - left);
+    updateSettings.mutate({ ...s, bonus_day: day, bonus }, { onSuccess: go, onError: (e) => toast.error(toUserMessage(e)) });
+  };
   const matchText = (w: HskWord) => !needle || w.hz.includes(needle) || plain(w.py).includes(plain(needle)) || w.vi.toLowerCase().includes(needle);
   const matchStatus = (w: HskWord) => !status || (status === 'due' ? isDue(byId.get(w.id), now) : statusOf(byId.get(w.id)) === status);
   const matchCheck = (w: HskWord) => !check || (inputById.get(w.id)?.correct ?? false) === (check === 'true');
@@ -110,7 +129,7 @@ export default function ZhWordsPage() {
 
   return (
     <>
-      <PageHeader title="Sổ từ tiếng Trung" description="Toàn bộ từ HSK trong sheet của bạn, theo đúng thứ tự. Cột “Ôn từ vựng”: gõ lại chữ Hán từ trí nhớ, máy tự Check TRUE / FALSE." />
+      <PageHeader title="Sổ từ tiếng Trung" description="Những từ HSK bạn đã học, theo đúng thứ tự trong sheet. Muốn thêm thì bấm “Thêm 20 từ”. Cột “Ôn từ vựng”: gõ lại chữ Hán từ trí nhớ, máy tự Check TRUE / FALSE." />
 
       <div className="space-y-3">
         <div className="flex gap-1 rounded-lg bg-muted p-1 w-fit" role="tablist">
@@ -126,7 +145,7 @@ export default function ZhWordsPage() {
               }}
               className={cn('rounded-md px-3 py-1.5 text-sm font-medium', level === l ? 'bg-card shadow-sm' : 'text-muted-foreground hover:text-foreground')}
             >
-              HSK{l} <span className="text-xs text-muted-foreground">{book.data!.count[l]}</span>
+              HSK{l} <span className="text-xs text-muted-foreground">{startedIn(l)}/{book.data!.count[l]}</span>
             </button>
           ))}
         </div>
@@ -167,11 +186,16 @@ export default function ZhWordsPage() {
               </button>
             ))}
           </div>
-          <Button size="sm" variant="outline" className="ml-auto" asChild>
-            <Link to={practiceHref([])}>
-              <Keyboard /> Luyện gõ từ
-            </Link>
-          </Button>
+          <div className="ml-auto flex gap-2">
+            <Button size="sm" onClick={addWords} disabled={nextToAdd.length === 0 || updateSettings.isPending} title={`Học thêm ${ADD} từ HSK${level} tiếp theo trong sheet; học xong chúng hiện ở đây`}>
+              <Plus /> Thêm {Math.min(ADD, nextToAdd.length) || ADD} từ
+            </Button>
+            <Button size="sm" variant="outline" asChild>
+              <Link to={practiceHref([])}>
+                <Keyboard /> Luyện gõ từ
+              </Link>
+            </Button>
+          </div>
         </div>
 
         <div className="grid grid-cols-2 gap-2 md:grid-cols-[1fr_220px]">
@@ -211,7 +235,7 @@ export default function ZhWordsPage() {
 
         <div className="flex flex-wrap items-center justify-between gap-2">
           <p className="text-sm text-muted-foreground" aria-live="polite">
-            {words.length} từ
+            {words.length} từ · đã học {inLevel.length}/{levelTotal} từ HSK{level}
             {checkBase.length > 0 && (
               <span className="ml-2" data-testid="check-rate">
                 · Check TRUE {trueCount}/{checkBase.length} ({Math.round((trueCount / checkBase.length) * 100)}%)
@@ -329,7 +353,11 @@ export default function ZhWordsPage() {
               })}
             </tbody>
           </table>
-          {words.length === 0 && <p className="p-6 text-center text-sm text-muted-foreground">Không có từ nào khớp. Thử bỏ bớt bộ lọc.</p>}
+          {words.length === 0 && (
+            <p className="p-6 text-center text-sm text-muted-foreground">
+              {inLevel.length === 0 ? `Chưa có từ HSK${level} nào. Bấm “Thêm ${ADD} từ” để học ${ADD} từ đầu tiên, học xong chúng sẽ hiện ở đây.` : 'Không có từ nào khớp. Thử bỏ bớt bộ lọc.'}
+            </p>
+          )}
         </div>
         {words.length > limit && (
           <div className="text-center">

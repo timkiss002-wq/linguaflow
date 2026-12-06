@@ -456,7 +456,7 @@ function Done({ results, onDone }: { results: { word: HskWord; rating: Rating }[
         </Card>
       )}
       <Button onClick={onDone} autoFocus>
-        <RotateCcw /> Về trang hôm nay
+        <RotateCcw /> Xong
       </Button>
     </div>
   );
