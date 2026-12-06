@@ -209,14 +209,10 @@ export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook;
           )}
           {round.step === 'meaning' && <p className="text-2xl font-semibold sm:text-3xl">{word.vi}</p>}
           {round.step === 'copy' && (
-            <div className="space-y-1">
-              <p className="text-6xl font-bold tracking-wide" lang="zh">
-                {word.hz}
-              </p>
-              <p className="text-muted-foreground">
-                {word.py} · {word.vi}
-              </p>
-            </div>
+            // characters only: pinyin and meaning come in the feedback after answering
+            <p className="text-6xl font-bold tracking-wide" lang="zh">
+              {word.hz}
+            </p>
           )}
           {sentence && (
             <div className="space-y-2">
