@@ -1,4 +1,4 @@
-import { BookA, MessagesSquare, Sun, X, type LucideIcon } from 'lucide-react';
+import { BookA, GraduationCap, MessagesSquare, Sun, X, type LucideIcon } from 'lucide-react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import { Logo, LogoMark } from '@/components/Logo';
 import { Button } from '@/components/ui/button';
@@ -46,9 +46,13 @@ const KO: SiteConfig = {
   name: 'Tiếng Hàn',
   items: [
     { to: '/ko', label: 'Hôm nay', hint: 'Bài học Hangul và ôn tập', icon: Sun, end: true },
+    { to: '/ko/so-cap', label: 'Sơ cấp 1', hint: '30 bài: từ vựng, ngữ pháp, hội thoại', icon: GraduationCap, end: false },
     { to: '/ko/bang-chu-cai', label: 'Bảng chữ', hint: 'Bảng chữ cái Hangul, cách đọc, ghép khối', icon: BookA, end: false },
   ],
-  focus: [{ prefix: '/ko/hoc', exit: '/ko' }],
+  focus: [
+    { prefix: '/ko/hoc', exit: '/ko' },
+    { prefix: '/ko/so-cap/', exit: '/ko/so-cap' },
+  ],
 };
 
 export const ZhLayout = () => <SiteLayout site={ZH} />;

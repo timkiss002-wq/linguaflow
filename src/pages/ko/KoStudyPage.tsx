@@ -7,6 +7,7 @@ import { Button } from '@/components/ui/button';
 import { Skeleton } from '@/components/ui/skeleton';
 import { useKoCards } from '@/features/ko/api';
 import { KoSession } from '@/features/ko/KoSession';
+import { isCourseId } from '@/lib/ko/course';
 import { LESSONS, lessonItems } from '@/lib/ko/hangul';
 
 /** /ko/hoc/on = review what is due; /ko/hoc/bai-3 = lesson 3 (opens once the lessons before it are learnt). */
@@ -29,7 +30,7 @@ export default function KoStudyPage() {
     ids.current = n
       ? lessonItems(n).map((i) => i.id)
       : cards.data
-          .filter((c) => Date.parse(c.due_at) <= now)
+          .filter((c) => !isCourseId(c.word_id) && Date.parse(c.due_at) <= now)
           .sort((a, b) => a.due_at.localeCompare(b.due_at))
           .map((c) => c.word_id);
   }

@@ -1,0 +1,7674 @@
+{
+ "lessons": [
+  {
+   "n": 1,
+   "title": "안녕하세요",
+   "vi": "Chào hỏi, giới thiệu bản thân",
+   "words": [
+    {
+     "ko": "안녕하세요",
+     "vi": "xin chào",
+     "id": "ko-l01-01"
+    },
+    {
+     "ko": "안녕히 가세요",
+     "vi": "tạm biệt (người ở lại nói)",
+     "id": "ko-l01-02"
+    },
+    {
+     "ko": "안녕히 계세요",
+     "vi": "tạm biệt (người đi nói)",
+     "id": "ko-l01-03"
+    },
+    {
+     "ko": "감사합니다",
+     "vi": "cảm ơn",
+     "id": "ko-l01-04"
+    },
+    {
+     "ko": "죄송합니다",
+     "vi": "xin lỗi",
+     "id": "ko-l01-05"
+    },
+    {
+     "ko": "네",
+     "vi": "vâng, dạ",
+     "id": "ko-l01-06"
+    },
+    {
+     "ko": "아니요",
+     "vi": "không",
+     "id": "ko-l01-07"
+    },
+    {
+     "ko": "저",
+     "vi": "tôi (khiêm tốn)",
+     "id": "ko-l01-08"
+    },
+    {
+     "ko": "이름",
+     "vi": "tên",
+     "id": "ko-l01-09"
+    },
+    {
+     "ko": "학생",
+     "vi": "học sinh, sinh viên",
+     "id": "ko-l01-10"
+    },
+    {
+     "ko": "선생님",
+     "vi": "giáo viên, thầy cô",
+     "id": "ko-l01-11"
+    },
+    {
+     "ko": "회사원",
+     "vi": "nhân viên công ty",
+     "id": "ko-l01-12"
+    },
+    {
+     "ko": "의사",
+     "vi": "bác sĩ",
+     "id": "ko-l01-13"
+    },
+    {
+     "ko": "가수",
+     "vi": "ca sĩ",
+     "id": "ko-l01-14"
+    },
+    {
+     "ko": "나라",
+     "vi": "đất nước",
+     "id": "ko-l01-15"
+    },
+    {
+     "ko": "한국",
+     "vi": "Hàn Quốc",
+     "id": "ko-l01-16"
+    },
+    {
+     "ko": "베트남",
+     "vi": "Việt Nam",
+     "id": "ko-l01-17"
+    },
+    {
+     "ko": "사람",
+     "vi": "người",
+     "id": "ko-l01-18"
+    },
+    {
+     "ko": "중국",
+     "vi": "Trung Quốc",
+     "id": "ko-l01-19"
+    },
+    {
+     "ko": "일본",
+     "vi": "Nhật Bản",
+     "id": "ko-l01-20"
+    },
+    {
+     "ko": "미국",
+     "vi": "Mỹ",
+     "id": "ko-l01-21"
+    },
+    {
+     "ko": "만나서 반갑습니다",
+     "vi": "rất vui được gặp",
+     "id": "ko-l01-22"
+    }
+   ],
+   "grammar": [
+    {
+     "pattern": "N은/는",
+     "explain": "Tiểu từ chủ đề: 'còn…/thì…', đánh dấu điều đang nói tới. Danh từ có patchim (phụ âm cuối) + 은, không patchim + 는.",
+     "examples": [
+      {
+       "ko": "저는 학생이에요.",
+       "vi": "Tôi là sinh viên."
+      },
+      {
+       "ko": "이름은 민수예요.",
+       "vi": "Tên là Min-su."
+      },
+      {
+       "ko": "선생님은 한국 사람이에요.",
+       "vi": "Cô giáo là người Hàn."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "저___ 베트남 사람이에요.",
+       "options": [
+        "은",
+        "는"
+       ],
+       "answer": 1,
+       "vi": "Tôi là người Việt Nam."
+      },
+      {
+       "q": "이름___ 마이예요.",
+       "options": [
+        "은",
+        "는"
+       ],
+       "answer": 0,
+       "vi": "Tên là Mai."
+      },
+      {
+       "q": "선생님___ 한국 사람이에요.",
+       "options": [
+        "은",
+        "는"
+       ],
+       "answer": 0,
+       "vi": "Thầy giáo là người Hàn."
+      },
+      {
+       "q": "의사___ 일본 사람이에요.",
+       "options": [
+        "은",
+        "는"
+       ],
+       "answer": 1,
+       "vi": "Bác sĩ là người Nhật."
+      }
+     ]
+    },
+    {
+     "pattern": "N이에요/예요",
+     "explain": "'là N' (lịch sự, thân mật). Có patchim + 이에요, không patchim + 예요. Câu hỏi: lên giọng cuối câu.",
+     "examples": [
+      {
+       "ko": "저는 회사원이에요.",
+       "vi": "Tôi là nhân viên công ty."
+      },
+      {
+       "ko": "저는 가수예요.",
+       "vi": "Tôi là ca sĩ."
+      },
+      {
+       "ko": "베트남 사람이에요?",
+       "vi": "Bạn là người Việt Nam à?"
+      }
+     ],
+     "quiz": [
+      {
+       "q": "저는 학생___.",
+       "options": [
+        "이에요",
+        "예요"
+       ],
+       "answer": 0,
+       "vi": "Tôi là sinh viên."
+      },
+      {
+       "q": "저는 의사___.",
+       "options": [
+        "이에요",
+        "예요"
+       ],
+       "answer": 1,
+       "vi": "Tôi là bác sĩ."
+      },
+      {
+       "q": "미국 사람___?",
+       "options": [
+        "이에요",
+        "예요"
+       ],
+       "answer": 0,
+       "vi": "Là người Mỹ à?"
+      },
+      {
+       "q": "제 이름은 마이___.",
+       "options": [
+        "이에요",
+        "예요"
+       ],
+       "answer": 1,
+       "vi": "Tên tôi là Mai."
+      }
+     ]
+    }
+   ],
+   "dialogue": [
+    {
+     "who": "민수",
+     "ko": "안녕하세요. 저는 김민수예요.",
+     "vi": "Xin chào. Tôi là Kim Min-su."
+    },
+    {
+     "who": "마이",
+     "ko": "안녕하세요. 제 이름은 마이예요.",
+     "vi": "Xin chào. Tên tôi là Mai."
+    },
+    {
+     "who": "민수",
+     "ko": "마이 씨는 베트남 사람이에요?",
+     "vi": "Mai là người Việt Nam à?"
+    },
+    {
+     "who": "마이",
+     "ko": "네, 베트남 사람이에요. 저는 학생이에요.",
+     "vi": "Vâng, tôi là người Việt Nam. Tôi là sinh viên."
+    },
+    {
+     "who": "민수",
+     "ko": "만나서 반갑습니다.",
+     "vi": "Rất vui được gặp bạn."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "이것은 무엇이에요?",
+   "vi": "Đồ vật: cái này là gì?",
+   "words": [
+    {
+     "ko": "이것",
+     "vi": "cái này",
+     "id": "ko-l02-01"
+    },
+    {
+     "ko": "그것",
+     "vi": "cái đó",
+     "id": "ko-l02-02"
+    },
+    {
+     "ko": "저것",
+     "vi": "cái kia",
+     "id": "ko-l02-03"
+    },
+    {
+     "ko": "무엇",
+     "vi": "cái gì",
+     "id": "ko-l02-04"
+    },
+    {
+     "ko": "뭐",
+     "vi": "gì (văn nói)",
+     "id": "ko-l02-05"
+    },
+    {
+     "ko": "책",
+     "vi": "sách",
+     "id": "ko-l02-06"
+    },
+    {
+     "ko": "가방",
+     "vi": "cặp, túi",
+     "id": "ko-l02-07"
+    },
+    {
+     "ko": "의자",
+     "vi": "ghế",
+     "id": "ko-l02-08"
+    },
+    {
+     "ko": "책상",
+     "vi": "bàn học",
+     "id": "ko-l02-09"
+    },
+    {
+     "ko": "연필",
+     "vi": "bút chì",
+     "id": "ko-l02-10"
+    },
+    {
+     "ko": "볼펜",
+     "vi": "bút bi",
+     "id": "ko-l02-11"
+    },
+    {
+     "ko": "공책",
+     "vi": "vở",
+     "id": "ko-l02-12"
+    },
+    {
+     "ko": "시계",
+     "vi": "đồng hồ",
+     "id": "ko-l02-13"
+    },
+    {
+     "ko": "우산",
+     "vi": "ô, dù",
+     "id": "ko-l02-14"
+    },
+    {
+     "ko": "휴대폰",
+     "vi": "điện thoại di động",
+     "id": "ko-l02-15"
+    },
+    {
+     "ko": "컴퓨터",
+     "vi": "máy tính",
+     "id": "ko-l02-16"
+    },
+    {
+     "ko": "안경",
+     "vi": "kính",
+     "id": "ko-l02-17"
+    },
+    {
+     "ko": "지갑",
+     "vi": "ví",
+     "id": "ko-l02-18"
+    },
+    {
+     "ko": "물",
+     "vi": "nước",
+     "id": "ko-l02-19"
+    },
+    {
+     "ko": "누구",
+     "vi": "ai",
+     "id": "ko-l02-20"
+    },
+    {
+     "ko": "친구",
+     "vi": "bạn",
+     "id": "ko-l02-21"
+    },
+    {
+     "ko": "제",
+     "vi": "của tôi (khiêm tốn)",
+     "id": "ko-l02-22"
+    }
+   ],
+   "grammar": [
+    {
+     "pattern": "이것/그것/저것",
+     "explain": "이것: cái này (gần người nói), 그것: cái đó (gần người nghe), 저것: cái kia (xa cả hai). Văn nói rút gọn: 이거, 그거, 저거.",
+     "examples": [
+      {
+       "ko": "이것은 책이에요.",
+       "vi": "Cái này là sách."
+      },
+      {
+       "ko": "저것은 뭐예요?",
+       "vi": "Cái kia là gì?"
+      },
+      {
+       "ko": "그것은 제 가방이에요.",
+       "vi": "Cái đó là cặp của tôi."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "(cầm trên tay) ___은 연필이에요.",
+       "options": [
+        "이것",
+        "저것"
+       ],
+       "answer": 0,
+       "vi": "Cái này là bút chì."
+      },
+      {
+       "q": "(chỉ ra xa) ___은 시계예요.",
+       "options": [
+        "그것",
+        "저것"
+       ],
+       "answer": 1,
+       "vi": "Cái kia là đồng hồ."
+      },
+      {
+       "q": "___은 뭐예요? (cái trong tay bạn)",
+       "options": [
+        "그것",
+        "이것"
+       ],
+       "answer": 0,
+       "vi": "Cái đó là gì?"
+      },
+      {
+       "q": "이것은 ___예요? — 우산이에요.",
+       "options": [
+        "뭐",
+        "누구"
+       ],
+       "answer": 0,
+       "vi": "Cái này là gì? — Là cái ô."
+      }
+     ]
+    },
+    {
+     "pattern": "N이/가 아니에요",
+     "explain": "'không phải là N'. Có patchim + 이 아니에요, không patchim + 가 아니에요.",
+     "examples": [
+      {
+       "ko": "이것은 책이 아니에요.",
+       "vi": "Cái này không phải là sách."
+      },
+      {
+       "ko": "저는 의사가 아니에요.",
+       "vi": "Tôi không phải là bác sĩ."
+      },
+      {
+       "ko": "그것은 제 지갑이 아니에요.",
+       "vi": "Cái đó không phải là ví của tôi."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "이것은 볼펜___ 아니에요.",
+       "options": [
+        "이",
+        "가"
+       ],
+       "answer": 0,
+       "vi": "Cái này không phải bút bi."
+      },
+      {
+       "q": "저는 가수___ 아니에요.",
+       "options": [
+        "이",
+        "가"
+       ],
+       "answer": 1,
+       "vi": "Tôi không phải ca sĩ."
+      },
+      {
+       "q": "저것은 시계___ 아니에요.",
+       "options": [
+        "이",
+        "가"
+       ],
+       "answer": 1,
+       "vi": "Cái kia không phải đồng hồ."
+      },
+      {
+       "q": "그것은 공책___ 아니에요.",
+       "options": [
+        "이",
+        "가"
+       ],
+       "answer": 0,
+       "vi": "Cái đó không phải là vở."
+      }
+     ]
+    }
+   ],
+   "dialogue": [
+    {
+     "who": "마이",
+     "ko": "이것은 뭐예요?",
+     "vi": "Cái này là gì?"
+    },
+    {
+     "who": "민수",
+     "ko": "그것은 한국어 책이에요.",
+     "vi": "Cái đó là sách tiếng Hàn."
+    },
+    {
+     "who": "마이",
+     "ko": "저것도 책이에요?",
+     "vi": "Cái kia cũng là sách à?"
+    },
+    {
+     "who": "민수",
+     "ko": "아니요, 저것은 책이 아니에요. 공책이에요.",
+     "vi": "Không, cái kia không phải sách. Là vở."
+    },
+    {
+     "who": "마이",
+     "ko": "이 우산은 누구 거예요?",
+     "vi": "Cái ô này của ai?"
+    },
+    {
+     "who": "민수",
+     "ko": "제 우산이에요.",
+     "vi": "Là ô của tôi."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "가족",
+   "vi": "Gia đình",
+   "words": [
+    {
+     "ko": "가족",
+     "vi": "gia đình",
+     "id": "ko-l03-01"
+    },
+    {
+     "ko": "아버지",
+     "vi": "bố",
+     "id": "ko-l03-02"
+    },
+    {
+     "ko": "어머니",
+     "vi": "mẹ",
+     "id": "ko-l03-03"
+    },
+    {
+     "ko": "아빠",
+     "vi": "bố (thân mật)",
+     "id": "ko-l03-04"
+    },
+    {
+     "ko": "엄마",
+     "vi": "mẹ (thân mật)",
+     "id": "ko-l03-05"
+    },
+    {
+     "ko": "형",
+     "vi": "anh trai (em trai gọi)",
+     "id": "ko-l03-06"
+    },
+    {
+     "ko": "오빠",
+     "vi": "anh trai (em gái gọi)",
+     "id": "ko-l03-07"
+    },
+    {
+     "ko": "누나",
+     "vi": "chị gái (em trai gọi)",
+     "id": "ko-l03-08"
+    },
+    {
+     "ko": "언니",
+     "vi": "chị gái (em gái gọi)",
+     "id": "ko-l03-09"
+    },
+    {
+     "ko": "남동생",
+     "vi": "em trai",
+     "id": "ko-l03-10"
+    },
+    {
+     "ko": "여동생",
+     "vi": "em gái",
+     "id": "ko-l03-11"
+    },
+    {
+     "ko": "할아버지",
+     "vi": "ông",
+     "id": "ko-l03-12"
+    },
+    {
+     "ko": "할머니",
+     "vi": "bà",
+     "id": "ko-l03-13"
+    },
+    {
+     "ko": "남편",
+     "vi": "chồng",
+     "id": "ko-l03-14"
+    },
+    {
+     "ko": "아내",
+     "vi": "vợ",
+     "id": "ko-l03-15"
+    },
+    {
+     "ko": "아이",
+     "vi": "đứa trẻ, con",
+     "id": "ko-l03-16"
+    },
+    {
+     "ko": "있다",
+     "vi": "có, ở",
+     "id": "ko-l03-17"
+    },
+    {
+     "ko": "없다",
+     "vi": "không có",
+     "id": "ko-l03-18"
+    },
+    {
+     "ko": "몇",
+     "vi": "mấy",
+     "id": "ko-l03-19"
+    },
+    {
+     "ko": "명",
+     "vi": "người (đơn vị đếm)",
+     "id": "ko-l03-20"
+    },
+    {
+     "ko": "사진",
+     "vi": "ảnh",
+     "id": "ko-l03-21"
+    },
+    {
+     "ko": "집",
+     "vi": "nhà",
+     "id": "ko-l03-22"
+    }
+   ],
+   "grammar": [
+    {
+     "pattern": "N이/가 있어요/없어요",
+     "explain": "'có N / không có N'. 이/가 là tiểu từ chủ ngữ: có patchim + 이, không patchim + 가.",
+     "examples": [
+      {
+       "ko": "저는 형이 있어요.",
+       "vi": "Tôi có anh trai."
+      },
+      {
+       "ko": "여동생이 없어요.",
+       "vi": "Tôi không có em gái."
+      },
+      {
+       "ko": "가방이 있어요?",
+       "vi": "Bạn có cặp không?"
+      }
+     ],
+     "quiz": [
+      {
+       "q": "저는 언니___ 있어요.",
+       "options": [
+        "이",
+        "가"
+       ],
+       "answer": 1,
+       "vi": "Tôi có chị gái."
+      },
+      {
+       "q": "남동생___ 없어요.",
+       "options": [
+        "이",
+        "가"
+       ],
+       "answer": 0,
+       "vi": "Tôi không có em trai."
+      },
+      {
+       "q": "우산___ 있어요?",
+       "options": [
+        "이",
+        "가"
+       ],
+       "answer": 0,
+       "vi": "Bạn có ô không?"
+      },
+      {
+       "q": "시계가 ___. (không có)",
+       "options": [
+        "있어요",
+        "없어요"
+       ],
+       "answer": 1,
+       "vi": "Tôi không có đồng hồ."
+      }
+     ]
+    },
+    {
+     "pattern": "N의 N",
+     "explain": "'của': 저의 → 제 (của tôi). Trong văn nói 의 thường lược bỏ: 친구 가방 = cặp của bạn.",
+     "examples": [
+      {
+       "ko": "제 가족이에요.",
+       "vi": "Đây là gia đình tôi."
+      },
+      {
+       "ko": "어머니의 가방이에요.",
+       "vi": "Là cặp của mẹ."
+      },
+      {
+       "ko": "친구 집이에요.",
+       "vi": "Là nhà của bạn."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "이것은 ___ 사진이에요. (của tôi)",
+       "options": [
+        "제",
+        "저"
+       ],
+       "answer": 0,
+       "vi": "Đây là ảnh của tôi."
+      },
+      {
+       "q": "아버지___ 시계예요.",
+       "options": [
+        "의",
+        "가"
+       ],
+       "answer": 0,
+       "vi": "Là đồng hồ của bố."
+      },
+      {
+       "q": "___ 이름은 마이예요. (tên tôi)",
+       "options": [
+        "제",
+        "저는"
+       ],
+       "answer": 0,
+       "vi": "Tên tôi là Mai."
+      },
+      {
+       "q": "가족이 ___ 명이에요? — 네 명이에요.",
+       "options": [
+        "몇",
+        "뭐"
+       ],
+       "answer": 0,
+       "vi": "Gia đình có mấy người? — Bốn người."
+      }
+     ]
+    }
+   ],
+   "dialogue": [
+    {
+     "who": "민수",
+     "ko": "이거 마이 씨 가족 사진이에요?",
+     "vi": "Đây là ảnh gia đình của Mai à?"
+    },
+    {
+     "who": "마이",
+     "ko": "네, 제 가족이에요. 아버지, 어머니, 그리고 오빠예요.",
+     "vi": "Vâng, là gia đình tôi. Bố, mẹ và anh trai."
+    },
+    {
+     "who": "민수",
+     "ko": "동생이 있어요?",
+     "vi": "Bạn có em không?"
+    },
+    {
+     "who": "마이",
+     "ko": "아니요, 동생은 없어요. 민수 씨는요?",
+     "vi": "Không, tôi không có em. Còn Min-su?"
+    },
+    {
+     "who": "민수",
+     "ko": "저는 누나가 있어요.",
+     "vi": "Tôi có chị gái."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "얼마예요?",
+   "vi": "Số đếm Hán–Hàn, mua sắm",
+   "words": [
+    {
+     "ko": "일",
+     "vi": "một",
+     "id": "ko-l04-01"
+    },
+    {
+     "ko": "이",
+     "vi": "hai",
+     "id": "ko-l04-02"
+    },
+    {
+     "ko": "삼",
+     "vi": "ba",
+     "id": "ko-l04-03"
+    },
+    {
+     "ko": "사",
+     "vi": "bốn",
+     "id": "ko-l04-04"
+    },
+    {
+     "ko": "오",
+     "vi": "năm",
+     "id": "ko-l04-05"
+    },
+    {
+     "ko": "육",
+     "vi": "sáu",
+     "id": "ko-l04-06"
+    },
+    {
+     "ko": "칠",
+     "vi": "bảy",
+     "id": "ko-l04-07"
+    },
+    {
+     "ko": "팔",
+     "vi": "tám",
+     "id": "ko-l04-08"
+    },
+    {
+     "ko": "구",
+     "vi": "chín",
+     "id": "ko-l04-09"
+    },
+    {
+     "ko": "십",
+     "vi": "mười",
+     "id": "ko-l04-10"
+    },
+    {
+     "ko": "백",
+     "vi": "trăm",
+     "id": "ko-l04-11"
+    },
+    {
+     "ko": "천",
+     "vi": "nghìn",
+     "id": "ko-l04-12"
+    },
+    {
+     "ko": "만",
+     "vi": "vạn (mười nghìn)",
+     "id": "ko-l04-13"
+    },
+    {
+     "ko": "원",
+     "vi": "won (tiền Hàn)",
+     "id": "ko-l04-14"
+    },
+    {
+     "ko": "얼마",
+     "vi": "bao nhiêu (tiền)",
+     "id": "ko-l04-15"
+    },
+    {
+     "ko": "전화번호",
+     "vi": "số điện thoại",
+     "id": "ko-l04-16"
+    },
+    {
+     "ko": "번",
+     "vi": "số (thứ tự)",
+     "id": "ko-l04-17"
+    },
+    {
+     "ko": "사과",
+     "vi": "táo",
+     "id": "ko-l04-18"
+    },
+    {
+     "ko": "빵",
+     "vi": "bánh mì",
+     "id": "ko-l04-19"
+    },
+    {
+     "ko": "커피",
+     "vi": "cà phê",
+     "id": "ko-l04-20"
+    },
+    {
+     "ko": "주다",
+     "vi": "cho, đưa",
+     "id": "ko-l04-21"
+    },
+    {
+     "ko": "여기",
+     "vi": "ở đây",
+     "id": "ko-l04-22"
+    }
+   ],
+   "grammar": [
+    {
+     "pattern": "Số Hán–Hàn",
+     "explain": "일 이 삼 사 오 육 칠 팔 구 십. Dùng cho tiền, số điện thoại, ngày tháng, phút. 11 = 십일, 20 = 이십, 150 = 백오십, 3.000 = 삼천, 10.000 = 만 (không nói 일만).",
+     "examples": [
+      {
+       "ko": "오천 원이에요.",
+       "vi": "5.000 won."
+      },
+      {
+       "ko": "전화번호가 몇 번이에요?",
+       "vi": "Số điện thoại là số mấy?"
+      },
+      {
+       "ko": "만 이천 원이에요.",
+       "vi": "12.000 won."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "25 = ?",
+       "options": [
+        "이십오",
+        "이오"
+       ],
+       "answer": 0,
+       "vi": "hai mươi lăm"
+      },
+      {
+       "q": "3.000원 = ?",
+       "options": [
+        "삼천 원",
+        "삼백 원"
+       ],
+       "answer": 0,
+       "vi": "ba nghìn won"
+      },
+      {
+       "q": "10.000원 = ?",
+       "options": [
+        "만 원",
+        "일만 원"
+       ],
+       "answer": 0,
+       "vi": "mười nghìn won (cách nói tự nhiên)"
+      },
+      {
+       "q": "커피가 ___예요? — 사천 원이에요.",
+       "options": [
+        "얼마",
+        "몇"
+       ],
+       "answer": 0,
+       "vi": "Cà phê bao nhiêu tiền? — 4.000 won."
+      }
+     ]
+    },
+    {
+     "pattern": "N 주세요",
+     "explain": "'cho tôi N' khi mua hàng, gọi món. Thêm số lượng sau danh từ: 사과 두 개 주세요.",
+     "examples": [
+      {
+       "ko": "커피 주세요.",
+       "vi": "Cho tôi cà phê."
+      },
+      {
+       "ko": "이거 주세요.",
+       "vi": "Cho tôi cái này."
+      },
+      {
+       "ko": "물 주세요.",
+       "vi": "Cho tôi nước."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "빵 ___.",
+       "options": [
+        "주세요",
+        "있어요"
+       ],
+       "answer": 0,
+       "vi": "Cho tôi bánh mì."
+      },
+      {
+       "q": "이 사과 ___? — 천 원이에요.",
+       "options": [
+        "얼마예요",
+        "뭐예요"
+       ],
+       "answer": 0,
+       "vi": "Táo này bao nhiêu? — 1.000 won."
+      },
+      {
+       "q": "여기 커피 ___.",
+       "options": [
+        "주세요",
+        "이에요"
+       ],
+       "answer": 0,
+       "vi": "Cho tôi cà phê ở đây."
+      },
+      {
+       "q": "___ 주세요. (cái này)",
+       "options": [
+        "이거",
+        "누구"
+       ],
+       "answer": 0,
+       "vi": "Cho tôi cái này."
+      }
+     ]
+    }
+   ],
+   "dialogue": [
+    {
+     "who": "손님",
+     "ko": "이 빵 얼마예요?",
+     "vi": "Bánh mì này bao nhiêu?"
+    },
+    {
+     "who": "직원",
+     "ko": "삼천 원이에요.",
+     "vi": "3.000 won."
+    },
+    {
+     "who": "손님",
+     "ko": "커피도 있어요?",
+     "vi": "Có cà phê không?"
+    },
+    {
+     "who": "직원",
+     "ko": "네, 커피는 사천 오백 원이에요.",
+     "vi": "Có, cà phê 4.500 won."
+    },
+    {
+     "who": "손님",
+     "ko": "빵하고 커피 주세요.",
+     "vi": "Cho tôi bánh mì và cà phê."
+    },
+    {
+     "who": "직원",
+     "ko": "모두 칠천 오백 원이에요.",
+     "vi": "Tất cả 7.500 won."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "어디에 있어요?",
+   "vi": "Vị trí đồ vật",
+   "words": [
+    {
+     "ko": "어디",
+     "vi": "ở đâu",
+     "id": "ko-l05-01"
+    },
+    {
+     "ko": "위",
+     "vi": "trên",
+     "id": "ko-l05-02"
+    },
+    {
+     "ko": "아래",
+     "vi": "dưới",
+     "id": "ko-l05-03"
+    },
+    {
+     "ko": "밑",
+     "vi": "dưới, đáy",
+     "id": "ko-l05-04"
+    },
+    {
+     "ko": "앞",
+     "vi": "trước",
+     "id": "ko-l05-05"
+    },
+    {
+     "ko": "뒤",
+     "vi": "sau",
+     "id": "ko-l05-06"
+    },
+    {
+     "ko": "옆",
+     "vi": "bên cạnh",
+     "id": "ko-l05-07"
+    },
+    {
+     "ko": "안",
+     "vi": "trong",
+     "id": "ko-l05-08"
+    },
+    {
+     "ko": "밖",
+     "vi": "ngoài",
+     "id": "ko-l05-09"
+    },
+    {
+     "ko": "사이",
+     "vi": "giữa",
+     "id": "ko-l05-10"
+    },
+    {
+     "ko": "방",
+     "vi": "phòng",
+     "id": "ko-l05-11"
+    },
+    {
+     "ko": "침대",
+     "vi": "giường",
+     "id": "ko-l05-12"
+    },
+    {
+     "ko": "창문",
+     "vi": "cửa sổ",
+     "id": "ko-l05-13"
+    },
+    {
+     "ko": "문",
+     "vi": "cửa",
+     "id": "ko-l05-14"
+    },
+    {
+     "ko": "냉장고",
+     "vi": "tủ lạnh",
+     "id": "ko-l05-15"
+    },
+    {
+     "ko": "텔레비전",
+     "vi": "ti vi",
+     "id": "ko-l05-16"
+    },
+    {
+     "ko": "고양이",
+     "vi": "con mèo",
+     "id": "ko-l05-17"
+    },
+    {
+     "ko": "개",
+     "vi": "con chó",
+     "id": "ko-l05-18"
+    },
+    {
+     "ko": "교실",
+     "vi": "lớp học",
+     "id": "ko-l05-19"
+    },
+    {
+     "ko": "화장실",
+     "vi": "nhà vệ sinh",
+     "id": "ko-l05-20"
+    },
+    {
+     "ko": "거기",
+     "vi": "ở đó",
+     "id": "ko-l05-21"
+    },
+    {
+     "ko": "저기",
+     "vi": "ở kia",
+     "id": "ko-l05-22"
+    }
+   ],
+   "grammar": [
+    {
+     "pattern": "N에 있어요",
+     "explain": "'ở N'. 에 chỉ nơi chốn tồn tại. Kết hợp vị trí: 책상 위에 (trên bàn), 가방 안에 (trong cặp).",
+     "examples": [
+      {
+       "ko": "책이 책상 위에 있어요.",
+       "vi": "Sách ở trên bàn."
+      },
+      {
+       "ko": "고양이가 침대 밑에 있어요.",
+       "vi": "Con mèo ở dưới giường."
+      },
+      {
+       "ko": "화장실이 어디에 있어요?",
+       "vi": "Nhà vệ sinh ở đâu?"
+      }
+     ],
+     "quiz": [
+      {
+       "q": "휴대폰이 가방 ___에 있어요. (trong)",
+       "options": [
+        "안",
+        "밖"
+       ],
+       "answer": 0,
+       "vi": "Điện thoại ở trong cặp."
+      },
+      {
+       "q": "시계가 문 ___에 있어요. (bên cạnh)",
+       "options": [
+        "옆",
+        "뒤"
+       ],
+       "answer": 0,
+       "vi": "Đồng hồ ở cạnh cửa."
+      },
+      {
+       "q": "우산이 어디___ 있어요?",
+       "options": [
+        "에",
+        "는"
+       ],
+       "answer": 0,
+       "vi": "Ô ở đâu?"
+      },
+      {
+       "q": "개가 의자 ___에 있어요. (dưới)",
+       "options": [
+        "위",
+        "밑"
+       ],
+       "answer": 1,
+       "vi": "Con chó ở dưới ghế."
+      }
+     ]
+    },
+    {
+     "pattern": "여기/거기/저기",
+     "explain": "여기: ở đây, 거기: ở đó (gần người nghe hoặc nơi vừa nhắc), 저기: ở kia.",
+     "examples": [
+      {
+       "ko": "여기가 제 방이에요.",
+       "vi": "Đây là phòng của tôi."
+      },
+      {
+       "ko": "화장실은 저기에 있어요.",
+       "vi": "Nhà vệ sinh ở đằng kia."
+      },
+      {
+       "ko": "거기에 뭐가 있어요?",
+       "vi": "Ở đó có gì?"
+      }
+     ],
+     "quiz": [
+      {
+       "q": "___가 교실이에요. (nơi mình đang đứng)",
+       "options": [
+        "여기",
+        "저기"
+       ],
+       "answer": 0,
+       "vi": "Đây là lớp học."
+      },
+      {
+       "q": "화장실은 ___에 있어요. (chỉ ra xa)",
+       "options": [
+        "저기",
+        "여기"
+       ],
+       "answer": 0,
+       "vi": "Nhà vệ sinh ở đằng kia."
+      },
+      {
+       "q": "냉장고 안에 ___가 있어요? — 물이 있어요.",
+       "options": [
+        "뭐",
+        "어디"
+       ],
+       "answer": 0,
+       "vi": "Trong tủ lạnh có gì? — Có nước."
+      },
+      {
+       "q": "텔레비전이 창문 ___에 있어요. (giữa cửa sổ và cửa)",
+       "options": [
+        "사이",
+        "밖"
+       ],
+       "answer": 0,
+       "vi": "Ti vi ở giữa."
+      }
+     ]
+    }
+   ],
+   "dialogue": [
+    {
+     "who": "마이",
+     "ko": "민수 씨, 제 휴대폰이 어디에 있어요?",
+     "vi": "Min-su ơi, điện thoại của tôi ở đâu?"
+    },
+    {
+     "who": "민수",
+     "ko": "책상 위에 없어요?",
+     "vi": "Không có ở trên bàn à?"
+    },
+    {
+     "who": "마이",
+     "ko": "아니요, 없어요.",
+     "vi": "Không, không có."
+    },
+    {
+     "who": "민수",
+     "ko": "아, 가방 안에 있어요.",
+     "vi": "À, ở trong cặp."
+    },
+    {
+     "who": "마이",
+     "ko": "감사합니다!",
+     "vi": "Cảm ơn!"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "어디에 가요?",
+   "vi": "Đi đâu: địa điểm trong thành phố",
+   "words": [
+    {
+     "ko": "가다",
+     "vi": "đi",
+     "id": "ko-l06-01"
+    },
+    {
+     "ko": "오다",
+     "vi": "đến",
+     "id": "ko-l06-02"
+    },
+    {
+     "ko": "학교",
+     "vi": "trường học",
+     "id": "ko-l06-03"
+    },
+    {
+     "ko": "회사",
+     "vi": "công ty",
+     "id": "ko-l06-04"
+    },
+    {
+     "ko": "도서관",
+     "vi": "thư viện",
+     "id": "ko-l06-05"
+    },
+    {
+     "ko": "은행",
+     "vi": "ngân hàng",
+     "id": "ko-l06-06"
+    },
+    {
+     "ko": "병원",
+     "vi": "bệnh viện",
+     "id": "ko-l06-07"
+    },
+    {
+     "ko": "식당",
+     "vi": "nhà hàng, quán ăn",
+     "id": "ko-l06-08"
+    },
+    {
+     "ko": "시장",
+     "vi": "chợ",
+     "id": "ko-l06-09"
+    },
+    {
+     "ko": "가게",
+     "vi": "cửa hàng",
+     "id": "ko-l06-10"
+    },
+    {
+     "ko": "편의점",
+     "vi": "cửa hàng tiện lợi",
+     "id": "ko-l06-11"
+    },
+    {
+     "ko": "우체국",
+     "vi": "bưu điện",
+     "id": "ko-l06-12"
+    },
+    {
+     "ko": "공원",
+     "vi": "công viên",
+     "id": "ko-l06-13"
+    },
+    {
+     "ko": "카페",
+     "vi": "quán cà phê",
+     "id": "ko-l06-14"
+    },
+    {
+     "ko": "영화관",
+     "vi": "rạp chiếu phim",
+     "id": "ko-l06-15"
+    },
+    {
+     "ko": "백화점",
+     "vi": "trung tâm thương mại",
+     "id": "ko-l06-16"
+    },
+    {
+     "ko": "지금",
+     "vi": "bây giờ",
+     "id": "ko-l06-17"
+    },
+    {
+     "ko": "오늘",
+     "vi": "hôm nay",
+     "id": "ko-l06-18"
+    },
+    {
+     "ko": "내일",
+     "vi": "ngày mai",
+     "id": "ko-l06-19"
+    },
+    {
+     "ko": "같이",
+     "vi": "cùng nhau",
+     "id": "ko-l06-20"
+    },
+    {
+     "ko": "수업",
+     "vi": "giờ học, tiết học",
+     "id": "ko-l06-21"
+    },
+    {
+     "ko": "일",
+     "vi": "công việc",
+     "id": "ko-l06-22"
+    }
+   ],
+   "grammar": [
+    {
+     "pattern": "V-아요/어요",
+     "explain": "Đuôi câu thân mật lịch sự, thì hiện tại. Gốc có ㅏ/ㅗ + 아요 (가다 → 가요, 오다 → 와요), còn lại + 어요 (먹다 → 먹어요), 하다 → 해요.",
+     "examples": [
+      {
+       "ko": "학교에 가요.",
+       "vi": "Tôi đi học."
+      },
+      {
+       "ko": "친구가 와요.",
+       "vi": "Bạn đến."
+      },
+      {
+       "ko": "지금 뭐 해요?",
+       "vi": "Bây giờ bạn làm gì?"
+      }
+     ],
+     "quiz": [
+      {
+       "q": "가다 → ?",
+       "options": [
+        "가요",
+        "가어요"
+       ],
+       "answer": 0,
+       "vi": "đi"
+      },
+      {
+       "q": "오다 → ?",
+       "options": [
+        "와요",
+        "오아요"
+       ],
+       "answer": 0,
+       "vi": "đến"
+      },
+      {
+       "q": "하다 → ?",
+       "options": [
+        "해요",
+        "하아요"
+       ],
+       "answer": 0,
+       "vi": "làm"
+      },
+      {
+       "q": "있다 → ?",
+       "options": [
+        "있어요",
+        "있아요"
+       ],
+       "answer": 0,
+       "vi": "có, ở"
+      }
+     ]
+    },
+    {
+     "pattern": "N에 가요/와요",
+     "explain": "에 + động từ di chuyển: chỉ đích đến. 어디에 가요? = Bạn đi đâu?",
+     "examples": [
+      {
+       "ko": "은행에 가요.",
+       "vi": "Tôi đi ngân hàng."
+      },
+      {
+       "ko": "내일 회사에 와요?",
+       "vi": "Mai bạn đến công ty không?"
+      },
+      {
+       "ko": "같이 공원에 가요.",
+       "vi": "Cùng đi công viên nhé."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "지금 도서관___ 가요.",
+       "options": [
+        "에",
+        "은"
+       ],
+       "answer": 0,
+       "vi": "Bây giờ tôi đi thư viện."
+      },
+      {
+       "q": "어디에 ___? — 시장에 가요.",
+       "options": [
+        "가요",
+        "있어요"
+       ],
+       "answer": 0,
+       "vi": "Bạn đi đâu? — Đi chợ."
+      },
+      {
+       "q": "내일 친구가 집에 ___.",
+       "options": [
+        "와요",
+        "가요"
+       ],
+       "answer": 0,
+       "vi": "Ngày mai bạn đến nhà (tôi)."
+      },
+      {
+       "q": "오늘 병원에 ___. (đi)",
+       "options": [
+        "가요",
+        "와요"
+       ],
+       "answer": 0,
+       "vi": "Hôm nay tôi đi bệnh viện."
+      }
+     ]
+    }
+   ],
+   "dialogue": [
+    {
+     "who": "민수",
+     "ko": "마이 씨, 어디에 가요?",
+     "vi": "Mai đi đâu thế?"
+    },
+    {
+     "who": "마이",
+     "ko": "도서관에 가요. 내일 시험이 있어요.",
+     "vi": "Tôi đi thư viện. Mai có bài thi."
+    },
+    {
+     "who": "민수",
+     "ko": "저도 도서관에 가요. 같이 가요.",
+     "vi": "Tôi cũng đi thư viện. Đi cùng nhé."
+    },
+    {
+     "who": "마이",
+     "ko": "좋아요. 도서관 옆에 카페가 있어요?",
+     "vi": "Được. Cạnh thư viện có quán cà phê không?"
+    },
+    {
+     "who": "민수",
+     "ko": "네, 편의점도 있어요.",
+     "vi": "Có, có cả cửa hàng tiện lợi."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "무엇을 해요?",
+   "vi": "Hoạt động hằng ngày",
+   "words": [
+    {
+     "ko": "먹다",
+     "vi": "ăn",
+     "id": "ko-l07-01"
+    },
+    {
+     "ko": "마시다",
+     "vi": "uống",
+     "id": "ko-l07-02"
+    },
+    {
+     "ko": "보다",
+     "vi": "xem, nhìn",
+     "id": "ko-l07-03"
+    },
+    {
+     "ko": "읽다",
+     "vi": "đọc",
+     "id": "ko-l07-04"
+    },
+    {
+     "ko": "쓰다",
+     "vi": "viết",
+     "id": "ko-l07-05"
+    },
+    {
+     "ko": "듣다",
+     "vi": "nghe",
+     "id": "ko-l07-06"
+    },
+    {
+     "ko": "공부하다",
+     "vi": "học",
+     "id": "ko-l07-07"
+    },
+    {
+     "ko": "일하다",
+     "vi": "làm việc",
+     "id": "ko-l07-08"
+    },
+    {
+     "ko": "운동하다",
+     "vi": "tập thể dục",
+     "id": "ko-l07-09"
+    },
+    {
+     "ko": "요리하다",
+     "vi": "nấu ăn",
+     "id": "ko-l07-10"
+    },
+    {
+     "ko": "만나다",
+     "vi": "gặp",
+     "id": "ko-l07-11"
+    },
+    {
+     "ko": "자다",
+     "vi": "ngủ",
+     "id": "ko-l07-12"
+    },
+    {
+     "ko": "사다",
+     "vi": "mua",
+     "id": "ko-l07-13"
+    },
+    {
+     "ko": "밥",
+     "vi": "cơm",
+     "id": "ko-l07-14"
+    },
+    {
+     "ko": "음악",
+     "vi": "âm nhạc",
+     "id": "ko-l07-15"
+    },
+    {
+     "ko": "영화",
+     "vi": "phim",
+     "id": "ko-l07-16"
+    },
+    {
+     "ko": "한국어",
+     "vi": "tiếng Hàn",
+     "id": "ko-l07-17"
+    },
+    {
+     "ko": "숙제",
+     "vi": "bài tập về nhà",
+     "id": "ko-l07-18"
+    },
+    {
+     "ko": "편지",
+     "vi": "thư",
+     "id": "ko-l07-19"
+    },
+    {
+     "ko": "주스",
+     "vi": "nước ép",
+     "id": "ko-l07-20"
+    },
+    {
+     "ko": "그리고",
+     "vi": "và, rồi",
+     "id": "ko-l07-21"
+    },
+    {
+     "ko": "아침",
+     "vi": "buổi sáng, bữa sáng",
+     "id": "ko-l07-22"
+    }
+   ],
+   "grammar": [
+    {
+     "pattern": "N을/를",
+     "explain": "Tiểu từ tân ngữ. Có patchim + 을, không patchim + 를.",
+     "examples": [
+      {
+       "ko": "밥을 먹어요.",
+       "vi": "Tôi ăn cơm."
+      },
+      {
+       "ko": "영화를 봐요.",
+       "vi": "Tôi xem phim."
+      },
+      {
+       "ko": "한국어를 공부해요.",
+       "vi": "Tôi học tiếng Hàn."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "책___ 읽어요.",
+       "options": [
+        "을",
+        "를"
+       ],
+       "answer": 0,
+       "vi": "Tôi đọc sách."
+      },
+      {
+       "q": "커피___ 마셔요.",
+       "options": [
+        "을",
+        "를"
+       ],
+       "answer": 1,
+       "vi": "Tôi uống cà phê."
+      },
+      {
+       "q": "음악___ 들어요.",
+       "options": [
+        "을",
+        "를"
+       ],
+       "answer": 0,
+       "vi": "Tôi nghe nhạc."
+      },
+      {
+       "q": "친구___ 만나요.",
+       "options": [
+        "을",
+        "를"
+       ],
+       "answer": 1,
+       "vi": "Tôi gặp bạn."
+      }
+     ]
+    },
+    {
+     "pattern": "V-아요/어요 (chia thêm)",
+     "explain": "Gốc kết thúc bằng nguyên âm thì gộp: 마시다 → 마셔요, 보다 → 봐요, 쓰다 → 써요 (ㅡ rơi). 듣다 → 들어요 (ㄷ bất quy tắc thành ㄹ).",
+     "examples": [
+      {
+       "ko": "주스를 마셔요.",
+       "vi": "Tôi uống nước ép."
+      },
+      {
+       "ko": "편지를 써요.",
+       "vi": "Tôi viết thư."
+      },
+      {
+       "ko": "음악을 들어요.",
+       "vi": "Tôi nghe nhạc."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "마시다 → ?",
+       "options": [
+        "마셔요",
+        "마시어요"
+       ],
+       "answer": 0,
+       "vi": "uống"
+      },
+      {
+       "q": "보다 → ?",
+       "options": [
+        "봐요",
+        "보요"
+       ],
+       "answer": 0,
+       "vi": "xem"
+      },
+      {
+       "q": "쓰다 → ?",
+       "options": [
+        "써요",
+        "쓰어요"
+       ],
+       "answer": 0,
+       "vi": "viết"
+      },
+      {
+       "q": "듣다 → ?",
+       "options": [
+        "들어요",
+        "듣어요"
+       ],
+       "answer": 0,
+       "vi": "nghe"
+      }
+     ]
+    }
+   ],
+   "dialogue": [
+    {
+     "who": "민수",
+     "ko": "마이 씨, 주말에 보통 뭐 해요?",
+     "vi": "Mai, cuối tuần bạn thường làm gì?"
+    },
+    {
+     "who": "마이",
+     "ko": "아침에 운동해요. 그리고 친구를 만나요.",
+     "vi": "Buổi sáng tôi tập thể dục. Rồi gặp bạn bè."
+    },
+    {
+     "who": "민수",
+     "ko": "친구하고 뭐 해요?",
+     "vi": "Bạn làm gì với bạn bè?"
+    },
+    {
+     "who": "마이",
+     "ko": "같이 밥을 먹어요. 그리고 영화를 봐요.",
+     "vi": "Cùng ăn cơm. Rồi xem phim."
+    },
+    {
+     "who": "민수",
+     "ko": "저는 집에서 요리해요.",
+     "vi": "Tôi nấu ăn ở nhà."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "몇 시예요?",
+   "vi": "Giờ giấc, số đếm thuần Hàn",
+   "words": [
+    {
+     "ko": "하나",
+     "vi": "một (thuần Hàn)",
+     "id": "ko-l08-01"
+    },
+    {
+     "ko": "둘",
+     "vi": "hai",
+     "id": "ko-l08-02"
+    },
+    {
+     "ko": "셋",
+     "vi": "ba",
+     "id": "ko-l08-03"
+    },
+    {
+     "ko": "넷",
+     "vi": "bốn",
+     "id": "ko-l08-04"
+    },
+    {
+     "ko": "다섯",
+     "vi": "năm",
+     "id": "ko-l08-05"
+    },
+    {
+     "ko": "여섯",
+     "vi": "sáu",
+     "id": "ko-l08-06"
+    },
+    {
+     "ko": "일곱",
+     "vi": "bảy",
+     "id": "ko-l08-07"
+    },
+    {
+     "ko": "여덟",
+     "vi": "tám",
+     "id": "ko-l08-08"
+    },
+    {
+     "ko": "아홉",
+     "vi": "chín",
+     "id": "ko-l08-09"
+    },
+    {
+     "ko": "열",
+     "vi": "mười",
+     "id": "ko-l08-10"
+    },
+    {
+     "ko": "시",
+     "vi": "giờ",
+     "id": "ko-l08-11"
+    },
+    {
+     "ko": "분",
+     "vi": "phút",
+     "id": "ko-l08-12"
+    },
+    {
+     "ko": "반",
+     "vi": "rưỡi",
+     "id": "ko-l08-13"
+    },
+    {
+     "ko": "오전",
+     "vi": "buổi sáng (AM)",
+     "id": "ko-l08-14"
+    },
+    {
+     "ko": "오후",
+     "vi": "buổi chiều (PM)",
+     "id": "ko-l08-15"
+    },
+    {
+     "ko": "저녁",
+     "vi": "buổi tối, bữa tối",
+     "id": "ko-l08-16"
+    },
+    {
+     "ko": "점심",
+     "vi": "buổi trưa, bữa trưa",
+     "id": "ko-l08-17"
+    },
+    {
+     "ko": "밤",
+     "vi": "đêm",
+     "id": "ko-l08-18"
+    },
+    {
+     "ko": "일어나다",
+     "vi": "thức dậy",
+     "id": "ko-l08-19"
+    },
+    {
+     "ko": "시작하다",
+     "vi": "bắt đầu",
+     "id": "ko-l08-20"
+    },
+    {
+     "ko": "끝나다",
+     "vi": "kết thúc",
+     "id": "ko-l08-21"
+    },
+    {
+     "ko": "매일",
+     "vi": "mỗi ngày",
+     "id": "ko-l08-22"
+    }
+   ],
+   "grammar": [
+    {
+     "pattern": "Giờ: số thuần Hàn + 시, số Hán + 분",
+     "explain": "Giờ đọc bằng số thuần Hàn (한 시, 두 시, 세 시, 네 시, 다섯 시… 열두 시), phút đọc bằng số Hán (십 분, 삼십 분). 하나/둘/셋/넷 + đơn vị → 한/두/세/네.",
+     "examples": [
+      {
+       "ko": "지금 세 시예요.",
+       "vi": "Bây giờ là 3 giờ."
+      },
+      {
+       "ko": "두 시 삼십 분이에요.",
+       "vi": "2 giờ 30 phút."
+      },
+      {
+       "ko": "열 시 반이에요.",
+       "vi": "10 giờ rưỡi."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "4:00 = ?",
+       "options": [
+        "네 시",
+        "사 시"
+       ],
+       "answer": 0,
+       "vi": "bốn giờ"
+      },
+      {
+       "q": "1:10 = ?",
+       "options": [
+        "한 시 십 분",
+        "일 시 열 분"
+       ],
+       "answer": 0,
+       "vi": "một giờ mười"
+      },
+      {
+       "q": "7:30 = ?",
+       "options": [
+        "일곱 시 반",
+        "칠 시 반"
+       ],
+       "answer": 0,
+       "vi": "bảy giờ rưỡi"
+      },
+      {
+       "q": "지금 ___ 시예요? — 두 시예요.",
+       "options": [
+        "몇",
+        "뭐"
+       ],
+       "answer": 0,
+       "vi": "Mấy giờ rồi? — 2 giờ."
+      }
+     ]
+    },
+    {
+     "pattern": "N에 (thời gian)",
+     "explain": "에 sau thời điểm: '바로 lúc'. 아침에, 세 시에, 오후에. Không dùng 에 với 오늘, 내일, 지금, 매일.",
+     "examples": [
+      {
+       "ko": "일곱 시에 일어나요.",
+       "vi": "Tôi dậy lúc 7 giờ."
+      },
+      {
+       "ko": "수업이 아홉 시에 시작해요.",
+       "vi": "Giờ học bắt đầu lúc 9 giờ."
+      },
+      {
+       "ko": "저녁에 운동해요.",
+       "vi": "Buổi tối tôi tập thể dục."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "여섯 시___ 일어나요.",
+       "options": [
+        "에",
+        "를"
+       ],
+       "answer": 0,
+       "vi": "Tôi dậy lúc 6 giờ."
+      },
+      {
+       "q": "___ 학교에 가요. (hôm nay, không 에)",
+       "options": [
+        "오늘",
+        "오늘에"
+       ],
+       "answer": 0,
+       "vi": "Hôm nay tôi đi học."
+      },
+      {
+       "q": "수업이 다섯 시에 ___. (kết thúc)",
+       "options": [
+        "끝나요",
+        "시작해요"
+       ],
+       "answer": 0,
+       "vi": "Giờ học kết thúc lúc 5 giờ."
+      },
+      {
+       "q": "점심___ 친구를 만나요.",
+       "options": [
+        "에",
+        "은"
+       ],
+       "answer": 0,
+       "vi": "Buổi trưa tôi gặp bạn."
+      }
+     ]
+    }
+   ],
+   "dialogue": [
+    {
+     "who": "마이",
+     "ko": "민수 씨, 지금 몇 시예요?",
+     "vi": "Min-su, bây giờ mấy giờ?"
+    },
+    {
+     "who": "민수",
+     "ko": "여덟 시 사십 분이에요.",
+     "vi": "8 giờ 40 phút."
+    },
+    {
+     "who": "마이",
+     "ko": "수업이 몇 시에 시작해요?",
+     "vi": "Giờ học bắt đầu lúc mấy giờ?"
+    },
+    {
+     "who": "민수",
+     "ko": "아홉 시에 시작해요. 빨리 가요!",
+     "vi": "Bắt đầu lúc 9 giờ. Đi nhanh nào!"
+    },
+    {
+     "who": "마이",
+     "ko": "네, 같이 가요.",
+     "vi": "Vâng, đi cùng nhé."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "언제예요?",
+   "vi": "Ngày, tháng, thứ",
+   "words": [
+    {
+     "ko": "월",
+     "vi": "tháng",
+     "id": "ko-l09-01"
+    },
+    {
+     "ko": "일",
+     "vi": "ngày",
+     "id": "ko-l09-02"
+    },
+    {
+     "ko": "년",
+     "vi": "năm",
+     "id": "ko-l09-03"
+    },
+    {
+     "ko": "요일",
+     "vi": "thứ",
+     "id": "ko-l09-04"
+    },
+    {
+     "ko": "월요일",
+     "vi": "thứ Hai",
+     "id": "ko-l09-05"
+    },
+    {
+     "ko": "화요일",
+     "vi": "thứ Ba",
+     "id": "ko-l09-06"
+    },
+    {
+     "ko": "수요일",
+     "vi": "thứ Tư",
+     "id": "ko-l09-07"
+    },
+    {
+     "ko": "목요일",
+     "vi": "thứ Năm",
+     "id": "ko-l09-08"
+    },
+    {
+     "ko": "금요일",
+     "vi": "thứ Sáu",
+     "id": "ko-l09-09"
+    },
+    {
+     "ko": "토요일",
+     "vi": "thứ Bảy",
+     "id": "ko-l09-10"
+    },
+    {
+     "ko": "일요일",
+     "vi": "Chủ nhật",
+     "id": "ko-l09-11"
+    },
+    {
+     "ko": "주말",
+     "vi": "cuối tuần",
+     "id": "ko-l09-12"
+    },
+    {
+     "ko": "언제",
+     "vi": "khi nào",
+     "id": "ko-l09-13"
+    },
+    {
+     "ko": "생일",
+     "vi": "sinh nhật",
+     "id": "ko-l09-14"
+    },
+    {
+     "ko": "어제",
+     "vi": "hôm qua",
+     "id": "ko-l09-15"
+    },
+    {
+     "ko": "이번 주",
+     "vi": "tuần này",
+     "id": "ko-l09-16"
+    },
+    {
+     "ko": "다음 주",
+     "vi": "tuần sau",
+     "id": "ko-l09-17"
+    },
+    {
+     "ko": "지난주",
+     "vi": "tuần trước",
+     "id": "ko-l09-18"
+    },
+    {
+     "ko": "시험",
+     "vi": "bài thi",
+     "id": "ko-l09-19"
+    },
+    {
+     "ko": "여행",
+     "vi": "du lịch",
+     "id": "ko-l09-20"
+    },
+    {
+     "ko": "파티",
+     "vi": "bữa tiệc",
+     "id": "ko-l09-21"
+    },
+    {
+     "ko": "며칠",
+     "vi": "ngày mấy",
+     "id": "ko-l09-22"
+    }
+   ],
+   "grammar": [
+    {
+     "pattern": "Ngày tháng",
+     "explain": "Năm, tháng, ngày đọc số Hán: 이천이십육 년 십이 월 칠 일. Chú ý: tháng 6 = 유월, tháng 10 = 시월. Hỏi: 며칠이에요? (ngày mấy), 무슨 요일이에요? (thứ mấy).",
+     "examples": [
+      {
+       "ko": "오늘은 십이 월 칠 일이에요.",
+       "vi": "Hôm nay là ngày 7 tháng 12."
+      },
+      {
+       "ko": "생일이 언제예요?",
+       "vi": "Sinh nhật bạn khi nào?"
+      },
+      {
+       "ko": "오늘은 무슨 요일이에요?",
+       "vi": "Hôm nay thứ mấy?"
+      }
+     ],
+     "quiz": [
+      {
+       "q": "tháng 6 = ?",
+       "options": [
+        "유월",
+        "육월"
+       ],
+       "answer": 0,
+       "vi": "tháng Sáu"
+      },
+      {
+       "q": "tháng 10 = ?",
+       "options": [
+        "시월",
+        "십월"
+       ],
+       "answer": 0,
+       "vi": "tháng Mười"
+      },
+      {
+       "q": "ngày 15 = ?",
+       "options": [
+        "십오 일",
+        "열다섯 일"
+       ],
+       "answer": 0,
+       "vi": "ngày mười lăm"
+      },
+      {
+       "q": "오늘은 ___ 요일이에요? — 금요일이에요.",
+       "options": [
+        "무슨",
+        "몇"
+       ],
+       "answer": 0,
+       "vi": "Hôm nay thứ mấy? — Thứ Sáu."
+      }
+     ]
+    },
+    {
+     "pattern": "N에 (ngày, thứ) + N이/가 있어요",
+     "explain": "월요일에 시험이 있어요 = Thứ Hai có bài thi. Dùng để nói lịch.",
+     "examples": [
+      {
+       "ko": "토요일에 파티가 있어요.",
+       "vi": "Thứ Bảy có tiệc."
+      },
+      {
+       "ko": "다음 주에 여행을 가요.",
+       "vi": "Tuần sau tôi đi du lịch."
+      },
+      {
+       "ko": "주말에 뭐 해요?",
+       "vi": "Cuối tuần bạn làm gì?"
+      }
+     ],
+     "quiz": [
+      {
+       "q": "수요일___ 시험이 있어요.",
+       "options": [
+        "에",
+        "을"
+       ],
+       "answer": 0,
+       "vi": "Thứ Tư có bài thi."
+      },
+      {
+       "q": "생일이 ___예요? — 오 월 이 일이에요.",
+       "options": [
+        "언제",
+        "어디"
+       ],
+       "answer": 0,
+       "vi": "Sinh nhật khi nào? — Ngày 2 tháng 5."
+      },
+      {
+       "q": "___에 친구를 만나요. (cuối tuần)",
+       "options": [
+        "주말",
+        "어제"
+       ],
+       "answer": 0,
+       "vi": "Cuối tuần tôi gặp bạn."
+      },
+      {
+       "q": "오늘이 ___예요? — 칠 일이에요.",
+       "options": [
+        "며칠",
+        "몇 시"
+       ],
+       "answer": 0,
+       "vi": "Hôm nay ngày mấy? — Ngày 7."
+      }
+     ]
+    }
+   ],
+   "dialogue": [
+    {
+     "who": "민수",
+     "ko": "마이 씨, 생일이 언제예요?",
+     "vi": "Mai, sinh nhật bạn khi nào?"
+    },
+    {
+     "who": "마이",
+     "ko": "십이 월 십오 일이에요.",
+     "vi": "Ngày 15 tháng 12."
+    },
+    {
+     "who": "민수",
+     "ko": "아, 다음 주 화요일이에요!",
+     "vi": "À, là thứ Ba tuần sau!"
+    },
+    {
+     "who": "마이",
+     "ko": "네. 토요일에 생일 파티가 있어요. 같이 가요.",
+     "vi": "Vâng. Thứ Bảy có tiệc sinh nhật. Đi cùng nhé."
+    },
+    {
+     "who": "민수",
+     "ko": "좋아요!",
+     "vi": "Được thôi!"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "주말에 뭐 했어요?",
+   "vi": "Quá khứ: cuối tuần đã làm gì",
+   "words": [
+    {
+     "ko": "그런데",
+     "vi": "nhưng, mà",
+     "id": "ko-l10-01"
+    },
+    {
+     "ko": "청소하다",
+     "vi": "dọn dẹp",
+     "id": "ko-l10-02"
+    },
+    {
+     "ko": "빨래하다",
+     "vi": "giặt đồ",
+     "id": "ko-l10-03"
+    },
+    {
+     "ko": "쉬다",
+     "vi": "nghỉ ngơi",
+     "id": "ko-l10-04"
+    },
+    {
+     "ko": "놀다",
+     "vi": "chơi",
+     "id": "ko-l10-05"
+    },
+    {
+     "ko": "산책하다",
+     "vi": "đi dạo",
+     "id": "ko-l10-06"
+    },
+    {
+     "ko": "쇼핑하다",
+     "vi": "mua sắm",
+     "id": "ko-l10-07"
+    },
+    {
+     "ko": "전화하다",
+     "vi": "gọi điện",
+     "id": "ko-l10-08"
+    },
+    {
+     "ko": "등산하다",
+     "vi": "leo núi",
+     "id": "ko-l10-09"
+    },
+    {
+     "ko": "게임",
+     "vi": "trò chơi",
+     "id": "ko-l10-10"
+    },
+    {
+     "ko": "노래",
+     "vi": "bài hát",
+     "id": "ko-l10-11"
+    },
+    {
+     "ko": "부르다",
+     "vi": "hát, gọi",
+     "id": "ko-l10-12"
+    },
+    {
+     "ko": "재미있다",
+     "vi": "thú vị, vui",
+     "id": "ko-l10-13"
+    },
+    {
+     "ko": "재미없다",
+     "vi": "chán",
+     "id": "ko-l10-14"
+    },
+    {
+     "ko": "좋다",
+     "vi": "tốt, thích",
+     "id": "ko-l10-15"
+    },
+    {
+     "ko": "바쁘다",
+     "vi": "bận",
+     "id": "ko-l10-16"
+    },
+    {
+     "ko": "피곤하다",
+     "vi": "mệt",
+     "id": "ko-l10-17"
+    },
+    {
+     "ko": "많이",
+     "vi": "nhiều",
+     "id": "ko-l10-18"
+    },
+    {
+     "ko": "조금",
+     "vi": "một chút",
+     "id": "ko-l10-19"
+    },
+    {
+     "ko": "정말",
+     "vi": "thật sự",
+     "id": "ko-l10-20"
+    },
+    {
+     "ko": "누구하고",
+     "vi": "với ai",
+     "id": "ko-l10-21"
+    },
+    {
+     "ko": "혼자",
+     "vi": "một mình",
+     "id": "ko-l10-22"
+    }
+   ],
+   "grammar": [
+    {
+     "pattern": "V-았어요/었어요",
+     "explain": "Thì quá khứ. Gốc có ㅏ/ㅗ + 았어요 (가다 → 갔어요, 보다 → 봤어요), còn lại + 었어요 (먹다 → 먹었어요), 하다 → 했어요.",
+     "examples": [
+      {
+       "ko": "어제 친구를 만났어요.",
+       "vi": "Hôm qua tôi đã gặp bạn."
+      },
+      {
+       "ko": "주말에 청소했어요.",
+       "vi": "Cuối tuần tôi đã dọn dẹp."
+      },
+      {
+       "ko": "영화가 재미있었어요.",
+       "vi": "Bộ phim đã rất hay."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "가다 → ?",
+       "options": [
+        "갔어요",
+        "가었어요"
+       ],
+       "answer": 0,
+       "vi": "đã đi"
+      },
+      {
+       "q": "먹다 → ?",
+       "options": [
+        "먹었어요",
+        "먹았어요"
+       ],
+       "answer": 0,
+       "vi": "đã ăn"
+      },
+      {
+       "q": "공부하다 → ?",
+       "options": [
+        "공부했어요",
+        "공부하았어요"
+       ],
+       "answer": 0,
+       "vi": "đã học"
+      },
+      {
+       "q": "마시다 → ?",
+       "options": [
+        "마셨어요",
+        "마시었어요"
+       ],
+       "answer": 0,
+       "vi": "đã uống"
+      }
+     ]
+    },
+    {
+     "pattern": "N하고",
+     "explain": "'và, với' (văn nói). 친구하고 영화를 봤어요 = Đã xem phim với bạn. 누구하고? = với ai?",
+     "examples": [
+      {
+       "ko": "빵하고 우유를 샀어요.",
+       "vi": "Tôi đã mua bánh mì và sữa."
+      },
+      {
+       "ko": "언니하고 쇼핑했어요.",
+       "vi": "Tôi đã đi mua sắm với chị."
+      },
+      {
+       "ko": "누구하고 등산했어요?",
+       "vi": "Bạn leo núi với ai?"
+      }
+     ],
+     "quiz": [
+      {
+       "q": "친구___ 놀았어요.",
+       "options": [
+        "하고",
+        "에"
+       ],
+       "answer": 0,
+       "vi": "Tôi đã chơi với bạn."
+      },
+      {
+       "q": "어제 너무 ___. (mệt, quá khứ)",
+       "options": [
+        "피곤했어요",
+        "피곤해요"
+       ],
+       "answer": 0,
+       "vi": "Hôm qua tôi rất mệt."
+      },
+      {
+       "q": "주말에 집에서 ___. (nghỉ, quá khứ)",
+       "options": [
+        "쉬었어요",
+        "쉬어요"
+       ],
+       "answer": 0,
+       "vi": "Cuối tuần tôi đã nghỉ ở nhà."
+      },
+      {
+       "q": "___ 갔어요? — 혼자 갔어요.",
+       "options": [
+        "누구하고",
+        "어디에"
+       ],
+       "answer": 0,
+       "vi": "Bạn đi với ai? — Tôi đi một mình."
+      }
+     ]
+    }
+   ],
+   "dialogue": [
+    {
+     "who": "민수",
+     "ko": "마이 씨, 주말에 뭐 했어요?",
+     "vi": "Mai, cuối tuần bạn đã làm gì?"
+    },
+    {
+     "who": "마이",
+     "ko": "토요일에 언니하고 등산했어요.",
+     "vi": "Thứ Bảy tôi đã leo núi với chị."
+    },
+    {
+     "who": "민수",
+     "ko": "재미있었어요?",
+     "vi": "Có vui không?"
+    },
+    {
+     "who": "마이",
+     "ko": "네, 정말 재미있었어요. 그런데 조금 피곤했어요. 민수 씨는요?",
+     "vi": "Có, thật sự rất vui. Nhưng hơi mệt. Còn Min-su?"
+    },
+    {
+     "who": "민수",
+     "ko": "저는 집에서 쉬었어요. 그리고 청소했어요.",
+     "vi": "Tôi đã nghỉ ở nhà. Và dọn dẹp."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "음식",
+   "vi": "Món ăn, phủ định 안",
+   "words": [
+    {
+     "ko": "음식",
+     "vi": "món ăn",
+     "id": "ko-l11-01"
+    },
+    {
+     "ko": "김치",
+     "vi": "kim chi",
+     "id": "ko-l11-02"
+    },
+    {
+     "ko": "불고기",
+     "vi": "thịt bò xào kiểu Hàn",
+     "id": "ko-l11-03"
+    },
+    {
+     "ko": "비빔밥",
+     "vi": "cơm trộn",
+     "id": "ko-l11-04"
+    },
+    {
+     "ko": "라면",
+     "vi": "mì gói",
+     "id": "ko-l11-05"
+    },
+    {
+     "ko": "고기",
+     "vi": "thịt",
+     "id": "ko-l11-06"
+    },
+    {
+     "ko": "생선",
+     "vi": "cá (món ăn)",
+     "id": "ko-l11-07"
+    },
+    {
+     "ko": "야채",
+     "vi": "rau",
+     "id": "ko-l11-08"
+    },
+    {
+     "ko": "과일",
+     "vi": "trái cây",
+     "id": "ko-l11-09"
+    },
+    {
+     "ko": "우유",
+     "vi": "sữa",
+     "id": "ko-l11-10"
+    },
+    {
+     "ko": "차",
+     "vi": "trà",
+     "id": "ko-l11-11"
+    },
+    {
+     "ko": "맛있다",
+     "vi": "ngon",
+     "id": "ko-l11-12"
+    },
+    {
+     "ko": "맛없다",
+     "vi": "không ngon",
+     "id": "ko-l11-13"
+    },
+    {
+     "ko": "맵다",
+     "vi": "cay",
+     "id": "ko-l11-14"
+    },
+    {
+     "ko": "달다",
+     "vi": "ngọt",
+     "id": "ko-l11-15"
+    },
+    {
+     "ko": "짜다",
+     "vi": "mặn",
+     "id": "ko-l11-16"
+    },
+    {
+     "ko": "뜨겁다",
+     "vi": "nóng",
+     "id": "ko-l11-17"
+    },
+    {
+     "ko": "차갑다",
+     "vi": "lạnh (đồ vật)",
+     "id": "ko-l11-18"
+    },
+    {
+     "ko": "좋아하다",
+     "vi": "thích",
+     "id": "ko-l11-19"
+    },
+    {
+     "ko": "싫어하다",
+     "vi": "ghét",
+     "id": "ko-l11-20"
+    },
+    {
+     "ko": "메뉴",
+     "vi": "thực đơn",
+     "id": "ko-l11-21"
+    },
+    {
+     "ko": "배고프다",
+     "vi": "đói",
+     "id": "ko-l11-22"
+    }
+   ],
+   "grammar": [
+    {
+     "pattern": "안 + V/A",
+     "explain": "Phủ định ngắn: 안 đặt trước động/tính từ. Với 명사+하다 thì đặt 안 trước 하다: 공부 안 해요.",
+     "examples": [
+      {
+       "ko": "김치를 안 먹어요.",
+       "vi": "Tôi không ăn kim chi."
+      },
+      {
+       "ko": "이 라면은 안 매워요.",
+       "vi": "Mì này không cay."
+      },
+      {
+       "ko": "오늘은 운동 안 해요.",
+       "vi": "Hôm nay tôi không tập."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "커피를 ___ 마셔요.",
+       "options": [
+        "안",
+        "못"
+       ],
+       "answer": 0,
+       "vi": "Tôi không uống cà phê."
+      },
+      {
+       "q": "공부하다 (phủ định) → ?",
+       "options": [
+        "공부 안 해요",
+        "안 공부해요"
+       ],
+       "answer": 0,
+       "vi": "không học"
+      },
+      {
+       "q": "이 음식은 ___ 짜요.",
+       "options": [
+        "안",
+        "아니"
+       ],
+       "answer": 0,
+       "vi": "Món này không mặn."
+      },
+      {
+       "q": "저는 고기를 안 ___.",
+       "options": [
+        "좋아해요",
+        "좋아요"
+       ],
+       "answer": 0,
+       "vi": "Tôi không thích thịt."
+      }
+     ]
+    },
+    {
+     "pattern": "ㅂ bất quy tắc",
+     "explain": "Tính từ gốc kết thúc bằng ㅂ: ㅂ → 우 + 어요. 맵다 → 매워요, 뜨겁다 → 뜨거워요, 차갑다 → 차가워요.",
+     "examples": [
+      {
+       "ko": "떡볶이가 너무 매워요.",
+       "vi": "Tteokbokki cay quá."
+      },
+      {
+       "ko": "차가 뜨거워요.",
+       "vi": "Trà nóng."
+      },
+      {
+       "ko": "물이 차가워요.",
+       "vi": "Nước lạnh."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "맵다 → ?",
+       "options": [
+        "매워요",
+        "맵어요"
+       ],
+       "answer": 0,
+       "vi": "cay"
+      },
+      {
+       "q": "뜨겁다 → ?",
+       "options": [
+        "뜨거워요",
+        "뜨겁어요"
+       ],
+       "answer": 0,
+       "vi": "nóng"
+      },
+      {
+       "q": "차갑다 → ?",
+       "options": [
+        "차가워요",
+        "차갑아요"
+       ],
+       "answer": 0,
+       "vi": "lạnh"
+      },
+      {
+       "q": "달다 → ?",
+       "options": [
+        "달아요",
+        "다라요"
+       ],
+       "answer": 0,
+       "vi": "ngọt"
+      }
+     ]
+    }
+   ],
+   "dialogue": [
+    {
+     "who": "직원",
+     "ko": "뭘 드릴까요?",
+     "vi": "Quý khách dùng gì ạ?"
+    },
+    {
+     "who": "마이",
+     "ko": "비빔밥 하나 주세요. 많이 매워요?",
+     "vi": "Cho tôi một cơm trộn. Có cay lắm không?"
+    },
+    {
+     "who": "직원",
+     "ko": "아니요, 안 매워요. 조금 달아요.",
+     "vi": "Không, không cay. Hơi ngọt."
+    },
+    {
+     "who": "민수",
+     "ko": "저는 불고기 주세요. 그리고 물도 주세요.",
+     "vi": "Cho tôi thịt bò xào. Và cho cả nước."
+    },
+    {
+     "who": "마이",
+     "ko": "와, 정말 맛있어요!",
+     "vi": "Oa, ngon thật!"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "물건 사기",
+   "vi": "Mua đồ, đếm đồ vật, muốn",
+   "words": [
+    {
+     "ko": "개",
+     "vi": "cái (đơn vị đếm)",
+     "id": "ko-l12-01"
+    },
+    {
+     "ko": "병",
+     "vi": "chai",
+     "id": "ko-l12-02"
+    },
+    {
+     "ko": "잔",
+     "vi": "cốc, ly",
+     "id": "ko-l12-03"
+    },
+    {
+     "ko": "권",
+     "vi": "cuốn",
+     "id": "ko-l12-04"
+    },
+    {
+     "ko": "장",
+     "vi": "tờ, tấm",
+     "id": "ko-l12-05"
+    },
+    {
+     "ko": "마리",
+     "vi": "con (đơn vị đếm)",
+     "id": "ko-l12-06"
+    },
+    {
+     "ko": "켤레",
+     "vi": "đôi (giày, tất)",
+     "id": "ko-l12-07"
+    },
+    {
+     "ko": "신발",
+     "vi": "giày",
+     "id": "ko-l12-08"
+    },
+    {
+     "ko": "옷",
+     "vi": "quần áo",
+     "id": "ko-l12-09"
+    },
+    {
+     "ko": "바지",
+     "vi": "quần",
+     "id": "ko-l12-10"
+    },
+    {
+     "ko": "치마",
+     "vi": "váy",
+     "id": "ko-l12-11"
+    },
+    {
+     "ko": "모자",
+     "vi": "mũ",
+     "id": "ko-l12-12"
+    },
+    {
+     "ko": "비싸다",
+     "vi": "đắt",
+     "id": "ko-l12-13"
+    },
+    {
+     "ko": "싸다",
+     "vi": "rẻ",
+     "id": "ko-l12-14"
+    },
+    {
+     "ko": "크다",
+     "vi": "to",
+     "id": "ko-l12-15"
+    },
+    {
+     "ko": "작다",
+     "vi": "nhỏ",
+     "id": "ko-l12-16"
+    },
+    {
+     "ko": "다른",
+     "vi": "khác",
+     "id": "ko-l12-17"
+    },
+    {
+     "ko": "깎다",
+     "vi": "giảm giá, mặc cả",
+     "id": "ko-l12-18"
+    },
+    {
+     "ko": "카드",
+     "vi": "thẻ",
+     "id": "ko-l12-19"
+    },
+    {
+     "ko": "현금",
+     "vi": "tiền mặt",
+     "id": "ko-l12-20"
+    },
+    {
+     "ko": "선물",
+     "vi": "quà",
+     "id": "ko-l12-21"
+    },
+    {
+     "ko": "색",
+     "vi": "màu",
+     "id": "ko-l12-22"
+    }
+   ],
+   "grammar": [
+    {
+     "pattern": "Đếm: số thuần Hàn + đơn vị",
+     "explain": "한 개, 두 개, 세 개, 네 개, 다섯 개… Đơn vị: 병 (chai), 잔 (cốc), 권 (cuốn), 장 (tờ), 마리 (con). Thứ tự: danh từ + số + đơn vị: 사과 세 개.",
+     "examples": [
+      {
+       "ko": "사과 두 개 주세요.",
+       "vi": "Cho tôi hai quả táo."
+      },
+      {
+       "ko": "커피 한 잔 주세요.",
+       "vi": "Cho tôi một cốc cà phê."
+      },
+      {
+       "ko": "책을 세 권 샀어요.",
+       "vi": "Tôi đã mua ba cuốn sách."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "물 ___ 병 주세요. (2)",
+       "options": [
+        "두",
+        "이"
+       ],
+       "answer": 0,
+       "vi": "Cho tôi hai chai nước."
+      },
+      {
+       "q": "고양이가 한 ___ 있어요.",
+       "options": [
+        "마리",
+        "개"
+       ],
+       "answer": 0,
+       "vi": "Có một con mèo."
+      },
+      {
+       "q": "종이 다섯 ___ 주세요.",
+       "options": [
+        "장",
+        "권"
+       ],
+       "answer": 0,
+       "vi": "Cho tôi năm tờ giấy."
+      },
+      {
+       "q": "주스 네 ___ 주세요.",
+       "options": [
+        "잔",
+        "켤레"
+       ],
+       "answer": 0,
+       "vi": "Cho tôi bốn cốc nước ép."
+      }
+     ]
+    },
+    {
+     "pattern": "V-고 싶어요",
+     "explain": "'muốn V'. Gắn vào gốc động từ: 가다 → 가고 싶어요, 먹다 → 먹고 싶어요.",
+     "examples": [
+      {
+       "ko": "새 신발을 사고 싶어요.",
+       "vi": "Tôi muốn mua giày mới."
+      },
+      {
+       "ko": "한국에 가고 싶어요.",
+       "vi": "Tôi muốn đi Hàn Quốc."
+      },
+      {
+       "ko": "뭐 먹고 싶어요?",
+       "vi": "Bạn muốn ăn gì?"
+      }
+     ],
+     "quiz": [
+      {
+       "q": "치마를 ___ 싶어요.",
+       "options": [
+        "사고",
+        "사요"
+       ],
+       "answer": 0,
+       "vi": "Tôi muốn mua váy."
+      },
+      {
+       "q": "다른 색은 없어요? 파란색을 보___ 싶어요.",
+       "options": [
+        "고",
+        "아"
+       ],
+       "answer": 0,
+       "vi": "Có màu khác không? Tôi muốn xem màu xanh."
+      },
+      {
+       "q": "너무 ___. 좀 깎아 주세요. (đắt)",
+       "options": [
+        "비싸요",
+        "싸요"
+       ],
+       "answer": 0,
+       "vi": "Đắt quá. Bớt cho tôi chút."
+      },
+      {
+       "q": "이 바지는 좀 ___. 큰 거 있어요? (nhỏ)",
+       "options": [
+        "작아요",
+        "커요"
+       ],
+       "answer": 0,
+       "vi": "Quần này hơi nhỏ. Có cái to hơn không?"
+      }
+     ]
+    }
+   ],
+   "dialogue": [
+    {
+     "who": "마이",
+     "ko": "이 모자 얼마예요?",
+     "vi": "Mũ này bao nhiêu?"
+    },
+    {
+     "who": "직원",
+     "ko": "이만 오천 원이에요.",
+     "vi": "25.000 won."
+    },
+    {
+     "who": "마이",
+     "ko": "조금 비싸요. 좀 깎아 주세요.",
+     "vi": "Hơi đắt. Bớt cho tôi chút."
+    },
+    {
+     "who": "직원",
+     "ko": "그럼 이만 원에 드릴게요.",
+     "vi": "Vậy tôi bán 20.000 won."
+    },
+    {
+     "who": "마이",
+     "ko": "좋아요. 카드 돼요?",
+     "vi": "Được. Trả thẻ được không?"
+    },
+    {
+     "who": "직원",
+     "ko": "네, 돼요.",
+     "vi": "Vâng, được."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "어디에서 해요?",
+   "vi": "Làm gì ở đâu: 에서",
+   "words": [
+    {
+     "ko": "에서",
+     "vi": "ở, tại (nơi hành động)",
+     "id": "ko-l13-01"
+    },
+    {
+     "ko": "수영장",
+     "vi": "bể bơi",
+     "id": "ko-l13-02"
+    },
+    {
+     "ko": "운동장",
+     "vi": "sân vận động",
+     "id": "ko-l13-03"
+    },
+    {
+     "ko": "기숙사",
+     "vi": "ký túc xá",
+     "id": "ko-l13-04"
+    },
+    {
+     "ko": "사무실",
+     "vi": "văn phòng",
+     "id": "ko-l13-05"
+    },
+    {
+     "ko": "공항",
+     "vi": "sân bay",
+     "id": "ko-l13-06"
+    },
+    {
+     "ko": "역",
+     "vi": "ga",
+     "id": "ko-l13-07"
+    },
+    {
+     "ko": "버스 정류장",
+     "vi": "trạm xe buýt",
+     "id": "ko-l13-08"
+    },
+    {
+     "ko": "호텔",
+     "vi": "khách sạn",
+     "id": "ko-l13-09"
+    },
+    {
+     "ko": "빵집",
+     "vi": "tiệm bánh",
+     "id": "ko-l13-10"
+    },
+    {
+     "ko": "옷 가게",
+     "vi": "cửa hàng quần áo",
+     "id": "ko-l13-11"
+    },
+    {
+     "ko": "수영하다",
+     "vi": "bơi",
+     "id": "ko-l13-12"
+    },
+    {
+     "ko": "기다리다",
+     "vi": "chờ, đợi",
+     "id": "ko-l13-13"
+    },
+    {
+     "ko": "빌리다",
+     "vi": "mượn, thuê",
+     "id": "ko-l13-14"
+    },
+    {
+     "ko": "보내다",
+     "vi": "gửi",
+     "id": "ko-l13-15"
+    },
+    {
+     "ko": "찾다",
+     "vi": "tìm, rút (tiền)",
+     "id": "ko-l13-16"
+    },
+    {
+     "ko": "돈",
+     "vi": "tiền",
+     "id": "ko-l13-17"
+    },
+    {
+     "ko": "소포",
+     "vi": "bưu kiện",
+     "id": "ko-l13-18"
+    },
+    {
+     "ko": "표",
+     "vi": "vé",
+     "id": "ko-l13-19"
+    },
+    {
+     "ko": "사진을 찍다",
+     "vi": "chụp ảnh",
+     "id": "ko-l13-20"
+    },
+    {
+     "ko": "아르바이트",
+     "vi": "làm thêm",
+     "id": "ko-l13-21"
+    }
+   ],
+   "grammar": [
+    {
+     "pattern": "N에서 V",
+     "explain": "에서 chỉ nơi diễn ra hành động (ăn, học, làm…). So sánh: 학교에 가요 (đi đến trường) / 학교에서 공부해요 (học ở trường). 있다/없다 dùng 에.",
+     "examples": [
+      {
+       "ko": "도서관에서 책을 빌려요.",
+       "vi": "Tôi mượn sách ở thư viện."
+      },
+      {
+       "ko": "은행에서 돈을 찾아요.",
+       "vi": "Tôi rút tiền ở ngân hàng."
+      },
+      {
+       "ko": "카페에서 아르바이트를 해요.",
+       "vi": "Tôi làm thêm ở quán cà phê."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "수영장___ 수영해요.",
+       "options": [
+        "에서",
+        "에"
+       ],
+       "answer": 0,
+       "vi": "Tôi bơi ở bể bơi."
+      },
+      {
+       "q": "우체국___ 가요.",
+       "options": [
+        "에",
+        "에서"
+       ],
+       "answer": 0,
+       "vi": "Tôi đi bưu điện."
+      },
+      {
+       "q": "우체국___ 소포를 보내요.",
+       "options": [
+        "에서",
+        "에"
+       ],
+       "answer": 0,
+       "vi": "Tôi gửi bưu kiện ở bưu điện."
+      },
+      {
+       "q": "책이 가방___ 있어요.",
+       "options": [
+        "에",
+        "에서"
+       ],
+       "answer": 0,
+       "vi": "Sách ở trong cặp."
+      }
+     ]
+    },
+    {
+     "pattern": "V-(으)세요 (lời mời lịch sự)",
+     "explain": "Nhờ/mời lịch sự: gốc không patchim + 세요 (가세요), có patchim + 으세요 (앉으세요). 여기에서 기다리세요 = Xin hãy đợi ở đây.",
+     "examples": [
+      {
+       "ko": "여기에 앉으세요.",
+       "vi": "Mời ngồi đây."
+      },
+      {
+       "ko": "역에서 기다리세요.",
+       "vi": "Hãy đợi ở ga."
+      },
+      {
+       "ko": "표를 보여 주세요.",
+       "vi": "Cho xem vé."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "여기에서 ___. (chờ)",
+       "options": [
+        "기다리세요",
+        "기다려요"
+       ],
+       "answer": 0,
+       "vi": "Xin chờ ở đây."
+      },
+      {
+       "q": "앉다 → ?",
+       "options": [
+        "앉으세요",
+        "앉세요"
+       ],
+       "answer": 0,
+       "vi": "mời ngồi"
+      },
+      {
+       "q": "가다 → ?",
+       "options": [
+        "가세요",
+        "가으세요"
+       ],
+       "answer": 0,
+       "vi": "mời đi"
+      },
+      {
+       "q": "읽다 → ?",
+       "options": [
+        "읽으세요",
+        "읽세요"
+       ],
+       "answer": 0,
+       "vi": "hãy đọc"
+      }
+     ]
+    }
+   ],
+   "dialogue": [
+    {
+     "who": "마이",
+     "ko": "민수 씨는 주말에 아르바이트를 해요?",
+     "vi": "Min-su có làm thêm cuối tuần không?"
+    },
+    {
+     "who": "민수",
+     "ko": "네, 빵집에서 아르바이트를 해요.",
+     "vi": "Có, tôi làm thêm ở tiệm bánh."
+    },
+    {
+     "who": "마이",
+     "ko": "빵집이 어디에 있어요?",
+     "vi": "Tiệm bánh ở đâu?"
+    },
+    {
+     "who": "민수",
+     "ko": "역 앞에 있어요. 한번 오세요.",
+     "vi": "Ở trước ga. Lần nào đến chơi nhé."
+    },
+    {
+     "who": "마이",
+     "ko": "네, 토요일에 갈게요.",
+     "vi": "Vâng, thứ Bảy tôi sẽ đến."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "날씨",
+   "vi": "Thời tiết, nối câu -고",
+   "words": [
+    {
+     "ko": "날씨",
+     "vi": "thời tiết",
+     "id": "ko-l14-01"
+    },
+    {
+     "ko": "봄",
+     "vi": "mùa xuân",
+     "id": "ko-l14-02"
+    },
+    {
+     "ko": "여름",
+     "vi": "mùa hè",
+     "id": "ko-l14-03"
+    },
+    {
+     "ko": "가을",
+     "vi": "mùa thu",
+     "id": "ko-l14-04"
+    },
+    {
+     "ko": "겨울",
+     "vi": "mùa đông",
+     "id": "ko-l14-05"
+    },
+    {
+     "ko": "계절",
+     "vi": "mùa",
+     "id": "ko-l14-06"
+    },
+    {
+     "ko": "비",
+     "vi": "mưa",
+     "id": "ko-l14-07"
+    },
+    {
+     "ko": "눈",
+     "vi": "tuyết",
+     "id": "ko-l14-08"
+    },
+    {
+     "ko": "바람",
+     "vi": "gió",
+     "id": "ko-l14-09"
+    },
+    {
+     "ko": "비가 오다",
+     "vi": "mưa",
+     "id": "ko-l14-10"
+    },
+    {
+     "ko": "눈이 오다",
+     "vi": "tuyết rơi",
+     "id": "ko-l14-11"
+    },
+    {
+     "ko": "바람이 불다",
+     "vi": "gió thổi",
+     "id": "ko-l14-12"
+    },
+    {
+     "ko": "덥다",
+     "vi": "nóng (thời tiết)",
+     "id": "ko-l14-13"
+    },
+    {
+     "ko": "춥다",
+     "vi": "lạnh (thời tiết)",
+     "id": "ko-l14-14"
+    },
+    {
+     "ko": "따뜻하다",
+     "vi": "ấm áp",
+     "id": "ko-l14-15"
+    },
+    {
+     "ko": "시원하다",
+     "vi": "mát mẻ",
+     "id": "ko-l14-16"
+    },
+    {
+     "ko": "맑다",
+     "vi": "trong, nắng đẹp",
+     "id": "ko-l14-17"
+    },
+    {
+     "ko": "흐리다",
+     "vi": "âm u",
+     "id": "ko-l14-18"
+    },
+    {
+     "ko": "아주",
+     "vi": "rất",
+     "id": "ko-l14-19"
+    },
+    {
+     "ko": "너무",
+     "vi": "quá",
+     "id": "ko-l14-20"
+    },
+    {
+     "ko": "요즘",
+     "vi": "dạo này",
+     "id": "ko-l14-21"
+    },
+    {
+     "ko": "날",
+     "vi": "ngày",
+     "id": "ko-l14-22"
+    }
+   ],
+   "grammar": [
+    {
+     "pattern": "A/V-고",
+     "explain": "'và' nối hai mệnh đề/tính chất: 날씨가 맑고 따뜻해요 = Trời nắng và ấm. Gắn vào gốc, thì chia ở vế cuối.",
+     "examples": [
+      {
+       "ko": "봄은 따뜻하고 가을은 시원해요.",
+       "vi": "Mùa xuân ấm, còn mùa thu mát."
+      },
+      {
+       "ko": "바람이 불고 추워요.",
+       "vi": "Gió thổi và lạnh."
+      },
+      {
+       "ko": "밥을 먹고 커피를 마셔요.",
+       "vi": "Ăn cơm rồi uống cà phê."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "날씨가 맑___ 따뜻해요.",
+       "options": [
+        "고",
+        "어요"
+       ],
+       "answer": 0,
+       "vi": "Trời nắng và ấm."
+      },
+      {
+       "q": "비가 오___ 바람이 불어요.",
+       "options": [
+        "고",
+        "서"
+       ],
+       "answer": 0,
+       "vi": "Mưa và gió thổi."
+      },
+      {
+       "q": "여름은 덥___ 겨울은 추워요.",
+       "options": [
+        "고",
+        "지"
+       ],
+       "answer": 0,
+       "vi": "Mùa hè nóng, mùa đông lạnh."
+      },
+      {
+       "q": "영화를 보___ 집에 갔어요.",
+       "options": [
+        "고",
+        "요"
+       ],
+       "answer": 0,
+       "vi": "Xem phim xong rồi về nhà."
+      }
+     ]
+    },
+    {
+     "pattern": "덥다/춥다 (ㅂ bất quy tắc)",
+     "explain": "덥다 → 더워요, 춥다 → 추워요, 덥었어요 ✗ → 더웠어요 ✓.",
+     "examples": [
+      {
+       "ko": "오늘 너무 더워요.",
+       "vi": "Hôm nay nóng quá."
+      },
+      {
+       "ko": "어제는 추웠어요.",
+       "vi": "Hôm qua lạnh."
+      },
+      {
+       "ko": "요즘 날씨가 어때요?",
+       "vi": "Dạo này thời tiết thế nào?"
+      }
+     ],
+     "quiz": [
+      {
+       "q": "춥다 → ?",
+       "options": [
+        "추워요",
+        "춥어요"
+       ],
+       "answer": 0,
+       "vi": "lạnh"
+      },
+      {
+       "q": "덥다 (quá khứ) → ?",
+       "options": [
+        "더웠어요",
+        "덥었어요"
+       ],
+       "answer": 0,
+       "vi": "đã nóng"
+      },
+      {
+       "q": "오늘 날씨가 ___? — 흐려요.",
+       "options": [
+        "어때요",
+        "뭐예요"
+       ],
+       "answer": 0,
+       "vi": "Thời tiết hôm nay thế nào? — Âm u."
+      },
+      {
+       "q": "겨울에 눈이 ___.",
+       "options": [
+        "와요",
+        "불어요"
+       ],
+       "answer": 0,
+       "vi": "Mùa đông tuyết rơi."
+      }
+     ]
+    }
+   ],
+   "dialogue": [
+    {
+     "who": "민수",
+     "ko": "베트남 날씨는 어때요?",
+     "vi": "Thời tiết Việt Nam thế nào?"
+    },
+    {
+     "who": "마이",
+     "ko": "하노이는 여름에 아주 덥고 비가 많이 와요.",
+     "vi": "Hà Nội mùa hè rất nóng và mưa nhiều."
+    },
+    {
+     "who": "민수",
+     "ko": "겨울에는 눈이 와요?",
+     "vi": "Mùa đông có tuyết không?"
+    },
+    {
+     "who": "마이",
+     "ko": "아니요, 눈은 안 와요. 그런데 조금 추워요.",
+     "vi": "Không, không có tuyết. Nhưng hơi lạnh."
+    },
+    {
+     "who": "민수",
+     "ko": "한국 겨울은 정말 추워요. 따뜻한 옷을 가져오세요.",
+     "vi": "Mùa đông Hàn lạnh thật. Hãy mang áo ấm."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "계획",
+   "vi": "Kế hoạch, tương lai -(으)ㄹ 거예요",
+   "words": [
+    {
+     "ko": "계획",
+     "vi": "kế hoạch",
+     "id": "ko-l15-01"
+    },
+    {
+     "ko": "방학",
+     "vi": "kỳ nghỉ",
+     "id": "ko-l15-02"
+    },
+    {
+     "ko": "휴가",
+     "vi": "kỳ nghỉ phép",
+     "id": "ko-l15-03"
+    },
+    {
+     "ko": "고향",
+     "vi": "quê",
+     "id": "ko-l15-04"
+    },
+    {
+     "ko": "바다",
+     "vi": "biển",
+     "id": "ko-l15-05"
+    },
+    {
+     "ko": "산",
+     "vi": "núi",
+     "id": "ko-l15-06"
+    },
+    {
+     "ko": "제주도",
+     "vi": "đảo Jeju",
+     "id": "ko-l15-07"
+    },
+    {
+     "ko": "부산",
+     "vi": "Busan",
+     "id": "ko-l15-08"
+    },
+    {
+     "ko": "서울",
+     "vi": "Seoul",
+     "id": "ko-l15-09"
+    },
+    {
+     "ko": "기차",
+     "vi": "tàu hỏa",
+     "id": "ko-l15-10"
+    },
+    {
+     "ko": "비행기",
+     "vi": "máy bay",
+     "id": "ko-l15-11"
+    },
+    {
+     "ko": "타다",
+     "vi": "đi, cưỡi (phương tiện)",
+     "id": "ko-l15-12"
+    },
+    {
+     "ko": "여행하다",
+     "vi": "du lịch",
+     "id": "ko-l15-13"
+    },
+    {
+     "ko": "배우다",
+     "vi": "học (kỹ năng)",
+     "id": "ko-l15-14"
+    },
+    {
+     "ko": "돌아가다",
+     "vi": "quay về",
+     "id": "ko-l15-15"
+    },
+    {
+     "ko": "구경하다",
+     "vi": "ngắm, tham quan",
+     "id": "ko-l15-16"
+    },
+    {
+     "ko": "다음 달",
+     "vi": "tháng sau",
+     "id": "ko-l15-17"
+    },
+    {
+     "ko": "올해",
+     "vi": "năm nay",
+     "id": "ko-l15-18"
+    },
+    {
+     "ko": "내년",
+     "vi": "năm sau",
+     "id": "ko-l15-19"
+    },
+    {
+     "ko": "아마",
+     "vi": "có lẽ",
+     "id": "ko-l15-20"
+    },
+    {
+     "ko": "꼭",
+     "vi": "nhất định",
+     "id": "ko-l15-21"
+    },
+    {
+     "ko": "바닷가",
+     "vi": "bờ biển",
+     "id": "ko-l15-22"
+    }
+   ],
+   "grammar": [
+    {
+     "pattern": "V-(으)ㄹ 거예요",
+     "explain": "Tương lai/dự định 'sẽ'. Không patchim + ㄹ 거예요 (가다 → 갈 거예요), có patchim + 을 거예요 (먹다 → 먹을 거예요). 하다 → 할 거예요.",
+     "examples": [
+      {
+       "ko": "방학에 고향에 갈 거예요.",
+       "vi": "Kỳ nghỉ tôi sẽ về quê."
+      },
+      {
+       "ko": "내년에 한국어를 배울 거예요.",
+       "vi": "Năm sau tôi sẽ học tiếng Hàn."
+      },
+      {
+       "ko": "주말에 뭐 할 거예요?",
+       "vi": "Cuối tuần bạn sẽ làm gì?"
+      }
+     ],
+     "quiz": [
+      {
+       "q": "가다 → ?",
+       "options": [
+        "갈 거예요",
+        "가을 거예요"
+       ],
+       "answer": 0,
+       "vi": "sẽ đi"
+      },
+      {
+       "q": "먹다 → ?",
+       "options": [
+        "먹을 거예요",
+        "먹ㄹ 거예요"
+       ],
+       "answer": 0,
+       "vi": "sẽ ăn"
+      },
+      {
+       "q": "여행하다 → ?",
+       "options": [
+        "여행할 거예요",
+        "여행하을 거예요"
+       ],
+       "answer": 0,
+       "vi": "sẽ du lịch"
+      },
+      {
+       "q": "내일 비가 ___. (có lẽ sẽ mưa)",
+       "options": [
+        "올 거예요",
+        "왔어요"
+       ],
+       "answer": 0,
+       "vi": "Ngày mai chắc sẽ mưa."
+      }
+     ]
+    },
+    {
+     "pattern": "N을/를 타다",
+     "explain": "'đi (phương tiện)': 기차를 타요, 비행기를 타고 가요 (đi bằng máy bay).",
+     "examples": [
+      {
+       "ko": "비행기를 타고 제주도에 갈 거예요.",
+       "vi": "Tôi sẽ đi máy bay đến Jeju."
+      },
+      {
+       "ko": "부산까지 기차를 탔어요.",
+       "vi": "Tôi đã đi tàu đến Busan."
+      },
+      {
+       "ko": "버스를 타세요.",
+       "vi": "Hãy đi xe buýt."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "기차___ 타요.",
+       "options": [
+        "를",
+        "에"
+       ],
+       "answer": 0,
+       "vi": "Tôi đi tàu."
+      },
+      {
+       "q": "비행기를 ___ 가요.",
+       "options": [
+        "타고",
+        "타요"
+       ],
+       "answer": 0,
+       "vi": "Tôi đi bằng máy bay."
+      },
+      {
+       "q": "다음 달에 바다를 ___ 거예요. (tham quan)",
+       "options": [
+        "구경할",
+        "구경하"
+       ],
+       "answer": 0,
+       "vi": "Tháng sau tôi sẽ đi ngắm biển."
+      },
+      {
+       "q": "올해 꼭 서울에 ___. (sẽ đi)",
+       "options": [
+        "갈 거예요",
+        "가요"
+       ],
+       "answer": 0,
+       "vi": "Năm nay nhất định tôi sẽ đi Seoul."
+      }
+     ]
+    }
+   ],
+   "dialogue": [
+    {
+     "who": "민수",
+     "ko": "마이 씨, 방학에 뭐 할 거예요?",
+     "vi": "Mai, kỳ nghỉ bạn sẽ làm gì?"
+    },
+    {
+     "who": "마이",
+     "ko": "부산에 여행 갈 거예요. 바다를 보고 싶어요.",
+     "vi": "Tôi sẽ đi du lịch Busan. Tôi muốn ngắm biển."
+    },
+    {
+     "who": "민수",
+     "ko": "기차를 탈 거예요?",
+     "vi": "Bạn sẽ đi tàu à?"
+    },
+    {
+     "who": "마이",
+     "ko": "네, KTX를 탈 거예요. 민수 씨는요?",
+     "vi": "Vâng, sẽ đi KTX. Còn Min-su?"
+    },
+    {
+     "who": "민수",
+     "ko": "저는 고향에 돌아갈 거예요.",
+     "vi": "Tôi sẽ về quê."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "교통",
+   "vi": "Phương tiện, từ… đến…",
+   "words": [
+    {
+     "ko": "교통",
+     "vi": "giao thông",
+     "id": "ko-l16-01"
+    },
+    {
+     "ko": "지하철",
+     "vi": "tàu điện ngầm",
+     "id": "ko-l16-02"
+    },
+    {
+     "ko": "버스",
+     "vi": "xe buýt",
+     "id": "ko-l16-03"
+    },
+    {
+     "ko": "택시",
+     "vi": "taxi",
+     "id": "ko-l16-04"
+    },
+    {
+     "ko": "자전거",
+     "vi": "xe đạp",
+     "id": "ko-l16-05"
+    },
+    {
+     "ko": "오토바이",
+     "vi": "xe máy",
+     "id": "ko-l16-06"
+    },
+    {
+     "ko": "자동차",
+     "vi": "ô tô",
+     "id": "ko-l16-07"
+    },
+    {
+     "ko": "걷다",
+     "vi": "đi bộ",
+     "id": "ko-l16-08"
+    },
+    {
+     "ko": "걸어서",
+     "vi": "đi bộ (đến)",
+     "id": "ko-l16-09"
+    },
+    {
+     "ko": "갈아타다",
+     "vi": "chuyển (tuyến, xe)",
+     "id": "ko-l16-10"
+    },
+    {
+     "ko": "내리다",
+     "vi": "xuống (xe)",
+     "id": "ko-l16-11"
+    },
+    {
+     "ko": "걸리다",
+     "vi": "mất (thời gian)",
+     "id": "ko-l16-12"
+    },
+    {
+     "ko": "얼마나",
+     "vi": "bao lâu, bao nhiêu",
+     "id": "ko-l16-13"
+    },
+    {
+     "ko": "쯤",
+     "vi": "khoảng",
+     "id": "ko-l16-14"
+    },
+    {
+     "ko": "시간",
+     "vi": "thời gian, tiếng (giờ)",
+     "id": "ko-l16-15"
+    },
+    {
+     "ko": "멀다",
+     "vi": "xa",
+     "id": "ko-l16-16"
+    },
+    {
+     "ko": "가깝다",
+     "vi": "gần",
+     "id": "ko-l16-17"
+    },
+    {
+     "ko": "길",
+     "vi": "đường",
+     "id": "ko-l16-18"
+    },
+    {
+     "ko": "막히다",
+     "vi": "tắc (đường)",
+     "id": "ko-l16-19"
+    },
+    {
+     "ko": "빨리",
+     "vi": "nhanh",
+     "id": "ko-l16-20"
+    },
+    {
+     "ko": "천천히",
+     "vi": "chậm rãi",
+     "id": "ko-l16-21"
+    },
+    {
+     "ko": "번 출구",
+     "vi": "cửa ra số",
+     "id": "ko-l16-22"
+    }
+   ],
+   "grammar": [
+    {
+     "pattern": "N(으)로 (phương tiện)",
+     "explain": "'bằng'. Không patchim hoặc patchim ㄹ + 로 (버스로, 지하철로, 자전거로), patchim khác + 으로 (집으로). Đi bộ nói là 걸어서.",
+     "examples": [
+      {
+       "ko": "지하철로 학교에 가요.",
+       "vi": "Tôi đi học bằng tàu điện ngầm."
+      },
+      {
+       "ko": "택시로 왔어요.",
+       "vi": "Tôi đến bằng taxi."
+      },
+      {
+       "ko": "집에서 회사까지 걸어서 가요.",
+       "vi": "Từ nhà đến công ty tôi đi bộ."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "버스___ 가요.",
+       "options": [
+        "로",
+        "으로"
+       ],
+       "answer": 0,
+       "vi": "Tôi đi bằng xe buýt."
+      },
+      {
+       "q": "지하철___ 가요.",
+       "options": [
+        "로",
+        "으로"
+       ],
+       "answer": 0,
+       "vi": "Tôi đi bằng tàu điện (지하철 có patchim ㄹ → 로)."
+      },
+      {
+       "q": "오토바이___ 출근해요.",
+       "options": [
+        "로",
+        "으로"
+       ],
+       "answer": 0,
+       "vi": "Tôi đi làm bằng xe máy."
+      },
+      {
+       "q": "집에서 학교까지 ___ 가요. (đi bộ)",
+       "options": [
+        "걸어서",
+        "걷고"
+       ],
+       "answer": 0,
+       "vi": "Tôi đi bộ đến trường."
+      }
+     ]
+    },
+    {
+     "pattern": "N에서 N까지 + 얼마나 걸려요?",
+     "explain": "'từ … đến …' và hỏi mất bao lâu. 한 시간쯤 걸려요 = mất khoảng 1 tiếng.",
+     "examples": [
+      {
+       "ko": "집에서 학교까지 얼마나 걸려요?",
+       "vi": "Từ nhà đến trường mất bao lâu?"
+      },
+      {
+       "ko": "삼십 분쯤 걸려요.",
+       "vi": "Mất khoảng 30 phút."
+      },
+      {
+       "ko": "서울에서 부산까지 멀어요.",
+       "vi": "Từ Seoul đến Busan xa."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "하노이___ 서울까지 비행기로 다섯 시간 걸려요.",
+       "options": [
+        "에서",
+        "에"
+       ],
+       "answer": 0,
+       "vi": "Từ Hà Nội đến Seoul mất 5 tiếng bay."
+      },
+      {
+       "q": "역에서 집___ 가까워요.",
+       "options": [
+        "까지",
+        "에서"
+       ],
+       "answer": 0,
+       "vi": "Từ ga đến nhà gần."
+      },
+      {
+       "q": "___ 걸려요? — 이십 분쯤 걸려요.",
+       "options": [
+        "얼마나",
+        "얼마"
+       ],
+       "answer": 0,
+       "vi": "Mất bao lâu? — Khoảng 20 phút."
+      },
+      {
+       "q": "시청역에서 2호선으로 ___. (chuyển)",
+       "options": [
+        "갈아타세요",
+        "내리세요"
+       ],
+       "answer": 0,
+       "vi": "Hãy chuyển sang tuyến 2 ở ga Tòa thị chính."
+      }
+     ]
+    }
+   ],
+   "dialogue": [
+    {
+     "who": "마이",
+     "ko": "민수 씨, 학교에 어떻게 와요?",
+     "vi": "Min-su đến trường bằng gì?"
+    },
+    {
+     "who": "민수",
+     "ko": "지하철로 와요. 마이 씨는요?",
+     "vi": "Bằng tàu điện ngầm. Còn Mai?"
+    },
+    {
+     "who": "마이",
+     "ko": "저는 버스를 타요. 그런데 길이 많이 막혀요.",
+     "vi": "Tôi đi xe buýt. Nhưng đường tắc lắm."
+    },
+    {
+     "who": "민수",
+     "ko": "집에서 학교까지 얼마나 걸려요?",
+     "vi": "Từ nhà đến trường mất bao lâu?"
+    },
+    {
+     "who": "마이",
+     "ko": "한 시간쯤 걸려요.",
+     "vi": "Khoảng 1 tiếng."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "전화",
+   "vi": "Điện thoại, kính ngữ -(으)시-",
+   "words": [
+    {
+     "ko": "여보세요",
+     "vi": "alô",
+     "id": "ko-l17-01"
+    },
+    {
+     "ko": "잠깐만요",
+     "vi": "chờ một chút",
+     "id": "ko-l17-02"
+    },
+    {
+     "ko": "바꾸다",
+     "vi": "đổi, chuyển máy",
+     "id": "ko-l17-03"
+    },
+    {
+     "ko": "메시지",
+     "vi": "tin nhắn",
+     "id": "ko-l17-04"
+    },
+    {
+     "ko": "문자",
+     "vi": "tin nhắn (SMS)",
+     "id": "ko-l17-05"
+    },
+    {
+     "ko": "연락하다",
+     "vi": "liên lạc",
+     "id": "ko-l17-06"
+    },
+    {
+     "ko": "받다",
+     "vi": "nhận, nghe máy",
+     "id": "ko-l17-07"
+    },
+    {
+     "ko": "걸다",
+     "vi": "gọi (điện)",
+     "id": "ko-l17-08"
+    },
+    {
+     "ko": "다시",
+     "vi": "lại",
+     "id": "ko-l17-09"
+    },
+    {
+     "ko": "나중에",
+     "vi": "sau này, lát nữa",
+     "id": "ko-l17-10"
+    },
+    {
+     "ko": "계시다",
+     "vi": "ở (kính ngữ của 있다)",
+     "id": "ko-l17-11"
+    },
+    {
+     "ko": "드시다",
+     "vi": "ăn, uống (kính ngữ)",
+     "id": "ko-l17-12"
+    },
+    {
+     "ko": "주무시다",
+     "vi": "ngủ (kính ngữ)",
+     "id": "ko-l17-13"
+    },
+    {
+     "ko": "말씀",
+     "vi": "lời (kính ngữ)",
+     "id": "ko-l17-14"
+    },
+    {
+     "ko": "성함",
+     "vi": "tên (kính ngữ)",
+     "id": "ko-l17-15"
+    },
+    {
+     "ko": "분",
+     "vi": "vị, người (kính ngữ)",
+     "id": "ko-l17-16"
+    },
+    {
+     "ko": "부장님",
+     "vi": "trưởng phòng",
+     "id": "ko-l17-17"
+    },
+    {
+     "ko": "사장님",
+     "vi": "giám đốc",
+     "id": "ko-l17-18"
+    },
+    {
+     "ko": "손님",
+     "vi": "khách",
+     "id": "ko-l17-19"
+    },
+    {
+     "ko": "회의",
+     "vi": "cuộc họp",
+     "id": "ko-l17-20"
+    },
+    {
+     "ko": "통화",
+     "vi": "cuộc gọi",
+     "id": "ko-l17-21"
+    },
+    {
+     "ko": "바로",
+     "vi": "ngay",
+     "id": "ko-l17-22"
+    }
+   ],
+   "grammar": [
+    {
+     "pattern": "V-(으)시- (kính ngữ chủ thể)",
+     "explain": "Nói về người trên (bố mẹ, thầy, sếp): gắn 시/으시 vào gốc. 가다 → 가세요/가셨어요, 읽다 → 읽으세요. Một số từ đặc biệt: 있다 → 계시다, 먹다 → 드시다, 자다 → 주무시다.",
+     "examples": [
+      {
+       "ko": "어머니가 집에 계세요.",
+       "vi": "Mẹ ở nhà."
+      },
+      {
+       "ko": "사장님은 회의에 가셨어요.",
+       "vi": "Giám đốc đã đi họp."
+      },
+      {
+       "ko": "할아버지가 주무세요.",
+       "vi": "Ông đang ngủ."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "선생님이 학교에 ___. (đi, kính ngữ)",
+       "options": [
+        "가세요",
+        "가요"
+       ],
+       "answer": 0,
+       "vi": "Thầy đi đến trường."
+      },
+      {
+       "q": "부장님이 사무실에 ___. (ở)",
+       "options": [
+        "계세요",
+        "있으세요"
+       ],
+       "answer": 0,
+       "vi": "Trưởng phòng ở văn phòng."
+      },
+      {
+       "q": "할머니가 밥을 ___. (ăn)",
+       "options": [
+        "드세요",
+        "먹으세요"
+       ],
+       "answer": 0,
+       "vi": "Bà ăn cơm."
+      },
+      {
+       "q": "아버지가 신문을 ___. (đọc)",
+       "options": [
+        "읽으세요",
+        "읽세요"
+       ],
+       "answer": 0,
+       "vi": "Bố đọc báo."
+      }
+     ]
+    },
+    {
+     "pattern": "Điện thoại",
+     "explain": "여보세요 (alô), N 씨 좀 바꿔 주세요 (cho tôi gặp N), 잠깐만 기다리세요 (chờ chút), 나중에 다시 전화할게요 (lát tôi gọi lại).",
+     "examples": [
+      {
+       "ko": "여보세요, 민수 씨 좀 바꿔 주세요.",
+       "vi": "Alô, cho tôi gặp Min-su."
+      },
+      {
+       "ko": "잠깐만 기다리세요.",
+       "vi": "Xin chờ một chút."
+      },
+      {
+       "ko": "나중에 다시 전화할게요.",
+       "vi": "Lát nữa tôi sẽ gọi lại."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "___, 거기 김 선생님 댁이에요?",
+       "options": [
+        "여보세요",
+        "안녕히 계세요"
+       ],
+       "answer": 0,
+       "vi": "Alô, đó có phải nhà thầy Kim không?"
+      },
+      {
+       "q": "마이 씨 좀 ___ 주세요.",
+       "options": [
+        "바꿔",
+        "받아"
+       ],
+       "answer": 0,
+       "vi": "Cho tôi gặp Mai."
+      },
+      {
+       "q": "지금 회의 중이세요. 나중에 ___ 전화하세요.",
+       "options": [
+        "다시",
+        "바로"
+       ],
+       "answer": 0,
+       "vi": "Đang họp. Lát nữa hãy gọi lại."
+      },
+      {
+       "q": "___ 어떻게 되세요? (tên, kính ngữ)",
+       "options": [
+        "성함이",
+        "이름이"
+       ],
+       "answer": 0,
+       "vi": "Xin hỏi quý danh?"
+      }
+     ]
+    }
+   ],
+   "dialogue": [
+    {
+     "who": "마이",
+     "ko": "여보세요, 거기 한국어 학원이에요?",
+     "vi": "Alô, đó là trung tâm tiếng Hàn phải không?"
+    },
+    {
+     "who": "직원",
+     "ko": "네, 맞아요. 누구세요?",
+     "vi": "Vâng, đúng rồi. Ai vậy ạ?"
+    },
+    {
+     "who": "마이",
+     "ko": "저는 학생 마이예요. 김 선생님 계세요?",
+     "vi": "Tôi là học viên Mai. Cô Kim có ở đó không ạ?"
+    },
+    {
+     "who": "직원",
+     "ko": "지금 수업 중이세요. 나중에 다시 전화하세요.",
+     "vi": "Cô đang dạy. Lát nữa gọi lại nhé."
+    },
+    {
+     "who": "마이",
+     "ko": "네, 알겠습니다. 감사합니다.",
+     "vi": "Vâng, tôi hiểu rồi. Cảm ơn."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "취미",
+   "vi": "Sở thích, không thể 못",
+   "words": [
+    {
+     "ko": "취미",
+     "vi": "sở thích",
+     "id": "ko-l18-01"
+    },
+    {
+     "ko": "그림",
+     "vi": "tranh",
+     "id": "ko-l18-02"
+    },
+    {
+     "ko": "그리다",
+     "vi": "vẽ",
+     "id": "ko-l18-03"
+    },
+    {
+     "ko": "요리",
+     "vi": "nấu ăn",
+     "id": "ko-l18-04"
+    },
+    {
+     "ko": "축구",
+     "vi": "bóng đá",
+     "id": "ko-l18-05"
+    },
+    {
+     "ko": "농구",
+     "vi": "bóng rổ",
+     "id": "ko-l18-06"
+    },
+    {
+     "ko": "테니스",
+     "vi": "quần vợt",
+     "id": "ko-l18-07"
+    },
+    {
+     "ko": "수영",
+     "vi": "bơi lội",
+     "id": "ko-l18-08"
+    },
+    {
+     "ko": "기타",
+     "vi": "đàn ghi-ta",
+     "id": "ko-l18-09"
+    },
+    {
+     "ko": "피아노",
+     "vi": "piano",
+     "id": "ko-l18-10"
+    },
+    {
+     "ko": "치다",
+     "vi": "chơi (đàn, bóng)",
+     "id": "ko-l18-11"
+    },
+    {
+     "ko": "춤",
+     "vi": "điệu nhảy",
+     "id": "ko-l18-12"
+    },
+    {
+     "ko": "추다",
+     "vi": "nhảy (múa)",
+     "id": "ko-l18-13"
+    },
+    {
+     "ko": "잘",
+     "vi": "giỏi, tốt",
+     "id": "ko-l18-14"
+    },
+    {
+     "ko": "못",
+     "vi": "không thể",
+     "id": "ko-l18-15"
+    },
+    {
+     "ko": "자주",
+     "vi": "thường xuyên",
+     "id": "ko-l18-16"
+    },
+    {
+     "ko": "가끔",
+     "vi": "thỉnh thoảng",
+     "id": "ko-l18-17"
+    },
+    {
+     "ko": "보통",
+     "vi": "thường thì",
+     "id": "ko-l18-18"
+    },
+    {
+     "ko": "시간이 있다",
+     "vi": "có thời gian",
+     "id": "ko-l18-19"
+    },
+    {
+     "ko": "특히",
+     "vi": "đặc biệt là",
+     "id": "ko-l18-20"
+    }
+   ],
+   "grammar": [
+    {
+     "pattern": "V-는 것을 좋아하다",
+     "explain": "Danh từ hóa động từ: 'việc V'. 저는 그림을 그리는 것을 좋아해요 = Tôi thích vẽ tranh. Văn nói: -는 걸 좋아해요.",
+     "examples": [
+      {
+       "ko": "저는 요리하는 것을 좋아해요.",
+       "vi": "Tôi thích nấu ăn."
+      },
+      {
+       "ko": "음악을 듣는 걸 좋아해요.",
+       "vi": "Tôi thích nghe nhạc."
+      },
+      {
+       "ko": "취미가 뭐예요?",
+       "vi": "Sở thích của bạn là gì?"
+      }
+     ],
+     "quiz": [
+      {
+       "q": "여행하___ 것을 좋아해요.",
+       "options": [
+        "는",
+        "은"
+       ],
+       "answer": 0,
+       "vi": "Tôi thích đi du lịch."
+      },
+      {
+       "q": "춤을 추는 ___ 좋아해요.",
+       "options": [
+        "걸",
+        "게"
+       ],
+       "answer": 0,
+       "vi": "Tôi thích nhảy."
+      },
+      {
+       "q": "제 취미는 사진을 찍는 ___이에요.",
+       "options": [
+        "것",
+        "거예요"
+       ],
+       "answer": 0,
+       "vi": "Sở thích của tôi là chụp ảnh."
+      },
+      {
+       "q": "주말에 ___ 테니스를 쳐요. (thỉnh thoảng)",
+       "options": [
+        "가끔",
+        "못"
+       ],
+       "answer": 0,
+       "vi": "Cuối tuần thỉnh thoảng tôi chơi tennis."
+      }
+     ]
+    },
+    {
+     "pattern": "못 + V",
+     "explain": "Không thể (do khả năng/hoàn cảnh), khác 안 (không muốn/không làm). 수영 못 해요 = Tôi không biết bơi.",
+     "examples": [
+      {
+       "ko": "저는 수영을 못 해요.",
+       "vi": "Tôi không biết bơi."
+      },
+      {
+       "ko": "바빠서 못 갔어요.",
+       "vi": "Bận nên không đi được."
+      },
+      {
+       "ko": "피아노를 잘 못 쳐요.",
+       "vi": "Tôi chơi piano không giỏi."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "시간이 없어서 ___ 만나요. (không thể)",
+       "options": [
+        "못",
+        "안"
+       ],
+       "answer": 0,
+       "vi": "Không có thời gian nên không gặp được."
+      },
+      {
+       "q": "저는 김치를 ___ 먹어요. (không thích nên không ăn)",
+       "options": [
+        "안",
+        "못"
+       ],
+       "answer": 0,
+       "vi": "Tôi không ăn kim chi."
+      },
+      {
+       "q": "기타를 ___ 쳐요? — 아니요, 잘 못 쳐요.",
+       "options": [
+        "잘",
+        "못"
+       ],
+       "answer": 0,
+       "vi": "Bạn chơi ghi-ta giỏi không? — Không, tôi chơi không giỏi."
+      },
+      {
+       "q": "수영하다 (không thể) → ?",
+       "options": [
+        "수영 못 해요",
+        "못 수영해요"
+       ],
+       "answer": 0,
+       "vi": "không biết bơi"
+      }
+     ]
+    }
+   ],
+   "dialogue": [
+    {
+     "who": "민수",
+     "ko": "마이 씨는 취미가 뭐예요?",
+     "vi": "Sở thích của Mai là gì?"
+    },
+    {
+     "who": "마이",
+     "ko": "저는 그림을 그리는 것을 좋아해요. 민수 씨는요?",
+     "vi": "Tôi thích vẽ tranh. Còn Min-su?"
+    },
+    {
+     "who": "민수",
+     "ko": "저는 운동을 좋아해요. 특히 축구를 자주 해요.",
+     "vi": "Tôi thích thể thao. Đặc biệt hay đá bóng."
+    },
+    {
+     "who": "마이",
+     "ko": "저는 운동을 잘 못 해요.",
+     "vi": "Tôi chơi thể thao không giỏi."
+    },
+    {
+     "who": "민수",
+     "ko": "그럼 다음에 같이 수영해요. 제가 가르쳐 줄게요.",
+     "vi": "Vậy lần sau cùng đi bơi. Tôi sẽ dạy cho."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "약속",
+   "vi": "Hẹn gặp, rủ rê -(으)ㄹ까요?",
+   "words": [
+    {
+     "ko": "약속",
+     "vi": "cuộc hẹn",
+     "id": "ko-l19-01"
+    },
+    {
+     "ko": "시간이 되다",
+     "vi": "có thời gian, rảnh",
+     "id": "ko-l19-02"
+    },
+    {
+     "ko": "괜찮다",
+     "vi": "ổn, được",
+     "id": "ko-l19-03"
+    },
+    {
+     "ko": "미안하다",
+     "vi": "xin lỗi (thân)",
+     "id": "ko-l19-04"
+    },
+    {
+     "ko": "다음에",
+     "vi": "lần sau",
+     "id": "ko-l19-05"
+    },
+    {
+     "ko": "그럼",
+     "vi": "vậy thì",
+     "id": "ko-l19-06"
+    },
+    {
+     "ko": "어때요",
+     "vi": "thế nào",
+     "id": "ko-l19-07"
+    },
+    {
+     "ko": "입구",
+     "vi": "lối vào",
+     "id": "ko-l19-08"
+    },
+    {
+     "ko": "주차장",
+     "vi": "bãi đỗ xe",
+     "id": "ko-l19-09"
+    },
+    {
+     "ko": "정문",
+     "vi": "cổng chính",
+     "id": "ko-l19-10"
+    },
+    {
+     "ko": "뮤지컬",
+     "vi": "nhạc kịch",
+     "id": "ko-l19-11"
+    },
+    {
+     "ko": "콘서트",
+     "vi": "buổi hòa nhạc",
+     "id": "ko-l19-12"
+    },
+    {
+     "ko": "전시회",
+     "vi": "triển lãm",
+     "id": "ko-l19-13"
+    },
+    {
+     "ko": "예약하다",
+     "vi": "đặt trước",
+     "id": "ko-l19-14"
+    },
+    {
+     "ko": "늦다",
+     "vi": "muộn",
+     "id": "ko-l19-15"
+    },
+    {
+     "ko": "일찍",
+     "vi": "sớm",
+     "id": "ko-l19-16"
+    },
+    {
+     "ko": "기다리다",
+     "vi": "đợi",
+     "id": "ko-l19-17"
+    },
+    {
+     "ko": "시청",
+     "vi": "tòa thị chính",
+     "id": "ko-l19-18"
+    },
+    {
+     "ko": "광장",
+     "vi": "quảng trường",
+     "id": "ko-l19-19"
+    },
+    {
+     "ko": "갑자기",
+     "vi": "đột nhiên",
+     "id": "ko-l19-20"
+    }
+   ],
+   "grammar": [
+    {
+     "pattern": "V-(으)ㄹ까요?",
+     "explain": "Rủ rê, đề nghị: 'nhé?'. Không patchim + ㄹ까요 (볼까요), có patchim + 을까요 (먹을까요). Trả lời: 좋아요, -아요/어요 hoặc -(으)ㅂ시다.",
+     "examples": [
+      {
+       "ko": "같이 영화를 볼까요?",
+       "vi": "Cùng xem phim nhé?"
+      },
+      {
+       "ko": "어디에서 만날까요?",
+       "vi": "Gặp ở đâu nhỉ?"
+      },
+      {
+       "ko": "점심에 비빔밥을 먹을까요?",
+       "vi": "Trưa ăn cơm trộn nhé?"
+      }
+     ],
+     "quiz": [
+      {
+       "q": "주말에 같이 등산___? (rủ)",
+       "options": [
+        "할까요",
+        "해요"
+       ],
+       "answer": 0,
+       "vi": "Cuối tuần cùng leo núi nhé?"
+      },
+      {
+       "q": "몇 시에 ___? (gặp)",
+       "options": [
+        "만날까요",
+        "만났어요"
+       ],
+       "answer": 0,
+       "vi": "Gặp lúc mấy giờ nhỉ?"
+      },
+      {
+       "q": "먹다 → ?",
+       "options": [
+        "먹을까요",
+        "먹ㄹ까요"
+       ],
+       "answer": 0,
+       "vi": "ăn nhé?"
+      },
+      {
+       "q": "그럼 여섯 시에 시청 앞에서 ___. (hãy cùng gặp)",
+       "options": [
+        "만납시다",
+        "만날까요"
+       ],
+       "answer": 0,
+       "vi": "Vậy hãy gặp lúc 6 giờ trước tòa thị chính."
+      }
+     ]
+    },
+    {
+     "pattern": "Hẹn: 시간이 돼요? / 미안해요, 다음에…",
+     "explain": "시간이 돼요? = Bạn rảnh không? Từ chối nhẹ: 미안해요, 그날은 약속이 있어요. 다음에 같이 가요.",
+     "examples": [
+      {
+       "ko": "토요일에 시간이 돼요?",
+       "vi": "Thứ Bảy bạn rảnh không?"
+      },
+      {
+       "ko": "미안해요, 약속이 있어요.",
+       "vi": "Xin lỗi, tôi có hẹn rồi."
+      },
+      {
+       "ko": "늦어서 미안해요.",
+       "vi": "Xin lỗi vì đến muộn."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "내일 시간이 ___?",
+       "options": [
+        "돼요",
+        "해요"
+       ],
+       "answer": 0,
+       "vi": "Ngày mai bạn có thời gian không?"
+      },
+      {
+       "q": "미안해요. ___ 같이 가요.",
+       "options": [
+        "다음에",
+        "어제"
+       ],
+       "answer": 0,
+       "vi": "Xin lỗi. Lần sau đi cùng nhé."
+      },
+      {
+       "q": "콘서트 표를 ___? (đặt trước nhé)",
+       "options": [
+        "예약할까요",
+        "예약했어요"
+       ],
+       "answer": 0,
+       "vi": "Đặt vé hòa nhạc trước nhé?"
+      },
+      {
+       "q": "___ 미안해요. 길이 막혔어요.",
+       "options": [
+        "늦어서",
+        "일찍"
+       ],
+       "answer": 0,
+       "vi": "Xin lỗi vì muộn. Đường tắc."
+      }
+     ]
+    }
+   ],
+   "dialogue": [
+    {
+     "who": "민수",
+     "ko": "마이 씨, 토요일에 시간이 돼요?",
+     "vi": "Mai, thứ Bảy bạn rảnh không?"
+    },
+    {
+     "who": "마이",
+     "ko": "네, 괜찮아요. 왜요?",
+     "vi": "Có, được. Sao thế?"
+    },
+    {
+     "who": "민수",
+     "ko": "같이 전시회에 갈까요?",
+     "vi": "Cùng đi xem triển lãm nhé?"
+    },
+    {
+     "who": "마이",
+     "ko": "좋아요. 어디에서 만날까요?",
+     "vi": "Được. Gặp ở đâu nhỉ?"
+    },
+    {
+     "who": "민수",
+     "ko": "두 시에 지하철역 3번 출구에서 만납시다.",
+     "vi": "Gặp lúc 2 giờ ở cửa số 3 ga tàu điện nhé."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "병원",
+   "vi": "Cơ thể, ốm đau, lý do -아서/어서",
+   "words": [
+    {
+     "ko": "몸",
+     "vi": "cơ thể",
+     "id": "ko-l20-01"
+    },
+    {
+     "ko": "머리",
+     "vi": "đầu",
+     "id": "ko-l20-02"
+    },
+    {
+     "ko": "눈",
+     "vi": "mắt",
+     "id": "ko-l20-03"
+    },
+    {
+     "ko": "코",
+     "vi": "mũi",
+     "id": "ko-l20-04"
+    },
+    {
+     "ko": "입",
+     "vi": "miệng",
+     "id": "ko-l20-05"
+    },
+    {
+     "ko": "귀",
+     "vi": "tai",
+     "id": "ko-l20-06"
+    },
+    {
+     "ko": "목",
+     "vi": "cổ, họng",
+     "id": "ko-l20-07"
+    },
+    {
+     "ko": "배",
+     "vi": "bụng",
+     "id": "ko-l20-08"
+    },
+    {
+     "ko": "다리",
+     "vi": "chân",
+     "id": "ko-l20-09"
+    },
+    {
+     "ko": "손",
+     "vi": "tay",
+     "id": "ko-l20-10"
+    },
+    {
+     "ko": "아프다",
+     "vi": "đau, ốm",
+     "id": "ko-l20-11"
+    },
+    {
+     "ko": "감기",
+     "vi": "cảm cúm",
+     "id": "ko-l20-12"
+    },
+    {
+     "ko": "열",
+     "vi": "sốt",
+     "id": "ko-l20-13"
+    },
+    {
+     "ko": "기침",
+     "vi": "ho",
+     "id": "ko-l20-14"
+    },
+    {
+     "ko": "약",
+     "vi": "thuốc",
+     "id": "ko-l20-15"
+    },
+    {
+     "ko": "약국",
+     "vi": "hiệu thuốc",
+     "id": "ko-l20-16"
+    },
+    {
+     "ko": "낫다",
+     "vi": "khỏi bệnh",
+     "id": "ko-l20-17"
+    },
+    {
+     "ko": "푹 쉬다",
+     "vi": "nghỉ ngơi đầy đủ",
+     "id": "ko-l20-18"
+    },
+    {
+     "ko": "걱정하다",
+     "vi": "lo lắng",
+     "id": "ko-l20-19"
+    },
+    {
+     "ko": "어디가",
+     "vi": "chỗ nào",
+     "id": "ko-l20-20"
+    },
+    {
+     "ko": "나쁘다",
+     "vi": "xấu, tệ",
+     "id": "ko-l20-21"
+    },
+    {
+     "ko": "괜찮아요?",
+     "vi": "có sao không?",
+     "id": "ko-l20-22"
+    }
+   ],
+   "grammar": [
+    {
+     "pattern": "A/V-아서/어서 (lý do)",
+     "explain": "'vì… nên…'. Gắn như -아요/어요: 아프다 → 아파서, 바쁘다 → 바빠서, 하다 → 해서. Không chia thì quá khứ ở vế trước, không dùng với mệnh lệnh/rủ rê.",
+     "examples": [
+      {
+       "ko": "머리가 아파서 학교에 못 갔어요.",
+       "vi": "Đau đầu nên tôi không đi học được."
+      },
+      {
+       "ko": "감기에 걸려서 병원에 가요.",
+       "vi": "Bị cảm nên tôi đi bệnh viện."
+      },
+      {
+       "ko": "바빠서 밥을 못 먹었어요.",
+       "vi": "Bận nên không ăn cơm được."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "배가 아프___ 약을 먹었어요.",
+       "options": [
+        "아서",
+        "고"
+       ],
+       "answer": 0,
+       "vi": "Đau bụng nên đã uống thuốc."
+      },
+      {
+       "q": "열이 ___ 푹 쉬었어요. (có sốt)",
+       "options": [
+        "있어서",
+        "있었어서"
+       ],
+       "answer": 0,
+       "vi": "Bị sốt nên đã nghỉ ngơi."
+      },
+      {
+       "q": "피곤하다 → ?",
+       "options": [
+        "피곤해서",
+        "피곤하아서"
+       ],
+       "answer": 0,
+       "vi": "vì mệt"
+      },
+      {
+       "q": "기침을 많이 ___ 목이 아파요.",
+       "options": [
+        "해서",
+        "하고"
+       ],
+       "answer": 0,
+       "vi": "Ho nhiều nên đau họng."
+      }
+     ]
+    },
+    {
+     "pattern": "으 bất quy tắc",
+     "explain": "Gốc kết thúc ㅡ: bỏ ㅡ rồi chọn 아/어 theo nguyên âm trước: 아프다 → 아파요, 바쁘다 → 바빠요, 나쁘다 → 나빠요, 크다 → 커요.",
+     "examples": [
+      {
+       "ko": "목이 아파요.",
+       "vi": "Tôi đau họng."
+      },
+      {
+       "ko": "요즘 너무 바빠요.",
+       "vi": "Dạo này bận quá."
+      },
+      {
+       "ko": "날씨가 나빠요.",
+       "vi": "Thời tiết xấu."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "아프다 → ?",
+       "options": [
+        "아파요",
+        "아퍼요"
+       ],
+       "answer": 0,
+       "vi": "đau"
+      },
+      {
+       "q": "바쁘다 → ?",
+       "options": [
+        "바빠요",
+        "바뻐요"
+       ],
+       "answer": 0,
+       "vi": "bận"
+      },
+      {
+       "q": "크다 → ?",
+       "options": [
+        "커요",
+        "카요"
+       ],
+       "answer": 0,
+       "vi": "to"
+      },
+      {
+       "q": "나쁘다 (quá khứ) → ?",
+       "options": [
+        "나빴어요",
+        "나쁘었어요"
+       ],
+       "answer": 0,
+       "vi": "đã xấu"
+      }
+     ]
+    }
+   ],
+   "dialogue": [
+    {
+     "who": "의사",
+     "ko": "어디가 아프세요?",
+     "vi": "Bạn đau ở đâu?"
+    },
+    {
+     "who": "마이",
+     "ko": "어제부터 머리가 아프고 열이 있어요.",
+     "vi": "Từ hôm qua tôi đau đầu và sốt."
+    },
+    {
+     "who": "의사",
+     "ko": "기침도 해요?",
+     "vi": "Có ho không?"
+    },
+    {
+     "who": "마이",
+     "ko": "네, 조금 해요. 그리고 목이 아파요.",
+     "vi": "Có, hơi ho. Và đau họng."
+    },
+    {
+     "who": "의사",
+     "ko": "감기예요. 이 약을 드시고 푹 쉬세요.",
+     "vi": "Bị cảm rồi. Uống thuốc này và nghỉ ngơi nhé."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "할 수 있어요",
+   "vi": "Khả năng -(으)ㄹ 수 있다/없다",
+   "words": [
+    {
+     "ko": "운전하다",
+     "vi": "lái xe",
+     "id": "ko-l21-01"
+    },
+    {
+     "ko": "한자",
+     "vi": "chữ Hán",
+     "id": "ko-l21-02"
+    },
+    {
+     "ko": "외국어",
+     "vi": "ngoại ngữ",
+     "id": "ko-l21-03"
+    },
+    {
+     "ko": "영어",
+     "vi": "tiếng Anh",
+     "id": "ko-l21-04"
+    },
+    {
+     "ko": "말하다",
+     "vi": "nói",
+     "id": "ko-l21-05"
+    },
+    {
+     "ko": "이해하다",
+     "vi": "hiểu",
+     "id": "ko-l21-06"
+    },
+    {
+     "ko": "알다",
+     "vi": "biết",
+     "id": "ko-l21-07"
+    },
+    {
+     "ko": "모르다",
+     "vi": "không biết",
+     "id": "ko-l21-08"
+    },
+    {
+     "ko": "가르치다",
+     "vi": "dạy",
+     "id": "ko-l21-09"
+    },
+    {
+     "ko": "고치다",
+     "vi": "sửa",
+     "id": "ko-l21-10"
+    },
+    {
+     "ko": "만들다",
+     "vi": "làm, chế tạo",
+     "id": "ko-l21-11"
+    },
+    {
+     "ko": "혼자서",
+     "vi": "tự mình",
+     "id": "ko-l21-12"
+    },
+    {
+     "ko": "아직",
+     "vi": "vẫn chưa",
+     "id": "ko-l21-13"
+    },
+    {
+     "ko": "벌써",
+     "vi": "đã (sớm hơn dự kiến)",
+     "id": "ko-l21-14"
+    },
+    {
+     "ko": "조금만",
+     "vi": "chỉ một chút",
+     "id": "ko-l21-15"
+    },
+    {
+     "ko": "어렵다",
+     "vi": "khó",
+     "id": "ko-l21-16"
+    },
+    {
+     "ko": "쉽다",
+     "vi": "dễ",
+     "id": "ko-l21-17"
+    },
+    {
+     "ko": "빠르다",
+     "vi": "nhanh",
+     "id": "ko-l21-18"
+    },
+    {
+     "ko": "연습하다",
+     "vi": "luyện tập",
+     "id": "ko-l21-19"
+    },
+    {
+     "ko": "열심히",
+     "vi": "chăm chỉ",
+     "id": "ko-l21-20"
+    }
+   ],
+   "grammar": [
+    {
+     "pattern": "V-(으)ㄹ 수 있어요/없어요",
+     "explain": "Có thể / không thể V. Không patchim + ㄹ 수 있어요 (갈 수 있어요), có patchim + 을 수 있어요 (읽을 수 있어요). Gốc có ㄹ: 만들다 → 만들 수 있어요.",
+     "examples": [
+      {
+       "ko": "저는 한국어를 조금 할 수 있어요.",
+       "vi": "Tôi có thể nói một chút tiếng Hàn."
+      },
+      {
+       "ko": "한자를 읽을 수 없어요.",
+       "vi": "Tôi không đọc được chữ Hán."
+      },
+      {
+       "ko": "혼자서 갈 수 있어요?",
+       "vi": "Bạn có thể tự đi được không?"
+      }
+     ],
+     "quiz": [
+      {
+       "q": "운전하다 → ? (có thể)",
+       "options": [
+        "운전할 수 있어요",
+        "운전하을 수 있어요"
+       ],
+       "answer": 0,
+       "vi": "có thể lái xe"
+      },
+      {
+       "q": "읽다 → ? (không thể)",
+       "options": [
+        "읽을 수 없어요",
+        "읽ㄹ 수 없어요"
+       ],
+       "answer": 0,
+       "vi": "không thể đọc"
+      },
+      {
+       "q": "만들다 → ? (có thể)",
+       "options": [
+        "만들 수 있어요",
+        "만들을 수 있어요"
+       ],
+       "answer": 0,
+       "vi": "có thể làm"
+      },
+      {
+       "q": "내일 ___ 수 있어요? (đến)",
+       "options": [
+        "올",
+        "오을"
+       ],
+       "answer": 0,
+       "vi": "Ngày mai bạn đến được không?"
+      }
+     ]
+    },
+    {
+     "pattern": "ㄷ bất quy tắc & 모르다",
+     "explain": "듣다 → 들어요, 걷다 → 걸어요 (ㄷ → ㄹ trước nguyên âm). 모르다 → 몰라요 (르 bất quy tắc), 빠르다 → 빨라요.",
+     "examples": [
+      {
+       "ko": "저는 그 사람을 몰라요.",
+       "vi": "Tôi không biết người đó."
+      },
+      {
+       "ko": "지하철이 빨라요.",
+       "vi": "Tàu điện ngầm nhanh."
+      },
+      {
+       "ko": "매일 공원에서 걸어요.",
+       "vi": "Hằng ngày tôi đi bộ ở công viên."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "모르다 → ?",
+       "options": [
+        "몰라요",
+        "모러요"
+       ],
+       "answer": 0,
+       "vi": "không biết"
+      },
+      {
+       "q": "빠르다 → ?",
+       "options": [
+        "빨라요",
+        "빠러요"
+       ],
+       "answer": 0,
+       "vi": "nhanh"
+      },
+      {
+       "q": "걷다 → ?",
+       "options": [
+        "걸어요",
+        "걷어요"
+       ],
+       "answer": 0,
+       "vi": "đi bộ"
+      },
+      {
+       "q": "한국어는 어려워요? — 아니요, ___.",
+       "options": [
+        "쉬워요",
+        "쉽어요"
+       ],
+       "answer": 0,
+       "vi": "Tiếng Hàn khó không? — Không, dễ."
+      }
+     ]
+    }
+   ],
+   "dialogue": [
+    {
+     "who": "민수",
+     "ko": "마이 씨는 외국어를 몇 개 할 수 있어요?",
+     "vi": "Mai nói được mấy ngoại ngữ?"
+    },
+    {
+     "who": "마이",
+     "ko": "영어하고 중국어를 할 수 있어요. 한국어는 아직 조금만 해요.",
+     "vi": "Tôi nói được tiếng Anh và tiếng Trung. Tiếng Hàn thì còn ít."
+    },
+    {
+     "who": "민수",
+     "ko": "와, 대단해요! 한자도 읽을 수 있어요?",
+     "vi": "Oa, giỏi quá! Đọc được cả chữ Hán à?"
+    },
+    {
+     "who": "마이",
+     "ko": "네, 조금 읽을 수 있어요.",
+     "vi": "Vâng, đọc được một chút."
+    },
+    {
+     "who": "민수",
+     "ko": "열심히 연습하면 한국어도 빨리 잘할 수 있을 거예요.",
+     "vi": "Luyện tập chăm chỉ thì tiếng Hàn cũng sẽ giỏi nhanh thôi."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "경험",
+   "vi": "Trải nghiệm -아/어 보다, -(으)ㄴ 적이 있다",
+   "words": [
+    {
+     "ko": "경험",
+     "vi": "kinh nghiệm, trải nghiệm",
+     "id": "ko-l22-01"
+    },
+    {
+     "ko": "외국",
+     "vi": "nước ngoài",
+     "id": "ko-l22-02"
+    },
+    {
+     "ko": "한복",
+     "vi": "hanbok",
+     "id": "ko-l22-03"
+    },
+    {
+     "ko": "입다",
+     "vi": "mặc",
+     "id": "ko-l22-04"
+    },
+    {
+     "ko": "떡볶이",
+     "vi": "tteokbokki",
+     "id": "ko-l22-05"
+    },
+    {
+     "ko": "삼계탕",
+     "vi": "gà hầm sâm",
+     "id": "ko-l22-06"
+    },
+    {
+     "ko": "김밥",
+     "vi": "cơm cuộn",
+     "id": "ko-l22-07"
+    },
+    {
+     "ko": "노래방",
+     "vi": "phòng karaoke",
+     "id": "ko-l22-08"
+    },
+    {
+     "ko": "놀이공원",
+     "vi": "công viên giải trí",
+     "id": "ko-l22-09"
+    },
+    {
+     "ko": "한강",
+     "vi": "sông Hàn",
+     "id": "ko-l22-10"
+    },
+    {
+     "ko": "처음",
+     "vi": "lần đầu",
+     "id": "ko-l22-11"
+    },
+    {
+     "ko": "한 번",
+     "vi": "một lần",
+     "id": "ko-l22-12"
+    },
+    {
+     "ko": "여러 번",
+     "vi": "nhiều lần",
+     "id": "ko-l22-13"
+    },
+    {
+     "ko": "전에",
+     "vi": "trước đây",
+     "id": "ko-l22-14"
+    },
+    {
+     "ko": "신기하다",
+     "vi": "thú vị, lạ",
+     "id": "ko-l22-15"
+    },
+    {
+     "ko": "유명하다",
+     "vi": "nổi tiếng",
+     "id": "ko-l22-16"
+    },
+    {
+     "ko": "타 보다",
+     "vi": "thử đi",
+     "id": "ko-l22-17"
+    },
+    {
+     "ko": "먹어 보다",
+     "vi": "ăn thử",
+     "id": "ko-l22-18"
+    },
+    {
+     "ko": "가 보다",
+     "vi": "đi thử",
+     "id": "ko-l22-19"
+    },
+    {
+     "ko": "기억",
+     "vi": "ký ức",
+     "id": "ko-l22-20"
+    }
+   ],
+   "grammar": [
+    {
+     "pattern": "V-아/어 보세요 / 봤어요",
+     "explain": "-아/어 보다 = thử làm. -아/어 보세요 = hãy thử, -아/어 봤어요 = đã từng thử. 하다 → 해 보다.",
+     "examples": [
+      {
+       "ko": "삼계탕을 먹어 보세요.",
+       "vi": "Hãy ăn thử gà hầm sâm."
+      },
+      {
+       "ko": "한복을 입어 봤어요.",
+       "vi": "Tôi đã mặc thử hanbok."
+      },
+      {
+       "ko": "제주도에 가 봤어요?",
+       "vi": "Bạn đã đến Jeju bao giờ chưa?"
+      }
+     ],
+     "quiz": [
+      {
+       "q": "이 옷을 입___ 보세요.",
+       "options": [
+        "어",
+        "아"
+       ],
+       "answer": 0,
+       "vi": "Hãy mặc thử áo này."
+      },
+      {
+       "q": "떡볶이를 먹어 ___? (đã thử chưa)",
+       "options": [
+        "봤어요",
+        "보세요"
+       ],
+       "answer": 0,
+       "vi": "Bạn đã ăn thử tteokbokki chưa?"
+      },
+      {
+       "q": "한국 노래를 불러 ___. (hãy thử)",
+       "options": [
+        "보세요",
+        "봤어요"
+       ],
+       "answer": 0,
+       "vi": "Hãy thử hát bài hát Hàn."
+      },
+      {
+       "q": "하다 → ? (hãy thử)",
+       "options": [
+        "해 보세요",
+        "하아 보세요"
+       ],
+       "answer": 0,
+       "vi": "hãy thử làm"
+      }
+     ]
+    },
+    {
+     "pattern": "V-(으)ㄴ 적이 있어요/없어요",
+     "explain": "Đã từng / chưa từng V. Không patchim + ㄴ 적이 (간 적이), có patchim + 은 적이 (먹은 적이).",
+     "examples": [
+      {
+       "ko": "한국에 간 적이 있어요.",
+       "vi": "Tôi đã từng đến Hàn Quốc."
+      },
+      {
+       "ko": "김치를 만든 적이 없어요.",
+       "vi": "Tôi chưa từng làm kim chi."
+      },
+      {
+       "ko": "노래방에 가 본 적이 있어요?",
+       "vi": "Bạn đã từng đi karaoke chưa?"
+      }
+     ],
+     "quiz": [
+      {
+       "q": "비행기를 탄 ___ 있어요.",
+       "options": [
+        "적이",
+        "것이"
+       ],
+       "answer": 0,
+       "vi": "Tôi đã từng đi máy bay."
+      },
+      {
+       "q": "먹다 → ? (đã từng)",
+       "options": [
+        "먹은 적이 있어요",
+        "먹ㄴ 적이 있어요"
+       ],
+       "answer": 0,
+       "vi": "đã từng ăn"
+      },
+      {
+       "q": "보다 → ? (chưa từng)",
+       "options": [
+        "본 적이 없어요",
+        "보은 적이 없어요"
+       ],
+       "answer": 0,
+       "vi": "chưa từng xem"
+      },
+      {
+       "q": "놀이공원에 ___ 가 봤어요. (lần đầu)",
+       "options": [
+        "처음",
+        "여러 번"
+       ],
+       "answer": 0,
+       "vi": "Lần đầu tôi đi công viên giải trí."
+      }
+     ]
+    }
+   ],
+   "dialogue": [
+    {
+     "who": "민수",
+     "ko": "마이 씨, 한국 음식을 먹어 본 적이 있어요?",
+     "vi": "Mai đã từng ăn món Hàn chưa?"
+    },
+    {
+     "who": "마이",
+     "ko": "네, 김밥하고 떡볶이를 먹어 봤어요.",
+     "vi": "Rồi, tôi đã ăn thử cơm cuộn và tteokbokki."
+    },
+    {
+     "who": "민수",
+     "ko": "삼계탕은요?",
+     "vi": "Còn gà hầm sâm?"
+    },
+    {
+     "who": "마이",
+     "ko": "아직 안 먹어 봤어요.",
+     "vi": "Tôi vẫn chưa ăn thử."
+    },
+    {
+     "who": "민수",
+     "ko": "그럼 이번 주말에 같이 먹어 봐요. 정말 맛있어요.",
+     "vi": "Vậy cuối tuần này cùng ăn thử nhé. Ngon lắm."
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "title": "해야 해요",
+   "vi": "Phải làm -아야/어야 하다",
+   "words": [
+    {
+     "ko": "준비하다",
+     "vi": "chuẩn bị",
+     "id": "ko-l23-01"
+    },
+    {
+     "ko": "보고서",
+     "vi": "báo cáo",
+     "id": "ko-l23-02"
+    },
+    {
+     "ko": "제출하다",
+     "vi": "nộp",
+     "id": "ko-l23-03"
+    },
+    {
+     "ko": "신청하다",
+     "vi": "đăng ký",
+     "id": "ko-l23-04"
+    },
+    {
+     "ko": "서류",
+     "vi": "giấy tờ",
+     "id": "ko-l23-05"
+    },
+    {
+     "ko": "여권",
+     "vi": "hộ chiếu",
+     "id": "ko-l23-06"
+    },
+    {
+     "ko": "비자",
+     "vi": "visa",
+     "id": "ko-l23-07"
+    },
+    {
+     "ko": "규칙",
+     "vi": "quy tắc",
+     "id": "ko-l23-08"
+    },
+    {
+     "ko": "지키다",
+     "vi": "giữ, tuân thủ",
+     "id": "ko-l23-09"
+    },
+    {
+     "ko": "조용히",
+     "vi": "yên lặng",
+     "id": "ko-l23-10"
+    },
+    {
+     "ko": "출근하다",
+     "vi": "đi làm",
+     "id": "ko-l23-11"
+    },
+    {
+     "ko": "퇴근하다",
+     "vi": "tan làm",
+     "id": "ko-l23-12"
+    },
+    {
+     "ko": "늦게",
+     "vi": "muộn",
+     "id": "ko-l23-13"
+    },
+    {
+     "ko": "청소",
+     "vi": "việc dọn dẹp",
+     "id": "ko-l23-14"
+    },
+    {
+     "ko": "이사하다",
+     "vi": "chuyển nhà",
+     "id": "ko-l23-15"
+    },
+    {
+     "ko": "면접",
+     "vi": "phỏng vấn",
+     "id": "ko-l23-16"
+    },
+    {
+     "ko": "마감",
+     "vi": "hạn chót",
+     "id": "ko-l23-17"
+    },
+    {
+     "ko": "반드시",
+     "vi": "nhất định, bắt buộc",
+     "id": "ko-l23-18"
+    },
+    {
+     "ko": "안 되다",
+     "vi": "không được",
+     "id": "ko-l23-19"
+    },
+    {
+     "ko": "필요하다",
+     "vi": "cần",
+     "id": "ko-l23-20"
+    }
+   ],
+   "grammar": [
+    {
+     "pattern": "V-아야/어야 해요",
+     "explain": "Phải V. Chia như -아요/어요: 가다 → 가야 해요, 먹다 → 먹어야 해요, 하다 → 해야 해요. Có thể dùng 되다 thay 하다: 가야 돼요.",
+     "examples": [
+      {
+       "ko": "내일까지 보고서를 내야 해요.",
+       "vi": "Tôi phải nộp báo cáo trước ngày mai."
+      },
+      {
+       "ko": "여권을 가지고 가야 돼요.",
+       "vi": "Phải mang theo hộ chiếu."
+      },
+      {
+       "ko": "도서관에서는 조용히 해야 해요.",
+       "vi": "Trong thư viện phải giữ yên lặng."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "일찍 ___ 해요. (dậy)",
+       "options": [
+        "일어나야",
+        "일어나고"
+       ],
+       "answer": 0,
+       "vi": "Phải dậy sớm."
+      },
+      {
+       "q": "약을 먹___ 해요.",
+       "options": [
+        "어야",
+        "아야"
+       ],
+       "answer": 0,
+       "vi": "Phải uống thuốc."
+      },
+      {
+       "q": "서류를 준비하다 → ?",
+       "options": [
+        "준비해야 해요",
+        "준비하아야 해요"
+       ],
+       "answer": 0,
+       "vi": "phải chuẩn bị giấy tờ"
+      },
+      {
+       "q": "비자를 신청하려면 사진이 ___. (cần)",
+       "options": [
+        "필요해요",
+        "있어야 해요"
+       ],
+       "answer": 0,
+       "vi": "Muốn xin visa thì cần ảnh."
+      }
+     ]
+    },
+    {
+     "pattern": "V-지 않아도 돼요 / 안 V-아도 돼요",
+     "explain": "Không cần phải V. 내일은 회사에 가지 않아도 돼요 = Mai không cần đi làm. (Ngữ pháp -아도 되다 học kỹ ở bài 29.)",
+     "examples": [
+      {
+       "ko": "오늘은 일찍 오지 않아도 돼요.",
+       "vi": "Hôm nay không cần đến sớm."
+      },
+      {
+       "ko": "돈을 내지 않아도 돼요.",
+       "vi": "Không cần trả tiền."
+      },
+      {
+       "ko": "걱정하지 않아도 돼요.",
+       "vi": "Không cần lo lắng."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "내일은 쉬는 날이에요. 출근하___ 않아도 돼요.",
+       "options": [
+        "지",
+        "고"
+       ],
+       "answer": 0,
+       "vi": "Mai là ngày nghỉ. Không cần đi làm."
+      },
+      {
+       "q": "이 서류는 제출하지 않아도 ___.",
+       "options": [
+        "돼요",
+        "해요"
+       ],
+       "answer": 0,
+       "vi": "Giấy tờ này không cần nộp."
+      },
+      {
+       "q": "마감이 오늘이에요. 오늘 꼭 ___. (phải nộp)",
+       "options": [
+        "내야 해요",
+        "내지 않아도 돼요"
+       ],
+       "answer": 0,
+       "vi": "Hạn chót là hôm nay. Nhất định phải nộp hôm nay."
+      },
+      {
+       "q": "다음 주에 ___ 해요. (chuyển nhà)",
+       "options": [
+        "이사해야",
+        "이사하야"
+       ],
+       "answer": 0,
+       "vi": "Tuần sau tôi phải chuyển nhà."
+      }
+     ]
+    }
+   ],
+   "dialogue": [
+    {
+     "who": "마이",
+     "ko": "민수 씨, 오늘 저녁에 시간 있어요?",
+     "vi": "Min-su, tối nay rảnh không?"
+    },
+    {
+     "who": "민수",
+     "ko": "미안해요. 오늘은 보고서를 써야 해요. 내일이 마감이에요.",
+     "vi": "Xin lỗi. Hôm nay tôi phải viết báo cáo. Mai là hạn chót."
+    },
+    {
+     "who": "마이",
+     "ko": "아, 바쁘군요. 그럼 주말은요?",
+     "vi": "À, bận nhỉ. Vậy cuối tuần thì sao?"
+    },
+    {
+     "who": "민수",
+     "ko": "토요일에는 이사해야 해요. 일요일은 괜찮아요.",
+     "vi": "Thứ Bảy tôi phải chuyển nhà. Chủ nhật thì được."
+    },
+    {
+     "who": "마이",
+     "ko": "좋아요. 일요일에 만나요.",
+     "vi": "Được. Chủ nhật gặp nhé."
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "title": "지금 뭐 하고 있어요?",
+   "vi": "Đang làm -고 있다",
+   "words": [
+    {
+     "ko": "샤워하다",
+     "vi": "tắm",
+     "id": "ko-l24-01"
+    },
+    {
+     "ko": "설거지하다",
+     "vi": "rửa bát",
+     "id": "ko-l24-02"
+    },
+    {
+     "ko": "전화를 받다",
+     "vi": "nghe điện thoại",
+     "id": "ko-l24-03"
+    },
+    {
+     "ko": "쉬다",
+     "vi": "nghỉ",
+     "id": "ko-l24-04"
+    },
+    {
+     "ko": "자고 있다",
+     "vi": "đang ngủ",
+     "id": "ko-l24-05"
+    },
+    {
+     "ko": "회의하다",
+     "vi": "họp",
+     "id": "ko-l24-06"
+    },
+    {
+     "ko": "운전 중",
+     "vi": "đang lái xe",
+     "id": "ko-l24-07"
+    },
+    {
+     "ko": "아이",
+     "vi": "đứa trẻ",
+     "id": "ko-l24-08"
+    },
+    {
+     "ko": "울다",
+     "vi": "khóc",
+     "id": "ko-l24-09"
+    },
+    {
+     "ko": "웃다",
+     "vi": "cười",
+     "id": "ko-l24-10"
+    },
+    {
+     "ko": "노래하다",
+     "vi": "hát",
+     "id": "ko-l24-11"
+    },
+    {
+     "ko": "기다리고 있다",
+     "vi": "đang đợi",
+     "id": "ko-l24-12"
+    },
+    {
+     "ko": "찾고 있다",
+     "vi": "đang tìm",
+     "id": "ko-l24-13"
+    },
+    {
+     "ko": "배우고 있다",
+     "vi": "đang học",
+     "id": "ko-l24-14"
+    },
+    {
+     "ko": "살다",
+     "vi": "sống",
+     "id": "ko-l24-15"
+    },
+    {
+     "ko": "근처",
+     "vi": "gần, khu vực gần",
+     "id": "ko-l24-16"
+    },
+    {
+     "ko": "동네",
+     "vi": "khu phố",
+     "id": "ko-l24-17"
+    },
+    {
+     "ko": "이웃",
+     "vi": "hàng xóm",
+     "id": "ko-l24-18"
+    },
+    {
+     "ko": "잠시",
+     "vi": "một lát",
+     "id": "ko-l24-19"
+    },
+    {
+     "ko": "곧",
+     "vi": "sắp, ngay",
+     "id": "ko-l24-20"
+    }
+   ],
+   "grammar": [
+    {
+     "pattern": "V-고 있어요",
+     "explain": "Đang V (tiếp diễn). Gắn vào gốc: 먹고 있어요, 공부하고 있어요. Quá khứ: -고 있었어요 (lúc đó đang…). Kính ngữ: -고 계세요.",
+     "examples": [
+      {
+       "ko": "지금 밥을 먹고 있어요.",
+       "vi": "Bây giờ tôi đang ăn cơm."
+      },
+      {
+       "ko": "요즘 한국어를 배우고 있어요.",
+       "vi": "Dạo này tôi đang học tiếng Hàn."
+      },
+      {
+       "ko": "어머니는 요리하고 계세요.",
+       "vi": "Mẹ đang nấu ăn."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "지금 뭐 하___ 있어요?",
+       "options": [
+        "고",
+        "아"
+       ],
+       "answer": 0,
+       "vi": "Bây giờ bạn đang làm gì?"
+      },
+      {
+       "q": "아이가 울___ 있어요.",
+       "options": [
+        "고",
+        "어"
+       ],
+       "answer": 0,
+       "vi": "Đứa bé đang khóc."
+      },
+      {
+       "q": "어제 전화했을 때 뭐 하고 ___? (đang… lúc đó)",
+       "options": [
+        "있었어요",
+        "있어요"
+       ],
+       "answer": 0,
+       "vi": "Lúc tôi gọi hôm qua bạn đang làm gì?"
+      },
+      {
+       "q": "할아버지가 주무시고 ___. (kính ngữ)",
+       "options": [
+        "계세요",
+        "있어요"
+       ],
+       "answer": 0,
+       "vi": "Ông đang ngủ."
+      }
+     ]
+    },
+    {
+     "pattern": "ㄹ gốc: 살다, 만들다, 놀다",
+     "explain": "Gốc có patchim ㄹ: ㄹ rơi trước ㄴ, ㅂ, ㅅ: 살다 → 사세요 (sống, kính ngữ), 어디에 사세요?, 만들다 → 만드세요. Với -아요/어요 giữ ㄹ: 살아요.",
+     "examples": [
+      {
+       "ko": "저는 하노이에 살아요.",
+       "vi": "Tôi sống ở Hà Nội."
+      },
+      {
+       "ko": "어디에 사세요?",
+       "vi": "Bạn sống ở đâu?"
+      },
+      {
+       "ko": "이 근처에 살고 있어요.",
+       "vi": "Tôi đang sống gần đây."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "살다 → ? (kính ngữ, câu hỏi)",
+       "options": [
+        "사세요",
+        "살으세요"
+       ],
+       "answer": 0,
+       "vi": "sống (kính ngữ)"
+      },
+      {
+       "q": "만들다 → ? (hiện tại)",
+       "options": [
+        "만들어요",
+        "만드어요"
+       ],
+       "answer": 0,
+       "vi": "làm"
+      },
+      {
+       "q": "놀다 → ? (đang)",
+       "options": [
+        "놀고 있어요",
+        "노고 있어요"
+       ],
+       "answer": 0,
+       "vi": "đang chơi"
+      },
+      {
+       "q": "요즘 회사 ___에 살아요.",
+       "options": [
+        "근처",
+        "곧"
+       ],
+       "answer": 0,
+       "vi": "Dạo này tôi sống gần công ty."
+      }
+     ]
+    }
+   ],
+   "dialogue": [
+    {
+     "who": "마이",
+     "ko": "여보세요, 민수 씨. 지금 뭐 하고 있어요?",
+     "vi": "Alô Min-su. Bây giờ đang làm gì vậy?"
+    },
+    {
+     "who": "민수",
+     "ko": "설거지하고 있어요. 왜요?",
+     "vi": "Đang rửa bát. Sao thế?"
+    },
+    {
+     "who": "마이",
+     "ko": "지금 민수 씨 동네 카페에서 친구를 기다리고 있어요. 나올 수 있어요?",
+     "vi": "Tôi đang đợi bạn ở quán cà phê khu nhà Min-su. Ra được không?"
+    },
+    {
+     "who": "민수",
+     "ko": "네, 곧 갈게요. 잠시만 기다리세요.",
+     "vi": "Được, tôi đến ngay. Đợi một lát nhé."
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "title": "왜요?",
+   "vi": "Lý do -(으)니까, -기 때문에",
+   "words": [
+    {
+     "ko": "왜",
+     "vi": "tại sao",
+     "id": "ko-l25-01"
+    },
+    {
+     "ko": "이유",
+     "vi": "lý do",
+     "id": "ko-l25-02"
+    },
+    {
+     "ko": "때문에",
+     "vi": "vì",
+     "id": "ko-l25-03"
+    },
+    {
+     "ko": "그래서",
+     "vi": "vì vậy",
+     "id": "ko-l25-04"
+    },
+    {
+     "ko": "그러니까",
+     "vi": "cho nên",
+     "id": "ko-l25-05"
+    },
+    {
+     "ko": "시끄럽다",
+     "vi": "ồn ào",
+     "id": "ko-l25-06"
+    },
+    {
+     "ko": "조용하다",
+     "vi": "yên tĩnh",
+     "id": "ko-l25-07"
+    },
+    {
+     "ko": "복잡하다",
+     "vi": "đông đúc, phức tạp",
+     "id": "ko-l25-08"
+    },
+    {
+     "ko": "편하다",
+     "vi": "tiện, thoải mái",
+     "id": "ko-l25-09"
+    },
+    {
+     "ko": "불편하다",
+     "vi": "bất tiện",
+     "id": "ko-l25-10"
+    },
+    {
+     "ko": "깨끗하다",
+     "vi": "sạch sẽ",
+     "id": "ko-l25-11"
+    },
+    {
+     "ko": "더럽다",
+     "vi": "bẩn",
+     "id": "ko-l25-12"
+    },
+    {
+     "ko": "위험하다",
+     "vi": "nguy hiểm",
+     "id": "ko-l25-13"
+    },
+    {
+     "ko": "안전하다",
+     "vi": "an toàn",
+     "id": "ko-l25-14"
+    },
+    {
+     "ko": "사람이 많다",
+     "vi": "đông người",
+     "id": "ko-l25-15"
+    },
+    {
+     "ko": "길이 막히다",
+     "vi": "tắc đường",
+     "id": "ko-l25-16"
+    },
+    {
+     "ko": "환경",
+     "vi": "môi trường",
+     "id": "ko-l25-17"
+    },
+    {
+     "ko": "건강",
+     "vi": "sức khỏe",
+     "id": "ko-l25-18"
+    },
+    {
+     "ko": "편리하다",
+     "vi": "tiện lợi",
+     "id": "ko-l25-19"
+    },
+    {
+     "ko": "중요하다",
+     "vi": "quan trọng",
+     "id": "ko-l25-20"
+    },
+    {
+     "ko": "조심하다",
+     "vi": "cẩn thận",
+     "id": "ko-l25-21"
+    }
+   ],
+   "grammar": [
+    {
+     "pattern": "A/V-(으)니까",
+     "explain": "'vì…' — dùng được với mệnh lệnh/rủ rê ở vế sau (khác -아서). Không patchim + 니까 (바쁘니까), có patchim + 으니까 (많으니까). Có thể dùng quá khứ: 갔으니까.",
+     "examples": [
+      {
+       "ko": "비가 오니까 우산을 가져가세요.",
+       "vi": "Trời mưa nên hãy mang ô."
+      },
+      {
+       "ko": "사람이 많으니까 다음에 가요.",
+       "vi": "Đông người nên lần sau đi nhé."
+      },
+      {
+       "ko": "길이 막히니까 지하철을 탑시다.",
+       "vi": "Tắc đường nên đi tàu điện đi."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "위험하___ 조심하세요.",
+       "options": [
+        "니까",
+        "아서"
+       ],
+       "answer": 0,
+       "vi": "Nguy hiểm nên hãy cẩn thận."
+      },
+      {
+       "q": "많다 → ?",
+       "options": [
+        "많으니까",
+        "많니까"
+       ],
+       "answer": 0,
+       "vi": "vì nhiều"
+      },
+      {
+       "q": "시간이 없___ 택시를 탑시다.",
+       "options": [
+        "으니까",
+        "어서"
+       ],
+       "answer": 0,
+       "vi": "Không có thời gian nên đi taxi đi."
+      },
+      {
+       "q": "늦었으니까 빨리 ___. (đi thôi)",
+       "options": [
+        "갑시다",
+        "가서"
+       ],
+       "answer": 0,
+       "vi": "Muộn rồi nên đi nhanh thôi."
+      }
+     ]
+    },
+    {
+     "pattern": "N 때문에 / A/V-기 때문에",
+     "explain": "'vì' (trang trọng hơn, nhấn lý do). N 때문에: 일 때문에 바빠요. V-기 때문에: 건강에 좋기 때문에 운동해요.",
+     "examples": [
+      {
+       "ko": "일 때문에 못 갔어요.",
+       "vi": "Vì công việc nên không đi được."
+      },
+      {
+       "ko": "건강이 중요하기 때문에 매일 운동해요.",
+       "vi": "Vì sức khỏe quan trọng nên tôi tập hằng ngày."
+      },
+      {
+       "ko": "왜 지하철을 타요? — 편리하기 때문이에요.",
+       "vi": "Sao bạn đi tàu điện? — Vì tiện lợi."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "시험 ___ 요즘 바빠요.",
+       "options": [
+        "때문에",
+        "니까"
+       ],
+       "answer": 0,
+       "vi": "Vì kỳ thi nên dạo này bận."
+      },
+      {
+       "q": "시끄럽___ 때문에 잠을 못 잤어요.",
+       "options": [
+        "기",
+        "고"
+       ],
+       "answer": 0,
+       "vi": "Vì ồn nên không ngủ được."
+      },
+      {
+       "q": "___ 한국어를 배워요? — 한국 회사에서 일하고 싶기 때문이에요.",
+       "options": [
+        "왜",
+        "어디"
+       ],
+       "answer": 0,
+       "vi": "Sao bạn học tiếng Hàn? — Vì muốn làm ở công ty Hàn."
+      },
+      {
+       "q": "이 동네는 조용하고 ___. 그래서 좋아요. (sạch)",
+       "options": [
+        "깨끗해요",
+        "더러워요"
+       ],
+       "answer": 0,
+       "vi": "Khu này yên tĩnh và sạch. Vì vậy tôi thích."
+      }
+     ]
+    }
+   ],
+   "dialogue": [
+    {
+     "who": "민수",
+     "ko": "마이 씨, 왜 이사했어요?",
+     "vi": "Mai, sao bạn chuyển nhà?"
+    },
+    {
+     "who": "마이",
+     "ko": "전에 살던 집은 너무 시끄러웠기 때문이에요.",
+     "vi": "Vì nhà cũ ồn quá."
+    },
+    {
+     "who": "민수",
+     "ko": "새 집은 어때요?",
+     "vi": "Nhà mới thế nào?"
+    },
+    {
+     "who": "마이",
+     "ko": "조용하고 깨끗해요. 그리고 지하철역이 가까우니까 아주 편리해요.",
+     "vi": "Yên tĩnh và sạch sẽ. Lại gần ga tàu điện nên rất tiện."
+    },
+    {
+     "who": "민수",
+     "ko": "좋겠네요! 다음에 놀러 갈게요.",
+     "vi": "Hay quá! Lần sau tôi sẽ đến chơi."
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "title": "비교",
+   "vi": "So sánh 보다 더, 제일",
+   "words": [
+    {
+     "ko": "보다",
+     "vi": "hơn (so sánh)",
+     "id": "ko-l26-01"
+    },
+    {
+     "ko": "더",
+     "vi": "hơn",
+     "id": "ko-l26-02"
+    },
+    {
+     "ko": "덜",
+     "vi": "kém hơn",
+     "id": "ko-l26-03"
+    },
+    {
+     "ko": "제일",
+     "vi": "nhất",
+     "id": "ko-l26-04"
+    },
+    {
+     "ko": "가장",
+     "vi": "nhất",
+     "id": "ko-l26-05"
+    },
+    {
+     "ko": "비슷하다",
+     "vi": "giống, tương tự",
+     "id": "ko-l26-06"
+    },
+    {
+     "ko": "같다",
+     "vi": "giống nhau",
+     "id": "ko-l26-07"
+    },
+    {
+     "ko": "다르다",
+     "vi": "khác",
+     "id": "ko-l26-08"
+    },
+    {
+     "ko": "높다",
+     "vi": "cao",
+     "id": "ko-l26-09"
+    },
+    {
+     "ko": "낮다",
+     "vi": "thấp",
+     "id": "ko-l26-10"
+    },
+    {
+     "ko": "키가 크다",
+     "vi": "cao (người)",
+     "id": "ko-l26-11"
+    },
+    {
+     "ko": "키가 작다",
+     "vi": "thấp (người)",
+     "id": "ko-l26-12"
+    },
+    {
+     "ko": "길다",
+     "vi": "dài",
+     "id": "ko-l26-13"
+    },
+    {
+     "ko": "짧다",
+     "vi": "ngắn",
+     "id": "ko-l26-14"
+    },
+    {
+     "ko": "넓다",
+     "vi": "rộng",
+     "id": "ko-l26-15"
+    },
+    {
+     "ko": "좁다",
+     "vi": "hẹp",
+     "id": "ko-l26-16"
+    },
+    {
+     "ko": "무겁다",
+     "vi": "nặng",
+     "id": "ko-l26-17"
+    },
+    {
+     "ko": "가볍다",
+     "vi": "nhẹ",
+     "id": "ko-l26-18"
+    },
+    {
+     "ko": "인구",
+     "vi": "dân số",
+     "id": "ko-l26-19"
+    },
+    {
+     "ko": "도시",
+     "vi": "thành phố",
+     "id": "ko-l26-20"
+    },
+    {
+     "ko": "세계",
+     "vi": "thế giới",
+     "id": "ko-l26-21"
+    },
+    {
+     "ko": "나이",
+     "vi": "tuổi",
+     "id": "ko-l26-22"
+    }
+   ],
+   "grammar": [
+    {
+     "pattern": "N보다 (더) A",
+     "explain": "'hơn N'. 보다 gắn sau danh từ được so sánh: 서울이 부산보다 커요 = Seoul lớn hơn Busan. 더 có thể lược.",
+     "examples": [
+      {
+       "ko": "오늘이 어제보다 더 추워요.",
+       "vi": "Hôm nay lạnh hơn hôm qua."
+      },
+      {
+       "ko": "지하철이 버스보다 빨라요.",
+       "vi": "Tàu điện nhanh hơn xe buýt."
+      },
+      {
+       "ko": "형이 저보다 키가 커요.",
+       "vi": "Anh trai cao hơn tôi."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "이 가방이 저 가방___ 가벼워요.",
+       "options": [
+        "보다",
+        "까지"
+       ],
+       "answer": 0,
+       "vi": "Túi này nhẹ hơn túi kia."
+      },
+      {
+       "q": "하노이가 호이안보다 ___. (đông/phức tạp hơn)",
+       "options": [
+        "더 복잡해요",
+        "제일 복잡해요"
+       ],
+       "answer": 0,
+       "vi": "Hà Nội đông đúc hơn Hội An."
+      },
+      {
+       "q": "제 방은 언니 방보다 ___. (hẹp)",
+       "options": [
+        "좁아요",
+        "넓어요"
+       ],
+       "answer": 0,
+       "vi": "Phòng tôi hẹp hơn phòng chị."
+      },
+      {
+       "q": "무겁다 → ?",
+       "options": [
+        "무거워요",
+        "무겁어요"
+       ],
+       "answer": 0,
+       "vi": "nặng"
+      }
+     ]
+    },
+    {
+     "pattern": "제일/가장 A",
+     "explain": "'nhất'. 세계에서 제일 높은 산 = núi cao nhất thế giới. N 중에서 제일 … = … nhất trong số N.",
+     "examples": [
+      {
+       "ko": "가족 중에서 제가 제일 키가 작아요.",
+       "vi": "Trong gia đình tôi thấp nhất."
+      },
+      {
+       "ko": "한국 음식 중에서 뭐가 제일 맛있어요?",
+       "vi": "Trong món Hàn, món nào ngon nhất?"
+      },
+      {
+       "ko": "겨울이 가장 추워요.",
+       "vi": "Mùa đông lạnh nhất."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "과일 중에서 사과를 ___ 좋아해요.",
+       "options": [
+        "제일",
+        "보다"
+       ],
+       "answer": 0,
+       "vi": "Trong các loại quả, tôi thích táo nhất."
+      },
+      {
+       "q": "반에서 누가 ___ 키가 커요?",
+       "options": [
+        "가장",
+        "덜"
+       ],
+       "answer": 0,
+       "vi": "Trong lớp ai cao nhất?"
+      },
+      {
+       "q": "제 생각은 민수 씨 생각하고 ___. (khác)",
+       "options": [
+        "달라요",
+        "다라요"
+       ],
+       "answer": 0,
+       "vi": "Suy nghĩ của tôi khác Min-su."
+      },
+      {
+       "q": "우리 둘은 나이가 ___. (giống nhau)",
+       "options": [
+        "같아요",
+        "달라요"
+       ],
+       "answer": 0,
+       "vi": "Hai chúng tôi bằng tuổi."
+      }
+     ]
+    }
+   ],
+   "dialogue": [
+    {
+     "who": "마이",
+     "ko": "민수 씨, 서울하고 부산 중에서 어디가 더 좋아요?",
+     "vi": "Min-su, Seoul và Busan, đâu hay hơn?"
+    },
+    {
+     "who": "민수",
+     "ko": "저는 부산이 더 좋아요. 서울보다 조용하고 바다가 있어요.",
+     "vi": "Tôi thích Busan hơn. Yên tĩnh hơn Seoul và có biển."
+    },
+    {
+     "who": "마이",
+     "ko": "그럼 한국에서 제일 큰 도시는 어디예요?",
+     "vi": "Vậy thành phố lớn nhất Hàn Quốc là đâu?"
+    },
+    {
+     "who": "민수",
+     "ko": "서울이에요. 인구가 가장 많아요.",
+     "vi": "Seoul. Dân số đông nhất."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "title": "옷",
+   "vi": "Quần áo, định ngữ -(으)ㄴ/는",
+   "words": [
+    {
+     "ko": "셔츠",
+     "vi": "áo sơ mi",
+     "id": "ko-l27-01"
+    },
+    {
+     "ko": "티셔츠",
+     "vi": "áo phông",
+     "id": "ko-l27-02"
+    },
+    {
+     "ko": "코트",
+     "vi": "áo khoác dài",
+     "id": "ko-l27-03"
+    },
+    {
+     "ko": "청바지",
+     "vi": "quần jean",
+     "id": "ko-l27-04"
+    },
+    {
+     "ko": "구두",
+     "vi": "giày da",
+     "id": "ko-l27-05"
+    },
+    {
+     "ko": "운동화",
+     "vi": "giày thể thao",
+     "id": "ko-l27-06"
+    },
+    {
+     "ko": "스카프",
+     "vi": "khăn quàng",
+     "id": "ko-l27-07"
+    },
+    {
+     "ko": "색깔",
+     "vi": "màu sắc",
+     "id": "ko-l27-08"
+    },
+    {
+     "ko": "빨간색",
+     "vi": "màu đỏ",
+     "id": "ko-l27-09"
+    },
+    {
+     "ko": "파란색",
+     "vi": "màu xanh dương",
+     "id": "ko-l27-10"
+    },
+    {
+     "ko": "노란색",
+     "vi": "màu vàng",
+     "id": "ko-l27-11"
+    },
+    {
+     "ko": "검은색",
+     "vi": "màu đen",
+     "id": "ko-l27-12"
+    },
+    {
+     "ko": "흰색",
+     "vi": "màu trắng",
+     "id": "ko-l27-13"
+    },
+    {
+     "ko": "예쁘다",
+     "vi": "đẹp",
+     "id": "ko-l27-14"
+    },
+    {
+     "ko": "멋있다",
+     "vi": "ngầu, đẹp (phong cách)",
+     "id": "ko-l27-15"
+    },
+    {
+     "ko": "귀엽다",
+     "vi": "dễ thương",
+     "id": "ko-l27-16"
+    },
+    {
+     "ko": "어울리다",
+     "vi": "hợp",
+     "id": "ko-l27-17"
+    },
+    {
+     "ko": "입다",
+     "vi": "mặc (áo, quần)",
+     "id": "ko-l27-18"
+    },
+    {
+     "ko": "신다",
+     "vi": "đi (giày, tất)",
+     "id": "ko-l27-19"
+    },
+    {
+     "ko": "쓰다",
+     "vi": "đội (mũ), đeo (kính)",
+     "id": "ko-l27-20"
+    },
+    {
+     "ko": "사이즈",
+     "vi": "cỡ",
+     "id": "ko-l27-21"
+    },
+    {
+     "ko": "새",
+     "vi": "mới",
+     "id": "ko-l27-22"
+    }
+   ],
+   "grammar": [
+    {
+     "pattern": "A-(으)ㄴ + N",
+     "explain": "Tính từ bổ nghĩa danh từ: không patchim + ㄴ (예쁜 옷), có patchim + 은 (작은 가방). 있다/없다 → 는: 맛있는 음식. ㅂ bất quy tắc: 귀엽다 → 귀여운.",
+     "examples": [
+      {
+       "ko": "예쁜 치마를 샀어요.",
+       "vi": "Tôi đã mua cái váy đẹp."
+      },
+      {
+       "ko": "작은 가방이 있어요?",
+       "vi": "Có túi nhỏ không?"
+      },
+      {
+       "ko": "맛있는 음식을 먹고 싶어요.",
+       "vi": "Tôi muốn ăn món ngon."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "___ 셔츠 (trắng, sạch)",
+       "options": [
+        "깨끗한",
+        "깨끗은"
+       ],
+       "answer": 0,
+       "vi": "áo sơ mi sạch"
+      },
+      {
+       "q": "___ 구두 (đen)",
+       "options": [
+        "검은",
+        "검는"
+       ],
+       "answer": 0,
+       "vi": "giày đen"
+      },
+      {
+       "q": "___ 사람 (thú vị)",
+       "options": [
+        "재미있는",
+        "재미있은"
+       ],
+       "answer": 0,
+       "vi": "người thú vị"
+      },
+      {
+       "q": "___ 강아지 (dễ thương)",
+       "options": [
+        "귀여운",
+        "귀엽은"
+       ],
+       "answer": 0,
+       "vi": "cún dễ thương"
+      }
+     ]
+    },
+    {
+     "pattern": "V-는 + N (hiện tại)",
+     "explain": "Động từ bổ nghĩa danh từ ở hiện tại: gốc + 는: 지금 읽는 책 (cuốn sách đang đọc), 제가 좋아하는 색 (màu tôi thích). Gốc ㄹ rơi: 살다 → 사는.",
+     "examples": [
+      {
+       "ko": "제가 좋아하는 색은 파란색이에요.",
+       "vi": "Màu tôi thích là xanh dương."
+      },
+      {
+       "ko": "안경을 쓰는 사람이 민수 씨예요.",
+       "vi": "Người đeo kính là Min-su."
+      },
+      {
+       "ko": "서울에 사는 친구가 있어요.",
+       "vi": "Tôi có bạn sống ở Seoul."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "운동화를 신___ 사람 (đang đi giày thể thao)",
+       "options": [
+        "는",
+        "은"
+       ],
+       "answer": 0,
+       "vi": "người đi giày thể thao"
+      },
+      {
+       "q": "자주 ___ 식당 (hay đi)",
+       "options": [
+        "가는",
+        "간"
+       ],
+       "answer": 0,
+       "vi": "quán ăn hay đến"
+      },
+      {
+       "q": "서울에 ___ 친구 (sống)",
+       "options": [
+        "사는",
+        "살는"
+       ],
+       "answer": 0,
+       "vi": "bạn sống ở Seoul"
+      },
+      {
+       "q": "이 코트가 마이 씨한테 잘 ___. (hợp)",
+       "options": [
+        "어울려요",
+        "입어요"
+       ],
+       "answer": 0,
+       "vi": "Áo khoác này rất hợp với Mai."
+      }
+     ]
+    }
+   ],
+   "dialogue": [
+    {
+     "who": "직원",
+     "ko": "어서 오세요. 뭘 찾으세요?",
+     "vi": "Xin mời vào. Quý khách tìm gì ạ?"
+    },
+    {
+     "who": "마이",
+     "ko": "따뜻한 코트를 사고 싶어요.",
+     "vi": "Tôi muốn mua áo khoác ấm."
+    },
+    {
+     "who": "직원",
+     "ko": "이 검은색 코트는 어떠세요? 요즘 제일 잘 팔리는 거예요.",
+     "vi": "Áo khoác đen này thế nào ạ? Đang bán chạy nhất dạo này."
+    },
+    {
+     "who": "마이",
+     "ko": "예뻐요. 그런데 좀 더 밝은 색은 없어요?",
+     "vi": "Đẹp. Nhưng có màu sáng hơn không?"
+    },
+    {
+     "who": "직원",
+     "ko": "흰색도 있어요. 한번 입어 보세요.",
+     "vi": "Có màu trắng. Mặc thử xem ạ."
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "title": "여행 계획",
+   "vi": "Dự định -(으)려고 하다, mục đích -(으)러",
+   "words": [
+    {
+     "ko": "여행지",
+     "vi": "nơi du lịch",
+     "id": "ko-l28-01"
+    },
+    {
+     "ko": "관광",
+     "vi": "tham quan",
+     "id": "ko-l28-02"
+    },
+    {
+     "ko": "관광지",
+     "vi": "điểm du lịch",
+     "id": "ko-l28-03"
+    },
+    {
+     "ko": "숙소",
+     "vi": "chỗ ở",
+     "id": "ko-l28-04"
+    },
+    {
+     "ko": "예약",
+     "vi": "sự đặt trước",
+     "id": "ko-l28-05"
+    },
+    {
+     "ko": "비행기표",
+     "vi": "vé máy bay",
+     "id": "ko-l28-06"
+    },
+    {
+     "ko": "짐",
+     "vi": "hành lý",
+     "id": "ko-l28-07"
+    },
+    {
+     "ko": "싸다",
+     "vi": "đóng gói (hành lý)",
+     "id": "ko-l28-08"
+    },
+    {
+     "ko": "떠나다",
+     "vi": "rời đi, khởi hành",
+     "id": "ko-l28-09"
+    },
+    {
+     "ko": "도착하다",
+     "vi": "đến nơi",
+     "id": "ko-l28-10"
+    },
+    {
+     "ko": "출발하다",
+     "vi": "xuất phát",
+     "id": "ko-l28-11"
+    },
+    {
+     "ko": "지도",
+     "vi": "bản đồ",
+     "id": "ko-l28-12"
+    },
+    {
+     "ko": "안내",
+     "vi": "hướng dẫn",
+     "id": "ko-l28-13"
+    },
+    {
+     "ko": "기념품",
+     "vi": "quà lưu niệm",
+     "id": "ko-l28-14"
+    },
+    {
+     "ko": "경치",
+     "vi": "phong cảnh",
+     "id": "ko-l28-15"
+    },
+    {
+     "ko": "아름답다",
+     "vi": "đẹp",
+     "id": "ko-l28-16"
+    },
+    {
+     "ko": "며칠 동안",
+     "vi": "trong mấy ngày",
+     "id": "ko-l28-17"
+    },
+    {
+     "ko": "일주일",
+     "vi": "một tuần",
+     "id": "ko-l28-18"
+    },
+    {
+     "ko": "박",
+     "vi": "đêm (nghỉ)",
+     "id": "ko-l28-19"
+    },
+    {
+     "ko": "환전하다",
+     "vi": "đổi tiền",
+     "id": "ko-l28-20"
+    },
+    {
+     "ko": "렌트하다",
+     "vi": "thuê (xe)",
+     "id": "ko-l28-21"
+    },
+    {
+     "ko": "즐겁다",
+     "vi": "vui vẻ",
+     "id": "ko-l28-22"
+    }
+   ],
+   "grammar": [
+    {
+     "pattern": "V-(으)려고 해요",
+     "explain": "Định / có ý định V. Không patchim + 려고 해요 (가려고 해요), có patchim + 으려고 해요 (먹으려고 해요).",
+     "examples": [
+      {
+       "ko": "다음 달에 제주도에 가려고 해요.",
+       "vi": "Tháng sau tôi định đi Jeju."
+      },
+      {
+       "ko": "호텔을 예약하려고 해요.",
+       "vi": "Tôi định đặt khách sạn."
+      },
+      {
+       "ko": "기념품을 사려고 해요.",
+       "vi": "Tôi định mua quà lưu niệm."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "여름에 여행을 ___ 해요.",
+       "options": [
+        "하려고",
+        "할려고"
+       ],
+       "answer": 0,
+       "vi": "Mùa hè tôi định đi du lịch."
+      },
+      {
+       "q": "찾다 → ?",
+       "options": [
+        "찾으려고 해요",
+        "찾려고 해요"
+       ],
+       "answer": 0,
+       "vi": "định tìm"
+      },
+      {
+       "q": "비행기표를 ___ 해요. (định mua)",
+       "options": [
+        "사려고",
+        "사으려고"
+       ],
+       "answer": 0,
+       "vi": "Tôi định mua vé máy bay."
+      },
+      {
+       "q": "며칠 동안 ___ 해요? — 3박 4일이요.",
+       "options": [
+        "여행하려고",
+        "여행했어"
+       ],
+       "answer": 0,
+       "vi": "Bạn định du lịch mấy ngày? — 3 đêm 4 ngày."
+      }
+     ]
+    },
+    {
+     "pattern": "V-(으)러 가요/와요",
+     "explain": "Đi/đến để V (mục đích, chỉ với 가다/오다/다니다). 밥을 먹으러 가요 = Đi ăn cơm. 환전하러 은행에 가요.",
+     "examples": [
+      {
+       "ko": "돈을 환전하러 은행에 가요.",
+       "vi": "Tôi đến ngân hàng để đổi tiền."
+      },
+      {
+       "ko": "친구를 만나러 서울에 왔어요.",
+       "vi": "Tôi đến Seoul để gặp bạn."
+      },
+      {
+       "ko": "경치를 보러 산에 갈 거예요.",
+       "vi": "Tôi sẽ lên núi để ngắm cảnh."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "책을 빌리___ 도서관에 가요.",
+       "options": [
+        "러",
+        "려고"
+       ],
+       "answer": 0,
+       "vi": "Tôi đến thư viện để mượn sách."
+      },
+      {
+       "q": "먹다 → ? (đi để)",
+       "options": [
+        "먹으러 가요",
+        "먹러 가요"
+       ],
+       "answer": 0,
+       "vi": "đi ăn"
+      },
+      {
+       "q": "한국어를 배우러 한국에 ___.",
+       "options": [
+        "왔어요",
+        "배웠어요"
+       ],
+       "answer": 0,
+       "vi": "Tôi đến Hàn để học tiếng Hàn."
+      },
+      {
+       "q": "내일 아침 일찍 ___. (khởi hành)",
+       "options": [
+        "출발할 거예요",
+        "도착했어요"
+       ],
+       "answer": 0,
+       "vi": "Sáng mai tôi sẽ khởi hành sớm."
+      }
+     ]
+    }
+   ],
+   "dialogue": [
+    {
+     "who": "민수",
+     "ko": "마이 씨, 방학에 어디에 가려고 해요?",
+     "vi": "Mai, kỳ nghỉ bạn định đi đâu?"
+    },
+    {
+     "who": "마이",
+     "ko": "다낭에 가려고 해요. 바다가 정말 아름다워요.",
+     "vi": "Tôi định đi Đà Nẵng. Biển đẹp lắm."
+    },
+    {
+     "who": "민수",
+     "ko": "숙소는 예약했어요?",
+     "vi": "Đã đặt chỗ ở chưa?"
+    },
+    {
+     "who": "마이",
+     "ko": "아직이요. 오늘 저녁에 예약하려고 해요. 같이 갈래요?",
+     "vi": "Chưa. Tối nay tôi định đặt. Đi cùng không?"
+    },
+    {
+     "who": "민수",
+     "ko": "좋아요! 그럼 비행기표는 제가 알아볼게요.",
+     "vi": "Được! Vậy vé máy bay để tôi tìm hiểu."
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "title": "해도 돼요?",
+   "vi": "Xin phép -아도/어도 되다, cấm -(으)면 안 되다",
+   "words": [
+    {
+     "ko": "들어가다",
+     "vi": "đi vào",
+     "id": "ko-l29-01"
+    },
+    {
+     "ko": "나가다",
+     "vi": "đi ra",
+     "id": "ko-l29-02"
+    },
+    {
+     "ko": "앉다",
+     "vi": "ngồi",
+     "id": "ko-l29-03"
+    },
+    {
+     "ko": "열다",
+     "vi": "mở",
+     "id": "ko-l29-04"
+    },
+    {
+     "ko": "닫다",
+     "vi": "đóng",
+     "id": "ko-l29-05"
+    },
+    {
+     "ko": "켜다",
+     "vi": "bật",
+     "id": "ko-l29-06"
+    },
+    {
+     "ko": "끄다",
+     "vi": "tắt",
+     "id": "ko-l29-07"
+    },
+    {
+     "ko": "담배",
+     "vi": "thuốc lá",
+     "id": "ko-l29-08"
+    },
+    {
+     "ko": "피우다",
+     "vi": "hút (thuốc)",
+     "id": "ko-l29-09"
+    },
+    {
+     "ko": "사진 촬영",
+     "vi": "chụp ảnh",
+     "id": "ko-l29-10"
+    },
+    {
+     "ko": "주차하다",
+     "vi": "đỗ xe",
+     "id": "ko-l29-11"
+    },
+    {
+     "ko": "떠들다",
+     "vi": "làm ồn",
+     "id": "ko-l29-12"
+    },
+    {
+     "ko": "버리다",
+     "vi": "vứt",
+     "id": "ko-l29-13"
+    },
+    {
+     "ko": "쓰레기",
+     "vi": "rác",
+     "id": "ko-l29-14"
+    },
+    {
+     "ko": "만지다",
+     "vi": "chạm, sờ",
+     "id": "ko-l29-15"
+    },
+    {
+     "ko": "금지",
+     "vi": "cấm",
+     "id": "ko-l29-16"
+    },
+    {
+     "ko": "박물관",
+     "vi": "bảo tàng",
+     "id": "ko-l29-17"
+    },
+    {
+     "ko": "미술관",
+     "vi": "phòng tranh",
+     "id": "ko-l29-18"
+    },
+    {
+     "ko": "에어컨",
+     "vi": "điều hòa",
+     "id": "ko-l29-19"
+    },
+    {
+     "ko": "신발을 벗다",
+     "vi": "cởi giày",
+     "id": "ko-l29-20"
+    },
+    {
+     "ko": "허락",
+     "vi": "sự cho phép",
+     "id": "ko-l29-21"
+    },
+    {
+     "ko": "물론",
+     "vi": "tất nhiên",
+     "id": "ko-l29-22"
+    }
+   ],
+   "grammar": [
+    {
+     "pattern": "V-아도/어도 돼요?",
+     "explain": "Xin phép: 'V được không?'. Chia như -아요/어요: 앉다 → 앉아도 돼요, 열다 → 열어도 돼요, 하다 → 해도 돼요. Trả lời: 네, -아도/어도 돼요.",
+     "examples": [
+      {
+       "ko": "여기 앉아도 돼요?",
+       "vi": "Tôi ngồi đây được không?"
+      },
+      {
+       "ko": "창문을 열어도 돼요?",
+       "vi": "Mở cửa sổ được không?"
+      },
+      {
+       "ko": "사진을 찍어도 돼요? — 네, 찍어도 돼요.",
+       "vi": "Chụp ảnh được không? — Được."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "에어컨을 ___ 돼요? (bật)",
+       "options": [
+        "켜도",
+        "켜서"
+       ],
+       "answer": 0,
+       "vi": "Bật điều hòa được không?"
+      },
+      {
+       "q": "들어가다 → ? (được không)",
+       "options": [
+        "들어가도 돼요?",
+        "들어가아도 돼요?"
+       ],
+       "answer": 0,
+       "vi": "vào được không?"
+      },
+      {
+       "q": "이 펜을 써___ 돼요?",
+       "options": [
+        "도",
+        "서"
+       ],
+       "answer": 0,
+       "vi": "Dùng bút này được không?"
+      },
+      {
+       "q": "물론이에요. 앉___ 돼요.",
+       "options": [
+        "아도",
+        "으면"
+       ],
+       "answer": 0,
+       "vi": "Tất nhiên. Ngồi được."
+      }
+     ]
+    },
+    {
+     "pattern": "V-(으)면 안 돼요",
+     "explain": "Không được V (cấm). Không patchim + 면 안 돼요 (피우면 안 돼요), có patchim + 으면 안 돼요 (만지면 ✓, 먹으면 안 돼요).",
+     "examples": [
+      {
+       "ko": "여기에서 담배를 피우면 안 돼요.",
+       "vi": "Không được hút thuốc ở đây."
+      },
+      {
+       "ko": "박물관에서 사진을 찍으면 안 돼요.",
+       "vi": "Không được chụp ảnh trong bảo tàng."
+      },
+      {
+       "ko": "쓰레기를 버리면 안 돼요.",
+       "vi": "Không được vứt rác."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "작품을 ___ 안 돼요. (chạm)",
+       "options": [
+        "만지면",
+        "만져도"
+       ],
+       "answer": 0,
+       "vi": "Không được chạm vào tác phẩm."
+      },
+      {
+       "q": "먹다 → ? (không được)",
+       "options": [
+        "먹으면 안 돼요",
+        "먹면 안 돼요"
+       ],
+       "answer": 0,
+       "vi": "không được ăn"
+      },
+      {
+       "q": "도서관에서 떠들___ 안 돼요.",
+       "options": [
+        "면",
+        "으면"
+       ],
+       "answer": 0,
+       "vi": "Không được làm ồn trong thư viện."
+      },
+      {
+       "q": "여기에 ___ 안 돼요. 주차 금지예요. (đỗ xe)",
+       "options": [
+        "주차하면",
+        "주차해도"
+       ],
+       "answer": 0,
+       "vi": "Không được đỗ xe ở đây. Cấm đỗ."
+      }
+     ]
+    }
+   ],
+   "dialogue": [
+    {
+     "who": "마이",
+     "ko": "실례합니다. 여기에서 사진을 찍어도 돼요?",
+     "vi": "Xin lỗi. Ở đây chụp ảnh được không?"
+    },
+    {
+     "who": "직원",
+     "ko": "네, 찍어도 돼요. 그런데 플래시를 쓰면 안 돼요.",
+     "vi": "Vâng, được. Nhưng không được dùng đèn flash."
+    },
+    {
+     "who": "마이",
+     "ko": "작품을 만져도 돼요?",
+     "vi": "Chạm vào tác phẩm được không?"
+    },
+    {
+     "who": "직원",
+     "ko": "아니요, 만지면 안 돼요.",
+     "vi": "Không, không được chạm."
+    },
+    {
+     "who": "마이",
+     "ko": "알겠습니다. 감사합니다.",
+     "vi": "Tôi hiểu rồi. Cảm ơn."
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "title": "-(으)면",
+   "vi": "Điều kiện -(으)면, tổng kết sơ cấp 1",
+   "words": [
+    {
+     "ko": "만약",
+     "vi": "nếu (như)",
+     "id": "ko-l30-01"
+    },
+    {
+     "ko": "시간이 나다",
+     "vi": "có thời gian rảnh",
+     "id": "ko-l30-02"
+    },
+    {
+     "ko": "돈을 모으다",
+     "vi": "tiết kiệm tiền",
+     "id": "ko-l30-03"
+    },
+    {
+     "ko": "꿈",
+     "vi": "ước mơ",
+     "id": "ko-l30-04"
+    },
+    {
+     "ko": "미래",
+     "vi": "tương lai",
+     "id": "ko-l30-05"
+    },
+    {
+     "ko": "졸업하다",
+     "vi": "tốt nghiệp",
+     "id": "ko-l30-06"
+    },
+    {
+     "ko": "취직하다",
+     "vi": "xin được việc",
+     "id": "ko-l30-07"
+    },
+    {
+     "ko": "결혼하다",
+     "vi": "kết hôn",
+     "id": "ko-l30-08"
+    },
+    {
+     "ko": "유학하다",
+     "vi": "du học",
+     "id": "ko-l30-09"
+    },
+    {
+     "ko": "성공하다",
+     "vi": "thành công",
+     "id": "ko-l30-10"
+    },
+    {
+     "ko": "노력하다",
+     "vi": "nỗ lực",
+     "id": "ko-l30-11"
+    },
+    {
+     "ko": "포기하다",
+     "vi": "bỏ cuộc",
+     "id": "ko-l30-12"
+    },
+    {
+     "ko": "목표",
+     "vi": "mục tiêu",
+     "id": "ko-l30-13"
+    },
+    {
+     "ko": "실력",
+     "vi": "năng lực, trình độ",
+     "id": "ko-l30-14"
+    },
+    {
+     "ko": "늘다",
+     "vi": "tăng, tiến bộ",
+     "id": "ko-l30-15"
+    },
+    {
+     "ko": "계속",
+     "vi": "liên tục",
+     "id": "ko-l30-16"
+    },
+    {
+     "ko": "시험에 붙다",
+     "vi": "đỗ kỳ thi",
+     "id": "ko-l30-17"
+    },
+    {
+     "ko": "시험에 떨어지다",
+     "vi": "trượt kỳ thi",
+     "id": "ko-l30-18"
+    },
+    {
+     "ko": "행복하다",
+     "vi": "hạnh phúc",
+     "id": "ko-l30-19"
+    },
+    {
+     "ko": "기쁘다",
+     "vi": "vui mừng",
+     "id": "ko-l30-20"
+    },
+    {
+     "ko": "축하하다",
+     "vi": "chúc mừng",
+     "id": "ko-l30-21"
+    }
+   ],
+   "grammar": [
+    {
+     "pattern": "A/V-(으)면",
+     "explain": "'nếu… thì…'. Không patchim hoặc ㄹ + 면 (가면, 살면), có patchim + 으면 (먹으면). 만약 thường đứng đầu câu để nhấn mạnh.",
+     "examples": [
+      {
+       "ko": "시간이 나면 여행을 가고 싶어요.",
+       "vi": "Nếu có thời gian rảnh, tôi muốn đi du lịch."
+      },
+      {
+       "ko": "매일 연습하면 실력이 늘 거예요.",
+       "vi": "Nếu luyện tập hằng ngày thì trình độ sẽ tiến bộ."
+      },
+      {
+       "ko": "만약 시험에 붙으면 파티를 할 거예요.",
+       "vi": "Nếu đỗ kỳ thi, tôi sẽ mở tiệc."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "비가 오___ 집에 있을 거예요.",
+       "options": [
+        "면",
+        "으면"
+       ],
+       "answer": 0,
+       "vi": "Nếu trời mưa tôi sẽ ở nhà."
+      },
+      {
+       "q": "돈이 많___ 집을 사고 싶어요.",
+       "options": [
+        "으면",
+        "면"
+       ],
+       "answer": 0,
+       "vi": "Nếu có nhiều tiền tôi muốn mua nhà."
+      },
+      {
+       "q": "졸업하___ 한국 회사에 취직하고 싶어요.",
+       "options": [
+        "면",
+        "으면"
+       ],
+       "answer": 0,
+       "vi": "Tốt nghiệp xong tôi muốn vào công ty Hàn."
+      },
+      {
+       "q": "포기하지 마세요. 계속 노력하면 ___ 거예요.",
+       "options": [
+        "성공할",
+        "성공한"
+       ],
+       "answer": 0,
+       "vi": "Đừng bỏ cuộc. Cứ nỗ lực thì sẽ thành công."
+      }
+     ]
+    },
+    {
+     "pattern": "Ôn tập đuôi câu sơ cấp 1",
+     "explain": "-아요/어요 (hiện tại), -았/었어요 (quá khứ), -(으)ㄹ 거예요 (tương lai), -고 싶어요 (muốn), -(으)ㄹ 수 있어요 (có thể), -아야/어야 해요 (phải), -고 있어요 (đang).",
+     "examples": [
+      {
+       "ko": "어제 친구를 만났어요.",
+       "vi": "Hôm qua tôi đã gặp bạn."
+      },
+      {
+       "ko": "내일은 집에서 쉴 거예요.",
+       "vi": "Ngày mai tôi sẽ nghỉ ở nhà."
+      },
+      {
+       "ko": "지금 한국어를 공부하고 있어요.",
+       "vi": "Bây giờ tôi đang học tiếng Hàn."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "지난주에 시험을 ___. (đã thi)",
+       "options": [
+        "봤어요",
+        "볼 거예요"
+       ],
+       "answer": 0,
+       "vi": "Tuần trước tôi đã thi."
+      },
+      {
+       "q": "내년에 한국에 ___. (sẽ du học)",
+       "options": [
+        "유학 갈 거예요",
+        "유학 갔어요"
+       ],
+       "answer": 0,
+       "vi": "Năm sau tôi sẽ đi du học Hàn."
+      },
+      {
+       "q": "한국어로 이메일을 쓸 수 ___.",
+       "options": [
+        "있어요",
+        "해요"
+       ],
+       "answer": 0,
+       "vi": "Tôi có thể viết email bằng tiếng Hàn."
+      },
+      {
+       "q": "시험에 붙었어요? ___! (chúc mừng)",
+       "options": [
+        "축하해요",
+        "미안해요"
+       ],
+       "answer": 0,
+       "vi": "Bạn đỗ rồi à? Chúc mừng!"
+      }
+     ]
+    }
+   ],
+   "dialogue": [
+    {
+     "who": "민수",
+     "ko": "마이 씨, 한국어 공부를 시작한 지 얼마나 됐어요?",
+     "vi": "Mai học tiếng Hàn được bao lâu rồi?"
+    },
+    {
+     "who": "마이",
+     "ko": "삼 개월쯤 됐어요. 이제 간단한 대화를 할 수 있어요.",
+     "vi": "Khoảng 3 tháng rồi. Giờ tôi nói được hội thoại đơn giản."
+    },
+    {
+     "who": "민수",
+     "ko": "정말 실력이 많이 늘었어요! 꿈이 뭐예요?",
+     "vi": "Tiến bộ nhiều thật! Ước mơ của bạn là gì?"
+    },
+    {
+     "who": "마이",
+     "ko": "졸업하면 한국에서 일하고 싶어요. 그래서 매일 열심히 공부하고 있어요.",
+     "vi": "Tốt nghiệp xong tôi muốn làm việc ở Hàn. Vì vậy ngày nào tôi cũng chăm chỉ học."
+    },
+    {
+     "who": "민수",
+     "ko": "계속 노력하면 꼭 성공할 거예요. 화이팅!",
+     "vi": "Cứ nỗ lực tiếp thì nhất định sẽ thành công. Cố lên!"
+    }
+   ]
+  }
+ ]
+}
