@@ -121,3 +121,50 @@ export function useSaveBatch() {
     },
   });
 }
+
+export interface HskkAnswer {
+  id: string;
+  prompt_id: string;
+  content: string;
+  write_seconds: number;
+  created_at: string;
+}
+
+/** Saved HSKK notes, newest first. */
+export function useHskkAnswers() {
+  const user = useUser();
+  return useQuery({
+    queryKey: ['hskk-answers', user.id],
+    queryFn: async (): Promise<HskkAnswer[]> => {
+      const { data, error } = await getSupabase().from('hskk_answers').select('id,prompt_id,content,write_seconds,created_at').order('created_at', { ascending: false }).limit(300);
+      if (error) throw error;
+      return data;
+    },
+  });
+}
+
+export function useSaveHskkAnswer() {
+  const user = useUser();
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: async (a: { prompt_id: string; content: string; write_seconds: number }) => {
+      const { data, error } = await getSupabase().from('hskk_answers').insert(a).select('id,prompt_id,content,write_seconds,created_at').single();
+      if (error) throw error;
+      return data;
+    },
+    onSuccess: (row) => qc.setQueryData<HskkAnswer[]>(['hskk-answers', user.id], (old) => [row, ...(old ?? [])]),
+  });
+}
+
+export function useDeleteHskkAnswer() {
+  const user = useUser();
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: async (id: string) => {
+      const { error } = await getSupabase().from('hskk_answers').delete().eq('id', id);
+      if (error) throw error;
+      return id;
+    },
+    onSuccess: (id) => qc.setQueryData<HskkAnswer[]>(['hskk-answers', user.id], (old) => old?.filter((a) => a.id !== id)),
+  });
+}

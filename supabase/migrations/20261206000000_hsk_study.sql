@@ -43,3 +43,22 @@ create policy hsk_settings_select on public.hsk_settings for select to authentic
 create policy hsk_settings_insert on public.hsk_settings for insert to authenticated with check (user_id = auth.uid());
 create policy hsk_settings_update on public.hsk_settings for update to authenticated using (user_id = auth.uid()) with check (user_id = auth.uid());
 grant select, insert, update on public.hsk_settings to authenticated;
+
+-- HSKK speaking practice without a microphone: the learner types notes for 7 minutes on a prompt
+-- (content/zh/hskk.json). Only saved, never graded.
+create table public.hskk_answers (
+  id            uuid primary key default gen_random_uuid(),
+  user_id       uuid not null default auth.uid() references public.profiles (id) on delete cascade,
+  prompt_id     text not null check (prompt_id ~ '^hskk-[4-6]-[0-9]{2}$'),
+  content       text not null check (char_length(content) <= 5000),
+  -- seconds actually used of the 7-minute typing time (finished early → less)
+  write_seconds int not null check (write_seconds between 0 and 600),
+  created_at    timestamptz not null default now()
+);
+create index hskk_answers_user_idx on public.hskk_answers (user_id, created_at desc);
+
+alter table public.hskk_answers enable row level security;
+create policy hskk_answers_select on public.hskk_answers for select to authenticated using (user_id = auth.uid());
+create policy hskk_answers_insert on public.hskk_answers for insert to authenticated with check (user_id = auth.uid());
+create policy hskk_answers_delete on public.hskk_answers for delete to authenticated using (user_id = auth.uid());
+grant select, insert, delete on public.hskk_answers to authenticated;

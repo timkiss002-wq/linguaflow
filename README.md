@@ -54,6 +54,9 @@ Web học chữ Hán riêng, chuyển qua lại với trang tiếng Anh bằng n
 - 4 cấp trong mỗi lượt (giống ôn từ tiếng Anh: cả nhóm làm cấp 1, rồi cấp 2…): nghe → gõ chữ Hán · nghĩa → gõ, rồi nhìn
   chữ gõ lại · chọn chữ đúng trong câu · điền chữ vào câu. Sai thì phải gõ lại chữ đúng. Lỗi sai quyết định ngày ôn lại
   (cùng cài đặt SM-2 / khoảng cố định với phần tiếng Anh).
+- **Ôn luyện HSKK** (`/zh/hskk`): 55 đề nói theo cấp HSK (HSK4: 30, HSK5: 15, HSK6: 10, `content/zh/hskk.json`), không AI,
+  không micro. 8 phút: 1 phút xem gợi ý (cách triển khai, ý tưởng, từ trong sheet nên dùng) → gợi ý ẩn → 7 phút gõ bài.
+  Hết giờ (hoặc nộp sớm) bài tự lưu vào bảng `hskk_answers`, không chấm điểm. Đề gợi ý hôm nay ưu tiên đề có nhiều từ đã học.
 - Logic: `src/lib/hsk/` (có test). Tiến độ lưu ở Supabase: bảng `hsk_cards`, `hsk_settings`
   (`supabase/migrations/20261206000000_hsk_study.sql`).
 

@@ -229,6 +229,26 @@ isOneToOne: true
       referencedColumns: ["id"]
     }
                   ]
+                },"hskk_answers": {
+                  Row: {
+                    "content": string,"created_at": string,"id": string,"prompt_id": string,"user_id": string,"write_seconds": number
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "content": string,"created_at"?: string,"id"?: string,"prompt_id": string,"user_id"?: string,"write_seconds": number
+                  }
+                  Update: {
+                    "content"?: string,"created_at"?: string,"id"?: string,"prompt_id"?: string,"user_id"?: string,"write_seconds"?: number
+                  }
+                  Relationships: [
+                    {
+      foreignKeyName: "hskk_answers_user_id_fkey"
+      columns: ["user_id"]
+isOneToOne: false
+      referencedRelation: "profiles"
+      referencedColumns: ["id"]
+    }
+                  ]
                 },"hsk_words": {
                   Row: {
                     "level_v2": number | null,"level_v3": number | null,"meaning_en": string | null,"pinyin": string,"word": string

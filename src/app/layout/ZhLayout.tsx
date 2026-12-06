@@ -1,4 +1,4 @@
-import { BookA, Sun, X } from 'lucide-react';
+import { BookA, MessagesSquare, Sun, X } from 'lucide-react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import { Logo, LogoMark } from '@/components/Logo';
 import { Button } from '@/components/ui/button';
@@ -7,23 +7,24 @@ import { SiteSwitch } from './SiteSwitch';
 import { UserMenu } from './UserMenu';
 
 /**
- * The Chinese site (/zh): its own menu — Hôm nay (review + new words) and Từ vựng (the HSK4–6 list) — and the same
+ * The Chinese site (/zh): its own menu — Hôm nay (review + new words), Từ vựng (the HSK4–6 list) and HSKK (speaking prompts, typed) — and the same
  * EN / 中文 switch as the English site. Practising (/zh/hoc) is a focus page with only a way out.
  */
 const ITEMS = [
   { to: '/zh', label: 'Hôm nay', hint: 'Ôn từ đến hạn và học từ mới', icon: Sun, end: true },
   { to: '/zh/tu-vung', label: 'Từ vựng', hint: 'Danh sách HSK4 – HSK6', icon: BookA, end: false },
+  { to: '/zh/hskk', label: 'HSKK', hint: 'Ôn luyện nói HSKK: 1 phút gợi ý + 7 phút gõ bài', icon: MessagesSquare, end: false },
 ];
 
 export function ZhLayout() {
   const { pathname } = useLocation();
-  if (pathname.startsWith('/zh/hoc')) {
+  if (pathname.startsWith('/zh/hoc') || pathname.startsWith('/zh/hskk/lam/')) {
     return (
       <div className="min-h-screen" data-site="zh">
         <header className="sticky top-0 z-40 flex h-14 items-center justify-between border-b bg-background/90 px-4 backdrop-blur sm:px-6">
           <Logo to="/zh" />
           <Button asChild variant="ghost" size="sm">
-            <Link to="/zh" aria-label="Thoát chế độ tập trung">
+            <Link to={pathname.startsWith('/zh/hskk') ? '/zh/hskk' : '/zh'} aria-label="Thoát chế độ tập trung">
               <X /> Thoát
             </Link>
           </Button>
