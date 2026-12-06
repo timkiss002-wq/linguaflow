@@ -5,6 +5,7 @@ import vocabJson from '../../../content/roadmap/vocab.json';
 import writingJson from '../../../content/roadmap/writing-weeks.json';
 import svoJson from '../../../content/svo.json';
 import speakingJson from '../../../content/speaking/topics.json';
+import { tipsDay } from '@/lib/exam/tips';
 import { EXAM_DAY, MOCKS, SPEAKING_TOPICS, WRITING_REDO_DAYS, essayOn, inExam, phraseGroupOn, speakingOn, type SpeakingDay } from '@/lib/exam/schedule';
 import type { Pos } from '@/lib/vocab/pos';
 
@@ -62,6 +63,7 @@ export type TaskKind =
   | 'exam-mock'
   | 'exam-speaking'
   | 'exam-phrases'
+  | 'exam-tips'
   | 'reading-skill'
   | 'reading-part'
   | 'writing-frame'
@@ -473,6 +475,14 @@ function build(): Day[] {
           minutes: 15,
           href: `/cum-tu/hom-nay/${date}`,
           exam: { phrases: ph },
+          gated: true,
+        });
+      if (tipsDay(date))
+        add('exam-tips', {
+          title: 'Ôn thi · 7 mẹo Writing',
+          detail: 'Ví dụ giả định, paraphrase bằng đổi cấu trúc, động từ xu hướng, ý phản biện "nhưng nếu…", số xấp xỉ, bị động, danh từ hoá: 9 câu mới + câu sai hôm trước. Sai phải gõ lại ngay.',
+          minutes: 15,
+          href: `/on-thi/meo-writing/${date}`,
           gated: true,
         });
     };
