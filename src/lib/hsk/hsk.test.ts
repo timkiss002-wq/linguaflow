@@ -141,20 +141,39 @@ describe('listening homophones', () => {
   });
 });
 
-describe('typing practice (like the English notebook)', () => {
-  it('queues 15 words: wrong last time, then never typed in sheet order, then least recent; skips level 4', async () => {
-    const { buildQueue, afterTyping, exerciseFor } = await import('./typing');
+describe('typing practice on the forgetting curve', () => {
+  const now = new Date('2026-12-10T12:00:00Z');
+  const typed = (id: string, level: number, streak: number, hoursAgo: number) => ({ word_id: id, typing_level: level, typing_streak: streak, last_typed_at: new Date(now.getTime() - hoursAgo * 3_600_000).toISOString() });
+
+  it('estimates recall that fades with time and lasts longer after right answers in a row', async () => {
+    const { retention } = await import('./typing');
+    expect(retention(undefined, undefined, now)).toBe(0);
+    const fresh = retention(typed('a', 1, 1, 1), undefined, now);
+    const later = retention(typed('a', 1, 1, 48), undefined, now);
+    const strong = retention(typed('a', 4, 5, 48), undefined, now);
+    expect(fresh).toBeGreaterThan(0.9);
+    expect(later).toBeLessThan(0.1);
+    expect(strong).toBeGreaterThan(0.75);
+    // a review on Hôm nay counts as practice; forgetting it in review shortens the memory
+    const reviewed = { interval_days: 6, lapses: 0, last_reviewed_at: new Date(now.getTime() - 86_400_000).toISOString() };
+    expect(retention(undefined, reviewed, now)).toBeCloseTo(Math.exp(-1 / 6), 5);
+    expect(retention(undefined, { ...reviewed, lapses: 2 }, now)).toBeLessThan(retention(undefined, reviewed, now));
+  });
+
+  it('queues the 15 words most likely forgotten, in random order; strong words come back once they fade', async () => {
+    const { buildQueue } = await import('./typing');
     const pool = h4.slice(0, 40);
-    const state = new Map([
-      ['h4-0005', { word_id: 'h4-0005', typing_level: 1, typing_streak: 0, last_typed_at: '2026-12-06T01:00:00Z' }],
-      ['h4-0001', { word_id: 'h4-0001', typing_level: 4, typing_streak: 4, last_typed_at: '2026-12-06T01:00:00Z' }],
-    ]);
-    const q = buildQueue(pool, state);
-    expect(q).toHaveLength(15);
-    expect(q[0]!.id).toBe('h4-0005');
-    expect(q.map((w) => w.id)).not.toContain('h4-0001');
-    expect(q[1]!.id).toBe('h4-0002');
+    const state = new Map(pool.map((w, i) => [w.id, typed(w.id, 4, 6, i < 30 ? 1 : 24 * 60)]));
+    // 30 words typed an hour ago at level 4 are remembered; 10 typed 60 days ago have faded
+    const q = buildQueue(pool, state, { now, seed: 1 });
+    expect(q.map((w) => w.id).sort()).toEqual(pool.slice(30).map((w) => w.id).sort());
+    expect(q.map((w) => w.id)).not.toEqual(pool.slice(30).map((w) => w.id));
+    expect(buildQueue(h4.slice(0, 40), new Map(), { now, seed: 2 })).toHaveLength(15);
     expect(buildQueue(pool, state, { ids: ['h4-0003', 'h4-0001'] }).map((w) => w.id)).toEqual(['h4-0003', 'h4-0001']);
+  });
+
+  it('moves the typing level and picks harder exercises as it rises', async () => {
+    const { afterTyping, exerciseFor } = await import('./typing');
     expect(afterTyping(undefined, 'x', true).typing_level).toBe(1);
     expect(afterTyping({ word_id: 'x', typing_level: 2, typing_streak: 2, last_typed_at: null }, 'x', false)).toMatchObject({ typing_level: 1, typing_streak: 0 });
     expect(['listen', 'meaning', 'copy', 'cloze'].map((_, l) => exerciseFor(h4[1]!, l).mode)).toEqual(['listen', 'meaning', 'copy', 'cloze']);

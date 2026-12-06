@@ -5,8 +5,8 @@ import type { HskWord } from './words';
 
 /**
  * "Luyện gõ từ" of the word list, the same as the English notebook: one word at a time, 15 a round, and each word
- * has a typing level 0–4 shown as four dots. A right first answer moves the level up one, a wrong one down one; at 4
- * the word leaves typing practice. The exercise gets harder with the level, in the learner's order:
+ * has a typing level 0–4 shown as four dots. A right first answer moves the level up one, a wrong one down one.
+ * Which words come up follows the forgetting curve (see retention). The exercise gets harder with the level, in the learner's order:
  * listen → meaning → look at the characters → fill the gap in an example.
  */
 export type TypingMode = 'listen' | 'meaning' | 'copy' | 'cloze';
@@ -31,29 +31,71 @@ export const QUEUE_SIZE = 15;
 export const MAX_PICKED = 50;
 
 /**
- * Practice queue, like the English notebook: picked words keep their order (up to 50). Otherwise words still being
- * learnt (level < 4): answered wrong last time first, then never practised (in the sheet's order), then the least
- * recently practised — 15 a round.
+ * Forgetting curve: how likely the learner still types a word right now, R = e^(−t / S).
+ * t = time since the word was last practised (typed here or reviewed on Hôm nay); S = how long its memory lasts,
+ * the longer of: the review interval, and a typing stability that doubles with each right answer in a row
+ * (½ day, 1, 2, 4, 8 … days; 6 hours after a mistake). Each time the word was forgotten in review cuts S.
+ * A word never practised at all has R = 0.
  */
-export function buildQueue(pool: HskWord[], state: Map<string, TypingState>, opts: { ids?: string[]; limit?: number } = {}): HskWord[] {
+export interface ReviewInfo {
+  interval_days: number;
+  lapses: number;
+  last_reviewed_at: string | null;
+}
+
+const DAY = 86_400_000;
+
+export function stabilityDays(t: TypingState | undefined, c: ReviewInfo | undefined): number {
+  const typing = !t?.last_typed_at ? 0 : t.typing_streak === 0 ? 0.25 : 0.5 * 2 ** Math.min(t.typing_streak - 1, 8);
+  const review = c?.last_reviewed_at ? Math.max(c.interval_days, 0.25) : 0;
+  return Math.max(typing, review) / (1 + 0.3 * (c?.lapses ?? 0));
+}
+
+export function retention(t: TypingState | undefined, c: ReviewInfo | undefined, now = new Date()): number {
+  const last = Math.max(t?.last_typed_at ? Date.parse(t.last_typed_at) : 0, c?.last_reviewed_at ? Date.parse(c.last_reviewed_at) : 0);
+  const s = stabilityDays(t, c);
+  if (!last || s <= 0) return 0;
+  const days = Math.max(0, now.getTime() - last) / DAY;
+  return Math.exp(-days / s);
+}
+
+/** Below this the word is worth typing again (about 1 in 5 chance of a slip). */
+export const RECALL_TARGET = 0.8;
+
+function rng(seed: number) {
+  let x = seed >>> 0 || 1;
+  return () => ((x = (Math.imul(x ^ (x >>> 15), 2246822507) + 0x9e3779b9) >>> 0) / 4294967296);
+}
+
+/**
+ * Practice queue on the forgetting curve: the 15 words most likely forgotten right now (lowest R), with a little
+ * randomness so equal words mix, then shown in random order. Words at typing level 4 come back too once their R drops
+ * below 80 %. Picked words keep their order (up to 50).
+ */
+export function buildQueue(
+  pool: HskWord[],
+  state: Map<string, TypingState>,
+  opts: { ids?: string[]; limit?: number; cards?: Map<string, ReviewInfo>; now?: Date; seed?: number } = {},
+): HskWord[] {
   if (opts.ids?.length) {
     const byId = new Map(pool.map((w) => [w.id, w]));
     return opts.ids.map((id) => byId.get(id)).filter((w): w is HskWord => Boolean(w)).slice(0, MAX_PICKED);
   }
-  const s = (w: HskWord) => state.get(w.id);
-  const rank = (w: HskWord) => {
-    const t = s(w);
-    return t?.last_typed_at && t.typing_streak === 0 ? 0 : !t?.last_typed_at ? 1 : 2;
-  };
-  return pool
-    .filter((w) => (s(w)?.typing_level ?? 0) < 4)
-    .sort((a, b) => {
-      const r = rank(a) - rank(b);
-      if (r) return r;
-      if (rank(a) === 1) return a.id.localeCompare(b.id);
-      return (s(a)?.last_typed_at ?? '').localeCompare(s(b)?.last_typed_at ?? '');
-    })
-    .slice(0, opts.limit ?? QUEUE_SIZE);
+  const now = opts.now ?? new Date();
+  const rand = rng(opts.seed ?? now.getTime());
+  const scored = pool
+    .map((w) => ({ w, r: retention(state.get(w.id), opts.cards?.get(w.id), now), level: state.get(w.id)?.typing_level ?? 0 }))
+    .filter((x) => x.level < 4 || x.r < RECALL_TARGET)
+    // ±0.05 jitter: words about as likely forgotten come in a random mix
+    .map((x) => ({ ...x, key: x.r + (rand() - 0.5) * 0.1 }))
+    .sort((a, b) => a.key - b.key)
+    .slice(0, opts.limit ?? QUEUE_SIZE)
+    .map((x) => x.w);
+  for (let i = scored.length - 1; i > 0; i--) {
+    const j = Math.floor(rand() * (i + 1));
+    [scored[i], scored[j]] = [scored[j]!, scored[i]!];
+  }
+  return scored;
 }
 
 export interface Exercise {

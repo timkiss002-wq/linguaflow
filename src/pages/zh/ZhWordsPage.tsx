@@ -11,7 +11,7 @@ import { Skeleton } from '@/components/ui/skeleton';
 import { useSpeech } from '@/features/audio/useSpeech';
 import { Annotated } from '@/features/hsk/Annotated';
 import { useHskBook, useHskCards, useHskReviewInputs, useHskSettings, useSaveReviewInput, useUpdateHskSettings, type HskReviewInput } from '@/features/hsk/api';
-import { MAX_PICKED } from '@/lib/hsk/typing';
+import { MAX_PICKED, RECALL_TARGET, retention } from '@/lib/hsk/typing';
 import { CheckBadge } from '@/features/vocabulary/ReviewCell';
 import { StatusBadge, TypingDots } from '@/features/vocabulary/TypingDots';
 import { toPinyin } from '@/lib/chinese/pinyin';
@@ -263,6 +263,7 @@ export default function ZhWordsPage() {
                 <th className="min-w-36 p-2">Ôn từ vựng</th>
                 <th className="w-20 p-2">Check</th>
                 <th className="w-20 p-2">Typing</th>
+                <th className="w-16 p-2" title="Độ nhớ ước tính lúc này theo đường cong quên (từ lần luyện gõ / ôn gần nhất)">Nhớ</th>
                 <th className="w-24 p-2">Status</th>
                 <th className="w-28 whitespace-nowrap p-2">Ôn tiếp</th>
                 <th className="w-14 p-2 text-right">Quên</th>
@@ -312,6 +313,9 @@ export default function ZhWordsPage() {
                       <td className="p-2">
                         <TypingDots level={inputById.get(w.id)?.typing_level ?? 0} />
                       </td>
+                      <td className="p-2">
+                        <RecallCell r={retention(inputById.get(w.id), c, now)} />
+                      </td>
                       <td className="p-2">{st === 'none' ? <span className="rounded px-1.5 py-0.5 text-xs font-medium text-muted-foreground">Chưa học</span> : <StatusBadge status={st} />}</td>
                       <td className={cn('whitespace-nowrap p-2 text-xs tabular-nums', next === 'Đến hạn' ? 'font-semibold text-destructive' : 'text-muted-foreground')}>{next}</td>
                       <td className={cn('p-2 text-right tabular-nums', c && c.lapses > 0 ? 'font-semibold text-destructive' : 'text-muted-foreground')}>{c ? c.lapses : '—'}</td>
@@ -319,7 +323,7 @@ export default function ZhWordsPage() {
                     {isOpen && (
                       <tr className="bg-muted/20">
                         <td colSpan={3} />
-                        <td colSpan={10} className="space-y-3 p-3">
+                        <td colSpan={11} className="space-y-3 p-3">
                           <div className="flex flex-wrap items-center gap-2">
                             <Button variant="outline" size="sm" asChild>
                               <Link to={practiceHref([w.id])}>
@@ -405,5 +409,15 @@ function ReviewInput({ word, saved }: { word: HskWord; saved: HskReviewInput | u
       placeholder="gõ lại chữ Hán…"
       className="w-full min-w-28 rounded border border-transparent bg-transparent px-1.5 py-1 text-base hover:border-input focus:border-primary focus:bg-background focus:outline-none"
     />
+  );
+}
+
+/** Estimated chance of typing the word right now (forgetting curve); red below 80 % = due for typing practice. */
+function RecallCell({ r }: { r: number }) {
+  const pct = Math.round(r * 100);
+  return (
+    <span className={cn('text-xs font-medium tabular-nums', r >= 0.9 ? 'text-success' : r >= RECALL_TARGET ? 'text-warning' : 'text-destructive')} title={r < RECALL_TARGET ? 'Sắp quên — sẽ vào lượt luyện gõ' : 'Còn nhớ tốt'}>
+      {pct}%
+    </span>
   );
 }
