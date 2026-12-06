@@ -36,7 +36,7 @@ export default function ZhHomePage() {
             <li>Mỗi ngày {DEFAULT_HSK_SETTINGS.daily_new} từ mới theo đúng thứ tự trong sheet của bạn, học {BATCH} từ một lượt.</li>
             <li>5 bước: nghe → gõ chữ Hán · xem nghĩa tiếng Việt → gõ · nhìn chữ Hán → gõ lại đúng chữ đó · chọn chữ đúng trong câu · điền chữ vào câu.</li>
             <li>
-              {SEEDED} từ HSK4 đầu tiên (爱情 → {book.data.byId.get(`h4-0${SEEDED}`)?.hz}) coi như đã học: vào ôn luôn, mỗi ngày 20 từ trong 10 ngày. Từ mới bắt đầu từ từ thứ {SEEDED + 1}.
+              {SEEDED} từ HSK4 đầu tiên (爱情 → {book.data.byId.get(`h4-${String(SEEDED).padStart(4, '0')}`)?.hz}) coi như đã học: vào ôn luôn, mỗi ngày 20 từ trong {Math.ceil(SEEDED / 20)} ngày. Từ mới bắt đầu từ từ thứ {SEEDED + 1}.
             </li>
             <li>Học xong 20 từ mà còn muốn học thì bấm “Mở khóa thêm” để lấy 20 từ của ngày hôm sau.</li>
           </ul>

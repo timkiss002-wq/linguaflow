@@ -69,6 +69,6 @@ export function makeBook(all: HskWord[]): HskBook {
   return { all, byId: new Map(all.map((w) => [w.id, w])), count };
 }
 
-/** The first 200 HSK4 words were studied before the site existed: they start in review, not as new words. */
-export const SEEDED = 200;
+/** The first 100 HSK4 words were learnt before the site existed: they start in review, not as new words. */
+export const SEEDED = 100;
 export const seededIds = (b: HskBook) => b.all.filter((w) => levelOf(w.id) === 4 && indexOf(w.id) <= SEEDED).map((w) => w.id);

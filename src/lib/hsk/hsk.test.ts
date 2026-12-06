@@ -55,14 +55,14 @@ describe('HSK content', () => {
 
 describe('today', () => {
   const now = new Date('2026-12-06T10:00:00');
-  it('seeds the first 200 HSK4 words, 20 due per day', () => {
+  it('seeds the first 100 HSK4 words, 20 due per day', () => {
     const rows = seedRows(book, now);
-    expect(rows).toHaveLength(200);
+    expect(rows).toHaveLength(100);
     expect(rows[0]!.word_id).toBe('h4-0001');
-    expect(rows[199]!.word_id).toBe('h4-0200');
+    expect(rows[99]!.word_id).toBe('h4-0100');
     const t = today(book, rows as HskCard[], DEFAULT_HSK_SETTINGS, now);
     expect(t.due).toHaveLength(20);
-    expect(t.nextNew[0]).toBe('h4-0201');
+    expect(t.nextNew[0]).toBe('h4-0101');
     expect(t.nextNew).toHaveLength(20);
   });
 

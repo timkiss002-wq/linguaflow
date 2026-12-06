@@ -66,6 +66,12 @@ export function today(book: HskBook, cards: HskCard[], settings: HskSettings, no
   return { due, newLeft, newAllowed, newDone, nextNew, reviewedToday };
 }
 
+/** Today's new words taken from one level only (the word list's "Thêm 20 từ" on the HSK5 tab starts HSK5). */
+export function nextNewInLevel(book: HskBook, cards: HskCard[], level: HskLevel, count: number): string[] {
+  const started = new Set(cards.map((c) => c.word_id));
+  return book.all.filter((w) => levelOf(w.id) === level && !started.has(w.id)).slice(0, Math.max(0, count)).map((w) => w.id);
+}
+
 /** Settings after "unlock 20 more" (adds to today's extra; an old day's extra no longer counts). */
 export function unlockMore(settings: HskSettings, now = new Date()): HskSettings {
   const day = localDay(now);

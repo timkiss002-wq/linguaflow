@@ -1,19 +1,25 @@
 import { CheckCircle2 } from 'lucide-react';
 import { useRef } from 'react';
-import { Link, Navigate, useNavigate, useParams } from 'react-router-dom';
+import { Link, Navigate, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { EmptyState } from '@/components/EmptyState';
 import { ErrorState } from '@/components/ErrorState';
 import { Button } from '@/components/ui/button';
 import { Skeleton } from '@/components/ui/skeleton';
 import { useHskBook, useHskCards, useHskSettings } from '@/features/hsk/api';
 import { HskSession } from '@/features/hsk/HskSession';
-import { today } from '@/lib/hsk/plan';
+import { nextNewInLevel, today } from '@/lib/hsk/plan';
+import { LEVELS, type HskLevel } from '@/lib/hsk/words';
 
-/** /zh/hoc/on = review the words due, /zh/hoc/moi = today's new words (10 per batch). */
+/**
+ * /zh/hoc/on = review the words due, /zh/hoc/moi = today's new words (10 per batch);
+ * /zh/hoc/moi?level=5 = new words of that level only (from the word list's "Thêm 20 từ"), back to the word list after.
+ */
 export default function ZhStudyPage() {
   const { kind } = useParams();
   const isNew = kind === 'moi';
   const navigate = useNavigate();
+  const [params] = useSearchParams();
+  const level = LEVELS.find((l) => String(l) === params.get('level')) as HskLevel | undefined;
   const book = useHskBook();
   const cards = useHskCards();
   const settings = useHskSettings();
@@ -28,7 +34,7 @@ export default function ZhStudyPage() {
 
   if (!ids.current) {
     const t = today(book.data, cards.data, settings.data);
-    ids.current = isNew ? t.nextNew : t.due;
+    ids.current = isNew ? (level ? nextNewInLevel(book.data, cards.data, level, t.newLeft) : t.nextNew) : t.due;
   }
   const list = ids.current;
 
@@ -46,5 +52,5 @@ export default function ZhStudyPage() {
       />
     );
 
-  return <HskSession book={book.data} ids={list} cards={cards.data} isNew={isNew} onDone={() => navigate('/zh')} />;
+  return <HskSession book={book.data} ids={list} cards={cards.data} isNew={isNew} onDone={() => navigate(level ? '/zh/tu-vung' : '/zh')} />;
 }
