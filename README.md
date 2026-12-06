@@ -42,6 +42,21 @@ kiểm tra trình độ thích ứng cũ đã được bỏ (đường dẫn cũ
 - **Kiểm tra trình độ** (`/lo-trinh/kiem-tra`): bài làm ngày 14/11/2026, làm lại 10/01 và 07/03, so với lần đầu.
 - Logic lộ trình: `src/lib/roadmap/plan.ts` (thuần, có test), tiến độ: `src/lib/roadmap/progress.ts` (lưu trong trình duyệt).
 
+## Trang tiếng Trung (`/zh`, 12/2026)
+
+Web học chữ Hán riêng, chuyển qua lại với trang tiếng Anh bằng nút **EN / 中文** trên thanh bên trái.
+
+- Từ vựng: HSK4 (600), HSK5 (1.295), HSK6 (2.513) lấy từ sheet `HSK_练习.xlsx` của người học, đúng thứ tự
+  (`content/zh/hsk{4,5,6}.json`). Mỗi từ HSK4 có 2 câu ví dụ mới, chỉ dùng từ HSK1–4 trong sheet + từ HSK1–3 cơ bản;
+  từ ngoài danh sách có ghi chú ngay sau từ: 上海（Shànghǎi – Thượng Hải）. HSK5/6 chưa có câu ví dụ.
+- Mỗi ngày 20 từ mới (đổi được), học 10 từ một lượt; “Mở khóa thêm” lấy 20 từ của ngày hôm sau. 200 từ HSK4 đầu tiên
+  vào ôn ngay (20 từ/ngày trong 10 ngày).
+- 4 cấp trong mỗi lượt (giống ôn từ tiếng Anh: cả nhóm làm cấp 1, rồi cấp 2…): nghe → gõ chữ Hán · nghĩa → gõ, rồi nhìn
+  chữ gõ lại · chọn chữ đúng trong câu · điền chữ vào câu. Sai thì phải gõ lại chữ đúng. Lỗi sai quyết định ngày ôn lại
+  (cùng cài đặt SM-2 / khoảng cố định với phần tiếng Anh).
+- Logic: `src/lib/hsk/` (có test). Tiến độ lưu ở Supabase: bảng `hsk_cards`, `hsk_settings`
+  (`supabase/migrations/20261206000000_hsk_study.sql`).
+
 LinguaFlow is a web app for learning **English** and **Chinese (Simplified, with Pinyin, HSK 3–6)** by
 dictation: listen to one sentence read aloud, type what you hear, and see exactly what you
 missed. Saved words are reviewed later as flashcards with spaced repetition.

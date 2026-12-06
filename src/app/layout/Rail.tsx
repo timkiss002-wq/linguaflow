@@ -3,6 +3,7 @@ import { LogoMark } from '@/components/Logo';
 import { useDueToday } from '@/features/dashboard/api';
 import { cn } from '@/lib/utils';
 import { sectionFor, SECTIONS } from './nav';
+import { SiteSwitch } from './SiteSwitch';
 import { UserMenu } from './UserMenu';
 
 /**
@@ -18,6 +19,9 @@ export function Rail() {
       <NavLink to="/dashboard" aria-label="LinguaFlow — Hôm nay" className="mb-4 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
         <LogoMark className="size-9" />
       </NavLink>
+      <div className="mb-4">
+        <SiteSwitch vertical />
+      </div>
       <nav aria-label="Menu chính" className="flex flex-1 flex-col items-center gap-1.5">
         {SECTIONS.map((s) => {
           const on = active === s.id;

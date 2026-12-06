@@ -189,6 +189,46 @@ isOneToOne: false
                   Relationships: [
                     
                   ]
+                },"hsk_cards": {
+                  Row: {
+                    "created_at": string,"due_at": string,"ease_factor": number,"interval_days": number,"lapses": number,"last_reviewed_at": string | null,"learned_on": string,"repetitions": number,"source": string,"status": string,"user_id": string,"word_id": string
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "created_at"?: string,"due_at"?: string,"ease_factor"?: number,"interval_days"?: number,"lapses"?: number,"last_reviewed_at"?: string | null,"learned_on": string,"repetitions"?: number,"source"?: string,"status"?: string,"user_id"?: string,"word_id": string
+                  }
+                  Update: {
+                    "created_at"?: string,"due_at"?: string,"ease_factor"?: number,"interval_days"?: number,"lapses"?: number,"last_reviewed_at"?: string | null,"learned_on"?: string,"repetitions"?: number,"source"?: string,"status"?: string,"user_id"?: string,"word_id"?: string
+                  }
+                  Relationships: [
+                    {
+      foreignKeyName: "hsk_cards_user_id_fkey"
+      columns: ["user_id"]
+isOneToOne: false
+      referencedRelation: "profiles"
+      referencedColumns: ["id"]
+    }
+                  ]
+                },"hsk_settings": {
+                  Row: {
+                    "bonus": number,"bonus_day": string | null,"daily_new": number,"updated_at": string,"user_id": string
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "bonus"?: number,"bonus_day"?: string | null,"daily_new"?: number,"updated_at"?: string,"user_id"?: string
+                  }
+                  Update: {
+                    "bonus"?: number,"bonus_day"?: string | null,"daily_new"?: number,"updated_at"?: string,"user_id"?: string
+                  }
+                  Relationships: [
+                    {
+      foreignKeyName: "hsk_settings_user_id_fkey"
+      columns: ["user_id"]
+isOneToOne: true
+      referencedRelation: "profiles"
+      referencedColumns: ["id"]
+    }
+                  ]
                 },"hsk_words": {
                   Row: {
                     "level_v2": number | null,"level_v3": number | null,"meaning_en": string | null,"pinyin": string,"word": string
