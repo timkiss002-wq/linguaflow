@@ -8,6 +8,7 @@ import { Card } from '@/components/ui/card';
 import { Skeleton } from '@/components/ui/skeleton';
 import { useKoCards } from '@/features/ko/api';
 import { localDay } from '@/lib/hsk/plan';
+import { isCourseId } from '@/lib/ko/course';
 import { ITEMS, LESSONS, lessonItems } from '@/lib/ko/hangul';
 import { cn } from '@/lib/utils';
 
@@ -17,14 +18,15 @@ export default function KoHomePage() {
   if (cards.error) return <ErrorState error={cards.error} onRetry={() => void cards.refetch()} />;
   if (!cards.data) return <Skeleton className="h-96" />;
 
+  const hangul = cards.data.filter((c) => !isCourseId(c.word_id));
   const now = new Date();
-  const byId = new Map(cards.data.map((c) => [c.word_id, c]));
-  const due = cards.data.filter((c) => new Date(c.due_at) <= now);
+  const byId = new Map(hangul.map((c) => [c.word_id, c]));
+  const due = hangul.filter((c) => new Date(c.due_at) <= now);
   const start = new Date(`${localDay(now)}T00:00:00`).getTime();
-  const reviewedToday = cards.data.filter((c) => c.last_reviewed_at && Date.parse(c.last_reviewed_at) >= start).length;
+  const reviewedToday = hangul.filter((c) => c.last_reviewed_at && Date.parse(c.last_reviewed_at) >= start).length;
   const lessonDone = (n: number) => lessonItems(n).every((i) => byId.has(i.id));
   const nextLesson = LESSONS.find((l) => !lessonDone(l.n));
-  const mastered = cards.data.filter((c) => c.status === 'mastered').length;
+  const mastered = hangul.filter((c) => c.status === 'mastered').length;
 
   return (
     <div className="space-y-6">
@@ -51,15 +53,15 @@ export default function KoHomePage() {
               </Link>
             </Button>
           ) : (
-            <p className="mt-auto rounded-lg bg-success/10 px-3 py-2 text-sm text-success">{cards.data.length ? 'Xong phần ôn hôm nay.' : 'Học bài 1 để bắt đầu.'}</p>
+            <p className="mt-auto rounded-lg bg-success/10 px-3 py-2 text-sm text-success">{hangul.length ? 'Xong phần ôn hôm nay.' : 'Học bài 1 để bắt đầu.'}</p>
           )}
         </Card>
 
         <Card className="flex flex-col gap-4 p-6" data-testid="ko-next">
           <div className="flex items-start gap-4">
-            <ProgressRing value={cards.data.length} max={ITEMS.length} size={72}>
+            <ProgressRing value={hangul.length} max={ITEMS.length} size={72}>
               <span className="text-sm font-semibold tabular-nums">
-                {cards.data.length}/{ITEMS.length}
+                {hangul.length}/{ITEMS.length}
               </span>
             </ProgressRing>
             <div>
@@ -83,6 +85,18 @@ export default function KoHomePage() {
           )}
         </Card>
       </div>
+
+      <Card className="flex flex-wrap items-center justify-between gap-3 border-primary/30 bg-primary/5 p-5">
+        <div>
+          <h2 className="font-semibold">Sơ cấp 1 · 30 bài</h2>
+          <p className="text-sm text-muted-foreground">{nextLesson ? 'Học xong Hangul rồi chuyển sang đây: từ vựng, ngữ pháp, hội thoại.' : 'Đã xong Hangul — học tiếp sơ cấp 1 mỗi ngày 15–20 phút.'}</p>
+        </div>
+        <Button asChild variant={nextLesson ? 'outline' : 'default'}>
+          <Link to="/ko/so-cap">
+            Mở sơ cấp 1 <ArrowRight />
+          </Link>
+        </Button>
+      </Card>
 
       <Card className="p-0">
         <h2 className="border-b px-4 py-3 font-semibold">Các bài học</h2>
