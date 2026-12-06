@@ -36,7 +36,7 @@ interface Answer {
 const realEnter = (e: ReactKeyboardEvent) => e.key === 'Enter' && !e.nativeEvent.isComposing && e.keyCode !== 229;
 
 /**
- * Learn or review words 10 at a time: four rounds over the batch (listen → meaning → choose → gap).
+ * Learn or review words 10 at a time: five rounds over the batch (listen → meaning → copy → choose → gap).
  * Each finished batch is saved; stopping halfway keeps the batches already done.
  */
 export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook; ids: string[]; cards: HskCard[]; isNew: boolean; onDone: () => void }) {
@@ -75,8 +75,8 @@ export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook;
   const totalSteps = practice.reduce((n, c) => n + STEPS.filter((s) => hasStep(c, s)).length, 0);
   const doneSteps = Object.values(marks).reduce((n, m) => n + m.length, 0);
   const word = card?.word;
-  // a wrong answer is copied once correctly; level 2 is always copied ("nhìn chữ Hán gõ lại")
-  const mustCopy = Boolean(answer && (answer.mark === 'wrong' || round?.step === 'meaning'));
+  // a wrong answer is copied once correctly before going on
+  const mustCopy = Boolean(answer && answer.mark === 'wrong');
   const ready = Boolean(answer && (!mustCopy || copied));
 
   const say = (text: string, key = text) => void speech.play(`hsk:${key}`, text, 0.85);
@@ -183,7 +183,7 @@ export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook;
               <li key={s} className="flex items-center gap-1">
                 {i > 0 && <ArrowRight className="size-3 text-muted-foreground" aria-hidden />}
                 <span className={cn('rounded-full px-2.5 py-0.5 text-xs font-medium', at ? 'bg-primary text-primary-foreground' : past ? 'bg-accent text-accent-foreground' : idx < 0 ? 'bg-muted text-muted-foreground/50 line-through' : 'bg-muted text-muted-foreground')} aria-current={at ? 'step' : undefined} title={idx < 0 ? 'Nhóm này chưa có câu ví dụ' : undefined}>
-                  Cấp {STEP_INFO[s].level}
+                  Bước {STEP_INFO[s].level}
                 </span>
               </li>
             );
@@ -199,7 +199,7 @@ export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook;
       <Card className="space-y-5 p-6 sm:p-8" data-testid="hsk-card" data-step={round.step}>
         <div className="space-y-3 text-center">
           <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
-            Cấp {info.level} · {info.title}
+            Bước {info.level} · {info.title}
           </p>
 
           {round.step === 'listen' && (
@@ -208,6 +208,16 @@ export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook;
             </Button>
           )}
           {round.step === 'meaning' && <p className="text-2xl font-semibold sm:text-3xl">{word.vi}</p>}
+          {round.step === 'copy' && (
+            <div className="space-y-1">
+              <p className="text-6xl font-bold tracking-wide" lang="zh">
+                {word.hz}
+              </p>
+              <p className="text-muted-foreground">
+                {word.py} · {word.vi}
+              </p>
+            </div>
+          )}
           {sentence && (
             <div className="space-y-2">
               <p className="text-2xl leading-relaxed sm:text-3xl" lang="zh">
@@ -289,7 +299,7 @@ export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook;
         {mustCopy && !copied && (
           <div className="space-y-2 rounded-xl border border-dashed p-4">
             <p className="flex items-center gap-1.5 text-sm font-medium">
-              <Eye className="size-4" /> {answer?.mark === 'wrong' ? 'Nhìn chữ đúng rồi gõ lại một lần' : 'Nhìn chữ Hán, gõ lại một lần'}
+              <Eye className="size-4" /> Nhìn chữ đúng rồi gõ lại một lần
             </p>
             <div className="flex gap-2">
               <Input
@@ -342,7 +352,7 @@ function Preview({ words, batch, batches, onSay, onStart }: { words: HskWord[]; 
           Nhóm {batch + 1}/{batches}
         </p>
         <h2 className="text-xl font-semibold">Xem qua {words.length} từ mới</h2>
-        <p className="text-sm text-muted-foreground">Nhìn kỹ mặt chữ, bấm loa để nghe. Sau đó luyện qua 4 cấp.</p>
+        <p className="text-sm text-muted-foreground">Nhìn kỹ mặt chữ, bấm loa để nghe. Sau đó luyện qua 5 bước.</p>
       </div>
       <Card className="divide-y p-0">
         {words.map((w) => (
