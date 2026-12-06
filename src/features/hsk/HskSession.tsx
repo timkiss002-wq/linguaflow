@@ -39,7 +39,8 @@ const realEnter = (e: ReactKeyboardEvent) => e.key === 'Enter' && !e.nativeEvent
  * Learn or review words 10 at a time: five rounds over the batch (listen → meaning → copy → choose → gap).
  * Each finished batch is saved; stopping halfway keeps the batches already done.
  */
-export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook; ids: string[]; cards: HskCard[]; isNew: boolean; onDone: () => void }) {
+/** extra = extra typing from the word list: same five steps, but the review schedule is not changed. */
+export function HskSession({ book, ids, cards, isNew, extra = false, onDone }: { book: HskBook; ids: string[]; cards: HskCard[]; isNew: boolean; extra?: boolean; onDone: () => void }) {
   const byCard = useMemo(() => new Map(cards.map((c) => [c.word_id, c])), [cards]);
   // built once: options must not reshuffle while answering
   const [practice] = useState<HskPractice[]>(() => {
@@ -119,10 +120,11 @@ export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook;
       const rating = ratingFor(marks[c.word.id] ?? ['wrong'], byCard.get(c.word.id)?.repetitions ?? 0);
       return { row: afterBatch(c.word.id, byCard.get(c.word.id), rating, mode, now), rating, word: c.word };
     });
-    save.mutate(
-      rows.map((r) => r.row),
-      { onError: (e) => toast.error(`Chưa lưu được nhóm này: ${toUserMessage(e)}`) },
-    );
+    if (!extra)
+      save.mutate(
+        rows.map((r) => r.row),
+        { onError: (e) => toast.error(`Chưa lưu được nhóm này: ${toUserMessage(e)}`) },
+      );
     setResults((r) => [...r, ...rows.map(({ word: w, rating }) => ({ word: w, rating }))]);
     setBatch((b) => b + 1);
     setStepIdx(0);
@@ -164,7 +166,7 @@ export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook;
     return () => window.removeEventListener('keydown', onKey);
   });
 
-  if (finished) return <Done results={results} onDone={onDone} />;
+  if (finished) return <Done results={results} practice={extra} onDone={onDone} />;
   if (preview) return <Preview words={batchCards.map((c) => c.word)} batch={batch} batches={Math.ceil(practice.length / BATCH)} onSay={say} onStart={() => setPreview(false)} />;
   if (!round || !card || !word) return null;
 
@@ -333,7 +335,7 @@ export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook;
       <p className="text-center text-xs text-muted-foreground">{info.help}</p>
       <div className="text-center">
         <Button variant="ghost" size="sm" onClick={onDone}>
-          Dừng (nhóm đang làm chưa được lưu)
+          {extra ? 'Dừng luyện' : 'Dừng (nhóm đang làm chưa được lưu)'}
         </Button>
       </div>
     </div>
@@ -416,14 +418,16 @@ function Feedback({ answer, word, step, example, onSay }: { answer: Answer; word
   );
 }
 
-function Done({ results, onDone }: { results: { word: HskWord; rating: Rating }[]; onDone: () => void }) {
+function Done({ results, practice, onDone }: { results: { word: HskWord; rating: Rating }[]; practice: boolean; onDone: () => void }) {
   const remembered = results.filter((r) => r.rating === 'good' || r.rating === 'easy').length;
   return (
     <div className="mx-auto max-w-xl space-y-5 text-center">
       <CheckCircle2 className="mx-auto size-10 text-success" />
       <div>
         <h2 className="text-2xl font-semibold">Xong {results.length} từ</h2>
-        <p className="text-muted-foreground">{remembered} từ nhớ chắc mặt chữ</p>
+        <p className="text-muted-foreground">
+          {remembered} từ nhớ chắc mặt chữ{practice ? ' · luyện thêm, lịch ôn không đổi' : ''}
+        </p>
       </div>
       {results.length > 0 && (
         <Card className="divide-y p-0 text-left">
@@ -437,13 +441,13 @@ function Done({ results, onDone }: { results: { word: HskWord; rating: Rating }[
                   {r.word.py} — {r.word.vi}
                 </span>
               </span>
-              <span className={cn('shrink-0 text-xs font-medium', RATING_VI[r.rating].className)}>{RATING_VI[r.rating].label}</span>
+              <span className={cn('shrink-0 text-xs font-medium', RATING_VI[r.rating].className)}>{practice ? (r.rating === 'good' || r.rating === 'easy' ? 'Đúng hết' : r.rating === 'hard' ? 'Sai 1 lần' : 'Sai nhiều') : RATING_VI[r.rating].label}</span>
             </div>
           ))}
         </Card>
       )}
       <Button onClick={onDone} autoFocus>
-        <RotateCcw /> Về trang hôm nay
+        <RotateCcw /> {practice ? 'Về danh sách từ' : 'Về trang hôm nay'}
       </Button>
     </div>
   );
