@@ -168,3 +168,42 @@ export function useDeleteHskkAnswer() {
     onSuccess: (id) => qc.setQueryData<HskkAnswer[]>(['hskk-answers', user.id], (old) => old?.filter((a) => a.id !== id)),
   });
 }
+
+export interface HskReviewInput {
+  word_id: string;
+  input: string;
+  correct: boolean;
+}
+
+/** The "Ôn từ vựng" column of the word list (typed characters + Check TRUE/FALSE), all words. */
+export function useHskReviewInputs() {
+  const user = useUser();
+  return useQuery({
+    queryKey: ['hsk-review-inputs', user.id],
+    queryFn: async () => {
+      const out: HskReviewInput[] = [];
+      for (let from = 0; ; from += PAGE) {
+        const { data, error } = await getSupabase().from('hsk_review_inputs').select('word_id,input,correct').order('word_id').range(from, from + PAGE - 1);
+        if (error) throw error;
+        out.push(...data);
+        if (data.length < PAGE) return out;
+      }
+    },
+  });
+}
+
+export function useSaveReviewInput() {
+  const user = useUser();
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: async (row: HskReviewInput) => {
+      const { error } = await getSupabase()
+        .from('hsk_review_inputs')
+        .upsert({ ...row, updated_at: new Date().toISOString() }, { onConflict: 'user_id,word_id' });
+      if (error) throw error;
+      return row;
+    },
+    onMutate: (row) =>
+      qc.setQueryData<HskReviewInput[]>(['hsk-review-inputs', user.id], (old) => [...(old ?? []).filter((r) => r.word_id !== row.word_id), row]),
+  });
+}

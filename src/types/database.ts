@@ -209,6 +209,26 @@ isOneToOne: false
       referencedColumns: ["id"]
     }
                   ]
+                },"hsk_review_inputs": {
+                  Row: {
+                    "correct": boolean,"input": string,"updated_at": string,"user_id": string,"word_id": string
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "correct": boolean,"input": string,"updated_at"?: string,"user_id"?: string,"word_id": string
+                  }
+                  Update: {
+                    "correct"?: boolean,"input"?: string,"updated_at"?: string,"user_id"?: string,"word_id"?: string
+                  }
+                  Relationships: [
+                    {
+      foreignKeyName: "hsk_review_inputs_user_id_fkey"
+      columns: ["user_id"]
+isOneToOne: false
+      referencedRelation: "profiles"
+      referencedColumns: ["id"]
+    }
+                  ]
                 },"hsk_settings": {
                   Row: {
                     "bonus": number,"bonus_day": string | null,"daily_new": number,"updated_at": string,"user_id": string

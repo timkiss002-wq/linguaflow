@@ -1,82 +1,93 @@
-import { ChevronDown, Keyboard, Search, Volume2 } from 'lucide-react';
-import { useMemo, useState } from 'react';
+import { ChevronDown, ChevronRight, Eye, EyeOff, Keyboard, Search, Volume2 } from 'lucide-react';
+import { Fragment, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
+import { toast } from 'sonner';
 import { ErrorState } from '@/components/ErrorState';
 import { PageHeader } from '@/components/PageHeader';
 import { Button } from '@/components/ui/button';
-import { Card } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
+import { NativeSelect } from '@/components/ui/native-select';
 import { Skeleton } from '@/components/ui/skeleton';
 import { useSpeech } from '@/features/audio/useSpeech';
 import { Annotated } from '@/features/hsk/Annotated';
-import { useHskBook, useHskCards } from '@/features/hsk/api';
+import { useHskBook, useHskCards, useHskReviewInputs, useSaveReviewInput, type HskReviewInput } from '@/features/hsk/api';
+import { CheckBadge } from '@/features/vocabulary/ReviewCell';
+import { StatusBadge } from '@/features/vocabulary/TypingDots';
 import { toPinyin } from '@/lib/chinese/pinyin';
+import { toUserMessage } from '@/lib/errors';
 import { localDay, MAX_PRACTICE, type HskCard } from '@/lib/hsk/plan';
+import { normalizeHan } from '@/lib/hsk/session';
 import { LEVELS, levelOf, type HskLevel, type HskWord } from '@/lib/hsk/words';
 import { cn } from '@/lib/utils';
 
-/** Word list as a summary sheet: counts per status (click to filter), next review, times forgotten, typing practice of the filtered words. */
-type Group = 'none' | 'learning' | 'review' | 'mastered';
-type Filter = 'all' | Group | 'due';
+/**
+ * The HSK word list laid out like the English "Sổ từ": a sheet with status chips and counts, an "Ôn từ vựng"
+ * column to type each word from memory with Check TRUE / FALSE, hide-the-word mode, ticks to pick words, and
+ * typing practice of the picked or filtered words. Plus the review schedule: next review and times forgotten.
+ */
+type Status = 'none' | 'learning' | 'reviewing' | 'mastered';
+const STATUSES: { value: Status | 'due'; label: string }[] = [
+  { value: 'none', label: 'Chưa học' },
+  { value: 'learning', label: 'Learning' },
+  { value: 'reviewing', label: 'Reviewing' },
+  { value: 'mastered', label: 'Mastered' },
+  { value: 'due', label: 'Đến hạn ôn' },
+];
 type Sort = 'sheet' | 'lapses' | 'due';
-
-const GROUP: Record<Group, { label: string; hint: string; className: string; chip: string }> = {
-  none: { label: 'Chưa học', hint: 'chưa gặp trong phần học', className: 'bg-muted text-muted-foreground', chip: 'border-border' },
-  learning: { label: 'Đang học', hint: 'mới học / vừa quên, ôn lại trong 1 ngày', className: 'bg-amber-100 text-amber-800 dark:bg-amber-500/15 dark:text-amber-300', chip: 'border-amber-300 dark:border-amber-500/40' },
-  review: { label: 'Đang ôn', hint: 'khoảng ôn từ 1 đến dưới 21 ngày', className: 'bg-sky-100 text-sky-800 dark:bg-sky-500/15 dark:text-sky-300', chip: 'border-sky-300 dark:border-sky-500/40' },
-  mastered: { label: 'Thuộc', hint: 'khoảng ôn từ 21 ngày trở lên', className: 'bg-emerald-100 text-emerald-800 dark:bg-emerald-500/15 dark:text-emerald-300', chip: 'border-emerald-300 dark:border-emerald-500/40' },
-};
-const GROUPS: Group[] = ['none', 'learning', 'review', 'mastered'];
-
-const groupOf = (c: HskCard | undefined): Group => (!c ? 'none' : c.status === 'mastered' ? 'mastered' : c.status === 'reviewing' ? 'review' : 'learning');
 const SHOW = 150;
+
+const statusOf = (c: HskCard | undefined): Status => (!c ? 'none' : c.status === 'mastered' ? 'mastered' : c.status === 'reviewing' ? 'reviewing' : 'learning');
+const isDue = (c: HskCard | undefined, now: Date) => Boolean(c && new Date(c.due_at) <= now);
 
 function nextReview(c: HskCard | undefined, now: Date): string {
   if (!c) return '—';
   const due = new Date(c.due_at);
   if (due <= now) return 'Đến hạn';
-  const d = localDay(due);
-  if (d === localDay(now)) return `Hôm nay ${due.toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' })}`;
+  if (localDay(due) === localDay(now)) return `Hôm nay ${due.toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' })}`;
   const tomorrow = new Date(now);
   tomorrow.setDate(now.getDate() + 1);
-  if (d === localDay(tomorrow)) return 'Ngày mai';
+  if (localDay(due) === localDay(tomorrow)) return 'Ngày mai';
   return due.toLocaleDateString('vi-VN', { day: '2-digit', month: '2-digit' });
 }
 
 export default function ZhWordsPage() {
   const book = useHskBook();
   const cards = useHskCards();
+  const inputs = useHskReviewInputs();
   const [level, setLevel] = useState<HskLevel>(4);
-  const [filter, setFilter] = useState<Filter>('all');
+  const [status, setStatus] = useState<Status | 'due' | null>(null);
+  const [check, setCheck] = useState<'true' | 'false' | null>(null);
   const [sort, setSort] = useState<Sort>('sheet');
   const [q, setQ] = useState('');
   const [limit, setLimit] = useState(SHOW);
   const [open, setOpen] = useState<string | null>(null);
+  const [selected, setSelected] = useState<Set<string>>(new Set());
+  const [hideWords, setHideWords] = useState(false);
+  const [peek, setPeek] = useState<string | null>(null);
   const speech = useSpeech('zh');
   const byId = useMemo(() => new Map((cards.data ?? []).map((c) => [c.word_id, c])), [cards.data]);
+  const inputById = useMemo(() => new Map((inputs.data ?? []).map((r) => [r.word_id, r])), [inputs.data]);
 
-  const failed = book.error ?? cards.error;
-  if (failed) return <ErrorState error={failed} onRetry={() => void Promise.all([book.refetch(), cards.refetch()])} />;
-  if (!book.data || !cards.data) return <Skeleton className="h-96" />;
+  const failed = book.error ?? cards.error ?? inputs.error;
+  if (failed) return <ErrorState error={failed} onRetry={() => void Promise.all([book.refetch(), cards.refetch(), inputs.refetch()])} />;
+  if (!book.data || !cards.data || !inputs.data) return <Skeleton className="h-96" />;
 
   const now = new Date();
-  const inLevel = book.data.all.filter((w) => levelOf(w.id) === level);
-  const counts = Object.fromEntries(GROUPS.map((g) => [g, 0])) as Record<Group, number>;
-  let due = 0;
-  for (const w of inLevel) {
-    const c = byId.get(w.id);
-    counts[groupOf(c)] += 1;
-    if (c && new Date(c.due_at) <= now) due += 1;
-  }
-
   const needle = q.trim().toLowerCase();
   const plain = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\s+/g, '').toLowerCase();
-  const list = inLevel
-    .filter((w) => {
-      const c = byId.get(w.id);
-      if (filter === 'due' ? !(c && new Date(c.due_at) <= now) : filter !== 'all' && groupOf(c) !== filter) return false;
-      return !needle || w.hz.includes(needle) || plain(w.py).includes(plain(needle)) || w.vi.toLowerCase().includes(needle);
-    })
+  const inLevel = book.data.all.filter((w) => levelOf(w.id) === level);
+  const matchText = (w: HskWord) => !needle || w.hz.includes(needle) || plain(w.py).includes(plain(needle)) || w.vi.toLowerCase().includes(needle);
+  const matchStatus = (w: HskWord) => !status || (status === 'due' ? isDue(byId.get(w.id), now) : statusOf(byId.get(w.id)) === status);
+  const matchCheck = (w: HskWord) => !check || (inputById.get(w.id)?.correct ?? false) === (check === 'true');
+
+  // counts like the English sheet: each chip counts what the other filters leave
+  const statusBase = inLevel.filter((w) => matchText(w) && matchCheck(w));
+  const statusCount = (s: Status | 'due') => statusBase.filter((w) => (s === 'due' ? isDue(byId.get(w.id), now) : statusOf(byId.get(w.id)) === s)).length;
+  const checkBase = inLevel.filter((w) => matchText(w) && matchStatus(w));
+  const trueCount = checkBase.filter((w) => inputById.get(w.id)?.correct).length;
+
+  const words = inLevel
+    .filter((w) => matchText(w) && matchStatus(w) && matchCheck(w))
     .sort((a, b) => {
       const ca = byId.get(a.id);
       const cb = byId.get(b.id);
@@ -84,19 +95,24 @@ export default function ZhWordsPage() {
       if (sort === 'due') return (ca?.due_at ?? '9').localeCompare(cb?.due_at ?? '9') || a.id.localeCompare(b.id);
       return a.id.localeCompare(b.id);
     });
-  const practiceIds = list.slice(0, MAX_PRACTICE).map((w) => w.id);
-  const say = (t: string) => void speech.play(`w:${t}`, t, 0.85);
-  const pick = (f: Filter) => {
-    setFilter(filter === f ? 'all' : f);
-    setLimit(SHOW);
-  };
+  const shown = words.slice(0, limit);
+  const selectedIds = [...selected].filter((id) => book.data!.byId.has(id));
+  const practiceHref = (ids: string[]) => `/zh/hoc/luyen?ids=${ids.slice(0, MAX_PRACTICE).join(',')}`;
+  const allOn = shown.length > 0 && shown.every((w) => selected.has(w.id));
+  const onSelect = (ids: string[], on: boolean) =>
+    setSelected((prev) => {
+      const next = new Set(prev);
+      ids.forEach((id) => (on ? next.add(id) : next.delete(id)));
+      return next;
+    });
+  const reset = () => setLimit(SHOW);
 
   return (
     <>
-      <PageHeader title="Từ vựng HSK" description="Bảng tổng hợp toàn bộ từ trong sheet của bạn. Bấm ô trạng thái để lọc, rồi luyện gõ đúng những từ đang lọc." />
+      <PageHeader title="Sổ từ tiếng Trung" description="Toàn bộ từ HSK trong sheet của bạn, theo đúng thứ tự. Cột “Ôn từ vựng”: gõ lại chữ Hán từ trí nhớ, máy tự Check TRUE / FALSE." />
 
-      <div className="mb-4 flex flex-wrap items-center gap-3">
-        <div className="flex gap-1 rounded-lg bg-muted p-1" role="tablist">
+      <div className="space-y-3">
+        <div className="flex gap-1 rounded-lg bg-muted p-1 w-fit" role="tablist">
           {LEVELS.map((l) => (
             <button
               key={l}
@@ -104,7 +120,8 @@ export default function ZhWordsPage() {
               aria-selected={level === l}
               onClick={() => {
                 setLevel(l);
-                setLimit(SHOW);
+                setSelected(new Set());
+                reset();
               }}
               className={cn('rounded-md px-3 py-1.5 text-sm font-medium', level === l ? 'bg-card shadow-sm' : 'text-muted-foreground hover:text-foreground')}
             >
@@ -112,149 +129,251 @@ export default function ZhWordsPage() {
             </button>
           ))}
         </div>
-        {level !== 4 && <p className="text-xs text-muted-foreground">HSK{level}: chưa có câu ví dụ — từ được luyện bước 1–3.</p>}
-      </div>
 
-      <div className="mb-5 grid grid-cols-2 gap-3 sm:grid-cols-5" data-testid="zh-word-summary">
-        {GROUPS.map((g) => (
-          <button
-            key={g}
-            type="button"
-            onClick={() => pick(g)}
-            aria-pressed={filter === g}
-            className={cn('rounded-xl border-2 bg-card p-4 text-left transition hover:shadow-sm', filter === g ? cn(GROUP[g].chip, 'ring-2 ring-primary/30') : 'border-transparent')}
-            title={GROUP[g].hint}
-          >
-            <span className={cn('rounded-full px-2 py-0.5 text-xs font-medium', GROUP[g].className)}>{GROUP[g].label}</span>
-            <span className="mt-2 block text-3xl font-bold tabular-nums">{counts[g]}</span>
-            <span className="block text-xs text-muted-foreground">{Math.round((counts[g] / Math.max(1, inLevel.length)) * 100)}% của HSK{level}</span>
-          </button>
-        ))}
-        <button
-          type="button"
-          onClick={() => pick('due')}
-          aria-pressed={filter === 'due'}
-          className={cn('rounded-xl border-2 bg-card p-4 text-left transition hover:shadow-sm', filter === 'due' ? 'border-rose-300 ring-2 ring-primary/30 dark:border-rose-500/40' : 'border-transparent')}
-          title="Từ đến lịch ôn (ôn ở trang Hôm nay)"
-        >
-          <span className="rounded-full bg-rose-100 px-2 py-0.5 text-xs font-medium text-rose-800 dark:bg-rose-500/15 dark:text-rose-300">Đến hạn ôn</span>
-          <span className="mt-2 block text-3xl font-bold tabular-nums">{due}</span>
-          <span className="block text-xs text-muted-foreground">ôn ở trang Hôm nay</span>
-        </button>
-      </div>
-
-      <div className="mb-3 flex flex-wrap items-center gap-3">
-        <div className="relative w-full max-w-xs">
-          <Search className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-muted-foreground" />
-          <Input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Tìm chữ Hán, pinyin, nghĩa…" className="pl-9" aria-label="Tìm từ" />
-        </div>
-        <label className="flex items-center gap-2 text-sm text-muted-foreground">
-          Sắp xếp
-          <select value={sort} onChange={(e) => setSort(e.target.value as Sort)} className="rounded-md border bg-background px-2 py-1.5 text-foreground">
-            <option value="sheet">Thứ tự trong sheet</option>
-            <option value="lapses">Quên nhiều nhất</option>
-            <option value="due">Ngày ôn gần nhất</option>
-          </select>
-        </label>
-        <span className="text-sm text-muted-foreground">
-          {list.length} từ{filter !== 'all' && ` · ${filter === 'due' ? 'đến hạn ôn' : GROUP[filter].label.toLowerCase()}`}
-        </span>
-        <div className="ml-auto">
-          {practiceIds.length > 0 ? (
-            <Button asChild>
-              <Link to={`/zh/hoc/luyen?ids=${practiceIds.join(',')}`}>
-                <Keyboard /> Luyện gõ {practiceIds.length} từ{list.length > MAX_PRACTICE ? ' đầu' : ''}
+        <div className="flex flex-wrap items-center gap-2">
+          <div className="flex flex-wrap gap-1" role="group" aria-label="Trạng thái">
+            {STATUSES.map((s) => (
+              <button
+                key={s.value}
+                type="button"
+                aria-pressed={status === s.value}
+                onClick={() => {
+                  setStatus(status === s.value ? null : s.value);
+                  reset();
+                }}
+                className={cn('rounded-full border px-3 py-1 text-xs font-medium', status === s.value ? 'border-primary bg-accent text-accent-foreground' : 'bg-card text-muted-foreground hover:bg-muted')}
+              >
+                {s.label} · {statusCount(s.value)}
+              </button>
+            ))}
+          </div>
+          <div className="flex gap-1" role="group" aria-label="Check">
+            {(['true', 'false'] as const).map((c) => (
+              <button
+                key={c}
+                type="button"
+                aria-pressed={check === c}
+                onClick={() => {
+                  setCheck(check === c ? null : c);
+                  reset();
+                }}
+                className={cn(
+                  'rounded-full border px-3 py-1 text-xs font-semibold',
+                  check === c ? (c === 'true' ? 'border-success bg-success/15 text-success' : 'border-destructive bg-destructive/10 text-destructive') : 'bg-card text-muted-foreground hover:bg-muted',
+                )}
+              >
+                {c.toUpperCase()} · {c === 'true' ? trueCount : checkBase.length - trueCount}
+              </button>
+            ))}
+          </div>
+          {words.length > 0 && (
+            <Button size="sm" variant="outline" className="ml-auto" asChild>
+              <Link to={practiceHref(words.map((w) => w.id))}>
+                <Keyboard /> Luyện gõ {Math.min(words.length, MAX_PRACTICE)} từ{words.length > MAX_PRACTICE ? ' đầu' : ''}
               </Link>
-            </Button>
-          ) : (
-            <Button disabled>
-              <Keyboard /> Luyện gõ
             </Button>
           )}
         </div>
-      </div>
-      <p className="mb-3 text-xs text-muted-foreground">Luyện gõ ở đây là luyện thêm (5 bước, 10 từ một lượt) — không làm thay đổi lịch ôn.</p>
 
-      <Card className="overflow-hidden p-0">
-        <div className="grid grid-cols-[3rem_7rem_8rem_1fr_6rem_6.5rem_3.5rem_1.5rem] items-center gap-3 border-b bg-muted/40 px-4 py-2 text-xs font-semibold uppercase tracking-wide text-muted-foreground">
-          <span className="text-right">#</span>
-          <span>Chữ Hán</span>
-          <span>Pinyin</span>
-          <span>Nghĩa</span>
-          <span>Trạng thái</span>
-          <span>Ôn tiếp</span>
-          <span className="text-right">Quên</span>
-          <span />
+        <div className="grid grid-cols-2 gap-2 md:grid-cols-[1fr_220px]">
+          <div className="relative col-span-2 md:col-span-1">
+            <Search className="pointer-events-none absolute left-3 top-3 size-4 text-muted-foreground" />
+            <Input
+              value={q}
+              onChange={(e) => {
+                setQ(e.target.value);
+                reset();
+              }}
+              placeholder="Tìm chữ Hán, pinyin (không dấu cũng được), nghĩa…"
+              aria-label="Tìm từ"
+              className="pl-9"
+            />
+          </div>
+          <NativeSelect aria-label="Sắp xếp" value={sort} onChange={(e) => setSort(e.target.value as Sort)}>
+            <option value="sheet">Thứ tự trong sheet</option>
+            <option value="lapses">Quên nhiều nhất</option>
+            <option value="due">Ngày ôn gần nhất</option>
+          </NativeSelect>
         </div>
-        <div className="divide-y">
-          {list.slice(0, limit).map((w) => (
-            <Row key={w.id} w={w} card={byId.get(w.id)} now={now} open={open === w.id} onToggle={() => setOpen(open === w.id ? null : w.id)} onSay={say} />
-          ))}
-        </div>
-        {list.length === 0 && <p className="p-6 text-center text-sm text-muted-foreground">Không có từ nào khớp.</p>}
-      </Card>
-      {list.length > limit && (
-        <div className="mt-4 text-center">
-          <Button variant="outline" onClick={() => setLimit(limit + SHOW * 2)}>
-            Xem thêm ({list.length - limit} từ)
+
+        {selectedIds.length > 0 && (
+          <div className="flex flex-wrap items-center gap-2 rounded-md border border-primary/40 bg-accent/50 px-3 py-2 text-sm" role="region" aria-label="Đã chọn">
+            <span className="font-medium">Đã chọn {selectedIds.length} từ</span>
+            <Button size="sm" asChild>
+              <Link to={practiceHref(selectedIds)}>
+                <Keyboard /> Luyện các từ này{selectedIds.length > MAX_PRACTICE ? ` (${MAX_PRACTICE} từ đầu)` : ''}
+              </Link>
+            </Button>
+            <Button size="sm" variant="ghost" onClick={() => setSelected(new Set())} className="ml-auto">
+              Bỏ chọn
+            </Button>
+          </div>
+        )}
+
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <p className="text-sm text-muted-foreground" aria-live="polite">
+            {words.length} từ
+            {checkBase.length > 0 && (
+              <span className="ml-2" data-testid="check-rate">
+                · Check TRUE {trueCount}/{checkBase.length} ({Math.round((trueCount / checkBase.length) * 100)}%)
+              </span>
+            )}
+            <span className="ml-2">· Luyện gõ ở đây là luyện thêm, không đổi lịch ôn.</span>
+          </p>
+          <Button size="sm" variant="ghost" aria-pressed={hideWords} onClick={() => setHideWords((h) => !h)}>
+            {hideWords ? <Eye /> : <EyeOff />} {hideWords ? 'Hiện chữ Hán' : 'Ẩn chữ Hán (ôn từ trí nhớ)'}
           </Button>
         </div>
-      )}
+
+        <div className="overflow-x-auto rounded-lg border bg-card">
+          <table className="w-full min-w-[1080px] text-sm" data-testid="zh-word-table">
+            <thead className="sticky top-0 bg-muted/60 text-left text-xs font-medium text-muted-foreground">
+              <tr>
+                <th className="w-8 p-2">
+                  <input type="checkbox" aria-label="Chọn tất cả" checked={allOn} onChange={(e) => onSelect(shown.map((w) => w.id), e.target.checked)} />
+                </th>
+                <th className="w-10 p-2 text-right">STT</th>
+                <th className="w-8 p-2" />
+                <th className="min-w-28 p-2">Từ mới</th>
+                <th className="w-32 p-2">Phiên âm</th>
+                <th className="min-w-48 p-2">Giải thích</th>
+                <th className="w-14 p-2 text-center">Ví dụ</th>
+                <th className="min-w-36 p-2">Ôn từ vựng</th>
+                <th className="w-20 p-2">Check</th>
+                <th className="w-24 p-2">Status</th>
+                <th className="w-28 whitespace-nowrap p-2">Ôn tiếp</th>
+                <th className="w-14 p-2 text-right">Quên</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y">
+              {shown.map((w) => {
+                const c = byId.get(w.id);
+                const st = statusOf(c);
+                const isOpen = open === w.id;
+                const next = nextReview(c, now);
+                const hidden = hideWords && peek !== w.id;
+                return (
+                  <Fragment key={w.id}>
+                    <tr className={cn('align-middle hover:bg-muted/30', selected.has(w.id) && 'bg-accent/40')}>
+                      <td className="p-2">
+                        <input type="checkbox" aria-label={`Chọn ${w.hz}`} checked={selected.has(w.id)} onChange={(e) => onSelect([w.id], e.target.checked)} />
+                      </td>
+                      <td className="p-2 text-right text-xs tabular-nums text-muted-foreground">{Number(w.id.slice(3))}</td>
+                      <td className="p-1">
+                        <button type="button" onClick={() => speech.play(`w:${w.id}`, w.hz, 0.85)} aria-label={`Nghe ${w.hz}`} className="rounded p-1 text-muted-foreground hover:bg-muted hover:text-foreground">
+                          <Volume2 className="size-4" />
+                        </button>
+                      </td>
+                      <td className="p-2">
+                        {hidden ? (
+                          <button type="button" onClick={() => setPeek(w.id)} title="Hiện chữ" className="rounded px-1 font-mono tracking-widest text-muted-foreground hover:bg-muted">
+                            {'•'.repeat(Math.max(w.hz.length, 2) * 2)}
+                          </button>
+                        ) : (
+                          <span className="text-xl" lang="zh">
+                            {w.hz}
+                          </span>
+                        )}
+                      </td>
+                      <td className="p-2 text-muted-foreground">{w.py}</td>
+                      <td className="max-w-64 p-2">{w.vi}</td>
+                      <td className="p-2 text-center">
+                        <button type="button" onClick={() => setOpen(isOpen ? null : w.id)} aria-expanded={isOpen} aria-label={`Ví dụ của ${w.hz}`} className="inline-flex items-center gap-0.5 rounded px-1.5 py-0.5 text-xs hover:bg-muted">
+                          {isOpen ? <ChevronDown className="size-3.5" /> : <ChevronRight className="size-3.5" />} {w.ex.length}
+                        </button>
+                      </td>
+                      <td className="p-1">
+                        <ReviewInput word={w} saved={inputById.get(w.id)} />
+                      </td>
+                      <td className="p-2">{inputById.has(w.id) ? <CheckBadge correct={inputById.get(w.id)!.correct} /> : <span className="text-muted-foreground/50">—</span>}</td>
+                      <td className="p-2">{st === 'none' ? <span className="rounded px-1.5 py-0.5 text-xs font-medium text-muted-foreground">Chưa học</span> : <StatusBadge status={st} />}</td>
+                      <td className={cn('whitespace-nowrap p-2 text-xs tabular-nums', next === 'Đến hạn' ? 'font-semibold text-destructive' : 'text-muted-foreground')}>{next}</td>
+                      <td className={cn('p-2 text-right tabular-nums', c && c.lapses > 0 ? 'font-semibold text-destructive' : 'text-muted-foreground')}>{c ? c.lapses : '—'}</td>
+                    </tr>
+                    {isOpen && (
+                      <tr className="bg-muted/20">
+                        <td colSpan={3} />
+                        <td colSpan={9} className="space-y-3 p-3">
+                          <div className="flex flex-wrap items-center gap-2">
+                            <Button variant="outline" size="sm" asChild>
+                              <Link to={practiceHref([w.id])}>
+                                <Keyboard /> Luyện gõ từ này
+                              </Link>
+                            </Button>
+                            {c && (
+                              <span className="text-xs text-muted-foreground">
+                                Bắt đầu học {new Date(c.learned_on).toLocaleDateString('vi-VN')} · khoảng ôn {c.interval_days < 1 ? 'dưới 1 ngày' : `${Math.round(c.interval_days)} ngày`}
+                              </span>
+                            )}
+                          </div>
+                          {w.ex.length === 0 && <p className="text-muted-foreground">Chưa có câu ví dụ.</p>}
+                          {w.ex.map((e) => (
+                            <div key={e.zh} className="space-y-0.5">
+                              <p className="text-lg" lang="zh">
+                                <Annotated text={e.zh} notes={e.notes} />
+                                <button type="button" className="ml-1 inline-flex align-middle text-muted-foreground hover:text-foreground" onClick={() => speech.play(`e:${e.zh}`, e.zh, 0.85)} aria-label="Nghe câu">
+                                  <Volume2 className="size-4" />
+                                </button>
+                              </p>
+                              <p className="text-muted-foreground">{toPinyin(e.zh)}</p>
+                              <p>{e.vi}</p>
+                            </div>
+                          ))}
+                        </td>
+                      </tr>
+                    )}
+                  </Fragment>
+                );
+              })}
+            </tbody>
+          </table>
+          {words.length === 0 && <p className="p-6 text-center text-sm text-muted-foreground">Không có từ nào khớp. Thử bỏ bớt bộ lọc.</p>}
+        </div>
+        {words.length > limit && (
+          <div className="text-center">
+            <Button variant="outline" onClick={() => setLimit(limit + SHOW * 2)}>
+              Xem thêm ({words.length - limit} từ)
+            </Button>
+          </div>
+        )}
+      </div>
     </>
   );
 }
 
-function Row({ w, card, now, open, onToggle, onSay }: { w: HskWord; card: HskCard | undefined; now: Date; open: boolean; onToggle: () => void; onSay: (t: string) => void }) {
-  const g = GROUP[groupOf(card)];
-  const next = nextReview(card, now);
+/** "Ôn từ vựng" cell, like the English sheet: type the characters from memory; saved on Enter or leaving the cell. */
+function ReviewInput({ word, saved }: { word: HskWord; saved: HskReviewInput | undefined }) {
+  const save = useSaveReviewInput();
+  const [value, setValue] = useState(saved?.input ?? '');
+  const composing = useRef(false);
+  const commit = () => {
+    const v = value.trim().slice(0, 100);
+    if (v === (saved?.input ?? '')) return;
+    if (!v && !saved) return;
+    save.mutate({ word_id: word.id, input: v, correct: Boolean(v) && normalizeHan(v) === normalizeHan(word.hz) }, { onError: (e) => toast.error(toUserMessage(e)) });
+  };
   return (
-    <div>
-      <button type="button" onClick={onToggle} aria-expanded={open} className="grid w-full grid-cols-[3rem_7rem_8rem_1fr_6rem_6.5rem_3.5rem_1.5rem] items-center gap-3 px-4 py-2 text-left hover:bg-muted/50">
-        <span className="text-right text-xs tabular-nums text-muted-foreground">{Number(w.id.slice(3))}</span>
-        <span className="truncate text-2xl" lang="zh">
-          {w.hz}
-        </span>
-        <span className="truncate text-sm text-muted-foreground">{w.py}</span>
-        <span className="truncate text-sm">{w.vi}</span>
-        <span>
-          <span className={cn('rounded-full px-2 py-0.5 text-xs font-medium', g.className)}>{g.label}</span>
-        </span>
-        <span className={cn('text-sm tabular-nums', next === 'Đến hạn' ? 'font-medium text-rose-600 dark:text-rose-400' : 'text-muted-foreground')}>{next}</span>
-        <span className={cn('text-right text-sm tabular-nums', card && card.lapses > 0 ? 'font-semibold text-rose-600 dark:text-rose-400' : 'text-muted-foreground')}>{card ? card.lapses : '—'}</span>
-        <ChevronDown className={cn('size-4 text-muted-foreground transition-transform', open && 'rotate-180')} />
-      </button>
-      {open && (
-        <div className="space-y-3 bg-muted/30 px-4 py-3 pl-[4.75rem] text-sm">
-          <div className="flex flex-wrap items-center gap-2">
-            <Button variant="outline" size="sm" onClick={() => onSay(w.hz)}>
-              <Volume2 /> Nghe
-            </Button>
-            <Button variant="outline" size="sm" asChild>
-              <Link to={`/zh/hoc/luyen?ids=${w.id}`}>
-                <Keyboard /> Luyện gõ từ này
-              </Link>
-            </Button>
-            {card && (
-              <span className="text-muted-foreground">
-                Học từ {new Date(card.learned_on).toLocaleDateString('vi-VN')} · đã ôn {card.repetitions} lần liền đúng · khoảng ôn {card.interval_days < 1 ? '< 1 ngày' : `${Math.round(card.interval_days)} ngày`}
-              </span>
-            )}
-          </div>
-          {w.ex.length === 0 && <p className="text-muted-foreground">Chưa có câu ví dụ.</p>}
-          {w.ex.map((e) => (
-            <div key={e.zh} className="space-y-0.5">
-              <p className="text-lg" lang="zh">
-                <Annotated text={e.zh} notes={e.notes} />
-                <button type="button" className="ml-1 inline-flex align-middle text-muted-foreground hover:text-foreground" onClick={() => onSay(e.zh)} aria-label="Nghe câu">
-                  <Volume2 className="size-4" />
-                </button>
-              </p>
-              <p className="text-muted-foreground">{toPinyin(e.zh)}</p>
-              <p>{e.vi}</p>
-            </div>
-          ))}
-        </div>
-      )}
-    </div>
+    <input
+      value={value}
+      onChange={(e) => setValue(e.target.value)}
+      onBlur={commit}
+      onCompositionStart={() => (composing.current = true)}
+      onCompositionEnd={() => (composing.current = false)}
+      onKeyDown={(e) => {
+        if (e.key === 'Enter' && !composing.current && !e.nativeEvent.isComposing && e.keyCode !== 229) {
+          e.preventDefault();
+          commit();
+          (e.currentTarget.closest('tr')?.nextElementSibling?.querySelector('input[data-review]') as HTMLInputElement | null)?.focus();
+        }
+      }}
+      data-review
+      lang="zh"
+      maxLength={100}
+      autoComplete="off"
+      spellCheck={false}
+      aria-label={`Ôn từ vựng: ${word.vi}`}
+      placeholder="gõ lại chữ Hán…"
+      className="w-full min-w-28 rounded border border-transparent bg-transparent px-1.5 py-1 text-base hover:border-input focus:border-primary focus:bg-background focus:outline-none"
+    />
   );
 }
