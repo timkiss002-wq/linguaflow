@@ -10,7 +10,8 @@ import { ZhTypingPractice } from '@/features/hsk/ZhTypingPractice';
 import { buildQueue, type TypingState } from '@/lib/hsk/typing';
 
 /**
- * /zh/tu-vung/luyen — "Luyện gõ từ" like the English notebook: 15 words a round from the words already started
+ * /zh/tu-vung/luyen — "Luyện gõ từ": 15 words a round from the words already started, those most likely forgotten
+ * (forgetting curve), in random order
  * (ticked words with ?ids=, up to 50). "Luyện tiếp" carries on with the normal queue.
  */
 export default function ZhTypingPage() {
@@ -19,6 +20,7 @@ export default function ZhTypingPage() {
   const rows = useHskReviewInputs();
   const [params] = useSearchParams();
   const [round, setRound] = useState(0);
+  const [seed] = useState(() => Date.now() % 1_000_000);
   const ids = params.get('ids')?.split(',').filter(Boolean);
   const state = useMemo(() => new Map<string, TypingState>((rows.data ?? []).map((r) => [r.word_id, r])), [rows.data]);
 
@@ -36,7 +38,8 @@ export default function ZhTypingPage() {
   // the notebook = words already started; picked words may be any word of the list
   const started = new Set(cards.data.map((c) => c.word_id));
   const pool = round === 0 && ids?.length ? book.data.all : book.data.all.filter((w) => started.has(w.id));
-  const queue = buildQueue(pool, state, { ids: round === 0 ? ids : undefined });
+  const reviewInfo = new Map(cards.data.map((c) => [c.word_id, c]));
+  const queue = buildQueue(pool, state, { ids: round === 0 ? ids : undefined, cards: reviewInfo, seed: seed + round });
 
   return (
     <>
@@ -46,7 +49,7 @@ export default function ZhTypingPage() {
         <EmptyState
           icon={Keyboard}
           title="Chưa có từ để luyện gõ"
-          description={started.size === 0 ? 'Học vài từ ở trang Hôm nay trước.' : 'Mọi từ đã học đều đủ 4 cấp gõ. Chúng sẽ quay lại trong phần ôn.'}
+          description={started.size === 0 ? 'Học vài từ ở trang Hôm nay trước.' : 'Các từ đã học vẫn còn nhớ tốt (trên 80%). Quay lại sau, khi độ nhớ giảm, chúng sẽ hiện ở đây.'}
           action={
             <Button variant="outline" size="sm" asChild>
               <Link to="/zh/tu-vung">Về sổ từ</Link>
