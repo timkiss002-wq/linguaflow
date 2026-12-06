@@ -3,20 +3,22 @@ import type { Rating } from '@/lib/srs/sm2';
 import type { HskExample, HskWord } from './words';
 
 /**
- * A batch of 10 words is practised in four rounds, like the English review (every word in round 1, then round 2 …):
+ * A batch of 10 words is practised in five rounds, like the English review (every word in round 1, then round 2 …):
  *   1. listen → type the characters,
- *   2. read the Vietnamese meaning → type the characters, then copy them once while looking,
- *   3. pick the characters that fill the gap in an example (4 choices),
- *   4. type the characters into the gap of another example.
+ *   2. read the Vietnamese meaning → type the characters,
+ *   3. look at the characters → type exactly those characters,
+ *   4. pick the characters that fill the gap in an example (4 choices),
+ *   5. type the characters into the gap of another example.
  * A wrong typed answer must be copied correctly before going on. The mistakes decide the next review date.
  */
-export type Step = 'listen' | 'meaning' | 'choose' | 'gap';
-export const STEPS: Step[] = ['listen', 'meaning', 'choose', 'gap'];
+export type Step = 'listen' | 'meaning' | 'copy' | 'choose' | 'gap';
+export const STEPS: Step[] = ['listen', 'meaning', 'copy', 'choose', 'gap'];
 export const STEP_INFO: Record<Step, { level: number; title: string; help: string }> = {
   listen: { level: 1, title: 'Nghe → gõ chữ Hán', help: 'Nghe từ rồi gõ đúng chữ Hán.' },
-  meaning: { level: 2, title: 'Nghĩa → gõ chữ Hán', help: 'Xem nghĩa tiếng Việt, gõ chữ Hán; sau đó nhìn chữ gõ lại một lần.' },
-  choose: { level: 3, title: 'Chọn chữ đúng', help: 'Chọn chữ Hán điền vào câu ví dụ.' },
-  gap: { level: 4, title: 'Điền chữ vào câu', help: 'Gõ chữ Hán còn thiếu trong câu ví dụ.' },
+  meaning: { level: 2, title: 'Nghĩa → gõ chữ Hán', help: 'Xem nghĩa tiếng Việt rồi gõ chữ Hán.' },
+  copy: { level: 3, title: 'Nhìn chữ → gõ lại', help: 'Nhìn kỹ chữ Hán rồi gõ lại đúng chữ đó.' },
+  choose: { level: 4, title: 'Chọn chữ đúng', help: 'Chọn chữ Hán điền vào câu ví dụ.' },
+  gap: { level: 5, title: 'Điền chữ vào câu', help: 'Gõ chữ Hán còn thiếu trong câu ví dụ.' },
 };
 
 export interface Gap {

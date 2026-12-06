@@ -34,7 +34,7 @@ export default function ZhHomePage() {
         <Card className="space-y-4 p-6">
           <ul className="list-disc space-y-1.5 pl-5 text-sm">
             <li>Mỗi ngày {DEFAULT_HSK_SETTINGS.daily_new} từ mới theo đúng thứ tự trong sheet của bạn, học {BATCH} từ một lượt.</li>
-            <li>4 cấp: nghe → gõ chữ Hán · xem nghĩa → gõ, rồi nhìn chữ gõ lại · chọn chữ đúng trong câu · điền chữ vào câu.</li>
+            <li>5 bước: nghe → gõ chữ Hán · xem nghĩa tiếng Việt → gõ · nhìn chữ Hán → gõ lại đúng chữ đó · chọn chữ đúng trong câu · điền chữ vào câu.</li>
             <li>
               {SEEDED} từ HSK4 đầu tiên (爱情 → {book.data.byId.get(`h4-0${SEEDED}`)?.hz}) coi như đã học: vào ôn luôn, mỗi ngày 20 từ trong 10 ngày. Từ mới bắt đầu từ từ thứ {SEEDED + 1}.
             </li>
@@ -57,7 +57,7 @@ export default function ZhHomePage() {
 
   return (
     <div className="space-y-6">
-      <PageHeader title="Hôm nay" description="Ôn từ đến hạn trước, rồi học từ mới. Mỗi lượt 10 từ, qua 4 cấp." />
+      <PageHeader title="Hôm nay" description="Ôn từ đến hạn trước, rồi học từ mới. Mỗi lượt 10 từ, qua 5 bước." />
 
       <div className="grid gap-4 md:grid-cols-2">
         <Card className="flex flex-col gap-4 p-6" data-testid="zh-review">
