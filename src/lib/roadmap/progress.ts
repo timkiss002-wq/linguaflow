@@ -150,7 +150,7 @@ export function isDone(task: Task, ctx: Context): boolean {
     case 'grammar-mcq':
     case 'reading-tfng':
     case 'translate-dialogue':
-    case 'shadowing':
+    case 'answer-daily':
     case 'translate-story':
     case 'linking':
     case 'questions':

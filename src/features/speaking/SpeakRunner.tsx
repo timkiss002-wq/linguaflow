@@ -161,7 +161,7 @@ export function SpeakRunner({
               </p>
             ) : (
               <button type="button" onClick={() => setHint(true)} className="flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground">
-                <Lightbulb className="size-4" aria-hidden /> Gợi ý chữ cái đầu
+                <Lightbulb className="size-4" aria-hidden /> {hintMode === 'initials' ? 'Gợi ý thêm độ dài từ' : 'Gợi ý chữ cái đầu'}
               </button>
             )
           )}
