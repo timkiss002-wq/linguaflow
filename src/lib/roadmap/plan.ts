@@ -310,7 +310,7 @@ const vocabPerDay = (phase: Phase) => (phase === 1 ? 15 : phase === 2 ? 12 : 0);
  */
 export const FRESH_START = '2026-12-05';
 /** From this day the daily dialogue translation becomes listen-and-repeat (pages/ShadowingPage, lib/shadowing). */
-export const SHADOW_FROM = '2026-12-07';
+export const SHADOW_FROM = '2026-12-06';
 export const SHADOW_PER_DAY = 30;
 export const NEW_WORDS_PER_DAY = 30;
 
@@ -488,6 +488,14 @@ function build(): Day[] {
         add('rest', { title: 'Nghỉ Tết', detail: 'Hôm nay không có bài. Nghỉ ngơi là một phần của lộ trình.', minutes: 0 });
         return;
       }
+      const shadowing = () =>
+        add('shadowing', {
+          title: `Nghe – nói lại · ${SHADOW_PER_DAY} câu`,
+          detail: 'Nghe câu tiếng Anh (0,8×), không có chữ, nói lại y như vậy. Máy nghe và chấm từng từ; dưới 50% thì nói lại, có nút Bỏ qua khi quá khó. Câu nói chưa tốt hoặc bỏ qua sẽ quay lại các ngày sau. Cần Chrome hoặc Edge và micro.',
+          minutes: 20,
+          href: `/noi-lai/${date}`,
+          gated: true,
+        });
       // Saturday and Sunday: no new lessons, only the review of the week's mistakes (and what is owed, shown first).
       if ((weekday === 0 || weekday === 6) && !inExam(date)) {
         add('week-mistakes', {
@@ -517,15 +525,8 @@ function build(): Day[] {
         href: `/trac-nghiem/${date}`,
         gated: true,
       });
-      // From 07/12: the daily sentences become listen-and-repeat (30 sentences, 0.8×, checked by speech recognition).
-      if (date < TARGET && date >= SHADOW_FROM)
-        add('shadowing', {
-          title: `Nghe – nói lại · ${SHADOW_PER_DAY} câu`,
-          detail: 'Nghe câu tiếng Anh (0,8×), không có chữ, nói lại y như vậy. Máy nghe và chấm từng từ; dưới 50% thì nói lại, có nút Bỏ qua khi quá khó. Câu nói chưa tốt hoặc bỏ qua sẽ quay lại các ngày sau. Cần Chrome hoặc Edge và micro.',
-          minutes: 20,
-          href: `/noi-lai/${date}`,
-          gated: true,
-        });
+      // From 06/12: the daily sentences become listen-and-repeat (30 sentences, 0.8×, checked by speech recognition).
+      if (date < TARGET && date >= SHADOW_FROM) shadowing();
       else if (date < TARGET)
         add('translate-dialogue', {
           title: 'Dịch hội thoại đời thường · 20 câu',
