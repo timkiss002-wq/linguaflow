@@ -8,6 +8,7 @@ import { Progress } from '@/components/ui/progress';
 import { SpeechErrorNotice } from '@/features/audio/SpeechErrorNotice';
 import { useSpeech } from '@/features/audio/useSpeech';
 import { useRecorder } from '@/features/shadowing/useRecorder';
+import { playLoud } from '@/lib/audio/playLoud';
 import { savePractice } from '@/lib/practice/results';
 import { dayByDate, formatDay } from '@/lib/roadmap/plan';
 import { check, lineByKey, PASS_LINE, RATE, readRun, record, setFor, writeRun, type Checked, type DayRun } from '@/lib/shadowing';
@@ -197,6 +198,16 @@ function Sentence({ lineKey: k, onDone }: { lineKey: string; onDone: (first: num
         <p className="text-sm text-muted-foreground">
           {listening ? (mic.interim ? `“${mic.interim}”` : 'Đang nghe… nói xong máy tự dừng') : passed ? '' : tries.current ? 'Chưa đạt 50% — nghe lại rồi nói lại (Space)' : 'Bấm micro (hoặc Space) rồi nói lại câu vừa nghe'}
         </p>
+        {listening && (
+          <div className="flex w-48 items-center gap-2" aria-label="Mức âm lượng micro">
+            <div className="h-2 flex-1 overflow-hidden rounded-full bg-muted">
+              <div className={cn('h-full rounded-full transition-[width] duration-75', mic.level > 0.15 ? 'bg-success' : 'bg-warning')} style={{ width: `${Math.round(mic.level * 100)}%` }} />
+            </div>
+          </div>
+        )}
+        {!listening && mic.state !== 'idle' && mic.peak > 0 && mic.peak < 0.15 && (
+          <p className="max-w-md text-center text-xs text-warning">Giọng thu vào hơi nhỏ, máy có thể nghe sai. Không cần nói to hơn: đưa micro lại gần miệng (dùng tai nghe có mic là tốt nhất) hoặc tăng âm lượng micro trong Windows.</p>
+        )}
         {mic.error && <p className="text-sm text-destructive">{mic.error}</p>}
       </div>
 
@@ -251,7 +262,7 @@ function Sentence({ lineKey: k, onDone }: { lineKey: string; onDone: (first: num
 
       {mic.audioUrl && !listening && (
         <div className="flex items-center justify-center gap-2 text-sm">
-          <Button variant="outline" size="sm" onClick={() => new Audio(mic.audioUrl!).play()}>
+          <Button variant="outline" size="sm" onClick={() => void playLoud(mic.audioUrl!)} title="Bản ghi được tự khuếch đại cho dễ nghe">
             <Play /> Nghe giọng mình
           </Button>
           <Button variant="outline" size="sm" onClick={play}>
