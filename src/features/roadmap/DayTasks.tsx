@@ -1,4 +1,5 @@
 import {
+  Lightbulb,
   BookA,
   Blocks,
   BookOpen,
@@ -78,6 +79,7 @@ const ICON: Record<TaskKind, LucideIcon> = {
   'exam-mock': Timer,
   'exam-speaking': Mic,
   'exam-phrases': Quote,
+  'exam-tips': Lightbulb,
   'reading-skill': BookOpen,
   'reading-part': BookOpen,
   'writing-frame': PenLine,
@@ -125,6 +127,7 @@ export const AREA: Record<TaskKind, string> = {
   'exam-mock': 'Ôn thi 19/12 · thi thử',
   'exam-speaking': 'Ôn thi 19/12 · Speaking',
   'exam-phrases': 'Ôn thi 19/12 · cụm từ',
+  'exam-tips': 'Ôn thi 19/12 · mẹo Writing',
   'reading-skill': 'Reading',
   'reading-part': 'Reading',
   'writing-frame': 'Writing',
@@ -154,7 +157,7 @@ function toneOf(kind: TaskKind): Tone {
 }
 
 /** Tasks that only the exercise itself can tick (grammar ≥ 50 %, retest saved…). */
-const AUTO_ONLY: TaskKind[] = ['grammar-learn', 'grammar-drill', 'vocab-active', 'vocab-translate', 'grammar-fix', 'grammar-svo', 'wordform-week', 'writing-week', 'placement', 'retest', 'rest', 'grammar-mcq', 'reading-tfng', 'translate-dialogue', 'answer-daily', 'translate-story', 'grammar-weak', 'linking', 'questions', 'argue', 'writing-daily', 'week-mistakes', 'speaking-daily', 'exam-writing', 'exam-mock', 'exam-speaking', 'exam-phrases'];
+const AUTO_ONLY: TaskKind[] = ['grammar-learn', 'grammar-drill', 'vocab-active', 'vocab-translate', 'grammar-fix', 'grammar-svo', 'wordform-week', 'writing-week', 'placement', 'retest', 'rest', 'grammar-mcq', 'reading-tfng', 'translate-dialogue', 'answer-daily', 'translate-story', 'grammar-weak', 'linking', 'questions', 'argue', 'writing-daily', 'week-mistakes', 'speaking-daily', 'exam-writing', 'exam-mock', 'exam-speaking', 'exam-phrases', 'exam-tips'];
 
 const PRACTICE_KINDS: TaskKind[] = ['vocab-translate', 'grammar-fix', 'grammar-svo', 'wordform-week', 'writing-week', 'grammar-mcq', 'reading-tfng', 'translate-dialogue', 'answer-daily', 'translate-story', 'grammar-weak', 'linking', 'questions', 'argue', 'writing-daily'];
 

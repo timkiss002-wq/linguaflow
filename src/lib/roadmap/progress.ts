@@ -167,6 +167,7 @@ export function isDone(task: Task, ctx: Context): boolean {
     case 'exam-writing':
     case 'exam-mock':
     case 'exam-phrases':
+    case 'exam-tips':
       return practicePassed(task.id);
     case 'exam-speaking': {
       const sp = task.exam?.speaking;

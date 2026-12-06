@@ -1,0 +1,1079 @@
+{
+ "tips": [
+  {
+   "id": "example",
+   "name": "Ví dụ giả định (Task 2)",
+   "rule": "Bí ví dụ thì tự đưa ra một tình huống giả định hợp lý: For example, a student who… / For instance, if a family…",
+   "note": "Đúng: giám khảo không kiểm tra nguồn. Nhưng nên dùng ví dụ giả định chung chung (a student who…), tránh bịa số liệu hay tên nghiên cứu cụ thể (\"a 2020 Harvard study found 73%…\") vì nghe thiếu tự nhiên và dễ lệch logic."
+  },
+  {
+   "id": "paraphrase",
+   "name": "Paraphrase bằng cách đổi cấu trúc",
+   "rule": "Không nghĩ ra từ đồng nghĩa thì đổi cấu trúc: chủ động ↔ bị động, động từ ↔ danh từ, đảo mệnh đề.",
+   "note": "Đúng một phần: đổi cấu trúc là paraphrase, nhưng nếu giữ gần hết từ của đề thì vẫn bị coi là chép đề. Tốt nhất: đổi cấu trúc + thay 1–2 từ dễ (fund → provide financial support, believe → argue)."
+  },
+  {
+   "id": "trend",
+   "name": "Động từ xu hướng dễ (Task 1)",
+   "rule": "Dùng chắc chắn đúng: went up / rose, went down / fell, stayed the same / remained stable, reached a peak.",
+   "note": "Cẩn thận: chỉ dùng went up/went down thì KHÔNG đủ band 7 (tiêu chí từ vựng cần từ ít phổ biến hơn). Mục tiêu 6.5: dùng rose/fell/remained stable/peaked + thêm trạng từ (sharply, slightly, steadily) là đủ."
+  },
+  {
+   "id": "counter",
+   "name": "Ý phản biện bằng câu hỏi \"Nhưng nếu…?\"",
+   "rule": "Bí ý phản biện thì tự hỏi \"nhưng nếu…?\" rồi viết thành câu: However, … may … if … / This may disadvantage …",
+   "note": "Mẹo tốt. Nhớ viết câu phản biện có chủ ngữ rõ và nói hậu quả, không chỉ đặt câu hỏi."
+  },
+  {
+   "id": "approx",
+   "name": "Số xấp xỉ (Task 1)",
+   "rule": "Số khó đọc thì dùng: approximately / around / roughly 45%, just under / nearly 50%, just over / slightly more than 30%.",
+   "note": "Đúng và nên dùng. Chỉ cần nhất quán: đừng ghi 44% chỗ này và approximately 46% chỗ khác cho cùng một số."
+  },
+  {
+   "id": "passive",
+   "name": "Câu bị động",
+   "rule": "Khi người làm không quan trọng: 5 million cars were produced in 2020. Process diagram gần như toàn bị động.",
+   "note": "Đừng \"luôn luôn\" bị động: Task 1 xu hướng vẫn viết chủ động (Sales rose sharply) là tự nhiên. Dùng bị động chủ yếu cho process, map (was built, were replaced) và khi không cần nói ai làm."
+  },
+  {
+   "id": "noun",
+   "name": "Danh từ hoá (nominalisation)",
+   "rule": "increased significantly → There was a significant increase in …; declined sharply → A sharp decline in … was recorded / saw a sharp decline.",
+   "note": "Tốt cho Task 1, nhưng xen kẽ với câu động từ, đừng biến câu nào cũng thành danh từ cho khỏi nặng nề."
+  }
+ ],
+ "drills": [
+  {
+   "tip": "example",
+   "prompt": "Ví dụ: một sinh viên làm thêm có thể gặp khó khăn khi cân bằng việc học và công việc.",
+   "en": [
+    "For example, a student who works part-time may struggle to balance academic responsibilities with employment.",
+    "For example, a student who works part-time may struggle to balance studying and work.",
+    "For example, a student who works part-time may find it difficult to balance studying and work."
+   ],
+   "id": "wt001"
+  },
+  {
+   "tip": "paraphrase",
+   "prompt": "Viết lại đề bằng bị động: Some people believe that governments should fund public transport.",
+   "en": [
+    "Some people believe that public transport should be funded by governments.",
+    "It is believed by some people that public transport should be funded by governments.",
+    "Some people believe that public transport should receive financial support from governments."
+   ],
+   "id": "wt016"
+  },
+  {
+   "tip": "trend",
+   "prompt": "Số học sinh tăng từ 200 lên 350.",
+   "en": [
+    "The number of students rose from 200 to 350.",
+    "The number of students went up from 200 to 350.",
+    "The number of students increased from 200 to 350."
+   ],
+   "id": "wt031"
+  },
+  {
+   "tip": "counter",
+   "prompt": "Đề: học online tốt hơn học trên lớp. Nhưng nếu học sinh không có Internet? → Học online có thể gây bất lợi cho học sinh có ít truy cập Internet.",
+   "en": [
+    "Online education may disadvantage students with limited internet access.",
+    "Online learning may disadvantage students with limited internet access.",
+    "Online education may disadvantage students with limited access to the internet."
+   ],
+   "id": "wt046"
+  },
+  {
+   "tip": "approx",
+   "prompt": "Cột nằm giữa 40 và 50 (khoảng 45%). Viết: Khoảng 45% học sinh đi học bằng xe buýt.",
+   "en": [
+    "Approximately 45% of students go to school by bus.",
+    "Around 45% of students go to school by bus.",
+    "Roughly 45% of students go to school by bus.",
+    "About 45% of students go to school by bus."
+   ],
+   "id": "wt061"
+  },
+  {
+   "tip": "passive",
+   "prompt": "Đổi sang bị động: Workers produced 5 million cars in 2020.",
+   "en": [
+    "5 million cars were produced in 2020.",
+    "Five million cars were produced in 2020.",
+    "5 million cars were produced by workers in 2020."
+   ],
+   "id": "wt076"
+  },
+  {
+   "tip": "noun",
+   "prompt": "Danh từ hoá: The number of students increased significantly. → There was …",
+   "en": [
+    "There was a significant increase in the number of students."
+   ],
+   "id": "wt091"
+  },
+  {
+   "tip": "example",
+   "prompt": "Chẳng hạn, một gia đình sống ở ngoại ô có thể tiết kiệm hàng giờ mỗi tuần nếu có tuyến xe buýt tốt.",
+   "en": [
+    "For instance, a family living in the suburbs could save hours every week if there was a good bus service.",
+    "For instance, a family living in the suburbs could save hours every week if there were a good bus service.",
+    "For example, a family living in the suburbs could save hours every week if there was a good bus service."
+   ],
+   "id": "wt002"
+  },
+  {
+   "tip": "paraphrase",
+   "prompt": "Viết lại bằng bị động: Many people think that schools should teach practical skills.",
+   "en": [
+    "Many people think that practical skills should be taught at school.",
+    "Many people think that practical skills should be taught in schools.",
+    "Many people think that practical skills should be taught by schools."
+   ],
+   "id": "wt017"
+  },
+  {
+   "tip": "trend",
+   "prompt": "Doanh số giảm nhẹ xuống 40 triệu đô la.",
+   "en": [
+    "Sales fell slightly to 40 million dollars.",
+    "Sales went down slightly to 40 million dollars.",
+    "Sales decreased slightly to 40 million dollars.",
+    "Sales fell slightly to $40 million."
+   ],
+   "id": "wt032"
+  },
+  {
+   "tip": "counter",
+   "prompt": "Đề: nên cấm xe máy ở trung tâm. Nhưng nếu người nghèo không có phương tiện khác? → Lệnh cấm có thể gây khó khăn cho người có thu nhập thấp.",
+   "en": [
+    "The ban may cause difficulties for people on low incomes.",
+    "The ban may cause difficulties for low-income people.",
+    "This ban may cause difficulties for people with low incomes."
+   ],
+   "id": "wt047"
+  },
+  {
+   "tip": "approx",
+   "prompt": "Số liệu là 49%. Viết: Gần 50% người được hỏi thích mua sắm online.",
+   "en": [
+    "Just under 50% of respondents preferred online shopping.",
+    "Nearly 50% of respondents preferred online shopping.",
+    "Almost 50% of respondents preferred online shopping.",
+    "Just under 50% of respondents prefer online shopping.",
+    "Nearly 50% of respondents prefer online shopping."
+   ],
+   "id": "wt062"
+  },
+  {
+   "tip": "passive",
+   "prompt": "Process – bị động: First, farmers pick the coffee beans.",
+   "en": [
+    "First, the coffee beans are picked.",
+    "First, the coffee beans are picked by farmers."
+   ],
+   "id": "wt077"
+  },
+  {
+   "tip": "noun",
+   "prompt": "Danh từ hoá: Sales declined sharply. → A sharp decline …",
+   "en": [
+    "A sharp decline in sales was recorded.",
+    "A sharp decline in sales was seen."
+   ],
+   "id": "wt092"
+  },
+  {
+   "tip": "example",
+   "prompt": "Ví dụ, một nhân viên văn phòng làm việc tại nhà có thể tiết kiệm thời gian đi lại.",
+   "en": [
+    "For example, an office worker who works from home can save time on commuting.",
+    "For example, an office worker who works from home can save commuting time.",
+    "For example, an office worker working from home can save time on commuting."
+   ],
+   "id": "wt003"
+  },
+  {
+   "tip": "paraphrase",
+   "prompt": "Viết lại bằng bị động: Companies should pay higher taxes for pollution.",
+   "en": [
+    "Higher taxes should be paid by companies for pollution.",
+    "Higher taxes for pollution should be paid by companies."
+   ],
+   "id": "wt018"
+  },
+  {
+   "tip": "trend",
+   "prompt": "Tỷ lệ thất nghiệp giữ nguyên ở mức 5%.",
+   "en": [
+    "The unemployment rate stayed the same at 5%.",
+    "The unemployment rate remained stable at 5%.",
+    "The unemployment rate remained unchanged at 5%."
+   ],
+   "id": "wt033"
+  },
+  {
+   "tip": "counter",
+   "prompt": "Đề: trẻ em nên dùng điện thoại từ sớm. Nhưng nếu trẻ bị nghiện? → Tuy nhiên, trẻ có thể bị nghiện điện thoại nếu cha mẹ không kiểm soát thời gian dùng.",
+   "en": [
+    "However, children may become addicted to phones if parents do not control their screen time.",
+    "However, children may become addicted to their phones if parents do not control their screen time.",
+    "However, children may become addicted to phones if parents do not limit their screen time."
+   ],
+   "id": "wt048"
+  },
+  {
+   "tip": "approx",
+   "prompt": "Số liệu là 31%. Viết: Hơn 30% một chút số hộ gia đình sở hữu ô tô.",
+   "en": [
+    "Just over 30% of households owned a car.",
+    "Slightly more than 30% of households owned a car.",
+    "Just over 30% of households own a car.",
+    "Slightly over 30% of households owned a car."
+   ],
+   "id": "wt063"
+  },
+  {
+   "tip": "passive",
+   "prompt": "Process – bị động: Next, they wash the beans and dry them in the sun.",
+   "en": [
+    "Next, the beans are washed and dried in the sun.",
+    "Next, the beans are washed and then dried in the sun."
+   ],
+   "id": "wt078"
+  },
+  {
+   "tip": "noun",
+   "prompt": "Danh từ hoá: Prices rose slightly in 2015. → There was …",
+   "en": [
+    "There was a slight rise in prices in 2015.",
+    "There was a slight increase in prices in 2015."
+   ],
+   "id": "wt093"
+  },
+  {
+   "tip": "example",
+   "prompt": "Ví dụ, nếu một đứa trẻ dành cả ngày chơi game, em ấy có thể ít vận động hơn.",
+   "en": [
+    "For example, if a child spends all day playing games, he or she may do less exercise.",
+    "For example, if a child spends all day playing games, they may do less exercise.",
+    "For example, if a child spends the whole day playing games, they may do less exercise."
+   ],
+   "id": "wt004"
+  },
+  {
+   "tip": "paraphrase",
+   "prompt": "Đổi sang danh từ: People increasingly use smartphones. → The use of …",
+   "en": [
+    "The use of smartphones is increasing.",
+    "The use of smartphones is increasing among people.",
+    "The use of smartphones has increased."
+   ],
+   "id": "wt019"
+  },
+  {
+   "tip": "trend",
+   "prompt": "Số khách du lịch đạt đỉnh 3 triệu vào năm 2019.",
+   "en": [
+    "The number of tourists reached a peak of 3 million in 2019.",
+    "The number of tourists peaked at 3 million in 2019."
+   ],
+   "id": "wt034"
+  },
+  {
+   "tip": "counter",
+   "prompt": "Đề: làm việc tại nhà tốt hơn. Nhưng nếu nhà ồn ào? → Tuy nhiên, những người sống trong nhà nhỏ, ồn ào có thể khó tập trung.",
+   "en": [
+    "However, people who live in small, noisy homes may find it hard to concentrate.",
+    "However, people living in small, noisy homes may find it hard to concentrate.",
+    "However, people who live in small, noisy homes may find it difficult to concentrate."
+   ],
+   "id": "wt049"
+  },
+  {
+   "tip": "approx",
+   "prompt": "Cột ở khoảng 2 triệu. Viết: Khoảng 2 triệu du khách đến thăm thành phố vào năm 2015.",
+   "en": [
+    "Around 2 million tourists visited the city in 2015.",
+    "Approximately 2 million tourists visited the city in 2015.",
+    "About 2 million tourists visited the city in 2015.",
+    "Roughly 2 million tourists visited the city in 2015."
+   ],
+   "id": "wt064"
+  },
+  {
+   "tip": "passive",
+   "prompt": "Process – bị động: Then, a machine grinds the beans into powder.",
+   "en": [
+    "Then, the beans are ground into powder.",
+    "Then, the beans are ground into powder by a machine."
+   ],
+   "id": "wt079"
+  },
+  {
+   "tip": "noun",
+   "prompt": "Danh từ hoá: Car sales fell dramatically after 2008. → There was …",
+   "en": [
+    "There was a dramatic fall in car sales after 2008.",
+    "There was a dramatic decrease in car sales after 2008.",
+    "There was a dramatic drop in car sales after 2008.",
+    "There was a dramatic decline in car sales after 2008."
+   ],
+   "id": "wt094"
+  },
+  {
+   "tip": "example",
+   "prompt": "Chẳng hạn, một học sinh ở vùng nông thôn có thể học các khoá học trực tuyến từ những trường đại học hàng đầu.",
+   "en": [
+    "For instance, a student in a rural area can take online courses from top universities.",
+    "For example, a student in a rural area can take online courses from top universities.",
+    "For instance, a student in a rural area can attend online courses from top universities."
+   ],
+   "id": "wt005"
+  },
+  {
+   "tip": "paraphrase",
+   "prompt": "Đổi cấu trúc: Children spend too much time on screens. → Too much time …",
+   "en": [
+    "Too much time is spent on screens by children.",
+    "Too much time is spent by children on screens."
+   ],
+   "id": "wt020"
+  },
+  {
+   "tip": "trend",
+   "prompt": "Giá nhà tăng mạnh trong giai đoạn này.",
+   "en": [
+    "House prices rose sharply during this period.",
+    "House prices went up sharply during this period.",
+    "House prices increased sharply during this period."
+   ],
+   "id": "wt035"
+  },
+  {
+   "tip": "counter",
+   "prompt": "Đề: giáo dục đại học nên miễn phí. Nhưng nếu ngân sách thiếu? → Tuy nhiên, điều này có thể tạo gánh nặng lớn cho ngân sách nhà nước.",
+   "en": [
+    "However, this may put a heavy burden on the national budget.",
+    "However, this may place a heavy burden on the national budget.",
+    "However, this could put a heavy burden on the state budget."
+   ],
+   "id": "wt050"
+  },
+  {
+   "tip": "approx",
+   "prompt": "Số liệu là 24%. Viết: Gần một phần tư số nhân viên làm việc tại nhà.",
+   "en": [
+    "Nearly a quarter of employees worked from home.",
+    "Almost a quarter of employees worked from home.",
+    "Just under a quarter of employees worked from home.",
+    "Nearly a quarter of employees work from home."
+   ],
+   "id": "wt065"
+  },
+  {
+   "tip": "passive",
+   "prompt": "Process – bị động: Finally, the company packs the coffee and sends it to shops.",
+   "en": [
+    "Finally, the coffee is packed and sent to shops.",
+    "Finally, the coffee is packed and sent to shops by the company."
+   ],
+   "id": "wt080"
+  },
+  {
+   "tip": "noun",
+   "prompt": "Danh từ hoá: Unemployment decreased gradually. → A gradual …",
+   "en": [
+    "A gradual decrease in unemployment was recorded.",
+    "A gradual decrease in unemployment was seen.",
+    "A gradual decline in unemployment was recorded."
+   ],
+   "id": "wt095"
+  },
+  {
+   "tip": "example",
+   "prompt": "Ví dụ, một người lớn tuổi sống một mình có thể cảm thấy cô đơn nếu con cái ở xa.",
+   "en": [
+    "For example, an elderly person who lives alone may feel lonely if their children live far away.",
+    "For example, an elderly person living alone may feel lonely if their children live far away."
+   ],
+   "id": "wt006"
+  },
+  {
+   "tip": "paraphrase",
+   "prompt": "Đổi cấu trúc (It is … that): Many people argue that university education should be free.",
+   "en": [
+    "It is argued that university education should be free.",
+    "It is argued by many people that university education should be free.",
+    "It is often argued that university education should be free."
+   ],
+   "id": "wt021"
+  },
+  {
+   "tip": "trend",
+   "prompt": "Lượng tiêu thụ thịt bò giảm đều đặn từ 1990 đến 2010.",
+   "en": [
+    "Beef consumption fell steadily from 1990 to 2010.",
+    "Beef consumption went down steadily from 1990 to 2010.",
+    "Beef consumption decreased steadily from 1990 to 2010.",
+    "The consumption of beef fell steadily from 1990 to 2010."
+   ],
+   "id": "wt036"
+  },
+  {
+   "tip": "counter",
+   "prompt": "Đề: du lịch mang lại lợi ích. Nhưng nếu quá đông khách? → Tuy nhiên, quá nhiều du khách có thể làm hại các di tích lịch sử.",
+   "en": [
+    "However, too many tourists may damage historical sites.",
+    "However, too many tourists can damage historical sites.",
+    "However, too many visitors may damage historical sites."
+   ],
+   "id": "wt051"
+  },
+  {
+   "tip": "approx",
+   "prompt": "Số liệu là 52%. Viết: Hơn một nửa một chút số người tham gia là phụ nữ.",
+   "en": [
+    "Just over half of the participants were women.",
+    "Slightly more than half of the participants were women.",
+    "Just over half of the participants were female."
+   ],
+   "id": "wt066"
+  },
+  {
+   "tip": "passive",
+   "prompt": "Map – bị động (quá khứ): They built a new hospital in the north of the town.",
+   "en": [
+    "A new hospital was built in the north of the town."
+   ],
+   "id": "wt081"
+  },
+  {
+   "tip": "noun",
+   "prompt": "Danh từ hoá (saw): The number of visitors grew steadily in the 1990s. → The 1990s saw …",
+   "en": [
+    "The 1990s saw a steady growth in the number of visitors.",
+    "The 1990s saw a steady increase in the number of visitors.",
+    "The 1990s saw steady growth in the number of visitors."
+   ],
+   "id": "wt096"
+  },
+  {
+   "tip": "example",
+   "prompt": "Ví dụ, một công ty nhỏ có thể quảng bá sản phẩm trên mạng xã hội với chi phí thấp.",
+   "en": [
+    "For example, a small company can promote its products on social media at a low cost.",
+    "For example, a small business can promote its products on social media at a low cost.",
+    "For example, a small company can advertise its products on social media at a low cost."
+   ],
+   "id": "wt007"
+  },
+  {
+   "tip": "paraphrase",
+   "prompt": "Viết lại bằng bị động: The government should build more parks in cities.",
+   "en": [
+    "More parks should be built in cities by the government.",
+    "More parks should be built in cities.",
+    "More parks in cities should be built by the government."
+   ],
+   "id": "wt022"
+  },
+  {
+   "tip": "trend",
+   "prompt": "Số người dùng xe đạp gần như không đổi trong suốt giai đoạn.",
+   "en": [
+    "The number of cyclists stayed almost the same throughout the period.",
+    "The number of cyclists remained almost stable throughout the period.",
+    "The number of cyclists remained almost unchanged throughout the period."
+   ],
+   "id": "wt037"
+  },
+  {
+   "tip": "counter",
+   "prompt": "Đề: nên đánh thuế đồ ăn nhanh. Nhưng nếu người ta vẫn mua? → Tuy nhiên, thuế có thể không thay đổi thói quen ăn uống nếu mọi người vẫn thích đồ ăn nhanh.",
+   "en": [
+    "However, taxes may not change eating habits if people still prefer fast food.",
+    "However, a tax may not change eating habits if people still prefer fast food.",
+    "However, taxes may not change people's eating habits if they still prefer fast food."
+   ],
+   "id": "wt052"
+  },
+  {
+   "tip": "approx",
+   "prompt": "Đường kẻ ở khoảng 35. Viết: Con số khoảng 35 nghìn vào năm 2000.",
+   "en": [
+    "The figure was around 35,000 in 2000.",
+    "The figure stood at around 35,000 in 2000.",
+    "The figure was approximately 35,000 in 2000.",
+    "The figure was about 35,000 in 2000."
+   ],
+   "id": "wt067"
+  },
+  {
+   "tip": "passive",
+   "prompt": "Map – bị động (quá khứ): They replaced the old factory with a shopping centre.",
+   "en": [
+    "The old factory was replaced by a shopping centre.",
+    "The old factory was replaced with a shopping centre."
+   ],
+   "id": "wt082"
+  },
+  {
+   "tip": "noun",
+   "prompt": "Danh từ hoá: Coffee consumption rose sharply. → There was …",
+   "en": [
+    "There was a sharp rise in coffee consumption.",
+    "There was a sharp increase in coffee consumption.",
+    "There was a sharp rise in the consumption of coffee."
+   ],
+   "id": "wt097"
+  },
+  {
+   "tip": "example",
+   "prompt": "Chẳng hạn, nếu chính phủ giảm giá vé tàu điện, nhiều người sẽ để xe máy ở nhà.",
+   "en": [
+    "For instance, if the government reduced metro fares, more people would leave their motorbikes at home.",
+    "For example, if the government reduced metro fares, more people would leave their motorbikes at home.",
+    "For instance, if the government lowered metro fares, more people would leave their motorbikes at home."
+   ],
+   "id": "wt008"
+  },
+  {
+   "tip": "paraphrase",
+   "prompt": "Đổi cấu trúc + từ: Some people think that young people should do volunteer work. → Volunteer work …",
+   "en": [
+    "Some people think that volunteer work should be done by young people.",
+    "Some people think that volunteer work should be done by the young.",
+    "It is thought that volunteer work should be done by young people."
+   ],
+   "id": "wt023"
+  },
+  {
+   "tip": "trend",
+   "prompt": "Sau đó, con số giảm xuống mức thấp nhất là 10%.",
+   "en": [
+    "After that, the figure fell to a low of 10%.",
+    "After that, the figure went down to a low of 10%.",
+    "After that, the figure dropped to a low of 10%."
+   ],
+   "id": "wt038"
+  },
+  {
+   "tip": "counter",
+   "prompt": "Đề: ông bà nên trông cháu. Nhưng nếu ông bà yếu? → Tuy nhiên, việc chăm trẻ có thể quá mệt đối với những người lớn tuổi có sức khoẻ kém.",
+   "en": [
+    "However, looking after children may be too tiring for elderly people with poor health.",
+    "However, taking care of children may be too tiring for elderly people with poor health.",
+    "However, childcare may be too tiring for elderly people in poor health."
+   ],
+   "id": "wt053"
+  },
+  {
+   "tip": "approx",
+   "prompt": "Số liệu 66%. Viết: Khoảng hai phần ba người dân sống ở thành phố.",
+   "en": [
+    "Around two-thirds of people lived in cities.",
+    "Roughly two-thirds of people lived in cities.",
+    "About two thirds of people lived in cities.",
+    "Approximately two-thirds of people lived in cities.",
+    "Around two thirds of people lived in cities."
+   ],
+   "id": "wt068"
+  },
+  {
+   "tip": "passive",
+   "prompt": "Map – bị động (quá khứ): They cut down the trees to make room for a car park.",
+   "en": [
+    "The trees were cut down to make room for a car park.",
+    "The trees were cut down to make way for a car park."
+   ],
+   "id": "wt083"
+  },
+  {
+   "tip": "noun",
+   "prompt": "Danh từ hoá: The figure fluctuated between 2000 and 2005. → There were …",
+   "en": [
+    "There were fluctuations in the figure between 2000 and 2005."
+   ],
+   "id": "wt098"
+  },
+  {
+   "tip": "example",
+   "prompt": "Ví dụ, một sinh viên du học có thể cải thiện kỹ năng ngoại ngữ nhanh hơn nhiều.",
+   "en": [
+    "For example, a student who studies abroad can improve their language skills much faster.",
+    "For example, a student studying abroad can improve their language skills much faster.",
+    "For example, a student who studies abroad may improve their foreign language skills much faster."
+   ],
+   "id": "wt009"
+  },
+  {
+   "tip": "paraphrase",
+   "prompt": "Đổi cấu trúc (bắt đầu bằng Watching TV): Many children watch TV for hours every day.",
+   "en": [
+    "Watching TV for hours every day is common among children.",
+    "Watching TV for hours every day is common for many children."
+   ],
+   "id": "wt024"
+  },
+  {
+   "tip": "trend",
+   "prompt": "Số lượng ô tô điện tăng gấp đôi trong năm năm.",
+   "en": [
+    "The number of electric cars doubled in five years.",
+    "The number of electric cars doubled over five years."
+   ],
+   "id": "wt039"
+  },
+  {
+   "tip": "counter",
+   "prompt": "Đề: robot nên thay con người trong nhà máy. Nhưng nếu công nhân mất việc? → Điều này có thể khiến nhiều công nhân thất nghiệp.",
+   "en": [
+    "This may leave many workers unemployed.",
+    "This may cause many workers to lose their jobs.",
+    "This could leave many workers unemployed."
+   ],
+   "id": "wt054"
+  },
+  {
+   "tip": "approx",
+   "prompt": "Số liệu là 9%. Viết: Chưa đến 10% học sinh đi bộ đến trường.",
+   "en": [
+    "Fewer than 10% of students walked to school.",
+    "Less than 10% of students walked to school.",
+    "Just under 10% of students walked to school."
+   ],
+   "id": "wt069"
+  },
+  {
+   "tip": "passive",
+   "prompt": "Map – bị động (hiện tại hoàn thành): They have extended the main road to the beach.",
+   "en": [
+    "The main road has been extended to the beach."
+   ],
+   "id": "wt084"
+  },
+  {
+   "tip": "noun",
+   "prompt": "Danh từ hoá: Oil prices dropped slightly. → A slight drop …",
+   "en": [
+    "A slight drop in oil prices was recorded.",
+    "A slight drop in oil prices was seen."
+   ],
+   "id": "wt099"
+  },
+  {
+   "tip": "example",
+   "prompt": "Ví dụ, một người lao động bị mất việc vì tự động hoá có thể cần học kỹ năng mới.",
+   "en": [
+    "For example, a worker who loses their job because of automation may need to learn new skills.",
+    "For example, a worker who loses his or her job due to automation may need to learn new skills.",
+    "For example, a worker who loses their job due to automation may need to learn new skills."
+   ],
+   "id": "wt010"
+  },
+  {
+   "tip": "paraphrase",
+   "prompt": "Viết lại bằng bị động: Parents should limit the time children spend online.",
+   "en": [
+    "The time children spend online should be limited by parents.",
+    "The time that children spend online should be limited by parents."
+   ],
+   "id": "wt025"
+  },
+  {
+   "tip": "trend",
+   "prompt": "Chi tiêu cho giải trí tăng nhẹ lên 15%.",
+   "en": [
+    "Spending on entertainment rose slightly to 15%.",
+    "Spending on entertainment went up slightly to 15%.",
+    "Spending on entertainment increased slightly to 15%."
+   ],
+   "id": "wt040"
+  },
+  {
+   "tip": "counter",
+   "prompt": "Đề: học sinh nên học ngoại ngữ từ tiểu học. Nhưng nếu thiếu giáo viên giỏi? → Tuy nhiên, ở vùng nông thôn có thể không có đủ giáo viên có trình độ.",
+   "en": [
+    "However, there may not be enough qualified teachers in rural areas.",
+    "However, rural areas may not have enough qualified teachers."
+   ],
+   "id": "wt055"
+  },
+  {
+   "tip": "approx",
+   "prompt": "Số liệu là 79%. Viết: Gần 80% người được hỏi dùng điện thoại thông minh.",
+   "en": [
+    "Nearly 80% of respondents used smartphones.",
+    "Almost 80% of respondents used smartphones.",
+    "Just under 80% of respondents used smartphones.",
+    "Nearly 80% of respondents use smartphones."
+   ],
+   "id": "wt070"
+  },
+  {
+   "tip": "passive",
+   "prompt": "Bị động: People recycle about 30% of the waste.",
+   "en": [
+    "About 30% of the waste is recycled.",
+    "Around 30% of the waste is recycled.",
+    "Approximately 30% of the waste is recycled."
+   ],
+   "id": "wt085"
+  },
+  {
+   "tip": "noun",
+   "prompt": "Danh từ hoá (saw): Internet use increased rapidly in 2020. → 2020 saw …",
+   "en": [
+    "2020 saw a rapid increase in internet use.",
+    "2020 saw a rapid rise in internet use.",
+    "2020 saw a rapid increase in Internet use."
+   ],
+   "id": "wt100"
+  },
+  {
+   "tip": "example",
+   "prompt": "Chẳng hạn, ông bà chăm cháu có thể giúp bố mẹ tiết kiệm tiền thuê người trông trẻ.",
+   "en": [
+    "For instance, grandparents who look after their grandchildren can help parents save money on childcare.",
+    "For example, grandparents who look after their grandchildren can help parents save money on childcare.",
+    "For instance, grandparents who take care of their grandchildren can help parents save money on childcare."
+   ],
+   "id": "wt011"
+  },
+  {
+   "tip": "paraphrase",
+   "prompt": "Đổi cấu trúc (There is …): Many people disagree about online learning.",
+   "en": [
+    "There is a lot of disagreement about online learning.",
+    "There is much disagreement about online learning."
+   ],
+   "id": "wt026"
+  },
+  {
+   "tip": "trend",
+   "prompt": "Tỷ lệ người hút thuốc giảm một nửa từ 1980 đến 2020.",
+   "en": [
+    "The proportion of smokers halved from 1980 to 2020.",
+    "The percentage of smokers halved between 1980 and 2020.",
+    "The proportion of smokers halved between 1980 and 2020."
+   ],
+   "id": "wt041"
+  },
+  {
+   "tip": "counter",
+   "prompt": "Đề: mạng xã hội giúp kết nối. Nhưng nếu người ta chỉ nói chuyện online? → Tuy nhiên, mọi người có thể dành ít thời gian gặp mặt trực tiếp hơn.",
+   "en": [
+    "However, people may spend less time meeting face to face.",
+    "However, people may spend less time meeting in person.",
+    "However, people may spend less time meeting each other face to face."
+   ],
+   "id": "wt056"
+  },
+  {
+   "tip": "approx",
+   "prompt": "Số liệu là 1,05 triệu. Viết: Hơn 1 triệu một chút xe được bán ra.",
+   "en": [
+    "Just over 1 million cars were sold.",
+    "Slightly more than 1 million cars were sold.",
+    "Just over one million cars were sold."
+   ],
+   "id": "wt071"
+  },
+  {
+   "tip": "passive",
+   "prompt": "Bị động: The factory uses large amounts of water.",
+   "en": [
+    "Large amounts of water are used by the factory.",
+    "Large amounts of water are used in the factory."
+   ],
+   "id": "wt086"
+  },
+  {
+   "tip": "noun",
+   "prompt": "Danh từ hoá: The population grew considerably. → There was …",
+   "en": [
+    "There was considerable growth in the population.",
+    "There was a considerable increase in the population.",
+    "There was a considerable growth in the population."
+   ],
+   "id": "wt101"
+  },
+  {
+   "tip": "example",
+   "prompt": "Ví dụ, một du khách vứt rác bừa bãi có thể làm hại môi trường địa phương.",
+   "en": [
+    "For example, a tourist who drops litter can damage the local environment.",
+    "For example, a tourist who leaves rubbish everywhere can damage the local environment.",
+    "For example, a tourist who drops litter may harm the local environment."
+   ],
+   "id": "wt012"
+  },
+  {
+   "tip": "paraphrase",
+   "prompt": "Viết lại bằng bị động: Tourists damage many historical sites.",
+   "en": [
+    "Many historical sites are damaged by tourists."
+   ],
+   "id": "wt027"
+  },
+  {
+   "tip": "trend",
+   "prompt": "Lượng nước sử dụng tăng đều rồi đạt đỉnh vào năm 2000.",
+   "en": [
+    "Water use rose steadily and then reached a peak in 2000.",
+    "Water use went up steadily and then peaked in 2000.",
+    "Water consumption rose steadily and then peaked in 2000.",
+    "Water use increased steadily and then peaked in 2000."
+   ],
+   "id": "wt042"
+  },
+  {
+   "tip": "counter",
+   "prompt": "Đề: nên xây thêm đường để giảm tắc. Nhưng nếu có thêm xe? → Tuy nhiên, đường mới có thể khuyến khích nhiều người lái xe hơn.",
+   "en": [
+    "However, new roads may encourage more people to drive.",
+    "However, new roads may encourage more people to drive cars.",
+    "However, new roads may encourage more people to use cars."
+   ],
+   "id": "wt057"
+  },
+  {
+   "tip": "approx",
+   "prompt": "Hai cột gần bằng nhau (khoảng 20%). Viết: Cả hai nhóm đều chiếm khoảng 20%.",
+   "en": [
+    "Both groups accounted for around 20%.",
+    "Both groups accounted for approximately 20%.",
+    "Both groups accounted for about 20%.",
+    "Both groups made up around 20%."
+   ],
+   "id": "wt072"
+  },
+  {
+   "tip": "passive",
+   "prompt": "Process – bị động: Workers heat the mixture to 100 degrees.",
+   "en": [
+    "The mixture is heated to 100 degrees.",
+    "The mixture is heated to 100 degrees by workers."
+   ],
+   "id": "wt087"
+  },
+  {
+   "tip": "noun",
+   "prompt": "Danh từ hoá: Exports declined steadily from 2010 to 2015. → There was …",
+   "en": [
+    "There was a steady decline in exports from 2010 to 2015.",
+    "There was a steady decrease in exports from 2010 to 2015.",
+    "There was a steady fall in exports from 2010 to 2015."
+   ],
+   "id": "wt102"
+  },
+  {
+   "tip": "example",
+   "prompt": "Ví dụ, nếu một học sinh chỉ học thuộc lòng, em ấy có thể khó giải quyết vấn đề thực tế.",
+   "en": [
+    "For example, if a student only learns by heart, they may find it hard to solve real problems.",
+    "For example, if a student only memorises information, they may find it difficult to solve real-life problems.",
+    "For example, if a student only learns by heart, they may find it difficult to solve real problems."
+   ],
+   "id": "wt013"
+  },
+  {
+   "tip": "paraphrase",
+   "prompt": "Viết lại bằng bị động: Employers prefer candidates with work experience.",
+   "en": [
+    "Candidates with work experience are preferred by employers."
+   ],
+   "id": "wt028"
+  },
+  {
+   "tip": "trend",
+   "prompt": "Số người xem TV giảm mạnh sau năm 2010.",
+   "en": [
+    "The number of TV viewers fell sharply after 2010.",
+    "The number of TV viewers went down sharply after 2010.",
+    "The number of TV viewers decreased sharply after 2010."
+   ],
+   "id": "wt043"
+  },
+  {
+   "tip": "counter",
+   "prompt": "Đề: học sinh nên mặc đồng phục. Nhưng nếu học sinh muốn thể hiện cá tính? → Tuy nhiên, đồng phục có thể hạn chế sự sáng tạo của học sinh.",
+   "en": [
+    "However, uniforms may limit students' creativity.",
+    "However, school uniforms may limit students' creativity.",
+    "However, uniforms may restrict students' creativity."
+   ],
+   "id": "wt058"
+  },
+  {
+   "tip": "approx",
+   "prompt": "Số liệu là 48%. Viết: Tỷ lệ này thấp hơn 50% một chút.",
+   "en": [
+    "This proportion was slightly lower than 50%.",
+    "This proportion was just under 50%.",
+    "This percentage was slightly lower than 50%.",
+    "This proportion was slightly below 50%."
+   ],
+   "id": "wt073"
+  },
+  {
+   "tip": "passive",
+   "prompt": "Bị động: People consumed more fish than meat in 2010.",
+   "en": [
+    "More fish than meat was consumed in 2010.",
+    "More fish was consumed than meat in 2010."
+   ],
+   "id": "wt088"
+  },
+  {
+   "tip": "noun",
+   "prompt": "Danh từ hoá: Spending on food rose marginally. → There was …",
+   "en": [
+    "There was a marginal rise in spending on food.",
+    "There was a marginal increase in spending on food.",
+    "There was a marginal rise in food spending."
+   ],
+   "id": "wt103"
+  },
+  {
+   "tip": "example",
+   "prompt": "Chẳng hạn, một người dùng mạng xã hội nhiều giờ mỗi ngày có thể ngủ ít hơn.",
+   "en": [
+    "For instance, a person who uses social media for many hours a day may sleep less.",
+    "For example, a person who uses social media for many hours a day may sleep less.",
+    "For instance, someone who spends many hours a day on social media may sleep less."
+   ],
+   "id": "wt014"
+  },
+  {
+   "tip": "paraphrase",
+   "prompt": "Đổi cấu trúc (bắt đầu bằng Learning): It is important to learn a foreign language.",
+   "en": [
+    "Learning a foreign language is important."
+   ],
+   "id": "wt029"
+  },
+  {
+   "tip": "trend",
+   "prompt": "Con số dao động quanh mức 30% trước khi tăng lên 45%.",
+   "en": [
+    "The figure fluctuated around 30% before rising to 45%.",
+    "The figure fluctuated at around 30% before rising to 45%."
+   ],
+   "id": "wt044"
+  },
+  {
+   "tip": "counter",
+   "prompt": "Đề: mua sắm online tiện lợi. Nhưng nếu hàng không giống ảnh? → Tuy nhiên, người mua không thể kiểm tra chất lượng sản phẩm trước khi mua.",
+   "en": [
+    "However, buyers cannot check the quality of products before buying them.",
+    "However, customers cannot check the quality of products before buying them.",
+    "However, buyers cannot check product quality before buying."
+   ],
+   "id": "wt059"
+  },
+  {
+   "tip": "approx",
+   "prompt": "Số liệu khoảng 3/4. Viết: Khoảng ba phần tư số học sinh thích môn thể thao.",
+   "en": [
+    "Around three-quarters of students liked sports.",
+    "About three quarters of students liked sports.",
+    "Approximately three-quarters of students liked sports.",
+    "Roughly three-quarters of students liked sports.",
+    "Around three quarters of students liked sport."
+   ],
+   "id": "wt074"
+  },
+  {
+   "tip": "passive",
+   "prompt": "Map – bị động (quá khứ): They turned the farmland into a residential area.",
+   "en": [
+    "The farmland was turned into a residential area.",
+    "The farmland was converted into a residential area."
+   ],
+   "id": "wt089"
+  },
+  {
+   "tip": "noun",
+   "prompt": "Danh từ hoá: The number of cyclists doubled. → There was …",
+   "en": [
+    "There was a twofold increase in the number of cyclists.",
+    "There was a doubling in the number of cyclists.",
+    "There was a doubling of the number of cyclists."
+   ],
+   "id": "wt104"
+  },
+  {
+   "tip": "example",
+   "prompt": "Ví dụ, một bệnh viện ở thành phố có thể khám cho bệnh nhân ở vùng xa qua video.",
+   "en": [
+    "For example, a hospital in the city can examine patients in remote areas via video.",
+    "For example, a city hospital can examine patients in remote areas via video calls.",
+    "For example, a hospital in the city can treat patients in remote areas via video."
+   ],
+   "id": "wt015"
+  },
+  {
+   "tip": "paraphrase",
+   "prompt": "Viết lại bằng bị động: Supermarkets should reduce plastic packaging.",
+   "en": [
+    "Plastic packaging should be reduced by supermarkets."
+   ],
+   "id": "wt030"
+  },
+  {
+   "tip": "trend",
+   "prompt": "Nhìn chung, số người dùng Internet tăng trong khi số người đọc báo giảm.",
+   "en": [
+    "Overall, the number of Internet users rose while the number of newspaper readers fell.",
+    "Overall, the number of Internet users increased while the number of newspaper readers decreased.",
+    "Overall, the number of internet users went up while the number of newspaper readers went down."
+   ],
+   "id": "wt045"
+  },
+  {
+   "tip": "counter",
+   "prompt": "Đề: thành phố nên trồng nhiều cây. Nhưng nếu tốn kém? → Tuy nhiên, việc chăm sóc cây xanh có thể tốn nhiều tiền.",
+   "en": [
+    "However, taking care of trees may cost a lot of money.",
+    "However, looking after trees may cost a lot of money.",
+    "However, maintaining trees may cost a lot of money."
+   ],
+   "id": "wt060"
+  },
+  {
+   "tip": "approx",
+   "prompt": "Đỉnh là 98. Viết: Con số đạt đỉnh gần 100 vào năm 2010.",
+   "en": [
+    "The figure peaked at nearly 100 in 2010.",
+    "The figure reached a peak of almost 100 in 2010.",
+    "The figure peaked at almost 100 in 2010.",
+    "The figure reached a peak of nearly 100 in 2010."
+   ],
+   "id": "wt075"
+  },
+  {
+   "tip": "passive",
+   "prompt": "Process – bị động: Trucks deliver the bottles to the factory.",
+   "en": [
+    "The bottles are delivered to the factory by trucks.",
+    "The bottles are delivered to the factory by truck.",
+    "The bottles are delivered to the factory."
+   ],
+   "id": "wt090"
+  },
+  {
+   "tip": "noun",
+   "prompt": "Danh từ hoá (saw): Rice production fell sharply in 1995. → 1995 saw …",
+   "en": [
+    "1995 saw a sharp fall in rice production.",
+    "1995 saw a sharp decline in rice production.",
+    "1995 saw a sharp drop in rice production.",
+    "1995 saw a sharp decrease in rice production."
+   ],
+   "id": "wt105"
+  }
+ ]
+}
