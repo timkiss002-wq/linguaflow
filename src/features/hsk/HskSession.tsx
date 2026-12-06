@@ -10,7 +10,7 @@ import { useSpeech } from '@/features/audio/useSpeech';
 import { toPinyin } from '@/lib/chinese/pinyin';
 import { toUserMessage } from '@/lib/errors';
 import { afterBatch, BATCH, type HskCard } from '@/lib/hsk/plan';
-import { buildCard, checkTyped, hasStep, ratingFor, STEP_INFO, STEPS, type Card as HskPractice, type Mark, type Step } from '@/lib/hsk/session';
+import { buildCard, checkTyped, hasStep, ratingFor, shuffle, STEP_INFO, STEPS, type Card as HskPractice, type Mark, type Step } from '@/lib/hsk/session';
 import { levelOf, type HskBook, type HskWord } from '@/lib/hsk/words';
 import type { Rating } from '@/lib/srs/sm2';
 import { cn } from '@/lib/utils';
@@ -50,6 +50,9 @@ export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook;
       .map((w, i) => buildCard(w, book.all.filter((x) => levelOf(x.id) === levelOf(w.id)), seed + i * 13 + (byCard.get(w.id)?.repetitions ?? 0)));
   });
   const [batch, setBatch] = useState(0);
+  // from step 2 on, each round goes through the 10 words in a new random order
+  const [orderSeed] = useState(() => Date.now() % 100_000);
+  const [showMeaning, setShowMeaning] = useState(false);
   const [preview, setPreview] = useState(isNew);
   const [stepIdx, setStepIdx] = useState(0);
   const [pos, setPos] = useState(0);
@@ -68,7 +71,10 @@ export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook;
   const nextBtn = useRef<HTMLButtonElement>(null);
 
   const batchCards = practice.slice(batch * BATCH, (batch + 1) * BATCH);
-  const rounds = STEPS.map((step) => ({ step, cards: batchCards.filter((c) => hasStep(c, step)) })).filter((r) => r.cards.length);
+  const rounds = STEPS.map((step, i) => {
+    const cards = batchCards.filter((c) => hasStep(c, step));
+    return { step, cards: i === 0 ? cards : shuffle(cards, orderSeed + batch * 1009 + i * 101) };
+  }).filter((r) => r.cards.length);
   const round = rounds[stepIdx];
   const card = round?.cards[pos];
   const finished = batch * BATCH >= practice.length;
@@ -137,6 +143,7 @@ export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook;
     setCopy('');
     setCopied(false);
     setHint(false);
+    setShowMeaning(false);
     if (round && pos + 1 < round.cards.length) return setPos(pos + 1);
     if (stepIdx + 1 < rounds.length) {
       setStepIdx(stepIdx + 1);
@@ -223,7 +230,13 @@ export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook;
                 </span>
                 <Annotated text={sentence.after} notes={sentence.example.notes} />
               </p>
-              <p className="text-muted-foreground">{sentence.example.vi}</p>
+              {round.step === 'choose' && !answer && !showMeaning ? (
+                <button type="button" className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground" onClick={() => setShowMeaning(true)}>
+                  <Lightbulb className="size-3.5" /> Hiện nghĩa tiếng Việt (gợi ý)
+                </button>
+              ) : (
+                <p className="text-muted-foreground">{sentence.example.vi}</p>
+              )}
             </div>
           )}
           {round.step === 'gap' && !answer && (
