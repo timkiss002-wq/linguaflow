@@ -283,6 +283,26 @@ isOneToOne: false
                   Relationships: [
                     
                   ]
+                },"ko_cards": {
+                  Row: {
+                    "created_at": string,"due_at": string,"ease_factor": number,"interval_days": number,"lapses": number,"last_reviewed_at": string | null,"learned_on": string,"repetitions": number,"source": string,"status": string,"user_id": string,"word_id": string
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "created_at"?: string,"due_at"?: string,"ease_factor"?: number,"interval_days"?: number,"lapses"?: number,"last_reviewed_at"?: string | null,"learned_on": string,"repetitions"?: number,"source"?: string,"status"?: string,"user_id"?: string,"word_id": string
+                  }
+                  Update: {
+                    "created_at"?: string,"due_at"?: string,"ease_factor"?: number,"interval_days"?: number,"lapses"?: number,"last_reviewed_at"?: string | null,"learned_on"?: string,"repetitions"?: number,"source"?: string,"status"?: string,"user_id"?: string,"word_id"?: string
+                  }
+                  Relationships: [
+                    {
+      foreignKeyName: "ko_cards_user_id_fkey"
+      columns: ["user_id"]
+isOneToOne: false
+      referencedRelation: "profiles"
+      referencedColumns: ["id"]
+    }
+                  ]
                 },"ielts_attempts": {
                   Row: {
                     "answers": NonNullable<Json>,"band": number | null,"correct": number,"created_at": string,"duration_seconds": number | null,"id": string,"mode": string,"parts": (string)[],"results": NonNullable<Json>,"skill": string,"test_id": string,"total": number,"user_id": string

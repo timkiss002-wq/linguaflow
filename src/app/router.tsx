@@ -6,7 +6,7 @@ import LandingPage from '@/pages/LandingPage';
 import NotFoundPage from '@/pages/NotFoundPage';
 import RouteErrorPage from '@/pages/RouteErrorPage';
 import { AppLayout } from './layout/AppLayout';
-import { ZhLayout } from './layout/ZhLayout';
+import { KoLayout, ZhLayout } from './layout/ZhLayout';
 
 const LoginPage = lazy(() => import('@/pages/LoginPage'));
 const RegisterPage = lazy(() => import('@/pages/RegisterPage'));
@@ -68,6 +68,9 @@ const ZhHomePage = lazy(() => import('@/pages/zh/ZhHomePage'));
 const ZhStudyPage = lazy(() => import('@/pages/zh/ZhStudyPage'));
 const ZhWordsPage = lazy(() => import('@/pages/zh/ZhWordsPage'));
 const HskkPage = lazy(() => import('@/pages/zh/HskkPage'));
+const KoHomePage = lazy(() => import('@/pages/ko/KoHomePage'));
+const KoStudyPage = lazy(() => import('@/pages/ko/KoStudyPage'));
+const KoAlphabetPage = lazy(() => import('@/pages/ko/KoAlphabetPage'));
 const ZhTypingPage = lazy(() => import('@/pages/zh/ZhTypingPage'));
 const HskkRoomPage = lazy(() => import('@/pages/zh/HskkRoomPage'));
 
@@ -84,6 +87,19 @@ export const router = createBrowserRouter([
       { path: '/forgot-password', element: <GuestOnly>{page(<ForgotPasswordPage />)}</GuestOnly> },
       // Not GuestOnly: the email link signs the user in, then they set a new password here.
       { path: '/reset-password', element: page(<ResetPasswordPage />) },
+      // Korean site: Hangul from zero (lessons + review) and the alphabet reference.
+      {
+        element: (
+          <RequireAuth>
+            <KoLayout />
+          </RequireAuth>
+        ),
+        children: [
+          { path: '/ko', element: page(<KoHomePage />) },
+          { path: '/ko/bang-chu-cai', element: page(<KoAlphabetPage />) },
+          { path: '/ko/hoc/:kind', element: page(<KoStudyPage />) },
+        ],
+      },
       // Chinese site: its own menu and pages (HSK4–6 characters), switched to with EN / 中文 in the rail.
       {
         element: (

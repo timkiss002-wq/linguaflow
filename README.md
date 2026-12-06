@@ -42,6 +42,13 @@ kiểm tra trình độ thích ứng cũ đã được bỏ (đường dẫn cũ
 - **Kiểm tra trình độ** (`/lo-trinh/kiem-tra`): bài làm ngày 14/11/2026, làm lại 10/01 và 07/03, so với lần đầu.
 - Logic lộ trình: `src/lib/roadmap/plan.ts` (thuần, có test), tiến độ: `src/lib/roadmap/progress.ts` (lưu trong trình duyệt).
 
+## Trang tiếng Hàn (`/ko`, 12/2026)
+
+Học Hangul từ con số 0, chuyển bằng nút **EN / 中文 / 한국어**. 8 bài (10 nguyên âm cơ bản → phụ âm → nguyên âm ghép →
+phụ âm căng → phụ âm cuối → 10 từ đầu tiên, `src/lib/ko/hangul.ts`), mỗi bài 4 bước: nghe → chọn chữ, nhìn chữ → chọn cách
+đọc, nghe → gõ, ghép khối. Có bàn phím Hàn trên màn hình. Ôn theo lặp lại ngắt quãng (bảng `ko_cards`). Trang Bảng chữ:
+cách đọc từng chữ cho người Việt + ô ghép khối thử.
+
 ## Trang tiếng Trung (`/zh`, 12/2026)
 
 Web học chữ Hán riêng, chuyển qua lại với trang tiếng Anh bằng nút **EN / 中文** trên thanh bên trái.
