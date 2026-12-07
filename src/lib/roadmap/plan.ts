@@ -299,6 +299,8 @@ const vocabPerDay = (phase: Phase) => (phase === 1 ? 15 : phase === 2 ? 12 : 0);
  */
 export const FRESH_START = '2026-12-05';
 export const NEW_WORDS_PER_DAY = 30;
+/** Extra new words on one day, on top of NEW_WORDS_PER_DAY (the Reading band 8+ nouns added on 07/12/2026). */
+export const EXTRA_WORDS = { date: '2026-12-07', n: 30 };
 /** From this day Writing and Speaking are practised with the gap-fill sentences (pages/GapDayPage, lib/gapfill). */
 export const GAP_FROM = '2026-12-07';
 
@@ -322,6 +324,20 @@ function build(): Day[] {
       const topics = [...new Set(NEW_WORDS.slice(cursor, to).map((w) => w.topic))].join(', ');
       add('vocab-new', { title: `${to - cursor} từ thụ động · ${topics}`, detail: 'Chỉ cần nhận ra khi đọc: nhìn từ tiếng Anh nói được nghĩa trong 2–3 giây, ghi thêm 1–2 từ đồng nghĩa, nhìn đuôi từ biết là N / V / adj / adv. Thêm vào Sổ từ và ôn một lần là xong.', minutes: to - cursor > 20 ? 25 : 15, href: '/vocabulary', words: [cursor, to] });
       cursor = to;
+      // 07/12/2026: 30 Reading band 8+ nouns added on top of the day's words (the next 30 in NEW_WORDS)
+      if (date === EXTRA_WORDS.date) {
+        const end = Math.min(NEW_WORDS.length, cursor + EXTRA_WORDS.n);
+        day.tasks.push({
+          id: `${date}:vocab-new-extra`,
+          kind: 'vocab-new',
+          title: `${end - cursor} từ thêm · ${NEW_WORDS[cursor]!.topic}`,
+          detail: 'Danh từ học thuật hay gặp trong IELTS Reading, thêm vào Sổ từ hôm nay. Cách học như từ thụ động: nhận ra nghĩa trong 2–3 giây, thêm vào Sổ từ và ôn một lần.',
+          minutes: 25,
+          href: '/vocabulary',
+          words: [cursor, end],
+        });
+        cursor = end;
+      }
     };
     const vocabActive = () => {
       const topic = activeTopicOfWeek(week.n);

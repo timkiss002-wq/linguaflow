@@ -92,4 +92,16 @@ describe('learning path', () => {
   it('has no retest or mock test left after 05/12', () => {
     expect(DAYS.filter((d) => d.date >= FRESH_START && d.tasks.some((t) => t.kind === 'retest' || t.kind.startsWith('mock')))).toHaveLength(0);
   });
+
+  it('07/12: 30 Reading band 8+ nouns on top of the day, the other 34 after the Economics topic', () => {
+    const d = DAYS.find((x) => x.date === '2026-12-07')!;
+    const v = d.tasks.filter((t) => t.kind === 'vocab-new');
+    expect(v.map((t) => t.id)).toEqual(['2026-12-07:vocab-new', '2026-12-07:vocab-new-extra']);
+    expect(wordsOf(v[0]!).every((w) => w.topic === 'Economics')).toBe(true);
+    expect(wordsOf(v[1]!).map((w) => w.topic)).toEqual(Array(30).fill('Reading band 8+'));
+    const band8 = NEW_WORDS.filter((w) => w.topic === 'Reading band 8+');
+    expect(band8).toHaveLength(64);
+    const lastEco = NEW_WORDS.map((w) => w.topic).lastIndexOf('Economics');
+    expect(NEW_WORDS.slice(lastEco + 1, lastEco + 35).every((w) => w.topic === 'Reading band 8+')).toBe(true);
+  });
 });
