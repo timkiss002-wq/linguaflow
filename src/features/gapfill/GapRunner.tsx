@@ -8,6 +8,7 @@ import {
   blanksOf,
   isRight,
   itemById,
+  normalise,
   readRun,
   recordAnswer,
   score,
@@ -189,7 +190,11 @@ function Sentence({
   // whether this sentence counts is fixed when it appears (the first check would change it)
   const [counts] = useState(graded);
   const blanks = useMemo(() => blanksOf(item), [item]);
-  const [values, setValues] = useState<string[]>(() => blanks.map(() => ''));
+  /** one box per word of the main answer: "have risen" → 2 boxes */
+  const words = useMemo(() => blanks.map((b) => b.a[0]!.split(/\s+/)), [blanks]);
+  /** blank index and word index of each box, in reading order */
+  const slots = useMemo(() => words.flatMap((ws, i) => ws.map((w, k) => ({ i, k, len: w.length }))), [words]);
+  const [values, setValues] = useState<string[][]>(() => words.map((ws) => ws.map(() => '')));
   /** null = not checked yet; else whether each blank is right now */
   const [ok, setOk] = useState<boolean[] | null>(null);
   /** first-try result of each blank (what the colours of the answer show) */
@@ -198,6 +203,11 @@ function Sentence({
   const inputs = useRef<(HTMLInputElement | null)[]>([]);
   const next = useRef<HTMLButtonElement | null>(null);
   const allOk = ok?.every(Boolean) ?? false;
+  const joined = (v: string[][], i: number) => v[i]!.map((w) => w.trim()).join(' ');
+  const slotOf = (i: number, k: number) => slots.findIndex((x) => x.i === i && x.k === k);
+  const focusSlot = (n: number) => inputs.current[n]?.focus();
+  /** the next box still to type, after box `from` (skips blanks already right) */
+  const nextOpen = (from: number) => slots.findIndex((x, n) => n > from && !ok?.[x.i]);
 
   useEffect(() => {
     inputs.current[0]?.focus();
@@ -207,27 +217,66 @@ function Sentence({
   }, [allOk]);
 
   const check = () => {
-    // the first check needs every blank filled: an empty blank is not a mistake yet
-    const empty = values.findIndex((v) => !v.trim());
+    // the first check needs every box filled: an empty box is not a mistake yet
+    const empty = slots.findIndex((x) => !values[x.i]![x.k]!.trim());
     if (!ok && empty >= 0) {
-      inputs.current[empty]?.focus();
+      focusSlot(empty);
       return;
     }
-    const res = blanks.map((b, i) => isRight(b, values[i] ?? ''));
+    const res = blanks.map((b, i) => isRight(b, joined(values, i)));
     if (!ok) {
       onChecked(res);
       setFirst(res);
     }
     setOk(res);
-    const firstWrong = res.findIndex((x) => !x);
-    if (firstWrong >= 0) setTimeout(() => inputs.current[firstWrong]?.focus(), 0);
+    const firstWrong = slots.findIndex((x) => !res[x.i]);
+    if (firstWrong >= 0) focusSlot(firstWrong);
   };
-  const onKey = (i: number) => (e: React.KeyboardEvent<HTMLInputElement>) => {
+  const type = (n: number, text: string) => {
+    const { i, k, len } = slots[n]!;
+    const v = values.map((ws) => [...ws]);
+    let word = text.replace(/\s+/g, '');
+    const growing = word.length > values[i]![k]!.length;
+    const to = nextOpen(n);
+    // typing past the word's length: the extra letters go on in the next box
+    let spill = '';
+    if (growing && word.length > len && to >= 0) {
+      spill = word.slice(len);
+      word = word.slice(0, len);
+    }
+    v[i]![k] = word;
+    if (spill) {
+      const t = slots[to]!;
+      v[t.i]![t.k] = spill;
+    }
+    setValues(v);
+    // after the first check, a wrong blank turns green as soon as it is typed right
+    if (ok) {
+      const res = ok.map((x, j) => x || isRight(blanks[j]!, joined(v, j)));
+      if (res.some((x, j) => x !== ok[j])) setOk(res);
+    }
+    // a word typed to its full length → the next box, at once (so fast typing never lands in the old box)
+    if (growing && word.length >= len && to >= 0) inputs.current[to]?.focus();
+  };
+  const onKey = (n: number) => (e: React.KeyboardEvent<HTMLInputElement>) => {
+    const { i, k } = slots[n]!;
+    if (e.key === ' ') {
+      // space ends a word: go to the next box
+      e.preventDefault();
+      const to = nextOpen(n);
+      if (to >= 0) focusSlot(to);
+      return;
+    }
+    if (e.key === 'Backspace' && !values[i]![k] && n > 0) {
+      e.preventDefault();
+      focusSlot(n - 1);
+      return;
+    }
     if (e.key !== 'Enter') return;
     e.preventDefault();
-    // before the first check: Enter walks through the blanks, then checks; after it: Enter checks again
-    const nextEmpty = blanks.findIndex((_, j) => j > i && (!ok || !ok[j]));
-    if (!ok && nextEmpty >= 0) inputs.current[nextEmpty]?.focus();
+    // before the first check: Enter goes to the next empty box, then checks; after it: Enter checks again
+    const nextEmpty = slots.findIndex((x, m) => m > n && !values[x.i]![x.k]!.trim());
+    if (!ok && nextEmpty >= 0) focusSlot(nextEmpty);
     else check();
   };
 
@@ -251,36 +300,38 @@ function Sentence({
         {item.parts.map((p, idx) => {
           if (typeof p === 'string') return <Fragment key={idx}>{p}</Fragment>;
           const i = ++n;
-          const good = ok?.[i];
           return (
-            <span key={idx} className="mx-0.5 inline-block align-baseline">
-              <input
-                ref={(el) => {
-                  inputs.current[i] = el;
-                }}
-                value={values[i]}
-                readOnly={good === true}
-                aria-label={`Ô trống ${i + 1}`}
-                aria-invalid={good === false}
-                autoComplete="off"
-                autoCapitalize="off"
-                spellCheck={false}
-                size={Math.max(9, (values[i]?.length ?? 0) + 2)}
-                onChange={(e) => {
-                  const v = [...values];
-                  v[i] = e.target.value;
-                  setValues(v);
-                  // after the first check, a wrong blank turns green as soon as it is typed right
-                  if (ok && !ok[i] && isRight(p, e.target.value)) setOk(ok.map((x, j) => (j === i ? true : x)));
-                }}
-                onKeyDown={onKey(i)}
-                className={cn(
-                  'h-9 rounded-md border-b-2 bg-muted/40 px-2 text-center outline-none focus:bg-primary/5 focus:ring-2 focus:ring-ring',
-                  good === true && 'border-success bg-success/10 text-success',
-                  good === false && 'border-destructive bg-destructive/10',
-                  good === undefined && 'border-primary/40',
-                )}
-              />
+            <span key={idx} className="mx-0.5 inline-flex gap-1 align-baseline">
+              {words[i]!.map((w, k) => {
+                const at = slotOf(i, k);
+                const typed = values[i]![k]!;
+                // a word is green when its blank is right, or when it is the right word itself
+                const good = ok ? ok[i] || normalise(typed) === normalise(w) : undefined;
+                return (
+                  <input
+                    key={k}
+                    ref={(el) => {
+                      inputs.current[at] = el;
+                    }}
+                    value={typed}
+                    readOnly={ok?.[i] === true}
+                    aria-label={`Ô trống ${i + 1}${words[i]!.length > 1 ? `, từ ${k + 1}` : ''}`}
+                    aria-invalid={good === false}
+                    autoComplete="off"
+                    autoCapitalize="off"
+                    spellCheck={false}
+                    style={{ width: `${Math.max(w.length, typed.length) + 1.6}ch` }}
+                    onChange={(e) => type(at, e.target.value)}
+                    onKeyDown={onKey(at)}
+                    className={cn(
+                      'h-9 rounded-md border-b-2 bg-muted/40 px-1 text-center outline-none focus:bg-primary/5 focus:ring-2 focus:ring-ring',
+                      good === true && 'border-success bg-success/10 text-success',
+                      good === false && 'border-destructive bg-destructive/10',
+                      good === undefined && 'border-primary/40',
+                    )}
+                  />
+                );
+              })}
             </span>
           );
         })}
@@ -297,7 +348,7 @@ function Sentence({
                 const j = ++m;
                 return (
                   <span key={idx} className={cn('font-semibold', first?.[j] === false ? 'text-destructive underline decoration-2 underline-offset-2' : 'text-success')}>
-                    {part.a.join(' / ')}
+                    {part.a[0]}
                   </span>
                 );
               });
