@@ -6,7 +6,6 @@ import { Progress } from '@/components/ui/progress';
 import {
   BLANK_LABEL,
   blanksOf,
-  fullSentence,
   isRight,
   itemById,
   readRun,
@@ -161,13 +160,6 @@ export function GapRunner({
           if (run.round !== 1 || run.first[item!.id]) return;
           update({ ...run, first: { ...run.first, [item!.id]: results } });
         }}
-        onAccept={(i) => {
-          // "my answer is right too": counts as right on the first try
-          const r = readRun(date);
-          const res = r.first[item!.id];
-          if (r.round !== 1 || !res) return;
-          update({ ...r, first: { ...r.first, [item!.id]: res.map((x, j) => (j === i ? true : x)) } });
-        }}
         onDone={() => {
           const r = readRun(date);
           // the spaced-repetition step: right only when every blank was right on the first try
@@ -185,7 +177,6 @@ function Sentence({
   isNew,
   graded,
   onChecked,
-  onAccept,
   onDone,
 }: {
   item: GapItem;
@@ -193,7 +184,6 @@ function Sentence({
   isNew: boolean;
   graded: boolean;
   onChecked: (firstTry: boolean[]) => void;
-  onAccept: (blank: number) => void;
   onDone: () => void;
 }) {
   // whether this sentence counts is fixed when it appears (the first check would change it)
@@ -202,6 +192,8 @@ function Sentence({
   const [values, setValues] = useState<string[]>(() => blanks.map(() => ''));
   /** null = not checked yet; else whether each blank is right now */
   const [ok, setOk] = useState<boolean[] | null>(null);
+  /** first-try result of each blank (what the colours of the answer show) */
+  const [first, setFirst] = useState<boolean[] | null>(null);
   const [showLesson, setShowLesson] = useState(false);
   const inputs = useRef<(HTMLInputElement | null)[]>([]);
   const next = useRef<HTMLButtonElement | null>(null);
@@ -215,8 +207,17 @@ function Sentence({
   }, [allOk]);
 
   const check = () => {
+    // the first check needs every blank filled: an empty blank is not a mistake yet
+    const empty = values.findIndex((v) => !v.trim());
+    if (!ok && empty >= 0) {
+      inputs.current[empty]?.focus();
+      return;
+    }
     const res = blanks.map((b, i) => isRight(b, values[i] ?? ''));
-    if (!ok) onChecked(res);
+    if (!ok) {
+      onChecked(res);
+      setFirst(res);
+    }
     setOk(res);
     const firstWrong = res.findIndex((x) => !x);
     if (firstWrong >= 0) setTimeout(() => inputs.current[firstWrong]?.focus(), 0);
@@ -252,7 +253,7 @@ function Sentence({
           const i = ++n;
           const good = ok?.[i];
           return (
-            <span key={idx} className="relative mx-0.5 inline-flex flex-col items-center align-baseline">
+            <span key={idx} className="mx-0.5 inline-block align-baseline">
               <input
                 ref={(el) => {
                   inputs.current[i] = el;
@@ -269,32 +270,17 @@ function Sentence({
                   const v = [...values];
                   v[i] = e.target.value;
                   setValues(v);
+                  // after the first check, a wrong blank turns green as soon as it is typed right
+                  if (ok && !ok[i] && isRight(p, e.target.value)) setOk(ok.map((x, j) => (j === i ? true : x)));
                 }}
                 onKeyDown={onKey(i)}
                 className={cn(
-                  'h-9 rounded-md border-b-2 bg-muted/40 px-2 text-center font-medium outline-none focus:bg-primary/5 focus:ring-2 focus:ring-ring',
+                  'h-9 rounded-md border-b-2 bg-muted/40 px-2 text-center outline-none focus:bg-primary/5 focus:ring-2 focus:ring-ring',
                   good === true && 'border-success bg-success/10 text-success',
                   good === false && 'border-destructive bg-destructive/10',
                   good === undefined && 'border-primary/40',
                 )}
               />
-              {ok && !ok[i] && (
-                <span className="text-center text-xs font-medium leading-tight text-destructive">
-                  {p.a.join(' / ')} <span className="font-normal text-muted-foreground">· {BLANK_LABEL[p.t]}</span>
-                  <button
-                    type="button"
-                    className="block w-full text-[11px] font-normal text-muted-foreground underline underline-offset-2 hover:text-foreground"
-                    onClick={() => {
-                      const res = [...ok];
-                      res[i] = true;
-                      setOk(res);
-                      onAccept(i);
-                    }}
-                  >
-                    Từ của mình cũng đúng
-                  </button>
-                </span>
-              )}
             </span>
           );
         })}
@@ -304,11 +290,22 @@ function Sentence({
         <div className="space-y-2 border-t pt-3">
           <p className="text-sm" lang="en">
             <span className="font-semibold">Câu đúng: </span>
-            {fullSentence(item)}
+            {(() => {
+              let m = -1;
+              return item.parts.map((part, idx) => {
+                if (typeof part === 'string') return <Fragment key={idx}>{part}</Fragment>;
+                const j = ++m;
+                return (
+                  <span key={idx} className={cn('font-semibold', first?.[j] === false ? 'text-destructive underline decoration-2 underline-offset-2' : 'text-success')}>
+                    {part.a.join(' / ')}
+                  </span>
+                );
+              });
+            })()}
           </p>
           <p className="flex flex-wrap gap-1.5 text-xs text-muted-foreground">
             {blanks.map((b, i) => (
-              <span key={i} className={cn('rounded-full border px-2 py-0.5', ok[i] ? 'border-success/40' : 'border-destructive/40')}>
+              <span key={i} className={cn('rounded-full border px-2 py-0.5', first?.[i] === false ? 'border-destructive/50 text-destructive' : 'border-success/40')}>
                 {b.a[0]} · {BLANK_LABEL[b.t]}
               </span>
             ))}
