@@ -50,16 +50,11 @@ describe('GapRunner', () => {
     expect(screen.getByText(/Câu có ô sai hôm nay \(1\)/)).toBeInTheDocument();
   });
 
-  it('accepts another right word for a blank ("Từ của mình cũng đúng") as right on the first try', () => {
-    const onFinish = vi.fn();
-    render(<GapRunner date={DATE} ids={['complex-1']} fresh={[]} onFinish={onFinish} />);
-    const a1 = answers('complex-1');
-    type(a1.map((v, i) => (i === 1 ? 'needs' : v)));
-    enter(a1.length - 1);
-    fireEvent.click(screen.getByRole('button', { name: 'Từ của mình cũng đúng' }));
-    fireEvent.click(screen.getByRole('button', { name: /Câu tiếp/ }));
-    expect(onFinish).toHaveBeenCalledWith(a1.length, a1.length, true);
-    expect(readStore().cards['complex-1']).toMatchObject({ box: 1 });
+  it('does not check while a blank is still empty', () => {
+    render(<GapRunner date={DATE} ids={['complex-1']} fresh={[]} onFinish={() => {}} />);
+    fireEvent.click(screen.getByRole('button', { name: 'Kiểm tra' }));
+    expect(screen.queryByText(/Câu đúng:/)).not.toBeInTheDocument();
+    expect(screen.getByLabelText('Ô trống 1')).toHaveFocus();
   });
 
   it('keeps the progress of the day when the page is left', () => {
