@@ -11,7 +11,6 @@ import { DAYS, START, TARGET, WEEKDAY_VI, daysBetween, dayByDate, daysOfWeek, fo
 import { backlog, dayStatus, hrefFor, isStartable, lessonsOf, isDone, nextOpenDay, type Context, type DayStatus } from '@/lib/roadmap/progress';
 import { cn } from '@/lib/utils';
 import { EXAM_END } from '@/lib/exam/schedule';
-import { rankOf, totalPoints } from '@/lib/writing-daily';
 
 function greeting(hour: number) {
   if (hour < 11) return 'Chào buổi sáng';
@@ -85,9 +84,6 @@ export default function TodayPage() {
               <p className="inline-flex items-center gap-1.5 rounded-full bg-warm-soft px-2.5 py-0.5 text-xs font-semibold text-warm-foreground" data-testid="streak">
                 <Flame className="size-3.5" aria-hidden /> Chuỗi {streak} ngày
               </p>
-              <Link to="/luyen-viet" className="ml-1.5 inline-flex items-center gap-1 rounded-full bg-amber-100 px-2.5 py-0.5 text-xs font-semibold text-amber-800 hover:underline dark:bg-amber-500/15 dark:text-amber-300" data-testid="writing-points">
-                {rankOf(totalPoints()).icon} {totalPoints()} điểm
-              </Link>
             </div>
           </div>
 
@@ -113,9 +109,9 @@ export default function TodayPage() {
             </section>
           )}
           {today <= EXAM_END && (
-            <Link to="/on-thi" className="flex items-center justify-between gap-2 rounded-xl border border-rose-200 bg-rose-50 px-4 py-2.5 text-sm hover:underline dark:border-rose-500/30 dark:bg-rose-500/10" data-testid="exam-ahead">
+            <Link to="/lo-trinh" className="flex items-center justify-between gap-2 rounded-xl border border-rose-200 bg-rose-50 px-4 py-2.5 text-sm hover:underline dark:border-rose-500/30 dark:bg-rose-500/10" data-testid="exam-ahead">
               <span>
-                <b>Ôn thi 19/12:</b> có thời gian thì làm trước bài của các ngày sau, theo thứ tự nào cũng được.
+                <b>Trước buổi kiểm tra 19/12:</b> có thời gian thì làm trước bài của các ngày sau, theo thứ tự nào cũng được.
               </span>
               <FastForward className="size-4 shrink-0" aria-hidden />
             </Link>

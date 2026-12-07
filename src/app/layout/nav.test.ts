@@ -8,14 +8,16 @@ it('has five areas without Listening, dictation or Chinese, and a page belongs t
   expect(tabs).not.toContain('/lessons');
   expect(tabFor(sectionFor('/ielts/passage3'), '/ielts/passage3')?.label).toBe('Reading');
   expect(sectionFor('/lo-trinh/2026-11-16')?.id).toBe('path');
-  const s = sectionFor('/luyen-viet/w55-t2-wfh');
+  // Writing and Speaking are one practice: the daily gap-fill sentences
+  const s = sectionFor('/cau-duc-lo/2026-12-07');
   expect(s?.id).toBe('practice');
-  expect(tabFor(s, '/luyen-viet/w55-t2-wfh')?.label).toBe('Writing');
-  expect(tabFor(sectionFor('/viet-bai/2026-12-07'), '/viet-bai/2026-12-07')?.label).toBe('Writing');
-  // Writing is translation only: the guided / free-writing pages are no longer in the menu
+  expect(tabFor(s, '/cau-duc-lo/2026-12-07')?.label).toBe('Writing & Speaking');
+  expect(tabFor(sectionFor('/cau-ngu-phap'), '/cau-ngu-phap')?.label).toBe('Writing & Speaking');
   expect(tabs).not.toContain('/writing/guided');
   expect(tabs).not.toContain('/writing');
-  expect(tabFor(sectionFor('/speaking/object-computer/p2a'), '/speaking/object-computer/p2a')?.label).toBe('Speaking');
+  expect(tabs).not.toContain('/speaking');
+  expect(tabs).not.toContain('/cum-tu');
+  expect(tabs).not.toContain('/on-thi');
 });
 
 it('opens the placement test in focus mode but not the day pages', () => {

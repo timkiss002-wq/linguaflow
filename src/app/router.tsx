@@ -46,18 +46,8 @@ const SvoPage = lazy(() => import('@/pages/SvoPage'));
 const ComicsPage = lazy(() => import('@/pages/ComicsPage'));
 const DailyMcqPage = lazy(() => import('@/pages/DailyMcqPage'));
 const TranslateDialoguePage = lazy(() => import('@/pages/TranslateDialoguePage'));
-const AnswerDayPage = lazy(() => import('@/pages/AnswerDayPage'));
-const WritingDailyPage = lazy(() => import('@/pages/WritingDailyPage'));
-const WritingHubPage = lazy(() => import('@/pages/WritingHubPage'));
-const SpeakingPage = lazy(() => import('@/pages/SpeakingPage'));
-const SpeakingDayPage = lazy(() => import('@/pages/SpeakingDayPage'));
-const ExamTipsPage = lazy(() => import('@/pages/ExamTipsPage'));
-const ExamHubPage = lazy(() => import('@/pages/ExamHubPage'));
-const ExamWritingPage = lazy(() => import('@/pages/ExamWritingPage'));
-const ExamMockPage = lazy(() => import('@/pages/ExamMockPage'));
-const ExamSpeakingPage = lazy(() => import('@/pages/ExamSpeakingPage'));
-const PhrasesPage = lazy(() => import('@/pages/PhrasesPage'));
-const PhrasesDayPage = lazy(() => import('@/pages/PhrasesPage').then((m) => ({ default: m.PhrasesDayPage })));
+const GapDayPage = lazy(() => import('@/pages/GapDayPage'));
+const GapHubPage = lazy(() => import('@/pages/GapHubPage'));
 const WeekMistakesPage = lazy(() => import('@/pages/WeekMistakesPage'));
 const TranslateStoryPage = lazy(() => import('@/pages/TranslateStoryPage'));
 const GrammarReviewPage = lazy(() => import('@/pages/GrammarReviewPage'));
@@ -151,24 +141,18 @@ export const router = createBrowserRouter([
           { path: '/trac-nghiem/:date', element: page(<DailyMcqPage />) },
           { path: '/tfng/:date', element: page(<TfngPage />) },
           { path: '/dich-hoi-thoai/:date', element: page(<TranslateDialoguePage />) },
-          { path: '/dich-tra-loi/:date', element: page(<AnswerDayPage />) },
-          { path: '/noi-lai/:date', element: page(<AnswerDayPage />) },
-          { path: '/viet-bai/:date', element: page(<WritingDailyPage />) },
-          { path: '/luyen-viet', element: page(<WritingHubPage />) },
-          { path: '/speaking', element: page(<SpeakingPage />) },
-          { path: '/speaking-hom-nay/:date', element: page(<SpeakingDayPage />) },
-          { path: '/on-thi', element: page(<ExamHubPage />) },
-          { path: '/on-thi/writing/:date', element: page(<ExamWritingPage />) },
-          { path: '/on-thi/thi-thu/:date', element: page(<ExamMockPage />) },
-          { path: '/on-thi/speaking/:date', element: page(<ExamSpeakingPage />) },
-          { path: '/on-thi/meo-writing/:date', element: page(<ExamTipsPage />) },
-          { path: '/cum-tu', element: page(<PhrasesPage />) },
-          { path: '/cum-tu/luyen/:groupId', element: page(<PhrasesPage />) },
-          { path: '/cum-tu/hom-nay/:date', element: page(<PhrasesDayPage />) },
-          { path: '/speaking/:topicId', element: page(<SpeakingPage />) },
-          { path: '/speaking/:topicId/:sectionId', element: page(<SpeakingPage />) },
-          { path: '/speaking/:topicId/thuoc/:unitId', element: page(<SpeakingPage />) },
-          { path: '/luyen-viet/:essayId', element: page(<WritingDailyPage />) },
+          // Writing & Speaking: the daily gap-fill sentences (07/12/2026) replaced the essay translation, the Speaking
+          // topics, the phrase list and the exam sprint pages; their old links lead to the new practice.
+          { path: '/cau-ngu-phap', element: page(<GapHubPage />) },
+          { path: '/cau-duc-lo/:date', element: page(<GapDayPage />) },
+          { path: '/luyen-viet/*', element: <Navigate to="/cau-ngu-phap" replace /> },
+          { path: '/viet-bai/*', element: <Navigate to="/cau-ngu-phap" replace /> },
+          { path: '/speaking/*', element: <Navigate to="/cau-ngu-phap" replace /> },
+          { path: '/speaking-hom-nay/*', element: <Navigate to="/cau-ngu-phap" replace /> },
+          { path: '/on-thi/*', element: <Navigate to="/cau-ngu-phap" replace /> },
+          { path: '/cum-tu/*', element: <Navigate to="/cau-ngu-phap" replace /> },
+          { path: '/dich-tra-loi/*', element: <Navigate to="/cau-ngu-phap" replace /> },
+          { path: '/noi-lai/*', element: <Navigate to="/cau-ngu-phap" replace /> },
           { path: '/on-tap-tuan/:date', element: page(<WeekMistakesPage />) },
           { path: '/dich-truyen/:date', element: page(<TranslateStoryPage />) },
           { path: '/on-ngu-phap/:tag', element: page(<GrammarReviewPage />) },

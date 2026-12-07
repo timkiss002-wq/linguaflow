@@ -1,0 +1,10342 @@
+{
+ "structures": [
+  {
+   "id": "complex",
+   "name": "Câu phức (mệnh đề trạng ngữ)",
+   "formulas": [
+    "Although / Even though / While + S + V, S + V. (nhượng bộ – đối lập)",
+    "Because / Since / As + S + V, S + V. (nguyên nhân)",
+    "When / Once / As soon as / Until / Before / After + S + V, S + V. (thời gian)",
+    "S + V + so that + S + can / could + V. (mục đích)"
+   ],
+   "notes": [
+    "Mỗi vế phải có đủ S + V. Không dùng \"Although …, but …\" và \"Because …, so …\".",
+    "Mệnh đề thời gian nói về tương lai dùng hiện tại đơn: When I finish university, I will … (không viết \"will finish\")."
+   ],
+   "examples": [
+    "Although online shopping is convenient, it has led to the closure of many local stores.",
+    "When people retire, they often have more time to pursue their hobbies."
+   ],
+   "items": [
+    {
+     "id": "complex-1",
+     "kind": "W",
+     "vi": "Mặc dù giáo dục miễn phí đòi hỏi chính phủ phải chi một khoản ngân sách đáng kể, nó có thể mang lại cơ hội học tập bình đẳng cho những học sinh có hoàn cảnh khó khăn.",
+     "parts": [
+      "Although ",
+      {
+       "t": "c",
+       "a": [
+        "free education"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "requires"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "substantial",
+        "significant",
+        "considerable"
+       ]
+      },
+      " government ",
+      {
+       "t": "c",
+       "a": [
+        "funding"
+       ]
+      },
+      ", it can provide ",
+      {
+       "t": "c",
+       "a": [
+        "equal opportunities"
+       ]
+      },
+      " for ",
+      {
+       "t": "f",
+       "a": [
+        "disadvantaged"
+       ]
+      },
+      " students."
+     ]
+    },
+    {
+     "id": "complex-2",
+     "kind": "W",
+     "vi": "Vì học phí đã tăng mạnh, nhiều người trẻ buộc phải vay tiền để học đại học.",
+     "parts": [
+      "Because tuition fees ",
+      {
+       "t": "v",
+       "a": [
+        "have risen"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "sharply",
+        "dramatically"
+       ]
+      },
+      ", many young people ",
+      {
+       "t": "v",
+       "a": [
+        "are forced"
+       ]
+      },
+      " to ",
+      {
+       "t": "c",
+       "a": [
+        "take out loans"
+       ]
+      },
+      " to attend university."
+     ]
+    },
+    {
+     "id": "complex-3",
+     "kind": "W",
+     "vi": "Mặc dù làm việc từ sớm giúp người trẻ tích lũy kinh nghiệm thực tế, nó có thể khiến họ bỏ lỡ cơ hội học lên cao.",
+     "parts": [
+      "Although starting work early helps young people ",
+      {
+       "t": "c",
+       "a": [
+        "gain practical experience"
+       ]
+      },
+      ", it may cause them to ",
+      {
+       "t": "c",
+       "a": [
+        "miss out on"
+       ]
+      },
+      " the chance of ",
+      {
+       "t": "c",
+       "a": [
+        "higher education"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "complex-4",
+     "kind": "W",
+     "vi": "Khi sinh viên tốt nghiệp đại học, họ thường có triển vọng nghề nghiệp tốt hơn những người chỉ học hết cấp ba.",
+     "parts": [
+      "When students ",
+      {
+       "t": "v",
+       "a": [
+        "graduate"
+       ]
+      },
+      " from university, they usually have better ",
+      {
+       "t": "c",
+       "a": [
+        "career prospects"
+       ]
+      },
+      " than those who only ",
+      {
+       "t": "v",
+       "a": [
+        "finish",
+        "complete"
+       ]
+      },
+      " high school."
+     ]
+    },
+    {
+     "id": "complex-5",
+     "kind": "W",
+     "vi": "Vì nhiều công việc chuyên môn yêu cầu bằng cấp, người trẻ nên tiếp tục học ở đại học.",
+     "parts": [
+      "Since many ",
+      {
+       "t": "f",
+       "a": [
+        "specialised",
+        "specialized"
+       ]
+      },
+      " professions ",
+      {
+       "t": "v",
+       "a": [
+        "require"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "professional"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "qualifications"
+       ]
+      },
+      ", young people should ",
+      {
+       "t": "c",
+       "a": [
+        "continue their education"
+       ]
+      },
+      " at university."
+     ]
+    },
+    {
+     "id": "complex-6",
+     "kind": "W",
+     "vi": "Trong khi một số người cho rằng công nghệ khiến trẻ em lười biếng, những người khác tin rằng nó giúp trẻ học hiệu quả hơn.",
+     "parts": [
+      "While some people ",
+      {
+       "t": "v",
+       "a": [
+        "argue",
+        "believe",
+        "claim"
+       ]
+      },
+      " that technology makes children lazy, others believe that it helps them learn more ",
+      {
+       "t": "f",
+       "a": [
+        "effectively",
+        "efficiently"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "complex-7",
+     "kind": "W",
+     "vi": "Chính phủ nên đầu tư vào giao thông công cộng để người dân có thể đi lại dễ dàng hơn.",
+     "parts": [
+      "The government should ",
+      {
+       "t": "c",
+       "a": [
+        "invest in"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "public transport"
+       ]
+      },
+      " so that citizens can ",
+      {
+       "t": "c",
+       "a": [
+        "get around",
+        "travel around"
+       ]
+      },
+      " more ",
+      {
+       "t": "f",
+       "a": [
+        "easily"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "complex-8",
+     "kind": "W",
+     "vi": "Mặc dù việc làm thêm mang lại thu nhập, nó có thể ảnh hưởng tiêu cực đến kết quả học tập của sinh viên.",
+     "parts": [
+      "Although part-time jobs ",
+      {
+       "t": "c",
+       "a": [
+        "provide an income",
+        "provide income"
+       ]
+      },
+      ", they can have a ",
+      {
+       "t": "f",
+       "a": [
+        "negative"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "impact on",
+        "effect on"
+       ]
+      },
+      " students' ",
+      {
+       "t": "c",
+       "a": [
+        "academic performance"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "complex-9",
+     "kind": "W",
+     "vi": "Khi người trẻ độc lập về tài chính, họ không cần dựa vào cha mẹ để được hỗ trợ tiền bạc.",
+     "parts": [
+      "When young people ",
+      {
+       "t": "v",
+       "a": [
+        "become"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "financially independent"
+       ]
+      },
+      ", they do not need to ",
+      {
+       "t": "c",
+       "a": [
+        "rely on",
+        "depend on"
+       ]
+      },
+      " their parents for ",
+      {
+       "t": "c",
+       "a": [
+        "financial support"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "complex-10",
+     "kind": "W",
+     "vi": "Vì ô nhiễm không khí đang ngày càng nghiêm trọng, nhiều thành phố đã hạn chế số lượng xe cá nhân.",
+     "parts": [
+      "As ",
+      {
+       "t": "c",
+       "a": [
+        "air pollution"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "is becoming",
+        "has become"
+       ]
+      },
+      " increasingly ",
+      {
+       "t": "f",
+       "a": [
+        "serious"
+       ]
+      },
+      ", many cities ",
+      {
+       "t": "v",
+       "a": [
+        "have restricted",
+        "have limited"
+       ]
+      },
+      " the number of ",
+      {
+       "t": "c",
+       "a": [
+        "private vehicles",
+        "private cars"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "complex-11",
+     "kind": "W",
+     "vi": "Một khi học sinh nắm vững các kỹ năng cơ bản, họ có thể học những môn khó hơn một cách tự tin.",
+     "parts": [
+      "Once students ",
+      {
+       "t": "c",
+       "a": [
+        "master"
+       ]
+      },
+      " the ",
+      {
+       "t": "c",
+       "a": [
+        "basic skills"
+       ]
+      },
+      ", they can study more ",
+      {
+       "t": "f",
+       "a": [
+        "difficult",
+        "challenging"
+       ]
+      },
+      " subjects with ",
+      {
+       "t": "f",
+       "a": [
+        "confidence"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "complex-12",
+     "kind": "W",
+     "vi": "Mặc dù mạng xã hội giúp mọi người giữ liên lạc, nó cũng có thể gây ra cảm giác cô đơn.",
+     "parts": [
+      "Even though ",
+      {
+       "t": "c",
+       "a": [
+        "social media"
+       ]
+      },
+      " helps people ",
+      {
+       "t": "c",
+       "a": [
+        "keep in touch",
+        "stay in touch"
+       ]
+      },
+      ", it can also lead to ",
+      {
+       "t": "c",
+       "a": [
+        "feelings of loneliness"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "complex-13",
+     "kind": "W",
+     "vi": "Nhiều gia đình chuyển đến thành phố để con cái họ có thể tiếp cận nền giáo dục tốt hơn.",
+     "parts": [
+      "Many families ",
+      {
+       "t": "v",
+       "a": [
+        "move",
+        "relocate"
+       ]
+      },
+      " to cities so that their children can ",
+      {
+       "t": "c",
+       "a": [
+        "gain access to"
+       ]
+      },
+      " better ",
+      {
+       "t": "f",
+       "a": [
+        "education"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "complex-14",
+     "kind": "W",
+     "vi": "Vì người già sống lâu hơn, chi phí chăm sóc sức khỏe đang tạo ra gánh nặng tài chính cho chính phủ.",
+     "parts": [
+      "Because elderly people ",
+      {
+       "t": "v",
+       "a": [
+        "are living"
+       ]
+      },
+      " longer, ",
+      {
+       "t": "c",
+       "a": [
+        "healthcare costs"
+       ]
+      },
+      " are placing a ",
+      {
+       "t": "c",
+       "a": [
+        "financial burden"
+       ]
+      },
+      " on governments."
+     ]
+    },
+    {
+     "id": "complex-15",
+     "kind": "W",
+     "vi": "Cho đến khi chính phủ cải thiện mức sống ở nông thôn, người trẻ sẽ tiếp tục chuyển lên thành phố.",
+     "parts": [
+      "Until the government ",
+      {
+       "t": "v",
+       "a": [
+        "improves"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "living standards"
+       ]
+      },
+      " in ",
+      {
+       "t": "f",
+       "a": [
+        "rural"
+       ]
+      },
+      " areas, young people ",
+      {
+       "t": "v",
+       "a": [
+        "will continue"
+       ]
+      },
+      " to move to cities."
+     ]
+    },
+    {
+     "id": "complex-16",
+     "kind": "W",
+     "vi": "Trong khi học trực tuyến tiện lợi, nó lại thiếu sự tương tác trực tiếp giữa giáo viên và học sinh.",
+     "parts": [
+      "While online learning is ",
+      {
+       "t": "f",
+       "a": [
+        "convenient"
+       ]
+      },
+      ", it ",
+      {
+       "t": "c",
+       "a": [
+        "lacks"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "face-to-face interaction"
+       ]
+      },
+      " between teachers and students."
+     ]
+    },
+    {
+     "id": "complex-17",
+     "kind": "W",
+     "vi": "Trước khi các công ty tuyển nhân viên mới, họ thường kiểm tra kỹ năng giao tiếp của ứng viên.",
+     "parts": [
+      "Before companies ",
+      {
+       "t": "c",
+       "a": [
+        "recruit",
+        "hire"
+       ]
+      },
+      " new ",
+      {
+       "t": "f",
+       "a": [
+        "employees",
+        "staff"
+       ]
+      },
+      ", they often assess the ",
+      {
+       "t": "c",
+       "a": [
+        "communication skills"
+       ]
+      },
+      " of ",
+      {
+       "t": "f",
+       "a": [
+        "applicants",
+        "candidates"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "complex-18",
+     "kind": "W",
+     "vi": "Vì nhiều sinh viên phải trả học phí, họ thường làm thêm để trang trải chi phí sinh hoạt.",
+     "parts": [
+      "As many students have to ",
+      {
+       "t": "c",
+       "a": [
+        "pay tuition fees"
+       ]
+      },
+      ", they often work part-time to ",
+      {
+       "t": "c",
+       "a": [
+        "cover"
+       ]
+      },
+      " their ",
+      {
+       "t": "c",
+       "a": [
+        "living costs",
+        "living expenses"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "complex-19",
+     "kind": "W",
+     "vi": "Mặc dù thành phố mang lại nhiều cơ hội việc làm, chi phí sinh hoạt ở đó rất cao.",
+     "parts": [
+      "Although cities offer a wide range of ",
+      {
+       "t": "c",
+       "a": [
+        "job opportunities",
+        "employment opportunities"
+       ]
+      },
+      ", the ",
+      {
+       "t": "c",
+       "a": [
+        "cost of living"
+       ]
+      },
+      " there is ",
+      {
+       "t": "c",
+       "a": [
+        "extremely high",
+        "very high"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "complex-20",
+     "kind": "W",
+     "vi": "Sau khi hoàn thành chương trình đào tạo, nhân viên có thể đảm nhận những vị trí cấp cao hơn.",
+     "parts": [
+      "After employees ",
+      {
+       "t": "v",
+       "a": [
+        "complete",
+        "have completed"
+       ]
+      },
+      " the ",
+      {
+       "t": "c",
+       "a": [
+        "training programme",
+        "training program"
+       ]
+      },
+      ", they can ",
+      {
+       "t": "c",
+       "a": [
+        "take on"
+       ]
+      },
+      " more ",
+      {
+       "t": "f",
+       "a": [
+        "senior"
+       ]
+      },
+      " positions."
+     ]
+    },
+    {
+     "id": "complex-21",
+     "kind": "W",
+     "vi": "Vì quảng cáo nhắm vào trẻ em, nhiều phụ huynh lo lắng về thói quen mua sắm của con mình.",
+     "parts": [
+      "Because advertisements ",
+      {
+       "t": "c",
+       "a": [
+        "target"
+       ]
+      },
+      " children, many parents ",
+      {
+       "t": "v",
+       "a": [
+        "are worried",
+        "are concerned"
+       ]
+      },
+      " about their children's ",
+      {
+       "t": "c",
+       "a": [
+        "spending habits",
+        "shopping habits"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "complex-22",
+     "kind": "W",
+     "vi": "Chính phủ nên miễn học phí để mọi trẻ em có thể đến trường bất kể hoàn cảnh gia đình.",
+     "parts": [
+      "The government should ",
+      {
+       "t": "c",
+       "a": [
+        "provide free education"
+       ]
+      },
+      " so that every child can ",
+      {
+       "t": "c",
+       "a": [
+        "attend school"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "regardless of"
+       ]
+      },
+      " their ",
+      {
+       "t": "c",
+       "a": [
+        "family background"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "complex-23",
+     "kind": "W",
+     "vi": "Mặc dù năng lượng tái tạo đắt đỏ lúc ban đầu, nó giúp giảm khí thải về lâu dài.",
+     "parts": [
+      "Although ",
+      {
+       "t": "c",
+       "a": [
+        "renewable energy"
+       ]
+      },
+      " is expensive ",
+      {
+       "t": "c",
+       "a": [
+        "at first",
+        "initially"
+       ]
+      },
+      ", it helps ",
+      {
+       "t": "c",
+       "a": [
+        "reduce emissions",
+        "cut emissions"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "in the long run",
+        "in the long term"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "complex-24",
+     "kind": "W",
+     "vi": "Khi trẻ em dành quá nhiều thời gian trước màn hình, chúng có thể gặp vấn đề về sức khỏe.",
+     "parts": [
+      "When children ",
+      {
+       "t": "c",
+       "a": [
+        "spend too much time"
+       ]
+      },
+      " in front of screens, they may ",
+      {
+       "t": "c",
+       "a": [
+        "suffer from",
+        "develop"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "health problems",
+        "health issues"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "complex-25",
+     "kind": "W",
+     "vi": "Vì công nghệ thay đổi nhanh chóng, người lao động cần liên tục cập nhật kỹ năng của mình.",
+     "parts": [
+      "Since technology ",
+      {
+       "t": "v",
+       "a": [
+        "changes",
+        "is changing"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "rapidly",
+        "quickly"
+       ]
+      },
+      ", workers need to ",
+      {
+       "t": "f",
+       "a": [
+        "constantly",
+        "continually"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "update their skills"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "complex-26",
+     "kind": "S",
+     "vi": "Mặc dù tôi khá bận, tôi luôn cố gắng dành thời gian cho gia đình vào cuối tuần.",
+     "parts": [
+      "Although I am ",
+      {
+       "t": "c",
+       "a": [
+        "quite busy",
+        "pretty busy"
+       ]
+      },
+      ", I always try to ",
+      {
+       "t": "c",
+       "a": [
+        "spend time with"
+       ]
+      },
+      " my family ",
+      {
+       "t": "c",
+       "a": [
+        "at weekends",
+        "on weekends"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "complex-27",
+     "kind": "S",
+     "vi": "Khi tôi còn nhỏ, tôi thường chơi ngoài trời với hàng xóm.",
+     "parts": [
+      "When I ",
+      {
+       "t": "v",
+       "a": [
+        "was"
+       ]
+      },
+      " a child, I ",
+      {
+       "t": "v",
+       "a": [
+        "used to play"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "outdoors"
+       ]
+      },
+      " with my ",
+      {
+       "t": "f",
+       "a": [
+        "neighbours",
+        "neighbors"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "complex-28",
+     "kind": "S",
+     "vi": "Tôi thích sống ở thành phố vì ở đây có rất nhiều tiện ích.",
+     "parts": [
+      "I prefer ",
+      {
+       "t": "v",
+       "a": [
+        "living"
+       ]
+      },
+      " in the city because there ",
+      {
+       "t": "v",
+       "a": [
+        "are"
+       ]
+      },
+      " plenty of ",
+      {
+       "t": "c",
+       "a": [
+        "facilities",
+        "amenities"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "complex-29",
+     "kind": "S",
+     "vi": "Ngay khi tốt nghiệp, tôi muốn tìm một công việc liên quan đến chuyên ngành của mình.",
+     "parts": [
+      "As soon as I ",
+      {
+       "t": "v",
+       "a": [
+        "graduate"
+       ]
+      },
+      ", I want to ",
+      {
+       "t": "c",
+       "a": [
+        "find a job"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "related"
+       ]
+      },
+      " to my ",
+      {
+       "t": "c",
+       "a": [
+        "major",
+        "field of study"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "complex-30",
+     "kind": "S",
+     "vi": "Tôi thường nghe nhạc khi đi xe buýt để giết thời gian.",
+     "parts": [
+      "I usually listen to music when I ",
+      {
+       "t": "v",
+       "a": [
+        "take",
+        "ride"
+       ]
+      },
+      " the bus to ",
+      {
+       "t": "c",
+       "a": [
+        "kill time"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "complex-31",
+     "kind": "S",
+     "vi": "Mặc dù tôi không giỏi nấu ăn, tôi rất thích thử các công thức mới.",
+     "parts": [
+      "Even though I am not ",
+      {
+       "t": "c",
+       "a": [
+        "good at"
+       ]
+      },
+      " cooking, I really ",
+      {
+       "t": "c",
+       "a": [
+        "enjoy"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "trying"
+       ]
+      },
+      " new ",
+      {
+       "t": "c",
+       "a": [
+        "recipes"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "complex-32",
+     "kind": "S",
+     "vi": "Vì tôi là người hướng nội, tôi thích dành thời gian rảnh ở nhà hơn là ra ngoài.",
+     "parts": [
+      "Since I am an ",
+      {
+       "t": "f",
+       "a": [
+        "introvert",
+        "introverted person"
+       ]
+      },
+      ", I prefer to stay at home in my ",
+      {
+       "t": "c",
+       "a": [
+        "free time",
+        "spare time"
+       ]
+      },
+      " rather than ",
+      {
+       "t": "v",
+       "a": [
+        "go"
+       ]
+      },
+      " out."
+     ]
+    },
+    {
+     "id": "complex-33",
+     "kind": "S",
+     "vi": "Tôi đã bắt đầu học tiếng Anh từ khi tôi học tiểu học.",
+     "parts": [
+      "I ",
+      {
+       "t": "v",
+       "a": [
+        "have studied",
+        "have been studying",
+        "have learnt",
+        "have learned"
+       ]
+      },
+      " English since I ",
+      {
+       "t": "v",
+       "a": [
+        "was"
+       ]
+      },
+      " in ",
+      {
+       "t": "c",
+       "a": [
+        "primary school",
+        "elementary school"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "complex-34",
+     "kind": "S",
+     "vi": "Tôi luôn ghi chú lại để có thể nhớ những từ vựng mới.",
+     "parts": [
+      "I always ",
+      {
+       "t": "c",
+       "a": [
+        "take notes"
+       ]
+      },
+      " so that I can ",
+      {
+       "t": "c",
+       "a": [
+        "remember"
+       ]
+      },
+      " new ",
+      {
+       "t": "f",
+       "a": [
+        "vocabulary"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "complex-35",
+     "kind": "S",
+     "vi": "Trong khi bạn tôi thích chơi thể thao, tôi lại thích đọc sách hơn.",
+     "parts": [
+      "While my friend ",
+      {
+       "t": "c",
+       "a": [
+        "is keen on",
+        "is into"
+       ]
+      },
+      " sports, I ",
+      {
+       "t": "c",
+       "a": [
+        "prefer"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "reading"
+       ]
+      },
+      " books."
+     ]
+    },
+    {
+     "id": "complex-36",
+     "kind": "S",
+     "vi": "Khi tôi cảm thấy căng thẳng, tôi thường đi dạo trong công viên để thư giãn.",
+     "parts": [
+      "When I ",
+      {
+       "t": "v",
+       "a": [
+        "feel"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "stressed"
+       ]
+      },
+      ", I usually ",
+      {
+       "t": "c",
+       "a": [
+        "go for a walk"
+       ]
+      },
+      " in the park to ",
+      {
+       "t": "c",
+       "a": [
+        "unwind",
+        "relax"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "complex-37",
+     "kind": "S",
+     "vi": "Vì tôi sống gần trường, tôi thường đi bộ đi học thay vì đi xe máy.",
+     "parts": [
+      "As I live ",
+      {
+       "t": "c",
+       "a": [
+        "close to",
+        "near"
+       ]
+      },
+      " my university, I usually ",
+      {
+       "t": "c",
+       "a": [
+        "go on foot",
+        "walk"
+       ]
+      },
+      " instead of ",
+      {
+       "t": "v",
+       "a": [
+        "riding"
+       ]
+      },
+      " a motorbike."
+     ]
+    },
+    {
+     "id": "complex-38",
+     "kind": "S",
+     "vi": "Tôi sẽ không mua điện thoại mới cho đến khi chiếc cũ bị hỏng.",
+     "parts": [
+      "I ",
+      {
+       "t": "v",
+       "a": [
+        "will not buy",
+        "won't buy"
+       ]
+      },
+      " a new phone until the old one ",
+      {
+       "t": "c",
+       "a": [
+        "breaks down",
+        "stops working"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "complex-39",
+     "kind": "S",
+     "vi": "Vì tôi muốn cải thiện sức khỏe, tôi đã bắt đầu chạy bộ mỗi sáng.",
+     "parts": [
+      "Because I want to ",
+      {
+       "t": "c",
+       "a": [
+        "improve my health",
+        "get fitter"
+       ]
+      },
+      ", I ",
+      {
+       "t": "v",
+       "a": [
+        "have started",
+        "started"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "going jogging",
+        "going for a run"
+       ]
+      },
+      " every morning."
+     ]
+    },
+    {
+     "id": "complex-40",
+     "kind": "S",
+     "vi": "Mặc dù thời tiết ở quê tôi khá nóng, tôi vẫn rất yêu nơi đó.",
+     "parts": [
+      "Although the weather in my ",
+      {
+       "t": "c",
+       "a": [
+        "hometown"
+       ]
+      },
+      " is ",
+      {
+       "t": "c",
+       "a": [
+        "rather hot",
+        "quite hot"
+       ]
+      },
+      ", I am still very ",
+      {
+       "t": "c",
+       "a": [
+        "fond of"
+       ]
+      },
+      " it."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "relative",
+   "name": "Mệnh đề quan hệ",
+   "formulas": [
+    "N (người) + who / that + V …        N (vật) + which / that + V …",
+    "N + whose + N + V …   (sở hữu)        N (nơi chốn) + where + S + V …",
+    "…, which + V … (bổ sung ý cho cả mệnh đề phía trước, có dấu phẩy)"
+   ],
+   "notes": [
+    "Có dấu phẩy (thông tin thêm) thì không dùng \"that\".",
+    "Động từ trong mệnh đề quan hệ chia theo danh từ đứng trước: students who live …, a student who lives …"
+   ],
+   "examples": [
+    "Employees who work long hours are more likely to suffer from stress.",
+    "Many cities have built bicycle lanes, which encourages people to cycle to work."
+   ],
+   "items": [
+    {
+     "id": "relative-1",
+     "kind": "W",
+     "vi": "Những sinh viên đến từ gia đình có thu nhập thấp thường gặp khó khăn trong việc trả học phí.",
+     "parts": [
+      "Students who ",
+      {
+       "t": "v",
+       "a": [
+        "come"
+       ]
+      },
+      " from ",
+      {
+       "t": "c",
+       "a": [
+        "low-income families"
+       ]
+      },
+      " often ",
+      {
+       "t": "c",
+       "a": [
+        "struggle to"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "pay tuition fees"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "relative-2",
+     "kind": "W",
+     "vi": "Nhiều người hiện nay làm việc tại nhà, điều này giúp họ tiết kiệm thời gian đi lại.",
+     "parts": [
+      "Many people now ",
+      {
+       "t": "c",
+       "a": [
+        "work from home"
+       ]
+      },
+      ", ",
+      {
+       "t": "g",
+       "a": [
+        "which"
+       ]
+      },
+      " helps them ",
+      {
+       "t": "c",
+       "a": [
+        "save time"
+       ]
+      },
+      " on ",
+      {
+       "t": "f",
+       "a": [
+        "commuting"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "relative-3",
+     "kind": "W",
+     "vi": "Giáo viên là những người có ảnh hưởng lớn đến sự phát triển nhân cách của trẻ.",
+     "parts": [
+      "Teachers are people who ",
+      {
+       "t": "c",
+       "a": [
+        "have a great influence on",
+        "have a significant influence on"
+       ]
+      },
+      " children's ",
+      {
+       "t": "c",
+       "a": [
+        "personal development"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "relative-4",
+     "kind": "W",
+     "vi": "Các thành phố đầu tư vào không gian xanh thường có chất lượng cuộc sống cao hơn.",
+     "parts": [
+      "Cities ",
+      {
+       "t": "g",
+       "a": [
+        "which",
+        "that"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "invest in"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "green spaces"
+       ]
+      },
+      " usually ",
+      {
+       "t": "c",
+       "a": [
+        "enjoy"
+       ]
+      },
+      " a higher ",
+      {
+       "t": "c",
+       "a": [
+        "quality of life"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "relative-5",
+     "kind": "W",
+     "vi": "Những công ty quan tâm đến phúc lợi của nhân viên thường có năng suất cao hơn.",
+     "parts": [
+      "Companies ",
+      {
+       "t": "g",
+       "a": [
+        "which",
+        "that"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "care about"
+       ]
+      },
+      " the ",
+      {
+       "t": "f",
+       "a": [
+        "wellbeing",
+        "well-being",
+        "welfare"
+       ]
+      },
+      " of their staff tend to be more ",
+      {
+       "t": "f",
+       "a": [
+        "productive"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "relative-6",
+     "kind": "W",
+     "vi": "Học sinh có cha mẹ khuyến khích việc đọc sách thường phát triển vốn từ vựng phong phú.",
+     "parts": [
+      "Students ",
+      {
+       "t": "g",
+       "a": [
+        "whose"
+       ]
+      },
+      " parents ",
+      {
+       "t": "c",
+       "a": [
+        "encourage"
+       ]
+      },
+      " reading often ",
+      {
+       "t": "c",
+       "a": [
+        "develop"
+       ]
+      },
+      " a ",
+      {
+       "t": "c",
+       "a": [
+        "wide vocabulary",
+        "rich vocabulary"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "relative-7",
+     "kind": "W",
+     "vi": "Nông thôn là nơi nhiều người trẻ không thể tìm được việc làm ổn định.",
+     "parts": [
+      "The countryside is a place ",
+      {
+       "t": "g",
+       "a": [
+        "where"
+       ]
+      },
+      " many young people cannot ",
+      {
+       "t": "c",
+       "a": [
+        "find stable jobs",
+        "find secure jobs"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "relative-8",
+     "kind": "W",
+     "vi": "Chính phủ nên hỗ trợ những gia đình không đủ khả năng chi trả chi phí y tế.",
+     "parts": [
+      "The government should support families who cannot ",
+      {
+       "t": "c",
+       "a": [
+        "afford"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "medical costs",
+        "medical expenses",
+        "medical bills"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "relative-9",
+     "kind": "W",
+     "vi": "Giá nhà ở đô thị đã tăng mạnh, điều này khiến người trẻ khó mua được nhà.",
+     "parts": [
+      {
+       "t": "c",
+       "a": [
+        "Housing prices",
+        "House prices"
+       ]
+      },
+      " in ",
+      {
+       "t": "f",
+       "a": [
+        "urban"
+       ]
+      },
+      " areas have ",
+      {
+       "t": "c",
+       "a": [
+        "risen sharply"
+       ]
+      },
+      ", ",
+      {
+       "t": "g",
+       "a": [
+        "which"
+       ]
+      },
+      " makes it difficult for young people to ",
+      {
+       "t": "c",
+       "a": [
+        "buy a home",
+        "buy a house"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "relative-10",
+     "kind": "W",
+     "vi": "Những người lao động sở hữu kỹ năng kỹ thuật số có lợi thế lớn trên thị trường việc làm.",
+     "parts": [
+      "Workers who ",
+      {
+       "t": "c",
+       "a": [
+        "possess",
+        "have"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "digital"
+       ]
+      },
+      " skills ",
+      {
+       "t": "c",
+       "a": [
+        "have a clear advantage",
+        "have a great advantage"
+       ]
+      },
+      " in the ",
+      {
+       "t": "c",
+       "a": [
+        "job market",
+        "labour market"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "relative-11",
+     "kind": "W",
+     "vi": "Phương tiện công cộng, vốn rẻ hơn ô tô cá nhân, có thể giúp giảm tắc nghẽn giao thông.",
+     "parts": [
+      "Public transport, ",
+      {
+       "t": "g",
+       "a": [
+        "which"
+       ]
+      },
+      " is cheaper than private cars, can help ",
+      {
+       "t": "c",
+       "a": [
+        "reduce traffic congestion",
+        "ease traffic congestion"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "relative-12",
+     "kind": "W",
+     "vi": "Các trường đại học nên cung cấp những khóa học đáp ứng nhu cầu của thị trường lao động.",
+     "parts": [
+      "Universities should offer courses ",
+      {
+       "t": "g",
+       "a": [
+        "which",
+        "that"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "meet the needs of",
+        "meet the demands of"
+       ]
+      },
+      " the ",
+      {
+       "t": "c",
+       "a": [
+        "labour market",
+        "job market"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "relative-13",
+     "kind": "W",
+     "vi": "Những đứa trẻ lớn lên ở thành phố thường có ít cơ hội tiếp xúc với thiên nhiên.",
+     "parts": [
+      "Children who ",
+      {
+       "t": "c",
+       "a": [
+        "grow up"
+       ]
+      },
+      " in cities often have ",
+      {
+       "t": "f",
+       "a": [
+        "fewer"
+       ]
+      },
+      " opportunities to ",
+      {
+       "t": "c",
+       "a": [
+        "be exposed to",
+        "come into contact with"
+       ]
+      },
+      " nature."
+     ]
+    },
+    {
+     "id": "relative-14",
+     "kind": "W",
+     "vi": "Thực phẩm chế biến sẵn, vốn chứa nhiều đường và muối, là nguyên nhân chính gây béo phì.",
+     "parts": [
+      {
+       "t": "c",
+       "a": [
+        "Processed food",
+        "Processed foods"
+       ]
+      },
+      ", which ",
+      {
+       "t": "v",
+       "a": [
+        "contains",
+        "contain"
+       ]
+      },
+      " a lot of sugar and salt, is a ",
+      {
+       "t": "c",
+       "a": [
+        "major cause of",
+        "leading cause of"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "obesity"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "relative-15",
+     "kind": "W",
+     "vi": "Nhân viên có mối quan hệ tốt với đồng nghiệp thường cảm thấy hài lòng hơn với công việc.",
+     "parts": [
+      "Employees who ",
+      {
+       "t": "c",
+       "a": [
+        "have good relationships with"
+       ]
+      },
+      " their ",
+      {
+       "t": "f",
+       "a": [
+        "colleagues"
+       ]
+      },
+      " usually feel more ",
+      {
+       "t": "c",
+       "a": [
+        "satisfied with"
+       ]
+      },
+      " their jobs."
+     ]
+    },
+    {
+     "id": "relative-16",
+     "kind": "W",
+     "vi": "Việt Nam là quốc gia nơi du lịch đóng góp đáng kể vào nền kinh tế.",
+     "parts": [
+      "Vietnam is a country ",
+      {
+       "t": "g",
+       "a": [
+        "where"
+       ]
+      },
+      " tourism ",
+      {
+       "t": "c",
+       "a": [
+        "makes a significant contribution to",
+        "contributes significantly to"
+       ]
+      },
+      " the ",
+      {
+       "t": "f",
+       "a": [
+        "economy"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "relative-17",
+     "kind": "W",
+     "vi": "Những người dành quá nhiều thời gian trên mạng có thể trở nên cô lập với xã hội.",
+     "parts": [
+      "People who ",
+      {
+       "t": "c",
+       "a": [
+        "spend too much time"
+       ]
+      },
+      " online may become ",
+      {
+       "t": "c",
+       "a": [
+        "socially isolated"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "relative-18",
+     "kind": "W",
+     "vi": "Việc học từ xa, vốn trở nên phổ biến sau đại dịch, giúp người học tiết kiệm chi phí.",
+     "parts": [
+      {
+       "t": "c",
+       "a": [
+        "Distance learning"
+       ]
+      },
+      ", ",
+      {
+       "t": "g",
+       "a": [
+        "which"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "became"
+       ]
+      },
+      " popular after the pandemic, helps learners ",
+      {
+       "t": "c",
+       "a": [
+        "cut costs",
+        "save money"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "relative-19",
+     "kind": "W",
+     "vi": "Chính phủ nên đánh thuế cao hơn đối với các công ty gây ô nhiễm môi trường.",
+     "parts": [
+      "The government should ",
+      {
+       "t": "c",
+       "a": [
+        "impose higher taxes on"
+       ]
+      },
+      " companies ",
+      {
+       "t": "g",
+       "a": [
+        "which",
+        "that"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "pollute the environment",
+        "cause environmental pollution"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "relative-20",
+     "kind": "W",
+     "vi": "Những học sinh tham gia hoạt động ngoại khóa thường có kỹ năng làm việc nhóm tốt hơn.",
+     "parts": [
+      "Students who ",
+      {
+       "t": "c",
+       "a": [
+        "take part in",
+        "participate in"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "extracurricular activities"
+       ]
+      },
+      " usually have better ",
+      {
+       "t": "c",
+       "a": [
+        "teamwork skills"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "relative-21",
+     "kind": "W",
+     "vi": "Người cao tuổi sống một mình cần được cộng đồng quan tâm nhiều hơn.",
+     "parts": [
+      "Elderly people who ",
+      {
+       "t": "v",
+       "a": [
+        "live"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "alone"
+       ]
+      },
+      " need more ",
+      {
+       "t": "f",
+       "a": [
+        "attention",
+        "support"
+       ]
+      },
+      " from the ",
+      {
+       "t": "f",
+       "a": [
+        "community"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "relative-22",
+     "kind": "W",
+     "vi": "Nhiều sinh viên chọn ngành học có mức lương cao, điều này không phải lúc nào cũng phù hợp với sở thích của họ.",
+     "parts": [
+      "Many students choose majors with ",
+      {
+       "t": "c",
+       "a": [
+        "high salaries",
+        "well-paid careers"
+       ]
+      },
+      ", ",
+      {
+       "t": "g",
+       "a": [
+        "which"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "does"
+       ]
+      },
+      " not always ",
+      {
+       "t": "c",
+       "a": [
+        "match"
+       ]
+      },
+      " their ",
+      {
+       "t": "f",
+       "a": [
+        "interests"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "relative-23",
+     "kind": "W",
+     "vi": "Những quốc gia đầu tư mạnh vào giáo dục thường có nền kinh tế phát triển.",
+     "parts": [
+      "Countries ",
+      {
+       "t": "g",
+       "a": [
+        "which",
+        "that"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "invest heavily in"
+       ]
+      },
+      " education usually have ",
+      {
+       "t": "f",
+       "a": [
+        "developed"
+       ]
+      },
+      " economies."
+     ]
+    },
+    {
+     "id": "relative-24",
+     "kind": "W",
+     "vi": "Các nhà máy thải chất thải ra sông nên bị phạt nặng.",
+     "parts": [
+      "Factories ",
+      {
+       "t": "g",
+       "a": [
+        "which",
+        "that"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "dump",
+        "discharge"
+       ]
+      },
+      " waste into rivers should be ",
+      {
+       "t": "c",
+       "a": [
+        "heavily fined",
+        "fined heavily"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "relative-25",
+     "kind": "W",
+     "vi": "Người trẻ nên chọn những công việc giúp họ phát triển kỹ năng lâu dài.",
+     "parts": [
+      "Young people should choose jobs ",
+      {
+       "t": "g",
+       "a": [
+        "which",
+        "that"
+       ]
+      },
+      " help them ",
+      {
+       "t": "c",
+       "a": [
+        "develop"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "long-term"
+       ]
+      },
+      " skills."
+     ]
+    },
+    {
+     "id": "relative-26",
+     "kind": "S",
+     "vi": "Người tôi ngưỡng mộ nhất là mẹ tôi, người luôn ủng hộ tôi trong mọi quyết định.",
+     "parts": [
+      "The person I ",
+      {
+       "t": "c",
+       "a": [
+        "admire"
+       ]
+      },
+      " most is my mother, ",
+      {
+       "t": "g",
+       "a": [
+        "who"
+       ]
+      },
+      " always ",
+      {
+       "t": "c",
+       "a": [
+        "supports"
+       ]
+      },
+      " me in every ",
+      {
+       "t": "f",
+       "a": [
+        "decision"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "relative-27",
+     "kind": "S",
+     "vi": "Hà Nội là thành phố nơi tôi đã sống hơn mười năm.",
+     "parts": [
+      "Hanoi is the city ",
+      {
+       "t": "g",
+       "a": [
+        "where"
+       ]
+      },
+      " I ",
+      {
+       "t": "v",
+       "a": [
+        "have lived",
+        "have been living"
+       ]
+      },
+      " for ",
+      {
+       "t": "c",
+       "a": [
+        "more than",
+        "over"
+       ]
+      },
+      " ten years."
+     ]
+    },
+    {
+     "id": "relative-28",
+     "kind": "S",
+     "vi": "Tôi có một người bạn thân mà gia đình cô ấy sở hữu một nhà hàng nhỏ.",
+     "parts": [
+      "I have a ",
+      {
+       "t": "c",
+       "a": [
+        "close friend"
+       ]
+      },
+      " ",
+      {
+       "t": "g",
+       "a": [
+        "whose"
+       ]
+      },
+      " family ",
+      {
+       "t": "c",
+       "a": [
+        "owns",
+        "runs"
+       ]
+      },
+      " a small restaurant."
+     ]
+    },
+    {
+     "id": "relative-29",
+     "kind": "S",
+     "vi": "Món đồ tôi trân trọng nhất là chiếc laptop mà bố tặng tôi khi tôi vào đại học.",
+     "parts": [
+      "The item I ",
+      {
+       "t": "c",
+       "a": [
+        "treasure",
+        "value"
+       ]
+      },
+      " most is the laptop ",
+      {
+       "t": "g",
+       "a": [
+        "which",
+        "that"
+       ]
+      },
+      " my father ",
+      {
+       "t": "v",
+       "a": [
+        "gave"
+       ]
+      },
+      " me when I ",
+      {
+       "t": "v",
+       "a": [
+        "started"
+       ]
+      },
+      " university."
+     ]
+    },
+    {
+     "id": "relative-30",
+     "kind": "S",
+     "vi": "Tôi thích những bộ phim có cái kết bất ngờ.",
+     "parts": [
+      "I ",
+      {
+       "t": "c",
+       "a": [
+        "am fond of",
+        "like"
+       ]
+      },
+      " films ",
+      {
+       "t": "g",
+       "a": [
+        "which",
+        "that"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "have"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "unexpected"
+       ]
+      },
+      " endings."
+     ]
+    },
+    {
+     "id": "relative-31",
+     "kind": "S",
+     "vi": "Tôi thường đến một quán cà phê yên tĩnh, nơi tôi có thể tập trung học bài.",
+     "parts": [
+      "I often go to a quiet café, ",
+      {
+       "t": "g",
+       "a": [
+        "where"
+       ]
+      },
+      " I can ",
+      {
+       "t": "c",
+       "a": [
+        "concentrate on",
+        "focus on"
+       ]
+      },
+      " my studies."
+     ]
+    },
+    {
+     "id": "relative-32",
+     "kind": "S",
+     "vi": "Tôi biết đến cô ấy qua mạng xã hội, nơi cô ấy chia sẻ những video về công việc tình nguyện.",
+     "parts": [
+      "I ",
+      {
+       "t": "c",
+       "a": [
+        "got to know"
+       ]
+      },
+      " her ",
+      {
+       "t": "c",
+       "a": [
+        "through",
+        "via"
+       ]
+      },
+      " social media, ",
+      {
+       "t": "g",
+       "a": [
+        "where"
+       ]
+      },
+      " she ",
+      {
+       "t": "v",
+       "a": [
+        "shares"
+       ]
+      },
+      " videos about her ",
+      {
+       "t": "c",
+       "a": [
+        "voluntary work",
+        "volunteer work"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "relative-33",
+     "kind": "S",
+     "vi": "Tôi có một người hàng xóm rất tốt bụng, người luôn giúp đỡ người khác mà không mong được đền đáp.",
+     "parts": [
+      "I have a very kind neighbour ",
+      {
+       "t": "g",
+       "a": [
+        "who"
+       ]
+      },
+      " always ",
+      {
+       "t": "c",
+       "a": [
+        "helps others"
+       ]
+      },
+      " without ",
+      {
+       "t": "v",
+       "a": [
+        "expecting"
+       ]
+      },
+      " anything ",
+      {
+       "t": "c",
+       "a": [
+        "in return"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "relative-34",
+     "kind": "S",
+     "vi": "Kỳ nghỉ mà tôi nhớ nhất là chuyến đi Đà Nẵng cùng gia đình năm ngoái.",
+     "parts": [
+      "The holiday ",
+      {
+       "t": "g",
+       "a": [
+        "which",
+        "that"
+       ]
+      },
+      " I ",
+      {
+       "t": "c",
+       "a": [
+        "remember most"
+       ]
+      },
+      " is the trip to Da Nang ",
+      {
+       "t": "g",
+       "a": [
+        "which",
+        "that"
+       ]
+      },
+      " I ",
+      {
+       "t": "v",
+       "a": [
+        "took",
+        "made"
+       ]
+      },
+      " with my family last year."
+     ]
+    },
+    {
+     "id": "relative-35",
+     "kind": "S",
+     "vi": "Tôi thích những giáo viên giải thích bài học một cách rõ ràng và dễ hiểu.",
+     "parts": [
+      "I like teachers who ",
+      {
+       "t": "v",
+       "a": [
+        "explain"
+       ]
+      },
+      " lessons ",
+      {
+       "t": "f",
+       "a": [
+        "clearly"
+       ]
+      },
+      " and in an ",
+      {
+       "t": "f",
+       "a": [
+        "understandable"
+       ]
+      },
+      " way."
+     ]
+    },
+    {
+     "id": "relative-36",
+     "kind": "S",
+     "vi": "Tôi học ở một trường đại học có khuôn viên rất rộng.",
+     "parts": [
+      "I study at a university ",
+      {
+       "t": "g",
+       "a": [
+        "which",
+        "that"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "has"
+       ]
+      },
+      " a very ",
+      {
+       "t": "c",
+       "a": [
+        "large campus",
+        "spacious campus"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "relative-37",
+     "kind": "S",
+     "vi": "Có một quán phở gần nhà tôi mà tôi thường ăn sáng ở đó.",
+     "parts": [
+      "There is a pho restaurant near my house ",
+      {
+       "t": "g",
+       "a": [
+        "where"
+       ]
+      },
+      " I often ",
+      {
+       "t": "c",
+       "a": [
+        "have breakfast"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "relative-38",
+     "kind": "S",
+     "vi": "Tôi ngưỡng mộ những người dám theo đuổi ước mơ của mình.",
+     "parts": [
+      "I admire people ",
+      {
+       "t": "g",
+       "a": [
+        "who"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "dare to"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "pursue their dreams",
+        "follow their dreams"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "relative-39",
+     "kind": "S",
+     "vi": "Gần đây tôi đã đọc một cuốn sách nói về cách quản lý thời gian hiệu quả.",
+     "parts": [
+      "Recently I ",
+      {
+       "t": "v",
+       "a": [
+        "read",
+        "have read"
+       ]
+      },
+      " a book ",
+      {
+       "t": "g",
+       "a": [
+        "which",
+        "that"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "talks",
+        "is"
+       ]
+      },
+      " about how to ",
+      {
+       "t": "c",
+       "a": [
+        "manage time"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "effectively"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "relative-40",
+     "kind": "S",
+     "vi": "Tôi đã gặp một tình nguyện viên, người đã dành nhiều năm giúp đỡ trẻ em vùng khó khăn.",
+     "parts": [
+      "I ",
+      {
+       "t": "v",
+       "a": [
+        "met"
+       ]
+      },
+      " a volunteer who ",
+      {
+       "t": "v",
+       "a": [
+        "had spent",
+        "has spent"
+       ]
+      },
+      " many years helping children in ",
+      {
+       "t": "c",
+       "a": [
+        "disadvantaged areas",
+        "remote areas"
+       ]
+      },
+      "."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conditionals",
+   "name": "Câu điều kiện loại 0, 1, 2",
+   "formulas": [
+    "Loại 0 (sự thật chung): If + S + V (hiện tại), S + V (hiện tại).",
+    "Loại 1 (có thể xảy ra): If + S + V (hiện tại), S + will / can / may + V.   Unless = If … not.",
+    "Loại 2 (giả định, khó xảy ra ở hiện tại): If + S + V2/ed (were), S + would / could + V."
+   ],
+   "notes": [
+    "Không dùng \"will\" trong vế If: If the government invests … (không viết \"will invest\").",
+    "Loại 2 dùng \"were\" cho mọi chủ ngữ: If I were …, If the city were …"
+   ],
+   "examples": [
+    "If people eat more vegetables, they will reduce the risk of many diseases.",
+    "If cars were banned from city centres, the streets would be much quieter."
+   ],
+   "items": [
+    {
+     "id": "conditionals-1",
+     "kind": "W",
+     "vi": "Nếu chính phủ miễn học phí, nhiều trẻ em hơn sẽ có thể đến trường.",
+     "parts": [
+      "If the government ",
+      {
+       "t": "c",
+       "a": [
+        "provides free education"
+       ]
+      },
+      ", more children ",
+      {
+       "t": "v",
+       "a": [
+        "will be able to"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "attend school"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "conditionals-2",
+     "kind": "W",
+     "vi": "Nếu đại học miễn phí, nhiều sinh viên hơn sẽ theo đuổi giáo dục bậc cao.",
+     "parts": [
+      "If university ",
+      {
+       "t": "v",
+       "a": [
+        "were",
+        "was"
+       ]
+      },
+      " free, many more students ",
+      {
+       "t": "v",
+       "a": [
+        "would pursue"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "higher education"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "conditionals-3",
+     "kind": "W",
+     "vi": "Nếu con người không ngủ đủ giấc, khả năng tập trung của họ giảm xuống.",
+     "parts": [
+      "If people ",
+      {
+       "t": "v",
+       "a": [
+        "do not get",
+        "don't get"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "enough sleep"
+       ]
+      },
+      ", their ",
+      {
+       "t": "c",
+       "a": [
+        "ability to concentrate"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "decreases",
+        "declines"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "conditionals-4",
+     "kind": "W",
+     "vi": "Nếu các thành phố không giảm lượng xe cá nhân, tắc nghẽn giao thông sẽ trở nên tồi tệ hơn.",
+     "parts": [
+      "If cities ",
+      {
+       "t": "v",
+       "a": [
+        "do not reduce",
+        "don't reduce"
+       ]
+      },
+      " the number of private cars, ",
+      {
+       "t": "c",
+       "a": [
+        "traffic congestion"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "will get",
+        "will become"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "worse"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "conditionals-5",
+     "kind": "W",
+     "vi": "Nếu người trẻ đi làm ngay sau cấp ba, họ sẽ trở nên độc lập về tài chính sớm hơn.",
+     "parts": [
+      "If young people ",
+      {
+       "t": "c",
+       "a": [
+        "enter the workforce"
+       ]
+      },
+      " straight after high school, they ",
+      {
+       "t": "v",
+       "a": [
+        "will become"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "financially independent"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "earlier"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "conditionals-6",
+     "kind": "W",
+     "vi": "Nếu tôi là chính phủ, tôi sẽ đầu tư nhiều hơn vào hệ thống y tế công.",
+     "parts": [
+      "If I ",
+      {
+       "t": "v",
+       "a": [
+        "were"
+       ]
+      },
+      " the government, I ",
+      {
+       "t": "v",
+       "a": [
+        "would invest"
+       ]
+      },
+      " more in the ",
+      {
+       "t": "c",
+       "a": [
+        "public healthcare system"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "conditionals-7",
+     "kind": "W",
+     "vi": "Trừ khi chúng ta hành động ngay, biến đổi khí hậu sẽ gây ra những hậu quả nghiêm trọng.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Unless"
+       ]
+      },
+      " we ",
+      {
+       "t": "c",
+       "a": [
+        "take action"
+       ]
+      },
+      " now, ",
+      {
+       "t": "c",
+       "a": [
+        "climate change"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "will have",
+        "will cause"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "serious consequences"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "conditionals-8",
+     "kind": "W",
+     "vi": "Nếu nước được đun nóng đến 100 độ C, nó sôi.",
+     "parts": [
+      "If water ",
+      {
+       "t": "v",
+       "a": [
+        "is heated"
+       ]
+      },
+      " to 100 degrees Celsius, it ",
+      {
+       "t": "v",
+       "a": [
+        "boils"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "conditionals-9",
+     "kind": "W",
+     "vi": "Nếu trẻ em đọc sách mỗi ngày, vốn từ vựng của chúng sẽ được cải thiện đáng kể.",
+     "parts": [
+      "If children ",
+      {
+       "t": "v",
+       "a": [
+        "read"
+       ]
+      },
+      " books every day, their ",
+      {
+       "t": "f",
+       "a": [
+        "vocabulary"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "will improve"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "significantly",
+        "considerably"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "conditionals-10",
+     "kind": "W",
+     "vi": "Nếu các công ty cho phép làm việc linh hoạt, nhân viên sẽ cân bằng công việc và cuộc sống tốt hơn.",
+     "parts": [
+      "If companies ",
+      {
+       "t": "v",
+       "a": [
+        "allow"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "flexible working",
+        "flexible working hours"
+       ]
+      },
+      ", employees ",
+      {
+       "t": "v",
+       "a": [
+        "will achieve"
+       ]
+      },
+      " a better ",
+      {
+       "t": "c",
+       "a": [
+        "work-life balance"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "conditionals-11",
+     "kind": "W",
+     "vi": "Nếu mọi người sử dụng phương tiện công cộng thường xuyên hơn, chất lượng không khí sẽ được cải thiện.",
+     "parts": [
+      "If people ",
+      {
+       "t": "v",
+       "a": [
+        "used"
+       ]
+      },
+      " public transport more ",
+      {
+       "t": "f",
+       "a": [
+        "frequently",
+        "often"
+       ]
+      },
+      ", ",
+      {
+       "t": "c",
+       "a": [
+        "air quality"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "would improve"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "conditionals-12",
+     "kind": "W",
+     "vi": "Nếu học sinh chỉ học lý thuyết, các em sẽ thiếu kỹ năng thực tế.",
+     "parts": [
+      "If students only ",
+      {
+       "t": "v",
+       "a": [
+        "study"
+       ]
+      },
+      " theory, they ",
+      {
+       "t": "v",
+       "a": [
+        "will lack"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "practical skills"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "conditionals-13",
+     "kind": "W",
+     "vi": "Nếu chính phủ tăng thuế thuốc lá, ít người hút thuốc hơn.",
+     "parts": [
+      "If the government ",
+      {
+       "t": "c",
+       "a": [
+        "raises taxes on"
+       ]
+      },
+      " cigarettes, ",
+      {
+       "t": "f",
+       "a": [
+        "fewer"
+       ]
+      },
+      " people ",
+      {
+       "t": "v",
+       "a": [
+        "will smoke"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "conditionals-14",
+     "kind": "W",
+     "vi": "Nếu không có công nghệ hiện đại, cuộc sống của chúng ta sẽ kém tiện nghi hơn nhiều.",
+     "parts": [
+      "If there ",
+      {
+       "t": "v",
+       "a": [
+        "were"
+       ]
+      },
+      " no modern technology, our lives ",
+      {
+       "t": "v",
+       "a": [
+        "would be"
+       ]
+      },
+      " much less ",
+      {
+       "t": "f",
+       "a": [
+        "convenient",
+        "comfortable"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "conditionals-15",
+     "kind": "W",
+     "vi": "Nếu cha mẹ dành nhiều thời gian hơn cho con cái, trẻ sẽ ít phụ thuộc vào thiết bị điện tử.",
+     "parts": [
+      "If parents ",
+      {
+       "t": "v",
+       "a": [
+        "spend"
+       ]
+      },
+      " more time with their children, kids ",
+      {
+       "t": "v",
+       "a": [
+        "will be"
+       ]
+      },
+      " less ",
+      {
+       "t": "c",
+       "a": [
+        "dependent on"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "electronic devices"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "conditionals-16",
+     "kind": "W",
+     "vi": "Nếu thực vật không được tưới nước, chúng chết.",
+     "parts": [
+      "If plants ",
+      {
+       "t": "v",
+       "a": [
+        "are not watered",
+        "aren't watered"
+       ]
+      },
+      ", they ",
+      {
+       "t": "v",
+       "a": [
+        "die"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "conditionals-17",
+     "kind": "W",
+     "vi": "Nếu người lao động không cập nhật kỹ năng, họ có thể bị máy móc thay thế.",
+     "parts": [
+      "If workers ",
+      {
+       "t": "v",
+       "a": [
+        "do not update",
+        "don't update"
+       ]
+      },
+      " their skills, they ",
+      {
+       "t": "v",
+       "a": [
+        "may be replaced",
+        "could be replaced",
+        "will be replaced"
+       ]
+      },
+      " by machines."
+     ]
+    },
+    {
+     "id": "conditionals-18",
+     "kind": "W",
+     "vi": "Nếu tất cả trường học dạy kỹ năng sống, học sinh sẽ tự tin hơn khi bước vào đời.",
+     "parts": [
+      "If all schools ",
+      {
+       "t": "v",
+       "a": [
+        "taught"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "life skills"
+       ]
+      },
+      ", students ",
+      {
+       "t": "v",
+       "a": [
+        "would be"
+       ]
+      },
+      " more ",
+      {
+       "t": "f",
+       "a": [
+        "confident"
+       ]
+      },
+      " when they ",
+      {
+       "t": "c",
+       "a": [
+        "enter adult life",
+        "start their adult lives"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "conditionals-19",
+     "kind": "W",
+     "vi": "Nếu chính phủ không kiểm soát giá nhà, nhiều gia đình trẻ sẽ không đủ khả năng mua nhà.",
+     "parts": [
+      "If the government ",
+      {
+       "t": "v",
+       "a": [
+        "does not control",
+        "doesn't control"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "house prices",
+        "housing prices"
+       ]
+      },
+      ", many young families ",
+      {
+       "t": "v",
+       "a": [
+        "will not be able to",
+        "won't be able to"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "afford"
+       ]
+      },
+      " a home."
+     ]
+    },
+    {
+     "id": "conditionals-20",
+     "kind": "W",
+     "vi": "Nếu du lịch không được quản lý tốt, nó có thể gây hại cho môi trường địa phương.",
+     "parts": [
+      "If tourism ",
+      {
+       "t": "v",
+       "a": [
+        "is not managed",
+        "isn't managed"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "properly",
+        "well"
+       ]
+      },
+      ", it ",
+      {
+       "t": "v",
+       "a": [
+        "can damage",
+        "may damage",
+        "can harm"
+       ]
+      },
+      " the ",
+      {
+       "t": "c",
+       "a": [
+        "local environment"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "conditionals-21",
+     "kind": "W",
+     "vi": "Nếu các quốc gia hợp tác với nhau, họ có thể giải quyết vấn đề ô nhiễm hiệu quả hơn.",
+     "parts": [
+      "If countries ",
+      {
+       "t": "c",
+       "a": [
+        "cooperate with",
+        "work together with"
+       ]
+      },
+      " each other, they ",
+      {
+       "t": "v",
+       "a": [
+        "can tackle",
+        "will be able to tackle"
+       ]
+      },
+      " pollution more ",
+      {
+       "t": "f",
+       "a": [
+        "effectively"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "conditionals-22",
+     "kind": "W",
+     "vi": "Nếu mọi người tái chế nhiều hơn, lượng rác thải ra bãi chôn lấp sẽ giảm.",
+     "parts": [
+      "If people ",
+      {
+       "t": "v",
+       "a": [
+        "recycled"
+       ]
+      },
+      " more, the amount of waste sent to ",
+      {
+       "t": "c",
+       "a": [
+        "landfill",
+        "landfill sites"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "would fall",
+        "would decrease"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "conditionals-23",
+     "kind": "W",
+     "vi": "Nếu bạn nung nóng kim loại, nó nở ra.",
+     "parts": [
+      "If you ",
+      {
+       "t": "v",
+       "a": [
+        "heat"
+       ]
+      },
+      " metal, it ",
+      {
+       "t": "v",
+       "a": [
+        "expands"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "conditionals-24",
+     "kind": "W",
+     "vi": "Nếu sinh viên làm thêm quá nhiều giờ, việc học của họ sẽ bị ảnh hưởng.",
+     "parts": [
+      "If students ",
+      {
+       "t": "v",
+       "a": [
+        "work"
+       ]
+      },
+      " too many hours, their studies ",
+      {
+       "t": "v",
+       "a": [
+        "will suffer",
+        "will be affected"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "conditionals-25",
+     "kind": "W",
+     "vi": "Trừ khi người dân thay đổi thói quen ăn uống, tỷ lệ béo phì sẽ tiếp tục tăng.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Unless"
+       ]
+      },
+      " people ",
+      {
+       "t": "c",
+       "a": [
+        "change their eating habits"
+       ]
+      },
+      ", ",
+      {
+       "t": "c",
+       "a": [
+        "obesity rates"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "will continue"
+       ]
+      },
+      " to rise."
+     ]
+    },
+    {
+     "id": "conditionals-26",
+     "kind": "S",
+     "vi": "Nếu tôi có nhiều thời gian rảnh hơn, tôi sẽ học thêm một ngoại ngữ.",
+     "parts": [
+      "If I ",
+      {
+       "t": "v",
+       "a": [
+        "had"
+       ]
+      },
+      " more ",
+      {
+       "t": "c",
+       "a": [
+        "free time"
+       ]
+      },
+      ", I ",
+      {
+       "t": "v",
+       "a": [
+        "would learn",
+        "would take up"
+       ]
+      },
+      " another ",
+      {
+       "t": "c",
+       "a": [
+        "foreign language"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "conditionals-27",
+     "kind": "S",
+     "vi": "Nếu trời mưa vào cuối tuần, tôi thường ở nhà xem phim.",
+     "parts": [
+      "If it ",
+      {
+       "t": "v",
+       "a": [
+        "rains"
+       ]
+      },
+      " at the weekend, I usually ",
+      {
+       "t": "c",
+       "a": [
+        "stay at home",
+        "stay in"
+       ]
+      },
+      " and watch films."
+     ]
+    },
+    {
+     "id": "conditionals-28",
+     "kind": "S",
+     "vi": "Nếu tôi trúng xổ số, tôi sẽ đi du lịch vòng quanh thế giới.",
+     "parts": [
+      "If I ",
+      {
+       "t": "c",
+       "a": [
+        "won the lottery"
+       ]
+      },
+      ", I ",
+      {
+       "t": "v",
+       "a": [
+        "would travel"
+       ]
+      },
+      " around the world."
+     ]
+    },
+    {
+     "id": "conditionals-29",
+     "kind": "S",
+     "vi": "Nếu tôi đạt 6.5 IELTS, tôi sẽ nộp đơn xin học bổng.",
+     "parts": [
+      "If I ",
+      {
+       "t": "v",
+       "a": [
+        "get",
+        "achieve"
+       ]
+      },
+      " 6.5 in IELTS, I ",
+      {
+       "t": "v",
+       "a": [
+        "will apply"
+       ]
+      },
+      " for a ",
+      {
+       "t": "f",
+       "a": [
+        "scholarship"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "conditionals-30",
+     "kind": "S",
+     "vi": "Nếu tôi sống ở nông thôn, cuộc sống của tôi sẽ yên bình hơn nhưng kém tiện nghi hơn.",
+     "parts": [
+      "If I ",
+      {
+       "t": "v",
+       "a": [
+        "lived"
+       ]
+      },
+      " in the countryside, my life ",
+      {
+       "t": "v",
+       "a": [
+        "would be"
+       ]
+      },
+      " more ",
+      {
+       "t": "f",
+       "a": [
+        "peaceful"
+       ]
+      },
+      " but less convenient."
+     ]
+    },
+    {
+     "id": "conditionals-31",
+     "kind": "S",
+     "vi": "Nếu tôi không uống cà phê vào buổi sáng, tôi cảm thấy buồn ngủ cả ngày.",
+     "parts": [
+      "If I ",
+      {
+       "t": "v",
+       "a": [
+        "don't drink",
+        "do not drink"
+       ]
+      },
+      " coffee in the morning, I ",
+      {
+       "t": "v",
+       "a": [
+        "feel"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "sleepy"
+       ]
+      },
+      " all day."
+     ]
+    },
+    {
+     "id": "conditionals-32",
+     "kind": "S",
+     "vi": "Nếu tôi có thể thay đổi một điều ở thành phố của mình, tôi sẽ giảm tiếng ồn giao thông.",
+     "parts": [
+      "If I ",
+      {
+       "t": "v",
+       "a": [
+        "could"
+       ]
+      },
+      " change one thing about my city, I ",
+      {
+       "t": "v",
+       "a": [
+        "would reduce"
+       ]
+      },
+      " the ",
+      {
+       "t": "c",
+       "a": [
+        "traffic noise"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "conditionals-33",
+     "kind": "S",
+     "vi": "Nếu bạn ghé thăm quê tôi, bạn sẽ được thưởng thức nhiều món ăn đặc sản.",
+     "parts": [
+      "If you ",
+      {
+       "t": "v",
+       "a": [
+        "visit"
+       ]
+      },
+      " my hometown, you ",
+      {
+       "t": "v",
+       "a": [
+        "will be able to"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "enjoy",
+        "try"
+       ]
+      },
+      " many ",
+      {
+       "t": "c",
+       "a": [
+        "local specialities",
+        "local specialties"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "conditionals-34",
+     "kind": "S",
+     "vi": "Nếu tôi là bạn, tôi sẽ dành nhiều thời gian hơn để luyện nói.",
+     "parts": [
+      "If I ",
+      {
+       "t": "v",
+       "a": [
+        "were"
+       ]
+      },
+      " you, I ",
+      {
+       "t": "v",
+       "a": [
+        "would spend"
+       ]
+      },
+      " more time ",
+      {
+       "t": "v",
+       "a": [
+        "practising",
+        "practicing"
+       ]
+      },
+      " speaking."
+     ]
+    },
+    {
+     "id": "conditionals-35",
+     "kind": "S",
+     "vi": "Nếu tôi không bận, tôi sẽ tham gia buổi tình nguyện vào cuối tuần này.",
+     "parts": [
+      "If I ",
+      {
+       "t": "v",
+       "a": [
+        "am not"
+       ]
+      },
+      " busy, I ",
+      {
+       "t": "v",
+       "a": [
+        "will join",
+        "will take part in"
+       ]
+      },
+      " the ",
+      {
+       "t": "c",
+       "a": [
+        "volunteer event"
+       ]
+      },
+      " this weekend."
+     ]
+    },
+    {
+     "id": "conditionals-36",
+     "kind": "S",
+     "vi": "Nếu tôi có đủ tiền, tôi sẽ mua một chiếc máy tính mạnh hơn để học lập trình.",
+     "parts": [
+      "If I ",
+      {
+       "t": "v",
+       "a": [
+        "had"
+       ]
+      },
+      " enough money, I ",
+      {
+       "t": "v",
+       "a": [
+        "would buy"
+       ]
+      },
+      " a more ",
+      {
+       "t": "f",
+       "a": [
+        "powerful"
+       ]
+      },
+      " computer to ",
+      {
+       "t": "c",
+       "a": [
+        "learn programming"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "conditionals-37",
+     "kind": "S",
+     "vi": "Trừ khi tôi đặt báo thức, tôi thường dậy muộn vào cuối tuần.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Unless"
+       ]
+      },
+      " I ",
+      {
+       "t": "c",
+       "a": [
+        "set an alarm"
+       ]
+      },
+      ", I usually ",
+      {
+       "t": "c",
+       "a": [
+        "wake up late",
+        "oversleep"
+       ]
+      },
+      " at weekends."
+     ]
+    },
+    {
+     "id": "conditionals-38",
+     "kind": "S",
+     "vi": "Nếu được chọn một nghề khác, tôi sẽ trở thành giáo viên.",
+     "parts": [
+      "If I ",
+      {
+       "t": "v",
+       "a": [
+        "could"
+       ]
+      },
+      " choose another ",
+      {
+       "t": "f",
+       "a": [
+        "career",
+        "profession"
+       ]
+      },
+      ", I ",
+      {
+       "t": "v",
+       "a": [
+        "would become"
+       ]
+      },
+      " a teacher."
+     ]
+    },
+    {
+     "id": "conditionals-39",
+     "kind": "S",
+     "vi": "Nếu tôi gặp khó khăn trong học tập, tôi thường nhờ bạn bè giúp đỡ.",
+     "parts": [
+      "If I ",
+      {
+       "t": "c",
+       "a": [
+        "have difficulty with",
+        "have trouble with"
+       ]
+      },
+      " my studies, I usually ",
+      {
+       "t": "c",
+       "a": [
+        "ask"
+       ]
+      },
+      " my friends ",
+      {
+       "t": "c",
+       "a": [
+        "for help"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "conditionals-40",
+     "kind": "S",
+     "vi": "Nếu tôi có cơ hội, tôi sẽ đi du học ở Úc.",
+     "parts": [
+      "If I ",
+      {
+       "t": "v",
+       "a": [
+        "had"
+       ]
+      },
+      " the chance, I ",
+      {
+       "t": "v",
+       "a": [
+        "would study"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "abroad"
+       ]
+      },
+      " in Australia."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gerund",
+   "name": "Danh động từ & động từ nguyên mẫu (V-ing / to V)",
+   "formulas": [
+    "V-ing làm chủ ngữ: Swimming regularly keeps you healthy.",
+    "Giới từ + V-ing: be interested in / be good at / instead of / by / without + V-ing",
+    "V + V-ing: enjoy, avoid, consider, suggest, spend time, stop, keep, mind …",
+    "V + to V: want, decide, plan, need, refuse, afford, manage, hope, tend …",
+    "It is + adj + (for sb) + to V: It is essential for students to learn …"
+   ],
+   "notes": [
+    "Sau giới từ luôn là V-ing: look forward to meeting (không viết \"to meet\")."
+   ],
+   "examples": [
+    "Volunteering in the community can help teenagers become more responsible.",
+    "It is important for children to learn how to manage money."
+   ],
+   "items": [
+    {
+     "id": "gerund-1",
+     "kind": "W",
+     "vi": "Du học có thể mở rộng tầm nhìn của sinh viên.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Studying"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "abroad"
+       ]
+      },
+      " can ",
+      {
+       "t": "c",
+       "a": [
+        "broaden"
+       ]
+      },
+      " students' ",
+      {
+       "t": "c",
+       "a": [
+        "horizons"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "gerund-2",
+     "kind": "W",
+     "vi": "Việc học suốt đời giúp con người thích nghi với những thay đổi trong xã hội.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Learning"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "throughout life",
+        "lifelong"
+       ]
+      },
+      " helps people ",
+      {
+       "t": "c",
+       "a": [
+        "adapt to"
+       ]
+      },
+      " changes in society."
+     ]
+    },
+    {
+     "id": "gerund-3",
+     "kind": "W",
+     "vi": "Điều cần thiết là người trẻ phải phát triển tư duy phản biện.",
+     "parts": [
+      "It is ",
+      {
+       "t": "f",
+       "a": [
+        "essential"
+       ]
+      },
+      " for young people ",
+      {
+       "t": "v",
+       "a": [
+        "to develop"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "critical thinking"
+       ]
+      },
+      " skills."
+     ]
+    },
+    {
+     "id": "gerund-4",
+     "kind": "W",
+     "vi": "Nhiều người tránh sử dụng phương tiện công cộng vì nó không thuận tiện.",
+     "parts": [
+      "Many people ",
+      {
+       "t": "c",
+       "a": [
+        "avoid"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "using"
+       ]
+      },
+      " public transport because it is ",
+      {
+       "t": "f",
+       "a": [
+        "inconvenient"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "gerund-5",
+     "kind": "W",
+     "vi": "Tập thể dục thường xuyên làm giảm nguy cơ mắc bệnh tim.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Exercising",
+        "Doing exercise"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "regularly"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "reduces the risk of",
+        "lowers the risk of"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "heart disease"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "gerund-6",
+     "kind": "W",
+     "vi": "Chính phủ nên cân nhắc việc giảm thuế cho những doanh nghiệp nhỏ.",
+     "parts": [
+      "The government should ",
+      {
+       "t": "c",
+       "a": [
+        "consider"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "reducing",
+        "cutting"
+       ]
+      },
+      " taxes for ",
+      {
+       "t": "c",
+       "a": [
+        "small businesses"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "gerund-7",
+     "kind": "W",
+     "vi": "Nhiều gia đình không đủ khả năng gửi con đến các trường tư thục.",
+     "parts": [
+      "Many families cannot ",
+      {
+       "t": "c",
+       "a": [
+        "afford"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "to send"
+       ]
+      },
+      " their children to ",
+      {
+       "t": "c",
+       "a": [
+        "private schools"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "gerund-8",
+     "kind": "W",
+     "vi": "Thay vì lái xe đi làm, mọi người nên đi xe đạp để bảo vệ môi trường.",
+     "parts": [
+      "Instead of ",
+      {
+       "t": "v",
+       "a": [
+        "driving"
+       ]
+      },
+      " to work, people should ",
+      {
+       "t": "c",
+       "a": [
+        "cycle",
+        "ride a bicycle"
+       ]
+      },
+      " to ",
+      {
+       "t": "c",
+       "a": [
+        "protect the environment"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "gerund-9",
+     "kind": "W",
+     "vi": "Học sinh có thể cải thiện kỹ năng viết bằng cách đọc nhiều sách hơn.",
+     "parts": [
+      "Students can ",
+      {
+       "t": "c",
+       "a": [
+        "improve their writing skills"
+       ]
+      },
+      " by ",
+      {
+       "t": "v",
+       "a": [
+        "reading"
+       ]
+      },
+      " more books."
+     ]
+    },
+    {
+     "id": "gerund-10",
+     "kind": "W",
+     "vi": "Việc dành quá nhiều thời gian trên mạng xã hội có thể ảnh hưởng đến sức khỏe tinh thần.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Spending"
+       ]
+      },
+      " too much time on social media can ",
+      {
+       "t": "c",
+       "a": [
+        "affect",
+        "harm"
+       ]
+      },
+      " people's ",
+      {
+       "t": "c",
+       "a": [
+        "mental health"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "gerund-11",
+     "kind": "W",
+     "vi": "Nhiều sinh viên quyết định làm thêm để giảm gánh nặng tài chính cho gia đình.",
+     "parts": [
+      "Many students ",
+      {
+       "t": "c",
+       "a": [
+        "decide"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "to work"
+       ]
+      },
+      " part-time to ",
+      {
+       "t": "c",
+       "a": [
+        "ease",
+        "reduce"
+       ]
+      },
+      " the ",
+      {
+       "t": "c",
+       "a": [
+        "financial burden"
+       ]
+      },
+      " on their families."
+     ]
+    },
+    {
+     "id": "gerund-12",
+     "kind": "W",
+     "vi": "Rất khó để người cao tuổi học cách sử dụng công nghệ mới.",
+     "parts": [
+      "It is ",
+      {
+       "t": "f",
+       "a": [
+        "difficult",
+        "hard"
+       ]
+      },
+      " for elderly people ",
+      {
+       "t": "v",
+       "a": [
+        "to learn"
+       ]
+      },
+      " how ",
+      {
+       "t": "v",
+       "a": [
+        "to use"
+       ]
+      },
+      " new technology."
+     ]
+    },
+    {
+     "id": "gerund-13",
+     "kind": "W",
+     "vi": "Các công ty có xu hướng tuyển những ứng viên có kinh nghiệm làm việc.",
+     "parts": [
+      "Companies ",
+      {
+       "t": "c",
+       "a": [
+        "tend to"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "recruit",
+        "hire"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "applicants",
+        "candidates"
+       ]
+      },
+      " with ",
+      {
+       "t": "c",
+       "a": [
+        "work experience"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "gerund-14",
+     "kind": "W",
+     "vi": "Tái chế rác thải giúp tiết kiệm tài nguyên thiên nhiên.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Recycling"
+       ]
+      },
+      " waste helps ",
+      {
+       "t": "c",
+       "a": [
+        "conserve",
+        "save"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "natural resources"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "gerund-15",
+     "kind": "W",
+     "vi": "Nhiều người trẻ mong muốn sở hữu nhà riêng trước tuổi ba mươi.",
+     "parts": [
+      "Many young people ",
+      {
+       "t": "c",
+       "a": [
+        "hope",
+        "wish"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "to own"
+       ]
+      },
+      " their own home before the ",
+      {
+       "t": "c",
+       "a": [
+        "age of"
+       ]
+      },
+      " thirty."
+     ]
+    },
+    {
+     "id": "gerund-16",
+     "kind": "W",
+     "vi": "Cha mẹ nên khuyến khích con cái tham gia các hoạt động thể thao.",
+     "parts": [
+      "Parents should ",
+      {
+       "t": "c",
+       "a": [
+        "encourage"
+       ]
+      },
+      " their children ",
+      {
+       "t": "v",
+       "a": [
+        "to take part in",
+        "to participate in"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "sports activities"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "gerund-17",
+     "kind": "W",
+     "vi": "Không có gì sai khi người trẻ dành thời gian đi du lịch trước khi đi làm.",
+     "parts": [
+      "There is nothing wrong with young people ",
+      {
+       "t": "v",
+       "a": [
+        "spending"
+       ]
+      },
+      " time ",
+      {
+       "t": "v",
+       "a": [
+        "travelling",
+        "traveling"
+       ]
+      },
+      " before they ",
+      {
+       "t": "c",
+       "a": [
+        "start work",
+        "start working"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "gerund-18",
+     "kind": "W",
+     "vi": "Ăn quá nhiều đồ ăn nhanh có thể dẫn đến béo phì.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Eating"
+       ]
+      },
+      " too much ",
+      {
+       "t": "c",
+       "a": [
+        "fast food",
+        "junk food"
+       ]
+      },
+      " can ",
+      {
+       "t": "c",
+       "a": [
+        "lead to",
+        "result in"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "obesity"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "gerund-19",
+     "kind": "W",
+     "vi": "Chính phủ cần đưa ra những biện pháp để giảm tỷ lệ thất nghiệp.",
+     "parts": [
+      "The government needs ",
+      {
+       "t": "v",
+       "a": [
+        "to introduce",
+        "to implement"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "measures"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "to reduce"
+       ]
+      },
+      " the ",
+      {
+       "t": "c",
+       "a": [
+        "unemployment rate"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "gerund-20",
+     "kind": "W",
+     "vi": "Việc học một ngôn ngữ thứ hai mở ra nhiều cơ hội nghề nghiệp.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Learning"
+       ]
+      },
+      " a ",
+      {
+       "t": "c",
+       "a": [
+        "second language"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "opens up"
+       ]
+      },
+      " many ",
+      {
+       "t": "c",
+       "a": [
+        "career opportunities"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "gerund-21",
+     "kind": "W",
+     "vi": "Nhiều nhân viên từ chối làm thêm giờ mà không được trả lương.",
+     "parts": [
+      "Many employees ",
+      {
+       "t": "c",
+       "a": [
+        "refuse"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "to work"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "overtime"
+       ]
+      },
+      " without ",
+      {
+       "t": "v",
+       "a": [
+        "being paid"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "gerund-22",
+     "kind": "W",
+     "vi": "Mọi người nên ngừng sử dụng túi ni lông để giảm rác thải nhựa.",
+     "parts": [
+      "People should ",
+      {
+       "t": "c",
+       "a": [
+        "stop"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "using"
+       ]
+      },
+      " plastic bags to ",
+      {
+       "t": "c",
+       "a": [
+        "reduce plastic waste"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "gerund-23",
+     "kind": "W",
+     "vi": "Việc làm việc nhóm giúp học sinh học cách tôn trọng ý kiến của người khác.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Working"
+       ]
+      },
+      " in groups helps students learn ",
+      {
+       "t": "v",
+       "a": [
+        "to respect",
+        "how to respect"
+       ]
+      },
+      " other people's ",
+      {
+       "t": "f",
+       "a": [
+        "opinions"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "gerund-24",
+     "kind": "W",
+     "vi": "Chính phủ nên tập trung vào việc tạo thêm việc làm ở các vùng nông thôn.",
+     "parts": [
+      "The government should ",
+      {
+       "t": "c",
+       "a": [
+        "focus on"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "creating"
+       ]
+      },
+      " more ",
+      {
+       "t": "c",
+       "a": [
+        "jobs",
+        "employment opportunities"
+       ]
+      },
+      " in ",
+      {
+       "t": "f",
+       "a": [
+        "rural"
+       ]
+      },
+      " areas."
+     ]
+    },
+    {
+     "id": "gerund-25",
+     "kind": "W",
+     "vi": "Việc phụ thuộc quá nhiều vào công nghệ có thể làm giảm khả năng giao tiếp trực tiếp.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Relying"
+       ]
+      },
+      " too much on technology can ",
+      {
+       "t": "c",
+       "a": [
+        "weaken",
+        "reduce"
+       ]
+      },
+      " people's ",
+      {
+       "t": "c",
+       "a": [
+        "face-to-face communication"
+       ]
+      },
+      " skills."
+     ]
+    },
+    {
+     "id": "gerund-26",
+     "kind": "S",
+     "vi": "Tôi rất thích đọc sách trước khi đi ngủ.",
+     "parts": [
+      "I really ",
+      {
+       "t": "c",
+       "a": [
+        "enjoy"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "reading"
+       ]
+      },
+      " books before ",
+      {
+       "t": "c",
+       "a": [
+        "going to bed"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "gerund-27",
+     "kind": "S",
+     "vi": "Tôi đang mong được gặp lại bạn bè cũ vào dịp Tết.",
+     "parts": [
+      "I am ",
+      {
+       "t": "c",
+       "a": [
+        "looking forward to"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "seeing",
+        "meeting"
+       ]
+      },
+      " my old friends again during Tet."
+     ]
+    },
+    {
+     "id": "gerund-28",
+     "kind": "S",
+     "vi": "Tôi giỏi trong việc sắp xếp thời gian học tập.",
+     "parts": [
+      "I am ",
+      {
+       "t": "c",
+       "a": [
+        "good at"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "organising",
+        "organizing",
+        "managing"
+       ]
+      },
+      " my ",
+      {
+       "t": "c",
+       "a": [
+        "study time"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "gerund-29",
+     "kind": "S",
+     "vi": "Tôi dự định học thạc sĩ sau khi tốt nghiệp.",
+     "parts": [
+      "I ",
+      {
+       "t": "c",
+       "a": [
+        "plan"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "to do"
+       ]
+      },
+      " a master's degree after I ",
+      {
+       "t": "v",
+       "a": [
+        "graduate"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "gerund-30",
+     "kind": "S",
+     "vi": "Tôi thường dành khoảng hai tiếng mỗi ngày để học tiếng Anh.",
+     "parts": [
+      "I usually ",
+      {
+       "t": "c",
+       "a": [
+        "spend"
+       ]
+      },
+      " about two hours a day ",
+      {
+       "t": "v",
+       "a": [
+        "studying"
+       ]
+      },
+      " English."
+     ]
+    },
+    {
+     "id": "gerund-31",
+     "kind": "S",
+     "vi": "Tôi không ngại làm việc vào cuối tuần nếu cần thiết.",
+     "parts": [
+      "I don't ",
+      {
+       "t": "c",
+       "a": [
+        "mind"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "working"
+       ]
+      },
+      " at weekends if ",
+      {
+       "t": "f",
+       "a": [
+        "necessary"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "gerund-32",
+     "kind": "S",
+     "vi": "Tôi đã quyết định bỏ thói quen thức khuya.",
+     "parts": [
+      "I ",
+      {
+       "t": "v",
+       "a": [
+        "have decided",
+        "decided"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "to give up",
+        "to break"
+       ]
+      },
+      " the ",
+      {
+       "t": "c",
+       "a": [
+        "habit"
+       ]
+      },
+      " of ",
+      {
+       "t": "v",
+       "a": [
+        "staying up late"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "gerund-33",
+     "kind": "S",
+     "vi": "Tôi rất hứng thú với việc tìm hiểu về các nền văn hóa khác.",
+     "parts": [
+      "I am very ",
+      {
+       "t": "c",
+       "a": [
+        "interested in"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "learning"
+       ]
+      },
+      " about other ",
+      {
+       "t": "f",
+       "a": [
+        "cultures"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "gerund-34",
+     "kind": "S",
+     "vi": "Đi bộ trong công viên giúp tôi giải tỏa căng thẳng.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Walking"
+       ]
+      },
+      " in the park helps me ",
+      {
+       "t": "c",
+       "a": [
+        "relieve stress",
+        "reduce stress"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "gerund-35",
+     "kind": "S",
+     "vi": "Tôi muốn học cách nấu những món ăn truyền thống của Việt Nam.",
+     "parts": [
+      "I would like ",
+      {
+       "t": "v",
+       "a": [
+        "to learn"
+       ]
+      },
+      " how ",
+      {
+       "t": "v",
+       "a": [
+        "to cook"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "traditional dishes",
+        "traditional Vietnamese dishes"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "gerund-36",
+     "kind": "S",
+     "vi": "Tôi đã cố gắng hoàn thành bài tập trước hạn chót.",
+     "parts": [
+      "I ",
+      {
+       "t": "v",
+       "a": [
+        "managed"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "to finish",
+        "to complete"
+       ]
+      },
+      " the assignment before the ",
+      {
+       "t": "c",
+       "a": [
+        "deadline"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "gerund-37",
+     "kind": "S",
+     "vi": "Đối với tôi, nghe podcast là cách tốt nhất để cải thiện kỹ năng nghe.",
+     "parts": [
+      "For me, ",
+      {
+       "t": "v",
+       "a": [
+        "listening"
+       ]
+      },
+      " to podcasts is the best way ",
+      {
+       "t": "v",
+       "a": [
+        "to improve"
+       ]
+      },
+      " my ",
+      {
+       "t": "c",
+       "a": [
+        "listening skills"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "gerund-38",
+     "kind": "S",
+     "vi": "Tôi đã tránh ăn đồ ngọt từ tháng trước.",
+     "parts": [
+      "I ",
+      {
+       "t": "v",
+       "a": [
+        "have avoided",
+        "have been avoiding"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "eating"
+       ]
+      },
+      " sweets since last month."
+     ]
+    },
+    {
+     "id": "gerund-39",
+     "kind": "S",
+     "vi": "Tôi có thói quen viết nhật ký mỗi tối.",
+     "parts": [
+      "I am ",
+      {
+       "t": "c",
+       "a": [
+        "in the habit of"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "writing"
+       ]
+      },
+      " in my ",
+      {
+       "t": "c",
+       "a": [
+        "diary",
+        "journal"
+       ]
+      },
+      " every evening."
+     ]
+    },
+    {
+     "id": "gerund-40",
+     "kind": "S",
+     "vi": "Tôi luôn cố gắng không trì hoãn công việc để sau này không bị căng thẳng.",
+     "parts": [
+      "I always try ",
+      {
+       "t": "v",
+       "a": [
+        "not to put off",
+        "not to delay"
+       ]
+      },
+      " my ",
+      {
+       "t": "c",
+       "a": [
+        "work",
+        "tasks"
+       ]
+      },
+      " so that I do not feel ",
+      {
+       "t": "f",
+       "a": [
+        "stressed"
+       ]
+      },
+      " later."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "participle",
+   "name": "Mệnh đề phân từ (By + V-ing, V-ing, V3/ed, Having + V3)",
+   "formulas": [
+    "By + V-ing, S + V. (cách thức: bằng cách …)",
+    "V-ing …, S + V. (hai hành động cùng chủ ngữ, chủ động)",
+    "V3/ed …, S + V. (bị động: Built in 1990, the bridge …)",
+    "Having + V3 …, S + V. (hành động xảy ra trước)"
+   ],
+   "notes": [
+    "Chủ ngữ của vế chính phải là người/vật làm hành động trong cụm phân từ.",
+    "Sai: \"By recycling paper, trees can be saved.\" → Đúng: \"By recycling paper, we can save trees.\""
+   ],
+   "examples": [
+    "By offering scholarships, universities can attract talented students from poor areas.",
+    "Having finished the project, the team took a short break."
+   ],
+   "items": [
+    {
+     "id": "participle-1",
+     "kind": "W",
+     "vi": "Bằng cách cung cấp giáo dục miễn phí, chính phủ có thể giảm bất bình đẳng.",
+     "parts": [
+      "By ",
+      {
+       "t": "v",
+       "a": [
+        "providing"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "free education"
+       ]
+      },
+      ", governments can ",
+      {
+       "t": "c",
+       "a": [
+        "reduce inequality"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "participle-2",
+     "kind": "W",
+     "vi": "Sau khi hoàn thành bằng đại học, sinh viên tốt nghiệp thường tìm việc ở các thành phố lớn.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Having completed"
+       ]
+      },
+      " their ",
+      {
+       "t": "f",
+       "a": [
+        "degrees"
+       ]
+      },
+      ", ",
+      {
+       "t": "f",
+       "a": [
+        "graduates"
+       ]
+      },
+      " often ",
+      {
+       "t": "c",
+       "a": [
+        "look for jobs"
+       ]
+      },
+      " in big cities."
+     ]
+    },
+    {
+     "id": "participle-3",
+     "kind": "W",
+     "vi": "Bằng cách làm thêm, sinh viên có thể tích lũy kinh nghiệm và kiếm thêm thu nhập.",
+     "parts": [
+      "By ",
+      {
+       "t": "v",
+       "a": [
+        "working"
+       ]
+      },
+      " part-time, students can ",
+      {
+       "t": "c",
+       "a": [
+        "gain experience"
+       ]
+      },
+      " and ",
+      {
+       "t": "c",
+       "a": [
+        "earn extra income",
+        "earn extra money"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "participle-4",
+     "kind": "W",
+     "vi": "Được xây dựng vào thế kỷ 19, nhà ga này hiện là một điểm du lịch nổi tiếng.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Built",
+        "Constructed"
+       ]
+      },
+      " in the 19th century, this station is now a ",
+      {
+       "t": "f",
+       "a": [
+        "popular",
+        "famous"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "tourist attraction"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "participle-5",
+     "kind": "W",
+     "vi": "Đối mặt với chi phí sinh hoạt tăng cao, nhiều gia đình phải cắt giảm chi tiêu.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Faced"
+       ]
+      },
+      " with the ",
+      {
+       "t": "c",
+       "a": [
+        "rising cost of living"
+       ]
+      },
+      ", many families have to ",
+      {
+       "t": "c",
+       "a": [
+        "cut back on",
+        "reduce"
+       ]
+      },
+      " their ",
+      {
+       "t": "f",
+       "a": [
+        "spending"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "participle-6",
+     "kind": "W",
+     "vi": "Bằng cách đánh thuế đồ uống có đường, chính phủ có thể khuyến khích người dân ăn uống lành mạnh hơn.",
+     "parts": [
+      "By ",
+      {
+       "t": "v",
+       "a": [
+        "taxing"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "sugary drinks"
+       ]
+      },
+      ", the government can ",
+      {
+       "t": "c",
+       "a": [
+        "encourage"
+       ]
+      },
+      " people to eat more ",
+      {
+       "t": "f",
+       "a": [
+        "healthily"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "participle-7",
+     "kind": "W",
+     "vi": "Sử dụng điện thoại thông minh, học sinh có thể tiếp cận một lượng thông tin khổng lồ.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Using"
+       ]
+      },
+      " smartphones, students can ",
+      {
+       "t": "c",
+       "a": [
+        "access"
+       ]
+      },
+      " a ",
+      {
+       "t": "c",
+       "a": [
+        "vast amount of",
+        "huge amount of"
+       ]
+      },
+      " information."
+     ]
+    },
+    {
+     "id": "participle-8",
+     "kind": "W",
+     "vi": "Được thiết kế cho người khuyết tật, những tòa nhà này có lối đi riêng cho xe lăn.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Designed"
+       ]
+      },
+      " for people with ",
+      {
+       "t": "f",
+       "a": [
+        "disabilities"
+       ]
+      },
+      ", these buildings have ",
+      {
+       "t": "c",
+       "a": [
+        "separate access",
+        "special access"
+       ]
+      },
+      " for wheelchairs."
+     ]
+    },
+    {
+     "id": "participle-9",
+     "kind": "W",
+     "vi": "Sau khi mất việc, nhiều người lao động phải học kỹ năng mới để tìm công việc khác.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Having lost"
+       ]
+      },
+      " their jobs, many workers have to ",
+      {
+       "t": "c",
+       "a": [
+        "acquire",
+        "learn"
+       ]
+      },
+      " new skills to ",
+      {
+       "t": "c",
+       "a": [
+        "find another job",
+        "find new jobs"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "participle-10",
+     "kind": "W",
+     "vi": "Bằng cách trồng thêm cây xanh, các thành phố có thể giảm nhiệt độ vào mùa hè.",
+     "parts": [
+      "By ",
+      {
+       "t": "v",
+       "a": [
+        "planting"
+       ]
+      },
+      " more trees, cities can ",
+      {
+       "t": "c",
+       "a": [
+        "lower",
+        "reduce"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "temperatures"
+       ]
+      },
+      " in summer."
+     ]
+    },
+    {
+     "id": "participle-11",
+     "kind": "W",
+     "vi": "Bị ảnh hưởng bởi quảng cáo, giới trẻ thường mua những thứ họ không thực sự cần.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Influenced",
+        "Affected"
+       ]
+      },
+      " by advertising, young people often buy things they do not ",
+      {
+       "t": "c",
+       "a": [
+        "genuinely need",
+        "really need"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "participle-12",
+     "kind": "W",
+     "vi": "Khi sống xa gia đình, sinh viên học được cách tự lập.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Living"
+       ]
+      },
+      " away from their families, students learn ",
+      {
+       "t": "v",
+       "a": [
+        "to become",
+        "how to become"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "independent",
+        "self-reliant"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "participle-13",
+     "kind": "W",
+     "vi": "Bằng cách áp dụng công nghệ mới, các công ty có thể tăng năng suất lao động.",
+     "parts": [
+      "By ",
+      {
+       "t": "v",
+       "a": [
+        "adopting",
+        "applying"
+       ]
+      },
+      " new technology, companies can ",
+      {
+       "t": "c",
+       "a": [
+        "boost productivity",
+        "increase productivity"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "participle-14",
+     "kind": "W",
+     "vi": "Được trả lương cao hơn, nhân viên thường có động lực làm việc chăm chỉ hơn.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Paid"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "higher salaries"
+       ]
+      },
+      ", employees are usually more ",
+      {
+       "t": "f",
+       "a": [
+        "motivated"
+       ]
+      },
+      " to work hard."
+     ]
+    },
+    {
+     "id": "participle-15",
+     "kind": "W",
+     "vi": "Nhận ra tầm quan trọng của giáo dục, nhiều phụ huynh đầu tư mạnh vào việc học của con.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Realising",
+        "Realizing"
+       ]
+      },
+      " the ",
+      {
+       "t": "f",
+       "a": [
+        "importance"
+       ]
+      },
+      " of education, many parents ",
+      {
+       "t": "c",
+       "a": [
+        "invest heavily in"
+       ]
+      },
+      " their children's studies."
+     ]
+    },
+    {
+     "id": "participle-16",
+     "kind": "W",
+     "vi": "Bằng cách hạn chế xe cá nhân trong trung tâm thành phố, chính quyền có thể cải thiện chất lượng không khí.",
+     "parts": [
+      "By ",
+      {
+       "t": "v",
+       "a": [
+        "restricting",
+        "limiting"
+       ]
+      },
+      " private cars in the city centre, the authorities can ",
+      {
+       "t": "c",
+       "a": [
+        "improve air quality"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "participle-17",
+     "kind": "W",
+     "vi": "Sau khi nghiên cứu vấn đề này, các nhà khoa học kết luận rằng đồ ăn nhanh gây hại cho sức khỏe.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Having studied",
+        "Having researched"
+       ]
+      },
+      " this issue, scientists ",
+      {
+       "t": "v",
+       "a": [
+        "concluded",
+        "have concluded"
+       ]
+      },
+      " that fast food ",
+      {
+       "t": "c",
+       "a": [
+        "is harmful to",
+        "is bad for"
+       ]
+      },
+      " health."
+     ]
+    },
+    {
+     "id": "participle-18",
+     "kind": "W",
+     "vi": "Được giáo dục tốt, công dân có khả năng đưa ra quyết định sáng suốt hơn.",
+     "parts": [
+      "Well ",
+      {
+       "t": "v",
+       "a": [
+        "educated"
+       ]
+      },
+      ", citizens are more ",
+      {
+       "t": "c",
+       "a": [
+        "capable of"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "making informed decisions",
+        "making wise decisions"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "participle-19",
+     "kind": "W",
+     "vi": "Làm việc từ xa, nhân viên có thể tiết kiệm thời gian đi lại mỗi ngày.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Working"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "remotely"
+       ]
+      },
+      ", employees can ",
+      {
+       "t": "c",
+       "a": [
+        "save time"
+       ]
+      },
+      " on their ",
+      {
+       "t": "c",
+       "a": [
+        "daily commute"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "participle-20",
+     "kind": "W",
+     "vi": "Bằng cách tổ chức các khóa học miễn phí, chính quyền địa phương có thể giúp người già hòa nhập với xã hội số.",
+     "parts": [
+      "By ",
+      {
+       "t": "v",
+       "a": [
+        "organising",
+        "organizing",
+        "offering"
+       ]
+      },
+      " free courses, ",
+      {
+       "t": "c",
+       "a": [
+        "local authorities"
+       ]
+      },
+      " can help older people ",
+      {
+       "t": "c",
+       "a": [
+        "keep up with",
+        "adapt to"
+       ]
+      },
+      " the ",
+      {
+       "t": "f",
+       "a": [
+        "digital"
+       ]
+      },
+      " world."
+     ]
+    },
+    {
+     "id": "participle-21",
+     "kind": "W",
+     "vi": "Bị ô nhiễm nặng nề, nhiều con sông không còn an toàn để bơi.",
+     "parts": [
+      {
+       "t": "c",
+       "a": [
+        "Heavily",
+        "Severely"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "polluted"
+       ]
+      },
+      ", many rivers are no longer ",
+      {
+       "t": "f",
+       "a": [
+        "safe"
+       ]
+      },
+      " for swimming."
+     ]
+    },
+    {
+     "id": "participle-22",
+     "kind": "W",
+     "vi": "Tiếp xúc với nhiều nền văn hóa, du học sinh trở nên cởi mở hơn.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Exposed"
+       ]
+      },
+      " to many ",
+      {
+       "t": "f",
+       "a": [
+        "cultures"
+       ]
+      },
+      ", international students become more ",
+      {
+       "t": "c",
+       "a": [
+        "open-minded"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "participle-23",
+     "kind": "W",
+     "vi": "Bằng cách hợp tác với các trường đại học, doanh nghiệp có thể tuyển được nhân tài.",
+     "parts": [
+      "By ",
+      {
+       "t": "v",
+       "a": [
+        "cooperating",
+        "collaborating",
+        "working"
+       ]
+      },
+      " with universities, businesses can ",
+      {
+       "t": "c",
+       "a": [
+        "attract talent",
+        "recruit talented graduates"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "participle-24",
+     "kind": "W",
+     "vi": "Sau khi tiết kiệm đủ tiền, nhiều người trẻ quyết định khởi nghiệp.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Having saved"
+       ]
+      },
+      " enough money, many young people decide ",
+      {
+       "t": "v",
+       "a": [
+        "to start"
+       ]
+      },
+      " their own ",
+      {
+       "t": "f",
+       "a": [
+        "businesses"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "participle-25",
+     "kind": "W",
+     "vi": "Được hỗ trợ bởi chính phủ, các doanh nghiệp nhỏ có thể vượt qua khó khăn kinh tế.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Supported"
+       ]
+      },
+      " by the government, small businesses can ",
+      {
+       "t": "c",
+       "a": [
+        "overcome"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "economic difficulties",
+        "financial difficulties"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "participle-26",
+     "kind": "S",
+     "vi": "Lớn lên ở một thị trấn nhỏ, tôi luôn thích sự yên tĩnh.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Growing up",
+        "Having grown up"
+       ]
+      },
+      " in a small town, I have always ",
+      {
+       "t": "c",
+       "a": [
+        "appreciated",
+        "enjoyed"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "peace and quiet",
+        "the quietness"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "participle-27",
+     "kind": "S",
+     "vi": "Bằng cách luyện tập mỗi ngày, tôi đã cải thiện khả năng nói tiếng Anh.",
+     "parts": [
+      "By ",
+      {
+       "t": "v",
+       "a": [
+        "practising",
+        "practicing"
+       ]
+      },
+      " every day, I ",
+      {
+       "t": "v",
+       "a": [
+        "have improved"
+       ]
+      },
+      " my ",
+      {
+       "t": "c",
+       "a": [
+        "speaking skills",
+        "spoken English"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "participle-28",
+     "kind": "S",
+     "vi": "Sau khi xem bộ phim đó, tôi quyết định đến thăm Nhật Bản.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Having watched",
+        "Having seen"
+       ]
+      },
+      " that film, I ",
+      {
+       "t": "v",
+       "a": [
+        "decided"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "to visit"
+       ]
+      },
+      " Japan."
+     ]
+    },
+    {
+     "id": "participle-29",
+     "kind": "S",
+     "vi": "Được bạn bè giới thiệu, tôi bắt đầu tham gia câu lạc bộ tình nguyện.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Introduced",
+        "Recommended"
+       ]
+      },
+      " by my friends, I ",
+      {
+       "t": "v",
+       "a": [
+        "started"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "joining",
+        "to join"
+       ]
+      },
+      " a ",
+      {
+       "t": "c",
+       "a": [
+        "volunteer club"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "participle-30",
+     "kind": "S",
+     "vi": "Ngồi bên cửa sổ, tôi thường ngắm mưa và nghe nhạc.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Sitting"
+       ]
+      },
+      " by the window, I often watch the rain and ",
+      {
+       "t": "c",
+       "a": [
+        "listen to music"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "participle-31",
+     "kind": "S",
+     "vi": "Bằng cách ghi chép chi tiêu, tôi có thể kiểm soát tài chính cá nhân tốt hơn.",
+     "parts": [
+      "By ",
+      {
+       "t": "v",
+       "a": [
+        "keeping track of",
+        "recording"
+       ]
+      },
+      " my ",
+      {
+       "t": "f",
+       "a": [
+        "spending",
+        "expenses"
+       ]
+      },
+      ", I can ",
+      {
+       "t": "c",
+       "a": [
+        "manage my personal finances",
+        "control my finances"
+       ]
+      },
+      " better."
+     ]
+    },
+    {
+     "id": "participle-32",
+     "kind": "S",
+     "vi": "Cảm thấy mệt mỏi sau một ngày dài, tôi thường tắm nước ấm để thư giãn.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Feeling"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "exhausted",
+        "tired"
+       ]
+      },
+      " after a long day, I usually ",
+      {
+       "t": "c",
+       "a": [
+        "take a warm shower",
+        "have a warm bath"
+       ]
+      },
+      " to relax."
+     ]
+    },
+    {
+     "id": "participle-33",
+     "kind": "S",
+     "vi": "Sau khi học xong cấp ba, tôi chuyển đến Hà Nội để học đại học.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Having finished",
+        "Having completed"
+       ]
+      },
+      " high school, I ",
+      {
+       "t": "v",
+       "a": [
+        "moved"
+       ]
+      },
+      " to Hanoi to ",
+      {
+       "t": "c",
+       "a": [
+        "go to university",
+        "attend university"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "participle-34",
+     "kind": "S",
+     "vi": "Được tặng vào ngày sinh nhật, chiếc đồng hồ này có ý nghĩa đặc biệt với tôi.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Given"
+       ]
+      },
+      " to me on my birthday, this watch ",
+      {
+       "t": "c",
+       "a": [
+        "means a lot to me",
+        "has special meaning for me"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "participle-35",
+     "kind": "S",
+     "vi": "Bằng cách nói chuyện với người nước ngoài, tôi đã trở nên tự tin hơn.",
+     "parts": [
+      "By ",
+      {
+       "t": "v",
+       "a": [
+        "talking",
+        "chatting"
+       ]
+      },
+      " with foreigners, I ",
+      {
+       "t": "v",
+       "a": [
+        "have become"
+       ]
+      },
+      " more ",
+      {
+       "t": "f",
+       "a": [
+        "confident"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "participle-36",
+     "kind": "S",
+     "vi": "Đi bộ quanh hồ Hoàn Kiếm, bạn có thể cảm nhận được nhịp sống của Hà Nội.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Walking"
+       ]
+      },
+      " around Hoan Kiem Lake, you can ",
+      {
+       "t": "c",
+       "a": [
+        "get a feel for",
+        "experience"
+       ]
+      },
+      " the ",
+      {
+       "t": "c",
+       "a": [
+        "pace of life"
+       ]
+      },
+      " in Hanoi."
+     ]
+    },
+    {
+     "id": "participle-37",
+     "kind": "S",
+     "vi": "Sau khi làm việc tình nguyện, tôi hiểu hơn về những khó khăn của trẻ em vùng sâu.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Having done",
+        "Having worked as"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "voluntary work",
+        "a volunteer"
+       ]
+      },
+      ", I ",
+      {
+       "t": "v",
+       "a": [
+        "understand"
+       ]
+      },
+      " more about the ",
+      {
+       "t": "f",
+       "a": [
+        "difficulties",
+        "hardships"
+       ]
+      },
+      " of children in ",
+      {
+       "t": "c",
+       "a": [
+        "remote areas"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "participle-38",
+     "kind": "S",
+     "vi": "Được làm từ gỗ, chiếc bàn học của tôi rất chắc chắn.",
+     "parts": [
+      {
+       "t": "v",
+       "a": [
+        "Made"
+       ]
+      },
+      " of wood, my desk is very ",
+      {
+       "t": "f",
+       "a": [
+        "sturdy",
+        "solid"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "participle-39",
+     "kind": "S",
+     "vi": "Bằng cách thức dậy sớm, tôi có nhiều thời gian hơn để chuẩn bị cho một ngày mới.",
+     "parts": [
+      "By ",
+      {
+       "t": "v",
+       "a": [
+        "getting up",
+        "waking up"
+       ]
+      },
+      " early, I ",
+      {
+       "t": "v",
+       "a": [
+        "have"
+       ]
+      },
+      " more time to ",
+      {
+       "t": "c",
+       "a": [
+        "get ready for",
+        "prepare for"
+       ]
+      },
+      " the day."
+     ]
+    },
+    {
+     "id": "participle-40",
+     "kind": "S",
+     "vi": "Không biết nói tiếng địa phương, tôi đã dùng ứng dụng dịch để hỏi đường.",
+     "parts": [
+      "Not ",
+      {
+       "t": "v",
+       "a": [
+        "knowing"
+       ]
+      },
+      " the ",
+      {
+       "t": "c",
+       "a": [
+        "local language"
+       ]
+      },
+      ", I ",
+      {
+       "t": "v",
+       "a": [
+        "used"
+       ]
+      },
+      " a translation app to ",
+      {
+       "t": "c",
+       "a": [
+        "ask for directions"
+       ]
+      },
+      "."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "notonly",
+   "name": "Not only … but also",
+   "formulas": [
+    "S + not only + V1 + but also + V2.",
+    "S + V + not only + N1 + but also + N2.",
+    "Not only + trợ động từ + S + V, but S + also + V. (đảo ngữ – nâng cao)"
+   ],
+   "notes": [
+    "Hai vế sau \"not only\" và \"but also\" phải cùng loại từ (V – V, N – N, adj – adj).",
+    "Đảo ngữ: Not only does exercise build muscles, but it also … (thêm does / do / is / can …)"
+   ],
+   "examples": [
+    "Gardening not only reduces stress but also provides fresh vegetables.",
+    "Not only does reading improve vocabulary, but it also stimulates imagination."
+   ],
+   "items": [
+    {
+     "id": "notonly-1",
+     "kind": "W",
+     "vi": "Giáo dục miễn phí không chỉ mang lại lợi ích cho học sinh mà còn đóng góp vào sự phát triển kinh tế.",
+     "parts": [
+      {
+       "t": "c",
+       "a": [
+        "Free education"
+       ]
+      },
+      " not only ",
+      {
+       "t": "v",
+       "a": [
+        "benefits"
+       ]
+      },
+      " students but also ",
+      {
+       "t": "c",
+       "a": [
+        "contributes to"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "economic development",
+        "economic growth"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "notonly-2",
+     "kind": "W",
+     "vi": "Phương tiện công cộng không chỉ giảm tắc nghẽn giao thông mà còn cắt giảm khí thải.",
+     "parts": [
+      "Public transport not only ",
+      {
+       "t": "c",
+       "a": [
+        "reduces traffic congestion"
+       ]
+      },
+      " but also ",
+      {
+       "t": "c",
+       "a": [
+        "cuts emissions",
+        "reduces emissions"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "notonly-3",
+     "kind": "W",
+     "vi": "Không chỉ công nghệ giúp tiết kiệm thời gian, mà nó còn giúp tăng năng suất.",
+     "parts": [
+      "Not only ",
+      {
+       "t": "g",
+       "a": [
+        "does"
+       ]
+      },
+      " technology ",
+      {
+       "t": "c",
+       "a": [
+        "save time"
+       ]
+      },
+      ", but it also ",
+      {
+       "t": "c",
+       "a": [
+        "boosts productivity",
+        "increases productivity"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "notonly-4",
+     "kind": "W",
+     "vi": "Tập thể dục không chỉ tốt cho sức khỏe thể chất mà còn cho sức khỏe tinh thần.",
+     "parts": [
+      "Exercise is not only ",
+      {
+       "t": "c",
+       "a": [
+        "good for"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "physical health"
+       ]
+      },
+      " but also for ",
+      {
+       "t": "c",
+       "a": [
+        "mental health",
+        "mental wellbeing"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "notonly-5",
+     "kind": "W",
+     "vi": "Việc làm thêm không chỉ giúp sinh viên kiếm tiền mà còn rèn luyện kỹ năng quản lý thời gian.",
+     "parts": [
+      "Part-time work not only helps students ",
+      {
+       "t": "c",
+       "a": [
+        "earn money"
+       ]
+      },
+      " but also ",
+      {
+       "t": "c",
+       "a": [
+        "develops",
+        "improves"
+       ]
+      },
+      " their ",
+      {
+       "t": "c",
+       "a": [
+        "time management skills"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "notonly-6",
+     "kind": "W",
+     "vi": "Du lịch không chỉ tạo việc làm cho người dân địa phương mà còn quảng bá văn hóa của đất nước.",
+     "parts": [
+      "Tourism not only ",
+      {
+       "t": "c",
+       "a": [
+        "creates jobs"
+       ]
+      },
+      " for ",
+      {
+       "t": "c",
+       "a": [
+        "local people",
+        "local residents"
+       ]
+      },
+      " but also ",
+      {
+       "t": "c",
+       "a": [
+        "promotes"
+       ]
+      },
+      " the country's ",
+      {
+       "t": "f",
+       "a": [
+        "culture"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "notonly-7",
+     "kind": "W",
+     "vi": "Ô nhiễm không khí không chỉ gây hại cho con người mà còn cho động vật.",
+     "parts": [
+      {
+       "t": "c",
+       "a": [
+        "Air pollution"
+       ]
+      },
+      " is not only ",
+      {
+       "t": "f",
+       "a": [
+        "harmful"
+       ]
+      },
+      " to humans but also to animals."
+     ]
+    },
+    {
+     "id": "notonly-8",
+     "kind": "W",
+     "vi": "Học trực tuyến không chỉ linh hoạt mà còn tiết kiệm chi phí.",
+     "parts": [
+      "Online learning is not only ",
+      {
+       "t": "f",
+       "a": [
+        "flexible"
+       ]
+      },
+      " but also ",
+      {
+       "t": "c",
+       "a": [
+        "cost-effective"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "notonly-9",
+     "kind": "W",
+     "vi": "Không chỉ người trẻ dùng mạng xã hội, mà người già cũng ngày càng sử dụng nó nhiều hơn.",
+     "parts": [
+      "Not only ",
+      {
+       "t": "g",
+       "a": [
+        "do"
+       ]
+      },
+      " young people use social media, but older people also ",
+      {
+       "t": "v",
+       "a": [
+        "use"
+       ]
+      },
+      " it ",
+      {
+       "t": "f",
+       "a": [
+        "increasingly"
+       ]
+      },
+      " often."
+     ]
+    },
+    {
+     "id": "notonly-10",
+     "kind": "W",
+     "vi": "Năng lượng mặt trời không chỉ thân thiện với môi trường mà còn giúp giảm hóa đơn tiền điện.",
+     "parts": [
+      {
+       "t": "c",
+       "a": [
+        "Solar power",
+        "Solar energy"
+       ]
+      },
+      " is not only ",
+      {
+       "t": "c",
+       "a": [
+        "environmentally friendly"
+       ]
+      },
+      " but also helps ",
+      {
+       "t": "c",
+       "a": [
+        "reduce electricity bills"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "notonly-11",
+     "kind": "W",
+     "vi": "Bằng đại học không chỉ mở ra cơ hội việc làm mà còn giúp người lao động có mức lương cao hơn.",
+     "parts": [
+      "A university degree not only ",
+      {
+       "t": "c",
+       "a": [
+        "opens up"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "job opportunities"
+       ]
+      },
+      " but also helps workers ",
+      {
+       "t": "c",
+       "a": [
+        "earn higher salaries"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "notonly-12",
+     "kind": "W",
+     "vi": "Các thành phố lớn không chỉ đông đúc mà còn ồn ào.",
+     "parts": [
+      "Big cities are not only ",
+      {
+       "t": "f",
+       "a": [
+        "crowded",
+        "overcrowded"
+       ]
+      },
+      " but also ",
+      {
+       "t": "f",
+       "a": [
+        "noisy"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "notonly-13",
+     "kind": "W",
+     "vi": "Đọc sách không chỉ mở rộng kiến thức mà còn cải thiện khả năng tập trung.",
+     "parts": [
+      "Reading not only ",
+      {
+       "t": "c",
+       "a": [
+        "broadens"
+       ]
+      },
+      " our ",
+      {
+       "t": "f",
+       "a": [
+        "knowledge"
+       ]
+      },
+      " but also ",
+      {
+       "t": "v",
+       "a": [
+        "improves"
+       ]
+      },
+      " our ",
+      {
+       "t": "c",
+       "a": [
+        "concentration",
+        "ability to concentrate"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "notonly-14",
+     "kind": "W",
+     "vi": "Chính phủ không chỉ nên xây thêm bệnh viện mà còn nên đào tạo thêm bác sĩ.",
+     "parts": [
+      "The government should not only ",
+      {
+       "t": "c",
+       "a": [
+        "build more hospitals"
+       ]
+      },
+      " but also ",
+      {
+       "t": "v",
+       "a": [
+        "train"
+       ]
+      },
+      " more ",
+      {
+       "t": "f",
+       "a": [
+        "doctors",
+        "medical staff"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "notonly-15",
+     "kind": "W",
+     "vi": "Không chỉ việc hút thuốc gây hại cho người hút, mà nó còn ảnh hưởng đến những người xung quanh.",
+     "parts": [
+      "Not only ",
+      {
+       "t": "g",
+       "a": [
+        "does"
+       ]
+      },
+      " smoking ",
+      {
+       "t": "c",
+       "a": [
+        "do harm to",
+        "harm"
+       ]
+      },
+      " smokers, but it also ",
+      {
+       "t": "v",
+       "a": [
+        "affects"
+       ]
+      },
+      " the people ",
+      {
+       "t": "c",
+       "a": [
+        "around them"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "notonly-16",
+     "kind": "W",
+     "vi": "Thực phẩm hữu cơ không chỉ đắt hơn mà còn khó tìm hơn ở các vùng nông thôn.",
+     "parts": [
+      {
+       "t": "c",
+       "a": [
+        "Organic food"
+       ]
+      },
+      " is not only more ",
+      {
+       "t": "f",
+       "a": [
+        "expensive"
+       ]
+      },
+      " but also ",
+      {
+       "t": "f",
+       "a": [
+        "harder"
+       ]
+      },
+      " to find in rural areas."
+     ]
+    },
+    {
+     "id": "notonly-17",
+     "kind": "W",
+     "vi": "Việc làm việc từ xa không chỉ giúp nhân viên tiết kiệm thời gian mà còn giảm chi phí văn phòng cho công ty.",
+     "parts": [
+      "Remote working not only ",
+      {
+       "t": "c",
+       "a": [
+        "saves"
+       ]
+      },
+      " employees ",
+      {
+       "t": "f",
+       "a": [
+        "time"
+       ]
+      },
+      " but also ",
+      {
+       "t": "v",
+       "a": [
+        "reduces"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "office costs",
+        "operating costs"
+       ]
+      },
+      " for companies."
+     ]
+    },
+    {
+     "id": "notonly-18",
+     "kind": "W",
+     "vi": "Người cao tuổi không chỉ cần sự chăm sóc y tế mà còn cần sự quan tâm về tinh thần.",
+     "parts": [
+      "Elderly people need not only ",
+      {
+       "t": "c",
+       "a": [
+        "medical care"
+       ]
+      },
+      " but also ",
+      {
+       "t": "c",
+       "a": [
+        "emotional support"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "notonly-19",
+     "kind": "W",
+     "vi": "Không chỉ trường học có trách nhiệm giáo dục trẻ em, mà cha mẹ cũng đóng vai trò quan trọng.",
+     "parts": [
+      "Not only ",
+      {
+       "t": "g",
+       "a": [
+        "are"
+       ]
+      },
+      " schools ",
+      {
+       "t": "c",
+       "a": [
+        "responsible for"
+       ]
+      },
+      " educating children, but parents also ",
+      {
+       "t": "c",
+       "a": [
+        "play an important role",
+        "play a vital role"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "notonly-20",
+     "kind": "W",
+     "vi": "Tái chế không chỉ giảm lượng rác thải mà còn tiết kiệm năng lượng.",
+     "parts": [
+      "Recycling not only ",
+      {
+       "t": "c",
+       "a": [
+        "reduces waste"
+       ]
+      },
+      " but also ",
+      {
+       "t": "c",
+       "a": [
+        "saves energy"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "notonly-21",
+     "kind": "W",
+     "vi": "Việc học ngoại ngữ không chỉ hữu ích cho công việc mà còn cho việc đi du lịch.",
+     "parts": [
+      "Learning a foreign language is not only ",
+      {
+       "t": "f",
+       "a": [
+        "useful"
+       ]
+      },
+      " for work but also for ",
+      {
+       "t": "v",
+       "a": [
+        "travelling",
+        "traveling"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "notonly-22",
+     "kind": "W",
+     "vi": "Quảng cáo không chỉ cung cấp thông tin mà còn có thể thao túng hành vi người tiêu dùng.",
+     "parts": [
+      "Advertising not only ",
+      {
+       "t": "c",
+       "a": [
+        "provides information"
+       ]
+      },
+      " but can also ",
+      {
+       "t": "c",
+       "a": [
+        "manipulate",
+        "influence"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "consumer behaviour",
+        "consumer behavior"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "notonly-23",
+     "kind": "W",
+     "vi": "Nhà ở giá rẻ không chỉ giúp người thu nhập thấp mà còn giảm tình trạng vô gia cư.",
+     "parts": [
+      {
+       "t": "c",
+       "a": [
+        "Affordable housing"
+       ]
+      },
+      " not only helps ",
+      {
+       "t": "c",
+       "a": [
+        "low-income earners",
+        "low-income families"
+       ]
+      },
+      " but also ",
+      {
+       "t": "v",
+       "a": [
+        "reduces"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "homelessness"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "notonly-24",
+     "kind": "W",
+     "vi": "Không chỉ trẻ em được hưởng lợi từ việc chơi thể thao, mà người lớn cũng vậy.",
+     "parts": [
+      "Not only ",
+      {
+       "t": "g",
+       "a": [
+        "do"
+       ]
+      },
+      " children ",
+      {
+       "t": "c",
+       "a": [
+        "benefit from"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "playing"
+       ]
+      },
+      " sports, but adults ",
+      {
+       "t": "v",
+       "a": [
+        "do"
+       ]
+      },
+      " too."
+     ]
+    },
+    {
+     "id": "notonly-25",
+     "kind": "W",
+     "vi": "Trí tuệ nhân tạo không chỉ thay đổi cách chúng ta làm việc mà còn thay đổi cách chúng ta học.",
+     "parts": [
+      {
+       "t": "c",
+       "a": [
+        "Artificial intelligence"
+       ]
+      },
+      " is not only ",
+      {
+       "t": "v",
+       "a": [
+        "changing"
+       ]
+      },
+      " the way we work but also the way we ",
+      {
+       "t": "v",
+       "a": [
+        "learn"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "notonly-26",
+     "kind": "S",
+     "vi": "Mẹ tôi không chỉ là một người mẹ tuyệt vời mà còn là người bạn thân nhất của tôi.",
+     "parts": [
+      "My mother is not only a ",
+      {
+       "t": "f",
+       "a": [
+        "wonderful"
+       ]
+      },
+      " mother but also my ",
+      {
+       "t": "c",
+       "a": [
+        "best friend",
+        "closest friend"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "notonly-27",
+     "kind": "S",
+     "vi": "Tôi không chỉ thích nấu ăn mà còn thích chụp ảnh món ăn.",
+     "parts": [
+      "I not only ",
+      {
+       "t": "c",
+       "a": [
+        "enjoy"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "cooking"
+       ]
+      },
+      " but also ",
+      {
+       "t": "v",
+       "a": [
+        "taking"
+       ]
+      },
+      " photos of food."
+     ]
+    },
+    {
+     "id": "notonly-28",
+     "kind": "S",
+     "vi": "Chiếc laptop này không chỉ nhẹ mà còn có thời lượng pin rất dài.",
+     "parts": [
+      "This laptop is not only ",
+      {
+       "t": "f",
+       "a": [
+        "lightweight",
+        "light"
+       ]
+      },
+      " but also has a very long ",
+      {
+       "t": "c",
+       "a": [
+        "battery life"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "notonly-29",
+     "kind": "S",
+     "vi": "Quê tôi không chỉ nổi tiếng với cảnh đẹp mà còn với ẩm thực địa phương.",
+     "parts": [
+      "My hometown is not only ",
+      {
+       "t": "c",
+       "a": [
+        "famous for",
+        "well known for"
+       ]
+      },
+      " its ",
+      {
+       "t": "c",
+       "a": [
+        "beautiful scenery"
+       ]
+      },
+      " but also for its ",
+      {
+       "t": "c",
+       "a": [
+        "local cuisine",
+        "local food"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "notonly-30",
+     "kind": "S",
+     "vi": "Bạn tôi không chỉ học giỏi mà còn chơi thể thao rất hay.",
+     "parts": [
+      "My friend is not only a ",
+      {
+       "t": "f",
+       "a": [
+        "bright",
+        "good"
+       ]
+      },
+      " student but also ",
+      {
+       "t": "c",
+       "a": [
+        "good at"
+       ]
+      },
+      " sports."
+     ]
+    },
+    {
+     "id": "notonly-31",
+     "kind": "S",
+     "vi": "Chuyến đi đó không chỉ thú vị mà còn giúp tôi hiểu thêm về lịch sử Việt Nam.",
+     "parts": [
+      "That trip was not only ",
+      {
+       "t": "f",
+       "a": [
+        "enjoyable",
+        "interesting"
+       ]
+      },
+      " but also helped me ",
+      {
+       "t": "c",
+       "a": [
+        "learn more about"
+       ]
+      },
+      " Vietnamese ",
+      {
+       "t": "f",
+       "a": [
+        "history"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "notonly-32",
+     "kind": "S",
+     "vi": "Âm nhạc không chỉ giúp tôi thư giãn mà còn giúp tôi tập trung khi học.",
+     "parts": [
+      "Music not only helps me ",
+      {
+       "t": "f",
+       "a": [
+        "relax"
+       ]
+      },
+      " but also helps me ",
+      {
+       "t": "c",
+       "a": [
+        "focus",
+        "concentrate"
+       ]
+      },
+      " when I ",
+      {
+       "t": "v",
+       "a": [
+        "study"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "notonly-33",
+     "kind": "S",
+     "vi": "Người tình nguyện viên đó không chỉ dạy trẻ em đọc viết mà còn quyên góp quần áo cho chúng.",
+     "parts": [
+      "That volunteer not only ",
+      {
+       "t": "v",
+       "a": [
+        "teaches",
+        "taught"
+       ]
+      },
+      " children to read and write but also ",
+      {
+       "t": "c",
+       "a": [
+        "donates",
+        "donated"
+       ]
+      },
+      " clothes to them."
+     ]
+    },
+    {
+     "id": "notonly-34",
+     "kind": "S",
+     "vi": "Tôi không chỉ dùng điện thoại để giải trí mà còn để học từ vựng.",
+     "parts": [
+      "I use my phone not only for ",
+      {
+       "t": "f",
+       "a": [
+        "entertainment"
+       ]
+      },
+      " but also for ",
+      {
+       "t": "v",
+       "a": [
+        "learning"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "vocabulary"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "notonly-35",
+     "kind": "S",
+     "vi": "Không chỉ tôi thích món phở, mà cả gia đình tôi cũng vậy.",
+     "parts": [
+      "Not only ",
+      {
+       "t": "g",
+       "a": [
+        "do"
+       ]
+      },
+      " I ",
+      {
+       "t": "c",
+       "a": [
+        "love"
+       ]
+      },
+      " pho, but my whole family ",
+      {
+       "t": "v",
+       "a": [
+        "does"
+       ]
+      },
+      " too."
+     ]
+    },
+    {
+     "id": "notonly-36",
+     "kind": "S",
+     "vi": "Thư viện trường tôi không chỉ rộng rãi mà còn rất yên tĩnh.",
+     "parts": [
+      "My university library is not only ",
+      {
+       "t": "f",
+       "a": [
+        "spacious"
+       ]
+      },
+      " but also very ",
+      {
+       "t": "f",
+       "a": [
+        "quiet",
+        "peaceful"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "notonly-37",
+     "kind": "S",
+     "vi": "Công việc tình nguyện không chỉ giúp đỡ người khác mà còn khiến tôi cảm thấy hạnh phúc hơn.",
+     "parts": [
+      {
+       "t": "c",
+       "a": [
+        "Voluntary work"
+       ]
+      },
+      " not only ",
+      {
+       "t": "c",
+       "a": [
+        "helps others"
+       ]
+      },
+      " but also makes me feel more ",
+      {
+       "t": "f",
+       "a": [
+        "fulfilled",
+        "satisfied"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "notonly-38",
+     "kind": "S",
+     "vi": "Tôi không chỉ muốn cải thiện tiếng Anh mà còn muốn học thêm tiếng Trung.",
+     "parts": [
+      "I not only want ",
+      {
+       "t": "v",
+       "a": [
+        "to improve"
+       ]
+      },
+      " my English but also ",
+      {
+       "t": "v",
+       "a": [
+        "to learn",
+        "want to learn"
+       ]
+      },
+      " Chinese."
+     ]
+    },
+    {
+     "id": "notonly-39",
+     "kind": "S",
+     "vi": "Hà Nội không chỉ có nhiều di tích lịch sử mà còn có nhiều quán cà phê độc đáo.",
+     "parts": [
+      "Hanoi not only ",
+      {
+       "t": "v",
+       "a": [
+        "has"
+       ]
+      },
+      " many ",
+      {
+       "t": "c",
+       "a": [
+        "historical sites",
+        "historic sites"
+       ]
+      },
+      " but also many ",
+      {
+       "t": "f",
+       "a": [
+        "unique"
+       ]
+      },
+      " cafés."
+     ]
+    },
+    {
+     "id": "notonly-40",
+     "kind": "S",
+     "vi": "Đi xe đạp không chỉ rẻ mà còn giúp tôi giữ dáng.",
+     "parts": [
+      "Cycling is not only ",
+      {
+       "t": "f",
+       "a": [
+        "cheap",
+        "inexpensive"
+       ]
+      },
+      " but also helps me ",
+      {
+       "t": "c",
+       "a": [
+        "keep fit",
+        "stay in shape"
+       ]
+      },
+      "."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sothat",
+   "name": "So … that / Such … that",
+   "formulas": [
+    "S + be + so + adj + that + S + V.     S + V + so + adv + that + S + V.",
+    "S + V + such + (a/an) + adj + N + that + S + V.",
+    "so many / so much + N + that …"
+   ],
+   "notes": [
+    "\"so\" đi với tính từ / trạng từ; \"such\" đi với cụm danh từ.",
+    "Đừng nhầm với \"so that\" (để mà) ở cấu trúc câu phức."
+   ],
+   "examples": [
+    "The lecture was so boring that several students fell asleep.",
+    "It was such a popular concert that the tickets sold out in an hour."
+   ],
+   "items": [
+    {
+     "id": "sothat-1",
+     "kind": "W",
+     "vi": "Học phí đắt đến mức nhiều sinh viên không đủ khả năng học đại học.",
+     "parts": [
+      "Tuition fees are ",
+      {
+       "t": "g",
+       "a": [
+        "so"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "expensive"
+       ]
+      },
+      " that many students cannot ",
+      {
+       "t": "c",
+       "a": [
+        "afford"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "university education"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "sothat-2",
+     "kind": "W",
+     "vi": "Đó là một gánh nặng tài chính lớn đến mức gia đình phải bán nhà.",
+     "parts": [
+      "It was ",
+      {
+       "t": "g",
+       "a": [
+        "such"
+       ]
+      },
+      " a ",
+      {
+       "t": "c",
+       "a": [
+        "heavy financial burden"
+       ]
+      },
+      " that the family ",
+      {
+       "t": "v",
+       "a": [
+        "had to"
+       ]
+      },
+      " sell their house."
+     ]
+    },
+    {
+     "id": "sothat-3",
+     "kind": "W",
+     "vi": "Giao thông vào giờ cao điểm đông đến mức nhiều người mất hơn một tiếng để đi làm.",
+     "parts": [
+      "Traffic during ",
+      {
+       "t": "c",
+       "a": [
+        "rush hour",
+        "peak hours"
+       ]
+      },
+      " is ",
+      {
+       "t": "g",
+       "a": [
+        "so"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "heavy"
+       ]
+      },
+      " that many people ",
+      {
+       "t": "v",
+       "a": [
+        "spend",
+        "take"
+       ]
+      },
+      " over an hour ",
+      {
+       "t": "v",
+       "a": [
+        "getting",
+        "to get"
+       ]
+      },
+      " to work."
+     ]
+    },
+    {
+     "id": "sothat-4",
+     "kind": "W",
+     "vi": "Công nghệ phát triển nhanh đến mức kỹ năng của người lao động nhanh chóng trở nên lỗi thời.",
+     "parts": [
+      "Technology ",
+      {
+       "t": "v",
+       "a": [
+        "develops",
+        "is developing"
+       ]
+      },
+      " ",
+      {
+       "t": "g",
+       "a": [
+        "so"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "rapidly",
+        "quickly"
+       ]
+      },
+      " that workers' skills quickly ",
+      {
+       "t": "c",
+       "a": [
+        "become outdated",
+        "become obsolete"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "sothat-5",
+     "kind": "W",
+     "vi": "Ô nhiễm không khí ở một số thành phố nghiêm trọng đến mức người dân phải đeo khẩu trang.",
+     "parts": [
+      "Air pollution in some cities is ",
+      {
+       "t": "g",
+       "a": [
+        "so"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "severe",
+        "serious"
+       ]
+      },
+      " that residents ",
+      {
+       "t": "v",
+       "a": [
+        "have to"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "wear face masks",
+        "wear masks"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "sothat-6",
+     "kind": "W",
+     "vi": "Có quá nhiều thông tin trên mạng đến mức học sinh khó phân biệt đúng sai.",
+     "parts": [
+      "There is ",
+      {
+       "t": "g",
+       "a": [
+        "so"
+       ]
+      },
+      " much information online that students ",
+      {
+       "t": "c",
+       "a": [
+        "find it difficult to",
+        "struggle to"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "distinguish between"
+       ]
+      },
+      " true and false."
+     ]
+    },
+    {
+     "id": "sothat-7",
+     "kind": "W",
+     "vi": "Giá nhà ở thành phố cao đến mức người trẻ phải thuê nhà nhiều năm.",
+     "parts": [
+      {
+       "t": "c",
+       "a": [
+        "Housing prices"
+       ]
+      },
+      " in the city are ",
+      {
+       "t": "g",
+       "a": [
+        "so"
+       ]
+      },
+      " high that young people ",
+      {
+       "t": "v",
+       "a": [
+        "have to"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "rent"
+       ]
+      },
+      " for many years."
+     ]
+    },
+    {
+     "id": "sothat-8",
+     "kind": "W",
+     "vi": "Đó là một vấn đề phức tạp đến mức chính phủ không thể tự mình giải quyết.",
+     "parts": [
+      "It is ",
+      {
+       "t": "g",
+       "a": [
+        "such"
+       ]
+      },
+      " a ",
+      {
+       "t": "f",
+       "a": [
+        "complex",
+        "complicated"
+       ]
+      },
+      " problem that the government cannot ",
+      {
+       "t": "c",
+       "a": [
+        "solve",
+        "tackle"
+       ]
+      },
+      " it ",
+      {
+       "t": "c",
+       "a": [
+        "on its own",
+        "alone"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "sothat-9",
+     "kind": "W",
+     "vi": "Nhiều học sinh bị áp lực thi cử nặng nề đến mức các em bị căng thẳng.",
+     "parts": [
+      "Many students ",
+      {
+       "t": "c",
+       "a": [
+        "are under"
+       ]
+      },
+      " ",
+      {
+       "t": "g",
+       "a": [
+        "such"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "intense pressure",
+        "heavy pressure"
+       ]
+      },
+      " from exams that they ",
+      {
+       "t": "v",
+       "a": [
+        "suffer"
+       ]
+      },
+      " from ",
+      {
+       "t": "f",
+       "a": [
+        "stress"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "sothat-10",
+     "kind": "W",
+     "vi": "Có quá nhiều xe máy trên đường đến mức tai nạn giao thông xảy ra thường xuyên.",
+     "parts": [
+      "There are ",
+      {
+       "t": "g",
+       "a": [
+        "so"
+       ]
+      },
+      " many motorbikes on the roads that ",
+      {
+       "t": "c",
+       "a": [
+        "traffic accidents",
+        "road accidents"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "happen",
+        "occur"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "frequently"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "sothat-11",
+     "kind": "W",
+     "vi": "Mạng xã hội gây nghiện đến mức một số người dùng nó hàng giờ mỗi ngày.",
+     "parts": [
+      "Social media is ",
+      {
+       "t": "g",
+       "a": [
+        "so"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "addictive"
+       ]
+      },
+      " that some people ",
+      {
+       "t": "v",
+       "a": [
+        "use"
+       ]
+      },
+      " it for hours ",
+      {
+       "t": "c",
+       "a": [
+        "every day",
+        "a day"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "sothat-12",
+     "kind": "W",
+     "vi": "Đó là một khoản đầu tư lớn đến mức chỉ chính phủ mới có thể chi trả.",
+     "parts": [
+      "It is ",
+      {
+       "t": "g",
+       "a": [
+        "such"
+       ]
+      },
+      " a ",
+      {
+       "t": "c",
+       "a": [
+        "large investment",
+        "huge investment"
+       ]
+      },
+      " that only the government can ",
+      {
+       "t": "c",
+       "a": [
+        "afford it",
+        "pay for it"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "sothat-13",
+     "kind": "W",
+     "vi": "Chi phí y tế cao đến mức nhiều gia đình rơi vào cảnh nợ nần.",
+     "parts": [
+      {
+       "t": "c",
+       "a": [
+        "Medical costs"
+       ]
+      },
+      " are ",
+      {
+       "t": "g",
+       "a": [
+        "so"
+       ]
+      },
+      " high that many families ",
+      {
+       "t": "c",
+       "a": [
+        "fall into debt",
+        "get into debt"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "sothat-14",
+     "kind": "W",
+     "vi": "Thành phố phát triển nhanh đến mức cơ sở hạ tầng không theo kịp.",
+     "parts": [
+      "The city has ",
+      {
+       "t": "v",
+       "a": [
+        "grown",
+        "developed"
+       ]
+      },
+      " ",
+      {
+       "t": "g",
+       "a": [
+        "so"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "rapidly",
+        "fast",
+        "quickly"
+       ]
+      },
+      " that its ",
+      {
+       "t": "f",
+       "a": [
+        "infrastructure"
+       ]
+      },
+      " cannot ",
+      {
+       "t": "c",
+       "a": [
+        "keep up"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "sothat-15",
+     "kind": "W",
+     "vi": "Thời tiết năm nay khắc nghiệt đến mức nhiều mùa màng bị phá hủy.",
+     "parts": [
+      "The weather this year has been ",
+      {
+       "t": "g",
+       "a": [
+        "so"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "extreme",
+        "harsh"
+       ]
+      },
+      " that many ",
+      {
+       "t": "f",
+       "a": [
+        "crops"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "have been destroyed",
+        "were destroyed"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "sothat-16",
+     "kind": "W",
+     "vi": "Công việc của bác sĩ căng thẳng đến mức nhiều người bị kiệt sức.",
+     "parts": [
+      "Doctors' work is ",
+      {
+       "t": "g",
+       "a": [
+        "so"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "stressful"
+       ]
+      },
+      " that many of them ",
+      {
+       "t": "c",
+       "a": [
+        "suffer from burnout",
+        "experience burnout"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "sothat-17",
+     "kind": "W",
+     "vi": "Đó là một cơ hội quý giá đến mức không sinh viên nào muốn bỏ lỡ.",
+     "parts": [
+      "It is ",
+      {
+       "t": "g",
+       "a": [
+        "such"
+       ]
+      },
+      " a ",
+      {
+       "t": "f",
+       "a": [
+        "valuable"
+       ]
+      },
+      " opportunity that no student wants to ",
+      {
+       "t": "c",
+       "a": [
+        "miss out on",
+        "miss"
+       ]
+      },
+      " it."
+     ]
+    },
+    {
+     "id": "sothat-18",
+     "kind": "W",
+     "vi": "Lượng rác thải nhựa nhiều đến mức các bãi biển bị ô nhiễm nghiêm trọng.",
+     "parts": [
+      "There is ",
+      {
+       "t": "g",
+       "a": [
+        "so"
+       ]
+      },
+      " much ",
+      {
+       "t": "c",
+       "a": [
+        "plastic waste"
+       ]
+      },
+      " that beaches ",
+      {
+       "t": "v",
+       "a": [
+        "are"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "severely polluted",
+        "heavily polluted"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "sothat-19",
+     "kind": "W",
+     "vi": "Nhiều người bận rộn đến mức họ không có thời gian nấu ăn ở nhà.",
+     "parts": [
+      "Many people are ",
+      {
+       "t": "g",
+       "a": [
+        "so"
+       ]
+      },
+      " busy that they ",
+      {
+       "t": "c",
+       "a": [
+        "have no time",
+        "don't have time"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "to cook",
+        "for cooking"
+       ]
+      },
+      " at home."
+     ]
+    },
+    {
+     "id": "sothat-20",
+     "kind": "W",
+     "vi": "Đó là những quy định nghiêm khắc đến mức nhiều doanh nghiệp nhỏ phải đóng cửa.",
+     "parts": [
+      "They were ",
+      {
+       "t": "g",
+       "a": [
+        "such"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "strict"
+       ]
+      },
+      " regulations that many small businesses ",
+      {
+       "t": "v",
+       "a": [
+        "had to"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "close down",
+        "shut down"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "sothat-21",
+     "kind": "W",
+     "vi": "Lương giáo viên thấp đến mức nhiều người bỏ nghề.",
+     "parts": [
+      "Teachers' salaries are ",
+      {
+       "t": "g",
+       "a": [
+        "so"
+       ]
+      },
+      " low that many ",
+      {
+       "t": "c",
+       "a": [
+        "leave the profession",
+        "quit their jobs"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "sothat-22",
+     "kind": "W",
+     "vi": "Điện thoại thông minh tiện lợi đến mức chúng ta khó có thể sống thiếu chúng.",
+     "parts": [
+      "Smartphones are ",
+      {
+       "t": "g",
+       "a": [
+        "so"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "convenient"
+       ]
+      },
+      " that it is hard for us to ",
+      {
+       "t": "c",
+       "a": [
+        "live without"
+       ]
+      },
+      " them."
+     ]
+    },
+    {
+     "id": "sothat-23",
+     "kind": "W",
+     "vi": "Đó là một ý tưởng sáng tạo đến mức nhiều công ty đã sao chép nó.",
+     "parts": [
+      "It was ",
+      {
+       "t": "g",
+       "a": [
+        "such"
+       ]
+      },
+      " a ",
+      {
+       "t": "f",
+       "a": [
+        "creative",
+        "innovative"
+       ]
+      },
+      " idea that many companies ",
+      {
+       "t": "v",
+       "a": [
+        "copied",
+        "have copied"
+       ]
+      },
+      " it."
+     ]
+    },
+    {
+     "id": "sothat-24",
+     "kind": "W",
+     "vi": "Dân số tăng nhanh đến mức nhiều thành phố thiếu nhà ở.",
+     "parts": [
+      "The population ",
+      {
+       "t": "v",
+       "a": [
+        "is growing",
+        "has grown"
+       ]
+      },
+      " ",
+      {
+       "t": "g",
+       "a": [
+        "so"
+       ]
+      },
+      " fast that many cities ",
+      {
+       "t": "c",
+       "a": [
+        "face a shortage of",
+        "suffer from a shortage of"
+       ]
+      },
+      " housing."
+     ]
+    },
+    {
+     "id": "sothat-25",
+     "kind": "W",
+     "vi": "Các khóa học trực tuyến rẻ đến mức hầu như ai cũng có thể tham gia.",
+     "parts": [
+      "Online courses are ",
+      {
+       "t": "g",
+       "a": [
+        "so"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "affordable",
+        "cheap"
+       ]
+      },
+      " that almost anyone can ",
+      {
+       "t": "c",
+       "a": [
+        "sign up for",
+        "enrol in",
+        "enroll in"
+       ]
+      },
+      " them."
+     ]
+    },
+    {
+     "id": "sothat-26",
+     "kind": "S",
+     "vi": "Bộ phim đó hay đến mức tôi đã xem nó ba lần.",
+     "parts": [
+      "That film was ",
+      {
+       "t": "g",
+       "a": [
+        "so"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "good",
+        "interesting"
+       ]
+      },
+      " that I ",
+      {
+       "t": "v",
+       "a": [
+        "have watched",
+        "watched"
+       ]
+      },
+      " it three times."
+     ]
+    },
+    {
+     "id": "sothat-27",
+     "kind": "S",
+     "vi": "Tôi mệt đến mức ngủ quên trên xe buýt.",
+     "parts": [
+      "I was ",
+      {
+       "t": "g",
+       "a": [
+        "so"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "exhausted",
+        "tired"
+       ]
+      },
+      " that I ",
+      {
+       "t": "c",
+       "a": [
+        "fell asleep"
+       ]
+      },
+      " on the bus."
+     ]
+    },
+    {
+     "id": "sothat-28",
+     "kind": "S",
+     "vi": "Đó là một ngày tuyệt vời đến mức tôi vẫn nhớ từng chi tiết.",
+     "parts": [
+      "It was ",
+      {
+       "t": "g",
+       "a": [
+        "such"
+       ]
+      },
+      " a ",
+      {
+       "t": "f",
+       "a": [
+        "wonderful",
+        "memorable"
+       ]
+      },
+      " day that I still ",
+      {
+       "t": "v",
+       "a": [
+        "remember"
+       ]
+      },
+      " every ",
+      {
+       "t": "f",
+       "a": [
+        "detail"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "sothat-29",
+     "kind": "S",
+     "vi": "Món ăn cay đến mức tôi phải uống rất nhiều nước.",
+     "parts": [
+      "The food was ",
+      {
+       "t": "g",
+       "a": [
+        "so"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "spicy"
+       ]
+      },
+      " that I ",
+      {
+       "t": "v",
+       "a": [
+        "had to"
+       ]
+      },
+      " drink a lot of water."
+     ]
+    },
+    {
+     "id": "sothat-30",
+     "kind": "S",
+     "vi": "Cô ấy là một người tốt bụng đến mức ai cũng quý mến cô ấy.",
+     "parts": [
+      "She is ",
+      {
+       "t": "g",
+       "a": [
+        "such"
+       ]
+      },
+      " a ",
+      {
+       "t": "f",
+       "a": [
+        "kind-hearted",
+        "kind"
+       ]
+      },
+      " person that everyone ",
+      {
+       "t": "c",
+       "a": [
+        "is fond of",
+        "likes"
+       ]
+      },
+      " her."
+     ]
+    },
+    {
+     "id": "sothat-31",
+     "kind": "S",
+     "vi": "Tôi có quá nhiều bài tập đến mức không có thời gian đi chơi.",
+     "parts": [
+      "I have ",
+      {
+       "t": "g",
+       "a": [
+        "so"
+       ]
+      },
+      " much ",
+      {
+       "t": "f",
+       "a": [
+        "homework"
+       ]
+      },
+      " that I ",
+      {
+       "t": "c",
+       "a": [
+        "have no time",
+        "don't have time"
+       ]
+      },
+      " to ",
+      {
+       "t": "c",
+       "a": [
+        "go out",
+        "hang out"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "sothat-32",
+     "kind": "S",
+     "vi": "Căn phòng của tôi nhỏ đến mức chỉ vừa một cái giường và một cái bàn.",
+     "parts": [
+      "My room is ",
+      {
+       "t": "g",
+       "a": [
+        "so"
+       ]
+      },
+      " small that it can only ",
+      {
+       "t": "c",
+       "a": [
+        "fit",
+        "hold"
+       ]
+      },
+      " a bed and a desk."
+     ]
+    },
+    {
+     "id": "sothat-33",
+     "kind": "S",
+     "vi": "Bài kiểm tra khó đến mức nhiều học sinh không làm xong.",
+     "parts": [
+      "The test was ",
+      {
+       "t": "g",
+       "a": [
+        "so"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "difficult"
+       ]
+      },
+      " that many students ",
+      {
+       "t": "v",
+       "a": [
+        "could not finish",
+        "couldn't finish",
+        "did not finish"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "sothat-34",
+     "kind": "S",
+     "vi": "Đó là một chuyến đi thú vị đến mức tôi muốn quay lại đó vào năm sau.",
+     "parts": [
+      "It was ",
+      {
+       "t": "g",
+       "a": [
+        "such"
+       ]
+      },
+      " an ",
+      {
+       "t": "f",
+       "a": [
+        "exciting",
+        "enjoyable"
+       ]
+      },
+      " trip that I want to ",
+      {
+       "t": "c",
+       "a": [
+        "go back"
+       ]
+      },
+      " there next year."
+     ]
+    },
+    {
+     "id": "sothat-35",
+     "kind": "S",
+     "vi": "Tôi hồi hộp đến mức không thể ngủ được đêm trước kỳ thi.",
+     "parts": [
+      "I was ",
+      {
+       "t": "g",
+       "a": [
+        "so"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "nervous",
+        "anxious"
+       ]
+      },
+      " that I ",
+      {
+       "t": "v",
+       "a": [
+        "could not sleep",
+        "couldn't sleep"
+       ]
+      },
+      " the night before the exam."
+     ]
+    },
+    {
+     "id": "sothat-36",
+     "kind": "S",
+     "vi": "Chiếc máy tính chạy chậm đến mức tôi phải mua một cái mới.",
+     "parts": [
+      "The computer ",
+      {
+       "t": "v",
+       "a": [
+        "ran",
+        "was running"
+       ]
+      },
+      " ",
+      {
+       "t": "g",
+       "a": [
+        "so"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "slowly"
+       ]
+      },
+      " that I ",
+      {
+       "t": "v",
+       "a": [
+        "had to"
+       ]
+      },
+      " buy a new one."
+     ]
+    },
+    {
+     "id": "sothat-37",
+     "kind": "S",
+     "vi": "Thời tiết đẹp đến mức chúng tôi quyết định đi dã ngoại.",
+     "parts": [
+      "The weather was ",
+      {
+       "t": "g",
+       "a": [
+        "so"
+       ]
+      },
+      " nice that we ",
+      {
+       "t": "v",
+       "a": [
+        "decided"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "to go"
+       ]
+      },
+      " on a ",
+      {
+       "t": "f",
+       "a": [
+        "picnic"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "sothat-38",
+     "kind": "S",
+     "vi": "Tôi có một người thầy truyền cảm hứng đến mức tôi quyết định theo ngành của thầy.",
+     "parts": [
+      "I had ",
+      {
+       "t": "g",
+       "a": [
+        "such"
+       ]
+      },
+      " an ",
+      {
+       "t": "f",
+       "a": [
+        "inspiring"
+       ]
+      },
+      " teacher that I ",
+      {
+       "t": "v",
+       "a": [
+        "decided"
+       ]
+      },
+      " to ",
+      {
+       "t": "c",
+       "a": [
+        "follow in his footsteps",
+        "study the same field"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "sothat-39",
+     "kind": "S",
+     "vi": "Quán cà phê đó đông đến mức chúng tôi phải đợi gần nửa tiếng.",
+     "parts": [
+      "That café was ",
+      {
+       "t": "g",
+       "a": [
+        "so"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "crowded",
+        "busy"
+       ]
+      },
+      " that we ",
+      {
+       "t": "v",
+       "a": [
+        "had to"
+       ]
+      },
+      " wait for almost ",
+      {
+       "t": "c",
+       "a": [
+        "half an hour"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "sothat-40",
+     "kind": "S",
+     "vi": "Tôi bận đến mức hiếm khi có thời gian gọi điện cho bạn bè.",
+     "parts": [
+      "I am ",
+      {
+       "t": "g",
+       "a": [
+        "so"
+       ]
+      },
+      " busy that I ",
+      {
+       "t": "f",
+       "a": [
+        "rarely",
+        "seldom"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "have time to"
+       ]
+      },
+      " call my friends."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "despite",
+   "name": "Despite / In spite of",
+   "formulas": [
+    "Despite / In spite of + N / V-ing, S + V.",
+    "Despite / In spite of + the fact that + S + V, S + V.",
+    "So sánh: Although + S + V  ↔  Despite + N / V-ing"
+   ],
+   "notes": [
+    "Không viết \"Despite of\" và không viết \"Despite + S + V\".",
+    "Đổi Although → Despite: Although it is expensive → Despite its high cost / Despite being expensive."
+   ],
+   "examples": [
+    "Despite the heavy rain, thousands of fans attended the match.",
+    "In spite of feeling ill, she went to work as usual."
+   ],
+   "items": [
+    {
+     "id": "despite-1",
+     "kind": "W",
+     "vi": "Bất chấp chi phí tài chính, giáo dục miễn phí có thể mang lại lợi ích lâu dài cho xã hội.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " the ",
+      {
+       "t": "c",
+       "a": [
+        "financial costs"
+       ]
+      },
+      ", free education can ",
+      {
+       "t": "c",
+       "a": [
+        "bring long-term benefits"
+       ]
+      },
+      " to society."
+     ]
+    },
+    {
+     "id": "despite-2",
+     "kind": "W",
+     "vi": "Mặc dù có ngân sách hạn hẹp, nhiều trường học đã đưa vào giảng dạy các lớp tin học.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "having"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "limited budgets",
+        "tight budgets"
+       ]
+      },
+      ", many schools ",
+      {
+       "t": "v",
+       "a": [
+        "have introduced"
+       ]
+      },
+      " computer classes."
+     ]
+    },
+    {
+     "id": "despite-3",
+     "kind": "W",
+     "vi": "Mặc dù chi phí sinh hoạt cao, nhiều người trẻ vẫn chọn sống ở thành phố.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " the ",
+      {
+       "t": "c",
+       "a": [
+        "high cost of living"
+       ]
+      },
+      ", many young people still choose ",
+      {
+       "t": "v",
+       "a": [
+        "to live",
+        "living"
+       ]
+      },
+      " in cities."
+     ]
+    },
+    {
+     "id": "despite-4",
+     "kind": "W",
+     "vi": "Mặc dù có những lợi ích của công nghệ, việc lạm dụng nó có thể gây hại cho trẻ em.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " the ",
+      {
+       "t": "f",
+       "a": [
+        "benefits"
+       ]
+      },
+      " of technology, its ",
+      {
+       "t": "f",
+       "a": [
+        "overuse"
+       ]
+      },
+      " can ",
+      {
+       "t": "c",
+       "a": [
+        "be harmful to",
+        "do harm to"
+       ]
+      },
+      " children."
+     ]
+    },
+    {
+     "id": "despite-5",
+     "kind": "W",
+     "vi": "Mặc dù làm việc chăm chỉ, nhiều người lao động vẫn không kiếm đủ tiền để mua nhà.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "working"
+       ]
+      },
+      " hard, many workers still cannot ",
+      {
+       "t": "c",
+       "a": [
+        "earn enough"
+       ]
+      },
+      " to ",
+      {
+       "t": "c",
+       "a": [
+        "buy a home",
+        "buy a house"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "despite-6",
+     "kind": "W",
+     "vi": "Mặc dù thực tế là năng lượng tái tạo đắt đỏ, nhiều quốc gia vẫn đầu tư vào nó.",
+     "parts": [
+      "Despite ",
+      {
+       "t": "g",
+       "a": [
+        "the fact that"
+       ]
+      },
+      " renewable energy ",
+      {
+       "t": "v",
+       "a": [
+        "is"
+       ]
+      },
+      " expensive, many countries still ",
+      {
+       "t": "c",
+       "a": [
+        "invest in"
+       ]
+      },
+      " it."
+     ]
+    },
+    {
+     "id": "despite-7",
+     "kind": "W",
+     "vi": "Mặc dù có những cảnh báo về sức khỏe, nhiều người vẫn tiếp tục hút thuốc.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "health warnings"
+       ]
+      },
+      ", many people ",
+      {
+       "t": "v",
+       "a": [
+        "continue"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "to smoke",
+        "smoking"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "despite-8",
+     "kind": "W",
+     "vi": "Mặc dù thiếu kinh nghiệm, người trẻ thường có nhiều ý tưởng sáng tạo.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " their ",
+      {
+       "t": "c",
+       "a": [
+        "lack of experience"
+       ]
+      },
+      ", young people often have many ",
+      {
+       "t": "f",
+       "a": [
+        "creative",
+        "innovative"
+       ]
+      },
+      " ideas."
+     ]
+    },
+    {
+     "id": "despite-9",
+     "kind": "W",
+     "vi": "Mặc dù có nhiều chính sách mới, tỷ lệ thất nghiệp vẫn ở mức cao.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " many new ",
+      {
+       "t": "f",
+       "a": [
+        "policies"
+       ]
+      },
+      ", the ",
+      {
+       "t": "c",
+       "a": [
+        "unemployment rate"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "remains high"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "despite-10",
+     "kind": "W",
+     "vi": "Mặc dù được trả lương cao, nhiều nhân viên vẫn cảm thấy không hài lòng với công việc.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "being paid"
+       ]
+      },
+      " well, many employees still feel ",
+      {
+       "t": "f",
+       "a": [
+        "dissatisfied",
+        "unhappy"
+       ]
+      },
+      " with their jobs."
+     ]
+    },
+    {
+     "id": "despite-11",
+     "kind": "W",
+     "vi": "Mặc dù giao thông công cộng đã được cải thiện, nhiều người vẫn thích đi xe máy.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "improvements in"
+       ]
+      },
+      " public transport, many people still ",
+      {
+       "t": "c",
+       "a": [
+        "prefer"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "riding",
+        "to ride"
+       ]
+      },
+      " motorbikes."
+     ]
+    },
+    {
+     "id": "despite-12",
+     "kind": "W",
+     "vi": "Mặc dù có rủi ro, kinh doanh trực tuyến đang ngày càng phổ biến.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " the ",
+      {
+       "t": "f",
+       "a": [
+        "risks"
+       ]
+      },
+      ", online business is becoming ",
+      {
+       "t": "f",
+       "a": [
+        "increasingly"
+       ]
+      },
+      " popular."
+     ]
+    },
+    {
+     "id": "despite-13",
+     "kind": "W",
+     "vi": "Mặc dù thực tế là nhiều người biết về ô nhiễm nhựa, họ vẫn dùng đồ nhựa dùng một lần.",
+     "parts": [
+      "Despite ",
+      {
+       "t": "g",
+       "a": [
+        "the fact that"
+       ]
+      },
+      " many people ",
+      {
+       "t": "c",
+       "a": [
+        "are aware of"
+       ]
+      },
+      " plastic pollution, they still use ",
+      {
+       "t": "c",
+       "a": [
+        "single-use plastics"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "despite-14",
+     "kind": "W",
+     "vi": "Mặc dù có nhiều thành công kinh tế, khoảng cách giàu nghèo vẫn đang gia tăng.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " its ",
+      {
+       "t": "f",
+       "a": [
+        "economic"
+       ]
+      },
+      " success, the ",
+      {
+       "t": "c",
+       "a": [
+        "gap between rich and poor",
+        "wealth gap"
+       ]
+      },
+      " is still ",
+      {
+       "t": "v",
+       "a": [
+        "widening",
+        "growing"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "despite-15",
+     "kind": "W",
+     "vi": "Mặc dù sống ở thành phố, nhiều người vẫn giữ những truyền thống của quê hương.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "living"
+       ]
+      },
+      " in cities, many people still ",
+      {
+       "t": "c",
+       "a": [
+        "keep",
+        "preserve"
+       ]
+      },
+      " the ",
+      {
+       "t": "f",
+       "a": [
+        "traditions"
+       ]
+      },
+      " of their hometowns."
+     ]
+    },
+    {
+     "id": "despite-16",
+     "kind": "W",
+     "vi": "Mặc dù thiếu cơ sở vật chất, các trường học ở nông thôn đã đạt kết quả đáng khích lệ.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " a ",
+      {
+       "t": "c",
+       "a": [
+        "lack of facilities"
+       ]
+      },
+      ", rural schools ",
+      {
+       "t": "v",
+       "a": [
+        "have achieved"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "encouraging"
+       ]
+      },
+      " results."
+     ]
+    },
+    {
+     "id": "despite-17",
+     "kind": "W",
+     "vi": "Mặc dù tốn nhiều thời gian, việc học một kỹ năng mới rất đáng giá.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "being"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "time-consuming"
+       ]
+      },
+      ", learning a new skill is ",
+      {
+       "t": "c",
+       "a": [
+        "well worth it",
+        "worthwhile"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "despite-18",
+     "kind": "W",
+     "vi": "Mặc dù có những nỗ lực của chính phủ, tình trạng tắc đường vẫn chưa được giải quyết.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " the government's ",
+      {
+       "t": "f",
+       "a": [
+        "efforts"
+       ]
+      },
+      ", ",
+      {
+       "t": "c",
+       "a": [
+        "traffic congestion"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "has not been solved",
+        "has not been resolved"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "despite-19",
+     "kind": "W",
+     "vi": "Mặc dù có tác động tiêu cực đến môi trường, du lịch vẫn là nguồn thu nhập quan trọng.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " its ",
+      {
+       "t": "f",
+       "a": [
+        "negative"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "impact on the environment"
+       ]
+      },
+      ", tourism is still an ",
+      {
+       "t": "f",
+       "a": [
+        "important"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "source of income"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "despite-20",
+     "kind": "W",
+     "vi": "Mặc dù làm việc từ xa tiện lợi, nó có thể khiến nhân viên cảm thấy bị cô lập.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " its ",
+      {
+       "t": "f",
+       "a": [
+        "convenience"
+       ]
+      },
+      ", remote working can make employees feel ",
+      {
+       "t": "f",
+       "a": [
+        "isolated"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "despite-21",
+     "kind": "W",
+     "vi": "Mặc dù tuổi đã cao, nhiều người già vẫn tham gia các hoạt động cộng đồng.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " their ",
+      {
+       "t": "c",
+       "a": [
+        "old age",
+        "advanced age"
+       ]
+      },
+      ", many elderly people still ",
+      {
+       "t": "c",
+       "a": [
+        "take part in",
+        "participate in"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "community activities"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "despite-22",
+     "kind": "W",
+     "vi": "Mặc dù thực tế là thực phẩm hữu cơ tốt cho sức khỏe, giá của nó quá cao với nhiều gia đình.",
+     "parts": [
+      "Despite ",
+      {
+       "t": "g",
+       "a": [
+        "the fact that"
+       ]
+      },
+      " organic food ",
+      {
+       "t": "v",
+       "a": [
+        "is"
+       ]
+      },
+      " good for health, its price is too high for many families."
+     ]
+    },
+    {
+     "id": "despite-23",
+     "kind": "W",
+     "vi": "Mặc dù đối mặt với nhiều khó khăn, những học sinh nghèo vẫn cố gắng học tập.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "facing"
+       ]
+      },
+      " many ",
+      {
+       "t": "f",
+       "a": [
+        "difficulties"
+       ]
+      },
+      ", poor students still ",
+      {
+       "t": "c",
+       "a": [
+        "try their best",
+        "work hard"
+       ]
+      },
+      " in their studies."
+     ]
+    },
+    {
+     "id": "despite-24",
+     "kind": "W",
+     "vi": "Mặc dù có bằng đại học, nhiều sinh viên tốt nghiệp vẫn không tìm được việc làm.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "having"
+       ]
+      },
+      " a ",
+      {
+       "t": "c",
+       "a": [
+        "university degree"
+       ]
+      },
+      ", many graduates still cannot ",
+      {
+       "t": "c",
+       "a": [
+        "find a job",
+        "find employment"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "despite-25",
+     "kind": "W",
+     "vi": "Mặc dù được cảnh báo về tác hại, nhiều thanh thiếu niên vẫn dùng mạng xã hội cả ngày.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "being warned"
+       ]
+      },
+      " about the ",
+      {
+       "t": "f",
+       "a": [
+        "harmful"
+       ]
+      },
+      " effects, many teenagers still use social media all day."
+     ]
+    },
+    {
+     "id": "despite-26",
+     "kind": "S",
+     "vi": "Mặc dù trời mưa, chúng tôi vẫn đi chơi như kế hoạch.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " the rain, we still ",
+      {
+       "t": "v",
+       "a": [
+        "went out"
+       ]
+      },
+      " as ",
+      {
+       "t": "f",
+       "a": [
+        "planned"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "despite-27",
+     "kind": "S",
+     "vi": "Mặc dù rất mệt, tôi vẫn hoàn thành bài tập về nhà.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "being"
+       ]
+      },
+      " very tired, I still ",
+      {
+       "t": "v",
+       "a": [
+        "finished",
+        "completed"
+       ]
+      },
+      " my homework."
+     ]
+    },
+    {
+     "id": "despite-28",
+     "kind": "S",
+     "vi": "Mặc dù đã học tiếng Anh nhiều năm, tôi vẫn thấy khó khi nói chuyện với người bản xứ.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "having studied"
+       ]
+      },
+      " English for many years, I still ",
+      {
+       "t": "c",
+       "a": [
+        "find it difficult",
+        "find it hard"
+       ]
+      },
+      " to talk to ",
+      {
+       "t": "c",
+       "a": [
+        "native speakers"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "despite-29",
+     "kind": "S",
+     "vi": "Mặc dù đã cũ, chiếc điện thoại này vẫn là món đồ tôi quý nhất.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "being"
+       ]
+      },
+      " old, this phone is still my ",
+      {
+       "t": "c",
+       "a": [
+        "most treasured possession",
+        "most valuable possession"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "despite-30",
+     "kind": "S",
+     "vi": "Mặc dù bận rộn, mẹ tôi luôn dành thời gian nấu bữa tối cho cả nhà.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " her ",
+      {
+       "t": "c",
+       "a": [
+        "busy schedule"
+       ]
+      },
+      ", my mother always ",
+      {
+       "t": "c",
+       "a": [
+        "makes time"
+       ]
+      },
+      " to cook dinner for the family."
+     ]
+    },
+    {
+     "id": "despite-31",
+     "kind": "S",
+     "vi": "Mặc dù có khoảng cách xa, chúng tôi vẫn giữ liên lạc thường xuyên.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " the ",
+      {
+       "t": "f",
+       "a": [
+        "distance"
+       ]
+      },
+      ", we still ",
+      {
+       "t": "c",
+       "a": [
+        "keep in touch"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "regularly"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "despite-32",
+     "kind": "S",
+     "vi": "Mặc dù thực tế là tôi sống ở thành phố, tôi thích cuộc sống nông thôn hơn.",
+     "parts": [
+      "Despite ",
+      {
+       "t": "g",
+       "a": [
+        "the fact that"
+       ]
+      },
+      " I ",
+      {
+       "t": "v",
+       "a": [
+        "live"
+       ]
+      },
+      " in the city, I ",
+      {
+       "t": "c",
+       "a": [
+        "prefer"
+       ]
+      },
+      " country life."
+     ]
+    },
+    {
+     "id": "despite-33",
+     "kind": "S",
+     "vi": "Mặc dù kết quả không như mong đợi, tôi đã học được nhiều điều từ kỳ thi đó.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " the ",
+      {
+       "t": "f",
+       "a": [
+        "disappointing"
+       ]
+      },
+      " result, I ",
+      {
+       "t": "v",
+       "a": [
+        "learned",
+        "learnt"
+       ]
+      },
+      " a lot from that exam."
+     ]
+    },
+    {
+     "id": "despite-34",
+     "kind": "S",
+     "vi": "Mặc dù không có nhiều kinh nghiệm, tôi vẫn tình nguyện tham gia dự án.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "having"
+       ]
+      },
+      " little ",
+      {
+       "t": "f",
+       "a": [
+        "experience"
+       ]
+      },
+      ", I still ",
+      {
+       "t": "v",
+       "a": [
+        "volunteered"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "to join",
+        "for"
+       ]
+      },
+      " the project."
+     ]
+    },
+    {
+     "id": "despite-35",
+     "kind": "S",
+     "vi": "Mặc dù giá đắt, tôi vẫn quyết định mua chiếc máy ảnh đó.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " the ",
+      {
+       "t": "c",
+       "a": [
+        "high price"
+       ]
+      },
+      ", I still ",
+      {
+       "t": "v",
+       "a": [
+        "decided"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "to buy"
+       ]
+      },
+      " that camera."
+     ]
+    },
+    {
+     "id": "despite-36",
+     "kind": "S",
+     "vi": "Mặc dù cảm thấy lo lắng, tôi vẫn cố gắng thuyết trình một cách tự tin.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " ",
+      {
+       "t": "v",
+       "a": [
+        "feeling"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "nervous",
+        "anxious"
+       ]
+      },
+      ", I still tried to ",
+      {
+       "t": "c",
+       "a": [
+        "give the presentation",
+        "deliver the presentation"
+       ]
+      },
+      " ",
+      {
+       "t": "f",
+       "a": [
+        "confidently"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "despite-37",
+     "kind": "S",
+     "vi": "Mặc dù quê tôi nhỏ, nó có rất nhiều cảnh đẹp.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " its small size, my hometown has a lot of ",
+      {
+       "t": "c",
+       "a": [
+        "beautiful scenery",
+        "stunning scenery"
+       ]
+      },
+      "."
+     ]
+    },
+    {
+     "id": "despite-38",
+     "kind": "S",
+     "vi": "Mặc dù có tiếng ồn, tôi vẫn có thể tập trung học bài ở quán cà phê.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " the ",
+      {
+       "t": "f",
+       "a": [
+        "noise"
+       ]
+      },
+      ", I can still ",
+      {
+       "t": "c",
+       "a": [
+        "concentrate on"
+       ]
+      },
+      " my studies at the café."
+     ]
+    },
+    {
+     "id": "despite-39",
+     "kind": "S",
+     "vi": "Mặc dù đã cố gắng hết sức, đội của tôi vẫn thua trận đấu.",
+     "parts": [
+      {
+       "t": "g",
+       "a": [
+        "Despite",
+        "In spite of"
+       ]
+      },
+      " ",
+      {
+       "t": "c",
+       "a": [
+        "trying our best"
+       ]
+      },
+      ", my team still ",
+      {
+       "t": "v",
+       "a": [
+        "lost"
+       ]
+      },
+      " the match."
+     ]
+    },
+    {
+     "id": "despite-40",
+     "kind": "S",
+     "vi": "Mặc dù thực tế là tôi không thích toán, tôi vẫn đạt điểm cao môn đó.",
+     "parts": [
+      "Despite ",
+      {
+       "t": "g",
+       "a": [
+        "the fact that"
+       ]
+      },
+      " I ",
+      {
+       "t": "v",
+       "a": [
+        "don't like",
+        "do not like"
+       ]
+      },
+      " maths, I still ",
+      {
+       "t": "c",
+       "a": [
+        "got high marks",
+        "got good grades"
+       ]
+      },
+      " in it."
+     ]
+    }
+   ]
+  }
+ ]
+}

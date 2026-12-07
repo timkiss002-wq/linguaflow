@@ -9,14 +9,12 @@ import { useRoadmapContext } from '@/features/roadmap/useRoadmap';
 import { practicePassed } from '@/lib/practice/results';
 import { formatDay } from '@/lib/roadmap/plan';
 import { backlog } from '@/lib/roadmap/progress';
-import { sectionByKey } from '@/lib/speaking';
-import { dueOn } from '@/lib/speaking/srs';
 import { weekMistakeItems, weekReviewRunKey, weekdaysBefore } from '@/lib/week-review';
 
 const INTRO = (
   <>
-    Cuối tuần không học bài mới. Hôm nay: <b>làm lại các câu sai trong tuần</b> (dịch hội thoại, Writing, Speaking) cho đến khi đúng, xem lại điểm ngữ pháp hay sai, rồi{' '}
-    <b>làm bù</b> những việc còn thiếu.
+    Cuối tuần không học bài mới. Hôm nay: <b>làm lại các câu sai trong tuần</b> (dịch hội thoại, truyện) cho đến khi đúng, xem lại điểm ngữ pháp hay sai, rồi{' '}
+    <b>làm bù</b> những việc còn thiếu. Câu đục lỗ Writing & Speaking sai trong tuần có bài ôn riêng hôm nay.
   </>
 );
 
@@ -79,29 +77,6 @@ export default function WeekMistakesPage() {
               <p className="text-sm text-muted-foreground">Không còn việc nào phải làm bù.</p>
             )}
           </section>
-
-          {dueOn(date).length > 0 && (
-            <section className="space-y-2" aria-labelledby="speak-due">
-              <h2 id="speak-due" className="text-sm font-semibold">
-                3 · Speaking đến hạn ôn · {dueOn(date).length} câu
-              </h2>
-              <ul className="space-y-1.5">
-                {dueOn(date).map((k) => {
-                  const x = sectionByKey(k);
-                  return x ? (
-                    <li key={k} className="flex items-center justify-between gap-2 rounded-lg border bg-card px-3 py-2 text-sm">
-                      <span lang="en">{x.section.question}</span>
-                      <Button asChild size="sm" variant="outline">
-                        <Link to={`/speaking/${x.topic.id}/${x.section.id}?on-tap=1`}>
-                          Ôn <ArrowRight />
-                        </Link>
-                      </Button>
-                    </li>
-                  ) : null;
-                })}
-              </ul>
-            </section>
-          )}
 
           <WeakPoints />
         </div>

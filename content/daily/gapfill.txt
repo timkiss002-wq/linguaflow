@@ -1,0 +1,405 @@
+# Câu đục lỗ Writing & Speaking — nguồn của content/daily/gapfill.json (node scripts/build-gapfill.mjs).
+#
+# ## id | Tên cấu trúc            mở một cấu trúc (học theo đúng thứ tự trong file)
+# @f công thức                   một dòng công thức (có thể nhiều dòng)
+# @n ghi chú                     lưu ý / lỗi hay gặp
+# @e câu ví dụ tiếng Anh         ví dụ trong phần lý thuyết
+# W | câu tiếng Việt | câu tiếng Anh có ô trống    (W = Writing, S = Speaking)
+#
+# Ô trống: {loại:đáp án} — loại c = collocation, v = chia động từ, f = word form, g = từ ngữ pháp.
+# Nhiều đáp án đúng: {c:substantial|significant|considerable}. Đáp án đầu tiên là đáp án hiện ra.
+
+## complex | Câu phức (mệnh đề trạng ngữ)
+@f Although / Even though / While + S + V, S + V. (nhượng bộ – đối lập)
+@f Because / Since / As + S + V, S + V. (nguyên nhân)
+@f When / Once / As soon as / Until / Before / After + S + V, S + V. (thời gian)
+@f S + V + so that + S + can / could + V. (mục đích)
+@n Mỗi vế phải có đủ S + V. Không dùng "Although …, but …" và "Because …, so …".
+@n Mệnh đề thời gian nói về tương lai dùng hiện tại đơn: When I finish university, I will … (không viết "will finish").
+@e Although online shopping is convenient, it has led to the closure of many local stores.
+@e When people retire, they often have more time to pursue their hobbies.
+W | Mặc dù giáo dục miễn phí đòi hỏi chính phủ phải chi một khoản ngân sách đáng kể, nó có thể mang lại cơ hội học tập bình đẳng cho những học sinh có hoàn cảnh khó khăn. | Although {c:free education} {v:requires} {c:substantial|significant|considerable} government {c:funding}, it can provide {c:equal opportunities} for {f:disadvantaged} students.
+W | Vì học phí đã tăng mạnh, nhiều người trẻ buộc phải vay tiền để học đại học. | Because tuition fees {v:have risen} {c:sharply|dramatically}, many young people {v:are forced} to {c:take out loans} to attend university.
+W | Mặc dù làm việc từ sớm giúp người trẻ tích lũy kinh nghiệm thực tế, nó có thể khiến họ bỏ lỡ cơ hội học lên cao. | Although starting work early helps young people {c:gain practical experience}, it may cause them to {c:miss out on} the chance of {c:higher education}.
+W | Khi sinh viên tốt nghiệp đại học, họ thường có triển vọng nghề nghiệp tốt hơn những người chỉ học hết cấp ba. | When students {v:graduate} from university, they usually have better {c:career prospects} than those who only {v:finish|complete} high school.
+W | Vì nhiều công việc chuyên môn yêu cầu bằng cấp, người trẻ nên tiếp tục học ở đại học. | Since many {f:specialised|specialized} professions {v:require} {f:professional} {c:qualifications}, young people should {c:continue their education} at university.
+W | Trong khi một số người cho rằng công nghệ khiến trẻ em lười biếng, những người khác tin rằng nó giúp trẻ học hiệu quả hơn. | While some people {v:argue|believe|claim} that technology makes children lazy, others believe that it helps them learn more {f:effectively|efficiently}.
+W | Chính phủ nên đầu tư vào giao thông công cộng để người dân có thể đi lại dễ dàng hơn. | The government should {c:invest in} {c:public transport} so that citizens can {c:get around|travel around} more {f:easily}.
+W | Mặc dù việc làm thêm mang lại thu nhập, nó có thể ảnh hưởng tiêu cực đến kết quả học tập của sinh viên. | Although part-time jobs {c:provide an income|provide income}, they can have a {f:negative} {c:impact on|effect on} students' {c:academic performance}.
+W | Khi người trẻ độc lập về tài chính, họ không cần dựa vào cha mẹ để được hỗ trợ tiền bạc. | When young people {v:become} {c:financially independent}, they do not need to {c:rely on|depend on} their parents for {c:financial support}.
+W | Vì ô nhiễm không khí đang ngày càng nghiêm trọng, nhiều thành phố đã hạn chế số lượng xe cá nhân. | As {c:air pollution} {v:is becoming|has become} increasingly {f:serious}, many cities {v:have restricted|have limited} the number of {c:private vehicles|private cars}.
+W | Một khi học sinh nắm vững các kỹ năng cơ bản, họ có thể học những môn khó hơn một cách tự tin. | Once students {c:master} the {c:basic skills}, they can study more {f:difficult|challenging} subjects with {f:confidence}.
+W | Mặc dù mạng xã hội giúp mọi người giữ liên lạc, nó cũng có thể gây ra cảm giác cô đơn. | Even though {c:social media} helps people {c:keep in touch|stay in touch}, it can also lead to {c:feelings of loneliness}.
+W | Nhiều gia đình chuyển đến thành phố để con cái họ có thể tiếp cận nền giáo dục tốt hơn. | Many families {v:move|relocate} to cities so that their children can {c:gain access to} better {f:education}.
+W | Vì người già sống lâu hơn, chi phí chăm sóc sức khỏe đang tạo ra gánh nặng tài chính cho chính phủ. | Because elderly people {v:are living} longer, {c:healthcare costs} are placing a {c:financial burden} on governments.
+W | Cho đến khi chính phủ cải thiện mức sống ở nông thôn, người trẻ sẽ tiếp tục chuyển lên thành phố. | Until the government {v:improves} {c:living standards} in {f:rural} areas, young people {v:will continue} to move to cities.
+W | Trong khi học trực tuyến tiện lợi, nó lại thiếu sự tương tác trực tiếp giữa giáo viên và học sinh. | While online learning is {f:convenient}, it {c:lacks} {c:face-to-face interaction} between teachers and students.
+W | Trước khi các công ty tuyển nhân viên mới, họ thường kiểm tra kỹ năng giao tiếp của ứng viên. | Before companies {c:recruit|hire} new {f:employees|staff}, they often assess the {c:communication skills} of {f:applicants|candidates}.
+W | Vì nhiều sinh viên phải trả học phí, họ thường làm thêm để trang trải chi phí sinh hoạt. | As many students have to {c:pay tuition fees}, they often work part-time to {c:cover} their {c:living costs|living expenses}.
+W | Mặc dù thành phố mang lại nhiều cơ hội việc làm, chi phí sinh hoạt ở đó rất cao. | Although cities offer a wide range of {c:job opportunities|employment opportunities}, the {c:cost of living} there is {c:extremely high|very high}.
+W | Sau khi hoàn thành chương trình đào tạo, nhân viên có thể đảm nhận những vị trí cấp cao hơn. | After employees {v:complete|have completed} the {c:training programme|training program}, they can {c:take on} more {f:senior} positions.
+W | Vì quảng cáo nhắm vào trẻ em, nhiều phụ huynh lo lắng về thói quen mua sắm của con mình. | Because advertisements {c:target} children, many parents {v:are worried|are concerned} about their children's {c:spending habits|shopping habits}.
+W | Chính phủ nên miễn học phí để mọi trẻ em có thể đến trường bất kể hoàn cảnh gia đình. | The government should {c:provide free education} so that every child can {c:attend school} {c:regardless of} their {c:family background}.
+W | Mặc dù năng lượng tái tạo đắt đỏ lúc ban đầu, nó giúp giảm khí thải về lâu dài. | Although {c:renewable energy} is expensive {c:at first|initially}, it helps {c:reduce emissions|cut emissions} {c:in the long run|in the long term}.
+W | Khi trẻ em dành quá nhiều thời gian trước màn hình, chúng có thể gặp vấn đề về sức khỏe. | When children {c:spend too much time} in front of screens, they may {c:suffer from|develop} {c:health problems|health issues}.
+W | Vì công nghệ thay đổi nhanh chóng, người lao động cần liên tục cập nhật kỹ năng của mình. | Since technology {v:changes|is changing} {f:rapidly|quickly}, workers need to {f:constantly|continually} {c:update their skills}.
+S | Mặc dù tôi khá bận, tôi luôn cố gắng dành thời gian cho gia đình vào cuối tuần. | Although I am {c:quite busy|pretty busy}, I always try to {c:spend time with} my family {c:at weekends|on weekends}.
+S | Khi tôi còn nhỏ, tôi thường chơi ngoài trời với hàng xóm. | When I {v:was} a child, I {v:used to play} {f:outdoors} with my {f:neighbours|neighbors}.
+S | Tôi thích sống ở thành phố vì ở đây có rất nhiều tiện ích. | I prefer {v:living} in the city because there {v:are} plenty of {c:facilities|amenities}.
+S | Ngay khi tốt nghiệp, tôi muốn tìm một công việc liên quan đến chuyên ngành của mình. | As soon as I {v:graduate}, I want to {c:find a job} {f:related} to my {c:major|field of study}.
+S | Tôi thường nghe nhạc khi đi xe buýt để giết thời gian. | I usually listen to music when I {v:take|ride} the bus to {c:kill time}.
+S | Mặc dù tôi không giỏi nấu ăn, tôi rất thích thử các công thức mới. | Even though I am not {c:good at} cooking, I really {c:enjoy} {v:trying} new {c:recipes}.
+S | Vì tôi là người hướng nội, tôi thích dành thời gian rảnh ở nhà hơn là ra ngoài. | Since I am an {f:introvert|introverted person}, I prefer to stay at home in my {c:free time|spare time} rather than {v:go} out.
+S | Tôi đã bắt đầu học tiếng Anh từ khi tôi học tiểu học. | I {v:have studied|have been studying|have learnt|have learned} English since I {v:was} in {c:primary school|elementary school}.
+S | Tôi luôn ghi chú lại để có thể nhớ những từ vựng mới. | I always {c:take notes} so that I can {c:remember} new {f:vocabulary}.
+S | Trong khi bạn tôi thích chơi thể thao, tôi lại thích đọc sách hơn. | While my friend {c:is keen on|is into} sports, I {c:prefer} {v:reading} books.
+S | Khi tôi cảm thấy căng thẳng, tôi thường đi dạo trong công viên để thư giãn. | When I {v:feel} {f:stressed}, I usually {c:go for a walk} in the park to {c:unwind|relax}.
+S | Vì tôi sống gần trường, tôi thường đi bộ đi học thay vì đi xe máy. | As I live {c:close to|near} my university, I usually {c:go on foot|walk} instead of {v:riding} a motorbike.
+S | Tôi sẽ không mua điện thoại mới cho đến khi chiếc cũ bị hỏng. | I {v:will not buy|won't buy} a new phone until the old one {c:breaks down|stops working}.
+S | Vì tôi muốn cải thiện sức khỏe, tôi đã bắt đầu chạy bộ mỗi sáng. | Because I want to {c:improve my health|get fitter}, I {v:have started|started} {c:going jogging|going for a run} every morning.
+S | Mặc dù thời tiết ở quê tôi khá nóng, tôi vẫn rất yêu nơi đó. | Although the weather in my {c:hometown} is {c:rather hot|quite hot}, I am still very {c:fond of} it.
+
+## relative | Mệnh đề quan hệ
+@f N (người) + who / that + V …        N (vật) + which / that + V …
+@f N + whose + N + V …   (sở hữu)        N (nơi chốn) + where + S + V …
+@f …, which + V … (bổ sung ý cho cả mệnh đề phía trước, có dấu phẩy)
+@n Có dấu phẩy (thông tin thêm) thì không dùng "that".
+@n Động từ trong mệnh đề quan hệ chia theo danh từ đứng trước: students who live …, a student who lives …
+@e Employees who work long hours are more likely to suffer from stress.
+@e Many cities have built bicycle lanes, which encourages people to cycle to work.
+W | Những sinh viên đến từ gia đình có thu nhập thấp thường gặp khó khăn trong việc trả học phí. | Students who {v:come} from {c:low-income families} often {c:struggle to} {c:pay tuition fees}.
+W | Nhiều người hiện nay làm việc tại nhà, điều này giúp họ tiết kiệm thời gian đi lại. | Many people now {c:work from home}, {g:which} helps them {c:save time} on {f:commuting}.
+W | Giáo viên là những người có ảnh hưởng lớn đến sự phát triển nhân cách của trẻ. | Teachers are people who {c:have a great influence on|have a significant influence on} children's {c:personal development}.
+W | Các thành phố đầu tư vào không gian xanh thường có chất lượng cuộc sống cao hơn. | Cities {g:which|that} {c:invest in} {c:green spaces} usually {c:enjoy} a higher {c:quality of life}.
+W | Những công ty quan tâm đến phúc lợi của nhân viên thường có năng suất cao hơn. | Companies {g:which|that} {c:care about} the {f:wellbeing|well-being|welfare} of their staff tend to be more {f:productive}.
+W | Học sinh có cha mẹ khuyến khích việc đọc sách thường phát triển vốn từ vựng phong phú. | Students {g:whose} parents {c:encourage} reading often {c:develop} a {c:wide vocabulary|rich vocabulary}.
+W | Nông thôn là nơi nhiều người trẻ không thể tìm được việc làm ổn định. | The countryside is a place {g:where} many young people cannot {c:find stable jobs|find secure jobs}.
+W | Chính phủ nên hỗ trợ những gia đình không đủ khả năng chi trả chi phí y tế. | The government should support families who cannot {c:afford} {c:medical costs|medical expenses|medical bills}.
+W | Giá nhà ở đô thị đã tăng mạnh, điều này khiến người trẻ khó mua được nhà. | {c:Housing prices|House prices} in {f:urban} areas have {c:risen sharply}, {g:which} makes it difficult for young people to {c:buy a home|buy a house}.
+W | Những người lao động sở hữu kỹ năng kỹ thuật số có lợi thế lớn trên thị trường việc làm. | Workers who {c:possess|have} {f:digital} skills {c:have a clear advantage|have a great advantage} in the {c:job market|labour market}.
+W | Phương tiện công cộng, vốn rẻ hơn ô tô cá nhân, có thể giúp giảm tắc nghẽn giao thông. | Public transport, {g:which} is cheaper than private cars, can help {c:reduce traffic congestion|ease traffic congestion}.
+W | Các trường đại học nên cung cấp những khóa học đáp ứng nhu cầu của thị trường lao động. | Universities should offer courses {g:which|that} {c:meet the needs of|meet the demands of} the {c:labour market|job market}.
+W | Những đứa trẻ lớn lên ở thành phố thường có ít cơ hội tiếp xúc với thiên nhiên. | Children who {c:grow up} in cities often have {f:fewer} opportunities to {c:be exposed to|come into contact with} nature.
+W | Thực phẩm chế biến sẵn, vốn chứa nhiều đường và muối, là nguyên nhân chính gây béo phì. | {c:Processed food|Processed foods}, which {v:contains|contain} a lot of sugar and salt, is a {c:major cause of|leading cause of} {f:obesity}.
+W | Nhân viên có mối quan hệ tốt với đồng nghiệp thường cảm thấy hài lòng hơn với công việc. | Employees who {c:have good relationships with} their {f:colleagues} usually feel more {c:satisfied with} their jobs.
+W | Việt Nam là quốc gia nơi du lịch đóng góp đáng kể vào nền kinh tế. | Vietnam is a country {g:where} tourism {c:makes a significant contribution to|contributes significantly to} the {f:economy}.
+W | Những người dành quá nhiều thời gian trên mạng có thể trở nên cô lập với xã hội. | People who {c:spend too much time} online may become {c:socially isolated}.
+W | Việc học từ xa, vốn trở nên phổ biến sau đại dịch, giúp người học tiết kiệm chi phí. | {c:Distance learning}, {g:which} {v:became} popular after the pandemic, helps learners {c:cut costs|save money}.
+W | Chính phủ nên đánh thuế cao hơn đối với các công ty gây ô nhiễm môi trường. | The government should {c:impose higher taxes on} companies {g:which|that} {c:pollute the environment|cause environmental pollution}.
+W | Những học sinh tham gia hoạt động ngoại khóa thường có kỹ năng làm việc nhóm tốt hơn. | Students who {c:take part in|participate in} {c:extracurricular activities} usually have better {c:teamwork skills}.
+W | Người cao tuổi sống một mình cần được cộng đồng quan tâm nhiều hơn. | Elderly people who {v:live} {f:alone} need more {f:attention|support} from the {f:community}.
+W | Nhiều sinh viên chọn ngành học có mức lương cao, điều này không phải lúc nào cũng phù hợp với sở thích của họ. | Many students choose majors with {c:high salaries|well-paid careers}, {g:which} {v:does} not always {c:match} their {f:interests}.
+W | Những quốc gia đầu tư mạnh vào giáo dục thường có nền kinh tế phát triển. | Countries {g:which|that} {c:invest heavily in} education usually have {f:developed} economies.
+W | Các nhà máy thải chất thải ra sông nên bị phạt nặng. | Factories {g:which|that} {c:dump|discharge} waste into rivers should be {c:heavily fined|fined heavily}.
+W | Người trẻ nên chọn những công việc giúp họ phát triển kỹ năng lâu dài. | Young people should choose jobs {g:which|that} help them {c:develop} {c:long-term} skills.
+S | Người tôi ngưỡng mộ nhất là mẹ tôi, người luôn ủng hộ tôi trong mọi quyết định. | The person I {c:admire} most is my mother, {g:who} always {c:supports} me in every {f:decision}.
+S | Hà Nội là thành phố nơi tôi đã sống hơn mười năm. | Hanoi is the city {g:where} I {v:have lived|have been living} for {c:more than|over} ten years.
+S | Tôi có một người bạn thân mà gia đình cô ấy sở hữu một nhà hàng nhỏ. | I have a {c:close friend} {g:whose} family {c:owns|runs} a small restaurant.
+S | Món đồ tôi trân trọng nhất là chiếc laptop mà bố tặng tôi khi tôi vào đại học. | The item I {c:treasure|value} most is the laptop {g:which|that} my father {v:gave} me when I {v:started} university.
+S | Tôi thích những bộ phim có cái kết bất ngờ. | I {c:am fond of|like} films {g:which|that} {v:have} {f:unexpected} endings.
+S | Tôi thường đến một quán cà phê yên tĩnh, nơi tôi có thể tập trung học bài. | I often go to a quiet café, {g:where} I can {c:concentrate on|focus on} my studies.
+S | Tôi biết đến cô ấy qua mạng xã hội, nơi cô ấy chia sẻ những video về công việc tình nguyện. | I {c:got to know} her {c:through|via} social media, {g:where} she {v:shares} videos about her {c:voluntary work|volunteer work}.
+S | Tôi có một người hàng xóm rất tốt bụng, người luôn giúp đỡ người khác mà không mong được đền đáp. | I have a very kind neighbour {g:who} always {c:helps others} without {v:expecting} anything {c:in return}.
+S | Kỳ nghỉ mà tôi nhớ nhất là chuyến đi Đà Nẵng cùng gia đình năm ngoái. | The holiday {g:which|that} I {c:remember most} is the trip to Da Nang {g:which|that} I {v:took|made} with my family last year.
+S | Tôi thích những giáo viên giải thích bài học một cách rõ ràng và dễ hiểu. | I like teachers who {v:explain} lessons {f:clearly} and in an {f:understandable} way.
+S | Tôi học ở một trường đại học có khuôn viên rất rộng. | I study at a university {g:which|that} {v:has} a very {c:large campus|spacious campus}.
+S | Có một quán phở gần nhà tôi mà tôi thường ăn sáng ở đó. | There is a pho restaurant near my house {g:where} I often {c:have breakfast}.
+S | Tôi ngưỡng mộ những người dám theo đuổi ước mơ của mình. | I admire people {g:who} {c:dare to} {c:pursue their dreams|follow their dreams}.
+S | Gần đây tôi đã đọc một cuốn sách nói về cách quản lý thời gian hiệu quả. | Recently I {v:read|have read} a book {g:which|that} {v:talks|is} about how to {c:manage time} {f:effectively}.
+S | Tôi đã gặp một tình nguyện viên, người đã dành nhiều năm giúp đỡ trẻ em vùng khó khăn. | I {v:met} a volunteer who {v:had spent|has spent} many years helping children in {c:disadvantaged areas|remote areas}.
+
+## conditionals | Câu điều kiện loại 0, 1, 2
+@f Loại 0 (sự thật chung): If + S + V (hiện tại), S + V (hiện tại).
+@f Loại 1 (có thể xảy ra): If + S + V (hiện tại), S + will / can / may + V.   Unless = If … not.
+@f Loại 2 (giả định, khó xảy ra ở hiện tại): If + S + V2/ed (were), S + would / could + V.
+@n Không dùng "will" trong vế If: If the government invests … (không viết "will invest").
+@n Loại 2 dùng "were" cho mọi chủ ngữ: If I were …, If the city were …
+@e If people eat more vegetables, they will reduce the risk of many diseases.
+@e If cars were banned from city centres, the streets would be much quieter.
+W | Nếu chính phủ miễn học phí, nhiều trẻ em hơn sẽ có thể đến trường. | If the government {c:provides free education}, more children {v:will be able to} {c:attend school}.
+W | Nếu đại học miễn phí, nhiều sinh viên hơn sẽ theo đuổi giáo dục bậc cao. | If university {v:were|was} free, many more students {v:would pursue} {c:higher education}.
+W | Nếu con người không ngủ đủ giấc, khả năng tập trung của họ giảm xuống. | If people {v:do not get|don't get} {c:enough sleep}, their {c:ability to concentrate} {v:decreases|declines}.
+W | Nếu các thành phố không giảm lượng xe cá nhân, tắc nghẽn giao thông sẽ trở nên tồi tệ hơn. | If cities {v:do not reduce|don't reduce} the number of private cars, {c:traffic congestion} {v:will get|will become} {f:worse}.
+W | Nếu người trẻ đi làm ngay sau cấp ba, họ sẽ trở nên độc lập về tài chính sớm hơn. | If young people {c:enter the workforce} straight after high school, they {v:will become} {c:financially independent} {f:earlier}.
+W | Nếu tôi là chính phủ, tôi sẽ đầu tư nhiều hơn vào hệ thống y tế công. | If I {v:were} the government, I {v:would invest} more in the {c:public healthcare system}.
+W | Trừ khi chúng ta hành động ngay, biến đổi khí hậu sẽ gây ra những hậu quả nghiêm trọng. | {g:Unless} we {c:take action} now, {c:climate change} {v:will have|will cause} {c:serious consequences}.
+W | Nếu nước được đun nóng đến 100 độ C, nó sôi. | If water {v:is heated} to 100 degrees Celsius, it {v:boils}.
+W | Nếu trẻ em đọc sách mỗi ngày, vốn từ vựng của chúng sẽ được cải thiện đáng kể. | If children {v:read} books every day, their {f:vocabulary} {v:will improve} {f:significantly|considerably}.
+W | Nếu các công ty cho phép làm việc linh hoạt, nhân viên sẽ cân bằng công việc và cuộc sống tốt hơn. | If companies {v:allow} {c:flexible working|flexible working hours}, employees {v:will achieve} a better {c:work-life balance}.
+W | Nếu mọi người sử dụng phương tiện công cộng thường xuyên hơn, chất lượng không khí sẽ được cải thiện. | If people {v:used} public transport more {f:frequently|often}, {c:air quality} {v:would improve}.
+W | Nếu học sinh chỉ học lý thuyết, các em sẽ thiếu kỹ năng thực tế. | If students only {v:study} theory, they {v:will lack} {c:practical skills}.
+W | Nếu chính phủ tăng thuế thuốc lá, ít người hút thuốc hơn. | If the government {c:raises taxes on} cigarettes, {f:fewer} people {v:will smoke}.
+W | Nếu không có công nghệ hiện đại, cuộc sống của chúng ta sẽ kém tiện nghi hơn nhiều. | If there {v:were} no modern technology, our lives {v:would be} much less {f:convenient|comfortable}.
+W | Nếu cha mẹ dành nhiều thời gian hơn cho con cái, trẻ sẽ ít phụ thuộc vào thiết bị điện tử. | If parents {v:spend} more time with their children, kids {v:will be} less {c:dependent on} {c:electronic devices}.
+W | Nếu thực vật không được tưới nước, chúng chết. | If plants {v:are not watered|aren't watered}, they {v:die}.
+W | Nếu người lao động không cập nhật kỹ năng, họ có thể bị máy móc thay thế. | If workers {v:do not update|don't update} their skills, they {v:may be replaced|could be replaced|will be replaced} by machines.
+W | Nếu tất cả trường học dạy kỹ năng sống, học sinh sẽ tự tin hơn khi bước vào đời. | If all schools {v:taught} {c:life skills}, students {v:would be} more {f:confident} when they {c:enter adult life|start their adult lives}.
+W | Nếu chính phủ không kiểm soát giá nhà, nhiều gia đình trẻ sẽ không đủ khả năng mua nhà. | If the government {v:does not control|doesn't control} {c:house prices|housing prices}, many young families {v:will not be able to|won't be able to} {c:afford} a home.
+W | Nếu du lịch không được quản lý tốt, nó có thể gây hại cho môi trường địa phương. | If tourism {v:is not managed|isn't managed} {f:properly|well}, it {v:can damage|may damage|can harm} the {c:local environment}.
+W | Nếu các quốc gia hợp tác với nhau, họ có thể giải quyết vấn đề ô nhiễm hiệu quả hơn. | If countries {c:cooperate with|work together with} each other, they {v:can tackle|will be able to tackle} pollution more {f:effectively}.
+W | Nếu mọi người tái chế nhiều hơn, lượng rác thải ra bãi chôn lấp sẽ giảm. | If people {v:recycled} more, the amount of waste sent to {c:landfill|landfill sites} {v:would fall|would decrease}.
+W | Nếu bạn nung nóng kim loại, nó nở ra. | If you {v:heat} metal, it {v:expands}.
+W | Nếu sinh viên làm thêm quá nhiều giờ, việc học của họ sẽ bị ảnh hưởng. | If students {v:work} too many hours, their studies {v:will suffer|will be affected}.
+W | Trừ khi người dân thay đổi thói quen ăn uống, tỷ lệ béo phì sẽ tiếp tục tăng. | {g:Unless} people {c:change their eating habits}, {c:obesity rates} {v:will continue} to rise.
+S | Nếu tôi có nhiều thời gian rảnh hơn, tôi sẽ học thêm một ngoại ngữ. | If I {v:had} more {c:free time}, I {v:would learn|would take up} another {c:foreign language}.
+S | Nếu trời mưa vào cuối tuần, tôi thường ở nhà xem phim. | If it {v:rains} at the weekend, I usually {c:stay at home|stay in} and watch films.
+S | Nếu tôi trúng xổ số, tôi sẽ đi du lịch vòng quanh thế giới. | If I {c:won the lottery}, I {v:would travel} around the world.
+S | Nếu tôi đạt 6.5 IELTS, tôi sẽ nộp đơn xin học bổng. | If I {v:get|achieve} 6.5 in IELTS, I {v:will apply} for a {f:scholarship}.
+S | Nếu tôi sống ở nông thôn, cuộc sống của tôi sẽ yên bình hơn nhưng kém tiện nghi hơn. | If I {v:lived} in the countryside, my life {v:would be} more {f:peaceful} but less convenient.
+S | Nếu tôi không uống cà phê vào buổi sáng, tôi cảm thấy buồn ngủ cả ngày. | If I {v:don't drink|do not drink} coffee in the morning, I {v:feel} {f:sleepy} all day.
+S | Nếu tôi có thể thay đổi một điều ở thành phố của mình, tôi sẽ giảm tiếng ồn giao thông. | If I {v:could} change one thing about my city, I {v:would reduce} the {c:traffic noise}.
+S | Nếu bạn ghé thăm quê tôi, bạn sẽ được thưởng thức nhiều món ăn đặc sản. | If you {v:visit} my hometown, you {v:will be able to} {c:enjoy|try} many {c:local specialities|local specialties}.
+S | Nếu tôi là bạn, tôi sẽ dành nhiều thời gian hơn để luyện nói. | If I {v:were} you, I {v:would spend} more time {v:practising|practicing} speaking.
+S | Nếu tôi không bận, tôi sẽ tham gia buổi tình nguyện vào cuối tuần này. | If I {v:am not} busy, I {v:will join|will take part in} the {c:volunteer event} this weekend.
+S | Nếu tôi có đủ tiền, tôi sẽ mua một chiếc máy tính mạnh hơn để học lập trình. | If I {v:had} enough money, I {v:would buy} a more {f:powerful} computer to {c:learn programming}.
+S | Trừ khi tôi đặt báo thức, tôi thường dậy muộn vào cuối tuần. | {g:Unless} I {c:set an alarm}, I usually {c:wake up late|oversleep} at weekends.
+S | Nếu được chọn một nghề khác, tôi sẽ trở thành giáo viên. | If I {v:could} choose another {f:career|profession}, I {v:would become} a teacher.
+S | Nếu tôi gặp khó khăn trong học tập, tôi thường nhờ bạn bè giúp đỡ. | If I {c:have difficulty with|have trouble with} my studies, I usually {c:ask} my friends {c:for help}.
+S | Nếu tôi có cơ hội, tôi sẽ đi du học ở Úc. | If I {v:had} the chance, I {v:would study} {f:abroad} in Australia.
+
+## gerund | Danh động từ & động từ nguyên mẫu (V-ing / to V)
+@f V-ing làm chủ ngữ: Swimming regularly keeps you healthy.
+@f Giới từ + V-ing: be interested in / be good at / instead of / by / without + V-ing
+@f V + V-ing: enjoy, avoid, consider, suggest, spend time, stop, keep, mind …
+@f V + to V: want, decide, plan, need, refuse, afford, manage, hope, tend …
+@f It is + adj + (for sb) + to V: It is essential for students to learn …
+@n Sau giới từ luôn là V-ing: look forward to meeting (không viết "to meet").
+@e Volunteering in the community can help teenagers become more responsible.
+@e It is important for children to learn how to manage money.
+W | Du học có thể mở rộng tầm nhìn của sinh viên. | {v:Studying} {f:abroad} can {c:broaden} students' {c:horizons}.
+W | Việc học suốt đời giúp con người thích nghi với những thay đổi trong xã hội. | {v:Learning} {c:throughout life|lifelong} helps people {c:adapt to} changes in society.
+W | Điều cần thiết là người trẻ phải phát triển tư duy phản biện. | It is {f:essential} for young people {v:to develop} {c:critical thinking} skills.
+W | Nhiều người tránh sử dụng phương tiện công cộng vì nó không thuận tiện. | Many people {c:avoid} {v:using} public transport because it is {f:inconvenient}.
+W | Tập thể dục thường xuyên làm giảm nguy cơ mắc bệnh tim. | {v:Exercising|Doing exercise} {f:regularly} {c:reduces the risk of|lowers the risk of} {c:heart disease}.
+W | Chính phủ nên cân nhắc việc giảm thuế cho những doanh nghiệp nhỏ. | The government should {c:consider} {v:reducing|cutting} taxes for {c:small businesses}.
+W | Nhiều gia đình không đủ khả năng gửi con đến các trường tư thục. | Many families cannot {c:afford} {v:to send} their children to {c:private schools}.
+W | Thay vì lái xe đi làm, mọi người nên đi xe đạp để bảo vệ môi trường. | Instead of {v:driving} to work, people should {c:cycle|ride a bicycle} to {c:protect the environment}.
+W | Học sinh có thể cải thiện kỹ năng viết bằng cách đọc nhiều sách hơn. | Students can {c:improve their writing skills} by {v:reading} more books.
+W | Việc dành quá nhiều thời gian trên mạng xã hội có thể ảnh hưởng đến sức khỏe tinh thần. | {v:Spending} too much time on social media can {c:affect|harm} people's {c:mental health}.
+W | Nhiều sinh viên quyết định làm thêm để giảm gánh nặng tài chính cho gia đình. | Many students {c:decide} {v:to work} part-time to {c:ease|reduce} the {c:financial burden} on their families.
+W | Rất khó để người cao tuổi học cách sử dụng công nghệ mới. | It is {f:difficult|hard} for elderly people {v:to learn} how {v:to use} new technology.
+W | Các công ty có xu hướng tuyển những ứng viên có kinh nghiệm làm việc. | Companies {c:tend to} {v:recruit|hire} {f:applicants|candidates} with {c:work experience}.
+W | Tái chế rác thải giúp tiết kiệm tài nguyên thiên nhiên. | {v:Recycling} waste helps {c:conserve|save} {c:natural resources}.
+W | Nhiều người trẻ mong muốn sở hữu nhà riêng trước tuổi ba mươi. | Many young people {c:hope|wish} {v:to own} their own home before the {c:age of} thirty.
+W | Cha mẹ nên khuyến khích con cái tham gia các hoạt động thể thao. | Parents should {c:encourage} their children {v:to take part in|to participate in} {c:sports activities}.
+W | Không có gì sai khi người trẻ dành thời gian đi du lịch trước khi đi làm. | There is nothing wrong with young people {v:spending} time {v:travelling|traveling} before they {c:start work|start working}.
+W | Ăn quá nhiều đồ ăn nhanh có thể dẫn đến béo phì. | {v:Eating} too much {c:fast food|junk food} can {c:lead to|result in} {f:obesity}.
+W | Chính phủ cần đưa ra những biện pháp để giảm tỷ lệ thất nghiệp. | The government needs {v:to introduce|to implement} {c:measures} {v:to reduce} the {c:unemployment rate}.
+W | Việc học một ngôn ngữ thứ hai mở ra nhiều cơ hội nghề nghiệp. | {v:Learning} a {c:second language} {c:opens up} many {c:career opportunities}.
+W | Nhiều nhân viên từ chối làm thêm giờ mà không được trả lương. | Many employees {c:refuse} {v:to work} {c:overtime} without {v:being paid}.
+W | Mọi người nên ngừng sử dụng túi ni lông để giảm rác thải nhựa. | People should {c:stop} {v:using} plastic bags to {c:reduce plastic waste}.
+W | Việc làm việc nhóm giúp học sinh học cách tôn trọng ý kiến của người khác. | {v:Working} in groups helps students learn {v:to respect|how to respect} other people's {f:opinions}.
+W | Chính phủ nên tập trung vào việc tạo thêm việc làm ở các vùng nông thôn. | The government should {c:focus on} {v:creating} more {c:jobs|employment opportunities} in {f:rural} areas.
+W | Việc phụ thuộc quá nhiều vào công nghệ có thể làm giảm khả năng giao tiếp trực tiếp. | {v:Relying} too much on technology can {c:weaken|reduce} people's {c:face-to-face communication} skills.
+S | Tôi rất thích đọc sách trước khi đi ngủ. | I really {c:enjoy} {v:reading} books before {c:going to bed}.
+S | Tôi đang mong được gặp lại bạn bè cũ vào dịp Tết. | I am {c:looking forward to} {v:seeing|meeting} my old friends again during Tet.
+S | Tôi giỏi trong việc sắp xếp thời gian học tập. | I am {c:good at} {v:organising|organizing|managing} my {c:study time}.
+S | Tôi dự định học thạc sĩ sau khi tốt nghiệp. | I {c:plan} {v:to do} a master's degree after I {v:graduate}.
+S | Tôi thường dành khoảng hai tiếng mỗi ngày để học tiếng Anh. | I usually {c:spend} about two hours a day {v:studying} English.
+S | Tôi không ngại làm việc vào cuối tuần nếu cần thiết. | I don't {c:mind} {v:working} at weekends if {f:necessary}.
+S | Tôi đã quyết định bỏ thói quen thức khuya. | I {v:have decided|decided} {v:to give up|to break} the {c:habit} of {v:staying up late}.
+S | Tôi rất hứng thú với việc tìm hiểu về các nền văn hóa khác. | I am very {c:interested in} {v:learning} about other {f:cultures}.
+S | Đi bộ trong công viên giúp tôi giải tỏa căng thẳng. | {v:Walking} in the park helps me {c:relieve stress|reduce stress}.
+S | Tôi muốn học cách nấu những món ăn truyền thống của Việt Nam. | I would like {v:to learn} how {v:to cook} {c:traditional dishes|traditional Vietnamese dishes}.
+S | Tôi đã cố gắng hoàn thành bài tập trước hạn chót. | I {v:managed} {v:to finish|to complete} the assignment before the {c:deadline}.
+S | Đối với tôi, nghe podcast là cách tốt nhất để cải thiện kỹ năng nghe. | For me, {v:listening} to podcasts is the best way {v:to improve} my {c:listening skills}.
+S | Tôi đã tránh ăn đồ ngọt từ tháng trước. | I {v:have avoided|have been avoiding} {v:eating} sweets since last month.
+S | Tôi có thói quen viết nhật ký mỗi tối. | I am {c:in the habit of} {v:writing} in my {c:diary|journal} every evening.
+S | Tôi luôn cố gắng không trì hoãn công việc để sau này không bị căng thẳng. | I always try {v:not to put off|not to delay} my {c:work|tasks} so that I do not feel {f:stressed} later.
+
+## participle | Mệnh đề phân từ (By + V-ing, V-ing, V3/ed, Having + V3)
+@f By + V-ing, S + V. (cách thức: bằng cách …)
+@f V-ing …, S + V. (hai hành động cùng chủ ngữ, chủ động)
+@f V3/ed …, S + V. (bị động: Built in 1990, the bridge …)
+@f Having + V3 …, S + V. (hành động xảy ra trước)
+@n Chủ ngữ của vế chính phải là người/vật làm hành động trong cụm phân từ.
+@n Sai: "By recycling paper, trees can be saved." → Đúng: "By recycling paper, we can save trees."
+@e By offering scholarships, universities can attract talented students from poor areas.
+@e Having finished the project, the team took a short break.
+W | Bằng cách cung cấp giáo dục miễn phí, chính phủ có thể giảm bất bình đẳng. | By {v:providing} {c:free education}, governments can {c:reduce inequality}.
+W | Sau khi hoàn thành bằng đại học, sinh viên tốt nghiệp thường tìm việc ở các thành phố lớn. | {v:Having completed} their {f:degrees}, {f:graduates} often {c:look for jobs} in big cities.
+W | Bằng cách làm thêm, sinh viên có thể tích lũy kinh nghiệm và kiếm thêm thu nhập. | By {v:working} part-time, students can {c:gain experience} and {c:earn extra income|earn extra money}.
+W | Được xây dựng vào thế kỷ 19, nhà ga này hiện là một điểm du lịch nổi tiếng. | {v:Built|Constructed} in the 19th century, this station is now a {f:popular|famous} {c:tourist attraction}.
+W | Đối mặt với chi phí sinh hoạt tăng cao, nhiều gia đình phải cắt giảm chi tiêu. | {v:Faced} with the {c:rising cost of living}, many families have to {c:cut back on|reduce} their {f:spending}.
+W | Bằng cách đánh thuế đồ uống có đường, chính phủ có thể khuyến khích người dân ăn uống lành mạnh hơn. | By {v:taxing} {c:sugary drinks}, the government can {c:encourage} people to eat more {f:healthily}.
+W | Sử dụng điện thoại thông minh, học sinh có thể tiếp cận một lượng thông tin khổng lồ. | {v:Using} smartphones, students can {c:access} a {c:vast amount of|huge amount of} information.
+W | Được thiết kế cho người khuyết tật, những tòa nhà này có lối đi riêng cho xe lăn. | {v:Designed} for people with {f:disabilities}, these buildings have {c:separate access|special access} for wheelchairs.
+W | Sau khi mất việc, nhiều người lao động phải học kỹ năng mới để tìm công việc khác. | {v:Having lost} their jobs, many workers have to {c:acquire|learn} new skills to {c:find another job|find new jobs}.
+W | Bằng cách trồng thêm cây xanh, các thành phố có thể giảm nhiệt độ vào mùa hè. | By {v:planting} more trees, cities can {c:lower|reduce} {f:temperatures} in summer.
+W | Bị ảnh hưởng bởi quảng cáo, giới trẻ thường mua những thứ họ không thực sự cần. | {v:Influenced|Affected} by advertising, young people often buy things they do not {c:genuinely need|really need}.
+W | Khi sống xa gia đình, sinh viên học được cách tự lập. | {v:Living} away from their families, students learn {v:to become|how to become} {f:independent|self-reliant}.
+W | Bằng cách áp dụng công nghệ mới, các công ty có thể tăng năng suất lao động. | By {v:adopting|applying} new technology, companies can {c:boost productivity|increase productivity}.
+W | Được trả lương cao hơn, nhân viên thường có động lực làm việc chăm chỉ hơn. | {v:Paid} {c:higher salaries}, employees are usually more {f:motivated} to work hard.
+W | Nhận ra tầm quan trọng của giáo dục, nhiều phụ huynh đầu tư mạnh vào việc học của con. | {v:Realising|Realizing} the {f:importance} of education, many parents {c:invest heavily in} their children's studies.
+W | Bằng cách hạn chế xe cá nhân trong trung tâm thành phố, chính quyền có thể cải thiện chất lượng không khí. | By {v:restricting|limiting} private cars in the city centre, the authorities can {c:improve air quality}.
+W | Sau khi nghiên cứu vấn đề này, các nhà khoa học kết luận rằng đồ ăn nhanh gây hại cho sức khỏe. | {v:Having studied|Having researched} this issue, scientists {v:concluded|have concluded} that fast food {c:is harmful to|is bad for} health.
+W | Được giáo dục tốt, công dân có khả năng đưa ra quyết định sáng suốt hơn. | Well {v:educated}, citizens are more {c:capable of} {c:making informed decisions|making wise decisions}.
+W | Làm việc từ xa, nhân viên có thể tiết kiệm thời gian đi lại mỗi ngày. | {v:Working} {f:remotely}, employees can {c:save time} on their {c:daily commute}.
+W | Bằng cách tổ chức các khóa học miễn phí, chính quyền địa phương có thể giúp người già hòa nhập với xã hội số. | By {v:organising|organizing|offering} free courses, {c:local authorities} can help older people {c:keep up with|adapt to} the {f:digital} world.
+W | Bị ô nhiễm nặng nề, nhiều con sông không còn an toàn để bơi. | {c:Heavily|Severely} {v:polluted}, many rivers are no longer {f:safe} for swimming.
+W | Tiếp xúc với nhiều nền văn hóa, du học sinh trở nên cởi mở hơn. | {v:Exposed} to many {f:cultures}, international students become more {c:open-minded}.
+W | Bằng cách hợp tác với các trường đại học, doanh nghiệp có thể tuyển được nhân tài. | By {v:cooperating|collaborating|working} with universities, businesses can {c:attract talent|recruit talented graduates}.
+W | Sau khi tiết kiệm đủ tiền, nhiều người trẻ quyết định khởi nghiệp. | {v:Having saved} enough money, many young people decide {v:to start} their own {f:businesses}.
+W | Được hỗ trợ bởi chính phủ, các doanh nghiệp nhỏ có thể vượt qua khó khăn kinh tế. | {v:Supported} by the government, small businesses can {c:overcome} {c:economic difficulties|financial difficulties}.
+S | Lớn lên ở một thị trấn nhỏ, tôi luôn thích sự yên tĩnh. | {v:Growing up|Having grown up} in a small town, I have always {c:appreciated|enjoyed} {f:peace and quiet|the quietness}.
+S | Bằng cách luyện tập mỗi ngày, tôi đã cải thiện khả năng nói tiếng Anh. | By {v:practising|practicing} every day, I {v:have improved} my {c:speaking skills|spoken English}.
+S | Sau khi xem bộ phim đó, tôi quyết định đến thăm Nhật Bản. | {v:Having watched|Having seen} that film, I {v:decided} {v:to visit} Japan.
+S | Được bạn bè giới thiệu, tôi bắt đầu tham gia câu lạc bộ tình nguyện. | {v:Introduced|Recommended} by my friends, I {v:started} {v:joining|to join} a {c:volunteer club}.
+S | Ngồi bên cửa sổ, tôi thường ngắm mưa và nghe nhạc. | {v:Sitting} by the window, I often watch the rain and {c:listen to music}.
+S | Bằng cách ghi chép chi tiêu, tôi có thể kiểm soát tài chính cá nhân tốt hơn. | By {v:keeping track of|recording} my {f:spending|expenses}, I can {c:manage my personal finances|control my finances} better.
+S | Cảm thấy mệt mỏi sau một ngày dài, tôi thường tắm nước ấm để thư giãn. | {v:Feeling} {f:exhausted|tired} after a long day, I usually {c:take a warm shower|have a warm bath} to relax.
+S | Sau khi học xong cấp ba, tôi chuyển đến Hà Nội để học đại học. | {v:Having finished|Having completed} high school, I {v:moved} to Hanoi to {c:go to university|attend university}.
+S | Được tặng vào ngày sinh nhật, chiếc đồng hồ này có ý nghĩa đặc biệt với tôi. | {v:Given} to me on my birthday, this watch {c:means a lot to me|has special meaning for me}.
+S | Bằng cách nói chuyện với người nước ngoài, tôi đã trở nên tự tin hơn. | By {v:talking|chatting} with foreigners, I {v:have become} more {f:confident}.
+S | Đi bộ quanh hồ Hoàn Kiếm, bạn có thể cảm nhận được nhịp sống của Hà Nội. | {v:Walking} around Hoan Kiem Lake, you can {c:get a feel for|experience} the {c:pace of life} in Hanoi.
+S | Sau khi làm việc tình nguyện, tôi hiểu hơn về những khó khăn của trẻ em vùng sâu. | {v:Having done|Having worked as} {c:voluntary work|a volunteer}, I {v:understand} more about the {f:difficulties|hardships} of children in {c:remote areas}.
+S | Được làm từ gỗ, chiếc bàn học của tôi rất chắc chắn. | {v:Made} of wood, my desk is very {f:sturdy|solid}.
+S | Bằng cách thức dậy sớm, tôi có nhiều thời gian hơn để chuẩn bị cho một ngày mới. | By {v:getting up|waking up} early, I {v:have} more time to {c:get ready for|prepare for} the day.
+S | Không biết nói tiếng địa phương, tôi đã dùng ứng dụng dịch để hỏi đường. | Not {v:knowing} the {c:local language}, I {v:used} a translation app to {c:ask for directions}.
+
+## notonly | Not only … but also
+@f S + not only + V1 + but also + V2.
+@f S + V + not only + N1 + but also + N2.
+@f Not only + trợ động từ + S + V, but S + also + V. (đảo ngữ – nâng cao)
+@n Hai vế sau "not only" và "but also" phải cùng loại từ (V – V, N – N, adj – adj).
+@n Đảo ngữ: Not only does exercise build muscles, but it also … (thêm does / do / is / can …)
+@e Gardening not only reduces stress but also provides fresh vegetables.
+@e Not only does reading improve vocabulary, but it also stimulates imagination.
+W | Giáo dục miễn phí không chỉ mang lại lợi ích cho học sinh mà còn đóng góp vào sự phát triển kinh tế. | {c:Free education} not only {v:benefits} students but also {c:contributes to} {c:economic development|economic growth}.
+W | Phương tiện công cộng không chỉ giảm tắc nghẽn giao thông mà còn cắt giảm khí thải. | Public transport not only {c:reduces traffic congestion} but also {c:cuts emissions|reduces emissions}.
+W | Không chỉ công nghệ giúp tiết kiệm thời gian, mà nó còn giúp tăng năng suất. | Not only {g:does} technology {c:save time}, but it also {c:boosts productivity|increases productivity}.
+W | Tập thể dục không chỉ tốt cho sức khỏe thể chất mà còn cho sức khỏe tinh thần. | Exercise is not only {c:good for} {c:physical health} but also for {c:mental health|mental wellbeing}.
+W | Việc làm thêm không chỉ giúp sinh viên kiếm tiền mà còn rèn luyện kỹ năng quản lý thời gian. | Part-time work not only helps students {c:earn money} but also {c:develops|improves} their {c:time management skills}.
+W | Du lịch không chỉ tạo việc làm cho người dân địa phương mà còn quảng bá văn hóa của đất nước. | Tourism not only {c:creates jobs} for {c:local people|local residents} but also {c:promotes} the country's {f:culture}.
+W | Ô nhiễm không khí không chỉ gây hại cho con người mà còn cho động vật. | {c:Air pollution} is not only {f:harmful} to humans but also to animals.
+W | Học trực tuyến không chỉ linh hoạt mà còn tiết kiệm chi phí. | Online learning is not only {f:flexible} but also {c:cost-effective}.
+W | Không chỉ người trẻ dùng mạng xã hội, mà người già cũng ngày càng sử dụng nó nhiều hơn. | Not only {g:do} young people use social media, but older people also {v:use} it {f:increasingly} often.
+W | Năng lượng mặt trời không chỉ thân thiện với môi trường mà còn giúp giảm hóa đơn tiền điện. | {c:Solar power|Solar energy} is not only {c:environmentally friendly} but also helps {c:reduce electricity bills}.
+W | Bằng đại học không chỉ mở ra cơ hội việc làm mà còn giúp người lao động có mức lương cao hơn. | A university degree not only {c:opens up} {c:job opportunities} but also helps workers {c:earn higher salaries}.
+W | Các thành phố lớn không chỉ đông đúc mà còn ồn ào. | Big cities are not only {f:crowded|overcrowded} but also {f:noisy}.
+W | Đọc sách không chỉ mở rộng kiến thức mà còn cải thiện khả năng tập trung. | Reading not only {c:broadens} our {f:knowledge} but also {v:improves} our {c:concentration|ability to concentrate}.
+W | Chính phủ không chỉ nên xây thêm bệnh viện mà còn nên đào tạo thêm bác sĩ. | The government should not only {c:build more hospitals} but also {v:train} more {f:doctors|medical staff}.
+W | Không chỉ việc hút thuốc gây hại cho người hút, mà nó còn ảnh hưởng đến những người xung quanh. | Not only {g:does} smoking {c:do harm to|harm} smokers, but it also {v:affects} the people {c:around them}.
+W | Thực phẩm hữu cơ không chỉ đắt hơn mà còn khó tìm hơn ở các vùng nông thôn. | {c:Organic food} is not only more {f:expensive} but also {f:harder} to find in rural areas.
+W | Việc làm việc từ xa không chỉ giúp nhân viên tiết kiệm thời gian mà còn giảm chi phí văn phòng cho công ty. | Remote working not only {c:saves} employees {f:time} but also {v:reduces} {c:office costs|operating costs} for companies.
+W | Người cao tuổi không chỉ cần sự chăm sóc y tế mà còn cần sự quan tâm về tinh thần. | Elderly people need not only {c:medical care} but also {c:emotional support}.
+W | Không chỉ trường học có trách nhiệm giáo dục trẻ em, mà cha mẹ cũng đóng vai trò quan trọng. | Not only {g:are} schools {c:responsible for} educating children, but parents also {c:play an important role|play a vital role}.
+W | Tái chế không chỉ giảm lượng rác thải mà còn tiết kiệm năng lượng. | Recycling not only {c:reduces waste} but also {c:saves energy}.
+W | Việc học ngoại ngữ không chỉ hữu ích cho công việc mà còn cho việc đi du lịch. | Learning a foreign language is not only {f:useful} for work but also for {v:travelling|traveling}.
+W | Quảng cáo không chỉ cung cấp thông tin mà còn có thể thao túng hành vi người tiêu dùng. | Advertising not only {c:provides information} but can also {c:manipulate|influence} {c:consumer behaviour|consumer behavior}.
+W | Nhà ở giá rẻ không chỉ giúp người thu nhập thấp mà còn giảm tình trạng vô gia cư. | {c:Affordable housing} not only helps {c:low-income earners|low-income families} but also {v:reduces} {f:homelessness}.
+W | Không chỉ trẻ em được hưởng lợi từ việc chơi thể thao, mà người lớn cũng vậy. | Not only {g:do} children {c:benefit from} {v:playing} sports, but adults {v:do} too.
+W | Trí tuệ nhân tạo không chỉ thay đổi cách chúng ta làm việc mà còn thay đổi cách chúng ta học. | {c:Artificial intelligence} is not only {v:changing} the way we work but also the way we {v:learn}.
+S | Mẹ tôi không chỉ là một người mẹ tuyệt vời mà còn là người bạn thân nhất của tôi. | My mother is not only a {f:wonderful} mother but also my {c:best friend|closest friend}.
+S | Tôi không chỉ thích nấu ăn mà còn thích chụp ảnh món ăn. | I not only {c:enjoy} {v:cooking} but also {v:taking} photos of food.
+S | Chiếc laptop này không chỉ nhẹ mà còn có thời lượng pin rất dài. | This laptop is not only {f:lightweight|light} but also has a very long {c:battery life}.
+S | Quê tôi không chỉ nổi tiếng với cảnh đẹp mà còn với ẩm thực địa phương. | My hometown is not only {c:famous for|well known for} its {c:beautiful scenery} but also for its {c:local cuisine|local food}.
+S | Bạn tôi không chỉ học giỏi mà còn chơi thể thao rất hay. | My friend is not only a {f:bright|good} student but also {c:good at} sports.
+S | Chuyến đi đó không chỉ thú vị mà còn giúp tôi hiểu thêm về lịch sử Việt Nam. | That trip was not only {f:enjoyable|interesting} but also helped me {c:learn more about} Vietnamese {f:history}.
+S | Âm nhạc không chỉ giúp tôi thư giãn mà còn giúp tôi tập trung khi học. | Music not only helps me {f:relax} but also helps me {c:focus|concentrate} when I {v:study}.
+S | Người tình nguyện viên đó không chỉ dạy trẻ em đọc viết mà còn quyên góp quần áo cho chúng. | That volunteer not only {v:teaches|taught} children to read and write but also {c:donates|donated} clothes to them.
+S | Tôi không chỉ dùng điện thoại để giải trí mà còn để học từ vựng. | I use my phone not only for {f:entertainment} but also for {v:learning} {f:vocabulary}.
+S | Không chỉ tôi thích món phở, mà cả gia đình tôi cũng vậy. | Not only {g:do} I {c:love} pho, but my whole family {v:does} too.
+S | Thư viện trường tôi không chỉ rộng rãi mà còn rất yên tĩnh. | My university library is not only {f:spacious} but also very {f:quiet|peaceful}.
+S | Công việc tình nguyện không chỉ giúp đỡ người khác mà còn khiến tôi cảm thấy hạnh phúc hơn. | {c:Voluntary work} not only {c:helps others} but also makes me feel more {f:fulfilled|satisfied}.
+S | Tôi không chỉ muốn cải thiện tiếng Anh mà còn muốn học thêm tiếng Trung. | I not only want {v:to improve} my English but also {v:to learn|want to learn} Chinese.
+S | Hà Nội không chỉ có nhiều di tích lịch sử mà còn có nhiều quán cà phê độc đáo. | Hanoi not only {v:has} many {c:historical sites|historic sites} but also many {f:unique} cafés.
+S | Đi xe đạp không chỉ rẻ mà còn giúp tôi giữ dáng. | Cycling is not only {f:cheap|inexpensive} but also helps me {c:keep fit|stay in shape}.
+
+## sothat | So … that / Such … that
+@f S + be + so + adj + that + S + V.     S + V + so + adv + that + S + V.
+@f S + V + such + (a/an) + adj + N + that + S + V.
+@f so many / so much + N + that …
+@n "so" đi với tính từ / trạng từ; "such" đi với cụm danh từ.
+@n Đừng nhầm với "so that" (để mà) ở cấu trúc câu phức.
+@e The lecture was so boring that several students fell asleep.
+@e It was such a popular concert that the tickets sold out in an hour.
+W | Học phí đắt đến mức nhiều sinh viên không đủ khả năng học đại học. | Tuition fees are {g:so} {f:expensive} that many students cannot {c:afford} {c:university education}.
+W | Đó là một gánh nặng tài chính lớn đến mức gia đình phải bán nhà. | It was {g:such} a {c:heavy financial burden} that the family {v:had to} sell their house.
+W | Giao thông vào giờ cao điểm đông đến mức nhiều người mất hơn một tiếng để đi làm. | Traffic during {c:rush hour|peak hours} is {g:so} {f:heavy} that many people {v:spend|take} over an hour {v:getting|to get} to work.
+W | Công nghệ phát triển nhanh đến mức kỹ năng của người lao động nhanh chóng trở nên lỗi thời. | Technology {v:develops|is developing} {g:so} {f:rapidly|quickly} that workers' skills quickly {c:become outdated|become obsolete}.
+W | Ô nhiễm không khí ở một số thành phố nghiêm trọng đến mức người dân phải đeo khẩu trang. | Air pollution in some cities is {g:so} {f:severe|serious} that residents {v:have to} {c:wear face masks|wear masks}.
+W | Có quá nhiều thông tin trên mạng đến mức học sinh khó phân biệt đúng sai. | There is {g:so} much information online that students {c:find it difficult to|struggle to} {c:distinguish between} true and false.
+W | Giá nhà ở thành phố cao đến mức người trẻ phải thuê nhà nhiều năm. | {c:Housing prices} in the city are {g:so} high that young people {v:have to} {c:rent} for many years.
+W | Đó là một vấn đề phức tạp đến mức chính phủ không thể tự mình giải quyết. | It is {g:such} a {f:complex|complicated} problem that the government cannot {c:solve|tackle} it {c:on its own|alone}.
+W | Nhiều học sinh bị áp lực thi cử nặng nề đến mức các em bị căng thẳng. | Many students {c:are under} {g:such} {c:intense pressure|heavy pressure} from exams that they {v:suffer} from {f:stress}.
+W | Có quá nhiều xe máy trên đường đến mức tai nạn giao thông xảy ra thường xuyên. | There are {g:so} many motorbikes on the roads that {c:traffic accidents|road accidents} {v:happen|occur} {f:frequently}.
+W | Mạng xã hội gây nghiện đến mức một số người dùng nó hàng giờ mỗi ngày. | Social media is {g:so} {f:addictive} that some people {v:use} it for hours {c:every day|a day}.
+W | Đó là một khoản đầu tư lớn đến mức chỉ chính phủ mới có thể chi trả. | It is {g:such} a {c:large investment|huge investment} that only the government can {c:afford it|pay for it}.
+W | Chi phí y tế cao đến mức nhiều gia đình rơi vào cảnh nợ nần. | {c:Medical costs} are {g:so} high that many families {c:fall into debt|get into debt}.
+W | Thành phố phát triển nhanh đến mức cơ sở hạ tầng không theo kịp. | The city has {v:grown|developed} {g:so} {f:rapidly|fast|quickly} that its {f:infrastructure} cannot {c:keep up}.
+W | Thời tiết năm nay khắc nghiệt đến mức nhiều mùa màng bị phá hủy. | The weather this year has been {g:so} {f:extreme|harsh} that many {f:crops} {v:have been destroyed|were destroyed}.
+W | Công việc của bác sĩ căng thẳng đến mức nhiều người bị kiệt sức. | Doctors' work is {g:so} {f:stressful} that many of them {c:suffer from burnout|experience burnout}.
+W | Đó là một cơ hội quý giá đến mức không sinh viên nào muốn bỏ lỡ. | It is {g:such} a {f:valuable} opportunity that no student wants to {c:miss out on|miss} it.
+W | Lượng rác thải nhựa nhiều đến mức các bãi biển bị ô nhiễm nghiêm trọng. | There is {g:so} much {c:plastic waste} that beaches {v:are} {c:severely polluted|heavily polluted}.
+W | Nhiều người bận rộn đến mức họ không có thời gian nấu ăn ở nhà. | Many people are {g:so} busy that they {c:have no time|don't have time} {v:to cook|for cooking} at home.
+W | Đó là những quy định nghiêm khắc đến mức nhiều doanh nghiệp nhỏ phải đóng cửa. | They were {g:such} {f:strict} regulations that many small businesses {v:had to} {c:close down|shut down}.
+W | Lương giáo viên thấp đến mức nhiều người bỏ nghề. | Teachers' salaries are {g:so} low that many {c:leave the profession|quit their jobs}.
+W | Điện thoại thông minh tiện lợi đến mức chúng ta khó có thể sống thiếu chúng. | Smartphones are {g:so} {f:convenient} that it is hard for us to {c:live without} them.
+W | Đó là một ý tưởng sáng tạo đến mức nhiều công ty đã sao chép nó. | It was {g:such} a {f:creative|innovative} idea that many companies {v:copied|have copied} it.
+W | Dân số tăng nhanh đến mức nhiều thành phố thiếu nhà ở. | The population {v:is growing|has grown} {g:so} fast that many cities {c:face a shortage of|suffer from a shortage of} housing.
+W | Các khóa học trực tuyến rẻ đến mức hầu như ai cũng có thể tham gia. | Online courses are {g:so} {f:affordable|cheap} that almost anyone can {c:sign up for|enrol in|enroll in} them.
+S | Bộ phim đó hay đến mức tôi đã xem nó ba lần. | That film was {g:so} {f:good|interesting} that I {v:have watched|watched} it three times.
+S | Tôi mệt đến mức ngủ quên trên xe buýt. | I was {g:so} {f:exhausted|tired} that I {c:fell asleep} on the bus.
+S | Đó là một ngày tuyệt vời đến mức tôi vẫn nhớ từng chi tiết. | It was {g:such} a {f:wonderful|memorable} day that I still {v:remember} every {f:detail}.
+S | Món ăn cay đến mức tôi phải uống rất nhiều nước. | The food was {g:so} {f:spicy} that I {v:had to} drink a lot of water.
+S | Cô ấy là một người tốt bụng đến mức ai cũng quý mến cô ấy. | She is {g:such} a {f:kind-hearted|kind} person that everyone {c:is fond of|likes} her.
+S | Tôi có quá nhiều bài tập đến mức không có thời gian đi chơi. | I have {g:so} much {f:homework} that I {c:have no time|don't have time} to {c:go out|hang out}.
+S | Căn phòng của tôi nhỏ đến mức chỉ vừa một cái giường và một cái bàn. | My room is {g:so} small that it can only {c:fit|hold} a bed and a desk.
+S | Bài kiểm tra khó đến mức nhiều học sinh không làm xong. | The test was {g:so} {f:difficult} that many students {v:could not finish|couldn't finish|did not finish}.
+S | Đó là một chuyến đi thú vị đến mức tôi muốn quay lại đó vào năm sau. | It was {g:such} an {f:exciting|enjoyable} trip that I want to {c:go back} there next year.
+S | Tôi hồi hộp đến mức không thể ngủ được đêm trước kỳ thi. | I was {g:so} {f:nervous|anxious} that I {v:could not sleep|couldn't sleep} the night before the exam.
+S | Chiếc máy tính chạy chậm đến mức tôi phải mua một cái mới. | The computer {v:ran|was running} {g:so} {f:slowly} that I {v:had to} buy a new one.
+S | Thời tiết đẹp đến mức chúng tôi quyết định đi dã ngoại. | The weather was {g:so} nice that we {v:decided} {v:to go} on a {f:picnic}.
+S | Tôi có một người thầy truyền cảm hứng đến mức tôi quyết định theo ngành của thầy. | I had {g:such} an {f:inspiring} teacher that I {v:decided} to {c:follow in his footsteps|study the same field}.
+S | Quán cà phê đó đông đến mức chúng tôi phải đợi gần nửa tiếng. | That café was {g:so} {f:crowded|busy} that we {v:had to} wait for almost {c:half an hour}.
+S | Tôi bận đến mức hiếm khi có thời gian gọi điện cho bạn bè. | I am {g:so} busy that I {f:rarely|seldom} {c:have time to} call my friends.
+
+## despite | Despite / In spite of
+@f Despite / In spite of + N / V-ing, S + V.
+@f Despite / In spite of + the fact that + S + V, S + V.
+@f So sánh: Although + S + V  ↔  Despite + N / V-ing
+@n Không viết "Despite of" và không viết "Despite + S + V".
+@n Đổi Although → Despite: Although it is expensive → Despite its high cost / Despite being expensive.
+@e Despite the heavy rain, thousands of fans attended the match.
+@e In spite of feeling ill, she went to work as usual.
+W | Bất chấp chi phí tài chính, giáo dục miễn phí có thể mang lại lợi ích lâu dài cho xã hội. | {g:Despite|In spite of} the {c:financial costs}, free education can {c:bring long-term benefits} to society.
+W | Mặc dù có ngân sách hạn hẹp, nhiều trường học đã đưa vào giảng dạy các lớp tin học. | {g:Despite|In spite of} {v:having} {c:limited budgets|tight budgets}, many schools {v:have introduced} computer classes.
+W | Mặc dù chi phí sinh hoạt cao, nhiều người trẻ vẫn chọn sống ở thành phố. | {g:Despite|In spite of} the {c:high cost of living}, many young people still choose {v:to live|living} in cities.
+W | Mặc dù có những lợi ích của công nghệ, việc lạm dụng nó có thể gây hại cho trẻ em. | {g:Despite|In spite of} the {f:benefits} of technology, its {f:overuse} can {c:be harmful to|do harm to} children.
+W | Mặc dù làm việc chăm chỉ, nhiều người lao động vẫn không kiếm đủ tiền để mua nhà. | {g:Despite|In spite of} {v:working} hard, many workers still cannot {c:earn enough} to {c:buy a home|buy a house}.
+W | Mặc dù thực tế là năng lượng tái tạo đắt đỏ, nhiều quốc gia vẫn đầu tư vào nó. | Despite {g:the fact that} renewable energy {v:is} expensive, many countries still {c:invest in} it.
+W | Mặc dù có những cảnh báo về sức khỏe, nhiều người vẫn tiếp tục hút thuốc. | {g:Despite|In spite of} {c:health warnings}, many people {v:continue} {v:to smoke|smoking}.
+W | Mặc dù thiếu kinh nghiệm, người trẻ thường có nhiều ý tưởng sáng tạo. | {g:Despite|In spite of} their {c:lack of experience}, young people often have many {f:creative|innovative} ideas.
+W | Mặc dù có nhiều chính sách mới, tỷ lệ thất nghiệp vẫn ở mức cao. | {g:Despite|In spite of} many new {f:policies}, the {c:unemployment rate} {c:remains high}.
+W | Mặc dù được trả lương cao, nhiều nhân viên vẫn cảm thấy không hài lòng với công việc. | {g:Despite|In spite of} {v:being paid} well, many employees still feel {f:dissatisfied|unhappy} with their jobs.
+W | Mặc dù giao thông công cộng đã được cải thiện, nhiều người vẫn thích đi xe máy. | {g:Despite|In spite of} {c:improvements in} public transport, many people still {c:prefer} {v:riding|to ride} motorbikes.
+W | Mặc dù có rủi ro, kinh doanh trực tuyến đang ngày càng phổ biến. | {g:Despite|In spite of} the {f:risks}, online business is becoming {f:increasingly} popular.
+W | Mặc dù thực tế là nhiều người biết về ô nhiễm nhựa, họ vẫn dùng đồ nhựa dùng một lần. | Despite {g:the fact that} many people {c:are aware of} plastic pollution, they still use {c:single-use plastics}.
+W | Mặc dù có nhiều thành công kinh tế, khoảng cách giàu nghèo vẫn đang gia tăng. | {g:Despite|In spite of} its {f:economic} success, the {c:gap between rich and poor|wealth gap} is still {v:widening|growing}.
+W | Mặc dù sống ở thành phố, nhiều người vẫn giữ những truyền thống của quê hương. | {g:Despite|In spite of} {v:living} in cities, many people still {c:keep|preserve} the {f:traditions} of their hometowns.
+W | Mặc dù thiếu cơ sở vật chất, các trường học ở nông thôn đã đạt kết quả đáng khích lệ. | {g:Despite|In spite of} a {c:lack of facilities}, rural schools {v:have achieved} {f:encouraging} results.
+W | Mặc dù tốn nhiều thời gian, việc học một kỹ năng mới rất đáng giá. | {g:Despite|In spite of} {v:being} {f:time-consuming}, learning a new skill is {c:well worth it|worthwhile}.
+W | Mặc dù có những nỗ lực của chính phủ, tình trạng tắc đường vẫn chưa được giải quyết. | {g:Despite|In spite of} the government's {f:efforts}, {c:traffic congestion} {v:has not been solved|has not been resolved}.
+W | Mặc dù có tác động tiêu cực đến môi trường, du lịch vẫn là nguồn thu nhập quan trọng. | {g:Despite|In spite of} its {f:negative} {c:impact on the environment}, tourism is still an {f:important} {c:source of income}.
+W | Mặc dù làm việc từ xa tiện lợi, nó có thể khiến nhân viên cảm thấy bị cô lập. | {g:Despite|In spite of} its {f:convenience}, remote working can make employees feel {f:isolated}.
+W | Mặc dù tuổi đã cao, nhiều người già vẫn tham gia các hoạt động cộng đồng. | {g:Despite|In spite of} their {c:old age|advanced age}, many elderly people still {c:take part in|participate in} {c:community activities}.
+W | Mặc dù thực tế là thực phẩm hữu cơ tốt cho sức khỏe, giá của nó quá cao với nhiều gia đình. | Despite {g:the fact that} organic food {v:is} good for health, its price is too high for many families.
+W | Mặc dù đối mặt với nhiều khó khăn, những học sinh nghèo vẫn cố gắng học tập. | {g:Despite|In spite of} {v:facing} many {f:difficulties}, poor students still {c:try their best|work hard} in their studies.
+W | Mặc dù có bằng đại học, nhiều sinh viên tốt nghiệp vẫn không tìm được việc làm. | {g:Despite|In spite of} {v:having} a {c:university degree}, many graduates still cannot {c:find a job|find employment}.
+W | Mặc dù được cảnh báo về tác hại, nhiều thanh thiếu niên vẫn dùng mạng xã hội cả ngày. | {g:Despite|In spite of} {v:being warned} about the {f:harmful} effects, many teenagers still use social media all day.
+S | Mặc dù trời mưa, chúng tôi vẫn đi chơi như kế hoạch. | {g:Despite|In spite of} the rain, we still {v:went out} as {f:planned}.
+S | Mặc dù rất mệt, tôi vẫn hoàn thành bài tập về nhà. | {g:Despite|In spite of} {v:being} very tired, I still {v:finished|completed} my homework.
+S | Mặc dù đã học tiếng Anh nhiều năm, tôi vẫn thấy khó khi nói chuyện với người bản xứ. | {g:Despite|In spite of} {v:having studied} English for many years, I still {c:find it difficult|find it hard} to talk to {c:native speakers}.
+S | Mặc dù đã cũ, chiếc điện thoại này vẫn là món đồ tôi quý nhất. | {g:Despite|In spite of} {v:being} old, this phone is still my {c:most treasured possession|most valuable possession}.
+S | Mặc dù bận rộn, mẹ tôi luôn dành thời gian nấu bữa tối cho cả nhà. | {g:Despite|In spite of} her {c:busy schedule}, my mother always {c:makes time} to cook dinner for the family.
+S | Mặc dù có khoảng cách xa, chúng tôi vẫn giữ liên lạc thường xuyên. | {g:Despite|In spite of} the {f:distance}, we still {c:keep in touch} {f:regularly}.
+S | Mặc dù thực tế là tôi sống ở thành phố, tôi thích cuộc sống nông thôn hơn. | Despite {g:the fact that} I {v:live} in the city, I {c:prefer} country life.
+S | Mặc dù kết quả không như mong đợi, tôi đã học được nhiều điều từ kỳ thi đó. | {g:Despite|In spite of} the {f:disappointing} result, I {v:learned|learnt} a lot from that exam.
+S | Mặc dù không có nhiều kinh nghiệm, tôi vẫn tình nguyện tham gia dự án. | {g:Despite|In spite of} {v:having} little {f:experience}, I still {v:volunteered} {v:to join|for} the project.
+S | Mặc dù giá đắt, tôi vẫn quyết định mua chiếc máy ảnh đó. | {g:Despite|In spite of} the {c:high price}, I still {v:decided} {v:to buy} that camera.
+S | Mặc dù cảm thấy lo lắng, tôi vẫn cố gắng thuyết trình một cách tự tin. | {g:Despite|In spite of} {v:feeling} {f:nervous|anxious}, I still tried to {c:give the presentation|deliver the presentation} {f:confidently}.
+S | Mặc dù quê tôi nhỏ, nó có rất nhiều cảnh đẹp. | {g:Despite|In spite of} its small size, my hometown has a lot of {c:beautiful scenery|stunning scenery}.
+S | Mặc dù có tiếng ồn, tôi vẫn có thể tập trung học bài ở quán cà phê. | {g:Despite|In spite of} the {f:noise}, I can still {c:concentrate on} my studies at the café.
+S | Mặc dù đã cố gắng hết sức, đội của tôi vẫn thua trận đấu. | {g:Despite|In spite of} {c:trying our best}, my team still {v:lost} the match.
+S | Mặc dù thực tế là tôi không thích toán, tôi vẫn đạt điểm cao môn đó. | Despite {g:the fact that} I {v:don't like|do not like} maths, I still {c:got high marks|got good grades} in it.
