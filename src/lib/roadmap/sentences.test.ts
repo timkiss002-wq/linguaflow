@@ -1,9 +1,8 @@
 import { savePractice } from '@/lib/practice/results';
 import { describe, expect, it } from 'vitest';
 import { ACTIVE_PER_DAY, ACTIVE_TOPICS, DAYS, GRAMMAR_SEQUENCE, activeWordsOf } from './plan';
-import { backlog, dayLock, examSpeakingKeys, isDone, lessonsOf, nextOpenDay, setManualDone, tasksOf, type Context } from './progress';
+import { backlog, dayLock, isDone, lessonsOf, nextOpenDay, setManualDone, tasksOf, type Context } from './progress';
 import { checkSentences, saveSentences, usesPhrase } from './sentences';
-import { markLearned } from '@/lib/speaking/srs';
 
 describe('active vocabulary on the path', () => {
   const tasks = DAYS.flatMap((d) => d.tasks.filter((t) => t.kind === 'vocab-active').map((t) => ({ d, t })));
@@ -62,13 +61,9 @@ describe('linear unlock instead of a calendar lock', () => {
     expect(dayLock(day(today), ctx, today)).toBeUndefined();
     expect(dayLock(day('2026-12-23'), ctx, today)).toBeDefined();
     const dates = DAYS.filter((d) => d.date >= '2026-12-05' && d.date <= today).map((d) => d.date);
-    for (const d of dates) {
-      const sp = day(d).tasks.find((t) => t.kind === 'exam-speaking')?.exam?.speaking;
-      if (sp && 'learn' in sp) for (const k of examSpeakingKeys(sp.learn.topic, sp.learn.part)) markLearned(k, d);
-    }
     for (const t of dates.flatMap((d) => lessonsOf(day(d)))) {
       if (t.kind === 'vocab-active') saveSentences(today, { text: '', manual: [], savedAt: '', passed: true });
-      else if (['grammar-mcq', 'translate-dialogue', 'answer-daily', 'wordform-week', 'writing-daily', 'exam-writing', 'exam-mock', 'exam-phrases', 'exam-speaking', 'exam-tips'].includes(t.kind)) savePractice(t.id, 10, 10);
+      else if (['grammar-mcq', 'translate-dialogue', 'wordform-week', 'gapfill'].includes(t.kind)) savePractice(t.id, 10, 10);
       else if (!isDone(t, ctx)) setManualDone(t.id, true);
     }
     expect(lessonsOf(day(today)).every((t) => isDone(t, ctx))).toBe(true);
@@ -86,11 +81,13 @@ describe('linear unlock instead of a calendar lock', () => {
     expect(dayLock(day('2026-12-28'), ctx, '2026-12-26')).toMatch(/Cuối tuần/);
     expect(dayLock(day('2026-12-28'), ctx, '2026-12-27')).toMatch(/Cuối tuần/);
     expect(lessonsOf(day('2026-12-26'))).toHaveLength(0);
-    // the exam sprint: weekends are ordinary study days
-    expect(lessonsOf(day('2026-12-12')).length).toBeGreaterThan(3);
+    expect(day('2026-12-26').tasks.map((t) => t.kind)).toEqual(['week-mistakes', 'gapfill']);
+    // before the test on 19/12: weekends are ordinary study days
+    expect(lessonsOf(day('2026-12-12')).map((t) => t.kind)).toEqual(expect.arrayContaining(['vocab-new', 'grammar-mcq', 'gapfill']));
+    expect(day('2026-12-12').tasks.find((t) => t.kind === 'gapfill')?.gap?.review).toBe(false);
   });
 
-  it('opens every day of the exam sprint early, even on a weekend and with today unfinished', () => {
+  it('opens every day before the test on 19/12 early, even on a weekend and with today unfinished', () => {
     const empty: Context = { notebook: () => ({ inNotebook: false, practised: false }), p3Days: new Set() };
     expect(dayLock(day('2026-12-06'), empty, '2026-12-05')).toBeUndefined();
     expect(dayLock(day('2026-12-15'), empty, '2026-12-07')).toBeUndefined();

@@ -45,16 +45,23 @@ describe('learning path', () => {
     fresh.slice(0, -1).forEach((t) => expect(wordsOf(t), t.id).toHaveLength(NEW_WORDS_PER_DAY));
   });
 
-  it('from 05/12: Mon–Fri only dialogue translation, grammar, new words, word form and the Writing frame; weekends only review', () => {
-    const kept = new Set(['translate-dialogue', 'answer-daily', 'grammar-learn', 'grammar-drill', 'grammar-mcq', 'vocab-new', 'wordform-week', 'writing-daily', 'speaking-daily', 'rest']);
+  it('from 05/12: Mon–Fri only grammar, new words, word form and (from 07/12) the gap-fill sentences; weekends only review', () => {
+    const kept = new Set(['translate-dialogue', 'grammar-learn', 'grammar-drill', 'grammar-mcq', 'vocab-new', 'wordform-week', 'gapfill', 'rest']);
     for (const d of DAYS.filter((x) => x.date >= FRESH_START && !x.light && !(x.date >= '2026-12-06' && x.date <= '2026-12-19'))) {
       if (d.weekday === 0 || d.weekday === 6) {
-        expect(d.tasks.map((t) => t.kind), d.date).toEqual(['week-mistakes']);
+        expect(d.tasks.map((t) => t.kind), d.date).toEqual(d.date < TARGET && d.date >= '2026-12-07' ? ['week-mistakes', 'gapfill'] : ['week-mistakes']);
+        if (d.date < TARGET && d.date >= '2026-12-07') expect(d.tasks[1]!.gap?.review, d.date).toBe(true);
         continue;
       }
       for (const t of d.tasks) expect(kept.has(t.kind), t.id).toBe(true);
-      if (d.date < TARGET) expect(d.tasks.map((t) => t.kind), d.date).toEqual(expect.arrayContaining(['grammar-mcq', d.date >= '2026-12-07' ? 'answer-daily' : 'translate-dialogue', 'writing-daily', 'speaking-daily']));
+      if (d.date < TARGET) expect(d.tasks.map((t) => t.kind), d.date).toEqual(expect.arrayContaining(['grammar-mcq', 'gapfill']));
     }
+    // no Writing essay, Speaking or exam-sprint tasks any more; the test day itself has no lessons
+    const kinds = new Set(DAYS.flatMap((d) => d.tasks.map((t) => t.kind as string)));
+    for (const k of ['writing-daily', 'speaking-daily', 'answer-daily', 'exam-writing', 'exam-speaking', 'exam-phrases', 'exam-mock', 'exam-tips']) expect(kinds.has(k), k).toBe(false);
+    expect(DAYS.find((d) => d.date === '2026-12-07')!.tasks.find((t) => t.kind === 'gapfill')?.gap?.review).toBe(false);
+    expect(DAYS.find((d) => d.date === '2026-12-12')!.tasks.find((t) => t.kind === 'gapfill')?.gap?.review).toBe(false);
+    expect(DAYS.find((d) => d.date === '2026-12-19')!.tasks.map((t) => t.kind)).toEqual(['rest']);
   });
 
   it('keeps Tết light: no new words and no grammar from 04/02 to 14/02/2027', () => {

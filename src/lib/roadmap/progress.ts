@@ -3,9 +3,8 @@ import { DAYS, FRESH_START, GRAMMAR_SEQUENCE, previousTopic, todayKey, wordsOf, 
 import { PRACTICE_KEY, practicePassed } from '@/lib/practice/results';
 import { sentencesOf } from './sentences';
 import { nothingToReview } from '@/lib/grammar-review';
-import { dueOn, learnedOn } from '@/lib/speaking/srs';
+import { dueIds, peekSet, readStore } from '@/lib/gapfill';
 import { inExam } from '@/lib/exam/schedule';
-import speakingJson from '../../../content/speaking/topics.json';
 
 /**
  * What is done on the path. Ticks and retest results are kept in this browser (like the grammar and Passage 3
@@ -150,12 +149,10 @@ export function isDone(task: Task, ctx: Context): boolean {
     case 'grammar-mcq':
     case 'reading-tfng':
     case 'translate-dialogue':
-    case 'answer-daily':
     case 'translate-story':
     case 'linking':
     case 'questions':
     case 'argue':
-    case 'writing-daily':
     case 'week-mistakes':
       return practicePassed(task.id);
     case 'reading-p3':
@@ -164,21 +161,13 @@ export function isDone(task: Task, ctx: Context): boolean {
       return Boolean(s.done[task.id]) || s.placements.some((p) => p.date >= task.id.slice(0, 10));
     case 'grammar-weak':
       return practicePassed(task.id) || (task.id.slice(0, 10) <= todayKey() && nothingToReview(task.id.slice(0, 10)));
-    case 'exam-writing':
-    case 'exam-mock':
-    case 'exam-phrases':
-    case 'exam-tips':
-      return practicePassed(task.id);
-    case 'exam-speaking': {
-      const sp = task.exam?.speaking;
-      if (!sp || !('learn' in sp)) return practicePassed(task.id);
-      return examSpeakingKeys(sp.learn.topic, sp.learn.part).every((k) => learnedOn(k));
-    }
-    case 'speaking-daily': {
+    case 'gapfill': {
+      if (practicePassed(task.id)) return true;
+      // a weekend review with nothing due (and not started) is done by itself, once its day has come
       const date = task.id.slice(0, 10);
-      const learned = !task.speaking?.learn || Boolean(learnedOn(task.speaking.learn));
-      // reviews count only once the day has come; a past day is done when its new answer is learned
-      return learned && (date < todayKey() || (date === todayKey() && dueOn(date).length === 0) || date > todayKey());
+      if (!task.gap?.review || date > todayKey()) return false;
+      const set = peekSet(date);
+      return set ? set.ids.length === 0 : dueIds(readStore(), date).length === 0;
     }
     case 'rest':
       return true;
@@ -227,7 +216,7 @@ function openState(ctx: Context, today: string) {
 }
 
 /** The lessons of a day: what has to be finished before the next day opens. */
-export const lessonsOf = (day: Day) => (day.date < FRESH_START ? [] : day.tasks).filter((t) => !DAILY_HABITS.includes(t.kind));
+export const lessonsOf = (day: Day) => (day.date < FRESH_START ? [] : day.tasks).filter((t) => !isHabit(t));
 
 /** The first day after today that is not finished yet (the one to study ahead), if it is open. */
 export function nextOpenDay(ctx: Context, today = todayKey()): Day | undefined {
@@ -268,10 +257,12 @@ export function dayStatus(day: Day, ctx: Context, today = todayKey()): DayStatus
 
 /** Habits that don't pile up when a day is missed: today's review replaces yesterday's. */
 const DAILY_HABITS: Task['kind'][] = ['rest', 'vocab-review', 'reading-p3', 'setup', 'week-mistakes'];
+/** The weekend gap-fill review is a habit too: what is not reviewed stays due and comes back by itself. */
+const isHabit = (t: Task) => DAILY_HABITS.includes(t.kind) || (t.kind === 'gapfill' && Boolean(t.gap?.review));
 
 /** Unfinished tasks of past days, oldest first: the path is linear, so these come before today's. */
 export function backlog(ctx: Context, today = todayKey()): { day: Day; task: Task }[] {
-  return DAYS.filter((d) => d.date >= FRESH_START && d.date < today).flatMap((day) => day.tasks.filter((t) => !DAILY_HABITS.includes(t.kind) && !isDone(t, ctx)).map((task) => ({ day, task })));
+  return DAYS.filter((d) => d.date >= FRESH_START && d.date < today).flatMap((day) => day.tasks.filter((t) => !isHabit(t) && !isDone(t, ctx)).map((task) => ({ day, task })));
 }
 
 /** Link that opens a task (a grammar drill opens straight on the translation step). */
@@ -283,10 +274,4 @@ export function hrefFor(task: Task) {
 /** A task the learner can open right now: has a page, isn't done, isn't waiting on an earlier step. */
 export function isStartable(task: Task, day: Day, ctx: Context) {
   return Boolean(task.href) && task.kind !== 'rest' && !isDone(task, ctx) && !lockReason(task, day, ctx);
-}
-
-/** The answers learned on a Speaking day of the exam sprint: Part 1 + Part 2, or Part 3, of a topic. */
-export function examSpeakingKeys(topic: string, part: 'p12' | 'p3'): string[] {
-  const t = (speakingJson as { topics: { id: string; sections: { id: string; part: number }[] }[] }).topics.find((x) => x.id === topic);
-  return (t?.sections ?? []).filter((s) => (part === 'p12' ? s.part <= 2 : s.part === 3)).map((s) => `${topic}:${s.id}`);
 }
