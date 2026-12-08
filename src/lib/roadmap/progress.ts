@@ -148,6 +148,7 @@ export function isDone(task: Task, ctx: Context): boolean {
     case 'writing-week':
     case 'grammar-mcq':
     case 'reading-tfng':
+    case 'reading-short':
     case 'translate-dialogue':
     case 'translate-story':
     case 'linking':

@@ -46,7 +46,7 @@ describe('learning path', () => {
   });
 
   it('from 05/12: Mon–Fri only grammar, new words, word form and (from 07/12) the gap-fill sentences; weekends only review', () => {
-    const kept = new Set(['translate-dialogue', 'grammar-learn', 'grammar-drill', 'grammar-mcq', 'vocab-new', 'wordform-week', 'gapfill', 'rest']);
+    const kept = new Set(['translate-dialogue', 'grammar-learn', 'grammar-drill', 'grammar-mcq', 'vocab-new', 'wordform-week', 'gapfill', 'reading-short', 'rest']);
     for (const d of DAYS.filter((x) => x.date >= FRESH_START && !x.light && !(x.date >= '2026-12-06' && x.date <= '2026-12-19'))) {
       if (d.weekday === 0 || d.weekday === 6) {
         expect(d.tasks.map((t) => t.kind), d.date).toEqual(d.date < TARGET && d.date >= '2026-12-07' ? ['week-mistakes', 'gapfill'] : ['week-mistakes']);

@@ -1,908 +1,424 @@
 {
- "units": [
+ "items": [
   {
+   "id": "u1-1",
    "unit": 1,
-   "title": "Human nature — tính cách, tâm lý",
-   "words": [
-    {
-     "en": "adolescent",
-     "vi": "thanh thiếu niên"
-    },
-    {
-     "en": "characteristic",
-     "vi": "đặc điểm"
-    },
-    {
-     "en": "trait",
-     "vi": "nét tính cách"
-    },
-    {
-     "en": "apprehensive",
-     "vi": "e ngại, lo lắng"
-    },
-    {
-     "en": "assertive",
-     "vi": "quyết đoán"
-    },
-    {
-     "en": "clumsy",
-     "vi": "vụng về"
-    },
-    {
-     "en": "cynical",
-     "vi": "hay hoài nghi"
-    },
-    {
-     "en": "desirable",
-     "vi": "đáng mong muốn"
-    },
-    {
-     "en": "eccentric",
-     "vi": "lập dị"
-    },
-    {
-     "en": "egotistical",
-     "vi": "tự cao"
-    },
-    {
-     "en": "gullible",
-     "vi": "cả tin"
-    },
-    {
-     "en": "idealised",
-     "vi": "được lý tưởng hoá"
-    },
-    {
-     "en": "inconsiderate",
-     "vi": "thiếu quan tâm người khác"
-    },
-    {
-     "en": "indecisive",
-     "vi": "thiếu quyết đoán"
-    },
-    {
-     "en": "self-assured",
-     "vi": "tự tin"
-    },
-    {
-     "en": "self-absorbed",
-     "vi": "chỉ nghĩ đến mình"
-    },
-    {
-     "en": "self-centred",
-     "vi": "ích kỷ"
-    },
-    {
-     "en": "self-congratulatory",
-     "vi": "tự khen mình"
-    },
-    {
-     "en": "self-deprecating",
-     "vi": "tự hạ thấp mình"
-    },
-    {
-     "en": "self-important",
-     "vi": "tự cho mình quan trọng"
-    },
-    {
-     "en": "tactful",
-     "vi": "khéo léo, tế nhị"
-    },
-    {
-     "en": "well-adjusted",
-     "vi": "thích nghi tốt"
-    },
-    {
-     "en": "well-bred",
-     "vi": "được dạy dỗ tốt"
-    },
-    {
-     "en": "well-brought-up",
-     "vi": "có giáo dục"
-    },
-    {
-     "en": "well-dressed",
-     "vi": "ăn mặc đẹp"
-    }
-   ],
-   "items": [
-    {
-     "id": "u1-1",
-     "before": "My brother is so ",
-     "answer": "clumsy",
-     "after": " that he breaks at least one cup a week."
-    },
-    {
-     "id": "u1-2",
-     "before": "She is too ",
-     "answer": "gullible",
-     "after": "; she believes every advert she sees online."
-    },
-    {
-     "id": "u1-3",
-     "before": "A good manager needs to be ",
-     "answer": "tactful",
-     "after": " when giving negative feedback."
-    },
-    {
-     "id": "u1-4",
-     "before": "He is ",
-     "answer": "indecisive",
-     "after": " and can spend an hour choosing a meal."
-    },
-    {
-     "id": "u1-5",
-     "before": "Playing music at midnight is very ",
-     "answer": "inconsiderate",
-     "after": " towards neighbours."
-    },
-    {
-     "id": "u1-6",
-     "before": "Many students feel ",
-     "answer": "apprehensive",
-     "after": " before a speaking test."
-    },
-    {
-     "id": "u1-7",
-     "before": "You need to be more ",
-     "answer": "assertive",
-     "after": " and say what you really think."
-    },
-    {
-     "id": "u1-8",
-     "before": "Patience is a highly ",
-     "answer": "desirable",
-     "after": " quality in a teacher."
-    },
-    {
-     "id": "u1-9",
-     "before": "The ",
-     "answer": "eccentric",
-     "after": " professor wears two different shoes to class."
-    },
-    {
-     "id": "u1-10",
-     "before": "During ",
-     "answer": "adolescent",
-     "after": " years, friends strongly influence behaviour."
-    },
-    {
-     "id": "u1-11",
-     "before": "",
-     "answer": "Self-deprecating",
-     "after": " jokes about his own cooking made everyone relax."
-    },
-    {
-     "id": "u1-12",
-     "before": "Children from stable homes tend to grow up ",
-     "answer": "well-adjusted",
-     "after": "."
-    }
-   ]
+   "before": "My brother is so ",
+   "answer": "clumsy",
+   "after": " that he breaks at least one cup a week."
   },
   {
+   "id": "u1-2",
+   "unit": 1,
+   "before": "She is too ",
+   "answer": "gullible",
+   "after": "; she believes every advert she sees online."
+  },
+  {
+   "id": "u1-3",
+   "unit": 1,
+   "before": "A good manager needs to be ",
+   "answer": "tactful",
+   "after": " when giving negative feedback."
+  },
+  {
+   "id": "u1-4",
+   "unit": 1,
+   "before": "He is ",
+   "answer": "indecisive",
+   "after": " and can spend an hour choosing a meal."
+  },
+  {
+   "id": "u1-5",
+   "unit": 1,
+   "before": "Playing music at midnight is very ",
+   "answer": "inconsiderate",
+   "after": " towards neighbours."
+  },
+  {
+   "id": "u1-6",
+   "unit": 1,
+   "before": "Many students feel ",
+   "answer": "apprehensive",
+   "after": " before a speaking test."
+  },
+  {
+   "id": "u1-7",
+   "unit": 1,
+   "before": "You need to be more ",
+   "answer": "assertive",
+   "after": " and say what you really think."
+  },
+  {
+   "id": "u1-8",
+   "unit": 1,
+   "before": "Patience is a highly ",
+   "answer": "desirable",
+   "after": " quality in a teacher."
+  },
+  {
+   "id": "u1-9",
+   "unit": 1,
+   "before": "The ",
+   "answer": "eccentric",
+   "after": " professor wears two different shoes to class."
+  },
+  {
+   "id": "u1-10",
+   "unit": 1,
+   "before": "During ",
+   "answer": "adolescent",
+   "after": " years, friends strongly influence behaviour."
+  },
+  {
+   "id": "u1-11",
+   "unit": 1,
+   "before": "",
+   "answer": "Self-deprecating",
+   "after": " jokes about his own cooking made everyone relax."
+  },
+  {
+   "id": "u1-12",
+   "unit": 1,
+   "before": "Children from stable homes tend to grow up ",
+   "answer": "well-adjusted",
+   "after": "."
+  },
+  {
+   "id": "u2-1",
    "unit": 2,
-   "title": "Time for a change — thời gian, thay đổi",
-   "words": [
-    {
-     "en": "era",
-     "vi": "kỷ nguyên"
-    },
-    {
-     "en": "evolution",
-     "vi": "sự tiến hoá"
-    },
-    {
-     "en": "finds",
-     "vi": "hiện vật tìm được"
-    },
-    {
-     "en": "pioneer",
-     "vi": "người tiên phong"
-    },
-    {
-     "en": "remnants",
-     "vi": "tàn tích"
-    },
-    {
-     "en": "retrospect",
-     "vi": "sự nhìn lại"
-    },
-    {
-     "en": "status quo",
-     "vi": "hiện trạng"
-    },
-    {
-     "en": "transition",
-     "vi": "sự chuyển tiếp"
-    },
-    {
-     "en": "trend",
-     "vi": "xu hướng"
-    },
-    {
-     "en": "abrupt",
-     "vi": "đột ngột"
-    },
-    {
-     "en": "bygone",
-     "vi": "đã qua"
-    },
-    {
-     "en": "fleeting",
-     "vi": "thoáng qua"
-    },
-    {
-     "en": "immense",
-     "vi": "to lớn"
-    },
-    {
-     "en": "infinitesimal",
-     "vi": "cực nhỏ"
-    },
-    {
-     "en": "moderate",
-     "vi": "vừa phải"
-    },
-    {
-     "en": "periodic",
-     "vi": "định kỳ"
-    },
-    {
-     "en": "preceding",
-     "vi": "trước đó"
-    },
-    {
-     "en": "prehistoric",
-     "vi": "tiền sử"
-    },
-    {
-     "en": "profound",
-     "vi": "sâu sắc"
-    },
-    {
-     "en": "rapid",
-     "vi": "nhanh chóng"
-    },
-    {
-     "en": "topical",
-     "vi": "mang tính thời sự"
-    },
-    {
-     "en": "tremendous",
-     "vi": "rất lớn"
-    },
-    {
-     "en": "turbulent",
-     "vi": "đầy biến động"
-    },
-    {
-     "en": "pressed for time",
-     "vi": "bị gấp thời gian"
-    },
-    {
-     "en": "have time on your hands",
-     "vi": "rảnh rỗi"
-    },
-    {
-     "en": "in the blink of an eye",
-     "vi": "trong chớp mắt"
-    },
-    {
-     "en": "excavate",
-     "vi": "khai quật"
-    }
-   ],
-   "items": [
-    {
-     "id": "u2-1",
-     "before": "The invention of the internet marked the start of a new ",
-     "answer": "era",
-     "after": "."
-    },
-    {
-     "id": "u2-2",
-     "before": "Archaeologists plan to ",
-     "answer": "excavate",
-     "after": " the ancient site next summer."
-    },
-    {
-     "id": "u2-3",
-     "before": "In ",
-     "answer": "retrospect",
-     "after": ", I should have started revising much earlier."
-    },
-    {
-     "id": "u2-4",
-     "before": "The ",
-     "answer": "transition",
-     "after": " from school to university can be stressful."
-    },
-    {
-     "id": "u2-5",
-     "before": "Some people resist reform because they prefer the ",
-     "answer": "status quo",
-     "after": "."
-    },
-    {
-     "id": "u2-6",
-     "before": "The meeting came to an ",
-     "answer": "abrupt",
-     "after": " end when the power failed."
-    },
-    {
-     "id": "u2-7",
-     "before": "We caught only a ",
-     "answer": "fleeting",
-     "after": " glimpse of the bird."
-    },
-    {
-     "id": "u2-8",
-     "before": "Technology has had a ",
-     "answer": "profound",
-     "after": " impact on the way we learn."
-    },
-    {
-     "id": "u2-9",
-     "before": "She was a ",
-     "answer": "pioneer",
-     "after": " in the field of robotics."
-    },
-    {
-     "id": "u2-10",
-     "before": "The figures were higher than in the ",
-     "answer": "preceding",
-     "after": " year."
-    },
-    {
-     "id": "u2-11",
-     "before": "The country went through a ",
-     "answer": "turbulent",
-     "after": " period of political unrest."
-    },
-    {
-     "id": "u2-12",
-     "before": "I am ",
-     "answer": "pressed for time",
-     "after": ", so please keep it short."
-    }
-   ]
+   "before": "The invention of the internet marked the start of a new ",
+   "answer": "era",
+   "after": "."
   },
   {
+   "id": "u2-2",
+   "unit": 2,
+   "before": "Archaeologists plan to ",
+   "answer": "excavate",
+   "after": " the ancient site next summer."
+  },
+  {
+   "id": "u2-3",
+   "unit": 2,
+   "before": "In ",
+   "answer": "retrospect",
+   "after": ", I should have started revising much earlier."
+  },
+  {
+   "id": "u2-4",
+   "unit": 2,
+   "before": "The ",
+   "answer": "transition",
+   "after": " from school to university can be stressful."
+  },
+  {
+   "id": "u2-5",
+   "unit": 2,
+   "before": "Some people resist reform because they prefer the ",
+   "answer": "status quo",
+   "after": "."
+  },
+  {
+   "id": "u2-6",
+   "unit": 2,
+   "before": "The meeting came to an ",
+   "answer": "abrupt",
+   "after": " end when the power failed."
+  },
+  {
+   "id": "u2-7",
+   "unit": 2,
+   "before": "We caught only a ",
+   "answer": "fleeting",
+   "after": " glimpse of the bird."
+  },
+  {
+   "id": "u2-8",
+   "unit": 2,
+   "before": "Technology has had a ",
+   "answer": "profound",
+   "after": " impact on the way we learn."
+  },
+  {
+   "id": "u2-9",
+   "unit": 2,
+   "before": "She was a ",
+   "answer": "pioneer",
+   "after": " in the field of robotics."
+  },
+  {
+   "id": "u2-10",
+   "unit": 2,
+   "before": "The figures were higher than in the ",
+   "answer": "preceding",
+   "after": " year."
+  },
+  {
+   "id": "u2-11",
+   "unit": 2,
+   "before": "The country went through a ",
+   "answer": "turbulent",
+   "after": " period of political unrest."
+  },
+  {
+   "id": "u2-12",
+   "unit": 2,
+   "before": "I am ",
+   "answer": "pressed for time",
+   "after": ", so please keep it short."
+  },
+  {
+   "id": "u3-1",
    "unit": 3,
-   "title": "No man is an island — cá nhân, cộng đồng",
-   "words": [
-    {
-     "en": "behaviour",
-     "vi": "hành vi"
-    },
-    {
-     "en": "demographics",
-     "vi": "đặc điểm dân số"
-    },
-    {
-     "en": "heritage",
-     "vi": "di sản"
-    },
-    {
-     "en": "interaction",
-     "vi": "sự tương tác"
-    },
-    {
-     "en": "minority",
-     "vi": "thiểu số"
-    },
-    {
-     "en": "norm",
-     "vi": "chuẩn mực"
-    },
-    {
-     "en": "peer",
-     "vi": "bạn đồng trang lứa"
-    },
-    {
-     "en": "pressure",
-     "vi": "áp lực"
-    },
-    {
-     "en": "segment",
-     "vi": "bộ phận, phân khúc"
-    },
-    {
-     "en": "standard",
-     "vi": "tiêu chuẩn"
-    },
-    {
-     "en": "status",
-     "vi": "địa vị"
-    },
-    {
-     "en": "anti-social",
-     "vi": "chống đối xã hội"
-    },
-    {
-     "en": "conservative",
-     "vi": "bảo thủ"
-    },
-    {
-     "en": "conventional",
-     "vi": "theo lối thông thường"
-    },
-    {
-     "en": "harmonious",
-     "vi": "hoà thuận"
-    },
-    {
-     "en": "influential",
-     "vi": "có ảnh hưởng"
-    },
-    {
-     "en": "multicultural",
-     "vi": "đa văn hoá"
-    },
-    {
-     "en": "suburban",
-     "vi": "thuộc ngoại ô"
-    },
-    {
-     "en": "unconventional",
-     "vi": "khác thường"
-    },
-    {
-     "en": "follow accepted behaviour",
-     "vi": "làm theo hành vi được chấp nhận"
-    },
-    {
-     "en": "shun mainstream values",
-     "vi": "quay lưng với giá trị phổ biến"
-    },
-    {
-     "en": "conform",
-     "vi": "tuân theo"
-    },
-    {
-     "en": "exclude",
-     "vi": "loại trừ"
-    },
-    {
-     "en": "flaunt",
-     "vi": "khoe khoang"
-    },
-    {
-     "en": "obey",
-     "vi": "vâng lời"
-    },
-    {
-     "en": "skew",
-     "vi": "làm lệch"
-    }
-   ],
-   "items": [
-    {
-     "id": "u3-1",
-     "before": "Teenagers often smoke because of ",
-     "answer": "peer",
-     "after": " pressure."
-    },
-    {
-     "id": "u3-2",
-     "before": "Many people feel they must ",
-     "answer": "conform",
-     "after": " to the rules of their group."
-    },
-    {
-     "id": "u3-3",
-     "before": "London is a truly ",
-     "answer": "multicultural",
-     "after": " city."
-    },
-    {
-     "id": "u3-4",
-     "before": "Working long hours has become the ",
-     "answer": "norm",
-     "after": " in many companies."
-    },
-    {
-     "id": "u3-5",
-     "before": "Dropping litter and shouting at night are examples of ",
-     "answer": "anti-social",
-     "after": " behaviour."
-    },
-    {
-     "id": "u3-6",
-     "before": "The old temple is part of our cultural ",
-     "answer": "heritage",
-     "after": "."
-    },
-    {
-     "id": "u3-7",
-     "before": "Only a small ",
-     "answer": "minority",
-     "after": " of voters opposed the plan."
-    },
-    {
-     "id": "u3-8",
-     "before": "Some celebrities like to ",
-     "answer": "flaunt",
-     "after": " their wealth online."
-    },
-    {
-     "id": "u3-9",
-     "before": "A few extreme answers can ",
-     "answer": "skew",
-     "after": " the survey results."
-    },
-    {
-     "id": "u3-10",
-     "before": "Face-to-face ",
-     "answer": "interaction",
-     "after": " is important for young children."
-    },
-    {
-     "id": "u3-11",
-     "before": "My grandparents are quite ",
-     "answer": "conservative",
-     "after": " and dislike sudden change."
-    },
-    {
-     "id": "u3-12",
-     "before": "Neighbours here live in a ",
-     "answer": "harmonious",
-     "after": " community."
-    }
-   ]
+   "before": "Teenagers often smoke because of ",
+   "answer": "peer",
+   "after": " pressure."
   },
   {
+   "id": "u3-2",
+   "unit": 3,
+   "before": "Many people feel they must ",
+   "answer": "conform",
+   "after": " to the rules of their group."
+  },
+  {
+   "id": "u3-3",
+   "unit": 3,
+   "before": "London is a truly ",
+   "answer": "multicultural",
+   "after": " city."
+  },
+  {
+   "id": "u3-4",
+   "unit": 3,
+   "before": "Working long hours has become the ",
+   "answer": "norm",
+   "after": " in many companies."
+  },
+  {
+   "id": "u3-5",
+   "unit": 3,
+   "before": "Dropping litter and shouting at night are examples of ",
+   "answer": "anti-social",
+   "after": " behaviour."
+  },
+  {
+   "id": "u3-6",
+   "unit": 3,
+   "before": "The old temple is part of our cultural ",
+   "answer": "heritage",
+   "after": "."
+  },
+  {
+   "id": "u3-7",
+   "unit": 3,
+   "before": "Only a small ",
+   "answer": "minority",
+   "after": " of voters opposed the plan."
+  },
+  {
+   "id": "u3-8",
+   "unit": 3,
+   "before": "Some celebrities like to ",
+   "answer": "flaunt",
+   "after": " their wealth online."
+  },
+  {
+   "id": "u3-9",
+   "unit": 3,
+   "before": "A few extreme answers can ",
+   "answer": "skew",
+   "after": " the survey results."
+  },
+  {
+   "id": "u3-10",
+   "unit": 3,
+   "before": "Face-to-face ",
+   "answer": "interaction",
+   "after": " is important for young children."
+  },
+  {
+   "id": "u3-11",
+   "unit": 3,
+   "before": "My grandparents are quite ",
+   "answer": "conservative",
+   "after": " and dislike sudden change."
+  },
+  {
+   "id": "u3-12",
+   "unit": 3,
+   "before": "Neighbours here live in a ",
+   "answer": "harmonious",
+   "after": " community."
+  },
+  {
+   "id": "u4-1",
    "unit": 4,
-   "title": "Scientific discovery — hoá học, y học",
-   "words": [
-    {
-     "en": "capsule",
-     "vi": "viên nang"
-    },
-    {
-     "en": "carbon dioxide",
-     "vi": "khí CO2"
-    },
-    {
-     "en": "compound",
-     "vi": "hợp chất"
-    },
-    {
-     "en": "consequences",
-     "vi": "hậu quả"
-    },
-    {
-     "en": "dose",
-     "vi": "liều lượng"
-    },
-    {
-     "en": "emissions",
-     "vi": "khí thải"
-    },
-    {
-     "en": "exposure",
-     "vi": "sự phơi nhiễm"
-    },
-    {
-     "en": "food chain",
-     "vi": "chuỗi thức ăn"
-    },
-    {
-     "en": "infection",
-     "vi": "sự nhiễm trùng"
-    },
-    {
-     "en": "interaction",
-     "vi": "sự tương tác"
-    },
-    {
-     "en": "pesticide",
-     "vi": "thuốc trừ sâu"
-    },
-    {
-     "en": "protein",
-     "vi": "chất đạm"
-    },
-    {
-     "en": "reaction",
-     "vi": "phản ứng"
-    },
-    {
-     "en": "side effects",
-     "vi": "tác dụng phụ"
-    },
-    {
-     "en": "bacterial",
-     "vi": "do vi khuẩn"
-    },
-    {
-     "en": "contagious",
-     "vi": "dễ lây"
-    },
-    {
-     "en": "contaminated",
-     "vi": "bị nhiễm bẩn"
-    },
-    {
-     "en": "controversial",
-     "vi": "gây tranh cãi"
-    },
-    {
-     "en": "crucial",
-     "vi": "cốt yếu"
-    },
-    {
-     "en": "essential",
-     "vi": "thiết yếu"
-    },
-    {
-     "en": "natural",
-     "vi": "tự nhiên"
-    },
-    {
-     "en": "organic",
-     "vi": "hữu cơ"
-    },
-    {
-     "en": "petrochemicals",
-     "vi": "hoá dầu"
-    },
-    {
-     "en": "absorb",
-     "vi": "hấp thụ"
-    },
-    {
-     "en": "contaminate",
-     "vi": "làm nhiễm bẩn"
-    },
-    {
-     "en": "release",
-     "vi": "thải ra"
-    }
-   ],
-   "items": [
-    {
-     "id": "u4-1",
-     "before": "Do not take more than the recommended ",
-     "answer": "dose",
-     "after": " of this medicine."
-    },
-    {
-     "id": "u4-2",
-     "before": "Drowsiness is one of the common ",
-     "answer": "side effects",
-     "after": " of the drug."
-    },
-    {
-     "id": "u4-3",
-     "before": "Flu is highly ",
-     "answer": "contagious",
-     "after": ", so stay at home."
-    },
-    {
-     "id": "u4-4",
-     "before": "Long ",
-     "answer": "exposure",
-     "after": " to loud noise can damage your hearing."
-    },
-    {
-     "id": "u4-5",
-     "before": "Trees ",
-     "answer": "absorb",
-     "after": " carbon dioxide from the air."
-    },
-    {
-     "id": "u4-6",
-     "before": "Factories ",
-     "answer": "release",
-     "after": " harmful gases into the atmosphere."
-    },
-    {
-     "id": "u4-7",
-     "before": "Several people became ill after drinking ",
-     "answer": "contaminated",
-     "after": " water."
-    },
-    {
-     "id": "u4-8",
-     "before": "Farmers spray ",
-     "answer": "pesticide",
-     "after": " to protect their crops from insects."
-    },
-    {
-     "id": "u4-9",
-     "before": "Human cloning remains a ",
-     "answer": "controversial",
-     "after": " issue."
-    },
-    {
-     "id": "u4-10",
-     "before": "Sleep plays a ",
-     "answer": "crucial",
-     "after": " role in memory."
-    },
-    {
-     "id": "u4-11",
-     "before": "Toxins can build up as they move up the ",
-     "answer": "food chain",
-     "after": "."
-    },
-    {
-     "id": "u4-12",
-     "before": "The government has promised to cut carbon ",
-     "answer": "emissions",
-     "after": "."
-    }
-   ]
+   "before": "Do not take more than the recommended ",
+   "answer": "dose",
+   "after": " of this medicine."
   },
   {
+   "id": "u4-2",
+   "unit": 4,
+   "before": "Drowsiness is one of the common ",
+   "answer": "side effects",
+   "after": " of the drug."
+  },
+  {
+   "id": "u4-3",
+   "unit": 4,
+   "before": "Flu is highly ",
+   "answer": "contagious",
+   "after": ", so stay at home."
+  },
+  {
+   "id": "u4-4",
+   "unit": 4,
+   "before": "Long ",
+   "answer": "exposure",
+   "after": " to loud noise can damage your hearing."
+  },
+  {
+   "id": "u4-5",
+   "unit": 4,
+   "before": "Trees ",
+   "answer": "absorb",
+   "after": " carbon dioxide from the air."
+  },
+  {
+   "id": "u4-6",
+   "unit": 4,
+   "before": "Factories ",
+   "answer": "release",
+   "after": " harmful gases into the atmosphere."
+  },
+  {
+   "id": "u4-7",
+   "unit": 4,
+   "before": "Several people became ill after drinking ",
+   "answer": "contaminated",
+   "after": " water."
+  },
+  {
+   "id": "u4-8",
+   "unit": 4,
+   "before": "Farmers spray ",
+   "answer": "pesticide",
+   "after": " to protect their crops from insects."
+  },
+  {
+   "id": "u4-9",
+   "unit": 4,
+   "before": "Human cloning remains a ",
+   "answer": "controversial",
+   "after": " issue."
+  },
+  {
+   "id": "u4-10",
+   "unit": 4,
+   "before": "Sleep plays a ",
+   "answer": "crucial",
+   "after": " role in memory."
+  },
+  {
+   "id": "u4-11",
+   "unit": 4,
+   "before": "Toxins can build up as they move up the ",
+   "answer": "food chain",
+   "after": "."
+  },
+  {
+   "id": "u4-12",
+   "unit": 4,
+   "before": "The government has promised to cut carbon ",
+   "answer": "emissions",
+   "after": "."
+  },
+  {
+   "id": "u5-1",
    "unit": 5,
-   "title": "Striving to achieve — học tập, công việc",
-   "words": [
-    {
-     "en": "accounting",
-     "vi": "kế toán"
-    },
-    {
-     "en": "apprenticeship",
-     "vi": "thời gian học nghề"
-    },
-    {
-     "en": "conceptualisation",
-     "vi": "sự khái niệm hoá"
-    },
-    {
-     "en": "consistency",
-     "vi": "tính nhất quán"
-    },
-    {
-     "en": "establishment",
-     "vi": "sự thành lập"
-    },
-    {
-     "en": "formulation",
-     "vi": "sự xây dựng (công thức, kế hoạch)"
-    },
-    {
-     "en": "hypothesis",
-     "vi": "giả thuyết"
-    },
-    {
-     "en": "inconsistency",
-     "vi": "sự không nhất quán"
-    },
-    {
-     "en": "insignificance",
-     "vi": "sự không đáng kể"
-    },
-    {
-     "en": "interpretation",
-     "vi": "sự diễn giải"
-    },
-    {
-     "en": "technician",
-     "vi": "kỹ thuật viên"
-    },
-    {
-     "en": "theorist",
-     "vi": "nhà lý thuyết"
-    },
-    {
-     "en": "vocation",
-     "vi": "nghề tâm huyết"
-    },
-    {
-     "en": "analytical",
-     "vi": "thuộc phân tích"
-    },
-    {
-     "en": "blue-collar",
-     "vi": "lao động chân tay"
-    },
-    {
-     "en": "conceptual",
-     "vi": "thuộc khái niệm"
-    },
-    {
-     "en": "hypothetical",
-     "vi": "giả định"
-    },
-    {
-     "en": "indicative",
-     "vi": "cho thấy"
-    },
-    {
-     "en": "a process of trial and error",
-     "vi": "quá trình thử và sai"
-    },
-    {
-     "en": "give yourself something to aim for",
-     "vi": "đặt cho mình đích đến"
-    },
-    {
-     "en": "make a concerted effort",
-     "vi": "dốc sức nỗ lực"
-    },
-    {
-     "en": "set yourself a goal",
-     "vi": "đặt mục tiêu"
-    }
-   ],
-   "items": [
-    {
-     "id": "u5-1",
-     "before": "He did a three-year ",
-     "answer": "apprenticeship",
-     "after": " to become an electrician."
-    },
-    {
-     "id": "u5-2",
-     "before": "The results did not support our original ",
-     "answer": "hypothesis",
-     "after": "."
-    },
-    {
-     "id": "u5-3",
-     "before": "Good research requires strong ",
-     "answer": "analytical",
-     "after": " skills."
-    },
-    {
-     "id": "u5-4",
-     "before": "A lab ",
-     "answer": "technician",
-     "after": " checks the equipment every morning."
-    },
-    {
-     "id": "u5-5",
-     "before": "For her, nursing is a ",
-     "answer": "vocation",
-     "after": " rather than just a job."
-    },
-    {
-     "id": "u5-6",
-     "before": "The examiner praised the ",
-     "answer": "consistency",
-     "after": " of his performance."
-    },
-    {
-     "id": "u5-7",
-     "before": "There is an ",
-     "answer": "inconsistency",
-     "after": " between the two sets of data."
-    },
-    {
-     "id": "u5-8",
-     "before": "Let us take a ",
-     "answer": "hypothetical",
-     "after": " case to explain the rule."
-    },
-    {
-     "id": "u5-9",
-     "before": "We learned to use the software through a process of ",
-     "answer": "trial",
-     "after": " and error."
-    },
-    {
-     "id": "u5-10",
-     "before": "You should ",
-     "answer": "set",
-     "after": " yourself a goal for each week."
-    },
-    {
-     "id": "u5-11",
-     "before": "We need to make a ",
-     "answer": "concerted",
-     "after": " effort to reduce costs."
-    },
-    {
-     "id": "u5-12",
-     "before": "A rise in orders is ",
-     "answer": "indicative",
-     "after": " of a stronger economy."
-    }
-   ]
+   "before": "He did a three-year ",
+   "answer": "apprenticeship",
+   "after": " to become an electrician."
+  },
+  {
+   "id": "u5-2",
+   "unit": 5,
+   "before": "The results did not support our original ",
+   "answer": "hypothesis",
+   "after": "."
+  },
+  {
+   "id": "u5-3",
+   "unit": 5,
+   "before": "Good research requires strong ",
+   "answer": "analytical",
+   "after": " skills."
+  },
+  {
+   "id": "u5-4",
+   "unit": 5,
+   "before": "A lab ",
+   "answer": "technician",
+   "after": " checks the equipment every morning."
+  },
+  {
+   "id": "u5-5",
+   "unit": 5,
+   "before": "For her, nursing is a ",
+   "answer": "vocation",
+   "after": " rather than just a job."
+  },
+  {
+   "id": "u5-6",
+   "unit": 5,
+   "before": "The examiner praised the ",
+   "answer": "consistency",
+   "after": " of his performance."
+  },
+  {
+   "id": "u5-7",
+   "unit": 5,
+   "before": "There is an ",
+   "answer": "inconsistency",
+   "after": " between the two sets of data."
+  },
+  {
+   "id": "u5-8",
+   "unit": 5,
+   "before": "Let us take a ",
+   "answer": "hypothetical",
+   "after": " case to explain the rule."
+  },
+  {
+   "id": "u5-9",
+   "unit": 5,
+   "before": "We learned to use the software through a process of ",
+   "answer": "trial",
+   "after": " and error."
+  },
+  {
+   "id": "u5-10",
+   "unit": 5,
+   "before": "You should ",
+   "answer": "set",
+   "after": " yourself a goal for each week."
+  },
+  {
+   "id": "u5-11",
+   "unit": 5,
+   "before": "We need to make a ",
+   "answer": "concerted",
+   "after": " effort to reduce costs."
+  },
+  {
+   "id": "u5-12",
+   "unit": 5,
+   "before": "A rise in orders is ",
+   "answer": "indicative",
+   "after": " of a stronger economy."
   }
  ]
 }
