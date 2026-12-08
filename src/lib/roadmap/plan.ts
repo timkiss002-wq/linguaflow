@@ -1,3 +1,4 @@
+import shortJson from '../../../content/ielts-advanced/units.json';
 import fixJson from '../../../content/grammar-fix.json';
 import activeJson from '../../../content/roadmap/active-vocab.json';
 import exampleViJson from '../../../content/roadmap/example-vi.json';
@@ -45,6 +46,7 @@ export type TaskKind =
   | 'wordform-week'
   | 'writing-week'
   | 'reading-p3'
+  | 'reading-short'
   | 'grammar-mcq'
   | 'reading-tfng'
   | 'translate-dialogue'
@@ -304,10 +306,17 @@ export const EXTRA_WORDS = { date: '2026-12-07', n: 30 };
 /** From this day Writing and Speaking are practised with the gap-fill sentences (pages/GapDayPage, lib/gapfill). */
 export const GAP_FROM = '2026-12-07';
 
+/** Short gap-fill sentences with the Advanced words (units 1–5), a few a day once those words start to be learned. */
+const SHORT_ITEMS = shortJson.items;
+export const SHORT_PER_DAY = 5;
+export const shortReadingOf = (from: number, to: number) => SHORT_ITEMS.slice(from, to);
+
 function build(): Day[] {
   const days: Day[] = [];
   let cursor = 0;
   let svoN = 0;
+  let shortCursor = 0;
+  const firstAdvanced = NEW_WORDS.findIndex((w) => w.topic.startsWith('Advanced U'));
   const total = daysBetween(START, TARGET);
   for (let i = 0; i <= total; i++) {
     const date = addDays(START, i);
@@ -460,6 +469,12 @@ function build(): Day[] {
         const step = ((weekday - 1) % 3) + 1;
         if (step === 1) add('grammar-learn', { title: 'Ngữ pháp · lý thuyết + nhận diện', detail: 'Xem hình minh hoạ, công thức, lỗi hay gặp; làm 6 câu nhận diện. Cần đúng ngay lần đầu ít nhất 3/6 (≥ 50%); chưa đạt thì chỉ làm lại câu sai.', minutes: 20, href: grammarHref(topic), topic, gated: true });
         if (step === 2) add('grammar-drill', { title: 'Ngữ pháp · dịch 8 câu Việt → Anh', detail: 'Cần đúng ngay lần đầu ít nhất 4/8 câu (≥ 50%); chưa đạt thì chỉ làm lại câu sai.', minutes: 20, href: grammarHref(topic), topic, gated: true });
+      }
+      // the sentences start the day after the first Advanced words were given
+      if (cursor > firstAdvanced && shortCursor < SHORT_ITEMS.length) {
+        const to = Math.min(SHORT_ITEMS.length, shortCursor + SHORT_PER_DAY);
+        add('reading-short', { title: `Bài đọc hằng ngày · điền từ ${to - shortCursor} câu`, detail: 'Câu ngắn dùng từ Advanced Unit 1–5. Chọn từ trong khung để điền.', minutes: 5, href: `/bai-doc/${date}`, words: [shortCursor, to], gated: true });
+        shortCursor = to;
       }
       vocabNew();
       // Weekly word-form set: Wednesday (the weekday without a grammar lesson).

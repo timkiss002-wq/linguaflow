@@ -59,6 +59,7 @@ const ICON: Record<TaskKind, LucideIcon> = {
   'wordform-week': Shapes,
   'writing-week': PenLine,
   'reading-p3': BookOpen,
+  'reading-short': BookOpen,
   'grammar-mcq': ListChecks,
   'reading-tfng': BookOpenCheck,
   'translate-dialogue': MessagesSquare,
@@ -100,6 +101,7 @@ export const AREA: Record<TaskKind, string> = {
   'wordform-week': 'Writing · word form',
   'writing-week': 'Writing · đoạn văn tuần',
   'reading-p3': 'Reading',
+  'reading-short': 'Reading · điền từ',
   'grammar-mcq': 'Ngữ pháp · trắc nghiệm',
   'reading-tfng': 'Reading · True / False / Not Given',
   'translate-dialogue': 'Dịch · hội thoại',
@@ -137,9 +139,9 @@ function toneOf(kind: TaskKind): Tone {
 }
 
 /** Tasks that only the exercise itself can tick (grammar ≥ 50 %, retest saved…). */
-const AUTO_ONLY: TaskKind[] = ['grammar-learn', 'grammar-drill', 'vocab-active', 'vocab-translate', 'grammar-fix', 'grammar-svo', 'wordform-week', 'writing-week', 'placement', 'retest', 'rest', 'grammar-mcq', 'reading-tfng', 'translate-dialogue', 'translate-story', 'grammar-weak', 'linking', 'questions', 'argue', 'week-mistakes', 'gapfill'];
+const AUTO_ONLY: TaskKind[] = ['grammar-learn', 'grammar-drill', 'vocab-active', 'vocab-translate', 'grammar-fix', 'grammar-svo', 'wordform-week', 'writing-week', 'placement', 'retest', 'rest', 'grammar-mcq', 'reading-tfng', 'translate-dialogue', 'translate-story', 'grammar-weak', 'linking', 'questions', 'argue', 'week-mistakes', 'gapfill', 'reading-short'];
 
-const PRACTICE_KINDS: TaskKind[] = ['vocab-translate', 'grammar-fix', 'grammar-svo', 'wordform-week', 'writing-week', 'grammar-mcq', 'reading-tfng', 'translate-dialogue', 'translate-story', 'grammar-weak', 'linking', 'questions', 'argue', 'gapfill'];
+const PRACTICE_KINDS: TaskKind[] = ['vocab-translate', 'grammar-fix', 'grammar-svo', 'wordform-week', 'writing-week', 'grammar-mcq', 'reading-tfng', 'translate-dialogue', 'translate-story', 'grammar-weak', 'linking', 'questions', 'argue', 'gapfill', 'reading-short'];
 
 /**
  * `nextId`: the one task to do next. When given, only that card gets the filled button and the other open tasks get

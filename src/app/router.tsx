@@ -17,6 +17,7 @@ const SettingsPage = lazy(() => import('@/pages/SettingsPage'));
 const VocabularyPage = lazy(() => import('@/pages/VocabularyPage'));
 const VocabularyPracticePage = lazy(() => import('@/pages/VocabularyPracticePage'));
 const WordFormsPage = lazy(() => import('@/pages/WordFormsPage'));
+const ShortReadingPage = lazy(() => import('@/pages/ShortReadingPage'));
 const ReviewPage = lazy(() => import('@/pages/ReviewPage'));
 const StatisticsPage = lazy(() => import('@/pages/StatisticsPage'));
 const InsightsPage = lazy(() => import('@/pages/InsightsPage'));
@@ -166,6 +167,7 @@ export const router = createBrowserRouter([
           { path: '/grammar/:topicId/sua-loi', element: page(<GrammarFixPage />) },
           { path: '/vocabulary', element: page(<VocabularyPage />) },
           { path: '/vocabulary/practice', element: page(<VocabularyPracticePage />) },
+          { path: '/bai-doc/:date', element: page(<ShortReadingPage />) },
           { path: '/word-forms', element: page(<WordFormsPage />) },
           { path: '/review', element: page(<ReviewPage />) },
           { path: '/statistics', element: page(<StatisticsPage />) },
