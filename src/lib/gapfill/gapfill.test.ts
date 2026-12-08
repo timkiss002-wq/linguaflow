@@ -47,41 +47,45 @@ describe('gap-fill sentences', () => {
     const day1 = '2026-12-07';
     const r1 = choose(s, day1, false);
     expect(r1.set.opened).toBe('complex');
-    expect(r1.set.fresh).toHaveLength(30);
-    expect(r1.set.ids.length).toBeGreaterThanOrEqual(30);
-    expect(r1.set.ids.length).toBeLessThanOrEqual(40);
+    expect(r1.set.fresh).toHaveLength(10);
+    expect(r1.set.ids).toHaveLength(10);
     s = answer(r1.store, day1, r1.set.ids, (id) => !id.endsWith('1')); // a few wrong
 
     const day2 = addDays(day1, 1);
     const r2 = choose(s, day2, false);
-    expect(r2.set.opened).toBeUndefined(); // complex is not finished: its last 10 sentences first
+    expect(r2.set.opened).toBeUndefined(); // complex is not finished yet
     expect(r2.set.fresh.every((id) => id.startsWith('complex-'))).toBe(true);
-    expect(r2.set.fresh).toHaveLength(10);
     // the wrong ones of yesterday come back
     for (const id of r1.set.ids.filter((x) => x.endsWith('1'))) expect(r2.set.ids).toContain(id);
-    expect(r2.set.ids.length).toBeGreaterThanOrEqual(30);
-    expect(r2.set.ids.length).toBeLessThanOrEqual(40);
+    expect(r2.set.ids).toHaveLength(10);
     s = answer(r2.store, day2, r2.set.ids, () => true);
 
-    const r3 = choose(s, addDays(day1, 2), false);
-    expect(r3.set.opened).toBe('relative');
-    expect(r3.set.fresh.every((id) => id.startsWith('relative-'))).toBe(true);
+    // the next structure opens once all 40 sentences of the first one were given
+    let date = addDays(day2, 1);
+    let next = choose(s, date, false);
+    while (!next.set.opened) {
+      s = answer(next.store, date, next.set.ids, () => true);
+      date = addDays(date, 1);
+      next = choose(s, date, false);
+    }
+    expect(next.set.opened).toBe('relative');
+    expect(next.set.fresh.every((id) => id.startsWith('relative-'))).toBe(true);
     // the sentences of the first structure keep coming back: reviews are part of every day
-    expect(r3.set.ids.some((id) => id.startsWith('complex-'))).toBe(true);
-    expect(new Set(r3.set.ids).size).toBe(r3.set.ids.length);
+    expect(next.set.ids.some((id) => id.startsWith('complex-'))).toBe(true);
+    expect(new Set(next.set.ids).size).toBe(next.set.ids.length);
   });
 
   it('never gives a sentence as new twice, and runs through every structure', () => {
     let s = empty();
     let date = '2026-12-07';
     const seen = new Set<string>();
-    for (let d = 0; d < 40; d++) {
+    for (let d = 0; d < 70; d++) {
       const { set, store } = choose(s, date, false);
       for (const id of set.fresh) {
         expect(seen.has(id), id).toBe(false);
         seen.add(id);
       }
-      expect(set.ids.length, date).toBeLessThanOrEqual(40);
+      expect(set.ids.length, date).toBeLessThanOrEqual(10);
       s = answer(store, date, set.ids, (id) => id.length % 3 !== 0);
       date = addDays(date, 1);
     }

@@ -43,14 +43,14 @@ export const blanksOf = (it: GapItem) => it.parts.filter((p): p is Blank => type
 
 export const BLANK_LABEL: Record<BlankType, string> = { c: 'Collocation', v: 'Chia động từ', f: 'Word form', g: 'Từ ngữ pháp' };
 
-/** A day aims at TARGET sentences (between 30 and 40). */
-export const TARGET = 35;
-export const MAX = 40;
+/** A day has TARGET sentences. */
+export const TARGET = 10;
+export const MAX = 10;
 /** new sentences of a day: at least / at most */
-export const MIN_NEW = 10;
-export const MAX_NEW = 30;
+export const MIN_NEW = 5;
+export const MAX_NEW = 10;
 /** due reviews taken on a study day (the rest of the day is new sentences); a review-only day takes up to MAX */
-export const MAX_DUE = 20;
+export const MAX_DUE = 5;
 /** days until the next review, by box after the answer (box 0 = wrong) */
 export const INTERVALS = [1, 2, 4, 7, 15, 30];
 
