@@ -24,7 +24,7 @@ export default function GapHubPage() {
     <div className="mx-auto max-w-3xl space-y-5">
       <PageHeader
         title="Writing & Speaking · câu đục lỗ"
-        description="Mỗi ngày 30–40 câu: dịch từ tiếng Việt bằng cách điền collocation, chia động từ, word form vào khung câu tiếng Anh. Cấu trúc ngữ pháp mở lần lượt; câu đã học quay lại theo lịch lặp lại ngắt quãng."
+        description="Mỗi ngày 10 câu: dịch từ tiếng Việt bằng cách điền collocation, chia động từ, word form vào khung câu tiếng Anh. Cấu trúc ngữ pháp mở lần lượt; câu đã học quay lại theo lịch lặp lại ngắt quãng."
       />
       <section className="flex flex-wrap items-center gap-4 rounded-xl border bg-card p-4">
         <div className="text-sm">

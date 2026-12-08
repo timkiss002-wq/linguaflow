@@ -296,7 +296,7 @@ const vocabPerDay = (phase: Phase) => (phase === 1 ? 15 : phase === 2 ? 12 : 0);
 /**
  * From 05/12/2026 the path is cut down. Monday–Friday: grammar (the topic lessons of phase 1 + the daily multiple
  * choice), 30 new words, word form (daily multiple choice + the weekly set on Wednesday) and, from 07/12, Writing &
- * Speaking as 30–40 gap-fill sentences a day. Saturday and Sunday: no new lessons — review the week's mistakes, the
+ * Speaking as 10 gap-fill sentences a day. Saturday and Sunday: no new lessons — review the week's mistakes, the
  * gap-fill sentences due, and make up what is owed. Unfinished tasks of the days before 05/12 are forgiven (not owed any more).
  */
 export const FRESH_START = '2026-12-05';
@@ -429,7 +429,7 @@ function build(): Day[] {
     const gapfill = (review: boolean) => {
       if (date < GAP_FROM || date >= TARGET) return;
       add('gapfill', {
-        title: review ? 'Ôn câu đục lỗ đến hạn' : 'Writing & Speaking · câu đục lỗ · 30–40 câu',
+        title: review ? 'Ôn câu đục lỗ đến hạn' : 'Writing & Speaking · câu đục lỗ · 10 câu',
         detail: review
           ? 'Cuối tuần không có câu mới: ôn lại các câu Writing & Speaking đến hạn (câu sai trong tuần quay lại trước). Không có câu nào đến hạn thì việc này tự xong.'
           : 'Dịch Việt → Anh bằng cách điền vào khung câu: collocation, chia động từ, word form, từ ngữ pháp. Không gợi ý. Cấu trúc ngữ pháp mở lần lượt (câu phức → mệnh đề quan hệ → câu điều kiện → …), câu cũ quay lại theo lịch lặp lại ngắt quãng. Cần đúng ngay lần đầu ≥ 50% số ô; chưa đạt thì chỉ làm lại câu sai.',
