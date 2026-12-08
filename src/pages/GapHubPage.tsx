@@ -1,14 +1,17 @@
 import { ArrowRight, BookOpen, CheckCircle2, Circle, Lock } from 'lucide-react';
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { PageHeader } from '@/components/PageHeader';
+import { ResultBoard } from '@/features/gapfill/ResultBoard';
 import { StructureLesson } from '@/features/gapfill/GapRunner';
 import { readStore, structureStats, STRUCTURES } from '@/lib/gapfill';
 import { dayByDate, formatDay, todayKey } from '@/lib/roadmap/plan';
 
 /** /cau-ngu-phap — the grammar structures of the gap-fill practice, in learning order, with progress and theory. */
 export default function GapHubPage() {
+  const [view, setView] = useState<'results' | 'lessons'>('results');
   const today = todayKey();
   const store = readStore();
   const stats = structureStats(store, today);
@@ -38,7 +41,16 @@ export default function GapHubPage() {
           </Button>
         )}
       </section>
-      <ol className="space-y-3">
+      <div className="flex gap-2 border-b pb-2">
+        <Button variant={view === 'results' ? 'secondary' : 'ghost'} aria-pressed={view === 'results'} onClick={() => setView('results')}>
+          Bảng kết quả
+        </Button>
+        <Button variant={view === 'lessons' ? 'secondary' : 'ghost'} aria-pressed={view === 'lessons'} onClick={() => setView('lessons')}>
+          Cấu trúc ngữ pháp
+        </Button>
+      </div>
+      {view === 'results' && <ResultBoard store={store} />}
+      <ol className={view === 'lessons' ? 'space-y-3' : 'hidden'}>
         {stats.map((s, i) => {
           const state = s.openedOn ? (s.structure.id === current ? 'learning' : 'learned') : 'locked';
           return (
