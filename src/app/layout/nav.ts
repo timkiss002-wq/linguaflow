@@ -51,11 +51,12 @@ export const SECTIONS: Section[] = [
     hint: 'Sổ từ, ôn tập, dạng từ',
     to: '/vocabulary',
     icon: BookA,
-    match: ['/vocabulary', '/review', '/word-forms'],
+    match: ['/vocabulary', '/review', '/word-forms', '/tu-vung-advanced'],
     tabs: [
       { to: '/vocabulary', label: 'Sổ từ' },
       { to: '/review', label: 'Ôn tập' },
       { to: '/word-forms', label: 'Dạng từ' },
+      { to: '/tu-vung-advanced', label: 'Từ vựng Advanced' },
     ],
   },
   {
