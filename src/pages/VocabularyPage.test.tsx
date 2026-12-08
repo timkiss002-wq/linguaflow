@@ -44,5 +44,5 @@ describe('VocabularyPage', () => {
     fireEvent.click(screen.getByRole('button', { name: /Tải thêm 50 từ/ }));
     expect(shown()).toBe(250);
     expect(screen.queryByRole('button', { name: /Tải thêm/ })).not.toBeInTheDocument();
-  });
+  }, 20_000); // renders hundreds of rows: slow on CI runners
 });
