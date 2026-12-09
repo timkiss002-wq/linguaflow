@@ -11,6 +11,7 @@ import { DAYS, START, TARGET, WEEKDAY_VI, daysBetween, dayByDate, daysOfWeek, fo
 import { backlog, dayStatus, hrefFor, isStartable, lessonsOf, isDone, nextOpenDay, type Context, type DayStatus } from '@/lib/roadmap/progress';
 import { cn } from '@/lib/utils';
 import { EXAM_END } from '@/lib/exam/schedule';
+import { dueCount } from '@/lib/wordform-srs';
 
 function greeting(hour: number) {
   if (hour < 11) return 'Chào buổi sáng';
@@ -42,6 +43,7 @@ export default function TodayPage() {
   const next = [...owed, ...day.tasks.map((task) => ({ day, task })), ...(ahead ? ahead.tasks.map((task) => ({ day: ahead, task })) : [])].find(({ day: d, task }) => isStartable(task, d, ctx));
   const nextId = next?.task.id ?? '';
   const streak = useDashboardSummary().data?.streak ?? 0;
+  const wordFormDue = dueCount(today);
 
   return (
     <div className="space-y-5">
@@ -107,6 +109,14 @@ export default function TodayPage() {
               </ul>
               {owedTotal > owed.length && <p className="text-xs text-muted-foreground">và {owedTotal - owed.length} việc khác — xem trong Lộ trình.</p>}
             </section>
+          )}
+          {wordFormDue > 0 && (
+            <Link to="/word-form-on-lai" className="flex items-center justify-between gap-2 rounded-xl border border-teal-200 bg-teal-50 px-4 py-2.5 text-sm hover:underline dark:border-teal-500/30 dark:bg-teal-500/10" data-testid="wordform-due">
+              <span>
+                <b>Ôn lại word form:</b> {wordFormDue} câu từng sai ngay lần đầu đến hạn ôn hôm nay.
+              </span>
+              <Layers className="size-4 shrink-0" aria-hidden />
+            </Link>
           )}
           {today <= EXAM_END && (
             <Link to="/lo-trinh" className="flex items-center justify-between gap-2 rounded-xl border border-rose-200 bg-rose-50 px-4 py-2.5 text-sm hover:underline dark:border-rose-500/30 dark:bg-rose-500/10" data-testid="exam-ahead">

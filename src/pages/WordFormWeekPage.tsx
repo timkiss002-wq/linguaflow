@@ -3,7 +3,9 @@ import { useParams } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
 import { PracticeShell } from '@/features/practice/PracticeShell';
 import { WriteRunner } from '@/features/practice/WriteRunner';
+import { todayKey } from '@/lib/roadmap/plan';
 import { gapItems, writingWeek } from '@/lib/roadmap/writing';
+import { recordFirstTry } from '@/lib/wordform-srs';
 
 /** /word-form/:date — the word families picked for the week's Writing: learn the table, then type the right form in 16 gaps. */
 export default function WordFormWeekPage() {
@@ -17,7 +19,7 @@ export default function WordFormWeekPage() {
       intro={
         <>
           Chỉ những họ từ dùng được trong bài Writing của tuần. Học bảng dưới đây (từ nào là danh từ, động từ, tính từ, trạng từ), rồi điền <b>đúng dạng</b> của từ trong
-          ngoặc. Sai một chữ cái vẫn tính là sai — đó chính là điều cần luyện. Câu nào sai sẽ được lặp lại cho đến khi bạn điền đúng.
+          ngoặc. Sai một chữ cái vẫn tính là sai — đó chính là điều cần luyện. Câu nào sai sẽ được lặp lại cho đến khi bạn điền đúng; câu sai ngay lần đầu còn quay lại sau theo lịch ôn ngắt quãng (mục “Ôn lại word form” ở trang Hôm nay).
         </>
       }
       empty="Word form tuần có vào thứ Bảy (giai đoạn 1) hoặc thứ Năm (giai đoạn 2) của các tuần có Writing tuần."
@@ -31,7 +33,7 @@ function Body({ week, date, started, onStart, save }: { week: number; date: stri
   const w = writingWeek(week);
   const items = useMemo(() => (w ? gapItems(w) : []), [w]);
   if (!w) return <p className="text-sm text-muted-foreground">Tuần này chưa có word form.</p>;
-  if (started) return <WriteRunner key={date} items={items} mode="gap" heading={`Word form · ${w.title}`} onFinish={save} storageKey={`${date}:wordform-week`} repeatAllWrong />;
+  if (started) return <WriteRunner key={date} items={items} mode="gap" heading={`Word form · ${w.title}`} onFinish={save} storageKey={`${date}:wordform-week`} repeatAllWrong onFirstTry={(item, _t, _r, ok) => recordFirstTry(week, item.key, ok, todayKey())} />;
   return (
     <div className="space-y-4">
       <p className="text-sm font-medium">
