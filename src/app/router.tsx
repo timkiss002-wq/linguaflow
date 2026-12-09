@@ -16,6 +16,7 @@ const DashboardPage = lazy(() => import('@/pages/DashboardPage'));
 const SettingsPage = lazy(() => import('@/pages/SettingsPage'));
 const VocabularyPage = lazy(() => import('@/pages/VocabularyPage'));
 const VocabularyPracticePage = lazy(() => import('@/pages/VocabularyPracticePage'));
+const WordFormReviewPage = lazy(() => import('@/pages/WordFormReviewPage'));
 const WritingNotebookPage = lazy(() => import('@/pages/WritingNotebookPage'));
 const WritingNotebookPracticePage = lazy(() => import('@/pages/WritingNotebookPracticePage'));
 const WordFormsPage = lazy(() => import('@/pages/WordFormsPage'));
@@ -173,6 +174,7 @@ export const router = createBrowserRouter([
           { path: '/writing-notebook/practice', element: page(<WritingNotebookPracticePage />) },
           { path: '/bai-doc/:date', element: page(<ShortReadingPage />) },
           { path: '/word-forms', element: page(<WordFormsPage />) },
+          { path: '/word-form-on-lai', element: page(<WordFormReviewPage />) },
           { path: '/review', element: page(<ReviewPage />) },
           { path: '/statistics', element: page(<StatisticsPage />) },
           { path: '/writing', element: page(<WritingPage />) },

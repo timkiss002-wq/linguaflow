@@ -67,3 +67,16 @@ describe("shared pass rule", () => {
     expect(runPassed(items, st)).toBe(false);
   });
 });
+
+describe("strict mode (every wrong sentence comes back)", () => {
+  it("keeps a wrong sentence to redo even above 50 %, until it is right", () => {
+    const st = firstRound(["a0"]);
+    expect(toRedo(items, st)).toEqual([]);
+    expect(toRedo(items, st, true)).toEqual(["a0"]);
+    expect(runPassed(items, st, true)).toBe(false);
+    // wrong again in the redo round: still to redo
+    expect(toRedo(items, record(st, active[0]!, false, false, false), true)).toEqual(["a0"]);
+    const fixed = record(st, active[0]!, false, true, true);
+    expect(runPassed(items, fixed, true)).toBe(true);
+  });
+});
