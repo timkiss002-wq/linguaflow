@@ -40,9 +40,10 @@ export const firstRoundDone = (items: RunItem[], st: RunState) =>
   items.every((i) => i.key in st.first);
 
 /** Keys still to redo before the exercise is passed. */
-export function toRedo(items: RunItem[], st: RunState): string[] {
+export function toRedo(items: RunItem[], st: RunState, strict = false): string[] {
   const { score, total } = firstScore(items, st);
-  const rateOk = total === 0 || score / total >= PASS_RATE;
+  // strict: every wrong sentence comes back until it is right, whatever the first-try rate was
+  const rateOk = !strict && (total === 0 || score / total >= PASS_RATE);
   return items
     .filter(
       (i) => i.key in st.first && !st.first[i.key] && !st.fixed.includes(i.key),
@@ -59,10 +60,10 @@ export const stillWrong = (items: RunItem[], st: RunState) =>
     )
     .map((i) => i.key);
 
-export const runPassed = (items: RunItem[], st: RunState) =>
+export const runPassed = (items: RunItem[], st: RunState, strict = false) =>
   items.length > 0 &&
   firstRoundDone(items, st) &&
-  toRedo(items, st).length === 0;
+  toRedo(items, st, strict).length === 0;
 
 /**
  * Records one sentence. `firstTry`: right on its first try in this round; `ok`: right in the end.
