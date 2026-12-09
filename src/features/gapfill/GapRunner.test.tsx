@@ -52,6 +52,17 @@ describe('GapRunner', () => {
     expect(screen.getByText(/Câu có ô sai hôm nay \(1\)/)).toBeInTheDocument();
   });
 
+  it('shows the answer without typing anything, counts it as wrong and still asks to type it right', () => {
+    render(<GapRunner date={DATE} ids={['complex-1']} fresh={[]} onFinish={() => {}} />);
+    fireEvent.click(screen.getByRole('button', { name: /Chưa biết — xem đáp án/ }));
+    expect(screen.getByText(/Câu đúng:/)).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: /Câu tiếp/ })).not.toBeInTheDocument();
+    const w1 = words('complex-1');
+    fill(w1);
+    fireEvent.click(screen.getByRole('button', { name: /Câu tiếp/ }));
+    expect(readStore().cards['complex-1']).toMatchObject({ box: 0, due: '2026-12-08' });
+  });
+
   it('jumps to the next box when a word reaches its length, or on space', () => {
     render(<GapRunner date={DATE} ids={['complex-1']} fresh={[]} onFinish={() => {}} />);
     fireEvent.change(boxes()[0]!, { target: { value: 'free' } });
