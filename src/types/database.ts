@@ -763,6 +763,26 @@ isOneToOne: false
       referencedColumns: ["id"]
     }
                   ]
+                },"writing_sentences": {
+                  Row: {
+                    "created_at": string,"id": string,"last_practiced_at": string | null,"level": number,"phrase_en": string,"phrase_vi": string,"sentence_en": string,"sentence_vi": string,"topic": string | null,"user_id": string,"wrong_count": number
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "created_at"?: string,"id"?: string,"last_practiced_at"?: string | null,"level"?: number,"phrase_en": string,"phrase_vi"?: string,"sentence_en": string,"sentence_vi": string,"topic"?: string | null,"user_id"?: string,"wrong_count"?: number
+                  }
+                  Update: {
+                    "created_at"?: string,"id"?: string,"last_practiced_at"?: string | null,"level"?: number,"phrase_en"?: string,"phrase_vi"?: string,"sentence_en"?: string,"sentence_vi"?: string,"topic"?: string | null,"user_id"?: string,"wrong_count"?: number
+                  }
+                  Relationships: [
+                    {
+      foreignKeyName: "writing_sentences_user_id_fkey"
+      columns: ["user_id"]
+isOneToOne: false
+      referencedRelation: "profiles"
+      referencedColumns: ["id"]
+    }
+                  ]
                 },"writing_tasks": {
                   Row: {
                     "exam": string,"id": string,"is_active": boolean,"kind": string,"language": Database["public"]['Enums']["language_code"],"level_max": number,"level_min": number,"max_length": number | null,"min_length": number,"prompt": string,"prompt_vi": string | null,"title": string,"topic": string | null,"words": (string)[]

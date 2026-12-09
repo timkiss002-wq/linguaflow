@@ -25,3 +25,11 @@ it('opens the placement test in focus mode but not the day pages', () => {
   expect(isFocusRoute('/lo-trinh/2026-11-16')).toBe(false);
   expect(isFocusRoute('/ielts/reading')).toBe(false);
 });
+
+it('puts Sổ từ writing next to the other vocabulary tabs and its practice in focus mode', () => {
+  const words = SECTIONS.find((s) => s.id === 'words')!;
+  expect(words.tabs?.map((t) => t.label)).toEqual(['Sổ từ', 'Ôn tập', 'Dạng từ', 'Sổ từ writing']);
+  expect(tabFor(sectionFor('/writing-notebook'), '/writing-notebook')?.label).toBe('Sổ từ writing');
+  expect(isFocusRoute('/writing-notebook/practice')).toBe(true);
+  expect(isFocusRoute('/writing-notebook')).toBe(false);
+});
