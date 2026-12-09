@@ -1,7 +1,7 @@
 import { makeCloze, type Cloze } from '@/lib/vocab/cloze';
 import type { NewWritingSentence, WritingSentence } from './api';
 
-export const ROUND_SIZE = 10;
+export const ROUND_SIZE = 20;
 export type Step = 1 | 2 | 3;
 export const STEPS: Record<Step, { title: string; help: string }> = {
   1: { title: 'Bước 1 · Nghe và gõ lại', help: 'Nghe cụm từ rồi gõ lại đúng như vậy.' },
