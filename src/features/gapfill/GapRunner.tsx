@@ -216,10 +216,11 @@ function Sentence({
     if (allOk) next.current?.focus();
   }, [allOk]);
 
-  const check = () => {
+  /** `giveUp`: check without typing anything — the empty boxes count as wrong, and the answer shows */
+  const check = (giveUp = false) => {
     // the first check needs every box filled: an empty box is not a mistake yet
     const empty = slots.findIndex((x) => !values[x.i]![x.k]!.trim());
-    if (!ok && empty >= 0) {
+    if (!ok && !giveUp && empty >= 0) {
       focusSlot(empty);
       return;
     }
@@ -370,9 +371,16 @@ function Sentence({
             Câu tiếp <ArrowRight />
           </Button>
         ) : (
-          <Button onClick={check} variant={ok ? 'outline' : 'default'}>
-            {ok ? 'Kiểm tra lại (gõ lại ô sai)' : 'Kiểm tra'}
-          </Button>
+          <div className="flex flex-wrap justify-end gap-2">
+            {!ok && (
+              <Button type="button" variant="ghost" onClick={() => check(true)}>
+                Chưa biết — xem đáp án
+              </Button>
+            )}
+            <Button onClick={() => check()} variant={ok ? 'outline' : 'default'}>
+              {ok ? 'Kiểm tra lại (gõ lại ô sai)' : 'Kiểm tra'}
+            </Button>
+          </div>
         )}
       </div>
     </section>

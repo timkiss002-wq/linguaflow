@@ -8,7 +8,7 @@ import type { Task } from '@/lib/roadmap/plan';
 const INTRO = (
   <>
     Đọc câu tiếng Việt, điền các từ còn thiếu vào câu tiếng Anh: collocation, động từ cần chia, word form và từ ngữ pháp của cấu trúc. Không có gợi ý — đáp án hiện sau khi kiểm
-    tra. Mỗi từ một ô: gõ đủ số chữ cái thì tự sang ô sau (hoặc bấm dấu cách). Ô sai phải gõ lại đúng mới sang câu tiếp. Enter để kiểm tra / sang câu tiếp. Câu sai quay lại ngày mai, câu đúng quay lại sau vài ngày.{' '}
+    tra. Mỗi từ một ô: gõ đủ số chữ cái thì tự sang ô sau (hoặc bấm dấu cách). Ô sai phải gõ lại đúng mới sang câu tiếp. Enter để kiểm tra / sang câu tiếp. Chưa biết làm thì bấm “Chưa biết — xem đáp án” (tính là sai, câu sẽ quay lại ngày mai). Câu sai quay lại ngày mai, câu đúng quay lại sau vài ngày.{' '}
     <Link to="/cau-ngu-phap" className="underline underline-offset-2">
       Xem các cấu trúc
     </Link>
