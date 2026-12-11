@@ -36,7 +36,7 @@ interface Answer {
 const realEnter = (e: ReactKeyboardEvent) => e.key === 'Enter' && !e.nativeEvent.isComposing && e.keyCode !== 229;
 
 /**
- * Learn or review words 10 at a time: five rounds over the batch (listen → meaning → copy → choose → gap).
+ * Learn or review words 10 at a time: four rounds over the batch (listen → meaning → copy → choose).
  * Each finished batch is saved; stopping halfway keeps the batches already done.
  */
 export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook; ids: string[]; cards: HskCard[]; isNew: boolean; onDone: () => void }) {
@@ -61,7 +61,6 @@ export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook;
   const [typed, setTyped] = useState('');
   const [copy, setCopy] = useState('');
   const [copied, setCopied] = useState(false);
-  const [hint, setHint] = useState(false);
   const [results, setResults] = useState<{ word: HskWord; rating: Rating }[]>([]);
   const save = useSaveBatch();
   const mode = useSrsMode();
@@ -142,7 +141,6 @@ export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook;
     setTyped('');
     setCopy('');
     setCopied(false);
-    setHint(false);
     setShowMeaning(false);
     if (round && pos + 1 < round.cards.length) return setPos(pos + 1);
     if (stepIdx + 1 < rounds.length) {
@@ -176,7 +174,7 @@ export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook;
   if (!round || !card || !word) return null;
 
   const info = STEP_INFO[round.step];
-  const sentence = round.step === 'choose' ? card.choose : round.step === 'gap' ? card.gap : null;
+  const sentence = round.step === 'choose' ? card.choose : null;
 
   return (
     <div className="mx-auto max-w-2xl space-y-4">
@@ -226,7 +224,7 @@ export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook;
               <p className="text-2xl leading-relaxed sm:text-3xl" lang="zh">
                 <Annotated text={sentence.before} notes={sentence.example.notes} />
                 <span className={cn('mx-1 inline-block min-w-16 border-b-2 px-1 text-center font-semibold', answer ? (answer.mark === 'wrong' ? 'border-rose-500 text-rose-600' : 'border-emerald-500 text-emerald-700 dark:text-emerald-400') : 'border-primary text-primary')}>
-                  {answer ? word.hz : round.step === 'gap' && typed ? typed : ' '}
+                  {answer ? word.hz : ' '}
                 </span>
                 <Annotated text={sentence.after} notes={sentence.example.notes} />
               </p>
@@ -238,11 +236,6 @@ export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook;
                 <p className="text-muted-foreground">{sentence.example.vi}</p>
               )}
             </div>
-          )}
-          {round.step === 'gap' && !answer && (
-            <button type="button" className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground" onClick={() => setHint(true)}>
-              <Lightbulb className="size-3.5" /> {hint ? word.py : 'Gợi ý pinyin'}
-            </button>
           )}
         </div>
 
@@ -361,7 +354,7 @@ function Preview({ words, batch, batches, onSay, onStart }: { words: HskWord[]; 
           Nhóm {batch + 1}/{batches}
         </p>
         <h2 className="text-xl font-semibold">Xem qua {words.length} từ mới</h2>
-        <p className="text-sm text-muted-foreground">Nhìn kỹ mặt chữ, bấm loa để nghe. Sau đó luyện qua 5 bước.</p>
+        <p className="text-sm text-muted-foreground">Nhìn kỹ mặt chữ, bấm loa để nghe. Sau đó luyện qua 4 bước.</p>
       </div>
       <Card className="divide-y p-0">
         {words.map((w) => (

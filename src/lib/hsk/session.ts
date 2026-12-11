@@ -3,22 +3,20 @@ import type { Rating } from '@/lib/srs/sm2';
 import type { HskExample, HskWord } from './words';
 
 /**
- * A batch of 10 words is practised in five rounds, like the English review (every word in round 1, then round 2 …):
+ * A batch of 10 words is practised in four rounds, like the English review (every word in round 1, then round 2 …):
  *   1. listen → type the characters,
  *   2. read the Vietnamese meaning → type the characters,
  *   3. look at the characters → type exactly those characters,
- *   4. pick the characters that fill the gap in an example (4 choices),
- *   5. type the characters into the gap of another example.
+ *   4. pick the characters that fill the gap in an example (4 choices).
  * A wrong typed answer must be copied correctly before going on. The mistakes decide the next review date.
  */
-export type Step = 'listen' | 'meaning' | 'copy' | 'choose' | 'gap';
-export const STEPS: Step[] = ['listen', 'meaning', 'copy', 'choose', 'gap'];
+export type Step = 'listen' | 'meaning' | 'copy' | 'choose';
+export const STEPS: Step[] = ['listen', 'meaning', 'copy', 'choose'];
 export const STEP_INFO: Record<Step, { level: number; title: string; help: string }> = {
   listen: { level: 1, title: 'Nghe → gõ chữ Hán', help: 'Nghe từ rồi gõ đúng chữ Hán.' },
   meaning: { level: 2, title: 'Nghĩa → gõ chữ Hán', help: 'Xem nghĩa tiếng Việt rồi gõ chữ Hán.' },
   copy: { level: 3, title: 'Nhìn chữ → gõ lại', help: 'Nhìn kỹ chữ Hán rồi gõ lại đúng chữ đó.' },
   choose: { level: 4, title: 'Chọn chữ đúng', help: 'Chọn chữ Hán điền vào câu ví dụ.' },
-  gap: { level: 5, title: 'Điền chữ vào câu', help: 'Gõ chữ Hán còn thiếu trong câu ví dụ.' },
 };
 
 export interface Gap {
@@ -29,13 +27,11 @@ export interface Gap {
 
 export interface Card {
   word: HskWord;
-  /** level 3: example with the word blanked + 4 options (characters) */
+  /** level 4: example with the word blanked + 4 options (characters) */
   choose: (Gap & { options: string[]; answer: number }) | null;
-  /** level 4: the other example */
-  gap: Gap | null;
 }
 
-export const hasStep = (c: Card, s: Step) => (s === 'choose' ? Boolean(c.choose) : s === 'gap' ? Boolean(c.gap) : true);
+export const hasStep = (c: Card, s: Step) => (s === 'choose' ? Boolean(c.choose) : true);
 
 /** Small deterministic PRNG so options do not reshuffle on re-render. */
 function rng(seed: number) {
@@ -94,10 +90,9 @@ export function distractors(word: HskWord, pool: HskWord[], seed: number): strin
 
 export function buildCard(word: HskWord, pool: HskWord[], seed: number): Card {
   const gaps = word.ex.map((e) => splitAt(e, word.hz)).filter((g): g is Gap => Boolean(g));
-  // alternate which example is the choice and which the typed gap, so a later review sees them the other way round
+  // alternate which example is used, so a later review sees the other one
   const flip = seed % 2 === 1 && gaps.length > 1;
   const first = flip ? gaps[1] : gaps[0];
-  const second = flip ? gaps[0] : gaps[1];
   let choose: Card['choose'] = null;
   if (first) {
     const wrong = distractors(word, pool, seed);
@@ -106,8 +101,7 @@ export function buildCard(word: HskWord, pool: HskWord[], seed: number): Card {
       choose = { ...first, options, answer: options.indexOf(word.hz) };
     }
   }
-  // one example only: the typed gap reuses it (the choice came two rounds earlier)
-  return { word, choose, gap: second ?? first ?? null };
+  return { word, choose };
 }
 
 export type Mark = 'right' | 'wrong';
