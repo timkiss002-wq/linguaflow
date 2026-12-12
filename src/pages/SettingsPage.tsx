@@ -5,6 +5,7 @@ import { useUser } from '@/features/auth/useAuth';
 import { useProfile } from '@/features/profile/api';
 import { LearningPreferences } from '@/features/profile/LearningPreferences';
 import { ProfileForm } from '@/features/profile/ProfileForm';
+import { TypingSoundCard } from '@/features/profile/TypingSoundCard';
 import { ReviewPreferences } from '@/features/profile/ReviewPreferences';
 import { ChangePassword } from '@/features/profile/ChangePassword';
 import { LearningProfileCard } from '@/features/learner/LearningProfileCard';
@@ -27,6 +28,7 @@ export default function SettingsPage() {
         <div className="space-y-6">
           <ProfileForm profile={profile.data} email={user.email ?? ''} />
           <LearningProfileCard />
+          <TypingSoundCard />
           <LearningPreferences profile={profile.data} />
           <ReviewPreferences profile={profile.data} />
           <ChangePassword />
