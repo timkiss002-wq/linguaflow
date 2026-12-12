@@ -13,7 +13,7 @@ const LETTERS = ['A', 'B', 'C', 'D'];
  * Multiple choice, one question at a time: pick an option (or press 1–4 / A–D), see right or wrong with the reason,
  * go on. The first round is scored; under 50 % only the questions answered wrong are done again, until right.
  */
-export function McqRunner({ items, onFinish, extra, doneText = 'Đạt yêu cầu — đã xong bài hôm nay.' }: { items: Mcq[]; onFinish: (score: number, total: number, passed: boolean) => void; extra?: ReactNode; doneText?: string }) {
+export function McqRunner({ items, onFinish, extra, doneText = 'Đạt yêu cầu — đã xong bài hôm nay.', exam = false }: { items: Mcq[]; onFinish: (score: number, total: number, passed: boolean) => void; extra?: ReactNode; doneText?: string; exam?: boolean }) {
   const [order, setOrder] = useState(() => items.map((_, i) => i));
   const [pos, setPos] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
@@ -27,10 +27,11 @@ export function McqRunner({ items, onFinish, extra, doneText = 'Đạt yêu cầ
   const score = Object.values(first).filter(Boolean).length;
   const wrong = items.map((_, i) => i).filter((i) => first[i] === false && !fixed.has(i));
   const rateOk = items.length ? score / items.length >= PASS : true;
-  const passed = done && (rateOk || wrong.length === 0);
+  // a test is decided by the first round alone: no redoing the wrong ones to get through
+  const passed = done && (rateOk || (!exam && wrong.length === 0));
 
   useEffect(() => {
-    if (done) onFinish(score, items.length, rateOk || wrong.length === 0);
+    if (done) onFinish(score, items.length, passed);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [done]);
 
@@ -71,10 +72,10 @@ export function McqRunner({ items, onFinish, extra, doneText = 'Đạt yêu cầ
             {score}/{items.length} câu đúng ngay lần đầu ({pct}%)
           </h2>
           <p className="text-muted-foreground" data-testid="mcq-status">
-            {passed ? `${doneText}${doneText.includes('hôm nay') ? ' Câu sai sẽ quay lại ở những ngày sau.' : ''}` : `Chưa đạt 50%. Làm lại ${wrong.length} câu sai — chọn đúng là qua.`}
+            {passed ? `${doneText}${doneText.includes('hôm nay') ? ' Câu sai sẽ quay lại ở những ngày sau.' : ''}` : exam ? 'Chưa đạt 50%. Xem lại các câu sai rồi làm đề khác.' : `Chưa đạt 50%. Làm lại ${wrong.length} câu sai — chọn đúng là qua.`}
           </p>
           <div className="flex flex-wrap justify-center gap-2">
-            {!passed && (
+            {!passed && !exam && (
               <Button
                 autoFocus
                 onClick={() => {

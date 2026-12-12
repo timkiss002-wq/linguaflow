@@ -9,14 +9,14 @@ import { EXAM_DAY, inExam } from '@/lib/exam/schedule';
 import type { Pos } from '@/lib/vocab/pos';
 
 /**
- * The personal IELTS path from the placement test (14/11/2026, about band 5.0) to the target date 15/04/2027 (6.5).
+ * The personal IELTS path from the placement test (14/11/2026, about band 5.0) to the target date 15/04/2027 (7.0).
  * Linear: foundation (grammar + vocabulary) → practice (small exercises by question type) → mock tests.
  * Everything here is pure: the same dates always give the same days and the same words, so progress can be keyed on them.
  */
 
 export const START = '2026-11-14';
 export const TARGET = '2027-04-15';
-export const TARGET_BAND = 6.5;
+export const TARGET_BAND = 7;
 
 export type Phase = 0 | 1 | 2 | 3;
 
@@ -305,6 +305,8 @@ export const NEW_WORDS_PER_DAY = 30;
 export const EXTRA_WORDS = { date: '2026-12-07', n: 30 };
 /** From this day Writing and Speaking are practised with the gap-fill sentences (pages/GapDayPage, lib/gapfill). */
 export const GAP_FROM = '2026-12-07';
+/** From this day grammar lessons are chapters passed by a test (lib/path), and earlier unfinished days are not owed. */
+export const CHAPTERS_FROM = '2026-12-12';
 
 /** Short gap-fill sentences with the Advanced words (units 1–5), a few a day once those words start to be learned. */
 const SHORT_ITEMS = shortJson.items;
@@ -463,7 +465,8 @@ function build(): Day[] {
         return;
       }
       // Grammar topic lessons (phase 1): topic A Mon–Tue, topic B Thu–Fri — theory + recognition, then 8 translations.
-      if (week.phase === 1) {
+      // From 12/12 the grammar lessons follow the chapters of lib/path, not the calendar.
+      if (week.phase === 1 && date < CHAPTERS_FROM) {
         const [a, b] = week.grammar!;
         const topic = weekday <= 3 ? a : b;
         const step = ((weekday - 1) % 3) + 1;
@@ -488,7 +491,8 @@ function build(): Day[] {
         gated: true,
       });
       // Before the gap-fill sentences (07/12) the daily sentences were the everyday-dialogue translation.
-      if (date < GAP_FROM)
+      // Left out while the exam-sprint gap-fill replaced it; back on the grammar track from 12/12.
+      if (date < GAP_FROM || date >= CHAPTERS_FROM)
         add('translate-dialogue', {
           title: 'Dịch hội thoại đời thường · 20 câu',
           detail: '4 đoạn hội thoại ngắn nhiều chủ đề + 4 câu ôn đúng những lỗi bạn hay mắc. Cần đúng ngay lần đầu ≥ 50%; chưa đạt thì chỉ dịch lại câu sai.',
@@ -648,7 +652,7 @@ function build(): Day[] {
           break;
         case 4:
           if (finalWeek) {
-            add('rest', { title: `Ngày mục tiêu · band ${TARGET_BAND}`, detail: 'Hôm nay không học. Chúc bạn làm bài tốt!', minutes: 0 });
+            add('rest', { title: `Ngày mục tiêu · band ${TARGET_BAND.toFixed(1)}`, detail: 'Hôm nay không học. Chúc bạn làm bài tốt!', minutes: 0 });
             break;
           }
           add('writing-mistakes', { title: 'Chữa Writing', detail: 'Mở bài hôm qua trong "Viết tự do", so từng đoạn với bài mẫu cùng đề, gạch chân lỗi ngữ pháp và những cụm đã học mà chưa dùng, rồi viết lại 3 câu yếu nhất.', minutes: 30, href: '/writing' });

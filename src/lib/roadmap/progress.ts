@@ -1,5 +1,5 @@
 import { readProgress, readQuiz, PASS } from '@/lib/grammar/drills';
-import { DAYS, FRESH_START, GRAMMAR_SEQUENCE, previousTopic, todayKey, wordsOf, type Day, type Task } from './plan';
+import { CHAPTERS_FROM, DAYS, FRESH_START, GRAMMAR_SEQUENCE, previousTopic, todayKey, wordsOf, type Day, type Task } from './plan';
 import { PRACTICE_KEY, practicePassed } from '@/lib/practice/results';
 import { sentencesOf } from './sentences';
 import { nothingToReview } from '@/lib/grammar-review';
@@ -113,6 +113,8 @@ const FORGIVEN_TOPICS = new Set(
 );
 /** A topic that must be passed before the next one opens. */
 const blocks = (topic: string | undefined): topic is string => Boolean(topic) && !FORGIVEN_TOPICS.has(topic!) && !topicState(topic!).passed;
+
+export const isForgiven = (topic: string) => FORGIVEN_TOPICS.has(topic);
 
 /** The first grammar topic of the sequence not passed yet — the only one that can be worked on. */
 export function currentTopic(): string | undefined {
@@ -263,7 +265,8 @@ const isHabit = (t: Task) => DAILY_HABITS.includes(t.kind) || (t.kind === 'gapfi
 
 /** Unfinished tasks of past days, oldest first: the path is linear, so these come before today's. */
 export function backlog(ctx: Context, today = todayKey()): { day: Day; task: Task }[] {
-  return DAYS.filter((d) => d.date >= FRESH_START && d.date < today).flatMap((day) => day.tasks.filter((t) => !isHabit(t) && !isDone(t, ctx)).map((task) => ({ day, task })));
+  // the path was redesigned on 12/12: what was left unfinished before that day is not owed any more
+  return DAYS.filter((d) => d.date >= CHAPTERS_FROM && d.date < today).flatMap((day) => day.tasks.filter((t) => !isHabit(t) && !isDone(t, ctx)).map((task) => ({ day, task })));
 }
 
 /** Link that opens a task (a grammar drill opens straight on the translation step). */

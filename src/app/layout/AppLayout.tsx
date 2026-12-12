@@ -13,7 +13,7 @@ import { TopBar } from './SectionTabs';
 import { UserMenu } from './UserMenu';
 
 /**
- * Desktop: a rail of the four areas on the left (icon + label), and a bar on top of the content with the area's pages
+ * Desktop: a wide sidebar on the left, and a bar on top of the content with the area's pages
  * as tabs and today's streak. Phones: logo row, the same tab bar, areas in the bottom bar.
  */
 export function AppLayout() {
@@ -63,7 +63,7 @@ function Shell() {
           <UserMenu compact />
         </div>
       </header>
-      <div className="lg:pl-20">
+      <div className="lg:pl-60">
         <TopBar />
         {/* Daily vocabulary goal: only on the home page (the Review page has its own card), not on every page. */}
         {pathname === '/dashboard' && <DailyGoalReminder />}
