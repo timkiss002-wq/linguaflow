@@ -48,6 +48,7 @@ const WritingWeekPage = lazy(() => import('@/pages/WritingWeekPage'));
 const GrammarFixPage = lazy(() => import('@/pages/GrammarFixPage'));
 const SvoPage = lazy(() => import('@/pages/SvoPage'));
 const ComicsPage = lazy(() => import('@/pages/ComicsPage'));
+const ExerciseSetPage = lazy(() => import('@/pages/ExerciseSetPage'));
 const DailyMcqPage = lazy(() => import('@/pages/DailyMcqPage'));
 const TranslateDialoguePage = lazy(() => import('@/pages/TranslateDialoguePage'));
 const GapDayPage = lazy(() => import('@/pages/GapDayPage'));
@@ -142,6 +143,7 @@ export const router = createBrowserRouter([
           { path: '/ielts/passage3/:setId', element: page(<Passage3PracticePage />) },
           { path: '/ielts/:testId', element: page(<IeltsTestPage />) },
           { path: '/truyen', element: page(<ComicsPage />) },
+          { path: '/bai-tap', element: page(<ExerciseSetPage />) },
           { path: '/trac-nghiem/:date', element: page(<DailyMcqPage />) },
           { path: '/tfng/:date', element: page(<TfngPage />) },
           { path: '/dich-hoi-thoai/:date', element: page(<TranslateDialoguePage />) },

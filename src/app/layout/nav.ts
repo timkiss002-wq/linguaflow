@@ -37,12 +37,13 @@ export const SECTIONS: Section[] = [
     hint: 'Writing & Speaking · Ngữ pháp · Reading · Truyện tranh',
     to: '/ielts/reading',
     icon: GraduationCap,
-    match: ['/ielts', '/writing', '/cau-ngu-phap', '/cau-duc-lo', '/grammar', '/truyen'],
+    match: ['/ielts', '/writing', '/cau-ngu-phap', '/cau-duc-lo', '/grammar', '/truyen', '/bai-tap'],
     tabs: [
       { to: '/cau-ngu-phap', label: 'Writing & Speaking', also: ['/cau-duc-lo'] },
       { to: '/grammar', label: 'Ngữ pháp & dịch câu' },
       { to: '/ielts/reading', label: 'Reading', also: ['/ielts/passage3'] },
       { to: '/truyen', label: 'Truyện tranh' },
+      { to: '/bai-tap', label: 'Bài tập tổng hợp' },
     ],
   },
   {
