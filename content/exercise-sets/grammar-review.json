@@ -1,0 +1,894 @@
+{
+ "rules": [
+  {
+   "id": "a-number-of",
+   "title": "A number of + N số nhiều",
+   "tip": "a number of (một số) đi với động từ số nhiều.",
+   "from": [
+    "set1:1",
+    "set2:33"
+   ],
+   "items": [
+    {
+     "id": "rv:a-number-of:1",
+     "label": "A number of + N số nhiều",
+     "q": "A number of shipments ______ delayed by the storm this week.",
+     "o": [
+      "was",
+      "have been",
+      "has been",
+      "is"
+     ],
+     "a": 1,
+     "w": "a number of (một số) đi với động từ số nhiều."
+    },
+    {
+     "id": "rv:a-number-of:2",
+     "label": "A number of + N số nhiều",
+     "q": "A number of researchers ______ interested in this topic.",
+     "o": [
+      "was",
+      "has",
+      "are",
+      "is"
+     ],
+     "a": 2,
+     "w": "a number of (một số) đi với động từ số nhiều."
+    },
+    {
+     "id": "rv:a-number-of:3",
+     "label": "A number of + N số nhiều",
+     "q": "There ______ a number of errors in this report.",
+     "o": [
+      "was",
+      "are",
+      "is",
+      "has"
+     ],
+     "a": 1,
+     "w": "a number of (một số) đi với động từ số nhiều."
+    }
+   ]
+  },
+  {
+   "id": "the-number-of",
+   "title": "The number of + N số nhiều",
+   "tip": "the number of (số lượng) là số ít.",
+   "from": [
+    "set1:2",
+    "set2:34"
+   ],
+   "items": [
+    {
+     "id": "rv:the-number-of:1",
+     "label": "The number of + N số nhiều",
+     "q": "The number of delivery robots ______ growing every year.",
+     "o": [
+      "were",
+      "is",
+      "have",
+      "are"
+     ],
+     "a": 1,
+     "w": "the number of (số lượng) là số ít."
+    },
+    {
+     "id": "rv:the-number-of:2",
+     "label": "The number of + N số nhiều",
+     "q": "The number of students who study online ______ doubled since 2019.",
+     "o": [
+      "were",
+      "have",
+      "has",
+      "are"
+     ],
+     "a": 2,
+     "w": "the number of (số lượng) là số ít."
+    },
+    {
+     "id": "rv:the-number-of:3",
+     "label": "The number of + N số nhiều",
+     "q": "In 2020, the number of accidents ______ lower than in 2019.",
+     "o": [
+      "are",
+      "have been",
+      "was",
+      "were"
+     ],
+     "a": 2,
+     "w": "the number of (số lượng) là số ít."
+    }
+   ]
+  },
+  {
+   "id": "each-every",
+   "title": "Each / every",
+   "tip": "each of…, every… and… dùng động từ số ít.",
+   "from": [
+    "set1:3",
+    "set2:35"
+   ],
+   "items": [
+    {
+     "id": "rv:each-every:1",
+     "label": "Each / every",
+     "q": "Each of the trucks ______ a GPS device.",
+     "o": [
+      "has",
+      "are having",
+      "were having",
+      "have"
+     ],
+     "a": 0,
+     "w": "each of…, every… and… dùng động từ số ít."
+    },
+    {
+     "id": "rv:each-every:2",
+     "label": "Each / every",
+     "q": "Every box and pallet ______ checked before leaving the warehouse.",
+     "o": [
+      "were",
+      "are",
+      "have been",
+      "is"
+     ],
+     "a": 3,
+     "w": "each of…, every… and… dùng động từ số ít."
+    },
+    {
+     "id": "rv:each-every:3",
+     "label": "Each / every",
+     "q": "Each member of the two teams ______ a different task.",
+     "o": [
+      "have",
+      "are having",
+      "has",
+      "having"
+     ],
+     "a": 2,
+     "w": "each of…, every… and… dùng động từ số ít."
+    }
+   ]
+  },
+  {
+   "id": "one-of",
+   "title": "One of + N số nhiều",
+   "tip": "Chủ ngữ chính là one nên động từ số ít.",
+   "from": [
+    "set2:39"
+   ],
+   "items": [
+    {
+     "id": "rv:one-of:1",
+     "label": "One of + N số nhiều",
+     "q": "One of my classmates ______ for a logistics company.",
+     "o": [
+      "have worked",
+      "are working",
+      "works",
+      "work"
+     ],
+     "a": 2,
+     "w": "Chủ ngữ chính là one nên động từ số ít."
+    },
+    {
+     "id": "rv:one-of:2",
+     "label": "One of + N số nhiều",
+     "q": "One of the biggest problems ______ traffic congestion.",
+     "o": [
+      "is",
+      "have been",
+      "were",
+      "are"
+     ],
+     "a": 0,
+     "w": "Chủ ngữ chính là one nên động từ số ít."
+    },
+    {
+     "id": "rv:one-of:3",
+     "label": "One of + N số nhiều",
+     "q": "One of these reports ______ to be rewritten.",
+     "o": [
+      "need",
+      "are needing",
+      "have needed",
+      "needs"
+     ],
+     "a": 3,
+     "w": "Chủ ngữ chính là one nên động từ số ít."
+    }
+   ]
+  },
+  {
+   "id": "s-noun",
+   "title": "Danh từ có -s nhưng số ít",
+   "tip": "news, môn học, tên bệnh (measles, diabetes) dùng số ít.",
+   "from": [
+    "set1:4",
+    "set2:36",
+    "set2:41"
+   ],
+   "items": [
+    {
+     "id": "rv:s-noun:1",
+     "label": "Danh từ có -s nhưng số ít",
+     "q": "Physics ______ more difficult than I expected last term.",
+     "o": [
+      "were",
+      "have been",
+      "was",
+      "are"
+     ],
+     "a": 2,
+     "w": "news, môn học, tên bệnh (measles, diabetes) dùng số ít."
+    },
+    {
+     "id": "rv:s-noun:2",
+     "label": "Danh từ có -s nhưng số ít",
+     "q": "No news ______ good news.",
+     "o": [
+      "are",
+      "were",
+      "is",
+      "have"
+     ],
+     "a": 2,
+     "w": "news, môn học, tên bệnh (measles, diabetes) dùng số ít."
+    },
+    {
+     "id": "rv:s-noun:3",
+     "label": "Danh từ có -s nhưng số ít",
+     "q": "Diabetes ______ millions of people around the world.",
+     "o": [
+      "have affected",
+      "affects",
+      "affect",
+      "are affecting"
+     ],
+     "a": 1,
+     "w": "news, môn học, tên bệnh (measles, diabetes) dùng số ít."
+    }
+   ]
+  },
+  {
+   "id": "amount",
+   "title": "Khoảng thời gian, tiền, khoảng cách",
+   "tip": "Tính như một khối nên dùng số ít.",
+   "from": [
+    "set1:5",
+    "set2:38"
+   ],
+   "items": [
+    {
+     "id": "rv:amount:1",
+     "label": "Khoảng thời gian, tiền, khoảng cách",
+     "q": "Twenty dollars ______ enough for a simple lunch for two.",
+     "o": [
+      "are",
+      "is",
+      "have",
+      "were"
+     ],
+     "a": 1,
+     "w": "Tính như một khối nên dùng số ít."
+    },
+    {
+     "id": "rv:amount:2",
+     "label": "Khoảng thời gian, tiền, khoảng cách",
+     "q": "Three months ______ not long enough to finish this research.",
+     "o": [
+      "are",
+      "is",
+      "were",
+      "have"
+     ],
+     "a": 1,
+     "w": "Tính như một khối nên dùng số ít."
+    },
+    {
+     "id": "rv:amount:3",
+     "label": "Khoảng thời gian, tiền, khoảng cách",
+     "q": "Two hundred kilometres ______ a long journey for a cargo bike.",
+     "o": [
+      "is",
+      "have been",
+      "were",
+      "are"
+     ],
+     "a": 0,
+     "w": "Tính như một khối nên dùng số ít."
+    }
+   ]
+  },
+  {
+   "id": "either-neither",
+   "title": "Either…or / neither…nor / not only…but also",
+   "tip": "Chia theo chủ ngữ đứng gần động từ nhất.",
+   "from": [
+    "set1:6",
+    "set2:37"
+   ],
+   "items": [
+    {
+     "id": "rv:either-neither:1",
+     "label": "Either…or / neither…nor / not only…but also",
+     "q": "Neither the drivers nor the manager ______ informed yesterday.",
+     "o": [
+      "were",
+      "was",
+      "are",
+      "have been"
+     ],
+     "a": 1,
+     "w": "Chia theo chủ ngữ đứng gần động từ nhất."
+    },
+    {
+     "id": "rv:either-neither:2",
+     "label": "Either…or / neither…nor / not only…but also",
+     "q": "Either my sister or my parents ______ going to pick me up.",
+     "o": [
+      "is",
+      "was",
+      "are",
+      "has"
+     ],
+     "a": 2,
+     "w": "Chia theo chủ ngữ đứng gần động từ nhất."
+    },
+    {
+     "id": "rv:either-neither:3",
+     "label": "Either…or / neither…nor / not only…but also",
+     "q": "Not only the teacher but also the students ______ excited about the trip.",
+     "o": [
+      "was",
+      "has",
+      "is",
+      "are"
+     ],
+     "a": 3,
+     "w": "Chia theo chủ ngữ đứng gần động từ nhất."
+    }
+   ]
+  },
+  {
+   "id": "relative-verb",
+   "title": "Động từ trong mệnh đề quan hệ",
+   "tip": "Động từ sau who/which chia theo danh từ đứng trước.",
+   "from": [
+    "set1:7"
+   ],
+   "items": [
+    {
+     "id": "rv:relative-verb:1",
+     "label": "Động từ trong mệnh đề quan hệ",
+     "q": "The parcels, which ______ from Japan, arrived this morning.",
+     "o": [
+      "has come",
+      "come",
+      "comes",
+      "is coming"
+     ],
+     "a": 1,
+     "w": "Động từ sau who/which chia theo danh từ đứng trước."
+    },
+    {
+     "id": "rv:relative-verb:2",
+     "label": "Động từ trong mệnh đề quan hệ",
+     "q": "My laptop, which ______ five years old, still works well.",
+     "o": [
+      "is",
+      "are",
+      "have been",
+      "were"
+     ],
+     "a": 0,
+     "w": "Động từ sau who/which chia theo danh từ đứng trước."
+    },
+    {
+     "id": "rv:relative-verb:3",
+     "label": "Động từ trong mệnh đề quan hệ",
+     "q": "I know some students who ______ three languages.",
+     "o": [
+      "has spoken",
+      "speaks",
+      "is speaking",
+      "speak"
+     ],
+     "a": 3,
+     "w": "Động từ sau who/which chia theo danh từ đứng trước."
+    }
+   ]
+  },
+  {
+   "id": "uncountable",
+   "title": "Lượng từ + N không đếm được",
+   "tip": "a great deal of, a large amount of, much of + N không đếm được dùng số ít.",
+   "from": [
+    "set1:8"
+   ],
+   "items": [
+    {
+     "id": "rv:uncountable:1",
+     "label": "Lượng từ + N không đếm được",
+     "q": "A great deal of money ______ been invested in the port.",
+     "o": [
+      "are",
+      "have",
+      "were",
+      "has"
+     ],
+     "a": 3,
+     "w": "a great deal of, a large amount of, much of + N không đếm được dùng số ít."
+    },
+    {
+     "id": "rv:uncountable:2",
+     "label": "Lượng từ + N không đếm được",
+     "q": "A large amount of information ______ available online.",
+     "o": [
+      "were",
+      "are",
+      "have been",
+      "is"
+     ],
+     "a": 3,
+     "w": "a great deal of, a large amount of, much of + N không đếm được dùng số ít."
+    },
+    {
+     "id": "rv:uncountable:3",
+     "label": "Lượng từ + N không đếm được",
+     "q": "Much of the equipment ______ to be replaced.",
+     "o": [
+      "have needed",
+      "needs",
+      "need",
+      "are needing"
+     ],
+     "a": 1,
+     "w": "a great deal of, a large amount of, much of + N không đếm được dùng số ít."
+    }
+   ]
+  },
+  {
+   "id": "the-adj",
+   "title": "The + tính từ",
+   "tip": "the young, the rich… chỉ một nhóm người nên dùng số nhiều.",
+   "from": [
+    "set1:9"
+   ],
+   "items": [
+    {
+     "id": "rv:the-adj:1",
+     "label": "The + tính từ",
+     "q": "The elderly ______ extra care during heatwaves.",
+     "o": [
+      "is needing",
+      "has needed",
+      "needs",
+      "need"
+     ],
+     "a": 3,
+     "w": "the young, the rich… chỉ một nhóm người nên dùng số nhiều."
+    },
+    {
+     "id": "rv:the-adj:2",
+     "label": "The + tính từ",
+     "q": "The rich ______ not always happier than other people.",
+     "o": [
+      "is",
+      "has",
+      "was",
+      "are"
+     ],
+     "a": 3,
+     "w": "the young, the rich… chỉ một nhóm người nên dùng số nhiều."
+    },
+    {
+     "id": "rv:the-adj:3",
+     "label": "The + tính từ",
+     "q": "The unemployed ______ offered free training courses last year.",
+     "o": [
+      "is",
+      "has been",
+      "were",
+      "was"
+     ],
+     "a": 2,
+     "w": "the young, the rich… chỉ một nhóm người nên dùng số nhiều."
+    }
+   ]
+  },
+  {
+   "id": "as-well-as",
+   "title": "As well as / together with / along with",
+   "tip": "Không làm đổi số của chủ ngữ chính.",
+   "from": [
+    "set1:10",
+    "set2:42"
+   ],
+   "items": [
+    {
+     "id": "rv:as-well-as:1",
+     "label": "As well as / together with / along with",
+     "q": "The director, as well as his assistants, ______ attending the conference.",
+     "o": [
+      "have",
+      "were",
+      "are",
+      "is"
+     ],
+     "a": 3,
+     "w": "Không làm đổi số của chủ ngữ chính."
+    },
+    {
+     "id": "rv:as-well-as:2",
+     "label": "As well as / together with / along with",
+     "q": "The laptop, along with two chargers, ______ in the bag.",
+     "o": [
+      "are",
+      "were",
+      "have been",
+      "is"
+     ],
+     "a": 3,
+     "w": "Không làm đổi số của chủ ngữ chính."
+    },
+    {
+     "id": "rv:as-well-as:3",
+     "label": "As well as / together with / along with",
+     "q": "My friends, together with their teacher, ______ planning a project.",
+     "o": [
+      "is",
+      "was",
+      "are",
+      "has"
+     ],
+     "a": 2,
+     "w": "Không làm đổi số của chủ ngữ chính."
+    }
+   ]
+  },
+  {
+   "id": "police-people",
+   "title": "Police, people, cattle",
+   "tip": "Là danh từ số nhiều.",
+   "from": [
+    "set2:40"
+   ],
+   "items": [
+    {
+     "id": "rv:police-people:1",
+     "label": "Police, people, cattle",
+     "q": "People ______ more aware of pollution nowadays.",
+     "o": [
+      "has been",
+      "was",
+      "are",
+      "is"
+     ],
+     "a": 2,
+     "w": "Là danh từ số nhiều."
+    },
+    {
+     "id": "rv:police-people:2",
+     "label": "Police, people, cattle",
+     "q": "The police ______ arrived a few minutes ago.",
+     "o": [
+      "has",
+      "is",
+      "was",
+      "have"
+     ],
+     "a": 3,
+     "w": "Là danh từ số nhiều."
+    },
+    {
+     "id": "rv:police-people:3",
+     "label": "Police, people, cattle",
+     "q": "The cattle ______ grazing in the field at the moment.",
+     "o": [
+      "are",
+      "is",
+      "was",
+      "has"
+     ],
+     "a": 0,
+     "w": "Là danh từ số nhiều."
+    }
+   ]
+  },
+  {
+   "id": "relative-pronoun",
+   "title": "Đại từ quan hệ who / which / whose",
+   "tip": "who cho người, which cho vật, whose chỉ sở hữu.",
+   "from": [
+    "set1:25"
+   ],
+   "items": [
+    {
+     "id": "rv:relative-pronoun:1",
+     "label": "Đại từ quan hệ who / which / whose",
+     "q": "The engineer ______ designed this system works in Hanoi.",
+     "o": [
+      "who",
+      "which",
+      "whose",
+      "where"
+     ],
+     "a": 0,
+     "w": "who cho người, which cho vật, whose chỉ sở hữu."
+    },
+    {
+     "id": "rv:relative-pronoun:2",
+     "label": "Đại từ quan hệ who / which / whose",
+     "q": "The software ______ we use for data analysis is free.",
+     "o": [
+      "where",
+      "whose",
+      "who",
+      "which"
+     ],
+     "a": 3,
+     "w": "who cho người, which cho vật, whose chỉ sở hữu."
+    },
+    {
+     "id": "rv:relative-pronoun:3",
+     "label": "Đại từ quan hệ who / which / whose",
+     "q": "The company ______ warehouse caught fire has closed.",
+     "o": [
+      "whose",
+      "which",
+      "that",
+      "who"
+     ],
+     "a": 0,
+     "w": "who cho người, which cho vật, whose chỉ sở hữu."
+    }
+   ]
+  },
+  {
+   "id": "allow-let",
+   "title": "Allow / let / make",
+   "tip": "allow sb to V; let sb V; make sb V.",
+   "from": [
+    "set2:53"
+   ],
+   "items": [
+    {
+     "id": "rv:allow-let:1",
+     "label": "Allow / let / make",
+     "q": "The new system ______ users to track their orders.",
+     "o": [
+      "does",
+      "allows",
+      "lets",
+      "makes"
+     ],
+     "a": 1,
+     "w": "allow sb to V; let sb V; make sb V."
+    },
+    {
+     "id": "rv:allow-let:2",
+     "label": "Allow / let / make",
+     "q": "My parents let me ______ part-time.",
+     "o": [
+      "worked",
+      "to work",
+      "working",
+      "work"
+     ],
+     "a": 3,
+     "w": "allow sb to V; let sb V; make sb V."
+    },
+    {
+     "id": "rv:allow-let:3",
+     "label": "Allow / let / make",
+     "q": "The teacher made us ______ the essay again.",
+     "o": [
+      "to write",
+      "writing",
+      "written",
+      "write"
+     ],
+     "a": 3,
+     "w": "allow sb to V; let sb V; make sb V."
+    }
+   ]
+  },
+  {
+   "id": "adjective",
+   "title": "Tính từ sau to be",
+   "tip": "Sau to be (kèm very, especially…) để mô tả chủ ngữ thì dùng tính từ.",
+   "from": [
+    "set2:54"
+   ],
+   "items": [
+    {
+     "id": "rv:adjective:1",
+     "label": "Tính từ sau to be",
+     "q": "This guide is very ______ for new students.",
+     "o": [
+      "usefulness",
+      "usefully",
+      "useful",
+      "use"
+     ],
+     "a": 2,
+     "w": "Sau to be (kèm very, especially…) để mô tả chủ ngữ thì dùng tính từ."
+    },
+    {
+     "id": "rv:adjective:2",
+     "label": "Tính từ sau to be",
+     "q": "The results of the test were ______.",
+     "o": [
+      "surprise",
+      "surprisingness",
+      "surprisingly",
+      "surprising"
+     ],
+     "a": 3,
+     "w": "Sau to be (kèm very, especially…) để mô tả chủ ngữ thì dùng tính từ."
+    },
+    {
+     "id": "rv:adjective:3",
+     "label": "Tính từ sau to be",
+     "q": "It is ______ to back up your data every week.",
+     "o": [
+      "importantly",
+      "import",
+      "importance",
+      "important"
+     ],
+     "a": 3,
+     "w": "Sau to be (kèm very, especially…) để mô tả chủ ngữ thì dùng tính từ."
+    }
+   ]
+  },
+  {
+   "id": "participle",
+   "title": "Phân từ -ed (bị động, cảm xúc)",
+   "tip": "be/feel + V-ed khi chủ ngữ bị tác động hoặc cảm thấy.",
+   "from": [
+    "set2:56"
+   ],
+   "items": [
+    {
+     "id": "rv:participle:1",
+     "label": "Phân từ -ed (bị động, cảm xúc)",
+     "q": "I was ______ in the lecture about smart cities.",
+     "o": [
+      "interests",
+      "interest",
+      "interesting",
+      "interested"
+     ],
+     "a": 3,
+     "w": "be/feel + V-ed khi chủ ngữ bị tác động hoặc cảm thấy."
+    },
+    {
+     "id": "rv:participle:2",
+     "label": "Phân từ -ed (bị động, cảm xúc)",
+     "q": "She felt ______ after working for ten hours.",
+     "o": [
+      "exhausted",
+      "exhaustion",
+      "exhaust",
+      "exhausting"
+     ],
+     "a": 0,
+     "w": "be/feel + V-ed khi chủ ngữ bị tác động hoặc cảm thấy."
+    },
+    {
+     "id": "rv:participle:3",
+     "label": "Phân từ -ed (bị động, cảm xúc)",
+     "q": "The delivery was ______ by heavy rain.",
+     "o": [
+      "delaying",
+      "delay",
+      "delayed",
+      "delays"
+     ],
+     "a": 2,
+     "w": "be/feel + V-ed khi chủ ngữ bị tác động hoặc cảm thấy."
+    }
+   ]
+  },
+  {
+   "id": "because-despite",
+   "title": "Because / although / despite",
+   "tip": "because, although + mệnh đề; because of, despite + danh từ.",
+   "from": [
+    "set2:57"
+   ],
+   "items": [
+    {
+     "id": "rv:because-despite:1",
+     "label": "Because / although / despite",
+     "q": "______ the heavy traffic, we arrived on time.",
+     "o": [
+      "However",
+      "Despite",
+      "Although",
+      "Because"
+     ],
+     "a": 1,
+     "w": "because, although + mệnh đề; because of, despite + danh từ."
+    },
+    {
+     "id": "rv:because-despite:2",
+     "label": "Because / although / despite",
+     "q": "______ it was raining, the courier delivered the parcel.",
+     "o": [
+      "However",
+      "Although",
+      "Despite",
+      "Because of"
+     ],
+     "a": 1,
+     "w": "because, although + mệnh đề; because of, despite + danh từ."
+    },
+    {
+     "id": "rv:because-despite:3",
+     "label": "Because / although / despite",
+     "q": "The flight was cancelled ______ the bad weather.",
+     "o": [
+      "because of",
+      "so",
+      "because",
+      "although"
+     ],
+     "a": 0,
+     "w": "because, although + mệnh đề; because of, despite + danh từ."
+    }
+   ]
+  },
+  {
+   "id": "effect-affect",
+   "title": "Effect và affect",
+   "tip": "affect là động từ; effect thường là danh từ.",
+   "from": [
+    "set1:26"
+   ],
+   "items": [
+    {
+     "id": "rv:effect-affect:1",
+     "label": "Effect và affect",
+     "q": "Fuel prices directly ______ delivery costs.",
+     "o": [
+      "affect",
+      "effect",
+      "effective",
+      "effects"
+     ],
+     "a": 0,
+     "w": "affect là động từ; effect thường là danh từ."
+    },
+    {
+     "id": "rv:effect-affect:2",
+     "label": "Effect và affect",
+     "q": "The new rule had a positive ______ on safety.",
+     "o": [
+      "effect",
+      "effective",
+      "affect",
+      "affected"
+     ],
+     "a": 0,
+     "w": "affect là động từ; effect thường là danh từ."
+    },
+    {
+     "id": "rv:effect-affect:3",
+     "label": "Effect và affect",
+     "q": "Lack of sleep can badly ______ your memory.",
+     "o": [
+      "affective",
+      "effects",
+      "effect",
+      "affect"
+     ],
+     "a": 3,
+     "w": "affect là động từ; effect thường là danh từ."
+    }
+   ]
+  }
+ ]
+}
