@@ -1,13 +1,16 @@
 /**
- * Mechanical-keyboard sound while typing an answer. Nothing is downloaded: every key press is synthesised from
- * short bursts of noise and tones (the switch's click, then the key hitting the plate, then the release).
+ * Mechanical-keyboard sound while typing an answer. The default is a recording of real Cherry MX Blue switches
+ * (public/sounds/mxblue, MIT, see LICENSE.txt there); the other three are synthesised from short bursts of noise
+ * and tones (the switch's click, then the key hitting the plate, then the release).
  */
 
 const ON_KEY = 'ui:typing-sound';
 const PREFS_KEY = 'ui:typing-sound:prefs';
 
-export type SwitchType = 'blue' | 'brown' | 'red';
+export type SynthType = 'blue' | 'brown' | 'red';
+export type SwitchType = 'real' | SynthType;
 export const SWITCHES: { id: SwitchType; name: string; note: string }[] = [
+  { id: 'real', name: 'Cạch cạch', note: 'thu từ phím thật' },
   { id: 'blue', name: 'Blue', note: 'lách tách, giòn' },
   { id: 'brown', name: 'Brown', note: 'vừa, có khấc' },
   { id: 'red', name: 'Red', note: 'trầm, “thock”' },
@@ -22,7 +25,7 @@ export interface SoundPrefs {
   /** a deeper, longer sound for Space and Enter */
   bigKeys: boolean;
 }
-export const DEFAULT_PREFS: SoundPrefs = { volume: 80, type: 'blue', release: true, bigKeys: true };
+export const DEFAULT_PREFS: SoundPrefs = { volume: 80, type: 'real', release: true, bigKeys: true };
 
 const read = (key: string) => {
   try {
@@ -66,7 +69,7 @@ interface Burst {
   noise: number;
 }
 
-const VOICES: Record<SwitchType, Burst[]> = {
+const VOICES: Record<SynthType, Burst[]> = {
   blue: [
     { at: 0, tone: 4300, decay: 2.2, level: 1, noise: 0.6 },
     { at: 14, tone: 2300, decay: 5, level: 0.85, noise: 0.55 },
@@ -87,7 +90,7 @@ const VOICES: Record<SwitchType, Burst[]> = {
 export type Stroke = 'key' | 'big' | 'release';
 
 /** One key sound as samples in [-1, 1]. */
-export function synth(type: SwitchType, stroke: Stroke, rate: number, random: () => number = Math.random): Float32Array<ArrayBuffer> {
+export function synth(type: SynthType, stroke: Stroke, rate: number, random: () => number = Math.random): Float32Array<ArrayBuffer> {
   const pitch = stroke === 'big' ? 0.6 : stroke === 'release' ? 1.3 : 1;
   const stretch = stroke === 'big' ? 1.6 : stroke === 'release' ? 0.6 : 1;
   const bursts = stroke === 'release' ? VOICES[type].slice(0, 2).map((b) => ({ ...b, at: b.at / 3 })) : VOICES[type];
@@ -118,28 +121,61 @@ let ctx: AudioContext | null = null;
 /** a few takes of each sound, so that the same key twice never sounds identical */
 const takes = new Map<string, AudioBuffer[]>();
 
+/** The recordings are quiet (peak about -7 dB); the same boost for press and release keeps their balance. */
+const REAL_BOOST = 2.2;
+const REAL_FILES = { press: [0, 1, 2, 3, 4].map((i) => `/sounds/mxblue/GENERIC_R${i}.mp3`), release: ['/sounds/mxblue/RELEASE.mp3'] };
+const recorded: { press?: AudioBuffer[]; release?: AudioBuffer[] } = {};
+let loading: Promise<void> | null = null;
+
+/** Fetched once, on the first key; a failed download is tried again on a later key. */
+function loadRecorded(audio: AudioContext) {
+  loading ??= Promise.all(
+    (['press', 'release'] as const).map(async (part) => {
+      recorded[part] = await Promise.all(REAL_FILES[part].map(async (url) => audio.decodeAudioData(await (await fetch(url)).arrayBuffer())));
+    }),
+  ).then(
+    () => undefined,
+    () => {
+      loading = null;
+    },
+  );
+}
+
+function synthTakes(audio: AudioContext, type: SynthType, stroke: Stroke) {
+  const id = `${type}:${stroke}`;
+  let list = takes.get(id);
+  if (!list) {
+    list = Array.from({ length: 5 }, () => {
+      const data = synth(type, stroke, audio.sampleRate);
+      const buffer = audio.createBuffer(1, data.length, audio.sampleRate);
+      buffer.copyToChannel(data, 0);
+      return buffer;
+    });
+    takes.set(id, list);
+  }
+  return list;
+}
+
 export function playClick(stroke: Stroke = 'key') {
   if (typeof AudioContext === 'undefined') return;
   const prefs = soundPrefs();
   if (!prefs.volume) return;
   ctx ??= new AudioContext();
   if (ctx.state === 'suspended') void ctx.resume();
-  const id = `${prefs.type}:${stroke}`;
-  let list = takes.get(id);
-  if (!list) {
-    list = Array.from({ length: 5 }, () => {
-      const data = synth(prefs.type, stroke, ctx!.sampleRate);
-      const buffer = ctx!.createBuffer(1, data.length, ctx!.sampleRate);
-      buffer.copyToChannel(data, 0);
-      return buffer;
-    });
-    takes.set(id, list);
+  let list: AudioBuffer[] | undefined;
+  if (prefs.type === 'real') {
+    loadRecorded(ctx);
+    list = recorded[stroke === 'release' ? 'release' : 'press'];
   }
+  const real = Boolean(list);
+  // until the recordings have arrived, the synthesised Blue stands in
+  list ??= synthTakes(ctx, prefs.type === 'real' ? 'blue' : prefs.type, stroke);
   const src = ctx.createBufferSource();
   src.buffer = list[Math.floor(Math.random() * list.length)]!;
-  src.playbackRate.value = 0.96 + Math.random() * 0.08;
+  // one recorded set for every key: Space and Enter are the same sound played lower
+  src.playbackRate.value = (real && stroke === 'big' ? 0.75 : 1) * (0.96 + Math.random() * 0.08);
   const gain = ctx.createGain();
-  gain.gain.value = prefs.volume / 100;
+  gain.gain.value = (prefs.volume / 100) * (real ? REAL_BOOST : 1);
   src.connect(gain).connect(ctx.destination);
   src.start();
 }

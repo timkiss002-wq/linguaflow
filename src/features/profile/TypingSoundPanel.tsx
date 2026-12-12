@@ -34,7 +34,7 @@ export function TypingSoundPanel() {
         </label>
         <div>
           <p className="text-sm font-medium">Loại phím cơ</p>
-          <div className="mt-2 grid grid-cols-3 gap-2" role="group" aria-label="Loại phím cơ">
+          <div className="mt-2 grid grid-cols-2 gap-2" role="group" aria-label="Loại phím cơ">
             {SWITCHES.map((s) => (
               <button
                 key={s.id}
