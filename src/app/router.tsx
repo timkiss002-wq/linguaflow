@@ -40,6 +40,7 @@ const GrammarPage = lazy(() => import('@/pages/GrammarPage'));
 const GrammarDrillPage = lazy(() => import('@/pages/GrammarDrillPage'));
 const RoadmapPage = lazy(() => import('@/pages/RoadmapPage'));
 const RoadmapDayPage = lazy(() => import('@/pages/RoadmapDayPage'));
+const ChapterPage = lazy(() => import('@/pages/ChapterPage'));
 const PlacementPage = lazy(() => import('@/pages/PlacementPage'));
 const SentencesPage = lazy(() => import('@/pages/SentencesPage'));
 const ExampleTranslatePage = lazy(() => import('@/pages/ExampleTranslatePage'));
@@ -124,6 +125,7 @@ export const router = createBrowserRouter([
           { path: '/lo-trinh', element: page(<RoadmapPage />) },
           { path: '/lo-trinh/kiem-tra', element: page(<PlacementPage />) },
           { path: '/lo-trinh/:date', element: page(<RoadmapDayPage />) },
+          { path: '/chang/:chapterId', element: page(<ChapterPage />) },
           { path: '/viet-cau/:date', element: page(<SentencesPage />) },
           { path: '/dich-vi-du/:date', element: page(<ExampleTranslatePage />) },
           { path: '/word-form/:date', element: page(<WordFormWeekPage />) },

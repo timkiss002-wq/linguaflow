@@ -3,7 +3,8 @@ import { TOPICS } from '@/lib/grammar/drills';
 import { GUIDED_PROMPTS, GUIDED_TYPES } from '@/lib/writing/guided';
 import { SKILLS } from '@/lib/ielts/skills';
 import writingTasks from '../../../content/writing-tasks.json';
-import { ALL_WORDS, DAYS, FRESH_START, GRAMMAR_SEQUENCE, NEW_WORDS, NEW_WORDS_PER_DAY, START, TARGET, WEEKS, addDays, daysBetween, wordsOf } from './plan';
+import { GRAMMAR_CHAPTERS } from '@/lib/path';
+import { ALL_WORDS, CHAPTERS_FROM, DAYS, FRESH_START, GRAMMAR_SEQUENCE, NEW_WORDS, NEW_WORDS_PER_DAY, START, TARGET, WEEKS, addDays, daysBetween, wordsOf } from './plan';
 
 describe('learning path', () => {
   it('covers every day from 14/11/2026 to 15/04/2027, in order', () => {
@@ -25,8 +26,9 @@ describe('learning path', () => {
       const t = TOPICS.find((x) => x.id === id);
       expect(t, id).toBeDefined();
       expect(t!.quiz?.length, id).toBe(6);
-      const learn = DAYS.flatMap((d) => d.tasks).filter((x) => x.kind === 'grammar-learn' && x.topic === id);
-      expect(learn, id).toHaveLength(1);
+      // from 12/12 lessons are chapters passed by a test, not days of the calendar
+      expect(GRAMMAR_CHAPTERS.filter((c) => c.topic === id), id).toHaveLength(1);
+      expect(DAYS.filter((d) => d.date >= CHAPTERS_FROM).flatMap((d) => d.tasks).filter((x) => x.kind === 'grammar-learn' && x.topic === id), id).toHaveLength(0);
     }
   });
 

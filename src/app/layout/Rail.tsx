@@ -1,54 +1,72 @@
-import { NavLink, useLocation } from 'react-router-dom';
-import { LogoMark } from '@/components/Logo';
+import { BookA, BookOpen, BookOpenCheck, Home, Languages, Layers, LineChart, Map, MessagesSquare, PenLine, type LucideIcon } from 'lucide-react';
+import { Link, useLocation } from 'react-router-dom';
+import { Logo } from '@/components/Logo';
 import { useDueToday } from '@/features/dashboard/api';
 import { cn } from '@/lib/utils';
-import { sectionFor, SECTIONS } from './nav';
 import { SiteSwitch } from './SiteSwitch';
 import { UserMenu } from './UserMenu';
 
-/**
- * Desktop main menu: a rail of the four areas down the left edge, icon above a short label, so the content gets the
- * width. The pages of an area are tabs at the top of the content (TopBar). One accent: the active area.
- */
+interface Item {
+  to: string;
+  label: string;
+  icon: LucideIcon;
+  tile: string;
+  also?: string[];
+}
+
+const ITEMS: Item[] = [
+  { to: '/dashboard', label: 'Trang chủ', icon: Home, tile: 'bg-teal-100 text-teal-700 dark:bg-teal-500/20 dark:text-teal-200' },
+  { to: '/lo-trinh', label: 'Lộ trình học tập', icon: Map, tile: 'bg-orange-100 text-orange-700 dark:bg-orange-500/20 dark:text-orange-200', also: ['/chang'] },
+  { to: '/grammar', label: 'Ngữ pháp', icon: Languages, tile: 'bg-violet-100 text-violet-700 dark:bg-violet-500/20 dark:text-violet-200' },
+  { to: '/vocabulary', label: 'Từ vựng', icon: BookA, tile: 'bg-sky-100 text-sky-700 dark:bg-sky-500/20 dark:text-sky-200', also: ['/word-forms', '/writing-notebook'] },
+  { to: '/review', label: 'Ôn tập', icon: Layers, tile: 'bg-amber-100 text-amber-700 dark:bg-amber-500/20 dark:text-amber-200' },
+  { to: '/ielts/reading', label: 'Reading', icon: BookOpen, tile: 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-200', also: ['/ielts'] },
+  { to: '/cau-ngu-phap', label: 'Writing & Speaking', icon: PenLine, tile: 'bg-rose-100 text-rose-700 dark:bg-rose-500/20 dark:text-rose-200', also: ['/cau-duc-lo', '/writing'] },
+  { to: '/truyen', label: 'Truyện tranh', icon: MessagesSquare, tile: 'bg-pink-100 text-pink-700 dark:bg-pink-500/20 dark:text-pink-200' },
+  { to: '/bai-tap', label: 'Bài tập tổng hợp', icon: BookOpenCheck, tile: 'bg-indigo-100 text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-200' },
+  { to: '/statistics', label: 'Tiến độ', icon: LineChart, tile: 'bg-cyan-100 text-cyan-700 dark:bg-cyan-500/20 dark:text-cyan-200', also: ['/insights'] },
+];
+
+const under = (path: string, prefix: string) => path === prefix || path.startsWith(`${prefix}/`);
+
+/** Desktop main menu: a wide sidebar, one labelled row per place with its own colour, the account at the bottom. */
 export function Rail() {
   const { pathname } = useLocation();
-  const active = sectionFor(pathname)?.id;
   const due = useDueToday();
   return (
-    <aside className="fixed inset-y-0 left-0 z-40 hidden w-20 flex-col items-center border-r bg-card py-3 lg:flex" data-testid="rail">
-      <NavLink to="/dashboard" aria-label="LinguaFlow — Hôm nay" className="mb-4 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
-        <LogoMark className="size-9" />
-      </NavLink>
-      <div className="mb-4">
-        <SiteSwitch vertical />
+    <aside className="fixed inset-y-0 left-0 z-40 hidden w-60 flex-col border-r bg-card px-3 py-4 lg:flex" data-testid="rail">
+      <Logo to="/dashboard" className="mb-3 px-2" />
+      <div className="mb-3 px-1">
+        <SiteSwitch />
       </div>
-      <nav aria-label="Menu chính" className="flex flex-1 flex-col items-center gap-1.5">
-        {SECTIONS.map((s) => {
-          const on = active === s.id;
+      <nav aria-label="Menu chính" className="flex-1 space-y-0.5 overflow-y-auto">
+        {ITEMS.map((s) => {
+          const on = [s.to, ...(s.also ?? [])].some((p) => under(pathname, p));
           return (
-            <NavLink
-              key={s.id}
+            <Link
+              key={s.to}
               to={s.to}
-              title={s.hint}
               aria-current={on ? 'page' : undefined}
               className={cn(
-                'relative flex w-16 flex-col items-center gap-1 rounded-xl py-2 text-xs font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
-                on ? 'bg-accent text-accent-foreground' : 'text-muted-foreground hover:bg-muted hover:text-foreground',
+                'flex items-center gap-3 rounded-xl px-2 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
+                on ? 'bg-accent font-semibold text-accent-foreground' : 'text-foreground/80 hover:bg-muted hover:text-foreground',
               )}
             >
-              <s.icon className="size-5" aria-hidden />
-              <span className="leading-tight">{s.label}</span>
-              {s.id === 'words' && !!due && (
-                <span className="absolute right-1.5 top-1 min-w-[18px] rounded-full bg-primary px-1 text-center text-[11px] font-semibold leading-[18px] text-primary-foreground tabular-nums" title={`${due} thẻ cần ôn hôm nay`}>
+              <span className={cn('flex size-8 shrink-0 items-center justify-center rounded-lg', s.tile)}>
+                <s.icon className="size-4" aria-hidden />
+              </span>
+              <span className="flex-1">{s.label}</span>
+              {s.to === '/review' && !!due && (
+                <span className="min-w-5 rounded-full bg-primary px-1.5 text-center text-xs font-semibold text-primary-foreground tabular-nums" title={`${due} thẻ cần ôn hôm nay`}>
                   {due}
                 </span>
               )}
-            </NavLink>
+            </Link>
           );
         })}
       </nav>
-      <div className="w-14">
-        <UserMenu compact />
+      <div className="mt-2 rounded-xl border">
+        <UserMenu />
       </div>
     </aside>
   );

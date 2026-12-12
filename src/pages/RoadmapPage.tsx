@@ -1,87 +1,33 @@
-import { CalendarDays, Flag, Languages, Lock } from 'lucide-react';
+import { CalendarDays, Flag, Lock } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { Button } from '@/components/ui/button';
+import { PathPanel } from '@/features/path/PathPanel';
 import { useRoadmapContext } from '@/features/roadmap/useRoadmap';
 import { topicById } from '@/lib/grammar/drills';
-import { DAYS, PHASES, TARGET, TARGET_BAND, WEEKS, WEEKDAY_VI, daysBetween, daysOfWeek, formatDay, toDate, todayKey, NEW_WORDS, ALL_WORDS, type Week } from '@/lib/roadmap/plan';
-import { currentTopic, dayLock, dayStatus, tasksOf, type Context, type DayStatus } from '@/lib/roadmap/progress';
+import { PHASES, TARGET_BAND, WEEKS, WEEKDAY_VI, daysOfWeek, formatDay, toDate, todayKey, type Week } from '@/lib/roadmap/plan';
+import { dayLock, dayStatus, type Context, type DayStatus } from '@/lib/roadmap/progress';
 import { cn } from '@/lib/utils';
 
-/** /lo-trinh — the whole path at a glance: phases, the grammar topic now open, and every week with its seven days. */
+/** /lo-trinh — the two tracks (grammar, vocabulary) toward the target band; the day-by-day calendar is folded below. */
 export default function RoadmapPage() {
   const ctx = useRoadmapContext();
   const today = todayKey();
-  const left = Math.max(0, daysBetween(today, TARGET));
-  const past = DAYS.filter((d) => d.date <= today);
-  const statuses = past.map((d) => dayStatus(d, ctx));
-  const tasksDone = statuses.reduce((s, x) => s + x.done, 0);
-  const tasksDue = statuses.reduce((s, x) => s + x.total, 0);
-  const allTasks = DAYS.reduce((s, d) => s + tasksOf(d, ctx).filter((t) => t.kind !== 'rest').length, 0);
-  const topic = currentTopic();
-  const t = topic ? topicById(topic) : undefined;
   const nowWeek = [...WEEKS].reverse().find((w) => w.start <= today) ?? WEEKS[0]!;
 
   return (
     <div className="space-y-6">
-      <header className="flex flex-col gap-4 rounded-2xl border bg-card p-5 sm:flex-row sm:items-center sm:justify-between">
-        <div>
-          <p className="text-sm font-medium text-muted-foreground">Lộ trình cá nhân · từ band 5.0 (14/11/2026)</p>
-          <h1 className="mt-1 text-2xl font-bold tracking-tight sm:text-3xl">IELTS {TARGET_BAND} trước ngày 15/04/2027</h1>
-          <p className="mt-1 max-w-2xl text-sm text-muted-foreground">
-            Đi theo đúng thứ tự: nền ngữ pháp và từ vựng → bài tập nhỏ theo dạng câu → thi thử đề đầy đủ. Từ 05/12/2026 mỗi ngày chỉ còn 4 loại bài: dịch hội thoại đời thường, ngữ pháp, 30 từ mới, word form. Không khóa theo lịch: học xong hết bài của hôm nay thì học vượt sang ngày sau được, nhưng phải học xong ngày trước mới mở ngày sau.
-          </p>
-        </div>
-        <div className="grid shrink-0 grid-cols-3 gap-3 text-center">
-          <Stat label="ngày còn lại" value={left} />
-          <Stat label="việc đã xong" value={`${tasksDone}/${tasksDue}`} hint={`trên tổng ${allTasks}`} />
-          <Stat label="từ cần học" value={NEW_WORDS.length} hint={`${ALL_WORDS.length - NEW_WORDS.length} từ đã thuộc`} />
-        </div>
+      <header className="rounded-2xl border bg-card p-5">
+        <p className="text-sm font-medium text-muted-foreground">Lộ trình mới từ 12/12 · tính lại từ 0%</p>
+        <h1 className="mt-1 text-2xl font-bold tracking-tight sm:text-3xl">Đường tới IELTS {TARGET_BAND.toFixed(1)}</h1>
+        <p className="mt-1 max-w-2xl text-sm text-muted-foreground">
+          Ngữ pháp và từ vựng là hai chặng riêng. Qua bài kiểm tra của chương (đúng từ 50%) là mở chương sau, không phải đợi ngày. Ngày ghi trên mỗi chương là mốc nên xong để còn năm tuần cuối (từ 08/03) luyện đề.
+        </p>
       </header>
 
-      <ol className="grid gap-3 md:grid-cols-4" aria-label="Các giai đoạn">
-        {PHASES.map((p) => {
-          const on = p.from <= today && today <= p.to;
-          const st = DAYS.filter((d) => d.date >= p.from && d.date <= p.to).map((d) => dayStatus(d, ctx, today));
-          const done = st.reduce((n, x) => n + x.done, 0);
-          const total = st.reduce((n, x) => n + x.total, 0);
-          const pct = total ? Math.round((done / total) * 100) : 0;
-          return (
-            <li key={p.id} className={cn('rounded-xl border p-4', on ? 'border-primary bg-primary/5' : 'bg-card')}>
-              <p className="text-xs font-medium text-muted-foreground">
-                {formatDay(p.from)} → {formatDay(p.to)}
-                {on && <span className="ml-2 rounded-full bg-primary px-2 py-0.5 text-xs font-semibold text-primary-foreground">đang ở đây</span>}
-              </p>
-              <p className="mt-1 font-semibold">{p.name}</p>
-              <p className="mt-1 text-sm text-muted-foreground">{p.goal}</p>
-              <div className="mt-3" data-phase-progress={p.id}>
-                <div className="h-2 overflow-hidden rounded-full bg-muted" role="progressbar" aria-label={`Tiến độ ${p.name}`} aria-valuemin={0} aria-valuemax={100} aria-valuenow={pct}>
-                  <div className={cn('h-full rounded-full', pct >= 100 ? 'bg-success' : 'bg-primary')} style={{ width: `${pct}%` }} />
-                </div>
-                <p className="mt-1 flex justify-between text-xs text-muted-foreground tabular-nums">
-                  <span>
-                    {done}/{total} việc
-                  </span>
-                  <span>{pct}%</span>
-                </p>
-              </div>
-            </li>
-          );
-        })}
-      </ol>
+      <PathPanel wide />
 
-      {t && (
-        <section className="flex flex-col gap-3 rounded-xl border border-teal-300 bg-teal-50 p-4 sm:flex-row sm:items-center dark:border-teal-500/30 dark:bg-teal-500/10">
-          <Languages className="size-6 shrink-0 text-teal-700 dark:text-teal-300" aria-hidden />
-          <div className="flex-1 text-sm">
-            <p className="font-semibold">Chủ điểm ngữ pháp đang mở: {t.title_vi}</p>
-            <p className="text-muted-foreground">Chủ điểm sau chỉ mở khi chủ điểm này đạt ở cả phần nhận diện và phần dịch câu (≥ 50% đúng ngay lần đầu, hoặc làm lại xong các câu sai).</p>
-          </div>
-          <Button asChild size="sm">
-            <Link to={`/grammar/${t.id}`}>Học chủ điểm này</Link>
-          </Button>
-        </section>
-      )}
-
+      <details className="rounded-xl border bg-card p-4">
+        <summary className="cursor-pointer font-semibold">Lịch bài theo ngày</summary>
+        <div className="mt-4 space-y-6">
       {PHASES.map((p) => (
         <section key={p.id} aria-labelledby={`phase-${p.id}`}>
           <h2 id={`phase-${p.id}`} className="mb-2 flex items-center gap-2 text-lg font-semibold">
@@ -94,19 +40,11 @@ export default function RoadmapPage() {
           </div>
         </section>
       ))}
+        </div>
+      </details>
       <p className="flex items-center gap-1.5 text-xs text-muted-foreground">
         <CalendarDays className="size-3.5" aria-hidden /> Tiến độ lưu trong trình duyệt này (cùng chỗ với điểm ngữ pháp và Passage 3). Từ vựng được đọc từ Sổ từ.
       </p>
-    </div>
-  );
-}
-
-function Stat({ label, value, hint }: { label: string; value: number | string; hint?: string }) {
-  return (
-    <div className="rounded-lg bg-muted px-3 py-2">
-      <p className="text-xl font-bold tabular-nums">{value}</p>
-      <p className="text-xs text-muted-foreground">{label}</p>
-      {hint && <p className="text-xs text-muted-foreground">{hint}</p>}
     </div>
   );
 }
