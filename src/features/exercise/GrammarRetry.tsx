@@ -2,12 +2,15 @@ import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { McqRunner } from '@/features/daily/McqRunner';
 import { readWrong, recordAnswer } from '@/lib/practice-daily';
-import { masteredRules, weakRules, type GrammarRule } from './review';
+import { masteredIds, retryItems, weakRules, type GrammarRule } from './review';
+import type { Mcq } from '@/lib/practice-daily';
 
-/** The grammar rules answered wrong in the mixed sets, practised again with new sentences (3 per rule). */
+/** The grammar rules answered wrong in the mixed sets, practised again with new sentences (the missed questions + 3 per rule). */
 export function GrammarRetry() {
-  const [practising, setPractising] = useState<GrammarRule[] | null>(null);
-  const weak = weakRules(readWrong());
+  const [practising, setPractising] = useState<{ rules: GrammarRule[]; items: Mcq[] } | null>(null);
+  const wrong = readWrong();
+  const weak = weakRules(wrong);
+  const items = weak.flatMap((r) => retryItems(r, wrong));
 
   if (practising)
     return (
@@ -16,10 +19,10 @@ export function GrammarRetry() {
           ← Danh sách ngữ pháp sai
         </Button>
         <McqRunner
-          items={practising.flatMap((r) => r.items)}
+          items={practising.items}
           doneText="Đạt yêu cầu — đã luyện xong. Quy tắc còn sai vẫn nằm trong danh sách."
           onFinish={() => {
-            for (const r of masteredRules(practising, readWrong())) for (const id of r.from) recordAnswer(id, true);
+            for (const id of masteredIds(practising.rules, practising.items, readWrong())) recordAnswer(id, true);
           }}
         />
       </div>
@@ -38,8 +41,8 @@ export function GrammarRetry() {
           </li>
         ))}
       </ul>
-      <Button onClick={() => setPractising(weak)}>
-        Luyện lại {weak.length} ngữ pháp ({weak.length * 3} câu mới)
+      <Button onClick={() => setPractising({ rules: weak, items })}>
+        Luyện lại {weak.length} ngữ pháp ({items.length} câu: câu đã sai + câu mới)
       </Button>
     </div>
   );
