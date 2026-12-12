@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 import { expect, it } from 'vitest';
-import { isTypingKey, setTypingSound, typingSoundOn } from './typing-sound';
+import { DEFAULT_PREFS, SWITCHES, isTypingKey, setSoundPrefs, setTypingSound, soundPrefs, synth, typingSoundOn } from './typing-sound';
 
 const press = (el: Element, init: KeyboardEventInit) => {
   let hit = false;
@@ -25,4 +25,21 @@ it('is on until it is switched off', () => {
   expect(typingSoundOn()).toBe(true);
   setTypingSound(false);
   expect(typingSoundOn()).toBe(false);
+});
+
+it('keeps the chosen settings and repairs bad ones', () => {
+  expect(soundPrefs()).toEqual(DEFAULT_PREFS);
+  setSoundPrefs({ type: 'red', volume: 150 });
+  expect(soundPrefs()).toMatchObject({ type: 'red', volume: 100, release: true });
+  localStorage.setItem('ui:typing-sound:prefs', '{"type":"xx"}');
+  expect(soundPrefs().type).toBe('blue');
+});
+
+it('makes a loud key sound for every switch, a softer release', () => {
+  const peak = (d: Float32Array) => d.reduce((m, v) => Math.max(m, Math.abs(v)), 0);
+  for (const s of SWITCHES) {
+    expect(peak(synth(s.id, 'key', 44100))).toBeGreaterThan(0.9);
+    expect(peak(synth(s.id, 'key', 44100))).toBeLessThanOrEqual(1);
+    expect(peak(synth(s.id, 'release', 44100))).toBeLessThan(0.5);
+  }
 });
