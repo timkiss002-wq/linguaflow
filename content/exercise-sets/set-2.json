@@ -1,0 +1,445 @@
+{
+ "parts": [
+  {
+   "id": "grammar",
+   "title": "Ngữ pháp",
+   "items": [
+    {
+     "id": "set2:33",
+     "label": "Hòa hợp chủ ngữ – động từ",
+     "q": "A number of new apps ______ been released this month.",
+     "o": [
+      "has",
+      "have",
+      "is",
+      "was"
+     ],
+     "a": 1,
+     "w": "a number of + danh từ số nhiều → động từ số nhiều."
+    },
+    {
+     "id": "set2:34",
+     "label": "Hòa hợp chủ ngữ – động từ",
+     "q": "The number of applicants ______ higher than expected this year.",
+     "o": [
+      "are",
+      "were",
+      "is",
+      "have"
+     ],
+     "a": 2,
+     "w": "the number of + danh từ số nhiều → số ít."
+    },
+    {
+     "id": "set2:35",
+     "label": "Hòa hợp chủ ngữ – động từ",
+     "q": "Every student and teacher ______ required to wear a name badge.",
+     "o": [
+      "are",
+      "is",
+      "were",
+      "have been"
+     ],
+     "a": 1,
+     "w": "every … and … → động từ số ít."
+    },
+    {
+     "id": "set2:36",
+     "label": "Hòa hợp chủ ngữ – động từ",
+     "q": "The news about the schedule ______ surprising to everyone yesterday.",
+     "o": [
+      "were",
+      "are",
+      "was",
+      "have been"
+     ],
+     "a": 2,
+     "w": "news không đếm được → số ít; yesterday → quá khứ."
+    },
+    {
+     "id": "set2:37",
+     "label": "Hòa hợp chủ ngữ – động từ",
+     "q": "Either the managers or the secretary ______ going to reply.",
+     "o": [
+      "are",
+      "is",
+      "were",
+      "have"
+     ],
+     "a": 1,
+     "w": "either… or: chia theo chủ ngữ gần động từ nhất (the secretary)."
+    },
+    {
+     "id": "set2:38",
+     "label": "Hòa hợp chủ ngữ – động từ",
+     "q": "Ten years ______ a long time to wait.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have"
+     ],
+     "a": 0,
+     "w": "Khoảng thời gian được tính như một khối → số ít."
+    },
+    {
+     "id": "set2:39",
+     "label": "Hòa hợp chủ ngữ – động từ",
+     "q": "One of the reasons for the delays ______ poor planning.",
+     "o": [
+      "are",
+      "were",
+      "is",
+      "have been"
+     ],
+     "a": 2,
+     "w": "Chủ ngữ chính là one → số ít."
+    },
+    {
+     "id": "set2:40",
+     "label": "Hòa hợp chủ ngữ – động từ",
+     "q": "The police ______ looking into the case at the moment.",
+     "o": [
+      "is",
+      "are",
+      "was",
+      "has been"
+     ],
+     "a": 1,
+     "w": "police luôn đi với động từ số nhiều."
+    },
+    {
+     "id": "set2:41",
+     "label": "Hòa hợp chủ ngữ – động từ",
+     "q": "Mathematics ______ the subject she enjoys most.",
+     "o": [
+      "are",
+      "were",
+      "is",
+      "have been"
+     ],
+     "a": 2,
+     "w": "Tên môn học có đuôi -s vẫn là số ít."
+    },
+    {
+     "id": "set2:42",
+     "label": "Hòa hợp chủ ngữ – động từ",
+     "q": "The teacher, together with her students, ______ visiting the museum tomorrow.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have"
+     ],
+     "a": 0,
+     "w": "together with không làm đổi số của chủ ngữ chính."
+    }
+   ]
+  },
+  {
+   "id": "vocab",
+   "title": "Từ vựng",
+   "items": [
+    {
+     "id": "set2:43",
+     "label": "Từ gần nghĩa nhất",
+     "q": "The lecture was so TEDIOUS that several people left early.",
+     "o": [
+      "lively",
+      "boring",
+      "brief",
+      "useful"
+     ],
+     "a": 1,
+     "w": "tedious = boring: tẻ nhạt."
+    },
+    {
+     "id": "set2:44",
+     "label": "Từ gần nghĩa nhất",
+     "q": "We need to POSTPONE the meeting until Friday.",
+     "o": [
+      "cancel",
+      "arrange",
+      "delay",
+      "attend"
+     ],
+     "a": 2,
+     "w": "postpone = delay: hoãn lại."
+    },
+    {
+     "id": "set2:45",
+     "label": "Từ gần nghĩa nhất",
+     "q": "Regular exercise is BENEFICIAL to your health.",
+     "o": [
+      "advantageous",
+      "harmful",
+      "necessary",
+      "related"
+     ],
+     "a": 0,
+     "w": "beneficial = advantageous: có lợi."
+    },
+    {
+     "id": "set2:46",
+     "label": "Từ gần nghĩa nhất",
+     "q": "Food prices have remained STABLE this month.",
+     "o": [
+      "high",
+      "unsteady",
+      "low",
+      "steady"
+     ],
+     "a": 3,
+     "w": "stable = steady: ổn định."
+    },
+    {
+     "id": "set2:47",
+     "label": "Từ gần nghĩa nhất",
+     "q": "The team managed to CARRY OUT the survey in two weeks.",
+     "o": [
+      "design",
+      "conduct",
+      "delay",
+      "report"
+     ],
+     "a": 1,
+     "w": "carry out = conduct: tiến hành."
+    },
+    {
+     "id": "set2:48",
+     "label": "Từ trái nghĩa nhất",
+     "q": "The task was quite STRAIGHTFORWARD.",
+     "o": [
+      "simple",
+      "clear",
+      "complicated",
+      "direct"
+     ],
+     "a": 2,
+     "w": "straightforward (đơn giản) ≠ complicated (phức tạp)."
+    },
+    {
+     "id": "set2:49",
+     "label": "Từ trái nghĩa nhất",
+     "q": "Fresh water is ABUNDANT in this region.",
+     "o": [
+      "scarce",
+      "plentiful",
+      "clean",
+      "deep"
+     ],
+     "a": 0,
+     "w": "abundant (dồi dào) ≠ scarce (khan hiếm)."
+    },
+    {
+     "id": "set2:50",
+     "label": "Từ trái nghĩa nhất",
+     "q": "The company decided to EXPAND its workforce.",
+     "o": [
+      "train",
+      "reduce",
+      "enlarge",
+      "reorganise"
+     ],
+     "a": 1,
+     "w": "expand (mở rộng) ≠ reduce (cắt giảm)."
+    },
+    {
+     "id": "set2:51",
+     "label": "Từ trái nghĩa nhất",
+     "q": "His answer was rather VAGUE.",
+     "o": [
+      "unclear",
+      "short",
+      "honest",
+      "precise"
+     ],
+     "a": 3,
+     "w": "vague (mơ hồ) ≠ precise (chính xác, rõ ràng)."
+    },
+    {
+     "id": "set2:52",
+     "label": "Từ trái nghĩa nhất",
+     "q": "The proposal received FAVOURABLE feedback.",
+     "o": [
+      "positive",
+      "detailed",
+      "negative",
+      "early"
+     ],
+     "a": 2,
+     "w": "favourable (tích cực) ≠ negative (tiêu cực)."
+    }
+   ]
+  },
+  {
+   "id": "cloze",
+   "title": "Điền từ",
+   "passageTitle": "Online learning",
+   "passage": "Online learning has become a common part of university life. It (53) ______ students to study wherever they have an internet connection. Recorded lectures can be watched again, which is especially (54) ______ for difficult topics. (55) ______, studying at home also brings challenges. Some learners are easily (56) ______ by their phones, while others feel isolated (57) ______ they rarely meet classmates. To succeed, students need to (58) ______ a clear routine.",
+   "items": [
+    {
+     "id": "set2:53",
+     "label": "Điền từ",
+     "q": "(53)",
+     "o": [
+      "allows",
+      "lets",
+      "makes",
+      "gives"
+     ],
+     "a": 0,
+     "w": "allow somebody to do something; let không đi với to."
+    },
+    {
+     "id": "set2:54",
+     "label": "Điền từ",
+     "q": "(54)",
+     "o": [
+      "help",
+      "helpful",
+      "helpfully",
+      "helpless"
+     ],
+     "a": 1,
+     "w": "Sau is especially cần tính từ: helpful."
+    },
+    {
+     "id": "set2:55",
+     "label": "Điền từ",
+     "q": "(55)",
+     "o": [
+      "Therefore",
+      "Moreover",
+      "However",
+      "For example"
+     ],
+     "a": 2,
+     "w": "However: chuyển sang ý ngược lại (khó khăn)."
+    },
+    {
+     "id": "set2:56",
+     "label": "Điền từ",
+     "q": "(56)",
+     "o": [
+      "distract",
+      "distracting",
+      "distraction",
+      "distracted"
+     ],
+     "a": 3,
+     "w": "be distracted by: bị làm xao nhãng."
+    },
+    {
+     "id": "set2:57",
+     "label": "Điền từ",
+     "q": "(57)",
+     "o": [
+      "because",
+      "despite",
+      "unless",
+      "so"
+     ],
+     "a": 0,
+     "w": "because + mệnh đề chỉ nguyên nhân."
+    },
+    {
+     "id": "set2:58",
+     "label": "Điền từ",
+     "q": "(58)",
+     "o": [
+      "do",
+      "establish",
+      "take",
+      "raise"
+     ],
+     "a": 1,
+     "w": "establish a routine: tạo thói quen."
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "title": "Đọc hiểu",
+   "passageTitle": "Last-mile delivery",
+   "passage": "A. Online shopping has increased the number of parcels moving through cities. The final stage of the journey, from a local depot to the customer's door, is known as last-mile delivery. It is often the most expensive part of the process, because drivers make many short stops and are frequently delayed by traffic.\n\nB. Some companies are trying alternatives. In crowded city centres, cargo bikes can reach streets that vans find difficult to enter. Parcel lockers are another option: a courier leaves many packages in one place, and customers collect them when convenient. Lockers reduce failed deliveries, although they are less useful for people who have difficulty travelling.",
+   "items": [
+    {
+     "id": "set2:59",
+     "label": "Từ vựng trong bài",
+     "q": "The word \"frequently\" in paragraph A is closest in meaning to",
+     "o": [
+      "rarely",
+      "often",
+      "suddenly",
+      "slightly"
+     ],
+     "a": 1,
+     "w": "frequently = often: thường xuyên."
+    },
+    {
+     "id": "set2:60",
+     "label": "Từ vựng trong bài",
+     "q": "The word \"alternatives\" in paragraph B is closest in meaning to",
+     "o": [
+      "options",
+      "problems",
+      "customers",
+      "rules"
+     ],
+     "a": 0,
+     "w": "alternative = option: phương án khác."
+    },
+    {
+     "id": "set2:61",
+     "label": "TRUE / FALSE / NOT GIVEN",
+     "q": "Last-mile delivery is often the costliest stage of the process.",
+     "o": [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "a": 0,
+     "w": "Đoạn A: often the most expensive part of the process."
+    },
+    {
+     "id": "set2:62",
+     "label": "TRUE / FALSE / NOT GIVEN",
+     "q": "Cargo bikes are cheaper to buy than vans.",
+     "o": [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "a": 2,
+     "w": "Bài không nói gì về giá mua xe."
+    },
+    {
+     "id": "set2:63",
+     "label": "TRUE / FALSE / NOT GIVEN",
+     "q": "Parcel lockers are equally convenient for all customers.",
+     "o": [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "a": 1,
+     "w": "Đoạn B: less useful for people who have difficulty travelling."
+    },
+    {
+     "id": "set2:64",
+     "label": "Ý chính",
+     "q": "What is the main idea of the passage?",
+     "o": [
+      "Online shopping should be limited.",
+      "Cargo bikes will soon replace all vans.",
+      "Last-mile delivery is costly, and companies are trying ways to improve it.",
+      "Parcel lockers are the cheapest form of transport."
+     ],
+     "a": 2,
+     "w": "Gồm cả vấn đề (đoạn A) và các giải pháp (đoạn B)."
+    }
+   ]
+  }
+ ]
+}
