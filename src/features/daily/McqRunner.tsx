@@ -100,7 +100,7 @@ export function McqRunner({ items, onFinish, extra, doneText = 'Đạt yêu cầ
                     <p>
                       Đáp án: <b lang="en">{m.o[m.a]}</b>
                     </p>
-                    <p className="text-muted-foreground">{m.w}</p>
+                    <p className="whitespace-pre-line text-muted-foreground">{m.w}</p>
                   </li>
                 ) : null,
               )}
@@ -158,7 +158,7 @@ export function McqRunner({ items, onFinish, extra, doneText = 'Đạt yêu cầ
           {picked !== null && (
             <div className={cn('flex gap-2 rounded-lg border p-3 text-sm', picked === item!.a ? 'border-success/40 bg-success/5' : 'border-destructive/40 bg-destructive/5')} role="status">
               {picked === item!.a ? <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-success" aria-hidden /> : <XCircle className="mt-0.5 size-4 shrink-0 text-destructive" aria-hidden />}
-              <p>
+              <p className="whitespace-pre-line">
                 <b>{picked === item!.a ? 'Đúng. ' : `Chưa đúng — đáp án ${LETTERS[item!.a]}: ${item!.o[item!.a]}. `}</b>
                 {item!.w}
               </p>
