@@ -52,7 +52,10 @@ export function GuidedRunner({
   onFinish,
   type,
   aside,
+  single,
 }: {
+  /** one model sentence only (no 5.5 / 6.5 / 7.5 variants) */
+  single?: boolean;
   /** shown at the top of the side column (Task 1: the figure, so it stays in view while writing) */
   aside?: React.ReactNode;
   /** the question type, for the paragraph names (Task 1: overview / details) */
@@ -167,7 +170,7 @@ export function GuidedRunner({
           <CardContent className="space-y-4 pt-5">
             {level <= 2 && (
               <p className="text-sm">
-                <span className="font-medium">{item.slot.role_vi}</span> <span className="text-muted-foreground">· {item.slot.role}</span>
+                <span className="font-medium">{item.slot.role_vi}</span>{item.slot.role !== item.slot.role_vi && <span className="text-muted-foreground"> · {item.slot.role}</span>}
               </p>
             )}
             {item.sentence && level >= 1 && (
@@ -263,7 +266,7 @@ export function GuidedRunner({
                   <p className="font-semibold">
                     {VERDICT[checked.r.verdict].title}{' '}
                     <span className="text-sm font-normal tabular-nums">
-                      · giống câu mẫu band {checked.r.closest} {Math.round(checked.r.accuracy)}%
+                      · giống câu mẫu {single ? '' : `band ${checked.r.closest} `}{Math.round(checked.r.accuracy)}%
                     </span>
                   </p>
                   <p className="text-sm text-foreground/80">{VERDICT[checked.r.verdict].text}</p>
@@ -276,7 +279,7 @@ export function GuidedRunner({
 
               {checked.kind === 'sentence' && (
                 <div className="space-y-1">
-                  <p className="text-xs font-medium uppercase tracking-wide text-muted-foreground">Câu của bạn so với câu mẫu band {checked.r.closest}</p>
+                  <p className="text-xs font-medium uppercase tracking-wide text-muted-foreground">Câu của bạn so với câu mẫu{single ? '' : ` band ${checked.r.closest}`}</p>
                   <DiffView result={checked.r.diff} language="en" reveal />
                 </div>
               )}
@@ -300,11 +303,11 @@ export function GuidedRunner({
 
               {item.sentence && level > 0 ? (
                 <div className="space-y-2 rounded-md bg-muted/50 p-3">
-                  <p className="text-xs font-medium uppercase tracking-wide text-muted-foreground">Câu mẫu band {band}</p>
+                  <p className="text-xs font-medium uppercase tracking-wide text-muted-foreground">Câu mẫu{single ? '' : ` band ${band}`}</p>
                   <p className="text-[17px] leading-relaxed" lang="en" data-testid="model">
                     {model}
                   </p>
-                  {otherBands ? (
+                  {single ? null : otherBands ? (
                     BANDS.filter((b) => b !== band).map((b) => (
                       <p key={b} className="text-sm" lang="en">
                         <span className="mr-1 text-xs font-medium text-muted-foreground">Band {b}:</span>

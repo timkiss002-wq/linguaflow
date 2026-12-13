@@ -37,8 +37,9 @@ export const SECTIONS: Section[] = [
     hint: 'Writing & Speaking · Ngữ pháp · Reading · Truyện tranh',
     to: '/ielts/reading',
     icon: GraduationCap,
-    match: ['/ielts', '/writing', '/cau-ngu-phap', '/cau-duc-lo', '/grammar', '/truyen', '/bai-tap'],
+    match: ['/thi-19-12', '/ielts', '/writing', '/cau-ngu-phap', '/cau-duc-lo', '/grammar', '/truyen', '/bai-tap'],
     tabs: [
+      { to: '/thi-19-12', label: 'Thi Writing 19/12' },
       { to: '/cau-ngu-phap', label: 'Writing & Speaking', also: ['/cau-duc-lo'] },
       { to: '/grammar', label: 'Ngữ pháp & dịch câu' },
       { to: '/ielts/reading', label: 'Reading', also: ['/ielts/passage3'] },

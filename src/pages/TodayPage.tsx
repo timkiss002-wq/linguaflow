@@ -1,4 +1,4 @@
-import { CalendarClock, FastForward, Flame, Layers, Play } from 'lucide-react';
+import { CalendarClock, FastForward, Flame, Layers, Play, Timer } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
 import { useDashboardSummary } from '@/features/dashboard/api';
@@ -12,6 +12,7 @@ import { useRoadmapContext } from '@/features/roadmap/useRoadmap';
 import { DAYS, START, dayByDate, formatDay, todayKey, type TaskKind } from '@/lib/roadmap/plan';
 import { backlog, dayStatus, hrefFor, isStartable, lessonsOf, isDone, nextOpenDay } from '@/lib/roadmap/progress';
 import { EXAM_END } from '@/lib/exam/schedule';
+import { EXAM_DATE } from '@/lib/exam1912';
 import { dueCount } from '@/lib/wordform-srs';
 
 function greeting(hour: number) {
@@ -58,6 +59,16 @@ export default function TodayPage() {
             <Flame className="size-4" aria-hidden /> Chuỗi {streak} ngày
           </p>
         </header>
+
+        {todayKey() <= EXAM_DATE && (
+          <Link to="/thi-19-12" className="flex items-center justify-between gap-3 rounded-2xl border border-primary/40 bg-primary/5 px-4 py-3 transition-colors hover:border-primary" data-testid="exam-banner">
+            <span>
+              <span className="block font-semibold">Thi Writing 19/12</span>
+              <span className="block text-sm text-muted-foreground">Lộ trình theo khung của thầy, mỗi ngày một ít</span>
+            </span>
+            <Timer className="size-5 shrink-0 text-primary" aria-hidden />
+          </Link>
+        )}
 
         <FeatureTiles />
 

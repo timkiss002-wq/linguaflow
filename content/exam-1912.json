@@ -1,0 +1,1581 @@
+{
+ "types": [
+  {
+   "id": "thay-opinion",
+   "task": 2,
+   "name": "Opinion",
+   "name_vi": "Opinion (đồng ý hay không)",
+   "spot": "Opinion",
+   "plan_vi": "Vị thế 30–70: Body 1 công nhận lợi ích phía kia, Body 2 bảo vệ phía mình.",
+   "frame": [
+    {
+     "id": "o1",
+     "p": 1,
+     "role": "Mở bài: paraphrase đề",
+     "role_vi": "Mở bài: paraphrase đề",
+     "t": "It is often argued that ___.",
+     "fixed": [
+      [
+       "It is often argued that"
+      ]
+     ]
+    },
+    {
+     "id": "o2",
+     "p": 1,
+     "role": "Mở bài: nêu quan điểm",
+     "role_vi": "Mở bài: nêu quan điểm",
+     "t": "While I acknowledge the benefits of ___, I contend that ___ holds greater significance.",
+     "fixed": [
+      [
+       "While I acknowledge the benefits of"
+      ],
+      [
+       "I contend that"
+      ],
+      [
+       "greater significance"
+      ]
+     ]
+    },
+    {
+     "id": "o3",
+     "p": 2,
+     "role": "Body 1: phía kia có lợi ích",
+     "role_vi": "Body 1: phía kia có lợi ích",
+     "t": "In my opinion, ___ has certain benefits.",
+     "fixed": [
+      [
+       "In my opinion"
+      ],
+      [
+       "certain benefits"
+      ]
+     ]
+    },
+    {
+     "id": "o4",
+     "p": 2,
+     "role": "Body 1: ý 1",
+     "role_vi": "Body 1: ý 1",
+     "t": "Firstly, ___.",
+     "fixed": [
+      [
+       "Firstly"
+      ]
+     ]
+    },
+    {
+     "id": "o5",
+     "p": 2,
+     "role": "Body 1: ví dụ",
+     "role_vi": "Body 1: ví dụ",
+     "t": "For example, ___.",
+     "fixed": [
+      [
+       "For example"
+      ]
+     ]
+    },
+    {
+     "id": "o6",
+     "p": 2,
+     "role": "Body 1: nghĩa là",
+     "role_vi": "Body 1: nghĩa là",
+     "t": "This means that ___.",
+     "fixed": [
+      [
+       "This means that"
+      ]
+     ]
+    },
+    {
+     "id": "o7",
+     "p": 2,
+     "role": "Body 1: kết quả",
+     "role_vi": "Body 1: kết quả",
+     "t": "As a result, ___.",
+     "fixed": [
+      [
+       "As a result"
+      ]
+     ]
+    },
+    {
+     "id": "o8",
+     "p": 2,
+     "role": "Body 1: ý 2",
+     "role_vi": "Body 1: ý 2",
+     "t": "Additionally, ___.",
+     "fixed": [
+      [
+       "Additionally"
+      ]
+     ]
+    },
+    {
+     "id": "o9",
+     "p": 3,
+     "role": "Body 2: phía mình quan trọng hơn",
+     "role_vi": "Body 2: phía mình quan trọng hơn",
+     "t": "However, I maintain that ___ should be a higher priority.",
+     "fixed": [
+      [
+       "However, I maintain that"
+      ],
+      [
+       "a higher priority"
+      ]
+     ]
+    },
+    {
+     "id": "o10",
+     "p": 3,
+     "role": "Body 2: lý do 1",
+     "role_vi": "Body 2: lý do 1",
+     "t": "The first reason is that ___.",
+     "fixed": [
+      [
+       "The first reason is that"
+      ]
+     ]
+    },
+    {
+     "id": "o11",
+     "p": 3,
+     "role": "Body 2: dẫn chứng",
+     "role_vi": "Body 2: dẫn chứng",
+     "t": "A case in point is that ___.",
+     "fixed": [
+      [
+       "A case in point is that"
+      ]
+     ]
+    },
+    {
+     "id": "o12",
+     "p": 3,
+     "role": "Body 2: kết quả",
+     "role_vi": "Body 2: kết quả",
+     "t": "Consequently, ___.",
+     "fixed": [
+      [
+       "Consequently"
+      ]
+     ]
+    },
+    {
+     "id": "o13",
+     "p": 3,
+     "role": "Body 2: lý do 2",
+     "role_vi": "Body 2: lý do 2",
+     "t": "Another argument is that ___.",
+     "fixed": [
+      [
+       "Another argument is that"
+      ]
+     ]
+    },
+    {
+     "id": "o14",
+     "p": 3,
+     "role": "Body 2: giải thích",
+     "role_vi": "Body 2: giải thích",
+     "t": "This is because ___.",
+     "fixed": [
+      [
+       "This is because"
+      ]
+     ]
+    },
+    {
+     "id": "o15",
+     "p": 4,
+     "role": "Kết luận",
+     "role_vi": "Kết luận",
+     "t": "In conclusion, while I recognize the advantages brought by ___, I firmly believe that prioritizing ___ is of greater importance.",
+     "fixed": [
+      [
+       "In conclusion, while I recognize the advantages brought by"
+      ],
+      [
+       "I firmly believe that prioritizing"
+      ],
+      [
+       "is of greater importance"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thay-twopart",
+   "task": 2,
+   "name": "Two-part",
+   "name_vi": "Two-part (hai câu hỏi)",
+   "spot": "Two-part",
+   "plan_vi": "Body 1 trả lời câu hỏi 1, Body 2 trả lời câu hỏi 2. Không đảo thứ tự.",
+   "frame": [
+    {
+     "id": "t1",
+     "p": 1,
+     "role": "Mở bài: paraphrase đề",
+     "role_vi": "Mở bài: paraphrase đề",
+     "t": "It is true that ___.",
+     "fixed": [
+      [
+       "It is true that"
+      ]
+     ]
+    },
+    {
+     "id": "t2",
+     "p": 1,
+     "role": "Mở bài: trả lời ngắn câu 2",
+     "role_vi": "Mở bài: trả lời ngắn câu 2",
+     "t": "There are several reasons why this is happening, and I believe that ___.",
+     "fixed": [
+      [
+       "There are several reasons why this is happening"
+      ],
+      [
+       "I believe that"
+      ]
+     ]
+    },
+    {
+     "id": "t3",
+     "p": 2,
+     "role": "Body 1: câu mở đoạn",
+     "role_vi": "Body 1: câu mở đoạn",
+     "t": "There are two main reasons why ___.",
+     "fixed": [
+      [
+       "There are two main reasons why"
+      ]
+     ]
+    },
+    {
+     "id": "t4",
+     "p": 2,
+     "role": "Body 1: nguyên nhân 1",
+     "role_vi": "Body 1: nguyên nhân 1",
+     "t": "The first cause is that ___.",
+     "fixed": [
+      [
+       "The first cause is that"
+      ]
+     ]
+    },
+    {
+     "id": "t5",
+     "p": 2,
+     "role": "Body 1: giải thích",
+     "role_vi": "Body 1: giải thích",
+     "t": "This is because ___.",
+     "fixed": [
+      [
+       "This is because"
+      ]
+     ]
+    },
+    {
+     "id": "t6",
+     "p": 2,
+     "role": "Body 1: ví dụ",
+     "role_vi": "Body 1: ví dụ",
+     "t": "For example, ___.",
+     "fixed": [
+      [
+       "For example"
+      ]
+     ]
+    },
+    {
+     "id": "t7",
+     "p": 2,
+     "role": "Body 1: nguyên nhân 2",
+     "role_vi": "Body 1: nguyên nhân 2",
+     "t": "In addition, ___.",
+     "fixed": [
+      [
+       "In addition"
+      ]
+     ]
+    },
+    {
+     "id": "t8",
+     "p": 2,
+     "role": "Body 1: nghĩa là",
+     "role_vi": "Body 1: nghĩa là",
+     "t": "This means that ___.",
+     "fixed": [
+      [
+       "This means that"
+      ]
+     ]
+    },
+    {
+     "id": "t9",
+     "p": 3,
+     "role": "Body 2: câu mở đoạn",
+     "role_vi": "Body 2: câu mở đoạn",
+     "t": "Regarding this issue, I believe that ___ for two main reasons.",
+     "fixed": [
+      [
+       "Regarding this issue"
+      ],
+      [
+       "for two main reasons"
+      ]
+     ]
+    },
+    {
+     "id": "t10",
+     "p": 3,
+     "role": "Body 2: ý 1",
+     "role_vi": "Body 2: ý 1",
+     "t": "Firstly, ___.",
+     "fixed": [
+      [
+       "Firstly"
+      ]
+     ]
+    },
+    {
+     "id": "t11",
+     "p": 3,
+     "role": "Body 2: giải thích",
+     "role_vi": "Body 2: giải thích",
+     "t": "This is because ___.",
+     "fixed": [
+      [
+       "This is because"
+      ]
+     ]
+    },
+    {
+     "id": "t12",
+     "p": 3,
+     "role": "Body 2: ví dụ",
+     "role_vi": "Body 2: ví dụ",
+     "t": "For instance, ___.",
+     "fixed": [
+      [
+       "For instance"
+      ]
+     ]
+    },
+    {
+     "id": "t13",
+     "p": 3,
+     "role": "Body 2: ý 2",
+     "role_vi": "Body 2: ý 2",
+     "t": "Additionally, ___.",
+     "fixed": [
+      [
+       "Additionally"
+      ]
+     ]
+    },
+    {
+     "id": "t14",
+     "p": 3,
+     "role": "Body 2: kết quả",
+     "role_vi": "Body 2: kết quả",
+     "t": "As a result, ___.",
+     "fixed": [
+      [
+       "As a result"
+      ]
+     ]
+    },
+    {
+     "id": "t15",
+     "p": 4,
+     "role": "Kết luận: trả lời cả hai câu",
+     "role_vi": "Kết luận: trả lời cả hai câu",
+     "t": "In conclusion, ___, and I believe that ___.",
+     "fixed": [
+      [
+       "In conclusion"
+      ],
+      [
+       "I believe that"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thay-discuss",
+   "task": 2,
+   "name": "Discuss",
+   "name_vi": "Discuss both views",
+   "spot": "Discuss",
+   "plan_vi": "Body 1 là quan điểm mình không chọn, Body 2 là quan điểm mình đồng ý.",
+   "frame": [
+    {
+     "id": "d1",
+     "p": 1,
+     "role": "Mở bài: paraphrase đề",
+     "role_vi": "Mở bài: paraphrase đề",
+     "t": "People have different views about ___.",
+     "fixed": [
+      [
+       "People have different views about"
+      ]
+     ]
+    },
+    {
+     "id": "d2",
+     "p": 1,
+     "role": "Mở bài: quan điểm",
+     "role_vi": "Mở bài: quan điểm",
+     "t": "While some people believe that ___, I would argue that ___.",
+     "fixed": [
+      [
+       "While some people believe that"
+      ],
+      [
+       "I would argue that"
+      ]
+     ]
+    },
+    {
+     "id": "d3",
+     "p": 2,
+     "role": "Body 1: câu mở đoạn",
+     "role_vi": "Body 1: câu mở đoạn",
+     "t": "There are several reasons why some people support ___.",
+     "fixed": [
+      [
+       "There are several reasons why some people support"
+      ]
+     ]
+    },
+    {
+     "id": "d4",
+     "p": 2,
+     "role": "Body 1: ý 1",
+     "role_vi": "Body 1: ý 1",
+     "t": "Firstly, ___.",
+     "fixed": [
+      [
+       "Firstly"
+      ]
+     ]
+    },
+    {
+     "id": "d5",
+     "p": 2,
+     "role": "Body 1: giải thích",
+     "role_vi": "Body 1: giải thích",
+     "t": "This is because ___.",
+     "fixed": [
+      [
+       "This is because"
+      ]
+     ]
+    },
+    {
+     "id": "d6",
+     "p": 2,
+     "role": "Body 1: ví dụ",
+     "role_vi": "Body 1: ví dụ",
+     "t": "For example, ___.",
+     "fixed": [
+      [
+       "For example"
+      ]
+     ]
+    },
+    {
+     "id": "d7",
+     "p": 2,
+     "role": "Body 1: kết quả",
+     "role_vi": "Body 1: kết quả",
+     "t": "As a result, ___.",
+     "fixed": [
+      [
+       "As a result"
+      ]
+     ]
+    },
+    {
+     "id": "d8",
+     "p": 2,
+     "role": "Body 1: ý 2",
+     "role_vi": "Body 1: ý 2",
+     "t": "Additionally, ___, leading to ___.",
+     "fixed": [
+      [
+       "Additionally"
+      ],
+      [
+       "leading to"
+      ]
+     ]
+    },
+    {
+     "id": "d9",
+     "p": 3,
+     "role": "Body 2: mình đồng ý",
+     "role_vi": "Body 2: mình đồng ý",
+     "t": "Despite the above arguments, I would agree with those who believe that ___.",
+     "fixed": [
+      [
+       "Despite the above arguments"
+      ],
+      [
+       "I would agree with those who believe that"
+      ]
+     ]
+    },
+    {
+     "id": "d10",
+     "p": 3,
+     "role": "Body 2: lợi ích",
+     "role_vi": "Body 2: lợi ích",
+     "t": "One significant benefit of ___ is that ___.",
+     "fixed": [
+      [
+       "One significant benefit of"
+      ]
+     ]
+    },
+    {
+     "id": "d11",
+     "p": 3,
+     "role": "Body 2: nói cách khác",
+     "role_vi": "Body 2: nói cách khác",
+     "t": "In other words, ___.",
+     "fixed": [
+      [
+       "In other words"
+      ]
+     ]
+    },
+    {
+     "id": "d12",
+     "p": 3,
+     "role": "Body 2: ví dụ bản thân",
+     "role_vi": "Body 2: ví dụ bản thân",
+     "t": "In my case, ___.",
+     "fixed": [
+      [
+       "In my case"
+      ]
+     ]
+    },
+    {
+     "id": "d13",
+     "p": 3,
+     "role": "Body 2: kết quả",
+     "role_vi": "Body 2: kết quả",
+     "t": "Thanks to this, ___.",
+     "fixed": [
+      [
+       "Thanks to this"
+      ]
+     ]
+    },
+    {
+     "id": "d14",
+     "p": 3,
+     "role": "Body 2: ý 2",
+     "role_vi": "Body 2: ý 2",
+     "t": "Another argument is that ___.",
+     "fixed": [
+      [
+       "Another argument is that"
+      ]
+     ]
+    },
+    {
+     "id": "d15",
+     "p": 4,
+     "role": "Kết luận",
+     "role_vi": "Kết luận",
+     "t": "In conclusion, while ___, I believe that ___.",
+     "fixed": [
+      [
+       "In conclusion, while"
+      ],
+      [
+       "I believe that"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thay-map",
+   "task": 1,
+   "name": "Maps",
+   "name_vi": "Maps",
+   "spot": "Maps",
+   "plan_vi": "Mở bài → Overview 2 câu (không chi tiết) → phía bắc → phía nam.",
+   "frame": [
+    {
+     "id": "m1",
+     "p": 1,
+     "role": "Mở bài",
+     "role_vi": "Mở bài",
+     "t": "The maps illustrate how ___ changed between ___ and ___.",
+     "fixed": [
+      [
+       "The maps illustrate how"
+      ],
+      [
+       "between"
+      ]
+     ]
+    },
+    {
+     "id": "m2",
+     "p": 2,
+     "role": "Overview 1",
+     "role_vi": "Overview 1",
+     "t": "Over the ___ period, the area witnessed dramatic changes.",
+     "fixed": [
+      [
+       "Over the"
+      ],
+      [
+       "the area witnessed dramatic changes"
+      ]
+     ]
+    },
+    {
+     "id": "m3",
+     "p": 2,
+     "role": "Overview 2",
+     "role_vi": "Overview 2",
+     "t": "The major developments include the conversion of ___ into ___, along with the construction of ___.",
+     "fixed": [
+      [
+       "The major developments include the conversion of"
+      ],
+      [
+       "along with the construction of"
+      ]
+     ]
+    },
+    {
+     "id": "m4",
+     "p": 3,
+     "role": "Phía bắc: đất nông nghiệp",
+     "role_vi": "Phía bắc: đất nông nghiệp",
+     "t": "In the north-west, ___.",
+     "fixed": [
+      [
+       "In the north-west"
+      ]
+     ]
+    },
+    {
+     "id": "m5",
+     "p": 3,
+     "role": "Phía bắc: trung tâm mua sắm",
+     "role_vi": "Phía bắc: trung tâm mua sắm",
+     "t": "Meanwhile, ___.",
+     "fixed": [
+      [
+       "Meanwhile"
+      ]
+     ]
+    },
+    {
+     "id": "m6",
+     "p": 3,
+     "role": "Phía bắc: rừng",
+     "role_vi": "Phía bắc: rừng",
+     "t": "As a consequence, ___.",
+     "fixed": [
+      [
+       "As a consequence"
+      ]
+     ]
+    },
+    {
+     "id": "m7",
+     "p": 4,
+     "role": "Phía nam: nhà và trường",
+     "role_vi": "Phía nam: nhà và trường",
+     "t": "To the south of the main road, ___.",
+     "fixed": [
+      [
+       "To the south of the main road"
+      ]
+     ]
+    },
+    {
+     "id": "m8",
+     "p": 4,
+     "role": "Phía nam: cửa hàng",
+     "role_vi": "Phía nam: cửa hàng",
+     "t": "In addition, ___.",
+     "fixed": [
+      [
+       "In addition"
+      ]
+     ]
+    },
+    {
+     "id": "m9",
+     "p": 4,
+     "role": "Phía nam: cây cầu",
+     "role_vi": "Phía nam: cây cầu",
+     "t": "Finally, ___.",
+     "fixed": [
+      [
+       "Finally"
+      ]
+     ]
+    }
+   ],
+   "paras": [
+    "Introduction",
+    "Overview",
+    "Details 1",
+    "Details 2"
+   ]
+  },
+  {
+   "id": "thay-process",
+   "task": 1,
+   "name": "Process",
+   "name_vi": "Process",
+   "spot": "Process",
+   "plan_vi": "Mở bài → Overview 2 câu → nửa đầu quy trình → nửa sau.",
+   "frame": [
+    {
+     "id": "p1",
+     "p": 1,
+     "role": "Mở bài",
+     "role_vi": "Mở bài",
+     "t": "The picture illustrates the process of ___.",
+     "fixed": [
+      [
+       "The picture illustrates the process of"
+      ]
+     ]
+    },
+    {
+     "id": "p2",
+     "p": 2,
+     "role": "Overview: các giai đoạn",
+     "role_vi": "Overview: các giai đoạn",
+     "t": "Overall, there are ___ main stages in the process, including ___.",
+     "fixed": [
+      [
+       "Overall, there are"
+      ],
+      [
+       "main stages in the process, including"
+      ]
+     ]
+    },
+    {
+     "id": "p3",
+     "p": 2,
+     "role": "Overview: số bước",
+     "role_vi": "Overview: số bước",
+     "t": "Additionally, the process consists of ___ steps, commencing with ___ and culminating in ___.",
+     "fixed": [
+      [
+       "the process consists of"
+      ],
+      [
+       "commencing with"
+      ],
+      [
+       "culminating in"
+      ]
+     ]
+    },
+    {
+     "id": "p4",
+     "p": 3,
+     "role": "Bước đầu",
+     "role_vi": "Bước đầu",
+     "t": "At the first step of the process, ___.",
+     "fixed": [
+      [
+       "At the first step of the process"
+      ]
+     ]
+    },
+    {
+     "id": "p5",
+     "p": 3,
+     "role": "Bước 2",
+     "role_vi": "Bước 2",
+     "t": "Afterwards, ___.",
+     "fixed": [
+      [
+       "Afterwards"
+      ]
+     ]
+    },
+    {
+     "id": "p6",
+     "p": 3,
+     "role": "Bước 3",
+     "role_vi": "Bước 3",
+     "t": "The ___ is subsequently ___, which ___.",
+     "fixed": [
+      [
+       "subsequently"
+      ],
+      [
+       "which"
+      ]
+     ]
+    },
+    {
+     "id": "p7",
+     "p": 3,
+     "role": "Bước 4",
+     "role_vi": "Bước 4",
+     "t": "Next, ___.",
+     "fixed": [
+      [
+       "Next"
+      ]
+     ]
+    },
+    {
+     "id": "p8",
+     "p": 4,
+     "role": "Bước 5",
+     "role_vi": "Bước 5",
+     "t": "Step five of the process involves ___.",
+     "fixed": [
+      [
+       "of the process involves"
+      ]
+     ]
+    },
+    {
+     "id": "p9",
+     "p": 4,
+     "role": "Bước 6",
+     "role_vi": "Bước 6",
+     "t": "Following this, ___.",
+     "fixed": [
+      [
+       "Following this"
+      ]
+     ]
+    },
+    {
+     "id": "p10",
+     "p": 4,
+     "role": "Bước cuối",
+     "role_vi": "Bước cuối",
+     "t": "Finally, ___.",
+     "fixed": [
+      [
+       "Finally"
+      ]
+     ]
+    }
+   ],
+   "paras": [
+    "Introduction",
+    "Overview",
+    "Details 1",
+    "Details 2"
+   ]
+  },
+  {
+   "id": "thay-line",
+   "task": 1,
+   "name": "Line graph",
+   "name_vi": "Line graph",
+   "spot": "Line graph",
+   "plan_vi": "Mở bài → Overview xu hướng, không số → nửa đầu giai đoạn → nửa sau.",
+   "frame": [
+    {
+     "id": "l1",
+     "p": 1,
+     "role": "Mở bài",
+     "role_vi": "Mở bài",
+     "t": "The line graph illustrates ___ between ___ and ___.",
+     "fixed": [
+      [
+       "The line graph illustrates"
+      ],
+      [
+       "between"
+      ]
+     ]
+    },
+    {
+     "id": "l2",
+     "p": 2,
+     "role": "Overview: tăng / giảm",
+     "role_vi": "Overview: tăng / giảm",
+     "t": "Overall, ___ increased, while ___ declined.",
+     "fixed": [
+      [
+       "Overall"
+      ],
+      [
+       "while"
+      ]
+     ]
+    },
+    {
+     "id": "l3",
+     "p": 2,
+     "role": "Overview: hạng mục còn lại",
+     "role_vi": "Overview: hạng mục còn lại",
+     "t": "It is also clear that ___.",
+     "fixed": [
+      [
+       "It is also clear that"
+      ]
+     ]
+    },
+    {
+     "id": "l4",
+     "p": 3,
+     "role": "2000: số liệu đầu kỳ",
+     "role_vi": "2000: số liệu đầu kỳ",
+     "t": "In 2000, ___.",
+     "fixed": [
+      [
+       "In 2000"
+      ]
+     ]
+    },
+    {
+     "id": "l5",
+     "p": 3,
+     "role": "2000: các đường còn lại",
+     "role_vi": "2000: các đường còn lại",
+     "t": "By contrast, ___.",
+     "fixed": [
+      [
+       "By contrast"
+      ]
+     ]
+    },
+    {
+     "id": "l6",
+     "p": 3,
+     "role": "2000–2010",
+     "role_vi": "2000–2010",
+     "t": "Over the next ten years, ___.",
+     "fixed": [
+      [
+       "Over the next ten years"
+      ]
+     ]
+    },
+    {
+     "id": "l7",
+     "p": 4,
+     "role": "2010–2020: cà phê",
+     "role_vi": "2010–2020: cà phê",
+     "t": "From 2010 to 2020, ___.",
+     "fixed": [
+      [
+       "From 2010 to 2020"
+      ]
+     ]
+    },
+    {
+     "id": "l8",
+     "p": 4,
+     "role": "2010–2020: nước ngọt",
+     "role_vi": "2010–2020: nước ngọt",
+     "t": "Meanwhile, ___.",
+     "fixed": [
+      [
+       "Meanwhile"
+      ]
+     ]
+    },
+    {
+     "id": "l9",
+     "p": 4,
+     "role": "Trà",
+     "role_vi": "Trà",
+     "t": "As for tea, ___.",
+     "fixed": [
+      [
+       "As for tea"
+      ]
+     ]
+    },
+    {
+     "id": "l10",
+     "p": 4,
+     "role": "Cuối kỳ: so sánh",
+     "role_vi": "Cuối kỳ: so sánh",
+     "t": "By 2020, ___.",
+     "fixed": [
+      [
+       "By 2020"
+      ]
+     ]
+    }
+   ],
+   "paras": [
+    "Introduction",
+    "Overview",
+    "Details 1",
+    "Details 2"
+   ]
+  }
+ ],
+ "prompts": [
+  {
+   "id": "a",
+   "type": "thay-opinion",
+   "title": "Giáo dục hay giải trí",
+   "prompt": "Too much emphasis is placed on education for young people. Some people believe that governments should spend more money on leisure activities for the youth instead. To what extent do you agree or disagree with this belief?",
+   "prompt_vi": "Người trẻ đang bị đặt nặng việc học. Có người cho rằng chính phủ nên chi nhiều tiền hơn cho hoạt động giải trí. Bạn đồng ý đến mức nào?",
+   "ideas_vi": [
+    "Mình chọn: giáo dục quan trọng hơn (30–70)",
+    "Body 1: giải trí giúp bớt căng thẳng, học làm việc nhóm",
+    "Body 2: học để có việc tốt; học sinh nghèo cần trường công"
+   ],
+   "sentences": [
+    [
+     "o1",
+     "Người ta thường cho rằng xã hội quá coi trọng việc học của người trẻ và chính phủ nên chi thêm tiền cho hoạt động lúc rảnh của họ.",
+     "It is often argued that society places too much importance on the education of young people and that governments should spend more money on their free time activities."
+    ],
+    [
+     "o2",
+     "Dù tôi công nhận lợi ích của các hoạt động giải trí, tôi cho rằng giáo dục có ý nghĩa lớn hơn.",
+     "While I acknowledge the benefits of leisure activities, I contend that education holds greater significance."
+    ],
+    [
+     "o3",
+     "Theo tôi, các hoạt động giải trí có một số lợi ích nhất định.",
+     "In my opinion, leisure activities have certain benefits."
+    ],
+    [
+     "o4",
+     "Trước hết, thể thao và câu lạc bộ nghệ thuật giúp người trẻ giảm căng thẳng sau nhiều giờ ở trường.",
+     "Firstly, sports and art clubs help young people to reduce stress after long hours at school."
+    ],
+    [
+     "o5",
+     "Ví dụ, một học sinh chơi bóng đá hai lần một tuần có thể thư giãn và ngủ ngon hơn.",
+     "For example, a student who plays football twice a week can relax and sleep better at night."
+    ],
+    [
+     "o6",
+     "Điều này có nghĩa là em ấy có thể tập trung hơn trên lớp vào ngày hôm sau.",
+     "This means that he can concentrate more in his lessons on the next day."
+    ],
+    [
+     "o7",
+     "Kết quả là cả sức khỏe và điểm số của em ấy đều có thể được cải thiện.",
+     "As a result, both his health and his school marks may improve."
+    ],
+    [
+     "o8",
+     "Ngoài ra, hoạt động nhóm dạy người trẻ cách làm việc với người khác, một kỹ năng hữu ích cho công việc tương lai.",
+     "Additionally, group activities teach young people how to work with others, which is a useful skill for their future jobs."
+    ],
+    [
+     "o9",
+     "Tuy nhiên, tôi vẫn cho rằng giáo dục nên được ưu tiên cao hơn.",
+     "However, I maintain that education should be a higher priority."
+    ],
+    [
+     "o10",
+     "Lý do đầu tiên là giáo dục cho người trẻ kiến thức và kỹ năng cần có để tìm việc tốt.",
+     "The first reason is that education gives young people the knowledge and skills that they need to find a good job."
+    ],
+    [
+     "o11",
+     "Dẫn chứng là nhiều sinh viên tốt nghiệp ở Việt Nam có việc lương cao ở công ty công nghệ vì họ đã được dạy kỹ năng máy tính.",
+     "A case in point is that many graduates in Vietnam get well paid jobs in technology companies because they were taught computer skills at university."
+    ],
+    [
+     "o12",
+     "Do đó, họ có thể nuôi gia đình và giúp nền kinh tế phát triển.",
+     "Consequently, they can support their families and help the economy of their country to grow."
+    ],
+    [
+     "o13",
+     "Một lập luận khác là tiền công cho trường học giúp học sinh nghèo nhiều nhất.",
+     "Another argument is that public money for schools helps students from poor families the most."
+    ],
+    [
+     "o14",
+     "Đó là vì gia đình giàu có thể trả tiền học thêm, còn gia đình nghèo phải dựa vào trường công miễn phí.",
+     "This is because rich families can pay for private classes, while poor families depend on free public schools."
+    ],
+    [
+     "o15",
+     "Kết lại, dù tôi nhận thấy lợi ích của hoạt động giải trí, tôi tin chắc rằng ưu tiên giáo dục quan trọng hơn.",
+     "In conclusion, while I recognize the advantages brought by leisure activities, I firmly believe that prioritizing education is of greater importance."
+    ]
+   ]
+  },
+  {
+   "id": "b",
+   "type": "thay-opinion",
+   "title": "Trẻ học qua tivi",
+   "prompt": "Children can learn effectively by watching television, so they should be encouraged to watch TV both at home and at school. To what extent do you agree or disagree with this belief?",
+   "prompt_vi": "Trẻ em học hiệu quả qua tivi, nên cần khuyến khích xem tivi cả ở nhà lẫn ở trường. Bạn đồng ý đến mức nào?",
+   "ideas_vi": [
+    "Mình chọn: học với thầy cô và sách quan trọng hơn",
+    "Body 1: phim tài liệu dễ hiểu, trẻ thích",
+    "Body 2: hại mắt, ít vận động; tivi không trả lời câu hỏi"
+   ],
+   "sentences": [
+    [
+     "o1",
+     "Người ta thường cho rằng trẻ học tốt qua tivi và nên được khuyến khích xem ở nhà cũng như ở trường.",
+     "It is often argued that children learn well from television and that they should be encouraged to watch it more often at home as well as at school."
+    ],
+    [
+     "o2",
+     "Dù tôi công nhận lợi ích của tivi, tôi cho rằng học với thầy cô và sách có ý nghĩa lớn hơn.",
+     "While I acknowledge the benefits of television, I contend that learning from teachers and books holds greater significance."
+    ],
+    [
+     "o3",
+     "Theo tôi, tivi có một số lợi ích nhất định.",
+     "In my opinion, television has certain benefits."
+    ],
+    [
+     "o4",
+     "Trước hết, phim tài liệu dùng hình ảnh và video để làm cho bài học khó trở nên dễ hiểu hơn.",
+     "Firstly, documentaries use pictures and videos to make difficult lessons much easier to understand."
+    ],
+    [
+     "o5",
+     "Ví dụ, một chương trình về thiên nhiên có thể cho trẻ thấy động vật sống trong rừng như thế nào.",
+     "For example, a nature programme can show children how wild animals live in the forest."
+    ],
+    [
+     "o6",
+     "Điều này có nghĩa là các em nhớ thông tin lâu hơn so với khi chỉ đọc một đoạn văn ngắn.",
+     "This means that they remember the new information much longer than when they only read a short text."
+    ],
+    [
+     "o7",
+     "Kết quả là nhiều trẻ trở nên hứng thú hơn với khoa học và thế giới xung quanh.",
+     "As a result, many children become more interested in science and the world around them."
+    ],
+    [
+     "o8",
+     "Ngoài ra, chương trình tivi có thể giúp trẻ học ngoại ngữ vì các em được nghe người bản xứ nói hằng ngày.",
+     "Additionally, television programmes can help children learn a foreign language because they hear native speakers every day."
+    ],
+    [
+     "o9",
+     "Tuy nhiên, tôi vẫn cho rằng học với thầy cô và sách nên được ưu tiên cao hơn.",
+     "However, I maintain that learning from teachers and books should be a higher priority."
+    ],
+    [
+     "o10",
+     "Lý do đầu tiên là xem tivi quá nhiều có hại cho sức khỏe của trẻ.",
+     "The first reason is that watching too much television is harmful to the health of young children."
+    ],
+    [
+     "o11",
+     "Dẫn chứng là một đứa trẻ xem tivi cả ở trường và ở nhà phải ngồi yên nhiều giờ mỗi ngày.",
+     "A case in point is that a child who watches television both at school and at home has to sit still for many hours."
+    ],
+    [
+     "o12",
+     "Do đó, em ấy có thể gặp vấn đề về mắt và không vận động đủ.",
+     "Consequently, he may have eye problems and may not get enough exercise."
+    ],
+    [
+     "o13",
+     "Một lập luận khác là tivi không thể trả lời câu hỏi của trẻ hay sửa lỗi cho các em.",
+     "Another argument is that television cannot answer the questions of children or correct their mistakes."
+    ],
+    [
+     "o14",
+     "Đó là vì chỉ giáo viên mới có thể kiểm tra xem học sinh có thật sự hiểu bài hay không.",
+     "This is because only a teacher can check whether students really understand what they are learning in class."
+    ],
+    [
+     "o15",
+     "Kết lại, dù tôi nhận thấy lợi ích của tivi, tôi tin chắc rằng ưu tiên thầy cô và sách quan trọng hơn.",
+     "In conclusion, while I recognize the advantages brought by television, I firmly believe that prioritizing teachers and books is of greater importance."
+    ]
+   ]
+  },
+  {
+   "id": "c",
+   "type": "thay-twopart",
+   "title": "Game máy tính và thể thao",
+   "prompt": "Nowadays, many children spend a considerable amount of time playing computer games and less time participating in sports. Why is this the case? Is this a beneficial or harmful trend?",
+   "prompt_vi": "Ngày nay nhiều trẻ chơi game nhiều và chơi thể thao ít. Vì sao? Đây là xu hướng có lợi hay có hại?",
+   "ideas_vi": [
+    "Câu 1: game rẻ và hấp dẫn; thiếu sân chơi, bố mẹ bận",
+    "Câu 2: có hại (sức khỏe, ít bạn ngoài đời)"
+   ],
+   "sentences": [
+    [
+     "t1",
+     "Đúng là nhiều trẻ em bây giờ dành hàng giờ chơi game máy tính thay vì chơi thể thao.",
+     "It is true that many children now spend hours playing computer games instead of doing sports."
+    ],
+    [
+     "t2",
+     "Có một số lý do cho việc này, và tôi tin đây là một xu hướng có hại.",
+     "There are several reasons why this is happening, and I believe that it is a harmful trend."
+    ],
+    [
+     "t3",
+     "Có hai lý do chính khiến trẻ chọn game thay vì thể thao.",
+     "There are two main reasons why children choose computer games rather than sports."
+    ],
+    [
+     "t4",
+     "Nguyên nhân đầu tiên là game rẻ, thú vị và dễ chơi trên điện thoại thông minh.",
+     "The first cause is that games are cheap, exciting and easy to play on a smartphone or a computer."
+    ],
+    [
+     "t5",
+     "Đó là vì trẻ có thể chơi ở bất cứ đâu mà không cần dụng cụ đặc biệt hay huấn luyện viên.",
+     "This is because children can play them anywhere without any special equipment or a coach."
+    ],
+    [
+     "t6",
+     "Ví dụ, một học sinh có thể bắt đầu một trận game trong phòng ngủ ngay khi làm xong bài tập.",
+     "For example, a student can start a game in his bedroom as soon as he finishes his homework."
+    ],
+    [
+     "t7",
+     "Ngoài ra, nhiều thành phố lớn không có đủ công viên hay sân chơi an toàn cho trẻ nhỏ.",
+     "In addition, many big cities do not have enough parks or safe playgrounds for young children."
+    ],
+    [
+     "t8",
+     "Điều này có nghĩa là bố mẹ bận rộn thích để con ở nhà với một thiết bị hơn.",
+     "This means that busy parents prefer to keep their sons and daughters at home with a device."
+    ],
+    [
+     "t9",
+     "Về vấn đề này, tôi tin đây là một sự phát triển tiêu cực vì hai lý do chính.",
+     "Regarding this issue, I believe that this is a negative development for two main reasons."
+    ],
+    [
+     "t10",
+     "Trước hết, chơi game nhiều giờ có hại cho sức khỏe của trẻ.",
+     "Firstly, playing games for many hours is bad for the health of children."
+    ],
+    [
+     "t11",
+     "Đó là vì các em ngồi yên quá lâu và nhìn vào màn hình từ khoảng cách gần.",
+     "This is because they sit still for too long and look at a screen from a short distance."
+    ],
+    [
+     "t12",
+     "Chẳng hạn, nhiều học sinh bị tăng cân hoặc phải đeo kính từ khi còn rất nhỏ.",
+     "For instance, many pupils gain weight or have to wear glasses at a very young age."
+    ],
+    [
+     "t13",
+     "Thêm vào đó, trẻ ít chơi thể thao có ít cơ hội kết bạn ngoài đời thật hơn.",
+     "Additionally, children who rarely play sports have fewer chances to make friends in real life."
+    ],
+    [
+     "t14",
+     "Kết quả là các em có thể cảm thấy ngại và thấy khó làm việc trong một đội.",
+     "As a result, they may feel shy and find it difficult to work in a team."
+    ],
+    [
+     "t15",
+     "Kết lại, trẻ chơi game nhiều hơn vì game dễ và các em có ít chỗ để chơi, và tôi tin đây là một xu hướng có hại.",
+     "In conclusion, children play more games because games are easy to get and there are few places to play outside, and I believe that this is a harmful trend."
+    ]
+   ]
+  },
+  {
+   "id": "d",
+   "type": "thay-discuss",
+   "title": "Nội dung tivi hay thời lượng",
+   "prompt": "Some people believe that television content has the greatest influence on children's behaviour, while others argue that viewing time is more important. Consider both arguments and present your viewpoint.",
+   "prompt_vi": "Có người cho rằng nội dung tivi ảnh hưởng nhiều nhất đến hành vi của trẻ, người khác cho rằng thời gian xem quan trọng hơn. Bàn cả hai và nêu ý kiến.",
+   "ideas_vi": [
+    "Body 1 (mình không chọn): xem lâu → mệt, cáu",
+    "Body 2 (mình chọn): nội dung quan trọng hơn vì trẻ bắt chước"
+   ],
+   "sentences": [
+    [
+     "d1",
+     "Mọi người có ý kiến khác nhau về việc trẻ bị ảnh hưởng nhiều hơn bởi nội dung tivi hay bởi số giờ xem.",
+     "People have different views about whether children are affected more by what they watch on television or by how long they watch it."
+    ],
+    [
+     "d2",
+     "Trong khi một số người tin rằng thời gian xem quan trọng nhất, tôi cho rằng nội dung còn quan trọng hơn.",
+     "While some people believe that viewing time matters most, I would argue that the content is even more important."
+    ],
+    [
+     "d3",
+     "Có một số lý do khiến một số người ủng hộ việc giới hạn số giờ trẻ xem tivi.",
+     "There are several reasons why some people support limiting the hours that children spend watching television."
+    ],
+    [
+     "d4",
+     "Trước hết, xem nhiều giờ làm trẻ ngủ và học ít hơn.",
+     "Firstly, watching for many hours leaves children with less time for sleep and study."
+    ],
+    [
+     "d5",
+     "Đó là vì các em thường thức khuya để xem hết chương trình yêu thích.",
+     "This is because they often stay up late at night to finish their favourite programmes."
+    ],
+    [
+     "d6",
+     "Ví dụ, một cậu bé xem tivi đến nửa đêm sẽ thấy rất mệt ở trường.",
+     "For example, a boy who watches television until midnight will feel very tired at school."
+    ],
+    [
+     "d7",
+     "Kết quả là em ấy có thể dễ cáu giận và ngừng nghe giáo viên giảng.",
+     "As a result, he may become angry easily and stop listening to his teacher."
+    ],
+    [
+     "d8",
+     "Ngoài ra, trẻ xem tivi cả ngày ít ra ngoài hơn, dẫn đến sức khỏe yếu.",
+     "Additionally, children who watch television all day go outside less often, leading to poor health."
+    ],
+    [
+     "d9",
+     "Dù có các lập luận trên, tôi đồng ý với những người tin rằng nội dung chương trình quan trọng hơn.",
+     "Despite the above arguments, I would agree with those who believe that the content of programmes matters more."
+    ],
+    [
+     "d10",
+     "Một lợi ích đáng kể của việc chọn chương trình tốt là trẻ học được cách cư xử đúng.",
+     "One significant benefit of choosing good programmes is that children learn how to behave well."
+    ],
+    [
+     "d11",
+     "Nói cách khác, các bạn nhỏ thường bắt chước lời nói và hành động mà mình thấy trên màn hình.",
+     "In other words, young viewers often copy the words and actions that they see on the screen."
+    ],
+    [
+     "d12",
+     "Trong trường hợp của tôi, hồi nhỏ tôi xem phim hoạt hình về việc chia sẻ đồ chơi với bạn.",
+     "In my case, I watched cartoons about sharing toys with friends when I was a little child."
+    ],
+    [
+     "d13",
+     "Nhờ đó, tôi trở nên tốt bụng hơn với bạn cùng lớp và với em trai.",
+     "Thanks to this, I became kinder to my classmates and to my younger brother."
+    ],
+    [
+     "d14",
+     "Một lập luận khác là chương trình bạo lực có thể làm trẻ hung hăng dù chỉ xem một lúc ngắn.",
+     "Another argument is that violent shows can make children aggressive even if they only watch them for a short time."
+    ],
+    [
+     "d15",
+     "Kết lại, dù hạn chế thời gian xem là hữu ích, tôi tin cha mẹ nên quan tâm hơn đến việc con mình xem gì.",
+     "In conclusion, while limiting screen time is useful, I believe that parents should pay more attention to what their children watch."
+    ]
+   ]
+  },
+  {
+   "id": "map",
+   "type": "thay-map",
+   "title": "Ngôi làng Riverside",
+   "prompt": "The maps below show the village of Riverside in 2000 and in 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "prompt_vi": "Hai bản đồ cho thấy làng Riverside năm 2000 và năm 2025. Tóm tắt các điểm chính và so sánh.",
+   "ideas_vi": [
+    "Overview: đất nông nghiệp thành khu dân cư, thêm công trình mới",
+    "Details 1: phía bắc đường chính",
+    "Details 2: phía nam đường chính"
+   ],
+   "sentences": [
+    [
+     "m1",
+     "Hai bản đồ minh họa làng Riverside đã thay đổi ra sao giữa năm 2000 và 2025.",
+     "The maps illustrate how the village of Riverside changed between 2000 and 2025."
+    ],
+    [
+     "m2",
+     "Trong giai đoạn 25 năm, khu vực này đã có những thay đổi lớn.",
+     "Over the 25-year period, the area witnessed dramatic changes."
+    ],
+    [
+     "m3",
+     "Các thay đổi chính gồm việc chuyển đất nông nghiệp thành khu nhà ở, cùng với việc xây trung tâm mua sắm và cây cầu.",
+     "The major developments include the conversion of farmland into a housing estate, along with the construction of a shopping centre and a bridge."
+    ],
+    [
+     "m4",
+     "Ở phía tây bắc, toàn bộ đất nông nghiệp từng nằm phía trên đường chính đã được thay bằng một khu nhà ở lớn.",
+     "In the north-west, all of the farmland which was above the main road has been replaced by a large housing estate."
+    ],
+    [
+     "m5",
+     "Trong khi đó, một trung tâm mua sắm và một bãi đỗ xe mới đã được xây ở phía đông khu nhà ở.",
+     "Meanwhile, a new shopping centre and a car park have been built to the east of the housing estate."
+    ],
+    [
+     "m6",
+     "Do đó, khu rừng ở góc đông bắc đã bị thu hẹp đáng kể để lấy chỗ cho chúng.",
+     "As a consequence, the forest in the north-eastern corner has been greatly reduced in size to make way for them."
+    ],
+    [
+     "m7",
+     "Ở phía nam đường chính, các ngôi nhà không đổi, còn trường học đã được mở rộng.",
+     "To the south of the main road, the houses have remained unchanged, while the school has been enlarged."
+    ],
+    [
+     "m8",
+     "Ngoài ra, cửa hàng cũ đứng gần trường đã được chuyển thành một quán cà phê.",
+     "In addition, the old shop which stood near the school has been converted into a café."
+    ],
+    [
+     "m9",
+     "Cuối cùng, một cây cầu đã được xây bắc qua sông ở phía đông của làng.",
+     "Finally, a bridge has been constructed across the river in the eastern part of the village."
+    ]
+   ],
+   "chartFrom": "g1-village"
+  },
+  {
+   "id": "process",
+   "type": "thay-process",
+   "title": "Tái chế chai thủy tinh",
+   "prompt": "The diagram below shows how used glass bottles are recycled. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "prompt_vi": "Sơ đồ cho thấy chai thủy tinh đã qua sử dụng được tái chế thế nào.",
+   "ideas_vi": [
+    "7 bước, gộp thành 3 giai đoạn: thu gom, xử lý, làm chai mới",
+    "Dùng bị động: are + V3"
+   ],
+   "sentences": [
+    [
+     "p1",
+     "Hình minh họa quy trình tái chế chai thủy tinh đã qua sử dụng.",
+     "The picture illustrates the process of recycling used glass bottles."
+    ],
+    [
+     "p2",
+     "Nhìn chung, quy trình có ba giai đoạn chính, gồm thu gom chai, xử lý thủy tinh và làm chai mới.",
+     "Overall, there are three main stages in the process, including collecting the bottles, treating the glass and making new products."
+    ],
+    [
+     "p3",
+     "Ngoài ra, quy trình gồm bảy bước, bắt đầu bằng việc thu chai và kết thúc bằng việc giao đến cửa hàng.",
+     "Additionally, the process consists of seven steps, commencing with the collection of used bottles and culminating in their delivery to shops."
+    ],
+    [
+     "p4",
+     "Ở bước đầu tiên, các chai đã qua sử dụng được thu từ thùng tái chế.",
+     "At the first step of the process, used bottles are collected from recycling bins."
+    ],
+    [
+     "p5",
+     "Sau đó, chúng được xe tải chở đến nhà máy tái chế.",
+     "Afterwards, they are taken by a large lorry to a nearby recycling plant."
+    ],
+    [
+     "p6",
+     "Thủy tinh sau đó được phân loại theo màu, giúp giữ cho các màu khác nhau không lẫn vào nhau.",
+     "The glass is subsequently sorted by colour, which keeps the different colours separate."
+    ],
+    [
+     "p7",
+     "Tiếp theo, chai được rửa sạch rồi được nghiền thành những mảnh nhỏ.",
+     "Next, the bottles are carefully washed and then crushed into small pieces."
+    ],
+    [
+     "p8",
+     "Bước năm của quy trình là nung chảy các mảnh trong lò ở 1.500 độ C.",
+     "Step five of the process involves melting the pieces in a furnace at 1,500°C."
+    ],
+    [
+     "p9",
+     "Tiếp đó, thủy tinh lỏng được đổ vào khuôn để tạo thành chai mới.",
+     "Following this, the liquid glass is poured into moulds in order to form new bottles."
+    ],
+    [
+     "p10",
+     "Cuối cùng, chai mới được đổ đầy, dán nhãn và giao đến các cửa hàng để khách mua lại.",
+     "Finally, the new bottles are filled, labelled and delivered to shops, where customers can buy them again."
+    ]
+   ],
+   "chartFrom": "g1-glass"
+  },
+  {
+   "id": "line",
+   "type": "thay-line",
+   "title": "Đồ uống mỗi người",
+   "prompt": "The line graph below shows the average amount of coffee, tea and soft drinks consumed per person in one country between 2000 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "prompt_vi": "Biểu đồ đường cho thấy lượng cà phê, trà và nước ngọt trung bình mỗi người tiêu thụ ở một nước, 2000–2020.",
+   "ideas_vi": [
+    "Overview: cà phê tăng, nước ngọt giảm, trà gần như không đổi",
+    "Details 1: 2000–2010",
+    "Details 2: 2010–2020"
+   ],
+   "sentences": [
+    [
+     "l1",
+     "Biểu đồ đường minh họa lượng ba loại đồ uống mỗi người tiêu thụ ở một nước giữa năm 2000 và 2020.",
+     "The line graph illustrates the amount of three drinks consumed per person in one country between 2000 and 2020."
+    ],
+    [
+     "l2",
+     "Nhìn chung, tiêu thụ cà phê tăng, trong khi tiêu thụ nước ngọt giảm.",
+     "Overall, the consumption of coffee increased, while that of soft drinks declined."
+    ],
+    [
+     "l3",
+     "Cũng rõ ràng là con số của trà gần như ổn định trong suốt giai đoạn.",
+     "It is also clear that the figure for tea remained almost stable throughout the period."
+    ],
+    [
+     "l4",
+     "Năm 2000, nước ngọt là lựa chọn phổ biến nhất, ở mức 80 lít mỗi người một năm.",
+     "In 2000, soft drinks were the most popular choice, at 80 litres per person per year."
+    ],
+    [
+     "l5",
+     "Ngược lại, người dân chỉ uống 30 lít trà và 20 lít cà phê.",
+     "By contrast, people drank only 30 litres of tea and 20 litres of coffee."
+    ],
+    [
+     "l6",
+     "Trong mười năm tiếp theo, cà phê tăng lên 38 lít, còn nước ngọt giảm còn 66 lít.",
+     "Over the next ten years, coffee rose to 38 litres, while soft drinks fell to 66 litres."
+    ],
+    [
+     "l7",
+     "Từ 2010 đến 2020, lượng cà phê tiếp tục tăng và đạt 60 lít.",
+     "From 2010 to 2020, the amount of coffee continued to climb and reached 60 litres."
+    ],
+    [
+     "l8",
+     "Trong khi đó, tiêu thụ nước ngọt giảm đều xuống còn 45 lít mỗi người.",
+     "Meanwhile, the consumption of soft drinks dropped steadily to only 45 litres per person."
+    ],
+    [
+     "l9",
+     "Về trà, con số dao động quanh 30 lít trong toàn bộ hai mươi năm.",
+     "As for tea, the figure fluctuated around 30 litres during the whole twenty years."
+    ],
+    [
+     "l10",
+     "Đến 2020, cà phê đã vượt cả hai loại kia và trở thành đồ uống được ưa chuộng nhất.",
+     "By 2020, coffee had overtaken both of the other drinks and had become the most popular one."
+    ]
+   ],
+   "chartFrom": "g1-drinks"
+  }
+ ]
+}
