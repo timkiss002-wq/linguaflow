@@ -1,4 +1,4 @@
-import { BookA, BookOpen, BookOpenCheck, Home, Languages, Layers, LineChart, Map, MessagesSquare, PenLine, type LucideIcon } from 'lucide-react';
+import { BookA, BookOpen, BookOpenCheck, Home, Languages, Layers, LineChart, Map, MessagesSquare, PenLine, Timer, type LucideIcon } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
 import { Logo } from '@/components/Logo';
 import { useDueToday } from '@/features/dashboard/api';
@@ -16,6 +16,7 @@ interface Item {
 
 const ITEMS: Item[] = [
   { to: '/dashboard', label: 'Trang chủ', icon: Home, tile: 'bg-teal-100 text-teal-700 dark:bg-teal-500/20 dark:text-teal-200' },
+  { to: '/thi-19-12', label: 'Thi Writing 19/12', icon: Timer, tile: 'bg-red-100 text-red-700 dark:bg-red-500/20 dark:text-red-200' },
   { to: '/lo-trinh', label: 'Lộ trình học tập', icon: Map, tile: 'bg-orange-100 text-orange-700 dark:bg-orange-500/20 dark:text-orange-200', also: ['/chang'] },
   { to: '/grammar', label: 'Ngữ pháp', icon: Languages, tile: 'bg-violet-100 text-violet-700 dark:bg-violet-500/20 dark:text-violet-200' },
   { to: '/vocabulary', label: 'Từ vựng', icon: BookA, tile: 'bg-sky-100 text-sky-700 dark:bg-sky-500/20 dark:text-sky-200', also: ['/word-forms', '/writing-notebook'] },

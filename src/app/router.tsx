@@ -38,6 +38,8 @@ const Passage3ImportPage = lazy(() => import('@/pages/Passage3ImportPage'));
 const OnboardingPage = lazy(() => import('@/pages/OnboardingPage'));
 const GrammarPage = lazy(() => import('@/pages/GrammarPage'));
 const GrammarDrillPage = lazy(() => import('@/pages/GrammarDrillPage'));
+const Exam1912Page = lazy(() => import('@/pages/Exam1912Page'));
+const Exam1912TaskPage = lazy(() => import('@/pages/Exam1912TaskPage'));
 const RoadmapPage = lazy(() => import('@/pages/RoadmapPage'));
 const RoadmapDayPage = lazy(() => import('@/pages/RoadmapDayPage'));
 const ChapterPage = lazy(() => import('@/pages/ChapterPage'));
@@ -122,6 +124,9 @@ export const router = createBrowserRouter([
         ),
         children: [
           { path: '/dashboard', element: page(<DashboardPage />) },
+          // Writing sprint for the centre test on 19/12/2026, in the teacher's template.
+          { path: '/thi-19-12', element: page(<Exam1912Page />) },
+          { path: '/thi-19-12/:taskId', element: page(<Exam1912TaskPage />) },
           { path: '/lo-trinh', element: page(<RoadmapPage />) },
           { path: '/lo-trinh/kiem-tra', element: page(<PlacementPage />) },
           { path: '/lo-trinh/:date', element: page(<RoadmapDayPage />) },
