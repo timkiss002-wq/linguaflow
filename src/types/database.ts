@@ -303,6 +303,26 @@ isOneToOne: false
       referencedColumns: ["id"]
     }
                   ]
+                },"ko_lesson_parts": {
+                  Row: {
+                    "done_at": string,"lesson": number,"part": string,"score": number,"total": number,"user_id": string
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "done_at"?: string,"lesson": number,"part": string,"score"?: number,"total"?: number,"user_id"?: string
+                  }
+                  Update: {
+                    "done_at"?: string,"lesson"?: number,"part"?: string,"score"?: number,"total"?: number,"user_id"?: string
+                  }
+                  Relationships: [
+                    {
+      foreignKeyName: "ko_lesson_parts_user_id_fkey"
+      columns: ["user_id"]
+isOneToOne: false
+      referencedRelation: "profiles"
+      referencedColumns: ["id"]
+    }
+                  ]
                 },"ielts_attempts": {
                   Row: {
                     "answers": NonNullable<Json>,"band": number | null,"correct": number,"created_at": string,"duration_seconds": number | null,"id": string,"mode": string,"parts": (string)[],"results": NonNullable<Json>,"skill": string,"test_id": string,"total": number,"user_id": string

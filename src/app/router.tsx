@@ -72,6 +72,9 @@ const HskkPage = lazy(() => import('@/pages/zh/HskkPage'));
 const KoHomePage = lazy(() => import('@/pages/ko/KoHomePage'));
 const KoStudyPage = lazy(() => import('@/pages/ko/KoStudyPage'));
 const KoAlphabetPage = lazy(() => import('@/pages/ko/KoAlphabetPage'));
+const KoCoursePage = lazy(() => import('@/pages/ko/KoCoursePage'));
+const KoLessonPage = lazy(() => import('@/pages/ko/KoLessonPage'));
+const KoCourseReviewPage = lazy(() => import('@/pages/ko/KoCourseReviewPage'));
 const ZhTypingPage = lazy(() => import('@/pages/zh/ZhTypingPage'));
 const HskkRoomPage = lazy(() => import('@/pages/zh/HskkRoomPage'));
 
@@ -99,6 +102,9 @@ export const router = createBrowserRouter([
           { path: '/ko', element: page(<KoHomePage />) },
           { path: '/ko/bang-chu-cai', element: page(<KoAlphabetPage />) },
           { path: '/ko/hoc/:kind', element: page(<KoStudyPage />) },
+          { path: '/ko/so-cap', element: page(<KoCoursePage />) },
+          { path: '/ko/so-cap/on', element: page(<KoCourseReviewPage />) },
+          { path: '/ko/so-cap/:lesson', element: page(<KoLessonPage />) },
         ],
       },
       // Chinese site: its own menu and pages (HSK4–6 characters), switched to with EN / 中文 in the rail.

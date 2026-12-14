@@ -37,3 +37,39 @@ export function useSaveKoBatch() {
       }),
   });
 }
+
+export interface KoPartRow {
+  lesson: number;
+  part: 'words' | 'grammar' | 'talk';
+  score: number;
+  total: number;
+  done_at: string;
+}
+
+/** Finished parts of the beginner course lessons. */
+export function useKoParts() {
+  const user = useUser();
+  return useQuery({
+    queryKey: ['ko-parts', user.id],
+    queryFn: async (): Promise<KoPartRow[]> => {
+      const { data, error } = await getSupabase().from('ko_lesson_parts').select('lesson,part,score,total,done_at');
+      if (error) throw error;
+      return data as KoPartRow[];
+    },
+  });
+}
+
+export function useSaveKoPart() {
+  const user = useUser();
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: async (row: Omit<KoPartRow, 'done_at'>) => {
+      const full = { ...row, done_at: new Date().toISOString() };
+      const { error } = await getSupabase().from('ko_lesson_parts').upsert(full, { onConflict: 'user_id,lesson,part' });
+      if (error) throw error;
+      return full;
+    },
+    onSuccess: (row) =>
+      qc.setQueryData<KoPartRow[]>(['ko-parts', user.id], (old) => [...(old ?? []).filter((r) => !(r.lesson === row.lesson && r.part === row.part)), row]),
+  });
+}
