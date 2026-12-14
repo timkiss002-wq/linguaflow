@@ -1,7 +1,7 @@
 /**
  * The learner's own HSK word list (sheet "HSK_练习.xlsx": HSK4 from tab 0-HSK3, HSK5, HSK6), in the sheet's order.
- * Built by hand into content/zh/hsk{4,5,6}.json. Each HSK4 word has two example sentences written only with words
- * from the learner's sheet (HSK1–4) and basic HSK1–3 words; any other word carries a note (pinyin – nghĩa).
+ * Built by hand into content/zh/hsk{4,5,6}.json. Each HSK4 word has two example sentences that use only HSK 1–3, the word
+ * itself and words learnt before its group (the first 100 words, then 20 at a time) — see need.ts and need.test.ts.
  * HSK5/6 examples are not written yet: those words are practised without the sentence steps.
  */
 
