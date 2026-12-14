@@ -58,8 +58,8 @@ Web học chữ Hán riêng, chuyển qua lại với trang tiếng Anh bằng n
   từ ngoài danh sách có ghi chú ngay sau từ: 上海（Shànghǎi – Thượng Hải）. HSK5/6 chưa có câu ví dụ.
 - Mỗi ngày 20 từ mới (đổi được), học 10 từ một lượt; “Mở khóa thêm” lấy 20 từ của ngày hôm sau. 200 từ HSK4 đầu tiên
   vào ôn ngay (20 từ/ngày trong 10 ngày).
-- 5 bước trong mỗi lượt (giống ôn từ tiếng Anh: cả nhóm làm bước 1, rồi bước 2…): nghe → gõ chữ Hán · nghĩa → gõ · nhìn chữ → gõ lại đúng chữ đó ·
-  chọn chữ đúng trong câu · điền chữ vào câu. Sai thì phải gõ lại chữ đúng. Lỗi sai quyết định ngày ôn lại
+- 4 bước trong mỗi lượt (giống ôn từ tiếng Anh: cả nhóm làm bước 1, rồi bước 2…): nghe → gõ chữ Hán · nghĩa → gõ · nhìn chữ → gõ lại đúng chữ đó ·
+  chọn chữ đúng trong câu. Sai thì phải gõ lại chữ đúng. Lỗi sai quyết định ngày ôn lại
   (cùng cài đặt SM-2 / khoảng cố định với phần tiếng Anh).
 - **Ôn luyện HSKK** (`/zh/hskk`): 55 đề nói theo cấp HSK (HSK4: 30, HSK5: 15, HSK6: 10, `content/zh/hskk.json`), không AI,
   không micro. 8 phút: 1 phút xem gợi ý (cách triển khai, ý tưởng, từ trong sheet nên dùng) → gợi ý ẩn → 7 phút gõ bài.

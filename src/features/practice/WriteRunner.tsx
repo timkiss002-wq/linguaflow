@@ -67,6 +67,7 @@ export function WriteRunner({
   rounds = true,
   extra,
   onFirstTry,
+  repeatAllWrong = false,
 }: {
   items: WriteItem[];
   /** translate: Vietnamese → English · fix: correct the wrong sentence · gap: type the right form of the word */
@@ -85,6 +86,8 @@ export function WriteRunner({
    * or wrong (reported when the learner moves on, so an accepted wording is not counted as a mistake).
    */
   onFirstTry?: (item: WriteItem, typed: string, result: Checked, ok: boolean) => void;
+  /** every sentence that was wrong comes back until it is right (no 50 % pass rate), e.g. the week's word forms */
+  repeatAllWrong?: boolean;
 }) {
   const [run, setRun] = useState<RunState>(() => (storageKey && rounds ? loadRun(storageKey, items) : emptyRun()));
   const keyIdx = (keys: string[]) => items.map((it, i) => (keys.includes(it.key) ? i : -1)).filter((i) => i >= 0);
@@ -104,7 +107,7 @@ export function WriteRunner({
   const firstWrong = useRef<{ typed: string; result: Checked } | null>(null);
   const finished = pos >= order.length;
   const passed = result && result.verdict !== 'wrong';
-  const done = runPassed(items, run);
+  const done = runPassed(items, run, repeatAllWrong);
 
   const update = (st: RunState) => {
     setRun(st);
@@ -120,7 +123,7 @@ export function WriteRunner({
       return;
     }
     const { score, total } = firstScore(items, run);
-    onFinish(score, total, answers, runPassed(items, run));
+    onFinish(score, total, answers, runPassed(items, run, repeatAllWrong));
     // run once when the round ends
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [finished]);
@@ -178,7 +181,7 @@ export function WriteRunner({
     setResult(null);
     setNote('');
   };
-  const redo = toRedo(items, run);
+  const redo = toRedo(items, run, repeatAllWrong);
   const optional = stillWrong(items, run);
 
   if (finished) {
@@ -194,6 +197,7 @@ export function WriteRunner({
         onRedo={(keys) => begin(keyIdx(keys), false)}
         onRestart={() => begin(items.map((_, i) => i), true, emptyRun())}
         extra={extra}
+        repeatAllWrong={repeatAllWrong}
       />
     );
   }
@@ -403,6 +407,7 @@ function Summary({
   onRedo,
   onRestart,
   extra,
+  repeatAllWrong,
 }: {
   items: WriteItem[];
   run: RunState;
@@ -413,6 +418,7 @@ function Summary({
   onRedo: (keys: string[]) => void;
   onRestart: () => void;
   extra?: ReactNode;
+  repeatAllWrong?: boolean;
 }) {
   const { score, total } = firstScore(items, run);
   const passed = redo.length === 0;
@@ -442,7 +448,9 @@ function Summary({
           <p className="text-muted-foreground" data-testid="run-status">
             {passed
               ? 'Đạt yêu cầu — đã xong bài này.'
-              : rateOk
+              : repeatAllWrong
+                ? `Còn ${redo.length} câu sai — làm lại đến khi đúng hết mới xong bài này (bao nhiêu lần cũng được).`
+                : rateOk
                 ? `Phần chủ động đã đạt. Còn ${redo.length} câu từ thụ động — chỉ cần làm lại cho đúng (bao nhiêu lần cũng được).`
                 : `Chưa đạt 50% ngay lần đầu. Chỉ cần làm lại ${redo.length} câu sai — câu nào đúng ngay lần làm lại là qua.`}
           </p>

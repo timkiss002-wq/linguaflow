@@ -24,7 +24,7 @@ const DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 
 const defaultGoal = (language: Language): Goal =>
   language === 'en'
-    ? { language, exam: 'ielts', current_level: '5.0', target_level: '6.5', exam_date: null, focus_skills: ['listening', 'vocabulary'] }
+    ? { language, exam: 'ielts', current_level: '5.0', target_level: '7.0', exam_date: null, focus_skills: ['listening', 'vocabulary'] }
     : { language, exam: 'hsk3', current_level: '2', target_level: '4', exam_date: null, focus_skills: ['listening', 'vocabulary'] };
 
 export function LearnerWizard({ initial, dailyGoal, onDone, onSkip }: { initial: LearnerData; dailyGoal: number; onDone: () => void; onSkip?: () => void }) {

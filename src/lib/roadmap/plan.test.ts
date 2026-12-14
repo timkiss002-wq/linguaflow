@@ -3,7 +3,8 @@ import { TOPICS } from '@/lib/grammar/drills';
 import { GUIDED_PROMPTS, GUIDED_TYPES } from '@/lib/writing/guided';
 import { SKILLS } from '@/lib/ielts/skills';
 import writingTasks from '../../../content/writing-tasks.json';
-import { ALL_WORDS, DAYS, FRESH_START, GRAMMAR_SEQUENCE, NEW_WORDS, NEW_WORDS_PER_DAY, START, TARGET, WEEKS, addDays, daysBetween, wordsOf } from './plan';
+import { GRAMMAR_CHAPTERS } from '@/lib/path';
+import { ALL_WORDS, CHAPTERS_FROM, DAYS, FRESH_START, GRAMMAR_SEQUENCE, NEW_WORDS, NEW_WORDS_PER_DAY, START, TARGET, WEEKS, addDays, daysBetween, wordsOf } from './plan';
 
 describe('learning path', () => {
   it('covers every day from 14/11/2026 to 15/04/2027, in order', () => {
@@ -25,8 +26,9 @@ describe('learning path', () => {
       const t = TOPICS.find((x) => x.id === id);
       expect(t, id).toBeDefined();
       expect(t!.quiz?.length, id).toBe(6);
-      const learn = DAYS.flatMap((d) => d.tasks).filter((x) => x.kind === 'grammar-learn' && x.topic === id);
-      expect(learn, id).toHaveLength(1);
+      // from 12/12 lessons are chapters passed by a test, not days of the calendar
+      expect(GRAMMAR_CHAPTERS.filter((c) => c.topic === id), id).toHaveLength(1);
+      expect(DAYS.filter((d) => d.date >= CHAPTERS_FROM).flatMap((d) => d.tasks).filter((x) => x.kind === 'grammar-learn' && x.topic === id), id).toHaveLength(0);
     }
   });
 
@@ -45,16 +47,23 @@ describe('learning path', () => {
     fresh.slice(0, -1).forEach((t) => expect(wordsOf(t), t.id).toHaveLength(NEW_WORDS_PER_DAY));
   });
 
-  it('from 05/12: Mon–Fri only dialogue translation, grammar, new words, word form and the Writing frame; weekends only review', () => {
-    const kept = new Set(['translate-dialogue', 'answer-daily', 'grammar-learn', 'grammar-drill', 'grammar-mcq', 'vocab-new', 'wordform-week', 'writing-daily', 'speaking-daily', 'rest']);
+  it('from 05/12: Mon–Fri only grammar, new words, word form and (from 07/12) the gap-fill sentences; weekends only review', () => {
+    const kept = new Set(['translate-dialogue', 'grammar-learn', 'grammar-drill', 'grammar-mcq', 'vocab-new', 'wordform-week', 'gapfill', 'reading-short', 'rest']);
     for (const d of DAYS.filter((x) => x.date >= FRESH_START && !x.light && !(x.date >= '2026-12-06' && x.date <= '2026-12-19'))) {
       if (d.weekday === 0 || d.weekday === 6) {
-        expect(d.tasks.map((t) => t.kind), d.date).toEqual(['week-mistakes']);
+        expect(d.tasks.map((t) => t.kind), d.date).toEqual(d.date < TARGET && d.date >= '2026-12-07' ? ['week-mistakes', 'gapfill'] : ['week-mistakes']);
+        if (d.date < TARGET && d.date >= '2026-12-07') expect(d.tasks[1]!.gap?.review, d.date).toBe(true);
         continue;
       }
       for (const t of d.tasks) expect(kept.has(t.kind), t.id).toBe(true);
-      if (d.date < TARGET) expect(d.tasks.map((t) => t.kind), d.date).toEqual(expect.arrayContaining(['grammar-mcq', d.date >= '2026-12-07' ? 'answer-daily' : 'translate-dialogue', 'writing-daily', 'speaking-daily']));
+      if (d.date < TARGET) expect(d.tasks.map((t) => t.kind), d.date).toEqual(expect.arrayContaining(['grammar-mcq', 'gapfill']));
     }
+    // no Writing essay, Speaking or exam-sprint tasks any more; the test day itself has no lessons
+    const kinds = new Set(DAYS.flatMap((d) => d.tasks.map((t) => t.kind as string)));
+    for (const k of ['writing-daily', 'speaking-daily', 'answer-daily', 'exam-writing', 'exam-speaking', 'exam-phrases', 'exam-mock', 'exam-tips']) expect(kinds.has(k), k).toBe(false);
+    expect(DAYS.find((d) => d.date === '2026-12-07')!.tasks.find((t) => t.kind === 'gapfill')?.gap?.review).toBe(false);
+    expect(DAYS.find((d) => d.date === '2026-12-12')!.tasks.find((t) => t.kind === 'gapfill')?.gap?.review).toBe(false);
+    expect(DAYS.find((d) => d.date === '2026-12-19')!.tasks.map((t) => t.kind)).toEqual(['rest']);
   });
 
   it('keeps Tết light: no new words and no grammar from 04/02 to 14/02/2027', () => {
@@ -84,5 +93,17 @@ describe('learning path', () => {
 
   it('has no retest or mock test left after 05/12', () => {
     expect(DAYS.filter((d) => d.date >= FRESH_START && d.tasks.some((t) => t.kind === 'retest' || t.kind.startsWith('mock')))).toHaveLength(0);
+  });
+
+  it('07/12: 30 Reading band 8+ nouns on top of the day, the other 34 after the Economics topic', () => {
+    const d = DAYS.find((x) => x.date === '2026-12-07')!;
+    const v = d.tasks.filter((t) => t.kind === 'vocab-new');
+    expect(v.map((t) => t.id)).toEqual(['2026-12-07:vocab-new', '2026-12-07:vocab-new-extra']);
+    expect(wordsOf(v[0]!).every((w) => w.topic === 'Economics')).toBe(true);
+    expect(wordsOf(v[1]!).map((w) => w.topic)).toEqual(Array(30).fill('Reading band 8+'));
+    const band8 = NEW_WORDS.filter((w) => w.topic === 'Reading band 8+');
+    expect(band8).toHaveLength(64);
+    const lastEco = NEW_WORDS.map((w) => w.topic).lastIndexOf('Economics');
+    expect(NEW_WORDS.slice(lastEco + 1, lastEco + 35).every((w) => w.topic === 'Reading band 8+')).toBe(true);
   });
 });

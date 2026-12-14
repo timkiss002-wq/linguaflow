@@ -13,7 +13,7 @@ const LETTERS = ['A', 'B', 'C', 'D'];
  * Multiple choice, one question at a time: pick an option (or press 1–4 / A–D), see right or wrong with the reason,
  * go on. The first round is scored; under 50 % only the questions answered wrong are done again, until right.
  */
-export function McqRunner({ items, onFinish, extra }: { items: Mcq[]; onFinish: (score: number, total: number, passed: boolean) => void; extra?: ReactNode }) {
+export function McqRunner({ items, onFinish, extra, doneText = 'Đạt yêu cầu — đã xong bài hôm nay.', exam = false }: { items: Mcq[]; onFinish: (score: number, total: number, passed: boolean) => void; extra?: ReactNode; doneText?: string; exam?: boolean }) {
   const [order, setOrder] = useState(() => items.map((_, i) => i));
   const [pos, setPos] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
@@ -27,10 +27,11 @@ export function McqRunner({ items, onFinish, extra }: { items: Mcq[]; onFinish: 
   const score = Object.values(first).filter(Boolean).length;
   const wrong = items.map((_, i) => i).filter((i) => first[i] === false && !fixed.has(i));
   const rateOk = items.length ? score / items.length >= PASS : true;
-  const passed = done && (rateOk || wrong.length === 0);
+  // a test is decided by the first round alone: no redoing the wrong ones to get through
+  const passed = done && (rateOk || (!exam && wrong.length === 0));
 
   useEffect(() => {
-    if (done) onFinish(score, items.length, rateOk || wrong.length === 0);
+    if (done) onFinish(score, items.length, passed);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [done]);
 
@@ -71,10 +72,10 @@ export function McqRunner({ items, onFinish, extra }: { items: Mcq[]; onFinish: 
             {score}/{items.length} câu đúng ngay lần đầu ({pct}%)
           </h2>
           <p className="text-muted-foreground" data-testid="mcq-status">
-            {passed ? 'Đạt yêu cầu — đã xong bài hôm nay. Câu sai sẽ quay lại ở những ngày sau.' : `Chưa đạt 50%. Làm lại ${wrong.length} câu sai — chọn đúng là qua.`}
+            {passed ? `${doneText}${doneText.includes('hôm nay') ? ' Câu sai sẽ quay lại ở những ngày sau.' : ''}` : exam ? 'Chưa đạt 50%. Xem lại các câu sai rồi làm đề khác.' : `Chưa đạt 50%. Làm lại ${wrong.length} câu sai — chọn đúng là qua.`}
           </p>
           <div className="flex flex-wrap justify-center gap-2">
-            {!passed && (
+            {!passed && !exam && (
               <Button
                 autoFocus
                 onClick={() => {
@@ -99,7 +100,7 @@ export function McqRunner({ items, onFinish, extra }: { items: Mcq[]; onFinish: 
                     <p>
                       Đáp án: <b lang="en">{m.o[m.a]}</b>
                     </p>
-                    <p className="text-muted-foreground">{m.w}</p>
+                    <p className="whitespace-pre-line text-muted-foreground">{m.w}</p>
                   </li>
                 ) : null,
               )}
@@ -157,7 +158,7 @@ export function McqRunner({ items, onFinish, extra }: { items: Mcq[]; onFinish: 
           {picked !== null && (
             <div className={cn('flex gap-2 rounded-lg border p-3 text-sm', picked === item!.a ? 'border-success/40 bg-success/5' : 'border-destructive/40 bg-destructive/5')} role="status">
               {picked === item!.a ? <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-success" aria-hidden /> : <XCircle className="mt-0.5 size-4 shrink-0 text-destructive" aria-hidden />}
-              <p>
+              <p className="whitespace-pre-line">
                 <b>{picked === item!.a ? 'Đúng. ' : `Chưa đúng — đáp án ${LETTERS[item!.a]}: ${item!.o[item!.a]}. `}</b>
                 {item!.w}
               </p>

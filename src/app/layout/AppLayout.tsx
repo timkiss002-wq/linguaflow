@@ -3,6 +3,7 @@ import { Link, Outlet, useLocation } from 'react-router-dom';
 import { Logo } from '@/components/Logo';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
+import { TypingSoundButton } from '@/features/profile/TypingSoundButton';
 import { DailyGoalReminder } from '@/features/review/DailyGoalReminder';
 import { StudyLanguageProvider } from '@/features/study/StudyLanguageProvider';
 import { BottomNav } from './BottomNav';
@@ -13,7 +14,7 @@ import { TopBar } from './SectionTabs';
 import { UserMenu } from './UserMenu';
 
 /**
- * Desktop: a rail of the four areas on the left (icon + label), and a bar on top of the content with the area's pages
+ * Desktop: a wide sidebar on the left, and a bar on top of the content with the area's pages
  * as tabs and today's streak. Phones: logo row, the same tab bar, areas in the bottom bar.
  */
 export function AppLayout() {
@@ -36,11 +37,14 @@ function Shell() {
       <div className="min-h-screen" data-section={area}>
         <header className="sticky top-0 z-40 flex h-14 items-center justify-between border-b bg-background/90 px-4 backdrop-blur sm:px-6">
           <Logo to="/dashboard" />
-          <Button asChild variant="ghost" size="sm">
-            <Link to={exit} aria-label="Thoát chế độ tập trung">
-              <X /> Thoát
-            </Link>
-          </Button>
+          <div className="flex items-center gap-1">
+            <TypingSoundButton />
+            <Button asChild variant="ghost" size="sm">
+              <Link to={exit} aria-label="Thoát chế độ tập trung">
+                <X /> Thoát
+              </Link>
+            </Button>
+          </div>
         </header>
         {/* The exam rooms (IELTS tests, Writing exam) cover this whole layout with their own full-screen frame. */}
         <main className={cn('mx-auto w-full px-4 py-6 sm:px-6 lg:py-8', pathname.startsWith('/ielts/') ? 'max-w-[1600px] lg:py-5' : 'max-w-5xl')}>
@@ -63,7 +67,7 @@ function Shell() {
           <UserMenu compact />
         </div>
       </header>
-      <div className="lg:pl-20">
+      <div className="lg:pl-60">
         <TopBar />
         {/* Daily vocabulary goal: only on the home page (the Review page has its own card), not on every page. */}
         {pathname === '/dashboard' && <DailyGoalReminder />}

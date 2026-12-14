@@ -29,9 +29,6 @@ import {
   Shapes,
   LayoutList,
   History,
-  Mic,
-  Timer,
-  Quote,
 } from 'lucide-react';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
@@ -62,22 +59,17 @@ const ICON: Record<TaskKind, LucideIcon> = {
   'wordform-week': Shapes,
   'writing-week': PenLine,
   'reading-p3': BookOpen,
+  'reading-short': BookOpen,
   'grammar-mcq': ListChecks,
   'reading-tfng': BookOpenCheck,
   'translate-dialogue': MessagesSquare,
-  'answer-daily': Languages,
   'translate-story': BookText,
   'grammar-weak': Repeat,
   linking: Link2,
   questions: HelpCircle,
   argue: Scale,
-  'writing-daily': LayoutList,
   'week-mistakes': History,
-  'speaking-daily': Mic,
-  'exam-writing': PenLine,
-  'exam-mock': Timer,
-  'exam-speaking': Mic,
-  'exam-phrases': Quote,
+  gapfill: LayoutList,
   'reading-skill': BookOpen,
   'reading-part': BookOpen,
   'writing-frame': PenLine,
@@ -109,22 +101,17 @@ export const AREA: Record<TaskKind, string> = {
   'wordform-week': 'Writing · word form',
   'writing-week': 'Writing · đoạn văn tuần',
   'reading-p3': 'Reading',
+  'reading-short': 'Reading · điền từ',
   'grammar-mcq': 'Ngữ pháp · trắc nghiệm',
   'reading-tfng': 'Reading · True / False / Not Given',
   'translate-dialogue': 'Dịch · hội thoại',
-  'answer-daily': 'Dịch · câu trả lời Speaking',
   'translate-story': 'Dịch · truyện ngắn',
   'grammar-weak': 'Ngữ pháp · ôn theo lỗi',
   linking: 'Writing · từ nối',
   questions: 'Writing · đặt câu hỏi',
   argue: 'Writing · lập luận',
-  'writing-daily': 'Writing · luyện dịch bài',
   'week-mistakes': 'Cuối tuần · ôn lỗi sai',
-  'speaking-daily': 'Speaking · tư duy + nghe + dịch',
-  'exam-writing': 'Ôn thi 19/12 · Writing',
-  'exam-mock': 'Ôn thi 19/12 · thi thử',
-  'exam-speaking': 'Ôn thi 19/12 · Speaking',
-  'exam-phrases': 'Ôn thi 19/12 · cụm từ',
+  gapfill: 'Writing & Speaking · câu đục lỗ',
   'reading-skill': 'Reading',
   'reading-part': 'Reading',
   'writing-frame': 'Writing',
@@ -145,18 +132,16 @@ function toneOf(kind: TaskKind): Tone {
   if (kind.startsWith('grammar')) return 'sky';
   if (kind.startsWith('vocab') || kind === 'wordform-week') return 'teal';
   if (kind.startsWith('reading')) return 'violet';
-  if (kind.startsWith('writing') || kind.startsWith('translate') || kind === 'linking' || kind === 'questions' || kind === 'argue' || kind === 'writing-daily') return 'rose';
+  if (kind.startsWith('writing') || kind.startsWith('translate') || kind === 'linking' || kind === 'questions' || kind === 'argue' || kind === 'gapfill') return 'rose';
   if (kind === 'week-mistakes') return 'amber';
-  if (kind === 'speaking-daily') return 'violet';
-  if (kind.startsWith('exam-')) return 'rose';
   if (kind.startsWith('mock') || kind === 'placement' || kind === 'retest') return 'amber';
   return 'slate';
 }
 
 /** Tasks that only the exercise itself can tick (grammar ≥ 50 %, retest saved…). */
-const AUTO_ONLY: TaskKind[] = ['grammar-learn', 'grammar-drill', 'vocab-active', 'vocab-translate', 'grammar-fix', 'grammar-svo', 'wordform-week', 'writing-week', 'placement', 'retest', 'rest', 'grammar-mcq', 'reading-tfng', 'translate-dialogue', 'answer-daily', 'translate-story', 'grammar-weak', 'linking', 'questions', 'argue', 'writing-daily', 'week-mistakes', 'speaking-daily', 'exam-writing', 'exam-mock', 'exam-speaking', 'exam-phrases'];
+const AUTO_ONLY: TaskKind[] = ['grammar-learn', 'grammar-drill', 'vocab-active', 'vocab-translate', 'grammar-fix', 'grammar-svo', 'wordform-week', 'writing-week', 'placement', 'retest', 'rest', 'grammar-mcq', 'reading-tfng', 'translate-dialogue', 'translate-story', 'grammar-weak', 'linking', 'questions', 'argue', 'week-mistakes', 'gapfill', 'reading-short'];
 
-const PRACTICE_KINDS: TaskKind[] = ['vocab-translate', 'grammar-fix', 'grammar-svo', 'wordform-week', 'writing-week', 'grammar-mcq', 'reading-tfng', 'translate-dialogue', 'answer-daily', 'translate-story', 'grammar-weak', 'linking', 'questions', 'argue', 'writing-daily'];
+const PRACTICE_KINDS: TaskKind[] = ['vocab-translate', 'grammar-fix', 'grammar-svo', 'wordform-week', 'writing-week', 'grammar-mcq', 'reading-tfng', 'translate-dialogue', 'translate-story', 'grammar-weak', 'linking', 'questions', 'argue', 'gapfill', 'reading-short'];
 
 /**
  * `nextId`: the one task to do next. When given, only that card gets the filled button and the other open tasks get

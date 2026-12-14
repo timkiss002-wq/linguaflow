@@ -29,36 +29,36 @@ export interface Section {
 
 export const SECTIONS: Section[] = [
   { id: 'home', label: 'Hôm nay', hint: 'Việc cần làm hôm nay trong lộ trình', to: '/dashboard', icon: Sun, match: ['/dashboard', '/onboarding'] },
-  { id: 'path', label: 'Lộ trình', hint: 'Lộ trình IELTS 6.5 đến 15/04/2027', to: '/lo-trinh', icon: Map, match: ['/lo-trinh'] },
+  { id: 'path', label: 'Lộ trình', hint: 'Lộ trình ngữ pháp và từ vựng tới IELTS 7.0', to: '/lo-trinh', icon: Map, match: ['/lo-trinh', '/chang'] },
   {
     // All exam practice in one place: IELTS Reading · Writing, grammar, free writing and its mistakes.
     id: 'practice',
     label: 'Luyện thi',
-    hint: 'Reading · Writing · Speaking · Ngữ pháp · Truyện tranh',
+    hint: 'Writing & Speaking · Ngữ pháp · Reading · Truyện tranh',
     to: '/ielts/reading',
     icon: GraduationCap,
-    match: ['/ielts', '/writing', '/luyen-viet', '/viet-bai', '/speaking', '/speaking-hom-nay', '/on-thi', '/grammar', '/truyen'],
+    match: ['/thi-19-12', '/ielts', '/writing', '/cau-ngu-phap', '/cau-duc-lo', '/grammar', '/truyen', '/bai-tap'],
     tabs: [
-      { to: '/on-thi', label: 'Ôn thi 19/12' },
+      { to: '/thi-19-12', label: 'Thi Writing 19/12' },
+      { to: '/cau-ngu-phap', label: 'Writing & Speaking', also: ['/cau-duc-lo'] },
       { to: '/grammar', label: 'Ngữ pháp & dịch câu' },
       { to: '/ielts/reading', label: 'Reading', also: ['/ielts/passage3'] },
-      { to: '/luyen-viet', label: 'Writing', also: ['/viet-bai'] },
-      { to: '/speaking', label: 'Speaking', also: ['/speaking-hom-nay'] },
       { to: '/truyen', label: 'Truyện tranh' },
+      { to: '/bai-tap', label: 'Bài tập tổng hợp' },
     ],
   },
   {
     id: 'words',
     label: 'Từ vựng',
-    hint: 'Sổ từ, ôn tập, dạng từ',
+    hint: 'Sổ từ, ôn tập, dạng từ, sổ từ writing',
     to: '/vocabulary',
     icon: BookA,
-    match: ['/vocabulary', '/review', '/word-forms', '/cum-tu'],
+    match: ['/vocabulary', '/review', '/word-forms', '/writing-notebook'],
     tabs: [
       { to: '/vocabulary', label: 'Sổ từ' },
       { to: '/review', label: 'Ôn tập' },
       { to: '/word-forms', label: 'Dạng từ' },
-      { to: '/cum-tu', label: 'Cụm từ W & S' },
+      { to: '/writing-notebook', label: 'Sổ từ writing' },
     ],
   },
   {
@@ -86,7 +86,7 @@ export function sectionFor(pathname: string): Section | undefined {
 }
 
 /** Pages where the learner is doing one task: no menu, nothing else competing for attention. */
-const FOCUS_ROUTES = ['/lo-trinh/kiem-tra', '/writing/new/:taskId', '/writing/guided/frame/:typeId', '/writing/guided/:promptId', '/ielts/:testId', '/vocabulary/practice', '/grammar/:topicId', '/ielts/passage3/:setId', '/ielts/passage3/edit/:key', '/truyen/:bookId/:chapterId', '/trac-nghiem/:date', '/tfng/:date'];
+const FOCUS_ROUTES = ['/lo-trinh/kiem-tra', '/writing/new/:taskId', '/writing/guided/frame/:typeId', '/writing/guided/:promptId', '/ielts/:testId', '/vocabulary/practice', '/word-form-on-lai', '/writing-notebook/practice', '/grammar/:topicId', '/chang/:chapterId', '/ielts/passage3/:setId', '/ielts/passage3/edit/:key', '/truyen/:bookId/:chapterId', '/trac-nghiem/:date', '/tfng/:date', '/cau-duc-lo/:date'];
 /** List pages whose path would otherwise look like a focus route (e.g. /ielts/reading vs /ielts/:testId). */
 const LIST_ROUTES = ['/ielts/reading', '/ielts/passage3'];
 export const isFocusRoute = (pathname: string) => !LIST_ROUTES.includes(pathname) && FOCUS_ROUTES.some((p) => matchPath(p, pathname));

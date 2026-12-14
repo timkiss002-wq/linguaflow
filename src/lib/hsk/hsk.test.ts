@@ -91,21 +91,19 @@ describe('today', () => {
 });
 
 describe('exercises', () => {
-  it('builds a choice from look-alike words and a typed gap from the other example', () => {
+  it('builds a choice from look-alike words', () => {
     const w = h4.find((x) => x.hz === '安全')!;
     const c = buildCard(w, h4, 2);
     expect(c.choose!.options).toHaveLength(4);
     expect(c.choose!.options[c.choose!.answer]).toBe('安全');
     expect(c.choose!.before + '安全' + c.choose!.after).toBe(c.choose!.example.zh);
-    expect(c.gap!.example).not.toBe(c.choose!.example);
     expect(distractors(w, h4, 1).some((d) => [...d].some((ch) => '安全'.includes(ch)))).toBe(true);
   });
 
-  it('skips the sentence steps for words without examples', () => {
+  it('skips the sentence step for words without examples', () => {
     const w = words.find((x) => x.id === 'h5-0001')!;
     const c = buildCard(w, words, 1);
     expect(c.choose).toBeNull();
-    expect(c.gap).toBeNull();
   });
 
   it('checks characters exactly and explains the homophone slip', () => {

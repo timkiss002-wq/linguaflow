@@ -92,7 +92,7 @@ const FAKE_TTS = () => {
   check('dictation reports word form error', (await page.locator('[data-kind="word_form"]').count()) === 1);
 
   // ── Word Forms page: gap fill ──
-  await page.goto(BASE + '/word-forms');
+  await page.goto(BASE + '/word-forms?tab=practice');
   await page.getByText('Do a few exercises').waitFor();
   check('weak spots empty state', true);
   await page.getByRole('button', { name: /Gap fill/ }).click();
@@ -160,7 +160,7 @@ const FAKE_TTS = () => {
   await page.screenshot({ path: `${SHOTS}/m5b-06-families.png`, fullPage: true });
 
   const m = await (await browser.newContext({ viewport: { width: 390, height: 844 }, storageState: await ctx.storageState() })).newPage();
-  await m.goto(BASE + '/word-forms');
+  await m.goto(BASE + '/word-forms?tab=practice');
   await m.getByTestId('weak-spots').waitFor();
   check('mobile: no horizontal scroll', !(await m.evaluate(() => document.documentElement.scrollWidth > window.innerWidth)));
   await m.screenshot({ path: `${SHOTS}/m5b-07-mobile.png`, fullPage: true });

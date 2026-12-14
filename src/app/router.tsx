@@ -16,7 +16,11 @@ const DashboardPage = lazy(() => import('@/pages/DashboardPage'));
 const SettingsPage = lazy(() => import('@/pages/SettingsPage'));
 const VocabularyPage = lazy(() => import('@/pages/VocabularyPage'));
 const VocabularyPracticePage = lazy(() => import('@/pages/VocabularyPracticePage'));
+const WordFormReviewPage = lazy(() => import('@/pages/WordFormReviewPage'));
+const WritingNotebookPage = lazy(() => import('@/pages/WritingNotebookPage'));
+const WritingNotebookPracticePage = lazy(() => import('@/pages/WritingNotebookPracticePage'));
 const WordFormsPage = lazy(() => import('@/pages/WordFormsPage'));
+const ShortReadingPage = lazy(() => import('@/pages/ShortReadingPage'));
 const ReviewPage = lazy(() => import('@/pages/ReviewPage'));
 const StatisticsPage = lazy(() => import('@/pages/StatisticsPage'));
 const InsightsPage = lazy(() => import('@/pages/InsightsPage'));
@@ -34,8 +38,11 @@ const Passage3ImportPage = lazy(() => import('@/pages/Passage3ImportPage'));
 const OnboardingPage = lazy(() => import('@/pages/OnboardingPage'));
 const GrammarPage = lazy(() => import('@/pages/GrammarPage'));
 const GrammarDrillPage = lazy(() => import('@/pages/GrammarDrillPage'));
+const Exam1912Page = lazy(() => import('@/pages/Exam1912Page'));
+const Exam1912TaskPage = lazy(() => import('@/pages/Exam1912TaskPage'));
 const RoadmapPage = lazy(() => import('@/pages/RoadmapPage'));
 const RoadmapDayPage = lazy(() => import('@/pages/RoadmapDayPage'));
+const ChapterPage = lazy(() => import('@/pages/ChapterPage'));
 const PlacementPage = lazy(() => import('@/pages/PlacementPage'));
 const SentencesPage = lazy(() => import('@/pages/SentencesPage'));
 const ExampleTranslatePage = lazy(() => import('@/pages/ExampleTranslatePage'));
@@ -44,19 +51,11 @@ const WritingWeekPage = lazy(() => import('@/pages/WritingWeekPage'));
 const GrammarFixPage = lazy(() => import('@/pages/GrammarFixPage'));
 const SvoPage = lazy(() => import('@/pages/SvoPage'));
 const ComicsPage = lazy(() => import('@/pages/ComicsPage'));
+const ExerciseSetPage = lazy(() => import('@/pages/ExerciseSetPage'));
 const DailyMcqPage = lazy(() => import('@/pages/DailyMcqPage'));
 const TranslateDialoguePage = lazy(() => import('@/pages/TranslateDialoguePage'));
-const AnswerDayPage = lazy(() => import('@/pages/AnswerDayPage'));
-const WritingDailyPage = lazy(() => import('@/pages/WritingDailyPage'));
-const WritingHubPage = lazy(() => import('@/pages/WritingHubPage'));
-const SpeakingPage = lazy(() => import('@/pages/SpeakingPage'));
-const SpeakingDayPage = lazy(() => import('@/pages/SpeakingDayPage'));
-const ExamHubPage = lazy(() => import('@/pages/ExamHubPage'));
-const ExamWritingPage = lazy(() => import('@/pages/ExamWritingPage'));
-const ExamMockPage = lazy(() => import('@/pages/ExamMockPage'));
-const ExamSpeakingPage = lazy(() => import('@/pages/ExamSpeakingPage'));
-const PhrasesPage = lazy(() => import('@/pages/PhrasesPage'));
-const PhrasesDayPage = lazy(() => import('@/pages/PhrasesPage').then((m) => ({ default: m.PhrasesDayPage })));
+const GapDayPage = lazy(() => import('@/pages/GapDayPage'));
+const GapHubPage = lazy(() => import('@/pages/GapHubPage'));
 const WeekMistakesPage = lazy(() => import('@/pages/WeekMistakesPage'));
 const TranslateStoryPage = lazy(() => import('@/pages/TranslateStoryPage'));
 const GrammarReviewPage = lazy(() => import('@/pages/GrammarReviewPage'));
@@ -68,6 +67,7 @@ const ComicChapterPage = lazy(() => import('@/pages/ComicChapterPage'));
 const ZhHomePage = lazy(() => import('@/pages/zh/ZhHomePage'));
 const ZhStudyPage = lazy(() => import('@/pages/zh/ZhStudyPage'));
 const ZhWordsPage = lazy(() => import('@/pages/zh/ZhWordsPage'));
+const ZhGrammarPage = lazy(() => import('@/pages/zh/ZhGrammarPage'));
 const HskkPage = lazy(() => import('@/pages/zh/HskkPage'));
 const KoHomePage = lazy(() => import('@/pages/ko/KoHomePage'));
 const KoStudyPage = lazy(() => import('@/pages/ko/KoStudyPage'));
@@ -117,6 +117,7 @@ export const router = createBrowserRouter([
         children: [
           { path: '/zh', element: page(<ZhHomePage />) },
           { path: '/zh/tu-vung', element: page(<ZhWordsPage />) },
+          { path: '/zh/ngu-phap', element: page(<ZhGrammarPage />) },
           { path: '/zh/tu-vung/luyen', element: page(<ZhTypingPage />) },
           { path: '/zh/hoc/:kind', element: page(<ZhStudyPage />) },
           { path: '/zh/hskk', element: page(<HskkPage />) },
@@ -131,9 +132,13 @@ export const router = createBrowserRouter([
         ),
         children: [
           { path: '/dashboard', element: page(<DashboardPage />) },
+          // Writing sprint for the centre test on 19/12/2026, in the teacher's template.
+          { path: '/thi-19-12', element: page(<Exam1912Page />) },
+          { path: '/thi-19-12/:taskId', element: page(<Exam1912TaskPage />) },
           { path: '/lo-trinh', element: page(<RoadmapPage />) },
           { path: '/lo-trinh/kiem-tra', element: page(<PlacementPage />) },
           { path: '/lo-trinh/:date', element: page(<RoadmapDayPage />) },
+          { path: '/chang/:chapterId', element: page(<ChapterPage />) },
           { path: '/viet-cau/:date', element: page(<SentencesPage />) },
           { path: '/dich-vi-du/:date', element: page(<ExampleTranslatePage />) },
           { path: '/word-form/:date', element: page(<WordFormWeekPage />) },
@@ -153,26 +158,22 @@ export const router = createBrowserRouter([
           { path: '/ielts/passage3/:setId', element: page(<Passage3PracticePage />) },
           { path: '/ielts/:testId', element: page(<IeltsTestPage />) },
           { path: '/truyen', element: page(<ComicsPage />) },
+          { path: '/bai-tap', element: page(<ExerciseSetPage />) },
           { path: '/trac-nghiem/:date', element: page(<DailyMcqPage />) },
           { path: '/tfng/:date', element: page(<TfngPage />) },
           { path: '/dich-hoi-thoai/:date', element: page(<TranslateDialoguePage />) },
-          { path: '/dich-tra-loi/:date', element: page(<AnswerDayPage />) },
-          { path: '/noi-lai/:date', element: page(<AnswerDayPage />) },
-          { path: '/viet-bai/:date', element: page(<WritingDailyPage />) },
-          { path: '/luyen-viet', element: page(<WritingHubPage />) },
-          { path: '/speaking', element: page(<SpeakingPage />) },
-          { path: '/speaking-hom-nay/:date', element: page(<SpeakingDayPage />) },
-          { path: '/on-thi', element: page(<ExamHubPage />) },
-          { path: '/on-thi/writing/:date', element: page(<ExamWritingPage />) },
-          { path: '/on-thi/thi-thu/:date', element: page(<ExamMockPage />) },
-          { path: '/on-thi/speaking/:date', element: page(<ExamSpeakingPage />) },
-          { path: '/cum-tu', element: page(<PhrasesPage />) },
-          { path: '/cum-tu/luyen/:groupId', element: page(<PhrasesPage />) },
-          { path: '/cum-tu/hom-nay/:date', element: page(<PhrasesDayPage />) },
-          { path: '/speaking/:topicId', element: page(<SpeakingPage />) },
-          { path: '/speaking/:topicId/:sectionId', element: page(<SpeakingPage />) },
-          { path: '/speaking/:topicId/thuoc/:unitId', element: page(<SpeakingPage />) },
-          { path: '/luyen-viet/:essayId', element: page(<WritingDailyPage />) },
+          // Writing & Speaking: the daily gap-fill sentences (07/12/2026) replaced the essay translation, the Speaking
+          // topics, the phrase list and the exam sprint pages; their old links lead to the new practice.
+          { path: '/cau-ngu-phap', element: page(<GapHubPage />) },
+          { path: '/cau-duc-lo/:date', element: page(<GapDayPage />) },
+          { path: '/luyen-viet/*', element: <Navigate to="/cau-ngu-phap" replace /> },
+          { path: '/viet-bai/*', element: <Navigate to="/cau-ngu-phap" replace /> },
+          { path: '/speaking/*', element: <Navigate to="/cau-ngu-phap" replace /> },
+          { path: '/speaking-hom-nay/*', element: <Navigate to="/cau-ngu-phap" replace /> },
+          { path: '/on-thi/*', element: <Navigate to="/cau-ngu-phap" replace /> },
+          { path: '/cum-tu/*', element: <Navigate to="/cau-ngu-phap" replace /> },
+          { path: '/dich-tra-loi/*', element: <Navigate to="/cau-ngu-phap" replace /> },
+          { path: '/noi-lai/*', element: <Navigate to="/cau-ngu-phap" replace /> },
           { path: '/on-tap-tuan/:date', element: page(<WeekMistakesPage />) },
           { path: '/dich-truyen/:date', element: page(<TranslateStoryPage />) },
           { path: '/on-ngu-phap/:tag', element: page(<GrammarReviewPage />) },
@@ -186,7 +187,11 @@ export const router = createBrowserRouter([
           { path: '/grammar/:topicId/sua-loi', element: page(<GrammarFixPage />) },
           { path: '/vocabulary', element: page(<VocabularyPage />) },
           { path: '/vocabulary/practice', element: page(<VocabularyPracticePage />) },
+          { path: '/writing-notebook', element: page(<WritingNotebookPage />) },
+          { path: '/writing-notebook/practice', element: page(<WritingNotebookPracticePage />) },
+          { path: '/bai-doc/:date', element: page(<ShortReadingPage />) },
           { path: '/word-forms', element: page(<WordFormsPage />) },
+          { path: '/word-form-on-lai', element: page(<WordFormReviewPage />) },
           { path: '/review', element: page(<ReviewPage />) },
           { path: '/statistics', element: page(<StatisticsPage />) },
           { path: '/writing', element: page(<WritingPage />) },

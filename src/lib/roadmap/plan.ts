@@ -1,22 +1,22 @@
+import shortJson from '../../../content/ielts-advanced/units.json';
 import fixJson from '../../../content/grammar-fix.json';
 import activeJson from '../../../content/roadmap/active-vocab.json';
 import exampleViJson from '../../../content/roadmap/example-vi.json';
 import vocabJson from '../../../content/roadmap/vocab.json';
 import writingJson from '../../../content/roadmap/writing-weeks.json';
 import svoJson from '../../../content/svo.json';
-import speakingJson from '../../../content/speaking/topics.json';
-import { EXAM_DAY, MOCKS, SPEAKING_TOPICS, WRITING_REDO_DAYS, essayOn, inExam, phraseGroupOn, speakingOn, type SpeakingDay } from '@/lib/exam/schedule';
+import { EXAM_DAY, inExam } from '@/lib/exam/schedule';
 import type { Pos } from '@/lib/vocab/pos';
 
 /**
- * The personal IELTS path from the placement test (14/11/2026, about band 5.0) to the target date 15/04/2027 (6.5).
+ * The personal IELTS path from the placement test (14/11/2026, about band 5.0) to the target date 15/04/2027 (7.0).
  * Linear: foundation (grammar + vocabulary) → practice (small exercises by question type) → mock tests.
  * Everything here is pure: the same dates always give the same days and the same words, so progress can be keyed on them.
  */
 
 export const START = '2026-11-14';
 export const TARGET = '2027-04-15';
-export const TARGET_BAND = 6.5;
+export const TARGET_BAND = 7;
 
 export type Phase = 0 | 1 | 2 | 3;
 
@@ -46,22 +46,17 @@ export type TaskKind =
   | 'wordform-week'
   | 'writing-week'
   | 'reading-p3'
+  | 'reading-short'
   | 'grammar-mcq'
   | 'reading-tfng'
   | 'translate-dialogue'
-  | 'answer-daily'
   | 'translate-story'
   | 'grammar-weak'
   | 'linking'
   | 'questions'
   | 'argue'
-  | 'writing-daily'
   | 'week-mistakes'
-  | 'speaking-daily'
-  | 'exam-writing'
-  | 'exam-mock'
-  | 'exam-speaking'
-  | 'exam-phrases'
+  | 'gapfill'
   | 'reading-skill'
   | 'reading-part'
   | 'writing-frame'
@@ -92,12 +87,8 @@ export interface Task {
   active?: { topic: string; from: number; to: number; prompt: string };
   /** grammar-fix: the error-correction items of the day, as (topic, index into that topic's list) */
   fix?: { topic: string; idx: number }[];
-  /** writing-daily: the k-th essay of the path (Task 2 / Task 1 alternating) and which of its two days */
-  essay?: { k: number; part: 0 | 1; task: 1 | 2 };
-  /** speaking-daily: the new answer of the day (`topic:section`), if any are left, then reviews only */
-  speaking?: { learn?: string };
-  /** exam sprint (06 → 18/12): the essay / mock / speaking topics / phrase group of the day */
-  exam?: { essay?: string; redo?: boolean; mock?: [string, string]; speaking?: SpeakingDay; phrases?: string };
+  /** gapfill: a review-only day (weekend) or a study day with new sentences */
+  gap?: { review: boolean };
   /** grammar-svo: today's set (labelling) and the set reused for ordering + writing */
   svo?: { set: number; prev: number };
   /** done only through the exercise itself (≥ 50 % first try, or the wrong sentences redone), not by ticking */
@@ -303,30 +294,31 @@ const DAILY_AMOUNT: Record<1 | 2 | 3, [number, number, number]> = { 1: [10, 5, 1
 const vocabPerDay = (phase: Phase) => (phase === 1 ? 15 : phase === 2 ? 12 : 0);
 
 /**
- * From 05/12/2026 the path is cut down. Monday–Friday: everyday-dialogue translation, grammar (the topic lessons of
- * phase 1 + the daily multiple choice), 30 new words, word form (daily multiple choice + the weekly set on Wednesday)
- * and Writing as translation (one essay over two days, Task 1 and Task 2 alternating). Saturday and Sunday: no new lessons — review the week's mistakes and
- * make up what is owed. Unfinished tasks of the days before 05/12 are forgiven (not owed any more).
+ * From 05/12/2026 the path is cut down. Monday–Friday: grammar (the topic lessons of phase 1 + the daily multiple
+ * choice), 30 new words, word form (daily multiple choice + the weekly set on Wednesday) and, from 07/12, Writing &
+ * Speaking as 10 gap-fill sentences a day. Saturday and Sunday: no new lessons — review the week's mistakes, the
+ * gap-fill sentences due, and make up what is owed. Unfinished tasks of the days before 05/12 are forgiven (not owed any more).
  */
 export const FRESH_START = '2026-12-05';
-/** From this day the daily dialogue translation becomes translating whole Speaking answers (pages/AnswerDayPage, lib/answers). */
-export const ANSWERS_FROM = '2026-12-06';
-export const ANSWERS_PER_DAY = 4;
 export const NEW_WORDS_PER_DAY = 30;
+/** Extra new words on one day, on top of NEW_WORDS_PER_DAY (the Reading band 8+ nouns added on 07/12/2026). */
+export const EXTRA_WORDS = { date: '2026-12-07', n: 30 };
+/** From this day Writing and Speaking are practised with the gap-fill sentences (pages/GapDayPage, lib/gapfill). */
+export const GAP_FROM = '2026-12-07';
+/** From this day grammar lessons are chapters passed by a test (lib/path), and earlier unfinished days are not owed. */
+export const CHAPTERS_FROM = '2026-12-12';
 
-/** Speaking answers in the order they are learned (one a weekday from 07/12), then reviews only. */
-const SPEAKING_ORDER = (speakingJson as { topics: { id: string; title: string; sections: { id: string; question: string }[] }[] }).topics
-  .filter((t) => !SPEAKING_TOPICS.includes(t.id)) // the 5 exam topics are learned in the sprint before 19/12
-  .flatMap((t) => t.sections.map((s) => ({ key: `${t.id}:${s.id}`, topic: t.title, question: s.question })));
-const SPEAKING_FROM = '2026-12-07';
-
+/** Short gap-fill sentences with the Advanced words (units 1–5), a few a day once those words start to be learned. */
+const SHORT_ITEMS = shortJson.items;
+export const SHORT_PER_DAY = 5;
+export const shortReadingOf = (from: number, to: number) => SHORT_ITEMS.slice(from, to);
 
 function build(): Day[] {
   const days: Day[] = [];
   let cursor = 0;
   let svoN = 0;
-  let writingN = 0;
-  let speakingN = 0;
+  let shortCursor = 0;
+  const firstAdvanced = NEW_WORDS.findIndex((w) => w.topic.startsWith('Advanced U'));
   const total = daysBetween(START, TARGET);
   for (let i = 0; i <= total; i++) {
     const date = addDays(START, i);
@@ -343,6 +335,20 @@ function build(): Day[] {
       const topics = [...new Set(NEW_WORDS.slice(cursor, to).map((w) => w.topic))].join(', ');
       add('vocab-new', { title: `${to - cursor} từ thụ động · ${topics}`, detail: 'Chỉ cần nhận ra khi đọc: nhìn từ tiếng Anh nói được nghĩa trong 2–3 giây, ghi thêm 1–2 từ đồng nghĩa, nhìn đuôi từ biết là N / V / adj / adv. Thêm vào Sổ từ và ôn một lần là xong.', minutes: to - cursor > 20 ? 25 : 15, href: '/vocabulary', words: [cursor, to] });
       cursor = to;
+      // 07/12/2026: 30 Reading band 8+ nouns added on top of the day's words (the next 30 in NEW_WORDS)
+      if (date === EXTRA_WORDS.date) {
+        const end = Math.min(NEW_WORDS.length, cursor + EXTRA_WORDS.n);
+        day.tasks.push({
+          id: `${date}:vocab-new-extra`,
+          kind: 'vocab-new',
+          title: `${end - cursor} từ thêm · ${NEW_WORDS[cursor]!.topic}`,
+          detail: 'Danh từ học thuật hay gặp trong IELTS Reading, thêm vào Sổ từ hôm nay. Cách học như từ thụ động: nhận ra nghĩa trong 2–3 giây, thêm vào Sổ từ và ôn một lần.',
+          minutes: 25,
+          href: '/vocabulary',
+          words: [cursor, end],
+        });
+        cursor = end;
+      }
     };
     const vocabActive = () => {
       const topic = activeTopicOfWeek(week.n);
@@ -422,65 +428,24 @@ function build(): Day[] {
     };
     const review = (minutes = 10) => add('vocab-review', { title: 'Ôn thẻ từ đến hạn', detail: 'Ôn các từ đã học theo lịch lặp lại ngắt quãng. Làm hết số thẻ đến hạn hôm nay.', minutes, href: '/review' });
     const p3 = (detail = '4–5 câu Passage 3: ghép từng keyword với cụm đồng nghĩa trong bài rồi mới chọn đáp án.') => add('reading-p3', { title: 'Reading · Passage 3 ngắn', detail, minutes: 15, href: '/ielts/reading?format=p3' });
-    /** The exam sprint (06 → 18/12): full essays, mocks, the 5 Speaking topics and the phrase list, every day. */
-    const examTasks = () => {
-      const essay = essayOn(date);
-      if (essay)
-        add('exam-writing', {
-          title: `Ôn thi Writing · dịch trọn bài ${essay.includes('-t1-') ? 'Task 1' : 'Task 2'}`,
-          detail: 'Dịch cả bài Việt → Anh theo template của lớp, có gợi ý chữ cái đầu. Câu nào sai phải gõ lại câu đúng ngay mới qua; câu sai được giữ lại để dịch lại trước ngày thi.',
-          minutes: 35,
-          href: `/on-thi/writing/${date}`,
-          exam: { essay },
-          gated: true,
-        });
-      if (WRITING_REDO_DAYS.includes(date))
-        add('exam-writing', {
-          title: 'Ôn thi Writing · dịch lại các câu còn sai',
-          detail: 'Những câu trong 10 bài Writing ôn thi mà bạn vẫn còn sai, sai nhiều nhất trước. Không có gợi ý chữ cái.',
-          minutes: 25,
-          href: `/on-thi/writing/${date}`,
-          exam: { redo: true },
-          gated: true,
-        });
-      const mock = MOCKS[date];
-      if (mock)
-        add('exam-mock', {
-          title: 'Thi thử Writing · Task 1 (20 phút) + Task 2 (40 phút)',
-          detail: 'Dịch trọn 2 bài đã học như thi thật: có đồng hồ đếm ngược, không gợi ý. Sai câu nào phải gõ lại câu đúng ngay.',
-          minutes: 60,
-          href: `/on-thi/thi-thu/${date}`,
-          exam: { mock },
-          gated: true,
-        });
-      const sp = speakingOn(date);
-      if (sp)
-        add('exam-speaking', {
-          title: 'learn' in sp ? `Ôn thi Speaking · ${sp.learn.part === 'p12' ? 'Part 1 + Part 2' : 'Part 3'}` : 'Ôn thi Speaking · ôn cả chủ đề',
-          detail:
-            'learn' in sp
-              ? 'Mỗi câu trả lời: xếp dàn ý theo cách tư duy → nghe chậm 0,7× gõ lại → dịch Việt → Anh. Sai câu nào gõ lại câu đúng ngay.'
-              : 'Ôn lại các chủ đề đã học: tự nói từng câu hỏi theo dàn ý, mở câu mẫu để so; cộng các câu đến hạn ôn.',
-          minutes: 'learn' in sp ? 40 : 30,
-          href: `/on-thi/speaking/${date}`,
-          exam: { speaking: sp },
-        });
-      const ph = phraseGroupOn(date);
-      if (ph)
-        add('exam-phrases', {
-          title: 'Ôn thi · cụm từ Writing & Speaking',
-          detail: 'Một nhóm cụm từ mới + các cụm còn sai: dịch câu ví dụ Việt → Anh. Sai phải gõ lại ngay.',
-          minutes: 15,
-          href: `/cum-tu/hom-nay/${date}`,
-          exam: { phrases: ph },
-          gated: true,
-        });
+    const gapfill = (review: boolean) => {
+      if (date < GAP_FROM || date >= TARGET) return;
+      add('gapfill', {
+        title: review ? 'Ôn câu đục lỗ đến hạn' : 'Writing & Speaking · câu đục lỗ · 10 câu',
+        detail: review
+          ? 'Cuối tuần không có câu mới: ôn lại các câu Writing & Speaking đến hạn (câu sai trong tuần quay lại trước). Không có câu nào đến hạn thì việc này tự xong.'
+          : 'Dịch Việt → Anh bằng cách điền vào khung câu: collocation, chia động từ, word form, từ ngữ pháp. Không gợi ý. Cấu trúc ngữ pháp mở lần lượt (câu phức → mệnh đề quan hệ → câu điều kiện → …), câu cũ quay lại theo lịch lặp lại ngắt quãng. Cần đúng ngay lần đầu ≥ 50% số ô; chưa đạt thì chỉ làm lại câu sai.',
+        minutes: review ? 15 : 35,
+        href: `/cau-duc-lo/${date}`,
+        gap: { review },
+        gated: true,
+      });
     };
-    /** The four kinds of daily work kept from 05/12/2026. */
+    /** The daily work kept from 05/12/2026; from 07/12 Writing and Speaking are the gap-fill sentences. */
     const simpleDay = () => {
       if (date === EXAM_DAY) {
         day.note = 'Ngày kiểm tra ở trung tâm';
-        add('rest', { title: 'Kiểm tra Speaking + Writing ở trung tâm', detail: 'Hôm nay không có bài. Ngủ đủ, đọc lướt lại list cụm từ và dàn ý 5 chủ đề Speaking. Chúc bạn làm bài tốt!', minutes: 0 });
+        add('rest', { title: 'Kiểm tra Speaking + Writing ở trung tâm', detail: 'Hôm nay không có bài. Ngủ đủ, đọc lướt lại công thức các cấu trúc ngữ pháp đã học. Chúc bạn làm bài tốt!', minutes: 0 });
         return;
       }
       if (light) {
@@ -488,31 +453,31 @@ function build(): Day[] {
         add('rest', { title: 'Nghỉ Tết', detail: 'Hôm nay không có bài. Nghỉ ngơi là một phần của lộ trình.', minutes: 0 });
         return;
       }
-      const answers = () =>
-        add('answer-daily', {
-          title: `Dịch câu trả lời Speaking · ${ANSWERS_PER_DAY} đoạn`,
-          detail: 'Mỗi đoạn là một câu trả lời IELTS đời thường (3 câu). Dịch từng câu Việt → Anh, có gợi ý chữ cái đầu. Sai thì gõ lại câu đúng mới qua. Đoạn có câu sai sẽ quay lại các ngày sau. Cần đúng ngay lần đầu ≥ 50%.',
-          minutes: 20,
-          href: `/dich-tra-loi/${date}`,
-          gated: true,
-        });
       // Saturday and Sunday: no new lessons, only the review of the week's mistakes (and what is owed, shown first).
       if ((weekday === 0 || weekday === 6) && !inExam(date)) {
         add('week-mistakes', {
           title: weekday === 6 ? 'Xem lại lỗi sai trong tuần' : 'Xem lại lỗi sai · lần 2',
-          detail: 'Cuối tuần không học bài mới. Làm lại những câu dịch và câu khung Writing sai trong tuần (thứ Hai – thứ Sáu), xem điểm ngữ pháp hay sai, rồi làm bù các việc còn thiếu ở trang Hôm nay.',
+          detail: 'Cuối tuần không học bài mới. Làm lại những câu dịch sai trong tuần, xem điểm ngữ pháp hay sai, rồi làm bù các việc còn thiếu ở trang Hôm nay.',
           minutes: 30,
           href: `/on-tap-tuan/${date}`,
         });
+        gapfill(true);
         return;
       }
       // Grammar topic lessons (phase 1): topic A Mon–Tue, topic B Thu–Fri — theory + recognition, then 8 translations.
-      if (week.phase === 1) {
+      // From 12/12 the grammar lessons follow the chapters of lib/path, not the calendar.
+      if (week.phase === 1 && date < CHAPTERS_FROM) {
         const [a, b] = week.grammar!;
         const topic = weekday <= 3 ? a : b;
         const step = ((weekday - 1) % 3) + 1;
         if (step === 1) add('grammar-learn', { title: 'Ngữ pháp · lý thuyết + nhận diện', detail: 'Xem hình minh hoạ, công thức, lỗi hay gặp; làm 6 câu nhận diện. Cần đúng ngay lần đầu ít nhất 3/6 (≥ 50%); chưa đạt thì chỉ làm lại câu sai.', minutes: 20, href: grammarHref(topic), topic, gated: true });
         if (step === 2) add('grammar-drill', { title: 'Ngữ pháp · dịch 8 câu Việt → Anh', detail: 'Cần đúng ngay lần đầu ít nhất 4/8 câu (≥ 50%); chưa đạt thì chỉ làm lại câu sai.', minutes: 20, href: grammarHref(topic), topic, gated: true });
+      }
+      // the sentences start the day after the first Advanced words were given
+      if (cursor > firstAdvanced && shortCursor < SHORT_ITEMS.length) {
+        const to = Math.min(SHORT_ITEMS.length, shortCursor + SHORT_PER_DAY);
+        add('reading-short', { title: `Bài đọc hằng ngày · điền từ ${to - shortCursor} câu`, detail: 'Câu ngắn dùng từ Advanced Unit 1–5. Chọn từ trong khung để điền.', minutes: 5, href: `/bai-doc/${date}`, words: [shortCursor, to], gated: true });
+        shortCursor = to;
       }
       vocabNew();
       // Weekly word-form set: Wednesday (the weekday without a grammar lesson).
@@ -525,44 +490,17 @@ function build(): Day[] {
         href: `/trac-nghiem/${date}`,
         gated: true,
       });
-      // From 06/12: the daily sentences are whole Speaking answers to translate, with the first letters as hints.
-      if (date < TARGET && date >= ANSWERS_FROM) answers();
-      else if (date < TARGET)
+      // Before the gap-fill sentences (07/12) the daily sentences were the everyday-dialogue translation.
+      // Left out while the exam-sprint gap-fill replaced it; back on the grammar track from 12/12.
+      if (date < GAP_FROM || date >= CHAPTERS_FROM)
         add('translate-dialogue', {
           title: 'Dịch hội thoại đời thường · 20 câu',
-          detail: '4 đoạn hội thoại ngắn nhiều chủ đề + 4 câu ôn đúng những lỗi bạn hay mắc. Độ khó tăng dần mỗi 2 tuần. Cần đúng ngay lần đầu ≥ 50%; chưa đạt thì chỉ dịch lại câu sai.',
+          detail: '4 đoạn hội thoại ngắn nhiều chủ đề + 4 câu ôn đúng những lỗi bạn hay mắc. Cần đúng ngay lần đầu ≥ 50%; chưa đạt thì chỉ dịch lại câu sai.',
           minutes: 20,
           href: `/dich-hoi-thoai/${date}`,
           gated: true,
         });
-      if (inExam(date)) {
-        examTasks();
-        return;
-      }
-      const k = Math.floor(writingN / 2);
-      const part = (writingN++ % 2) as 0 | 1;
-      const wTask: 1 | 2 = k % 2 === 0 ? 2 : 1;
-      const partLabel = wTask === 2 ? (part === 0 ? 'Intro + Body 1' : 'Body 2 + Conclusion') : part === 0 ? 'Intro + Overview + Details 1' : 'Details 2';
-      add('writing-daily', {
-        title: `Writing Task ${wTask} · ${partLabel}`,
-        detail: `Luyện dịch Việt → Anh một bài Writing hoàn chỉnh, chia 2 ngày (${part === 0 ? 'hôm nay nửa đầu, mai nửa sau' : 'hôm nay nửa sau của bài hôm trước'}). Theo đúng template của lớp, có gợi ý chữ cái đầu tùy cấp độ. Cần đúng ngay lần đầu ≥ 50%; chưa đạt thì chỉ dịch lại câu sai. Đúng ≥ 80% cả tuần thì tuần sau lên cấp.`,
-        minutes: 15,
-        href: `/viet-bai/${date}`,
-        essay: { k, part, task: wTask },
-        gated: true,
-      });
-      if (date >= SPEAKING_FROM && date < TARGET) {
-        const learn = SPEAKING_ORDER[speakingN++];
-        add('speaking-daily', {
-          title: learn ? `Speaking · ${learn.question}` : 'Speaking · ôn lại các câu đến hạn',
-          detail: learn
-            ? `Một câu trả lời mới (${learn.topic}): xếp dàn ý theo phương pháp tư duy, nghe chậm 0,7× gõ lại, dịch Việt → Anh. Cộng các câu đã học đến hạn ôn (sau 1, 3, 7, 14 ngày).`
-            : 'Ôn các câu trả lời Speaking đến hạn (sau 1, 3, 7, 14 ngày): xếp lại dàn ý, nghe và gõ lại câu từng sai. Không có câu nào đến hạn thì việc này tự xong.',
-          minutes: learn ? 15 : 5,
-          href: `/speaking-hom-nay/${date}`,
-          speaking: { learn: learn?.key },
-        });
-      }
+      gapfill(false);
       if (!day.tasks.length) add('rest', { title: 'Ngày về đích', detail: 'Hôm nay không có bài.', minutes: 0 });
     };
 
@@ -714,7 +652,7 @@ function build(): Day[] {
           break;
         case 4:
           if (finalWeek) {
-            add('rest', { title: `Ngày mục tiêu · band ${TARGET_BAND}`, detail: 'Hôm nay không học. Chúc bạn làm bài tốt!', minutes: 0 });
+            add('rest', { title: `Ngày mục tiêu · band ${TARGET_BAND.toFixed(1)}`, detail: 'Hôm nay không học. Chúc bạn làm bài tốt!', minutes: 0 });
             break;
           }
           add('writing-mistakes', { title: 'Chữa Writing', detail: 'Mở bài hôm qua trong "Viết tự do", so từng đoạn với bài mẫu cùng đề, gạch chân lỗi ngữ pháp và những cụm đã học mà chưa dùng, rồi viết lại 3 câu yếu nhất.', minutes: 30, href: '/writing' });

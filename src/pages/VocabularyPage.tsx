@@ -1,5 +1,5 @@
 import { ConfirmDialog } from '@/components/ConfirmDialog';
-import { BookOpen, Download, Eye, EyeOff, Keyboard, Search, Trash2 } from 'lucide-react';
+import { BookOpen, ChevronDown, Download, Eye, EyeOff, Keyboard, Search, Trash2 } from 'lucide-react';
 import { useStudyLanguage } from '@/features/study/context';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
@@ -21,6 +21,9 @@ import { cn } from '@/lib/utils';
 import { vocabularyToCsv } from '@/lib/vocab/csv';
 import { POS, POS_LABEL, type Pos } from '@/lib/vocab/pos';
 
+/** Rows drawn at a time: hundreds of editable rows at once make the page slow. */
+const PAGE_SIZE = 100;
+
 function download(name: string, content: string) {
   const url = URL.createObjectURL(new Blob([content], { type: 'text/csv;charset=utf-8' }));
   const a = Object.assign(document.createElement('a'), { href: url, download: name });
@@ -40,6 +43,10 @@ export default function VocabularyPage() {
   const [selected, setSelected] = useState<Set<string>>(new Set());
   const [hideWords, setHideWords] = useState(false);
   const [confirmDelete, setConfirmDelete] = useState(false);
+  const [limit, setLimit] = useState(PAGE_SIZE);
+  // a new filter or search starts again from the first 100 words
+  const filterKey = params.toString();
+  useEffect(() => setLimit(PAGE_SIZE), [filterKey, lang]);
 
   useEffect(() => {
     if (search === filters.q) return;
@@ -207,7 +214,17 @@ export default function VocabularyPage() {
                 {hideWords ? <Eye /> : <EyeOff />} {hideWords ? 'Show words' : 'Hide words (ôn từ trí nhớ)'}
               </Button>
             </div>
-            <VocabularyList words={words} allWords={all} selected={selected} onSelect={onSelect} hideWords={hideWords} />
+            <VocabularyList words={words.slice(0, limit)} allWords={all} selected={selected} onSelect={onSelect} hideWords={hideWords} />
+            {words.length > limit && (
+              <div className="flex flex-col items-center gap-1 py-2">
+                <Button variant="outline" onClick={() => setLimit((l) => l + PAGE_SIZE)}>
+                  <ChevronDown /> Tải thêm {Math.min(PAGE_SIZE, words.length - limit)} từ
+                </Button>
+                <p className="text-xs text-muted-foreground">
+                  Đang hiện {limit}/{words.length} từ
+                </p>
+              </div>
+            )}
           </>
         )}
       </div>

@@ -1,0 +1,1014 @@
+{
+ "rules": [
+  {
+   "id": "a-number-of",
+   "title": "A number of + N số nhiều",
+   "tip": "a number of (một số) đi với động từ số nhiều.",
+   "from": [
+    "set1:1",
+    "set2:33"
+   ],
+   "items": [
+    {
+     "id": "rv:a-number-of:1",
+     "label": "A number of + N số nhiều",
+     "q": "A number of shipments ______ delayed by the storm this week.",
+     "o": [
+      "was",
+      "have been",
+      "has been",
+      "is"
+     ],
+     "a": 1,
+     "w": "\n• Dấu hiệu: A number of shipments + this week.\n• Quy tắc: a number of (một số) đi với động từ số nhiều.\n• Áp dụng: shipments số nhiều → “have been delayed”."
+    },
+    {
+     "id": "rv:a-number-of:2",
+     "label": "A number of + N số nhiều",
+     "q": "A number of researchers ______ interested in this topic.",
+     "o": [
+      "was",
+      "has",
+      "are",
+      "is"
+     ],
+     "a": 2,
+     "w": "\n• Dấu hiệu: A number of researchers.\n• Quy tắc: a number of (một số) đi với động từ số nhiều.\n• Áp dụng: researchers số nhiều → “are interested”."
+    },
+    {
+     "id": "rv:a-number-of:3",
+     "label": "A number of + N số nhiều",
+     "q": "There ______ a number of errors in this report.",
+     "o": [
+      "was",
+      "are",
+      "is",
+      "has"
+     ],
+     "a": 1,
+     "w": "\n• Dấu hiệu: There + a number of errors.\n• Quy tắc: a number of (một số) đi với động từ số nhiều.\n• Áp dụng: Sau There, chia theo a number of errors (số nhiều) → “are”."
+    }
+   ],
+   "originals": {
+    "set1:1": {
+     "w": "\n• Dấu hiệu: Chủ ngữ là “A number of students”; danh từ thật sự là students (số nhiều).\n• Quy tắc: a number of (một số) đi với động từ số nhiều.\n• Áp dụng: “are waiting” hợp với số nhiều. “is”, “was”, “has been” đều là số ít."
+    },
+    "set2:33": {
+     "w": "\n• Dấu hiệu: “A number of new apps” + “this month”.\n• Quy tắc: a number of (một số) đi với động từ số nhiều.\n• Áp dụng: apps số nhiều và this month gợi hiện tại hoàn thành → “have been released”. “has” là số ít; “is/was” không đi với “been”."
+    }
+   }
+  },
+  {
+   "id": "the-number-of",
+   "title": "The number of + N số nhiều",
+   "tip": "the number of (số lượng) là số ít.",
+   "from": [
+    "set1:2",
+    "set2:34"
+   ],
+   "items": [
+    {
+     "id": "rv:the-number-of:1",
+     "label": "The number of + N số nhiều",
+     "q": "The number of delivery robots ______ growing every year.",
+     "o": [
+      "were",
+      "is",
+      "have",
+      "are"
+     ],
+     "a": 1,
+     "w": "\n• Dấu hiệu: The number of … + every year.\n• Quy tắc: the number of (số lượng) là số ít.\n• Áp dụng: the number số ít, đang tăng → “is growing”."
+    },
+    {
+     "id": "rv:the-number-of:2",
+     "label": "The number of + N số nhiều",
+     "q": "The number of students who study online ______ doubled since 2019.",
+     "o": [
+      "were",
+      "have",
+      "has",
+      "are"
+     ],
+     "a": 2,
+     "w": "\n• Dấu hiệu: The number of … + since 2019.\n• Quy tắc: the number of (số lượng) là số ít.\n• Áp dụng: since → hiện tại hoàn thành; số ít → “has doubled”."
+    },
+    {
+     "id": "rv:the-number-of:3",
+     "label": "The number of + N số nhiều",
+     "q": "In 2020, the number of accidents ______ lower than in 2019.",
+     "o": [
+      "are",
+      "have been",
+      "was",
+      "were"
+     ],
+     "a": 2,
+     "w": "\n• Dấu hiệu: In 2020 là mốc quá khứ.\n• Quy tắc: the number of (số lượng) là số ít.\n• Áp dụng: the number số ít + quá khứ → “was”."
+    }
+   ],
+   "originals": {
+    "set1:2": {
+     "w": "\n• Dấu hiệu: Chủ ngữ bắt đầu bằng “The number of”.\n• Quy tắc: the number of (số lượng) là số ít.\n• Áp dụng: Chủ ngữ là con số (the number), không phải cars → “has increased”. “have/are/were” là số nhiều."
+    },
+    "set2:34": {
+     "w": "\n• Dấu hiệu: Chủ ngữ là “The number of applicants”.\n• Quy tắc: the number of (số lượng) là số ít.\n• Áp dụng: the number là số ít → “is higher”. “are/were” là số nhiều; “have” không đi với tính từ higher."
+    }
+   }
+  },
+  {
+   "id": "each-every",
+   "title": "Each / every",
+   "tip": "each of…, every… and… dùng động từ số ít.",
+   "from": [
+    "set1:3",
+    "set2:35"
+   ],
+   "items": [
+    {
+     "id": "rv:each-every:1",
+     "label": "Each / every",
+     "q": "Each of the trucks ______ a GPS device.",
+     "o": [
+      "has",
+      "are having",
+      "were having",
+      "have"
+     ],
+     "a": 0,
+     "w": "\n• Dấu hiệu: Each of the trucks.\n• Quy tắc: each of…, every… and… dùng động từ số ít.\n• Áp dụng: Each → “has”."
+    },
+    {
+     "id": "rv:each-every:2",
+     "label": "Each / every",
+     "q": "Every box and pallet ______ checked before leaving the warehouse.",
+     "o": [
+      "were",
+      "are",
+      "have been",
+      "is"
+     ],
+     "a": 3,
+     "w": "\n• Dấu hiệu: Every box and pallet.\n• Quy tắc: each of…, every… and… dùng động từ số ít.\n• Áp dụng: Every … and … → “is checked”."
+    },
+    {
+     "id": "rv:each-every:3",
+     "label": "Each / every",
+     "q": "Each member of the two teams ______ a different task.",
+     "o": [
+      "have",
+      "are having",
+      "has",
+      "having"
+     ],
+     "a": 2,
+     "w": "\n• Dấu hiệu: Each member of the two teams.\n• Quy tắc: each of…, every… and… dùng động từ số ít.\n• Áp dụng: Chủ ngữ là Each member → “has”."
+    }
+   ],
+   "originals": {
+    "set1:3": {
+     "w": "\n• Dấu hiệu: “Each of the players” và “last week”.\n• Quy tắc: each of…, every… and… dùng động từ số ít.\n• Áp dụng: Each → số ít; last week → quá khứ → “was given”. “were/are/have been” là số nhiều."
+    },
+    "set2:35": {
+     "w": "\n• Dấu hiệu: Chủ ngữ “Every student and teacher”.\n• Quy tắc: each of…, every… and… dùng động từ số ít.\n• Áp dụng: Có every thì dù nối bằng and vẫn số ít → “is required”."
+    }
+   }
+  },
+  {
+   "id": "one-of",
+   "title": "One of + N số nhiều",
+   "tip": "Chủ ngữ chính là one nên động từ số ít.",
+   "from": [
+    "set2:39"
+   ],
+   "items": [
+    {
+     "id": "rv:one-of:1",
+     "label": "One of + N số nhiều",
+     "q": "One of my classmates ______ for a logistics company.",
+     "o": [
+      "have worked",
+      "are working",
+      "works",
+      "work"
+     ],
+     "a": 2,
+     "w": "\n• Dấu hiệu: One of my classmates.\n• Quy tắc: Chủ ngữ chính là one nên động từ số ít.\n• Áp dụng: One → “works”."
+    },
+    {
+     "id": "rv:one-of:2",
+     "label": "One of + N số nhiều",
+     "q": "One of the biggest problems ______ traffic congestion.",
+     "o": [
+      "is",
+      "have been",
+      "were",
+      "are"
+     ],
+     "a": 0,
+     "w": "\n• Dấu hiệu: One of the biggest problems.\n• Quy tắc: Chủ ngữ chính là one nên động từ số ít.\n• Áp dụng: One → “is”, dù problems số nhiều."
+    },
+    {
+     "id": "rv:one-of:3",
+     "label": "One of + N số nhiều",
+     "q": "One of these reports ______ to be rewritten.",
+     "o": [
+      "need",
+      "are needing",
+      "have needed",
+      "needs"
+     ],
+     "a": 3,
+     "w": "\n• Dấu hiệu: One of these reports.\n• Quy tắc: Chủ ngữ chính là one nên động từ số ít.\n• Áp dụng: One → “needs to be rewritten”."
+    }
+   ],
+   "originals": {
+    "set2:39": {
+     "w": "\n• Dấu hiệu: Chủ ngữ là “One”, còn “of the reasons for the delays” chỉ bổ nghĩa.\n• Quy tắc: Chủ ngữ chính là one nên động từ số ít.\n• Áp dụng: One → “is”. Đừng chia theo delays đứng sát động từ."
+    }
+   }
+  },
+  {
+   "id": "s-noun",
+   "title": "Danh từ có -s nhưng số ít",
+   "tip": "news, môn học, tên bệnh (measles, diabetes) dùng số ít.",
+   "from": [
+    "set1:4",
+    "set2:36",
+    "set2:41"
+   ],
+   "items": [
+    {
+     "id": "rv:s-noun:1",
+     "label": "Danh từ có -s nhưng số ít",
+     "q": "Physics ______ more difficult than I expected last term.",
+     "o": [
+      "were",
+      "have been",
+      "was",
+      "are"
+     ],
+     "a": 2,
+     "w": "\n• Dấu hiệu: Physics là môn học; last term.\n• Quy tắc: news, môn học, tên bệnh (measles, diabetes) dùng số ít.\n• Áp dụng: Số ít + quá khứ → “was”."
+    },
+    {
+     "id": "rv:s-noun:2",
+     "label": "Danh từ có -s nhưng số ít",
+     "q": "No news ______ good news.",
+     "o": [
+      "are",
+      "were",
+      "is",
+      "have"
+     ],
+     "a": 2,
+     "w": "\n• Dấu hiệu: No news.\n• Quy tắc: news, môn học, tên bệnh (measles, diabetes) dùng số ít.\n• Áp dụng: news không đếm được → “is”."
+    },
+    {
+     "id": "rv:s-noun:3",
+     "label": "Danh từ có -s nhưng số ít",
+     "q": "Diabetes ______ millions of people around the world.",
+     "o": [
+      "have affected",
+      "affects",
+      "affect",
+      "are affecting"
+     ],
+     "a": 1,
+     "w": "\n• Dấu hiệu: Diabetes là tên bệnh.\n• Quy tắc: news, môn học, tên bệnh (measles, diabetes) dùng số ít.\n• Áp dụng: Số ít → “affects”."
+    }
+   ],
+   "originals": {
+    "set1:4": {
+     "w": "\n• Dấu hiệu: Measles là tên bệnh.\n• Quy tắc: news, môn học, tên bệnh (measles, diabetes) dùng số ít.\n• Áp dụng: Có đuôi -s nhưng là một bệnh → “is”."
+    },
+    "set2:36": {
+     "w": "\n• Dấu hiệu: “The news” và “yesterday”.\n• Quy tắc: news, môn học, tên bệnh (measles, diabetes) dùng số ít.\n• Áp dụng: news không đếm được → số ít; yesterday → quá khứ → “was”."
+    },
+    "set2:41": {
+     "w": "\n• Dấu hiệu: Mathematics là tên môn học.\n• Quy tắc: news, môn học, tên bệnh (measles, diabetes) dùng số ít.\n• Áp dụng: Một môn học → “is”. “are/were/have been” là số nhiều."
+    }
+   }
+  },
+  {
+   "id": "amount",
+   "title": "Khoảng thời gian, tiền, khoảng cách",
+   "tip": "Tính như một khối nên dùng số ít.",
+   "from": [
+    "set1:5",
+    "set2:38"
+   ],
+   "items": [
+    {
+     "id": "rv:amount:1",
+     "label": "Khoảng thời gian, tiền, khoảng cách",
+     "q": "Twenty dollars ______ enough for a simple lunch for two.",
+     "o": [
+      "are",
+      "is",
+      "have",
+      "were"
+     ],
+     "a": 1,
+     "w": "\n• Dấu hiệu: Twenty dollars là một khoản tiền.\n• Quy tắc: Tính như một khối nên dùng số ít.\n• Áp dụng: Một khoản → “is”."
+    },
+    {
+     "id": "rv:amount:2",
+     "label": "Khoảng thời gian, tiền, khoảng cách",
+     "q": "Three months ______ not long enough to finish this research.",
+     "o": [
+      "are",
+      "is",
+      "were",
+      "have"
+     ],
+     "a": 1,
+     "w": "\n• Dấu hiệu: Three months là một khoảng thời gian.\n• Quy tắc: Tính như một khối nên dùng số ít.\n• Áp dụng: Một khoảng → “is”."
+    },
+    {
+     "id": "rv:amount:3",
+     "label": "Khoảng thời gian, tiền, khoảng cách",
+     "q": "Two hundred kilometres ______ a long journey for a cargo bike.",
+     "o": [
+      "is",
+      "have been",
+      "were",
+      "are"
+     ],
+     "a": 0,
+     "w": "\n• Dấu hiệu: Two hundred kilometres là một quãng đường.\n• Quy tắc: Tính như một khối nên dùng số ít.\n• Áp dụng: Một quãng → “is”."
+    }
+   ],
+   "originals": {
+    "set1:5": {
+     "w": "\n• Dấu hiệu: “Fifty kilometres” là một quãng đường.\n• Quy tắc: Tính như một khối nên dùng số ít.\n• Áp dụng: Xem cả quãng đường như một khối → “is”."
+    },
+    "set2:38": {
+     "w": "\n• Dấu hiệu: “Ten years” là một khoảng thời gian.\n• Quy tắc: Tính như một khối nên dùng số ít.\n• Áp dụng: Một khoảng thời gian → “is a long time”."
+    }
+   }
+  },
+  {
+   "id": "either-neither",
+   "title": "Either…or / neither…nor / not only…but also",
+   "tip": "Chia theo chủ ngữ đứng gần động từ nhất.",
+   "from": [
+    "set1:6",
+    "set2:37"
+   ],
+   "items": [
+    {
+     "id": "rv:either-neither:1",
+     "label": "Either…or / neither…nor / not only…but also",
+     "q": "Neither the drivers nor the manager ______ informed yesterday.",
+     "o": [
+      "were",
+      "was",
+      "are",
+      "have been"
+     ],
+     "a": 1,
+     "w": "\n• Dấu hiệu: Neither … nor the manager + yesterday.\n• Quy tắc: Chia theo chủ ngữ đứng gần động từ nhất.\n• Áp dụng: the manager số ít gần động từ → “was”."
+    },
+    {
+     "id": "rv:either-neither:2",
+     "label": "Either…or / neither…nor / not only…but also",
+     "q": "Either my sister or my parents ______ going to pick me up.",
+     "o": [
+      "is",
+      "was",
+      "are",
+      "has"
+     ],
+     "a": 2,
+     "w": "\n• Dấu hiệu: Either … or my parents.\n• Quy tắc: Chia theo chủ ngữ đứng gần động từ nhất.\n• Áp dụng: my parents số nhiều gần động từ → “are”."
+    },
+    {
+     "id": "rv:either-neither:3",
+     "label": "Either…or / neither…nor / not only…but also",
+     "q": "Not only the teacher but also the students ______ excited about the trip.",
+     "o": [
+      "was",
+      "has",
+      "is",
+      "are"
+     ],
+     "a": 3,
+     "w": "\n• Dấu hiệu: Not only … but also the students.\n• Quy tắc: Chia theo chủ ngữ đứng gần động từ nhất.\n• Áp dụng: the students số nhiều gần động từ → “are”."
+    }
+   ],
+   "originals": {
+    "set1:6": {
+     "w": "\n• Dấu hiệu: Cấu trúc “Neither … nor the students” và “yesterday”.\n• Quy tắc: Chia theo chủ ngữ đứng gần động từ nhất.\n• Áp dụng: Chủ ngữ gần động từ là students (số nhiều), thời quá khứ → “were”."
+    },
+    "set2:37": {
+     "w": "\n• Dấu hiệu: Cấu trúc “Either … or the secretary”.\n• Quy tắc: Chia theo chủ ngữ đứng gần động từ nhất.\n• Áp dụng: Chủ ngữ gần động từ là the secretary (số ít) → “is going to”."
+    }
+   }
+  },
+  {
+   "id": "relative-verb",
+   "title": "Động từ trong mệnh đề quan hệ",
+   "tip": "Động từ sau who/which chia theo danh từ đứng trước.",
+   "from": [
+    "set1:7"
+   ],
+   "items": [
+    {
+     "id": "rv:relative-verb:1",
+     "label": "Động từ trong mệnh đề quan hệ",
+     "q": "The parcels, which ______ from Japan, arrived this morning.",
+     "o": [
+      "has come",
+      "come",
+      "comes",
+      "is coming"
+     ],
+     "a": 1,
+     "w": "\n• Dấu hiệu: which thay cho The parcels.\n• Quy tắc: Động từ sau who/which chia theo danh từ đứng trước.\n• Áp dụng: Số nhiều → “come”."
+    },
+    {
+     "id": "rv:relative-verb:2",
+     "label": "Động từ trong mệnh đề quan hệ",
+     "q": "My laptop, which ______ five years old, still works well.",
+     "o": [
+      "is",
+      "are",
+      "have been",
+      "were"
+     ],
+     "a": 0,
+     "w": "\n• Dấu hiệu: which thay cho My laptop.\n• Quy tắc: Động từ sau who/which chia theo danh từ đứng trước.\n• Áp dụng: Số ít → “is”."
+    },
+    {
+     "id": "rv:relative-verb:3",
+     "label": "Động từ trong mệnh đề quan hệ",
+     "q": "I know some students who ______ three languages.",
+     "o": [
+      "has spoken",
+      "speaks",
+      "is speaking",
+      "speak"
+     ],
+     "a": 3,
+     "w": "\n• Dấu hiệu: who thay cho some students.\n• Quy tắc: Động từ sau who/which chia theo danh từ đứng trước.\n• Áp dụng: Số nhiều → “speak”."
+    }
+   ],
+   "originals": {
+    "set1:7": {
+     "w": "\n• Dấu hiệu: Mệnh đề “which ______ mostly nitrogen” nói về Air.\n• Quy tắc: Động từ sau who/which chia theo danh từ đứng trước.\n• Áp dụng: Air không đếm được → “is”."
+    }
+   }
+  },
+  {
+   "id": "uncountable",
+   "title": "Lượng từ + N không đếm được",
+   "tip": "a great deal of, a large amount of, much of + N không đếm được dùng số ít.",
+   "from": [
+    "set1:8"
+   ],
+   "items": [
+    {
+     "id": "rv:uncountable:1",
+     "label": "Lượng từ + N không đếm được",
+     "q": "A great deal of money ______ been invested in the port.",
+     "o": [
+      "are",
+      "have",
+      "were",
+      "has"
+     ],
+     "a": 3,
+     "w": "\n• Dấu hiệu: A great deal of money.\n• Quy tắc: a great deal of, a large amount of, much of + N không đếm được dùng số ít.\n• Áp dụng: money không đếm được → “has been”."
+    },
+    {
+     "id": "rv:uncountable:2",
+     "label": "Lượng từ + N không đếm được",
+     "q": "A large amount of information ______ available online.",
+     "o": [
+      "were",
+      "are",
+      "have been",
+      "is"
+     ],
+     "a": 3,
+     "w": "\n• Dấu hiệu: A large amount of information.\n• Quy tắc: a great deal of, a large amount of, much of + N không đếm được dùng số ít.\n• Áp dụng: information không đếm được → “is”."
+    },
+    {
+     "id": "rv:uncountable:3",
+     "label": "Lượng từ + N không đếm được",
+     "q": "Much of the equipment ______ to be replaced.",
+     "o": [
+      "have needed",
+      "needs",
+      "need",
+      "are needing"
+     ],
+     "a": 1,
+     "w": "\n• Dấu hiệu: Much of the equipment.\n• Quy tắc: a great deal of, a large amount of, much of + N không đếm được dùng số ít.\n• Áp dụng: equipment không đếm được → “needs”."
+    }
+   ],
+   "originals": {
+    "set1:8": {
+     "w": "\n• Dấu hiệu: “A great deal of time”.\n• Quy tắc: a great deal of, a large amount of, much of + N không đếm được dùng số ít.\n• Áp dụng: time không đếm được → “is spent”. “are/were/have been” là số nhiều."
+    }
+   }
+  },
+  {
+   "id": "the-adj",
+   "title": "The + tính từ",
+   "tip": "the young, the rich… chỉ một nhóm người nên dùng số nhiều.",
+   "from": [
+    "set1:9"
+   ],
+   "items": [
+    {
+     "id": "rv:the-adj:1",
+     "label": "The + tính từ",
+     "q": "The elderly ______ extra care during heatwaves.",
+     "o": [
+      "is needing",
+      "has needed",
+      "needs",
+      "need"
+     ],
+     "a": 3,
+     "w": "\n• Dấu hiệu: The elderly = người cao tuổi.\n• Quy tắc: the young, the rich… chỉ một nhóm người nên dùng số nhiều.\n• Áp dụng: Số nhiều → “need”."
+    },
+    {
+     "id": "rv:the-adj:2",
+     "label": "The + tính từ",
+     "q": "The rich ______ not always happier than other people.",
+     "o": [
+      "is",
+      "has",
+      "was",
+      "are"
+     ],
+     "a": 3,
+     "w": "\n• Dấu hiệu: The rich = người giàu.\n• Quy tắc: the young, the rich… chỉ một nhóm người nên dùng số nhiều.\n• Áp dụng: Số nhiều → “are”."
+    },
+    {
+     "id": "rv:the-adj:3",
+     "label": "The + tính từ",
+     "q": "The unemployed ______ offered free training courses last year.",
+     "o": [
+      "is",
+      "has been",
+      "were",
+      "was"
+     ],
+     "a": 2,
+     "w": "\n• Dấu hiệu: The unemployed + last year.\n• Quy tắc: the young, the rich… chỉ một nhóm người nên dùng số nhiều.\n• Áp dụng: Số nhiều + quá khứ → “were”."
+    }
+   ],
+   "originals": {
+    "set1:9": {
+     "w": "\n• Dấu hiệu: “The young” = những người trẻ.\n• Quy tắc: the young, the rich… chỉ một nhóm người nên dùng số nhiều.\n• Áp dụng: Chỉ cả một nhóm người → “are”."
+    }
+   }
+  },
+  {
+   "id": "as-well-as",
+   "title": "As well as / together with / along with",
+   "tip": "Không làm đổi số của chủ ngữ chính.",
+   "from": [
+    "set1:10",
+    "set2:42"
+   ],
+   "items": [
+    {
+     "id": "rv:as-well-as:1",
+     "label": "As well as / together with / along with",
+     "q": "The director, as well as his assistants, ______ attending the conference.",
+     "o": [
+      "have",
+      "were",
+      "are",
+      "is"
+     ],
+     "a": 3,
+     "w": "\n• Dấu hiệu: as well as his assistants chen giữa.\n• Quy tắc: Không làm đổi số của chủ ngữ chính.\n• Áp dụng: Chủ ngữ là The director → “is”."
+    },
+    {
+     "id": "rv:as-well-as:2",
+     "label": "As well as / together with / along with",
+     "q": "The laptop, along with two chargers, ______ in the bag.",
+     "o": [
+      "are",
+      "were",
+      "have been",
+      "is"
+     ],
+     "a": 3,
+     "w": "\n• Dấu hiệu: along with two chargers chen giữa.\n• Quy tắc: Không làm đổi số của chủ ngữ chính.\n• Áp dụng: Chủ ngữ là The laptop → “is”."
+    },
+    {
+     "id": "rv:as-well-as:3",
+     "label": "As well as / together with / along with",
+     "q": "My friends, together with their teacher, ______ planning a project.",
+     "o": [
+      "is",
+      "was",
+      "are",
+      "has"
+     ],
+     "a": 2,
+     "w": "\n• Dấu hiệu: together with their teacher chen giữa.\n• Quy tắc: Không làm đổi số của chủ ngữ chính.\n• Áp dụng: Chủ ngữ là My friends → “are”."
+    }
+   ],
+   "originals": {
+    "set1:10": {
+     "w": "\n• Dấu hiệu: “as well as my parents” nằm giữa hai dấu phẩy.\n• Quy tắc: Không làm đổi số của chủ ngữ chính.\n• Áp dụng: Chủ ngữ chính chỉ là My brother → “likes”. “like” chia theo parents là sai; like (sở thích) không dùng tiếp diễn ở đây."
+    },
+    "set2:42": {
+     "w": "\n• Dấu hiệu: “together with her students” nằm giữa hai dấu phẩy.\n• Quy tắc: Không làm đổi số của chủ ngữ chính.\n• Áp dụng: Chủ ngữ chính là The teacher → “is visiting”."
+    }
+   }
+  },
+  {
+   "id": "police-people",
+   "title": "Police, people, cattle",
+   "tip": "Là danh từ số nhiều.",
+   "from": [
+    "set2:40"
+   ],
+   "items": [
+    {
+     "id": "rv:police-people:1",
+     "label": "Police, people, cattle",
+     "q": "People ______ more aware of pollution nowadays.",
+     "o": [
+      "has been",
+      "was",
+      "are",
+      "is"
+     ],
+     "a": 2,
+     "w": "\n• Dấu hiệu: People + nowadays.\n• Quy tắc: Là danh từ số nhiều.\n• Áp dụng: People số nhiều → “are”."
+    },
+    {
+     "id": "rv:police-people:2",
+     "label": "Police, people, cattle",
+     "q": "The police ______ arrived a few minutes ago.",
+     "o": [
+      "has",
+      "is",
+      "was",
+      "have"
+     ],
+     "a": 3,
+     "w": "\n• Dấu hiệu: The police + a few minutes ago.\n• Quy tắc: Là danh từ số nhiều.\n• Áp dụng: police số nhiều → “have arrived”."
+    },
+    {
+     "id": "rv:police-people:3",
+     "label": "Police, people, cattle",
+     "q": "The cattle ______ grazing in the field at the moment.",
+     "o": [
+      "are",
+      "is",
+      "was",
+      "has"
+     ],
+     "a": 0,
+     "w": "\n• Dấu hiệu: The cattle + at the moment.\n• Quy tắc: Là danh từ số nhiều.\n• Áp dụng: cattle số nhiều → “are grazing”."
+    }
+   ],
+   "originals": {
+    "set2:40": {
+     "w": "\n• Dấu hiệu: Chủ ngữ “The police” + “at the moment”.\n• Quy tắc: Là danh từ số nhiều.\n• Áp dụng: police là số nhiều, at the moment → “are looking”."
+    }
+   }
+  },
+  {
+   "id": "relative-pronoun",
+   "title": "Đại từ quan hệ who / which / whose",
+   "tip": "who cho người, which cho vật, whose chỉ sở hữu.",
+   "from": [
+    "set1:25"
+   ],
+   "items": [
+    {
+     "id": "rv:relative-pronoun:1",
+     "label": "Đại từ quan hệ who / which / whose",
+     "q": "The engineer ______ designed this system works in Hanoi.",
+     "o": [
+      "who",
+      "which",
+      "whose",
+      "where"
+     ],
+     "a": 0,
+     "w": "\n• Dấu hiệu: Sau The engineer (người), trước động từ designed.\n• Quy tắc: who cho người, which cho vật, whose chỉ sở hữu.\n• Áp dụng: Chủ ngữ chỉ người → “who”."
+    },
+    {
+     "id": "rv:relative-pronoun:2",
+     "label": "Đại từ quan hệ who / which / whose",
+     "q": "The software ______ we use for data analysis is free.",
+     "o": [
+      "where",
+      "whose",
+      "who",
+      "which"
+     ],
+     "a": 3,
+     "w": "\n• Dấu hiệu: Sau The software (vật), trước “we use”.\n• Quy tắc: who cho người, which cho vật, whose chỉ sở hữu.\n• Áp dụng: Chỉ vật, làm tân ngữ → “which”."
+    },
+    {
+     "id": "rv:relative-pronoun:3",
+     "label": "Đại từ quan hệ who / which / whose",
+     "q": "The company ______ warehouse caught fire has closed.",
+     "o": [
+      "whose",
+      "which",
+      "that",
+      "who"
+     ],
+     "a": 0,
+     "w": "\n• Dấu hiệu: Sau The company, trước danh từ warehouse.\n• Quy tắc: who cho người, which cho vật, whose chỉ sở hữu.\n• Áp dụng: Kho của công ty (sở hữu) → “whose”."
+    }
+   ],
+   "originals": {
+    "set1:25": {
+     "w": "\n• Dấu hiệu: Chỗ trống đứng sau danh từ chỉ người và trước động từ ignore.\n• Quy tắc: who cho người, which cho vật, whose chỉ sở hữu.\n• Áp dụng: Cần đại từ làm chủ ngữ cho người → “who”. “whom” làm tân ngữ, “which” cho vật, “whose” cần danh từ theo sau.",
+     "q": "Students ______ ignore this habit often end up studying late at night."
+    }
+   }
+  },
+  {
+   "id": "allow-let",
+   "title": "Allow / let / make",
+   "tip": "allow sb to V; let sb V; make sb V.",
+   "from": [
+    "set2:53"
+   ],
+   "items": [
+    {
+     "id": "rv:allow-let:1",
+     "label": "Allow / let / make",
+     "q": "The new system ______ users to track their orders.",
+     "o": [
+      "does",
+      "allows",
+      "lets",
+      "makes"
+     ],
+     "a": 1,
+     "w": "\n• Dấu hiệu: Sau chỗ trống là “users to track”.\n• Quy tắc: allow sb to V; let sb V; make sb V.\n• Áp dụng: allow sb to V → “allows”."
+    },
+    {
+     "id": "rv:allow-let:2",
+     "label": "Allow / let / make",
+     "q": "My parents let me ______ part-time.",
+     "o": [
+      "worked",
+      "to work",
+      "working",
+      "work"
+     ],
+     "a": 3,
+     "w": "\n• Dấu hiệu: let me + động từ.\n• Quy tắc: allow sb to V; let sb V; make sb V.\n• Áp dụng: let sb V → “work”, không có to."
+    },
+    {
+     "id": "rv:allow-let:3",
+     "label": "Allow / let / make",
+     "q": "The teacher made us ______ the essay again.",
+     "o": [
+      "to write",
+      "writing",
+      "written",
+      "write"
+     ],
+     "a": 3,
+     "w": "\n• Dấu hiệu: made us + động từ.\n• Quy tắc: allow sb to V; let sb V; make sb V.\n• Áp dụng: make sb V → “write”."
+    }
+   ],
+   "originals": {
+    "set2:53": {
+     "w": "\n• Dấu hiệu: Sau chỗ trống là “students to study”.\n• Quy tắc: allow sb to V; let sb V; make sb V.\n• Áp dụng: allow sb to V → “allows”. “lets/makes” đi với V không có to; “gives” cần hai tân ngữ.",
+     "q": "Online learning ______ students to study wherever they have an internet connection."
+    }
+   }
+  },
+  {
+   "id": "adjective",
+   "title": "Tính từ sau to be",
+   "tip": "Sau to be (kèm very, especially…) để mô tả chủ ngữ thì dùng tính từ.",
+   "from": [
+    "set2:54"
+   ],
+   "items": [
+    {
+     "id": "rv:adjective:1",
+     "label": "Tính từ sau to be",
+     "q": "This guide is very ______ for new students.",
+     "o": [
+      "usefulness",
+      "usefully",
+      "useful",
+      "use"
+     ],
+     "a": 2,
+     "w": "\n• Dấu hiệu: is very ______.\n• Quy tắc: Sau to be (kèm very, especially…) để mô tả chủ ngữ thì dùng tính từ.\n• Áp dụng: Sau very cần tính từ → “useful”."
+    },
+    {
+     "id": "rv:adjective:2",
+     "label": "Tính từ sau to be",
+     "q": "The results of the test were ______.",
+     "o": [
+      "surprise",
+      "surprisingness",
+      "surprisingly",
+      "surprising"
+     ],
+     "a": 3,
+     "w": "\n• Dấu hiệu: were ______ mô tả the results.\n• Quy tắc: Sau to be (kèm very, especially…) để mô tả chủ ngữ thì dùng tính từ.\n• Áp dụng: Kết quả gây ngạc nhiên → “surprising”."
+    },
+    {
+     "id": "rv:adjective:3",
+     "label": "Tính từ sau to be",
+     "q": "It is ______ to back up your data every week.",
+     "o": [
+      "importantly",
+      "import",
+      "importance",
+      "important"
+     ],
+     "a": 3,
+     "w": "\n• Dấu hiệu: It is ______ to V.\n• Quy tắc: Sau to be (kèm very, especially…) để mô tả chủ ngữ thì dùng tính từ.\n• Áp dụng: It is + tính từ + to V → “important”."
+    }
+   ],
+   "originals": {
+    "set2:54": {
+     "w": "\n• Dấu hiệu: Sau “are especially” và trước “for”.\n• Quy tắc: Sau to be (kèm very, especially…) để mô tả chủ ngữ thì dùng tính từ.\n• Áp dụng: Cần tính từ → “helpful”. “help” là động từ/danh từ; “helpless” nghĩa là bất lực.",
+     "q": "Recorded lectures are especially ______ for difficult topics."
+    }
+   }
+  },
+  {
+   "id": "participle",
+   "title": "Phân từ -ed (bị động, cảm xúc)",
+   "tip": "be/feel + V-ed khi chủ ngữ bị tác động hoặc cảm thấy.",
+   "from": [
+    "set2:56"
+   ],
+   "items": [
+    {
+     "id": "rv:participle:1",
+     "label": "Phân từ -ed (bị động, cảm xúc)",
+     "q": "I was ______ in the lecture about smart cities.",
+     "o": [
+      "interests",
+      "interest",
+      "interesting",
+      "interested"
+     ],
+     "a": 3,
+     "w": "\n• Dấu hiệu: I was ______ in.\n• Quy tắc: be/feel + V-ed khi chủ ngữ bị tác động hoặc cảm thấy.\n• Áp dụng: Tôi cảm thấy hứng thú → “interested in”."
+    },
+    {
+     "id": "rv:participle:2",
+     "label": "Phân từ -ed (bị động, cảm xúc)",
+     "q": "She felt ______ after working for ten hours.",
+     "o": [
+      "exhausted",
+      "exhaustion",
+      "exhaust",
+      "exhausting"
+     ],
+     "a": 0,
+     "w": "\n• Dấu hiệu: She felt ______.\n• Quy tắc: be/feel + V-ed khi chủ ngữ bị tác động hoặc cảm thấy.\n• Áp dụng: Cảm giác của người → V-ed “exhausted”."
+    },
+    {
+     "id": "rv:participle:3",
+     "label": "Phân từ -ed (bị động, cảm xúc)",
+     "q": "The delivery was ______ by heavy rain.",
+     "o": [
+      "delaying",
+      "delay",
+      "delayed",
+      "delays"
+     ],
+     "a": 2,
+     "w": "\n• Dấu hiệu: was ______ by.\n• Quy tắc: be/feel + V-ed khi chủ ngữ bị tác động hoặc cảm thấy.\n• Áp dụng: Bị động: be + V3 + by → “delayed”."
+    }
+   ],
+   "originals": {
+    "set2:56": {
+     "w": "\n• Dấu hiệu: Có “are … by”: câu bị động.\n• Quy tắc: be/feel + V-ed khi chủ ngữ bị tác động hoặc cảm thấy.\n• Áp dụng: be + V3 + by → “distracted”. “distracting” mang nghĩa chủ động.",
+     "q": "Some learners are easily ______ by their phones."
+    }
+   }
+  },
+  {
+   "id": "because-despite",
+   "title": "Because / although / despite",
+   "tip": "because, although + mệnh đề; because of, despite + danh từ.",
+   "from": [
+    "set2:57"
+   ],
+   "items": [
+    {
+     "id": "rv:because-despite:1",
+     "label": "Because / although / despite",
+     "q": "______ the heavy traffic, we arrived on time.",
+     "o": [
+      "However",
+      "Despite",
+      "Although",
+      "Because"
+     ],
+     "a": 1,
+     "w": "\n• Dấu hiệu: Sau chỗ trống là cụm danh từ “the heavy traffic”.\n• Quy tắc: because, although + mệnh đề; because of, despite + danh từ.\n• Áp dụng: Cụm danh từ, ý nhượng bộ → “Despite”. “Although” cần mệnh đề."
+    },
+    {
+     "id": "rv:because-despite:2",
+     "label": "Because / although / despite",
+     "q": "______ it was raining, the courier delivered the parcel.",
+     "o": [
+      "However",
+      "Although",
+      "Despite",
+      "Because of"
+     ],
+     "a": 1,
+     "w": "\n• Dấu hiệu: Sau chỗ trống là mệnh đề “it was raining”.\n• Quy tắc: because, although + mệnh đề; because of, despite + danh từ.\n• Áp dụng: Mệnh đề, ý nhượng bộ → “Although”."
+    },
+    {
+     "id": "rv:because-despite:3",
+     "label": "Because / although / despite",
+     "q": "The flight was cancelled ______ the bad weather.",
+     "o": [
+      "because of",
+      "so",
+      "because",
+      "although"
+     ],
+     "a": 0,
+     "w": "\n• Dấu hiệu: Sau chỗ trống là cụm danh từ “the bad weather”.\n• Quy tắc: because, although + mệnh đề; because of, despite + danh từ.\n• Áp dụng: Cụm danh từ, ý nguyên nhân → “because of”."
+    }
+   ],
+   "originals": {
+    "set2:57": {
+     "w": "\n• Dấu hiệu: Phía sau là một mệnh đề (they rarely meet) nêu lý do.\n• Quy tắc: because, although + mệnh đề; because of, despite + danh từ.\n• Áp dụng: “because” + mệnh đề. “despite” đi với danh từ; “unless/so” sai nghĩa.",
+     "q": "Others feel isolated ______ they rarely meet classmates."
+    }
+   }
+  },
+  {
+   "id": "effect-affect",
+   "title": "Effect và affect",
+   "tip": "affect là động từ; effect thường là danh từ.",
+   "from": [
+    "set1:26"
+   ],
+   "items": [
+    {
+     "id": "rv:effect-affect:1",
+     "label": "Effect và affect",
+     "q": "Fuel prices directly ______ delivery costs.",
+     "o": [
+      "affect",
+      "effect",
+      "effective",
+      "effects"
+     ],
+     "a": 0,
+     "w": "\n• Dấu hiệu: Trước chỗ trống là trạng từ directly, sau là tân ngữ.\n• Quy tắc: affect là động từ; effect thường là danh từ.\n• Áp dụng: Cần động từ → “affect”."
+    },
+    {
+     "id": "rv:effect-affect:2",
+     "label": "Effect và affect",
+     "q": "The new rule had a positive ______ on safety.",
+     "o": [
+      "effect",
+      "effective",
+      "affect",
+      "affected"
+     ],
+     "a": 0,
+     "w": "\n• Dấu hiệu: a positive ______ on.\n• Quy tắc: affect là động từ; effect thường là danh từ.\n• Áp dụng: Cần danh từ → “effect”."
+    },
+    {
+     "id": "rv:effect-affect:3",
+     "label": "Effect và affect",
+     "q": "Lack of sleep can badly ______ your memory.",
+     "o": [
+      "affective",
+      "effects",
+      "effect",
+      "affect"
+     ],
+     "a": 3,
+     "w": "\n• Dấu hiệu: can badly ______.\n• Quy tắc: affect là động từ; effect thường là danh từ.\n• Áp dụng: Sau can cần động từ → “affect”."
+    }
+   ],
+   "originals": {
+    "set1:26": {
+     "w": "\n• Dấu hiệu: Sau “a negative” cần một danh từ, phía sau có “on”.\n• Quy tắc: affect là động từ; effect thường là danh từ.\n• Áp dụng: have an effect on → “effect”. “affect” là động từ; “reason/cause” không đi với on.",
+     "q": "It has a negative ______ on their health."
+    }
+   }
+  }
+ ]
+}

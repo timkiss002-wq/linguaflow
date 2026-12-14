@@ -1,0 +1,445 @@
+{
+ "parts": [
+  {
+   "id": "grammar",
+   "title": "Ngữ pháp",
+   "items": [
+    {
+     "id": "set1:1",
+     "label": "Hòa hợp chủ ngữ – động từ",
+     "q": "A number of students ______ waiting outside the library.",
+     "o": [
+      "is",
+      "are",
+      "was",
+      "has been"
+     ],
+     "a": 1,
+     "w": "a number of + danh từ số nhiều → động từ số nhiều."
+    },
+    {
+     "id": "set1:2",
+     "label": "Hòa hợp chủ ngữ – động từ",
+     "q": "The number of cars in this city ______ increased sharply.",
+     "o": [
+      "have",
+      "has",
+      "are",
+      "were"
+     ],
+     "a": 1,
+     "w": "the number of + danh từ số nhiều → động từ số ít."
+    },
+    {
+     "id": "set1:3",
+     "label": "Hòa hợp chủ ngữ – động từ",
+     "q": "Each of the players ______ given a new uniform last week.",
+     "o": [
+      "were",
+      "are",
+      "was",
+      "have been"
+     ],
+     "a": 2,
+     "w": "each of + danh từ số nhiều → số ít; last week → quá khứ."
+    },
+    {
+     "id": "set1:4",
+     "label": "Hòa hợp chủ ngữ – động từ",
+     "q": "Measles ______ a disease that spreads very easily.",
+     "o": [
+      "are",
+      "is",
+      "were",
+      "have been"
+     ],
+     "a": 1,
+     "w": "measles (bệnh sởi) có đuôi -s nhưng là số ít."
+    },
+    {
+     "id": "set1:5",
+     "label": "Hòa hợp chủ ngữ – động từ",
+     "q": "Fifty kilometres ______ too far to walk in one day.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "w": "Khoảng cách được tính như một khối → số ít."
+    },
+    {
+     "id": "set1:6",
+     "label": "Hòa hợp chủ ngữ – động từ",
+     "q": "Neither the teacher nor the students ______ aware of the change yesterday.",
+     "o": [
+      "was",
+      "is",
+      "were",
+      "has been"
+     ],
+     "a": 2,
+     "w": "neither… nor: chia theo chủ ngữ gần động từ nhất."
+    },
+    {
+     "id": "set1:7",
+     "label": "Hòa hợp chủ ngữ – động từ",
+     "q": "Air, which ______ mostly nitrogen, also contains oxygen.",
+     "o": [
+      "are",
+      "is",
+      "have",
+      "were"
+     ],
+     "a": 1,
+     "w": "which thay cho air → số ít."
+    },
+    {
+     "id": "set1:8",
+     "label": "Hòa hợp chủ ngữ – động từ",
+     "q": "A great deal of time ______ spent on data cleaning.",
+     "o": [
+      "are",
+      "were",
+      "is",
+      "have been"
+     ],
+     "a": 2,
+     "w": "a great deal of + danh từ không đếm được → số ít."
+    },
+    {
+     "id": "set1:9",
+     "label": "Hòa hợp chủ ngữ – động từ",
+     "q": "The young ______ often more comfortable with new technology.",
+     "o": [
+      "is",
+      "are",
+      "was",
+      "has"
+     ],
+     "a": 1,
+     "w": "the + tính từ chỉ một nhóm người → số nhiều."
+    },
+    {
+     "id": "set1:10",
+     "label": "Hòa hợp chủ ngữ – động từ",
+     "q": "My brother, as well as my parents, ______ football.",
+     "o": [
+      "like",
+      "likes",
+      "are liking",
+      "have liked"
+     ],
+     "a": 1,
+     "w": "as well as không làm đổi số của chủ ngữ chính."
+    }
+   ]
+  },
+  {
+   "id": "vocab",
+   "title": "Từ vựng",
+   "items": [
+    {
+     "id": "set1:11",
+     "label": "Từ gần nghĩa nhất",
+     "q": "It is ESSENTIAL to save your work regularly.",
+     "o": [
+      "optional",
+      "crucial",
+      "minor",
+      "rare"
+     ],
+     "a": 1,
+     "w": "essential = crucial: rất quan trọng."
+    },
+    {
+     "id": "set1:12",
+     "label": "Từ gần nghĩa nhất",
+     "q": "Teachers should KEEP AN EYE ON students during the trip.",
+     "o": [
+      "ignore",
+      "supervise",
+      "invite",
+      "punish"
+     ],
+     "a": 1,
+     "w": "keep an eye on = supervise: trông chừng."
+    },
+    {
+     "id": "set1:13",
+     "label": "Từ gần nghĩa nhất",
+     "q": "The new policy may ALLEVIATE traffic congestion.",
+     "o": [
+      "reduce",
+      "worsen",
+      "measure",
+      "cause"
+     ],
+     "a": 0,
+     "w": "alleviate = reduce: làm giảm bớt."
+    },
+    {
+     "id": "set1:14",
+     "label": "Từ gần nghĩa nhất",
+     "q": "The company has seen RAPID growth.",
+     "o": [
+      "slow",
+      "steady",
+      "swift",
+      "uneven"
+     ],
+     "a": 2,
+     "w": "rapid = swift: nhanh."
+    },
+    {
+     "id": "set1:15",
+     "label": "Từ gần nghĩa nhất",
+     "q": "There is no PLAUSIBLE explanation for the error.",
+     "o": [
+      "believable",
+      "simple",
+      "official",
+      "recent"
+     ],
+     "a": 0,
+     "w": "plausible = believable: hợp lý, đáng tin."
+    },
+    {
+     "id": "set1:16",
+     "label": "Từ trái nghĩa nhất",
+     "q": "The results were CONSISTENT across all tests.",
+     "o": [
+      "stable",
+      "contradictory",
+      "accurate",
+      "similar"
+     ],
+     "a": 1,
+     "w": "consistent (nhất quán) ≠ contradictory (mâu thuẫn)."
+    },
+    {
+     "id": "set1:17",
+     "label": "Từ trái nghĩa nhất",
+     "q": "Fuel prices SOARED last year.",
+     "o": [
+      "rose",
+      "plummeted",
+      "doubled",
+      "varied"
+     ],
+     "a": 1,
+     "w": "soar (tăng vọt) ≠ plummet (lao dốc)."
+    },
+    {
+     "id": "set1:18",
+     "label": "Từ trái nghĩa nhất",
+     "q": "The instructions were AMBIGUOUS.",
+     "o": [
+      "unclear",
+      "lengthy",
+      "explicit",
+      "strange"
+     ],
+     "a": 2,
+     "w": "ambiguous (mơ hồ) ≠ explicit (rõ ràng)."
+    },
+    {
+     "id": "set1:19",
+     "label": "Từ trái nghĩa nhất",
+     "q": "She is RELUCTANT to join the project.",
+     "o": [
+      "eager",
+      "unwilling",
+      "afraid",
+      "slow"
+     ],
+     "a": 0,
+     "w": "reluctant (miễn cưỡng) ≠ eager (háo hức)."
+    },
+    {
+     "id": "set1:20",
+     "label": "Từ trái nghĩa nhất",
+     "q": "The data set is INCOMPLETE.",
+     "o": [
+      "partial",
+      "comprehensive",
+      "outdated",
+      "raw"
+     ],
+     "a": 1,
+     "w": "incomplete (thiếu) ≠ comprehensive (đầy đủ, toàn diện)."
+    }
+   ]
+  },
+  {
+   "id": "cloze",
+   "title": "Điền từ",
+   "passageTitle": "Time management",
+   "passage": "Good time management is a skill that many students need to (21) ______. Those who plan their week in advance are usually able to (22) ______ deadlines without stress. They break large tasks into smaller (23) ______ and decide which ones are the most urgent. (24) ______, they leave some free time for unexpected problems. Students (25) ______ ignore this habit often end up studying late at night, which has a negative (26) ______ on their health.",
+   "items": [
+    {
+     "id": "set1:21",
+     "label": "Điền từ",
+     "q": "(21)",
+     "o": [
+      "develop",
+      "make",
+      "do",
+      "rise"
+     ],
+     "a": 0,
+     "w": "develop a skill: rèn kỹ năng."
+    },
+    {
+     "id": "set1:22",
+     "label": "Điền từ",
+     "q": "(22)",
+     "o": [
+      "reach",
+      "meet",
+      "take",
+      "arrive"
+     ],
+     "a": 1,
+     "w": "meet a deadline: kịp hạn."
+    },
+    {
+     "id": "set1:23",
+     "label": "Điền từ",
+     "q": "(23)",
+     "o": [
+      "steps",
+      "sizes",
+      "amounts",
+      "levels"
+     ],
+     "a": 0,
+     "w": "break a task into steps: chia việc thành từng bước."
+    },
+    {
+     "id": "set1:24",
+     "label": "Điền từ",
+     "q": "(24)",
+     "o": [
+      "However",
+      "Instead",
+      "In addition",
+      "Otherwise"
+     ],
+     "a": 2,
+     "w": "in addition: thêm một ý cùng chiều."
+    },
+    {
+     "id": "set1:25",
+     "label": "Điền từ",
+     "q": "(25)",
+     "o": [
+      "whom",
+      "who",
+      "which",
+      "whose"
+     ],
+     "a": 1,
+     "w": "who thay cho người, làm chủ ngữ."
+    },
+    {
+     "id": "set1:26",
+     "label": "Điền từ",
+     "q": "(26)",
+     "o": [
+      "effect",
+      "affect",
+      "reason",
+      "cause"
+     ],
+     "a": 0,
+     "w": "have an effect on; affect là động từ."
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "title": "Đọc hiểu",
+   "passageTitle": "Urban Expansion and Natural Ecosystems",
+   "passage": "A. Cities are growing faster than at any time in history. As roads and housing spread into the countryside, large natural areas are divided into small, separate patches. Scientists call this process habitat fragmentation. Animals living in these patches often struggle to find food or mates, and small populations can disappear within a few generations.\n\nB. Fragmentation cannot be reversed easily, but its effects can be mitigated. One approach is to build wildlife corridors, strips of vegetation that link isolated patches. In several countries, bridges covered with plants now allow animals to cross busy highways safely. Corridors are not a complete solution, however. They are costly, and they may also help invasive species to spread.",
+   "items": [
+    {
+     "id": "set1:27",
+     "label": "Từ vựng trong bài",
+     "q": "The word \"mitigated\" in paragraph B is closest in meaning to",
+     "o": [
+      "intensified",
+      "alleviated",
+      "ignored",
+      "identified"
+     ],
+     "a": 1,
+     "w": "mitigate = alleviate: giảm nhẹ."
+    },
+    {
+     "id": "set1:28",
+     "label": "Từ vựng trong bài",
+     "q": "The word \"isolated\" in paragraph B is closest in meaning to",
+     "o": [
+      "protected",
+      "separated",
+      "crowded",
+      "fertile"
+     ],
+     "a": 1,
+     "w": "isolated = separated: bị tách biệt."
+    },
+    {
+     "id": "set1:29",
+     "label": "TRUE / FALSE / NOT GIVEN",
+     "q": "Habitat fragmentation occurs when natural land is split into smaller areas.",
+     "o": [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "a": 0,
+     "w": "Đoạn A: large natural areas are divided into small, separate patches."
+    },
+    {
+     "id": "set1:30",
+     "label": "TRUE / FALSE / NOT GIVEN",
+     "q": "Wildlife corridors are cheaper than creating new nature reserves.",
+     "o": [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "a": 2,
+     "w": "Bài chỉ nói hành lang tốn kém, không so sánh với khu bảo tồn."
+    },
+    {
+     "id": "set1:31",
+     "label": "TRUE / FALSE / NOT GIVEN",
+     "q": "Corridors solve all the problems caused by fragmentation.",
+     "o": [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "a": 1,
+     "w": "Đoạn B: Corridors are not a complete solution."
+    },
+    {
+     "id": "set1:32",
+     "label": "Ý chính",
+     "q": "What is the main idea of the passage?",
+     "o": [
+      "Cities should stop growing.",
+      "Urban growth breaks up habitats, and corridors can partly reduce the damage.",
+      "Highway bridges are dangerous for animals.",
+      "Invasive species are the main cause of extinction."
+     ],
+     "a": 1,
+     "w": "Gồm cả vấn đề (đoạn A) và giải pháp có giới hạn (đoạn B)."
+    }
+   ]
+  }
+ ]
+}

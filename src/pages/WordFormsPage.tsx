@@ -13,13 +13,16 @@ import { useVocabulary } from '@/features/vocabulary/api';
 import { useWordFamilies, useWordFamilyIndex } from '@/features/wordforms/api';
 import { ExerciseSession } from '@/features/wordforms/ExerciseSession';
 import { FamilyGrid } from '@/features/wordforms/FamilyGrid';
+import { FamilyReview } from '@/features/wordforms/FamilyReview';
+import { FamilyTable } from '@/features/wordforms/FamilyTable';
 import { RulesGuide } from '@/features/wordforms/RulesGuide';
 import { buildItems, EXERCISES, selectFamilies, type ExerciseKind } from '@/features/wordforms/session';
 import { WeakSpots } from '@/features/wordforms/WeakSpots';
 import { cn } from '@/lib/utils';
-import { TRAP_INFO } from '@/lib/wordforms';
+import { TRAP_INFO, type Family } from '@/lib/wordforms';
 
 const TABS = [
+  { id: 'table', label: 'Bảng tổng hợp' },
   { id: 'practice', label: 'Practice' },
   { id: 'families', label: 'Families' },
   { id: 'rules', label: 'Rules & traps' },
@@ -30,11 +33,12 @@ export default function WordFormsPage() {
   const index = useWordFamilyIndex();
   const vocab = useVocabulary();
   const [params, setParams] = useSearchParams();
-  const tab = TABS.some((t) => t.id === params.get('tab')) ? params.get('tab')! : 'practice';
+  const tab = TABS.some((t) => t.id === params.get('tab')) ? params.get('tab')! : 'table';
   const [source, setSource] = useState<'all' | 'notebook'>('all');
   const [trap, setTrap] = useState('');
   const [running, setRunning] = useState<{ kind: ExerciseKind; seed: number } | null>(null);
   const [q, setQ] = useState('');
+  const [reviewing, setReviewing] = useState<Family[] | null>(null);
 
   const notebookTerms = useMemo(() => vocab.data?.filter((w) => w.language === 'en').map((w) => w.term), [vocab.data]);
   const pool = useMemo(
@@ -44,6 +48,8 @@ export default function WordFormsPage() {
 
   if (families.isError) return <ErrorState error={families.error} onRetry={() => families.refetch()} />;
   if (!families.data || !index) return <Skeleton className="h-96" />;
+
+  if (reviewing) return <FamilyReview families={reviewing} index={index} onExit={() => setReviewing(null)} />;
 
   if (running) {
     const items = buildItems(running.kind, pool, running.seed);
@@ -77,6 +83,8 @@ export default function WordFormsPage() {
           </button>
         ))}
       </div>
+
+      {tab === 'table' && <FamilyTable families={families.data} onReview={setReviewing} />}
 
       {tab === 'practice' && (
         <div className="space-y-5">

@@ -1,4 +1,5 @@
 import { NavLink, useLocation } from 'react-router-dom';
+import { TypingSoundButton } from '@/features/profile/TypingSoundButton';
 import { cn } from '@/lib/utils';
 import { sectionFor, SECTIONS, tabFor } from './nav';
 import { TodayChip } from './TodayMini';
@@ -35,6 +36,7 @@ export function TopBar() {
           <p className="flex-1 text-sm font-semibold">{section?.label ?? ''}</p>
         )}
         <div className="flex shrink-0 items-center gap-3">
+          <TypingSoundButton />
           <span className="hidden sm:block">
             <TodayChip />
           </span>

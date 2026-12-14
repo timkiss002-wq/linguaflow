@@ -1,4 +1,4 @@
-import { BookA, GraduationCap, MessagesSquare, Sun, X, type LucideIcon } from 'lucide-react';
+import { BookA, GraduationCap, Languages, type LucideIcon, MessagesSquare, Sun, X } from 'lucide-react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import { Logo, LogoMark } from '@/components/Logo';
 import { Button } from '@/components/ui/button';
@@ -30,6 +30,7 @@ const ZH: SiteConfig = {
   items: [
     { to: '/zh', label: 'Hôm nay', hint: 'Ôn từ đến hạn và học từ mới', icon: Sun, end: true },
     { to: '/zh/tu-vung', label: 'Từ vựng', hint: 'Danh sách HSK4 – HSK6', icon: BookA, end: false },
+    { to: '/zh/ngu-phap', label: 'Ngữ pháp', hint: 'Ngữ pháp HSK4 và sắp xếp câu', icon: Languages, end: false },
     { to: '/zh/hskk', label: 'HSKK', hint: 'Ôn luyện nói HSKK: 1 phút gợi ý + 7 phút gõ bài', icon: MessagesSquare, end: false },
   ],
   focus: [
