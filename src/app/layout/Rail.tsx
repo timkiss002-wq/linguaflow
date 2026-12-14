@@ -30,45 +30,64 @@ const ITEMS: Item[] = [
 
 const under = (path: string, prefix: string) => path === prefix || path.startsWith(`${prefix}/`);
 
-/** Desktop main menu: a wide sidebar, one labelled row per place with its own colour, the account at the bottom. */
-export function Rail() {
-  const { pathname } = useLocation();
-  const due = useDueToday();
+export interface RailItem {
+  to: string;
+  label: string;
+  icon: LucideIcon;
+  tile: string;
+  on: boolean;
+  hint?: string;
+  badge?: number;
+  badgeTitle?: string;
+}
+
+/** The desktop sidebar shared by the three sites: logo, site switch, one labelled row per place with its own colour, the account at the bottom. */
+export function RailFrame({ home, items, label, testId }: { home: string; items: RailItem[]; label: string; testId: string }) {
   return (
-    <aside className="fixed inset-y-0 left-0 z-40 hidden w-60 flex-col border-r bg-card px-3 py-4 lg:flex" data-testid="rail">
-      <Logo to="/dashboard" className="mb-3 px-2" />
+    <aside className="fixed inset-y-0 left-0 z-40 hidden w-60 flex-col border-r bg-card px-3 py-4 lg:flex" data-testid={testId}>
+      <Logo to={home} className="mb-3 px-2" />
       <div className="mb-3 px-1">
         <SiteSwitch />
       </div>
-      <nav aria-label="Menu chính" className="flex-1 space-y-0.5 overflow-y-auto">
-        {ITEMS.map((s) => {
-          const on = [s.to, ...(s.also ?? [])].some((p) => under(pathname, p));
-          return (
-            <Link
-              key={s.to}
-              to={s.to}
-              aria-current={on ? 'page' : undefined}
-              className={cn(
-                'flex items-center gap-3 rounded-xl px-2 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
-                on ? 'bg-accent font-semibold text-accent-foreground' : 'text-foreground/80 hover:bg-muted hover:text-foreground',
-              )}
-            >
-              <span className={cn('flex size-8 shrink-0 items-center justify-center rounded-lg', s.tile)}>
-                <s.icon className="size-4" aria-hidden />
+      <nav aria-label={label} className="flex-1 space-y-0.5 overflow-y-auto">
+        {items.map((s) => (
+          <Link
+            key={s.to}
+            to={s.to}
+            title={s.hint}
+            aria-current={s.on ? 'page' : undefined}
+            className={cn(
+              'flex items-center gap-3 rounded-xl px-2 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
+              s.on ? 'bg-accent font-semibold text-accent-foreground' : 'text-foreground/80 hover:bg-muted hover:text-foreground',
+            )}
+          >
+            <span className={cn('flex size-8 shrink-0 items-center justify-center rounded-lg', s.tile)}>
+              <s.icon className="size-4" aria-hidden />
+            </span>
+            <span className="flex-1">{s.label}</span>
+            {!!s.badge && (
+              <span className="min-w-5 rounded-full bg-primary px-1.5 text-center text-xs font-semibold text-primary-foreground tabular-nums" title={s.badgeTitle}>
+                {s.badge}
               </span>
-              <span className="flex-1">{s.label}</span>
-              {s.to === '/review' && !!due && (
-                <span className="min-w-5 rounded-full bg-primary px-1.5 text-center text-xs font-semibold text-primary-foreground tabular-nums" title={`${due} thẻ cần ôn hôm nay`}>
-                  {due}
-                </span>
-              )}
-            </Link>
-          );
-        })}
+            )}
+          </Link>
+        ))}
       </nav>
       <div className="mt-2 rounded-xl border">
         <UserMenu />
       </div>
     </aside>
   );
+}
+
+/** Desktop main menu of the English site. */
+export function Rail() {
+  const { pathname } = useLocation();
+  const due = useDueToday();
+  const items = ITEMS.map((s) => ({
+    ...s,
+    on: [s.to, ...(s.also ?? [])].some((p) => under(pathname, p)),
+    ...(s.to === '/review' && due ? { badge: due, badgeTitle: `${due} thẻ cần ôn hôm nay` } : {}),
+  }));
+  return <RailFrame home="/dashboard" items={items} label="Menu chính" testId="rail" />;
 }

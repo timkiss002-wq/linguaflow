@@ -1,7 +1,7 @@
-import { ArrowRight, BookOpen, CheckCircle2, RotateCcw } from 'lucide-react';
+import { ArrowRight, BookOpen, CheckCircle2, GraduationCap, RotateCcw } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { ErrorState } from '@/components/ErrorState';
-import { PageHeader } from '@/components/PageHeader';
+import { PageBanner } from '@/features/hub/Hub';
 import { ProgressRing } from '@/components/ProgressRing';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
@@ -31,9 +31,12 @@ export default function KoCoursePage() {
 
   return (
     <div className="space-y-6">
-      <PageHeader
+      <PageBanner
+        icon={GraduationCap}
+        tone="violet"
         title="Tiếng Hàn sơ cấp 1"
         description="30 bài (≈ giáo trình 1A–1B), mỗi bài 3 phần ~15–20 phút: từ vựng → ngữ pháp → hội thoại & câu. Mỗi ngày: ôn từ đến hạn trước, rồi học một phần. Chọn bài nào cũng được."
+        aside={`Đã xong ${finished}/${COURSE.length} bài`}
       />
       {hangulLeft > 0 && (
         <p className="rounded-lg bg-warning/10 px-3 py-2 text-sm">
@@ -41,7 +44,7 @@ export default function KoCoursePage() {
         </p>
       )}
       <div className="grid gap-4 md:grid-cols-2">
-        <Card className="flex flex-col gap-4 p-6">
+        <Card className="flex flex-col gap-4 rounded-2xl p-5">
           <div className="flex items-start gap-4">
             <ProgressRing value={words.length - due} max={Math.max(1, words.length)} size={72}>
               <RotateCcw className="size-5 text-primary" />
@@ -61,7 +64,7 @@ export default function KoCoursePage() {
             </Button>
           )}
         </Card>
-        <Card className="flex flex-col gap-4 p-6">
+        <Card className="flex flex-col gap-4 rounded-2xl p-5">
           <div className="flex items-start gap-4">
             <ProgressRing value={finished} max={COURSE.length} size={72}>
               <span className="text-sm font-semibold tabular-nums">
@@ -86,7 +89,7 @@ export default function KoCoursePage() {
         </Card>
       </div>
 
-      <Card className="p-0">
+      <Card className="overflow-hidden rounded-2xl p-0">
         <h2 className="flex items-center gap-2 border-b px-4 py-3 font-semibold">
           <BookOpen className="size-4" aria-hidden /> Các bài học
         </h2>
@@ -96,7 +99,7 @@ export default function KoCoursePage() {
             return (
               <li key={l.n}>
                 <Link to={`/ko/so-cap/bai-${l.n}`} className="flex items-center gap-4 px-4 py-3 hover:bg-accent/40">
-                  <span className={cn('flex size-8 shrink-0 items-center justify-center rounded-full text-sm font-semibold', all ? 'bg-success/15 text-success' : l.n === next?.n ? 'bg-primary text-primary-foreground' : 'bg-muted text-muted-foreground')}>
+                  <span className={cn('flex size-10 shrink-0 items-center justify-center rounded-xl text-sm font-bold', all ? 'bg-success/15 text-success' : l.n === next?.n ? 'bg-primary text-primary-foreground' : 'bg-violet-100 text-violet-700 dark:bg-violet-500/20 dark:text-violet-200')}>
                     {all ? <CheckCircle2 className="size-4" /> : l.n}
                   </span>
                   <span className="min-w-0 flex-1">

@@ -1,16 +1,21 @@
-import { ArrowRight, CheckCircle2, Lock, RotateCcw } from 'lucide-react';
+import { ArrowRight, BookA, CheckCircle2, GraduationCap, Layers, Lock, RotateCcw } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { ErrorState } from '@/components/ErrorState';
-import { PageHeader } from '@/components/PageHeader';
-import { ProgressRing } from '@/components/ProgressRing';
 import { Button } from '@/components/ui/button';
-import { Card } from '@/components/ui/card';
 import { Skeleton } from '@/components/ui/skeleton';
+import { Bar, HubHeader, TaskRow } from '@/features/hub/Hub';
 import { useKoCards } from '@/features/ko/api';
+import { FeatureTiles, type Tile } from '@/features/path/FeatureTiles';
 import { localDay } from '@/lib/hsk/plan';
-import { isCourseId } from '@/lib/ko/course';
+import { COURSE_WORDS, isCourseId } from '@/lib/ko/course';
 import { ITEMS, LESSONS, lessonItems } from '@/lib/ko/hangul';
 import { cn } from '@/lib/utils';
+
+const TILES: Tile[] = [
+  { to: '/ko/so-cap', label: 'Sơ cấp 1', note: '30 bài', icon: GraduationCap, bg: 'from-violet-500 to-violet-700' },
+  { to: '/ko/bang-chu-cai', label: 'Bảng chữ', note: 'Hangul và cách đọc', icon: BookA, bg: 'from-sky-500 to-sky-700' },
+  { to: '/ko/so-cap/on', label: 'Ôn từ sơ cấp', note: 'Từ đã học trong bài', icon: Layers, bg: 'from-amber-600 to-orange-700' },
+];
 
 /** Korean "Hôm nay": review what is due, then the next Hangul lesson (each lesson opens when the one before is learnt). */
 export default function KoHomePage() {
@@ -28,113 +33,114 @@ export default function KoHomePage() {
   const nextLesson = LESSONS.find((l) => !lessonDone(l.n));
   const mastered = hangul.filter((c) => c.status === 'mastered').length;
 
+  const reviewDone = due.length === 0;
+  const words = cards.data.length - hangul.length;
+
   return (
-    <div className="space-y-6">
-      <PageHeader title="Tiếng Hàn · Hangul" description="Học bảng chữ cái từ con số 0: 8 bài ngắn, mỗi bài luyện 4 bước (nghe, nhìn chữ, gõ, ghép khối) rồi ôn lại theo lặp lại ngắt quãng." />
+    <div className="grid grid-cols-[minmax(0,1fr)] items-start gap-5 xl:grid-cols-[minmax(0,1fr)_340px]">
+      <div className="min-w-0 space-y-5">
+        <HubHeader chip={<><GraduationCap className="size-4" aria-hidden /> {hangul.length}/{ITEMS.length} chữ Hangul</>} />
+        <FeatureTiles tiles={TILES} />
 
-      <div className="grid gap-4 md:grid-cols-2">
-        <Card className="flex flex-col gap-4 p-6" data-testid="ko-review">
-          <div className="flex items-start gap-4">
-            <ProgressRing value={reviewedToday} max={Math.max(1, reviewedToday + due.length)} size={72}>
-              <RotateCcw className="size-5 text-primary" />
-            </ProgressRing>
-            <div>
-              <h2 className="text-lg font-semibold">Ôn tập</h2>
-              <p className="text-sm text-muted-foreground">
-                {due.length ? `${due.length} chữ đến hạn ôn` : 'Không còn chữ nào đến hạn.'}
-                {reviewedToday ? ` · đã ôn ${reviewedToday} hôm nay` : ''}
+        <section className="space-y-4 rounded-2xl border bg-card p-4 shadow-soft sm:p-5" aria-labelledby="ko-today">
+          <h2 id="ko-today" className="text-lg font-bold">
+            Kế hoạch hôm nay
+          </h2>
+
+          <TaskRow testId="ko-review" icon={RotateCcw} tone="amber" area="Ôn tập · làm trước" title="Ôn chữ đến hạn" done={reviewDone && hangul.length > 0} next={!reviewDone}>
+            <p className="mt-1 text-sm text-muted-foreground">
+              {due.length ? `${due.length} chữ đến hạn ôn` : hangul.length ? 'Không còn chữ nào đến hạn.' : 'Học bài 1 để bắt đầu.'}
+              {reviewedToday ? ` · đã ôn ${reviewedToday} hôm nay` : ''}
+            </p>
+            {!reviewDone && (
+              <Button asChild size="sm" className="mt-3">
+                <Link to="/ko/hoc/on">
+                  Ôn {due.length} chữ <ArrowRight />
+                </Link>
+              </Button>
+            )}
+          </TaskRow>
+
+          {nextLesson ? (
+            <TaskRow testId="ko-next" icon={BookA} tone="teal" area="Bảng chữ cái · bài mới" title={`Bài ${nextLesson.n}: ${nextLesson.title}`} done={false} next={reviewDone}>
+              <p className="mt-1 text-sm text-muted-foreground">{nextLesson.intro}</p>
+              <p className="mt-2 rounded-lg bg-muted/60 px-3 py-2 text-2xl tracking-wide" lang="ko">
+                {lessonItems(nextLesson.n)
+                  .map((i) => i.text)
+                  .join(' ')}
               </p>
-            </div>
-          </div>
-          {due.length > 0 ? (
-            <Button asChild size="lg" className="mt-auto">
-              <Link to="/ko/hoc/on">
-                Ôn {due.length} chữ <ArrowRight />
-              </Link>
-            </Button>
+              <Button asChild size="sm" className="mt-3" variant={reviewDone ? 'default' : 'outline'}>
+                <Link to={`/ko/hoc/bai-${nextLesson.n}`}>
+                  Học bài {nextLesson.n} <ArrowRight />
+                </Link>
+              </Button>
+            </TaskRow>
           ) : (
-            <p className="mt-auto rounded-lg bg-success/10 px-3 py-2 text-sm text-success">{hangul.length ? 'Xong phần ôn hôm nay.' : 'Học bài 1 để bắt đầu.'}</p>
+            <TaskRow testId="ko-next" icon={GraduationCap} tone="violet" area="Sơ cấp 1" title="Đã học xong 8 bài Hangul" done={false} next={reviewDone}>
+              <p className="mt-1 text-sm text-muted-foreground">Học tiếp sơ cấp 1 mỗi ngày 15–20 phút.</p>
+              <Button asChild size="sm" className="mt-3" variant={reviewDone ? 'default' : 'outline'}>
+                <Link to="/ko/so-cap">
+                  Mở sơ cấp 1 <ArrowRight />
+                </Link>
+              </Button>
+            </TaskRow>
           )}
-        </Card>
+        </section>
 
-        <Card className="flex flex-col gap-4 p-6" data-testid="ko-next">
-          <div className="flex items-start gap-4">
-            <ProgressRing value={hangul.length} max={ITEMS.length} size={72}>
-              <span className="text-sm font-semibold tabular-nums">
-                {hangul.length}/{ITEMS.length}
-              </span>
-            </ProgressRing>
-            <div>
-              <h2 className="text-lg font-semibold">{nextLesson ? `Bài ${nextLesson.n}: ${nextLesson.title}` : 'Đã học xong 8 bài'}</h2>
-              <p className="text-sm text-muted-foreground">{nextLesson ? nextLesson.intro : `Thuộc chắc ${mastered} chữ. Tiếp tục ôn mỗi ngày.`}</p>
-              {nextLesson && (
-                <p className="mt-1 text-2xl tracking-wide" lang="ko">
-                  {lessonItems(nextLesson.n)
-                    .map((i) => i.text)
-                    .join(' ')}
-                </p>
-              )}
-            </div>
-          </div>
-          {nextLesson && (
-            <Button asChild size="lg" className="mt-auto" variant={due.length ? 'outline' : 'default'}>
-              <Link to={`/ko/hoc/bai-${nextLesson.n}`}>
-                Học bài {nextLesson.n} <ArrowRight />
-              </Link>
-            </Button>
-          )}
-        </Card>
+        <section className="overflow-hidden rounded-2xl border bg-card shadow-soft" aria-labelledby="ko-lessons">
+          <h2 id="ko-lessons" className="border-b px-4 py-3 font-bold">
+            Các bài bảng chữ cái
+          </h2>
+          <ol className="divide-y">
+            {LESSONS.map((l) => {
+              const items = lessonItems(l.n);
+              const learnt = items.filter((i) => byId.has(i.id)).length;
+              const done = learnt === items.length;
+              const open = done || l.n === nextLesson?.n;
+              return (
+                <li key={l.n} className={cn('flex items-center gap-3 px-4 py-3', !open && 'opacity-60')}>
+                  <span className={cn('flex size-10 shrink-0 items-center justify-center rounded-xl text-sm font-bold', done ? 'bg-success/15 text-success' : open ? 'bg-primary text-primary-foreground' : 'bg-muted text-muted-foreground')}>
+                    {done ? <CheckCircle2 className="size-5" /> : open ? l.n : <Lock className="size-4" />}
+                  </span>
+                  <span className="min-w-0 flex-1">
+                    <span className="block font-semibold">
+                      Bài {l.n}: {l.title}
+                    </span>
+                    <span className="block truncate text-lg" lang="ko">
+                      {items.map((i) => i.text).join(' ')}
+                    </span>
+                  </span>
+                  <span className="text-xs tabular-nums text-muted-foreground">
+                    {learnt}/{items.length}
+                  </span>
+                  {open && (
+                    <Button asChild size="sm" variant={done ? 'ghost' : 'default'}>
+                      <Link to={`/ko/hoc/bai-${l.n}`}>{done ? 'Học lại' : 'Học'}</Link>
+                    </Button>
+                  )}
+                </li>
+              );
+            })}
+          </ol>
+        </section>
       </div>
 
-      <Card className="flex flex-wrap items-center justify-between gap-3 border-primary/30 bg-primary/5 p-5">
-        <div>
-          <h2 className="font-semibold">Sơ cấp 1 · 30 bài</h2>
-          <p className="text-sm text-muted-foreground">{nextLesson ? 'Học xong Hangul rồi chuyển sang đây: từ vựng, ngữ pháp, hội thoại.' : 'Đã xong Hangul — học tiếp sơ cấp 1 mỗi ngày 15–20 phút.'}</p>
-        </div>
-        <Button asChild variant={nextLesson ? 'outline' : 'default'}>
-          <Link to="/ko/so-cap">
-            Mở sơ cấp 1 <ArrowRight />
-          </Link>
-        </Button>
-      </Card>
-
-      <Card className="p-0">
-        <h2 className="border-b px-4 py-3 font-semibold">Các bài học</h2>
-        <ol className="divide-y">
-          {LESSONS.map((l) => {
-            const items = lessonItems(l.n);
-            const learnt = items.filter((i) => byId.has(i.id)).length;
-            const done = learnt === items.length;
-            const open = done || l.n === nextLesson?.n;
-            return (
-              <li key={l.n} className={cn('flex items-center gap-4 px-4 py-3', !open && 'opacity-60')}>
-                <span className={cn('flex size-8 shrink-0 items-center justify-center rounded-full text-sm font-semibold', done ? 'bg-success/15 text-success' : open ? 'bg-primary text-primary-foreground' : 'bg-muted text-muted-foreground')}>
-                  {done ? <CheckCircle2 className="size-4" /> : open ? l.n : <Lock className="size-3.5" />}
-                </span>
-                <span className="min-w-0 flex-1">
-                  <span className="block font-medium">
-                    Bài {l.n}: {l.title}
-                  </span>
-                  <span className="block truncate text-lg" lang="ko">
-                    {items.map((i) => i.text).join(' ')}
-                  </span>
-                </span>
-                <span className="text-xs tabular-nums text-muted-foreground">
-                  {learnt}/{items.length}
-                </span>
-                {open && (
-                  <Button asChild size="sm" variant={done ? 'ghost' : 'default'}>
-                    <Link to={`/ko/hoc/bai-${l.n}`}>{done ? 'Học lại' : 'Học'}</Link>
-                  </Button>
-                )}
-              </li>
-            );
-          })}
-        </ol>
-      </Card>
-      <p className="text-xs text-muted-foreground">
-        Gõ chữ Hàn: cài bàn phím Korean (Windows: Cài đặt → Ngôn ngữ → thêm 한국어, chuyển bằng Win + Space, phím Right Alt đổi Hàn/Anh) hoặc dùng bàn phím trên màn hình trong bài.
-      </p>
+      <aside className="space-y-5">
+        <section className="rounded-2xl border bg-card p-5 shadow-soft" aria-label="Tiến độ">
+          <p className="flex items-baseline gap-2">
+            <span className="text-4xl font-bold tabular-nums">{Math.floor((hangul.length / ITEMS.length) * 100)}%</span>
+            <span className="text-sm text-muted-foreground">bảng chữ Hangul</span>
+          </p>
+          <div className="mt-4 space-y-3">
+            <Bar label="Chữ Hangul" note={`${hangul.length}/${ITEMS.length}`} value={hangul.length} max={ITEMS.length} />
+            <Bar label="Đã thuộc chắc" note={`${mastered}/${ITEMS.length}`} value={mastered} max={ITEMS.length} bar="bg-warm" />
+            <Bar label="Từ vựng sơ cấp 1" note={`${words}/${COURSE_WORDS.length}`} value={words} max={COURSE_WORDS.length} bar="bg-violet-500" />
+          </div>
+        </section>
+        <p className="rounded-2xl border bg-muted/40 p-4 text-xs text-muted-foreground">
+          Gõ chữ Hàn: cài bàn phím Korean (Windows: Cài đặt → Ngôn ngữ → thêm 한국어, chuyển bằng Win + Space, phím Right Alt đổi Hàn/Anh) hoặc dùng bàn phím trên màn hình trong bài.
+        </p>
+      </aside>
     </div>
   );
 }

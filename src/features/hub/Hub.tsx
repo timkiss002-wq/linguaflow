@@ -1,0 +1,86 @@
+import { CheckCircle2, Circle, type LucideIcon } from 'lucide-react';
+import type { ReactNode } from 'react';
+import { useProfile } from '@/features/profile/api';
+import { TONE, type Tone } from '@/lib/ui/tones';
+import { cn } from '@/lib/utils';
+import { greeting } from './greeting';
+
+/** The pieces the home and list pages of all three sites are built from, so EN, 中文 and 한국어 look like one app. */
+
+export function HubHeader({ chip }: { chip?: ReactNode }) {
+  const name = useProfile().data?.display_name;
+  const date = new Date().toLocaleDateString('vi-VN', { weekday: 'long', day: 'numeric', month: 'long' });
+  return (
+    <header className="flex flex-wrap items-end justify-between gap-3">
+      <div>
+        <p className="text-sm text-muted-foreground first-letter:uppercase">{date}</p>
+        <h1 className="mt-0.5 text-2xl font-bold tracking-tight sm:text-3xl">{name ? `${greeting(new Date().getHours())}, ${name}` : 'Hôm nay'}</h1>
+      </div>
+      {chip && <p className="inline-flex items-center gap-1.5 rounded-full bg-warm-soft px-3 py-1 text-sm font-semibold text-warm-foreground">{chip}</p>}
+    </header>
+  );
+}
+
+const BANNER = {
+  teal: { box: 'border-teal-200 from-teal-50 via-emerald-50 to-sky-50 dark:border-teal-500/30 dark:from-teal-500/10 dark:via-emerald-500/5 dark:to-sky-500/10', icon: 'bg-teal-600' },
+  violet: { box: 'border-violet-200 from-violet-50 via-fuchsia-50 to-sky-50 dark:border-violet-500/30 dark:from-violet-500/10 dark:via-fuchsia-500/5 dark:to-sky-500/10', icon: 'bg-violet-600' },
+  sky: { box: 'border-sky-200 from-sky-50 via-cyan-50 to-teal-50 dark:border-sky-500/30 dark:from-sky-500/10 dark:via-cyan-500/5 dark:to-teal-500/10', icon: 'bg-sky-600' },
+  rose: { box: 'border-rose-200 from-rose-50 via-orange-50 to-amber-50 dark:border-rose-500/30 dark:from-rose-500/10 dark:via-orange-500/5 dark:to-amber-500/10', icon: 'bg-rose-600' },
+};
+
+export function PageBanner({ icon: Icon, tone, title, description, aside }: { icon: LucideIcon; tone: keyof typeof BANNER; title: string; description: ReactNode; aside?: ReactNode }) {
+  return (
+    <div className={cn('mb-6 flex flex-col gap-3 rounded-2xl border bg-gradient-to-r p-4 sm:flex-row sm:items-center sm:justify-between sm:px-5', BANNER[tone].box)}>
+      <div className="flex min-w-0 items-start gap-3">
+        <span className={cn('flex size-10 shrink-0 items-center justify-center rounded-xl text-white', BANNER[tone].icon)}>
+          <Icon className="size-5" aria-hidden />
+        </span>
+        <div className="min-w-0 text-sm">
+          <h1 className="text-lg font-bold">{title}</h1>
+          <div className="text-muted-foreground">{description}</div>
+        </div>
+      </div>
+      {aside && <p className="shrink-0 text-sm font-medium">{aside}</p>}
+    </div>
+  );
+}
+
+/** One thing to do today, drawn like a task of the English plan. */
+export function TaskRow({ icon: Icon, tone, area, title, done, next, children, testId }: { icon: LucideIcon; tone: Tone; area: string; title: string; done: boolean; next?: boolean; children?: ReactNode; testId?: string }) {
+  return (
+    <div className={cn('rounded-xl border bg-card p-4', done && 'border-success/40 bg-success/5', next && 'border-primary/50 shadow-soft ring-1 ring-primary/30')} data-testid={testId}>
+      <div className="flex items-start gap-3">
+        <span className={cn('mt-0.5 flex size-10 shrink-0 items-center justify-center rounded-xl', done ? 'bg-success/15 text-success' : TONE[tone].tile)}>
+          <Icon className="size-5" aria-hidden />
+        </span>
+        <div className="min-w-0 flex-1">
+          <p className="text-xs font-medium text-muted-foreground">
+            {next && <span className="mr-1.5 rounded bg-primary px-1.5 py-0.5 font-semibold text-primary-foreground">Làm tiếp</span>}
+            {area}
+          </p>
+          <h3 className="font-semibold leading-snug">{title}</h3>
+          {children}
+        </div>
+        <span className="mt-1 shrink-0" role="img" aria-label={done ? 'đã xong' : 'chưa xong'}>
+          {done ? <CheckCircle2 className="size-5 text-success" /> : <Circle className="size-5 text-input" />}
+        </span>
+      </div>
+    </div>
+  );
+}
+
+/** A labelled progress bar of the side panel. */
+export function Bar({ label, note, value, max, bar = 'bg-primary' }: { label: ReactNode; note: ReactNode; value: number; max: number; bar?: string }) {
+  const pct = max > 0 ? Math.min(100, (value / max) * 100) : 0;
+  return (
+    <div>
+      <p className="flex justify-between gap-2 text-sm">
+        <span className="font-medium">{label}</span>
+        <span className="text-muted-foreground tabular-nums">{note}</span>
+      </p>
+      <div className="mt-1 h-2.5 overflow-hidden rounded-full bg-muted" role="progressbar" aria-label={typeof label === 'string' ? `Tiến độ ${label}` : 'Tiến độ'} aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(pct)}>
+        <div className={cn('h-full rounded-full', bar)} style={{ width: `${pct}%` }} />
+      </div>
+    </div>
+  );
+}

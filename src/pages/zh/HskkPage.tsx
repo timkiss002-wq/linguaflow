@@ -1,10 +1,10 @@
-import { ArrowRight, CheckCircle2, ChevronDown, Clock, Trash2 } from 'lucide-react';
+import { ArrowRight, CheckCircle2, ChevronDown, Clock, MessagesSquare, Trash2 } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { toast } from 'sonner';
 import { ConfirmDialog } from '@/components/ConfirmDialog';
 import { ErrorState } from '@/components/ErrorState';
-import { PageHeader } from '@/components/PageHeader';
+import { PageBanner } from '@/features/hub/Hub';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { Skeleton } from '@/components/ui/skeleton';
@@ -45,9 +45,12 @@ export default function HskkPage() {
 
   return (
     <div className="space-y-6">
-      <PageHeader
+      <PageBanner
+        icon={MessagesSquare}
+        tone="rose"
         title="Ôn luyện HSKK"
         description="Đề nói theo cấp HSK bạn đang học. 8 phút: 1 phút xem gợi ý cách triển khai, rồi gợi ý ẩn đi và 7 phút gõ bài. Bài chỉ được lưu lại, không chấm điểm, không cần micro."
+        aside={`Đã lưu ${answers.data.length} bài`}
       />
 
       <div className="flex gap-1 rounded-lg bg-muted p-1 w-fit" role="tablist">
@@ -60,7 +63,7 @@ export default function HskkPage() {
       </div>
 
       {today && (
-        <Card className="flex flex-col gap-4 p-6 sm:flex-row sm:items-center" data-testid="hskk-today">
+        <Card className="flex flex-col gap-4 rounded-2xl border-primary/40 bg-primary/5 p-5 sm:flex-row sm:items-center" data-testid="hskk-today">
           <div className="min-w-0 flex-1">
             <p className="text-xs font-semibold uppercase tracking-wide text-primary">Đề gợi ý hôm nay · {today.topic}</p>
             <p className="mt-1 text-2xl" lang="zh">
@@ -78,8 +81,8 @@ export default function HskkPage() {
         </Card>
       )}
 
-      <div className="grid gap-6 lg:grid-cols-[3fr_2fr]">
-        <Card className="p-0">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
+        <Card className="overflow-hidden rounded-2xl p-0">
           <h2 className="border-b px-4 py-3 font-semibold">
             Đề HSK{level} <span className="text-sm font-normal text-muted-foreground">({list.filter((p) => done.has(p.id)).length}/{list.length} đã làm)</span>
           </h2>
@@ -101,7 +104,7 @@ export default function HskkPage() {
           </div>
         </Card>
 
-        <Card className="p-0">
+        <Card className="overflow-hidden rounded-2xl p-0">
           <h2 className="border-b px-4 py-3 font-semibold">Bài đã lưu ({answers.data.length})</h2>
           {answers.data.length === 0 && <p className="p-4 text-sm text-muted-foreground">Chưa có bài nào. Làm một đề để bài được lưu ở đây.</p>}
           <div className="divide-y">

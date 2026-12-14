@@ -1,6 +1,6 @@
-import { Volume2 } from 'lucide-react';
+import { BookA, Volume2 } from 'lucide-react';
 import { useState } from 'react';
-import { PageHeader } from '@/components/PageHeader';
+import { PageBanner } from '@/features/hub/Hub';
 import { Card } from '@/components/ui/card';
 import { SpeechErrorNotice } from '@/features/audio/SpeechErrorNotice';
 import { useSpeech } from '@/features/audio/useSpeech';
@@ -25,7 +25,7 @@ export default function KoAlphabetPage() {
 
   return (
     <div className="space-y-6">
-      <PageHeader title="Bảng chữ cái Hangul" description="Bấm vào một chữ để nghe. Chữ có chấm xanh là chữ bạn đã học." />
+      <PageBanner icon={BookA} tone="sky" title="Bảng chữ cái Hangul" description="Bấm vào một chữ để nghe. Chữ có chấm xanh là chữ bạn đã học." />
       {speech.error && <SpeechErrorNotice error={speech.error} language="ko" />}
 
       <Card className="space-y-4 p-6" data-testid="ko-builder">
