@@ -1,0 +1,1025 @@
+{
+ "$comment": "Ngữ pháp HSK4 và câu sắp xếp (排列词语成句). Câu do Claude viết; need / off do scripts/zh-need.ts ghi.",
+ "points": [
+  {
+   "id": "ba",
+   "title": "Câu chữ 把",
+   "pattern": "S + 把 + O + V + phần kết quả",
+   "explain": "Dùng khi nói đã làm gì với một vật cụ thể: vật chuyển đi đâu, thành ra sao. Sau động từ phải có thêm phần kết quả (了, 好, 在…).",
+   "sentences": [
+    {
+     "zh": "请把门关上。",
+     "vi": "Xin đóng cửa lại.",
+     "parts": [
+      "请",
+      "把",
+      "门",
+      "关上"
+     ]
+    },
+    {
+     "zh": "我把作业做完了。",
+     "vi": "Tôi làm xong bài tập rồi.",
+     "parts": [
+      "我",
+      "把",
+      "作业",
+      "做完了"
+     ]
+    },
+    {
+     "zh": "他把书放在桌子上了。",
+     "vi": "Anh ấy để sách lên bàn rồi.",
+     "parts": [
+      "他",
+      "把",
+      "书",
+      "放在",
+      "桌子上了"
+     ]
+    },
+    {
+     "zh": "请把你的名字写在这儿。",
+     "vi": "Hãy viết tên bạn ở đây.",
+     "parts": [
+      "请",
+      "把",
+      "你的名字",
+      "写在这儿"
+     ]
+    },
+    {
+     "zh": "妈妈把衣服洗干净了。",
+     "vi": "Mẹ giặt sạch quần áo rồi.",
+     "parts": [
+      "妈妈",
+      "把",
+      "衣服",
+      "洗干净了"
+     ]
+    },
+    {
+     "zh": "别把手机忘在教室里。",
+     "vi": "Đừng bỏ quên điện thoại trong lớp.",
+     "parts": [
+      "别",
+      "把",
+      "手机",
+      "忘在教室里"
+     ]
+    },
+    {
+     "zh": "请把这个工作安排好。",
+     "vi": "Hãy sắp xếp ổn thỏa công việc này.",
+     "parts": [
+      "请",
+      "把",
+      "这个工作",
+      "安排好"
+     ],
+     "need": [
+      "h4-0002"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bei",
+   "title": "Câu bị động 被",
+   "pattern": "S (chịu tác động) + 被 + (người làm) + V + kết quả",
+   "explain": "Chủ ngữ là bên bị tác động. Thường đi với việc không mong muốn.",
+   "sentences": [
+    {
+     "zh": "我的自行车被哥哥骑走了。",
+     "vi": "Xe đạp của tôi bị anh trai đi mất rồi.",
+     "parts": [
+      "我的自行车",
+      "被",
+      "哥哥",
+      "骑走了"
+     ]
+    },
+    {
+     "zh": "蛋糕被弟弟吃完了。",
+     "vi": "Bánh kem bị em trai ăn hết rồi.",
+     "parts": [
+      "蛋糕",
+      "被",
+      "弟弟",
+      "吃完了"
+     ]
+    },
+    {
+     "zh": "那本书被人拿走了。",
+     "vi": "Quyển sách đó bị người ta lấy đi rồi.",
+     "parts": [
+      "那本书",
+      "被",
+      "人",
+      "拿走了"
+     ]
+    },
+    {
+     "zh": "窗户被风打开了。",
+     "vi": "Cửa sổ bị gió thổi mở.",
+     "parts": [
+      "窗户",
+      "被",
+      "风",
+      "打开了"
+     ],
+     "need": [
+      "h4-0058"
+     ]
+    },
+    {
+     "zh": "他被老师批评了。",
+     "vi": "Cậu ấy bị thầy giáo phê bình.",
+     "parts": [
+      "他",
+      "被",
+      "老师",
+      "批评了"
+     ],
+     "need": [
+      "h4-0325"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bi",
+   "title": "So sánh 比",
+   "pattern": "A + 比 + B + tính từ (+ mức chênh)",
+   "explain": "So sánh hơn. Không dùng 很 trước tính từ; mức chênh đặt sau: 大两岁, 好一点儿, 高得多.",
+   "sentences": [
+    {
+     "zh": "今天比昨天热。",
+     "vi": "Hôm nay nóng hơn hôm qua.",
+     "parts": [
+      "今天",
+      "比",
+      "昨天",
+      "热"
+     ]
+    },
+    {
+     "zh": "我哥哥比我大两岁。",
+     "vi": "Anh tôi lớn hơn tôi hai tuổi.",
+     "parts": [
+      "我哥哥",
+      "比",
+      "我",
+      "大两岁"
+     ]
+    },
+    {
+     "zh": "这件衣服比那件贵一点儿。",
+     "vi": "Cái áo này đắt hơn cái kia một chút.",
+     "parts": [
+      "这件衣服",
+      "比",
+      "那件",
+      "贵一点儿"
+     ]
+    },
+    {
+     "zh": "坐飞机比坐火车快得多。",
+     "vi": "Đi máy bay nhanh hơn đi tàu nhiều.",
+     "parts": [
+      "坐飞机",
+      "比",
+      "坐火车",
+      "快得多"
+     ],
+     "need": [
+      "h4-0085"
+     ]
+    },
+    {
+     "zh": "他的汉语比以前好多了。",
+     "vi": "Tiếng Trung của anh ấy tốt hơn trước nhiều.",
+     "parts": [
+      "他的汉语",
+      "比",
+      "以前",
+      "好多了"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meiyou",
+   "title": "Không bằng 没有",
+   "pattern": "A + 没有 + B + (这么/那么) + tính từ",
+   "explain": "Phủ định của so sánh 比: A không đến mức như B.",
+   "sentences": [
+    {
+     "zh": "今天没有昨天那么热。",
+     "vi": "Hôm nay không nóng bằng hôm qua.",
+     "parts": [
+      "今天",
+      "没有",
+      "昨天",
+      "那么热"
+     ]
+    },
+    {
+     "zh": "我没有姐姐那么高。",
+     "vi": "Tôi không cao bằng chị.",
+     "parts": [
+      "我",
+      "没有",
+      "姐姐",
+      "那么高"
+     ]
+    },
+    {
+     "zh": "这个问题没有那个难。",
+     "vi": "Câu này không khó bằng câu kia.",
+     "parts": [
+      "这个问题",
+      "没有",
+      "那个",
+      "难"
+     ]
+    },
+    {
+     "zh": "走路没有开车快。",
+     "vi": "Đi bộ không nhanh bằng lái xe.",
+     "parts": [
+      "走路",
+      "没有",
+      "开车",
+      "快"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "suiran",
+   "title": "Tuy… nhưng…",
+   "pattern": "虽然 A，但是 B",
+   "explain": "Hai vế trái ngược. Tiếng Trung giữ cả 虽然 và 但是.",
+   "sentences": [
+    {
+     "zh": "虽然很累，但是我很高兴。",
+     "vi": "Tuy rất mệt nhưng tôi rất vui.",
+     "parts": [
+      "虽然",
+      "很累，",
+      "但是",
+      "我很高兴"
+     ]
+    },
+    {
+     "zh": "虽然下雨了，但是他还是去了。",
+     "vi": "Tuy trời mưa nhưng anh ấy vẫn đi.",
+     "parts": [
+      "虽然",
+      "下雨了，",
+      "但是",
+      "他还是去了"
+     ]
+    },
+    {
+     "zh": "虽然汉字很难，可是我喜欢写。",
+     "vi": "Tuy chữ Hán khó nhưng tôi thích viết.",
+     "parts": [
+      "虽然",
+      "汉字很难，",
+      "可是",
+      "我喜欢写"
+     ],
+     "need": [
+      "h4-0255"
+     ]
+    },
+    {
+     "zh": "他虽然很忙，但是每天都运动。",
+     "vi": "Anh ấy tuy bận nhưng ngày nào cũng tập.",
+     "parts": [
+      "他",
+      "虽然",
+      "很忙，",
+      "但是",
+      "每天都运动"
+     ],
+     "alt": [
+      "虽然他很忙，但是每天都运动。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yinwei",
+   "title": "Vì… nên…",
+   "pattern": "因为 A，所以 B",
+   "explain": "Nguyên nhân rồi kết quả. Giữ cả hai từ nối.",
+   "sentences": [
+    {
+     "zh": "因为天气不好，所以我们没去。",
+     "vi": "Vì thời tiết xấu nên chúng tôi không đi.",
+     "parts": [
+      "因为",
+      "天气不好，",
+      "所以",
+      "我们没去"
+     ]
+    },
+    {
+     "zh": "因为他病了，所以没来上课。",
+     "vi": "Vì cậu ấy ốm nên không đến lớp.",
+     "parts": [
+      "因为",
+      "他病了，",
+      "所以",
+      "没来上课"
+     ]
+    },
+    {
+     "zh": "因为堵车，所以我来晚了。",
+     "vi": "Vì tắc đường nên tôi đến muộn.",
+     "parts": [
+      "因为",
+      "堵车，",
+      "所以",
+      "我来晚了"
+     ],
+     "need": [
+      "h4-0097"
+     ]
+    },
+    {
+     "zh": "我因为工作很忙，所以没给你打电话。",
+     "vi": "Tôi vì công việc bận nên chưa gọi cho bạn.",
+     "parts": [
+      "我",
+      "因为",
+      "工作很忙，",
+      "所以",
+      "没给你打电话"
+     ],
+     "alt": [
+      "因为我工作很忙，所以没给你打电话。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "budan",
+   "title": "Không những… mà còn…",
+   "pattern": "不但 / 不仅 A，而且 B",
+   "explain": "Vế sau tiến thêm một bậc.",
+   "sentences": [
+    {
+     "zh": "他不但会唱歌，而且会跳舞。",
+     "vi": "Anh ấy không những biết hát mà còn biết nhảy.",
+     "parts": [
+      "他",
+      "不但会唱歌，",
+      "而且",
+      "会跳舞"
+     ]
+    },
+    {
+     "zh": "这个菜不但好吃，而且很便宜。",
+     "vi": "Món này không những ngon mà còn rẻ.",
+     "parts": [
+      "这个菜",
+      "不但好吃，",
+      "而且",
+      "很便宜"
+     ]
+    },
+    {
+     "zh": "她不仅漂亮，而且很聪明。",
+     "vi": "Cô ấy không chỉ xinh mà còn thông minh.",
+     "parts": [
+      "她",
+      "不仅漂亮，",
+      "而且",
+      "很聪明"
+     ],
+     "need": [
+      "h4-0031"
+     ]
+    },
+    {
+     "zh": "抽烟不仅对自己不好，而且对别人也不好。",
+     "vi": "Hút thuốc không chỉ hại mình mà còn hại người khác.",
+     "parts": [
+      "抽烟",
+      "不仅对自己不好，",
+      "而且",
+      "对别人也不好"
+     ],
+     "need": [
+      "h4-0031",
+      "h4-0051",
+      "h6-0139"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ruguo",
+   "title": "Nếu… thì…",
+   "pattern": "如果 A，(主语) 就 B",
+   "explain": "Giả thiết và kết quả; 就 đứng sau chủ ngữ của vế sau.",
+   "sentences": [
+    {
+     "zh": "如果明天下雨，我们就不去了。",
+     "vi": "Nếu mai mưa thì chúng ta không đi nữa.",
+     "parts": [
+      "如果",
+      "明天下雨，",
+      "我们",
+      "就不去了"
+     ]
+    },
+    {
+     "zh": "如果你有时间，就来我家吧。",
+     "vi": "Nếu bạn rảnh thì đến nhà tôi nhé.",
+     "parts": [
+      "如果",
+      "你有时间，",
+      "就",
+      "来我家吧"
+     ]
+    },
+    {
+     "zh": "如果不知道，你就问老师。",
+     "vi": "Nếu không biết thì bạn hỏi thầy.",
+     "parts": [
+      "如果",
+      "不知道，",
+      "你",
+      "就问老师"
+     ]
+    },
+    {
+     "zh": "如果你喜欢，我就送给你。",
+     "vi": "Nếu bạn thích thì tôi tặng bạn.",
+     "parts": [
+      "如果",
+      "你喜欢，",
+      "我",
+      "就送给你"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zhiyao",
+   "title": "Chỉ cần… là…",
+   "pattern": "只要 A，就 B",
+   "explain": "Điều kiện đủ: chỉ cần có A thì B xảy ra.",
+   "sentences": [
+    {
+     "zh": "只要你来，我就很高兴。",
+     "vi": "Chỉ cần bạn đến là tôi vui.",
+     "parts": [
+      "只要",
+      "你来，",
+      "我就很高兴"
+     ],
+     "need": [
+      "h4-0571"
+     ]
+    },
+    {
+     "zh": "只要多听多说，汉语就会越来越好。",
+     "vi": "Chỉ cần nghe nói nhiều, tiếng Trung sẽ ngày càng tốt.",
+     "parts": [
+      "只要",
+      "多听多说，",
+      "汉语",
+      "就会越来越好"
+     ],
+     "need": [
+      "h4-0571"
+     ]
+    },
+    {
+     "zh": "只要有时间，他就去运动。",
+     "vi": "Chỉ cần có thời gian là anh ấy đi tập.",
+     "parts": [
+      "只要",
+      "有时间，",
+      "他",
+      "就去运动"
+     ],
+     "need": [
+      "h4-0571"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zhiyou",
+   "title": "Chỉ có… mới…",
+   "pattern": "只有 A，才 B",
+   "explain": "Điều kiện bắt buộc: không có A thì không có B.",
+   "sentences": [
+    {
+     "zh": "只有努力学习，才能学好汉语。",
+     "vi": "Chỉ có chăm học mới học giỏi tiếng Trung.",
+     "parts": [
+      "只有",
+      "努力学习，",
+      "才能",
+      "学好汉语"
+     ]
+    },
+    {
+     "zh": "只有你去，他才会去。",
+     "vi": "Chỉ khi bạn đi anh ấy mới đi.",
+     "parts": [
+      "只有",
+      "你去，",
+      "他",
+      "才会去"
+     ]
+    },
+    {
+     "zh": "只有休息好，才能工作好。",
+     "vi": "Chỉ có nghỉ ngơi tốt mới làm việc tốt.",
+     "parts": [
+      "只有",
+      "休息好，",
+      "才能",
+      "工作好"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lian",
+   "title": "Đến cả… cũng…",
+   "pattern": "连 + thứ bất ngờ + 都/也 + V",
+   "explain": "Nhấn mạnh trường hợp khó tin nhất.",
+   "sentences": [
+    {
+     "zh": "他连自己的名字都不会写。",
+     "vi": "Đến tên mình nó cũng không biết viết.",
+     "parts": [
+      "他",
+      "连",
+      "自己的名字",
+      "都不会写"
+     ],
+     "need": [
+      "h4-0286"
+     ]
+    },
+    {
+     "zh": "我忙得连饭都没吃。",
+     "vi": "Tôi bận đến cơm cũng chưa ăn.",
+     "parts": [
+      "我忙得",
+      "连",
+      "饭",
+      "都没吃"
+     ],
+     "need": [
+      "h4-0085",
+      "h4-0286"
+     ]
+    },
+    {
+     "zh": "这个字连老师也不认识。",
+     "vi": "Chữ này đến thầy giáo cũng không biết.",
+     "parts": [
+      "这个字",
+      "连",
+      "老师",
+      "也不认识"
+     ],
+     "need": [
+      "h4-0286"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yuelaiyue",
+   "title": "Ngày càng 越来越 / 越…越…",
+   "pattern": "越来越 + tính từ；越 A 越 B",
+   "explain": "Mức độ tăng dần theo thời gian hoặc theo vế trước. Không thêm 很.",
+   "sentences": [
+    {
+     "zh": "天气越来越冷了。",
+     "vi": "Thời tiết ngày càng lạnh.",
+     "parts": [
+      "天气",
+      "越来越",
+      "冷了"
+     ]
+    },
+    {
+     "zh": "他的汉语越来越好了。",
+     "vi": "Tiếng Trung của anh ấy ngày càng tốt.",
+     "parts": [
+      "他的汉语",
+      "越来越",
+      "好了"
+     ]
+    },
+    {
+     "zh": "雨越下越大。",
+     "vi": "Mưa càng lúc càng to.",
+     "parts": [
+      "雨",
+      "越下",
+      "越大"
+     ]
+    },
+    {
+     "zh": "我越看越喜欢。",
+     "vi": "Tôi càng xem càng thích.",
+     "parts": [
+      "我",
+      "越看",
+      "越喜欢"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yibian",
+   "title": "Vừa… vừa…",
+   "pattern": "一边 + V1，一边 + V2",
+   "explain": "Hai hành động cùng lúc.",
+   "sentences": [
+    {
+     "zh": "我一边吃饭，一边看电视。",
+     "vi": "Tôi vừa ăn vừa xem tivi.",
+     "parts": [
+      "我",
+      "一边",
+      "吃饭，",
+      "一边",
+      "看电视"
+     ]
+    },
+    {
+     "zh": "她一边唱歌，一边跳舞。",
+     "vi": "Cô ấy vừa hát vừa nhảy.",
+     "parts": [
+      "她",
+      "一边",
+      "唱歌，",
+      "一边",
+      "跳舞"
+     ]
+    },
+    {
+     "zh": "爸爸一边喝茶，一边看报纸。",
+     "vi": "Bố vừa uống trà vừa đọc báo.",
+     "parts": [
+      "爸爸",
+      "一边",
+      "喝茶，",
+      "一边",
+      "看报纸"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yijiu",
+   "title": "Vừa… là…",
+   "pattern": "一 + V1 + 就 + V2",
+   "explain": "Việc sau xảy ra ngay sau việc trước.",
+   "sentences": [
+    {
+     "zh": "我一到家就给你打电话。",
+     "vi": "Tôi về đến nhà là gọi cho bạn ngay.",
+     "parts": [
+      "我",
+      "一到家",
+      "就",
+      "给你打电话"
+     ]
+    },
+    {
+     "zh": "他一看书就想睡觉。",
+     "vi": "Cậu ấy cứ đọc sách là buồn ngủ.",
+     "parts": [
+      "他",
+      "一看书",
+      "就",
+      "想睡觉"
+     ]
+    },
+    {
+     "zh": "老师一进来，大家就不说话了。",
+     "vi": "Thầy vừa vào là mọi người im ngay.",
+     "parts": [
+      "老师",
+      "一进来，",
+      "大家",
+      "就不说话了"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chule",
+   "title": "Ngoài… ra",
+   "pattern": "除了 A 以外，都 B / 还 B",
+   "explain": "都: trừ A ra, còn lại đều… ; 还/也: ngoài A còn thêm…",
+   "sentences": [
+    {
+     "zh": "除了他以外，大家都来了。",
+     "vi": "Ngoài anh ấy ra, mọi người đều đến.",
+     "parts": [
+      "除了",
+      "他以外，",
+      "大家",
+      "都来了"
+     ]
+    },
+    {
+     "zh": "除了汉语以外，我还会说英语。",
+     "vi": "Ngoài tiếng Trung, tôi còn biết tiếng Anh.",
+     "parts": [
+      "除了",
+      "汉语以外，",
+      "我",
+      "还会说英语"
+     ]
+    },
+    {
+     "zh": "除了游泳，他也喜欢打篮球。",
+     "vi": "Ngoài bơi, anh ấy cũng thích bóng rổ.",
+     "parts": [
+      "除了",
+      "游泳，",
+      "他",
+      "也喜欢打篮球"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "buguan",
+   "title": "Bất kể… đều…",
+   "pattern": "不管 / 无论 A (câu hỏi)，都 B",
+   "explain": "Vế đầu phải có dạng hỏi: 多…, 什么, 谁, A 不 A.",
+   "sentences": [
+    {
+     "zh": "不管天气怎么样，我都要去。",
+     "vi": "Dù thời tiết thế nào tôi cũng đi.",
+     "parts": [
+      "不管",
+      "天气怎么样，",
+      "我",
+      "都要去"
+     ],
+     "need": [
+      "h4-0029"
+     ]
+    },
+    {
+     "zh": "不管多忙，他都给妈妈打电话。",
+     "vi": "Bận mấy anh ấy cũng gọi cho mẹ.",
+     "parts": [
+      "不管",
+      "多忙，",
+      "他",
+      "都给妈妈打电话"
+     ],
+     "need": [
+      "h4-0029"
+     ]
+    },
+    {
+     "zh": "不管你喜欢不喜欢，都要学习。",
+     "vi": "Dù thích hay không cũng phải học.",
+     "parts": [
+      "不管",
+      "你喜欢不喜欢，",
+      "都",
+      "要学习"
+     ],
+     "need": [
+      "h4-0029"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jishi",
+   "title": "Cho dù… cũng…",
+   "pattern": "即使 A，也 B",
+   "explain": "Giả thiết nhượng bộ: kể cả khi A xảy ra, B vẫn không đổi.",
+   "sentences": [
+    {
+     "zh": "即使下雨，我们也要去。",
+     "vi": "Kể cả mưa chúng tôi cũng đi.",
+     "parts": [
+      "即使",
+      "下雨，",
+      "我们",
+      "也要去"
+     ],
+     "need": [
+      "h4-0191"
+     ]
+    },
+    {
+     "zh": "即使很累，他也每天学习汉语。",
+     "vi": "Dù rất mệt anh ấy vẫn học tiếng Trung mỗi ngày.",
+     "parts": [
+      "即使",
+      "很累，",
+      "他",
+      "也每天学习汉语"
+     ],
+     "need": [
+      "h4-0191"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "budebu",
+   "title": "Đành phải 不得不",
+   "pattern": "S + 不得不 + V",
+   "explain": "Buộc phải làm, không còn cách khác.",
+   "sentences": [
+    {
+     "zh": "因为没有公共汽车了，我不得不走路回家。",
+     "vi": "Vì hết xe buýt, tôi đành đi bộ về.",
+     "parts": [
+      "因为没有公共汽车了，",
+      "我",
+      "不得不",
+      "走路回家"
+     ],
+     "need": [
+      "h4-0028"
+     ]
+    },
+    {
+     "zh": "他病了，不得不在家休息。",
+     "vi": "Anh ấy ốm, đành nghỉ ở nhà.",
+     "parts": [
+      "他病了，",
+      "不得不",
+      "在家休息"
+     ],
+     "need": [
+      "h4-0028"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lianzi",
+   "title": "Câu khiến 让 / 使 / 叫",
+   "pattern": "A + 让 + B + V / tính từ",
+   "explain": "Ai/cái gì khiến hoặc bảo ai làm gì.",
+   "sentences": [
+    {
+     "zh": "妈妈不让我玩电脑。",
+     "vi": "Mẹ không cho tôi chơi máy tính.",
+     "parts": [
+      "妈妈",
+      "不让",
+      "我",
+      "玩电脑"
+     ]
+    },
+    {
+     "zh": "这个消息让大家很高兴。",
+     "vi": "Tin này làm mọi người rất vui.",
+     "parts": [
+      "这个消息",
+      "让",
+      "大家",
+      "很高兴"
+     ],
+     "need": [
+      "h4-0471"
+     ]
+    },
+    {
+     "zh": "老师让我们回答问题。",
+     "vi": "Thầy bảo chúng tôi trả lời câu hỏi.",
+     "parts": [
+      "老师",
+      "让",
+      "我们",
+      "回答问题"
+     ]
+    },
+    {
+     "zh": "经理让他明天出差。",
+     "vi": "Giám đốc bảo anh ấy mai đi công tác.",
+     "parts": [
+      "经理",
+      "让",
+      "他",
+      "明天出差"
+     ],
+     "need": [
+      "h4-0052"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "buyu",
+   "title": "Bổ ngữ khả năng",
+   "pattern": "V + 得 / 不 + kết quả",
+   "explain": "Làm được hay không làm được: 听得懂 / 听不懂, 看得见 / 看不见.",
+   "sentences": [
+    {
+     "zh": "老师说的话，我听得懂。",
+     "vi": "Lời thầy nói tôi nghe hiểu được.",
+     "parts": [
+      "老师说的话，",
+      "我",
+      "听得懂"
+     ],
+     "need": [
+      "h4-0085"
+     ]
+    },
+    {
+     "zh": "黑板上的字，你看得清楚吗？",
+     "vi": "Chữ trên bảng bạn nhìn rõ không?",
+     "parts": [
+      "黑板上的字，",
+      "你",
+      "看得清楚吗"
+     ],
+     "need": [
+      "h4-0085"
+     ]
+    },
+    {
+     "zh": "这么多菜，我们吃不完。",
+     "vi": "Nhiều món thế này ta ăn không hết.",
+     "parts": [
+      "这么多菜，",
+      "我们",
+      "吃不完"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "de",
+   "title": "Bổ ngữ trạng thái 得",
+   "pattern": "S + V + 得 + tính từ",
+   "explain": "Nhận xét hành động diễn ra thế nào. Có tân ngữ thì lặp động từ: 说汉语说得很好.",
+   "sentences": [
+    {
+     "zh": "他跑得很快。",
+     "vi": "Anh ấy chạy rất nhanh.",
+     "parts": [
+      "他",
+      "跑得",
+      "很快"
+     ],
+     "need": [
+      "h4-0085"
+     ]
+    },
+    {
+     "zh": "她唱歌唱得很好听。",
+     "vi": "Cô ấy hát rất hay.",
+     "parts": [
+      "她",
+      "唱歌",
+      "唱得",
+      "很好听"
+     ],
+     "need": [
+      "h4-0085"
+     ]
+    },
+    {
+     "zh": "你今天起得真早。",
+     "vi": "Hôm nay bạn dậy sớm thật.",
+     "parts": [
+      "你",
+      "今天",
+      "起得",
+      "真早"
+     ],
+     "alt": [
+      "今天你起得真早。"
+     ],
+     "need": [
+      "h4-0085"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -47,7 +47,11 @@ export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook;
     return ids
       .map((id) => book.byId.get(id))
       .filter((w): w is HskWord => Boolean(w))
-      .map((w, i) => buildCard(w, book.all.filter((x) => levelOf(x.id) === levelOf(w.id)), seed + i * 13 + (byCard.get(w.id)?.repetitions ?? 0)));
+      .map((w, i) => {
+        // wrong options are words already met too: the learnt ones plus this session's own groups
+        const met = book.all.filter((x) => levelOf(x.id) === levelOf(w.id) && (byCard.has(x.id) || ids.slice(0, (Math.floor(i / BATCH) + 1) * BATCH).includes(x.id)));
+        return buildCard(w, met, seed + i * 13 + (byCard.get(w.id)?.repetitions ?? 0));
+      });
   });
   const [batch, setBatch] = useState(0);
   // from step 2 on, each round goes through the 10 words in a new random order

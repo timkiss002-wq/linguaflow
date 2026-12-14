@@ -254,7 +254,6 @@ export default function ZhWordsPage() {
                 <th className="w-8 p-2">
                   <input type="checkbox" aria-label="Chọn tất cả" checked={allOn} onChange={(e) => onSelect(shown.map((w) => w.id), e.target.checked)} />
                 </th>
-                <th className="w-10 p-2 text-right">STT</th>
                 <th className="w-8 p-2" />
                 <th className="min-w-28 p-2">Từ mới</th>
                 <th className="w-32 p-2">Phiên âm</th>
@@ -282,7 +281,6 @@ export default function ZhWordsPage() {
                       <td className="p-2">
                         <input type="checkbox" aria-label={`Chọn ${w.hz}`} checked={selected.has(w.id)} onChange={(e) => onSelect([w.id], e.target.checked)} />
                       </td>
-                      <td className="p-2 text-right text-xs tabular-nums text-muted-foreground">{Number(w.id.slice(3))}</td>
                       <td className="p-1">
                         <button type="button" onClick={() => speech.play(`w:${w.id}`, w.hz, 0.85)} aria-label={`Nghe ${w.hz}`} className="rounded p-1 text-muted-foreground hover:bg-muted hover:text-foreground">
                           <Volume2 className="size-4" />
@@ -322,7 +320,7 @@ export default function ZhWordsPage() {
                     </tr>
                     {isOpen && (
                       <tr className="bg-muted/20">
-                        <td colSpan={3} />
+                        <td colSpan={2} />
                         <td colSpan={11} className="space-y-3 p-3">
                           <div className="flex flex-wrap items-center gap-2">
                             <Button variant="outline" size="sm" asChild>
