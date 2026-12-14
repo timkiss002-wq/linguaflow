@@ -2,6 +2,7 @@ import { CalendarClock, FastForward, Flame, Layers, Play, Timer } from 'lucide-r
 import { Link } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
 import { useDashboardSummary } from '@/features/dashboard/api';
+import { greeting } from '@/features/hub/greeting';
 import { ChapterRow } from '@/features/path/ChapterRow';
 import { FeatureTiles } from '@/features/path/FeatureTiles';
 import { PathPanel } from '@/features/path/PathPanel';
@@ -14,13 +15,6 @@ import { backlog, dayStatus, hrefFor, isStartable, lessonsOf, isDone, nextOpenDa
 import { EXAM_END } from '@/lib/exam/schedule';
 import { EXAM_DATE } from '@/lib/exam1912';
 import { dueCount } from '@/lib/wordform-srs';
-
-function greeting(hour: number) {
-  if (hour < 11) return 'Chào buổi sáng';
-  if (hour < 14) return 'Chào buổi trưa';
-  if (hour < 18) return 'Chào buổi chiều';
-  return 'Chào buổi tối';
-}
 
 /**
  * /dashboard — the home page: shortcuts by skill, the plan of the day split into the grammar and vocabulary tracks

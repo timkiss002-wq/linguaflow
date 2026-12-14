@@ -1,8 +1,9 @@
 import { BookA, GraduationCap, Languages, type LucideIcon, MessagesSquare, Sun, X } from 'lucide-react';
-import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
-import { Logo, LogoMark } from '@/components/Logo';
+import { Link, Outlet, useLocation } from 'react-router-dom';
+import { Logo } from '@/components/Logo';
 import { Button } from '@/components/ui/button';
-import { cn } from '@/lib/utils';
+import { BottomTabs } from './BottomNav';
+import { RailFrame } from './Rail';
 import { SiteSwitch } from './SiteSwitch';
 import { UserMenu } from './UserMenu';
 
@@ -17,7 +18,7 @@ interface SiteConfig {
   badge: string;
   lang: string;
   name: string;
-  items: { to: string; label: string; hint: string; icon: LucideIcon; end: boolean }[];
+  items: { to: string; label: string; hint: string; icon: LucideIcon; tile: string; end: boolean }[];
   /** focus pages (no menu) and where their exit goes */
   focus: { prefix: string; exit: string }[];
 }
@@ -28,10 +29,10 @@ const ZH: SiteConfig = {
   lang: 'zh',
   name: 'Tiếng Trung',
   items: [
-    { to: '/zh', label: 'Hôm nay', hint: 'Ôn từ đến hạn và học từ mới', icon: Sun, end: true },
-    { to: '/zh/tu-vung', label: 'Từ vựng', hint: 'Danh sách HSK4 – HSK6', icon: BookA, end: false },
-    { to: '/zh/ngu-phap', label: 'Ngữ pháp', hint: 'Ngữ pháp HSK4 và sắp xếp câu', icon: Languages, end: false },
-    { to: '/zh/hskk', label: 'HSKK', hint: 'Ôn luyện nói HSKK: 1 phút gợi ý + 7 phút gõ bài', icon: MessagesSquare, end: false },
+    { to: '/zh', label: 'Hôm nay', hint: 'Ôn từ đến hạn và học từ mới', icon: Sun, tile: 'bg-orange-100 text-orange-700 dark:bg-orange-500/20 dark:text-orange-200', end: true },
+    { to: '/zh/tu-vung', label: 'Từ vựng', hint: 'Danh sách HSK4 – HSK6', icon: BookA, tile: 'bg-sky-100 text-sky-700 dark:bg-sky-500/20 dark:text-sky-200', end: false },
+    { to: '/zh/ngu-phap', label: 'Ngữ pháp', hint: 'Ngữ pháp HSK4 và sắp xếp câu', icon: Languages, tile: 'bg-violet-100 text-violet-700 dark:bg-violet-500/20 dark:text-violet-200', end: false },
+    { to: '/zh/hskk', label: 'HSKK', hint: 'Ôn luyện nói HSKK: 1 phút gợi ý + 7 phút gõ bài', icon: MessagesSquare, tile: 'bg-rose-100 text-rose-700 dark:bg-rose-500/20 dark:text-rose-200', end: false },
   ],
   focus: [
     { prefix: '/zh/hoc', exit: '/zh' },
@@ -46,9 +47,9 @@ const KO: SiteConfig = {
   lang: 'ko',
   name: 'Tiếng Hàn',
   items: [
-    { to: '/ko', label: 'Hôm nay', hint: 'Bài học Hangul và ôn tập', icon: Sun, end: true },
-    { to: '/ko/so-cap', label: 'Sơ cấp 1', hint: '30 bài: từ vựng, ngữ pháp, hội thoại', icon: GraduationCap, end: false },
-    { to: '/ko/bang-chu-cai', label: 'Bảng chữ', hint: 'Bảng chữ cái Hangul, cách đọc, ghép khối', icon: BookA, end: false },
+    { to: '/ko', label: 'Hôm nay', hint: 'Bài học Hangul và ôn tập', icon: Sun, tile: 'bg-orange-100 text-orange-700 dark:bg-orange-500/20 dark:text-orange-200', end: true },
+    { to: '/ko/so-cap', label: 'Sơ cấp 1', hint: '30 bài: từ vựng, ngữ pháp, hội thoại', icon: GraduationCap, tile: 'bg-violet-100 text-violet-700 dark:bg-violet-500/20 dark:text-violet-200', end: false },
+    { to: '/ko/bang-chu-cai', label: 'Bảng chữ', hint: 'Bảng chữ cái Hangul, cách đọc, ghép khối', icon: BookA, tile: 'bg-sky-100 text-sky-700 dark:bg-sky-500/20 dark:text-sky-200', end: false },
   ],
   focus: [
     { prefix: '/ko/hoc', exit: '/ko' },
@@ -80,39 +81,11 @@ function SiteLayout({ site }: { site: SiteConfig }) {
       </div>
     );
   }
-  const title = ITEMS.find((i) => (i.end ? pathname === i.to : pathname.startsWith(i.to)))?.label ?? site.name;
+  const items = ITEMS.map((i) => ({ ...i, on: i.end ? pathname === i.to : pathname === i.to || pathname.startsWith(`${i.to}/`) }));
+  const title = items.find((i) => i.on)?.label ?? site.name;
   return (
     <div className="min-h-screen bg-background" data-site={site.lang}>
-      <aside className="fixed inset-y-0 left-0 z-40 hidden w-20 flex-col items-center border-r bg-card py-3 lg:flex" data-testid={`${site.lang}-rail`}>
-        <NavLink to={site.home} aria-label={`LinguaFlow ${site.badge} — Hôm nay`} className="mb-4 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
-          <LogoMark className="size-9" />
-        </NavLink>
-        <div className="mb-4">
-          <SiteSwitch vertical />
-        </div>
-        <nav aria-label={`Menu ${site.name}`} className="flex flex-1 flex-col items-center gap-1.5">
-          {ITEMS.map((s) => (
-            <NavLink
-              key={s.to}
-              to={s.to}
-              end={s.end}
-              title={s.hint}
-              className={({ isActive }) =>
-                cn(
-                  'flex w-16 flex-col items-center gap-1 rounded-xl py-2 text-xs font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
-                  isActive ? 'bg-accent text-accent-foreground' : 'text-muted-foreground hover:bg-muted hover:text-foreground',
-                )
-              }
-            >
-              <s.icon className="size-5" aria-hidden />
-              <span className="leading-tight">{s.label}</span>
-            </NavLink>
-          ))}
-        </nav>
-        <div className="w-14">
-          <UserMenu compact />
-        </div>
-      </aside>
+      <RailFrame home={site.home} items={items} label={`Menu ${site.name}`} testId={`${site.lang}-rail`} />
       <header className="flex h-14 items-center gap-3 border-b bg-card px-4 sm:px-6 lg:hidden">
         <Logo to={site.home} />
         <div className="ml-auto">
@@ -122,27 +95,21 @@ function SiteLayout({ site }: { site: SiteConfig }) {
           <UserMenu compact />
         </div>
       </header>
-      <div className="lg:pl-20">
+      <div className="lg:pl-60">
         <div className="sticky top-0 z-30 border-b bg-card/95 backdrop-blur">
-          <div className="flex h-12 items-center gap-4 px-4 sm:px-6 lg:px-8">
+          <div className="flex h-12 items-center px-4 sm:px-6 lg:px-8">
             <p className="flex-1 text-sm font-semibold">
               <span lang={site.lang}>{site.badge}</span> · {title}
             </p>
-            <nav className="flex gap-1 lg:hidden" aria-label={`Menu ${site.name}`}>
-              {ITEMS.map((s) => (
-                <NavLink key={s.to} to={s.to} end={s.end} className={({ isActive }) => cn('rounded-md px-2.5 py-1 text-sm', isActive ? 'bg-accent font-medium' : 'text-muted-foreground')}>
-                  {s.label}
-                </NavLink>
-              ))}
-            </nav>
           </div>
         </div>
-        <main className="min-w-0">
-          <div className="mx-auto w-full max-w-6xl px-4 py-6 sm:px-6 lg:px-8">
+        <main className="min-w-0 pb-24 lg:pb-0">
+          <div className="mx-auto w-full max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
             <Outlet />
           </div>
         </main>
       </div>
+      <BottomTabs label={`Menu ${site.name}`} items={items} />
     </div>
   );
 }

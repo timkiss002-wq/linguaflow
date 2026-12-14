@@ -8,7 +8,7 @@ export function SiteSwitch({ vertical = false }: { vertical?: boolean }) {
   const site = siteOf(useLocation().pathname);
   const item = (on: boolean) =>
     cn(
-      'flex items-center justify-center rounded-md text-xs font-bold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
+      'flex items-center justify-center whitespace-nowrap rounded-md text-xs font-bold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
       vertical ? 'h-7 w-12' : 'h-7 px-2.5',
       on ? 'bg-card text-foreground shadow-sm' : 'text-muted-foreground hover:text-foreground',
     );

@@ -1,7 +1,7 @@
-import { Lock, Shuffle } from 'lucide-react';
+import { Languages, Lock, Shuffle } from 'lucide-react';
 import { useState } from 'react';
 import { ErrorState } from '@/components/ErrorState';
-import { PageHeader } from '@/components/PageHeader';
+import { PageBanner } from '@/features/hub/Hub';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { Skeleton } from '@/components/ui/skeleton';
@@ -30,22 +30,25 @@ export default function ZhGrammarPage() {
 
   return (
     <div className="space-y-6">
-      <PageHeader title="Ngữ pháp · Sắp xếp câu" description={`Ngữ pháp HSK4 kèm bài sắp xếp câu như phần viết của đề HSK. Câu chỉ dùng HSK1–3 và những từ bạn đã học (ít nhất ${SEEDED} từ HSK4 đầu); học thêm từ thì mở thêm câu.`} />
+      <PageBanner icon={Languages} tone="violet" title="Ngữ pháp · Sắp xếp câu" description={`Ngữ pháp HSK4 kèm bài sắp xếp câu như phần viết của đề HSK. Câu chỉ dùng HSK1–3 và những từ bạn đã học (ít nhất ${SEEDED} từ HSK4 đầu); học thêm từ thì mở thêm câu.`} aside={`${all.length} câu đang mở`} />
       <Button size="lg" onClick={() => start(all)} disabled={!all.length}>
-        <Shuffle /> Luyện {Math.min(ROUND, all.length)} câu trộn ({all.length} câu đang mở)
+        <Shuffle /> Luyện {Math.min(ROUND, all.length)} câu trộn
       </Button>
-      <div className="grid gap-4 lg:grid-cols-2">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-4 sm:grid-cols-2 xl:grid-cols-3">
         {POINTS.map((p) => {
           const open = usableOf(p, learnt);
           const waiting = nextWordFor(p, learnt);
           return (
-            <Card key={p.id} className="flex flex-col gap-3 p-5" data-testid="grammar-point">
-              <div>
-                <h2 className="font-semibold">{p.title}</h2>
-                <p className="mt-1 inline-block rounded bg-muted px-2 py-0.5 text-sm" lang="zh">
+            <Card key={p.id} className="flex flex-col overflow-hidden rounded-2xl transition hover:-translate-y-0.5 hover:shadow-lift" data-testid="grammar-point">
+              <div className="border-b bg-violet-50 px-5 py-4 text-center dark:bg-violet-500/10">
+                <p className="text-base font-semibold text-violet-800 dark:text-violet-200" lang="zh">
                   {p.pattern}
                 </p>
-                <p className="mt-2 text-sm text-muted-foreground">{p.explain}</p>
+              </div>
+              <div className="flex flex-1 flex-col gap-3 p-5">
+              <div>
+                <h2 className="font-semibold">{p.title}</h2>
+                <p className="mt-1 text-sm text-muted-foreground">{p.explain}</p>
               </div>
               {open.slice(0, 2).map((s) => (
                 <p key={s.zh} className="text-sm">
@@ -63,6 +66,7 @@ export default function ZhGrammarPage() {
               <Button variant="outline" size="sm" className="mt-auto self-start" disabled={!open.length} onClick={() => start(open)}>
                 Sắp xếp câu ({open.length})
               </Button>
+              </div>
             </Card>
           );
         })}

@@ -1,9 +1,9 @@
-import { ChevronDown, ChevronRight, Eye, EyeOff, Keyboard, Plus, Search, Volume2 } from 'lucide-react';
+import { BookA, ChevronDown, ChevronRight, Eye, EyeOff, Keyboard, Plus, Search, Volume2 } from 'lucide-react';
 import { Fragment, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { toast } from 'sonner';
 import { ErrorState } from '@/components/ErrorState';
-import { PageHeader } from '@/components/PageHeader';
+import { PageBanner } from '@/features/hub/Hub';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { NativeSelect } from '@/components/ui/native-select';
@@ -129,7 +129,7 @@ export default function ZhWordsPage() {
 
   return (
     <>
-      <PageHeader title="Sổ từ tiếng Trung" description="Những từ HSK bạn đã học, theo đúng thứ tự trong sheet. Muốn thêm thì bấm “Thêm 20 từ”. Cột “Ôn từ vựng”: gõ lại chữ Hán từ trí nhớ, máy tự Check TRUE / FALSE." />
+      <PageBanner icon={BookA} tone="sky" title="Sổ từ tiếng Trung" description="Những từ HSK bạn đã học, theo đúng thứ tự trong sheet. Muốn thêm thì bấm “Thêm 20 từ”. Cột “Ôn từ vựng”: gõ lại chữ Hán từ trí nhớ, máy tự Check TRUE / FALSE." />
 
       <div className="space-y-3">
         <div className="flex gap-1 rounded-lg bg-muted p-1 w-fit" role="tablist">
