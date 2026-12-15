@@ -3,7 +3,7 @@ import hsk4 from '../../../content/zh/hsk4.json';
 import hsk5 from '../../../content/zh/hsk5.json';
 import hsk6 from '../../../content/zh/hsk6.json';
 import { DEFAULT_HSK_SETTINGS, localDay, progress, seedRows, today, unlockMore, type HskCard } from './plan';
-import { buildCard, checkTyped, distractors, ratingFor } from './session';
+import { buildCard, checkTyped, ratingFor, STEPS } from './session';
 import { makeBook, type HskWord } from './words';
 
 const words = [...hsk4.words, ...hsk5.words, ...hsk6.words] as HskWord[];
@@ -91,19 +91,19 @@ describe('today', () => {
 });
 
 describe('exercises', () => {
-  it('builds a choice from look-alike words', () => {
+  it('has three rounds: listen, look at the characters, fill the gap', () => {
+    expect(STEPS).toEqual(['listen', 'copy', 'cloze']);
+  });
+
+  it('blanks the word in an example for the typed gap', () => {
     const w = h4.find((x) => x.hz === '安全')!;
-    const c = buildCard(w, h4, 2);
-    expect(c.choose!.options).toHaveLength(4);
-    expect(c.choose!.options[c.choose!.answer]).toBe('安全');
-    expect(c.choose!.before + '安全' + c.choose!.after).toBe(c.choose!.example.zh);
-    expect(distractors(w, h4, 1).some((d) => [...d].some((ch) => '安全'.includes(ch)))).toBe(true);
+    const c = buildCard(w, 2);
+    expect(c.cloze!.before + '安全' + c.cloze!.after).toBe(c.cloze!.example.zh);
   });
 
   it('skips the sentence step for words without examples', () => {
     const w = words.find((x) => x.id === 'h5-0001')!;
-    const c = buildCard(w, words, 1);
-    expect(c.choose).toBeNull();
+    expect(buildCard(w, 1).cloze).toBeNull();
   });
 
   it('checks characters exactly and explains the homophone slip', () => {
@@ -174,6 +174,6 @@ describe('typing practice on the forgetting curve', () => {
     const { afterTyping, exerciseFor } = await import('./typing');
     expect(afterTyping(undefined, 'x', true).typing_level).toBe(1);
     expect(afterTyping({ word_id: 'x', typing_level: 2, typing_streak: 2, last_typed_at: null }, 'x', false)).toMatchObject({ typing_level: 1, typing_streak: 0 });
-    expect(['listen', 'meaning', 'copy', 'cloze'].map((_, l) => exerciseFor(h4[1]!, l).mode)).toEqual(['listen', 'meaning', 'copy', 'cloze']);
+    expect([0, 1, 2, 3, 4].map((l) => exerciseFor(h4[1]!, l).mode)).toEqual(['listen', 'copy', 'cloze', 'cloze', 'cloze']);
   });
 });
