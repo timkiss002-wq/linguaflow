@@ -171,7 +171,6 @@ export function ZhTypingPractice({ queue: initialQueue, state, onRestart }: { qu
             </button>
           </div>
         )}
-        {mode === 'meaning' && <p className="text-center text-2xl font-medium">{w.vi}</p>}
         {/* characters only: pinyin and meaning come after answering */}
         {mode === 'copy' && (
           <p className="text-center text-5xl font-semibold" lang="zh">
@@ -185,18 +184,15 @@ export function ZhTypingPractice({ queue: initialQueue, state, onRestart }: { qu
               <span className="mx-1 inline-block min-w-16 border-b-2 border-primary text-center font-semibold text-primary">{phase === 'answer' ? ' ' : w.hz}</span>
               <Annotated text={exercise!.cloze.after} notes={exercise!.cloze.example.notes} />
             </p>
-            <p className="text-sm text-muted-foreground">{exercise!.cloze.example.vi}</p>
-          </div>
-        )}
-
-        {mode !== 'copy' && phase === 'answer' && (
-          <div className="text-center">
-            {showHint ? (
-              <p className="text-lg tracking-wide text-muted-foreground">{w.py}</p>
+            {/* no hint by default: the Vietnamese meaning of the sentence only shows when clicked (never pinyin) */}
+            {phase !== 'answer' || showHint ? (
+              <p className="text-sm text-muted-foreground">{exercise!.cloze.example.vi}</p>
             ) : (
-              <Button variant="ghost" size="sm" onClick={() => setShowHint(true)}>
-                <Lightbulb /> Gợi ý pinyin
-              </Button>
+              <div className="text-center">
+                <Button type="button" variant="ghost" size="sm" onClick={() => setShowHint(true)}>
+                  <Lightbulb /> Gợi ý: xem nghĩa tiếng Việt của câu
+                </Button>
+              </div>
             )}
           </div>
         )}

@@ -10,8 +10,8 @@ import { useSpeech } from '@/features/audio/useSpeech';
 import { toPinyin } from '@/lib/chinese/pinyin';
 import { toUserMessage } from '@/lib/errors';
 import { afterBatch, BATCH, type HskCard } from '@/lib/hsk/plan';
-import { buildCard, checkTyped, hasStep, ratingFor, shuffle, STEP_INFO, STEPS, type Card as HskPractice, type Mark, type Step } from '@/lib/hsk/session';
-import { levelOf, type HskBook, type HskWord } from '@/lib/hsk/words';
+import { buildCard, checkTyped, hasStep, ratingFor, shuffle, STEP_INFO, STEPS, type Card as HskPractice, type Mark } from '@/lib/hsk/session';
+import type { HskBook, HskWord } from '@/lib/hsk/words';
 import type { Rating } from '@/lib/srs/sm2';
 import { cn } from '@/lib/utils';
 import { Annotated } from './Annotated';
@@ -28,30 +28,25 @@ interface Answer {
   mark: Mark;
   note: string | null;
   typed: string;
-  /** level 3: option picked */
-  picked?: number;
 }
 
 /** Enter in a Chinese IME confirms the candidate; only a "real" Enter submits. */
 const realEnter = (e: ReactKeyboardEvent) => e.key === 'Enter' && !e.nativeEvent.isComposing && e.keyCode !== 229;
 
 /**
- * Learn or review words 10 at a time: four rounds over the batch (listen → meaning → copy → choose).
+ * Learn or review words 10 at a time: three rounds over the batch (listen → look at the characters → fill the gap in a sentence).
+ * No hints unless clicked (round 3 only: the Vietnamese meaning of the sentence, never pinyin).
  * Each finished batch is saved; stopping halfway keeps the batches already done.
  */
 export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook; ids: string[]; cards: HskCard[]; isNew: boolean; onDone: () => void }) {
   const byCard = useMemo(() => new Map(cards.map((c) => [c.word_id, c])), [cards]);
-  // built once: options must not reshuffle while answering
+  // built once: the example used must not change while answering
   const [practice] = useState<HskPractice[]>(() => {
     const seed = Date.now() % 100_000;
     return ids
       .map((id) => book.byId.get(id))
       .filter((w): w is HskWord => Boolean(w))
-      .map((w, i) => {
-        // wrong options are words already met too: the learnt ones plus this session's own groups
-        const met = book.all.filter((x) => levelOf(x.id) === levelOf(w.id) && (byCard.has(x.id) || ids.slice(0, (Math.floor(i / BATCH) + 1) * BATCH).includes(x.id)));
-        return buildCard(w, met, seed + i * 13 + (byCard.get(w.id)?.repetitions ?? 0));
-      });
+      .map((w, i) => buildCard(w, seed + i * 13 + (byCard.get(w.id)?.repetitions ?? 0)));
   });
   const [batch, setBatch] = useState(0);
   // from step 2 on, each round goes through the 10 words in a new random order
@@ -154,7 +149,7 @@ export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook;
     finishBatch();
   };
 
-  // keys outside the text boxes: 1–4 choose, Enter goes on, Space replays the word in level 1
+  // keys outside the text boxes: Enter goes on
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.target instanceof HTMLInputElement) return;
@@ -164,9 +159,6 @@ export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook;
       } else if (ready && e.key === 'Enter') {
         e.preventDefault();
         next();
-      } else if (!answer && round?.step === 'choose' && card?.choose && ['1', '2', '3', '4'].includes(e.key)) {
-        const i = Number(e.key) - 1;
-        if (i < card.choose.options.length) give({ mark: i === card.choose.answer ? 'right' : 'wrong', note: null, typed: card.choose.options[i]!, picked: i });
       }
     };
     window.addEventListener('keydown', onKey);
@@ -178,7 +170,7 @@ export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook;
   if (!round || !card || !word) return null;
 
   const info = STEP_INFO[round.step];
-  const sentence = round.step === 'choose' ? card.choose : null;
+  const sentence = round.step === 'cloze' ? card.cloze : null;
 
   return (
     <div className="mx-auto max-w-2xl space-y-4">
@@ -216,7 +208,6 @@ export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook;
               <Volume2 className="size-6" /> Nghe lại
             </Button>
           )}
-          {round.step === 'meaning' && <p className="text-2xl font-semibold sm:text-3xl">{word.vi}</p>}
           {round.step === 'copy' && (
             // characters only: pinyin and meaning come in the feedback after answering
             <p className="text-6xl font-bold tracking-wide" lang="zh">
@@ -232,9 +223,9 @@ export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook;
                 </span>
                 <Annotated text={sentence.after} notes={sentence.example.notes} />
               </p>
-              {round.step === 'choose' && !answer && !showMeaning ? (
+              {!answer && !showMeaning ? (
                 <button type="button" className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground" onClick={() => setShowMeaning(true)}>
-                  <Lightbulb className="size-3.5" /> Hiện nghĩa tiếng Việt (gợi ý)
+                  <Lightbulb className="size-3.5" /> Gợi ý: xem nghĩa tiếng Việt của câu
                 </button>
               ) : (
                 <p className="text-muted-foreground">{sentence.example.vi}</p>
@@ -243,37 +234,7 @@ export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook;
           )}
         </div>
 
-        {round.step === 'choose' && card.choose && (
-          <div className="grid grid-cols-2 gap-2">
-            {card.choose.options.map((o, i) => {
-              const right = i === card.choose!.answer;
-              const picked = answer?.picked === i;
-              return (
-                <button
-                  key={o}
-                  type="button"
-                  disabled={Boolean(answer)}
-                  onClick={() => give({ mark: right ? 'right' : 'wrong', note: null, typed: o, picked: i })}
-                  className={cn(
-                    'flex items-center gap-3 rounded-xl border-2 p-3 text-left transition',
-                    !answer && 'hover:border-primary/50 hover:bg-accent/60',
-                    answer && right && 'border-emerald-500 bg-emerald-50 dark:bg-emerald-500/10',
-                    answer && picked && !right && 'border-rose-500 bg-rose-50 dark:bg-rose-500/10',
-                    answer && !right && !picked && 'opacity-50',
-                  )}
-                  data-option={i}
-                >
-                  <span className="flex size-6 shrink-0 items-center justify-center rounded-md bg-muted text-xs font-semibold">{i + 1}</span>
-                  <span className="text-2xl" lang="zh">
-                    {o}
-                  </span>
-                </button>
-              );
-            })}
-          </div>
-        )}
-
-        {round.step !== 'choose' && !answer && (
+        {!answer && (
           <div className="flex gap-2">
             <Input
               ref={input}
@@ -300,7 +261,7 @@ export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook;
           </div>
         )}
 
-        {answer && <Feedback answer={answer} word={word} step={round.step} example={sentence?.example ?? null} onSay={say} />}
+        {answer && <Feedback answer={answer} word={word} example={sentence?.example ?? null} onSay={say} />}
 
         {mustCopy && !copied && (
           <div className="space-y-2 rounded-xl border border-dashed p-4">
@@ -358,7 +319,7 @@ function Preview({ words, batch, batches, onSay, onStart }: { words: HskWord[]; 
           Nhóm {batch + 1}/{batches}
         </p>
         <h2 className="text-xl font-semibold">Xem qua {words.length} từ mới</h2>
-        <p className="text-sm text-muted-foreground">Nhìn kỹ mặt chữ, bấm loa để nghe. Sau đó luyện qua 4 bước.</p>
+        <p className="text-sm text-muted-foreground">Nhìn kỹ mặt chữ, bấm loa để nghe. Sau đó luyện qua 3 bước.</p>
       </div>
       <Card className="divide-y p-0">
         {words.map((w) => (
@@ -385,7 +346,7 @@ function Preview({ words, batch, batches, onSay, onStart }: { words: HskWord[]; 
   );
 }
 
-function Feedback({ answer, word, step, example, onSay }: { answer: Answer; word: HskWord; step: Step; example: { zh: string; vi: string; notes?: { w: string; py: string; vi: string }[] } | null; onSay: (t: string, key?: string) => void }) {
+function Feedback({ answer, word, example, onSay }: { answer: Answer; word: HskWord; example: { zh: string; vi: string; notes?: { w: string; py: string; vi: string }[] } | null; onSay: (t: string, key?: string) => void }) {
   const good = answer.mark === 'right';
   return (
     <div className={cn('space-y-2 rounded-xl border p-4 text-sm', good ? 'border-emerald-300 bg-emerald-50 dark:border-emerald-500/40 dark:bg-emerald-500/10' : 'border-rose-300 bg-rose-50 dark:border-rose-500/40 dark:bg-rose-500/10')} role="status" data-mark={answer.mark}>
@@ -394,7 +355,7 @@ function Feedback({ answer, word, step, example, onSay }: { answer: Answer; word
         {good ? 'Đúng!' : 'Chưa đúng'}
         {answer.note && <span className="font-normal">· {answer.note}</span>}
       </p>
-      {!good && step !== 'choose' && (
+      {!good && (
         <p lang="zh">
           Bạn gõ: <del className="text-rose-700 dark:text-rose-300">{answer.typed}</del>
         </p>

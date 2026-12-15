@@ -6,16 +6,15 @@ import type { HskWord } from './words';
 /**
  * "Luyện gõ từ" of the word list, the same as the English notebook: one word at a time, 15 a round, and each word
  * has a typing level 0–4 shown as four dots. A right first answer moves the level up one, a wrong one down one.
- * Which words come up follows the forgetting curve (see retention). The exercise gets harder with the level, in the learner's order:
- * listen → meaning → look at the characters → fill the gap in an example.
+ * Which words come up follows the forgetting curve (see retention). The exercise gets harder with the level, in the same
+ * three kinds as the review: listen → look at the characters → fill the gap in an example (no hints unless clicked).
  */
-export type TypingMode = 'listen' | 'meaning' | 'copy' | 'cloze';
+export type TypingMode = 'listen' | 'copy' | 'cloze';
 
 export const MODE_INFO: Record<TypingMode, { title: string; help: string }> = {
   listen: { title: 'Nghe', help: 'Nghe rồi gõ chữ Hán.' },
-  meaning: { title: 'Nghĩa', help: 'Gõ chữ Hán có nghĩa này.' },
   copy: { title: 'Nhìn chữ', help: 'Nhìn chữ Hán rồi gõ lại đúng chữ đó.' },
-  cloze: { title: 'Trong câu', help: 'Gõ chữ Hán còn thiếu trong câu.' },
+  cloze: { title: 'Điền vào câu', help: 'Gõ chữ Hán còn thiếu trong câu.' },
 };
 
 /** Typing progress of a word (columns of hsk_review_inputs). */
@@ -103,9 +102,12 @@ export interface Exercise {
   cloze: Gap | null;
 }
 
-/** Harder as the level rises; a word without an example sentence stays on "look at the characters" at level 3. */
+/**
+ * Harder as the level rises (the 0–4 dots stay as in the English notebook): level 0 listen, 1 look at the characters,
+ * 2–4 fill the gap in an example. A word without an example sentence stays on "look at the characters".
+ */
 export function exerciseFor(w: HskWord, level: number): Exercise {
-  const wanted: TypingMode[] = ['listen', 'meaning', 'copy', 'cloze', 'cloze'];
+  const wanted: TypingMode[] = ['listen', 'copy', 'cloze', 'cloze', 'cloze'];
   const mode = wanted[Math.min(Math.max(level, 0), 4)]!;
   if (mode === 'cloze') {
     const gaps = w.ex.map((e) => splitAt(e, w.hz)).filter((g): g is Gap => Boolean(g));
