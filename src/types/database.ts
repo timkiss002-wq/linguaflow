@@ -303,6 +303,26 @@ isOneToOne: false
       referencedColumns: ["id"]
     }
                   ]
+                },"progress_sync": {
+                  Row: {
+                    "key": string,"updated_at": string,"user_id": string,"value": NonNullable<Json>
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "key": string,"updated_at"?: string,"user_id"?: string,"value": NonNullable<Json>
+                  }
+                  Update: {
+                    "key"?: string,"updated_at"?: string,"user_id"?: string,"value"?: NonNullable<Json>
+                  }
+                  Relationships: [
+                    {
+      foreignKeyName: "progress_sync_user_id_fkey"
+      columns: ["user_id"]
+isOneToOne: false
+      referencedRelation: "profiles"
+      referencedColumns: ["id"]
+    }
+                  ]
                 },"ko_lesson_parts": {
                   Row: {
                     "done_at": string,"lesson": number,"part": string,"score": number,"total": number,"user_id": string

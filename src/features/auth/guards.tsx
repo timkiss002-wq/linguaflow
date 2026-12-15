@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import { Navigate, useLocation } from 'react-router-dom';
 import { FullPageSpinner } from '@/components/FullPageSpinner';
+import { ProgressSync } from '@/features/sync/ProgressSync';
 import { safeRedirect } from './redirect';
 import { useAuth } from './useAuth';
 
@@ -13,7 +14,12 @@ export function RequireAuth({ children }: { children: ReactNode }) {
     const redirect = encodeURIComponent(location.pathname + location.search);
     return <Navigate to={`/login?redirect=${redirect}`} replace />;
   }
-  return <>{children}</>;
+  return (
+    <>
+      <ProgressSync />
+      {children}
+    </>
+  );
 }
 
 /** Login/register pages: signed-in users go straight to the app. */
