@@ -42,7 +42,7 @@ export default function KoCourseReviewPage() {
         description="Quay lại vào ngày mai, hoặc học phần tiếp theo."
         action={
           <Button asChild variant="outline" size="sm">
-            <Link to="/ko/so-cap">Về sơ cấp 1</Link>
+            <Link to="/ko/so-cap">Về lộ trình TOPIK I</Link>
           </Button>
         }
       />
@@ -52,7 +52,7 @@ export default function KoCourseReviewPage() {
   const qs = [...all.slice(0, list.length), ...all.slice(list.length * 2)];
   return (
     <div className="mx-auto max-w-2xl space-y-4">
-      <h1 className="text-xl font-bold">Ôn từ vựng sơ cấp 1 · {list.length} từ</h1>
+      <h1 className="text-xl font-bold">Ôn từ vựng TOPIK I · {list.length} từ</h1>
       <KoQuiz
         questions={qs}
         onFinish={(r) => {

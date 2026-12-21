@@ -1,0 +1,236 @@
+=== 16 | 교통 | Phương tiện và đi lại
+W:
+버스 | xe buýt
+지하철 | tàu điện ngầm
+택시 | taxi
+기차 | tàu hỏa
+비행기 | máy bay
+자전거 | xe đạp
+오토바이 | xe máy
+자동차 | ô tô
+역 | ga
+정류장 | bến xe
+공항 | sân bay
+길 | đường
+신호등 | đèn giao thông
+횡단보도 | vạch qua đường
+표 | vé
+요금 | cước, phí
+출구 | lối ra
+입구 | lối vào
+갈아타다 | đổi tuyến, chuyển xe
+내리다 | xuống; rơi (mưa, tuyết)
+타다 | đi (xe), lên (xe)
+걷다 | đi bộ (걸어요)
+가깝다 | gần (가까워요)
+멀다 | xa (멀어요)
+빠르다 | nhanh (빨라요)
+걸리다 | mất (thời gian)
+어떻게 | thế nào, bằng cách nào
+부산 | Busan
+왼쪽 | bên trái
+오른쪽 | bên phải
+G: V-아/어서 (tuần tự) | 가서,와서,만나서,앉아서,사서 | Nối hai hành động nối tiếp có liên quan: làm V1 rồi (ở đó/với kết quả đó) làm V2. Không dùng -았/었 ở vế trước. Gốc có ㅏ/ㅗ + 아서, còn lại + 어서, 하다 → 해서.
+학교에 [가서] 공부해요.|Tôi đến trường rồi học bài.
+친구를 [만나서] 영화를 봐요.|Tôi gặp bạn rồi xem phim.
+빵을 [사서] 먹어요.|Tôi mua bánh mì rồi ăn.
+의자에 [앉아서] 책을 읽어요.|Tôi ngồi xuống ghế rồi đọc sách.
+시장에 [와서] 과일을 사요.|Tôi đến chợ rồi mua trái cây.
+G: N에서 N까지 | 에서,까지 | N1에서 N2까지 = "từ N1 đến N2" (địa điểm). Với thời gian dùng 부터. Thường đi với 걸려요 (mất bao lâu) và N(으)로 (đi bằng gì).
+집[에서] 학교까지 버스로 가요.|Từ nhà đến trường tôi đi bằng xe buýt.
+집에서 학교[까지] 삼십 분 걸려요.|Từ nhà đến trường mất 30 phút.
+서울[에서] 부산까지 기차로 가요.|Từ Seoul đến Busan tôi đi bằng tàu hỏa.
+부산[까지] 두 시간 걸려요.|Đến Busan mất hai tiếng.
+D:
+가: 집에서 회사까지 어떻게 가요?|Từ nhà đến công ty bạn đi thế nào?
+나: 지하철로 가요. 삼십 분 걸려요.|Tôi đi tàu điện ngầm. Mất 30 phút.
+가: 버스를 타요?|Bạn đi xe buýt không?
+나: 아니요, 지하철을 타요. 지하철이 빨라요.|Không, tôi đi tàu điện ngầm. Tàu điện ngầm nhanh.
+가: 지하철역이 집 근처에 있어요?|Ga tàu có gần nhà bạn không?
+나: 네, 가까워요. 걸어서 오 분이에요.|Có, gần lắm. Đi bộ năm phút.
+
+=== 17 | 날씨와 계절 | Thời tiết và bốn mùa
+W:
+날씨 | thời tiết
+봄 | mùa xuân
+여름 | mùa hè
+가을 | mùa thu
+겨울 | mùa đông
+계절 | mùa
+비 | mưa
+눈 | tuyết; mắt
+바람 | gió
+구름 | mây
+하늘 | bầu trời
+덥다 | nóng (더워요)
+춥다 | lạnh (추워요)
+시원하다 | mát
+따뜻하다 | ấm
+흐리다 | âm u
+맑다 | trong, quang đãng
+불다 | thổi
+기온 | nhiệt độ
+도 | độ
+장마 | mùa mưa
+태풍 | bão
+정말 | thật sự
+나중에 | sau này
+G: A/V-(으)ㄴ/는데 | 좋은데,추운데,오는데,바쁜데,더운데 | Nối hai vế: nêu bối cảnh rồi mới nói tiếp ("…mà/…nên…", "…nhưng…"). Tính từ: -(으)ㄴ데 (có patchim + 은데); động từ: -는데; danh từ: N인데.
+날씨가 [좋은데] 공원에 갈까요?|Thời tiết đẹp, mình đi công viên nhé?
+오늘은 [추운데] 코트를 입으세요.|Hôm nay lạnh, hãy mặc áo khoác.
+지금 비가 [오는데] 우산이 있어요?|Bây giờ đang mưa, bạn có ô không?
+지금은 [바쁜데] 나중에 전화할게요.|Bây giờ tôi bận, lát nữa tôi sẽ gọi.
+여름에는 [더운데] 겨울에는 안 추워요.|Mùa hè thì nóng mà mùa đông không lạnh.
+G: N보다 | 보다,도,만 | "Hơn N" (so sánh): N2은/는 N1보다 + tính từ. Thường thêm 더 (hơn) trước tính từ.
+오늘은 어제[보다] 더 더워요.|Hôm nay nóng hơn hôm qua.
+겨울은 가을[보다] 추워요.|Mùa đông lạnh hơn mùa thu.
+버스[보다] 지하철이 빨라요.|Tàu điện ngầm nhanh hơn xe buýt.
+저[보다] 동생이 키가 커요.|Em cao hơn tôi.
+D:
+가: 오늘 날씨가 어때요?|Hôm nay thời tiết thế nào?
+나: 흐리고 바람이 불어요.|Âm u và có gió.
+가: 어제보다 추워요?|Lạnh hơn hôm qua à?
+나: 네, 어제보다 더 추워요. 코트를 입으세요.|Vâng, lạnh hơn hôm qua. Hãy mặc áo khoác.
+가: 한국의 겨울은 정말 추운데 베트남은 어때요?|Mùa đông Hàn Quốc rất lạnh, còn Việt Nam thì sao?
+나: 베트남은 겨울에도 따뜻해요.|Việt Nam mùa đông cũng ấm.
+
+=== 18 | 주말 이야기 | Chuyện cuối tuần và quá khứ
+W:
+지난주 | tuần trước
+이번 주 | tuần này
+다음 주 | tuần sau
+지난달 | tháng trước
+올해 | năm nay
+작년 | năm ngoái
+내년 | sang năm
+영화관 | rạp phim
+쇼핑하다 | mua sắm
+산책하다 | đi dạo
+여행하다 | du lịch
+노래하다 | hát
+춤추다 | nhảy múa
+놀다 | chơi
+사진 | ảnh
+찍다 | chụp, chụp ảnh
+음악 | âm nhạc
+드라마 | phim truyền hình
+게임 | trò chơi điện tử
+이야기하다 | trò chuyện
+만들다 | làm, chế tạo
+보내다 | gửi; trải qua
+받다 | nhận
+빌리다 | mượn
+숙제 | bài tập về nhà
+무슨 | gì, nào
+G: V-았/었어요 | 만났어요,봤어요,먹었어요,갔어요,했어요 | Thì quá khứ lịch sự: gốc có ㅏ/ㅗ + 았어요, nguyên âm khác + 었어요, 하다 → 했어요. Rút gọn: 가+았 = 갔, 보+았 = 봤, 만나+았 = 만났. Tính từ cũng chia: 재미있었어요.
+어제 친구를 [만났어요].|Hôm qua tôi đã gặp bạn.
+지난주에 영화를 [봤어요].|Tuần trước tôi đã xem phim.
+오늘 아침에 빵을 [먹었어요].|Sáng nay tôi đã ăn bánh mì.
+주말에 부산에 [갔어요].|Cuối tuần tôi đã đi Busan.
+어제 숙제를 [했어요].|Hôm qua tôi đã làm bài tập.
+G: N(이)나 | 이나,나 | Nối hai danh từ để chọn một: "hoặc". Danh từ có patchim + 이나, không có patchim + 나.
+커피[나] 차를 마셔요.|Tôi uống cà phê hoặc trà.
+빵[이나] 밥을 먹어요.|Tôi ăn bánh mì hoặc cơm.
+영화[나] 드라마를 봐요.|Tôi xem phim điện ảnh hoặc phim truyền hình.
+주스[나] 우유를 마셔요.|Tôi uống nước ép hoặc sữa.
+책[이나] 신문을 읽어요.|Tôi đọc sách hoặc báo.
+D:
+가: 주말에 뭐 했어요?|Cuối tuần bạn đã làm gì?
+나: 토요일에는 친구를 만났어요. 영화도 봤어요.|Thứ bảy tôi gặp bạn. Cũng xem phim.
+가: 무슨 영화를 봤어요?|Bạn xem phim gì?
+나: 한국 영화를 봤어요. 아주 재미있었어요.|Xem phim Hàn. Rất thú vị.
+가: 일요일에는요?|Còn chủ nhật?
+나: 집에서 쉬었어요. 책이나 신문을 읽었어요.|Tôi nghỉ ở nhà. Đọc sách hoặc báo.
+
+=== 19 | 계획 | Kế hoạch và dự định
+W:
+계획 | kế hoạch
+방학 | kỳ nghỉ (của trường)
+휴가 | kỳ nghỉ phép
+모레 | ngày kia
+다음 | tiếp theo
+이번 | lần này, này
+시험 | kỳ thi
+졸업하다 | tốt nghiệp
+취직하다 | xin được việc
+이사하다 | chuyển nhà
+시작하다 | bắt đầu
+끝나다 | kết thúc
+준비하다 | chuẩn bị
+예정 | dự định
+아마 | có lẽ
+꼭 | nhất định
+처음 | lần đầu
+마지막 | cuối cùng
+계속 | liên tục, tiếp tục
+다시 | lại, lần nữa
+곧 | sắp, ngay
+알다 | biết, hiểu (알아요)
+모르다 | không biết (몰라요)
+달 | tháng; mặt trăng
+G: V-(으)ㄹ 거예요 | 갈 거예요,볼 거예요,만날 거예요,먹을 거예요,할 거예요 | Diễn đạt dự định, kế hoạch trong tương lai ("sẽ…"): gốc không patchim + ㄹ 거예요, có patchim + 을 거예요.
+내일 친구를 [만날 거예요].|Ngày mai tôi sẽ gặp bạn.
+주말에 영화를 [볼 거예요].|Cuối tuần tôi sẽ xem phim.
+방학에 한국에 [갈 거예요].|Kỳ nghỉ tôi sẽ đi Hàn Quốc.
+저녁에 불고기를 [먹을 거예요].|Buổi tối tôi sẽ ăn bulgogi.
+내일 공부 [할 거예요].|Ngày mai tôi sẽ học bài.
+G: V-겠어요 | 알겠어요,모르겠어요,하겠어요,먹겠어요,가겠어요 | Dùng để nói ý chí mạnh khi quyết định tại chỗ ("tôi sẽ…") hoặc suy đoán. Hai cụm cố định rất hay gặp: 알겠어요 (tôi hiểu rồi), 모르겠어요 (tôi không biết).
+네, [알겠어요].|Vâng, tôi hiểu rồi.
+죄송해요. 잘 [모르겠어요].|Xin lỗi, tôi không biết rõ.
+제가 [하겠어요].|Tôi sẽ làm.
+저는 비빔밥을 [먹겠어요].|Tôi sẽ ăn bibimbap.
+꼭 [가겠어요].|Tôi nhất định sẽ đi.
+D:
+가: 이번 방학에 뭐 할 거예요?|Kỳ nghỉ này bạn sẽ làm gì?
+나: 한국에 갈 거예요. 한국어를 공부할 거예요.|Tôi sẽ đến Hàn Quốc. Tôi sẽ học tiếng Hàn.
+가: 정말요? 언제 갈 거예요?|Thật không? Khi nào bạn đi?
+나: 다음 주에 갈 거예요.|Tuần sau tôi đi.
+가: 저도 가고 싶어요.|Tôi cũng muốn đi.
+나: 그럼 같이 가요!|Vậy mình cùng đi nhé!
+
+=== 20 | 취미 | Sở thích và thể thao
+W:
+취미 | sở thích
+운동 | thể thao, vận động
+축구 | bóng đá
+농구 | bóng rổ
+야구 | bóng chày
+수영 | bơi lội
+등산 | leo núi
+요가 | yoga
+테니스 | quần vợt
+배드민턴 | cầu lông
+독서 | đọc sách
+노래 | bài hát
+그림 | tranh
+그리다 | vẽ
+피아노 | đàn piano
+기타 | guitar; ngoài ra
+여행 | du lịch
+요리 | nấu ăn; món ăn
+낚시 | câu cá
+쇼핑 | mua sắm
+노래방 | karaoke
+좋아하다 | thích
+싫어하다 | ghét, không thích
+잘하다 | giỏi
+못하다 | kém, không giỏi
+치다 | đánh, chơi (đàn, bóng)
+가끔 | thỉnh thoảng
+G: N을/를 좋아해요/싫어해요 | 좋아해요,싫어해요 | Nói thích/ghét N: N을/를 + 좋아해요 / 싫어해요. Chú ý dùng 을/를 chứ không dùng 이/가 như tiếng Việt. Phủ định: 안 좋아해요.
+저는 한국 음식을 [좋아해요].|Tôi thích đồ ăn Hàn.
+저는 수영을 [좋아해요].|Tôi thích bơi.
+저는 매운 음식을 [싫어해요].|Tôi không thích đồ cay.
+동생은 운동을 [싫어해요].|Em tôi ghét thể thao.
+G: V-는 것 | 는 것,는 사람 | Biến động từ thành danh từ: "việc làm V". Gốc động từ + 는 것 (thân mật nói là 는 거). Thường đi với 좋아하다, 싫어하다, 재미있다.
+책을 읽[는 것]을 좋아해요.|Tôi thích đọc sách.
+노래하[는 것]이 재미있어요.|Hát thì vui.
+수영하[는 것]을 좋아해요.|Tôi thích bơi lội.
+요리하[는 것]을 싫어해요.|Tôi không thích nấu ăn.
+D:
+가: 취미가 뭐예요?|Sở thích của bạn là gì?
+나: 저는 수영하는 것을 좋아해요. 지수 씨는요?|Tôi thích bơi. Còn Ji-su?
+가: 저는 노래하는 것을 좋아해요. 가끔 기타도 쳐요.|Tôi thích hát. Thỉnh thoảng cũng chơi guitar.
+나: 저는 노래를 못해요.|Tôi hát dở.
+가: 그래요? 같이 노래방에 갈까요?|Vậy à? Mình cùng đi karaoke nhé?
+나: 좋아요. 주말에 가요.|Được. Cuối tuần mình đi.

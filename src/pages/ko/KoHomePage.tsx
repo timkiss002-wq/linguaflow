@@ -8,13 +8,13 @@ import { Bar, ContinueHero, HubHeader, TaskRow } from '@/features/hub/Hub';
 import { useKoCards } from '@/features/ko/api';
 import { FeatureTiles, type Tile } from '@/features/path/FeatureTiles';
 import { localDay } from '@/lib/hsk/plan';
-import { COURSE_WORDS, isCourseId } from '@/lib/ko/course';
+import { COURSE_WORDS, isCourseId, wordById } from '@/lib/ko/course';
 import { ITEMS, LESSONS, lessonItems } from '@/lib/ko/hangul';
 
 const TILES: Tile[] = [
-  { to: '/ko/so-cap', label: 'Sơ cấp 1', note: '30 bài', glyph: '한' },
+  { to: '/ko/so-cap', label: 'TOPIK I', note: '60 buổi', glyph: '한' },
   { to: '/ko/bang-chu-cai', label: 'Bảng chữ', note: 'Hangul và cách đọc', glyph: 'ㄱ' },
-  { to: '/ko/so-cap/on', label: 'Ôn từ sơ cấp', note: 'Từ đã học trong bài', glyph: '복', warm: true },
+  { to: '/ko/so-cap/on', label: 'Ôn từ TOPIK I', note: 'Từ đã học trong buổi', glyph: '복', warm: true },
 ];
 
 /** Korean "Hôm nay": review what is due, then the next Hangul lesson (each lesson opens when the one before is learnt). */
@@ -50,7 +50,7 @@ export default function KoHomePage() {
       progress: { done: learnt, total: items.length },
     };
   });
-  const words = cards.data.length - hangul.length;
+  const words = cards.data.filter((c) => wordById(c.word_id)).length;
 
   return (
     <div className="grid grid-cols-[minmax(0,1fr)] items-start gap-5 xl:grid-cols-[minmax(0,1fr)_340px]">
@@ -64,7 +64,7 @@ export default function KoHomePage() {
               ? { title: `Ôn ${due.length} chữ đến hạn`, to: '/ko/hoc/on' }
               : nextLesson
                 ? { title: `Bài ${nextLesson.n}: ${nextLesson.title}`, detail: 'Bài bảng chữ cái tiếp theo', to: `/ko/hoc/bai-${nextLesson.n}` }
-                : { title: 'Học tiếp sơ cấp 1', detail: 'Mỗi ngày 15–20 phút, chọn bài nào cũng được', to: '/ko/so-cap' }
+                : { title: 'Học tiếp TOPIK I', detail: 'Thứ 3 và thứ 7, mỗi buổi 4 phần × 15 phút', to: '/ko/so-cap' }
           }
         />
         <FeatureTiles tiles={TILES} />
@@ -104,10 +104,10 @@ export default function KoHomePage() {
             </TaskRow>
           ) : (
             <TaskRow testId="ko-next" icon={GraduationCap} tone="violet" area="Sơ cấp 1" title="Đã học xong 8 bài Hangul" done={false} next={reviewDone}>
-              <p className="mt-1 text-sm text-muted-foreground">Học tiếp sơ cấp 1 mỗi ngày 15–20 phút.</p>
+              <p className="mt-1 text-sm text-muted-foreground">Học tiếp TOPIK I: thứ 3 và thứ 7, mỗi buổi 4 phần × 15 phút.</p>
               <Button asChild size="sm" className="mt-3" variant={reviewDone ? 'default' : 'outline'}>
                 <Link to="/ko/so-cap">
-                  Mở sơ cấp 1 <ArrowRight />
+                  Mở TOPIK I <ArrowRight />
                 </Link>
               </Button>
             </TaskRow>
@@ -131,7 +131,7 @@ export default function KoHomePage() {
           <div className="mt-4 space-y-3">
             <Bar label="Chữ Hangul" note={`${hangul.length}/${ITEMS.length}`} value={hangul.length} max={ITEMS.length} />
             <Bar label="Đã thuộc chắc" note={`${mastered}/${ITEMS.length}`} value={mastered} max={ITEMS.length} bar="bg-warm" />
-            <Bar label="Từ vựng sơ cấp 1" note={`${words}/${COURSE_WORDS.length}`} value={words} max={COURSE_WORDS.length} bar="bg-violet-500" />
+            <Bar label="Từ vựng TOPIK I" note={`${words}/${COURSE_WORDS.length}`} value={words} max={COURSE_WORDS.length} bar="bg-violet-500" />
           </div>
         </section>
         <p className="rounded-2xl border bg-muted/40 p-4 text-xs text-muted-foreground">

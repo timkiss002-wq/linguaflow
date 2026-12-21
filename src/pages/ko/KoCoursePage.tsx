@@ -8,10 +8,12 @@ import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { Skeleton } from '@/components/ui/skeleton';
 import { useKoCards, useKoParts } from '@/features/ko/api';
-import { COURSE, COURSE_WORDS, isCourseId, PARTS } from '@/lib/ko/course';
+import { COURSE, COURSE_WORDS, PARTS, PART_MINUTES, sessionDate, wordById } from '@/lib/ko/course';
 import { ITEMS } from '@/lib/ko/hangul';
 
-/** /ko/so-cap — Korean beginner course 1: 30 lessons in three parts each, and the review of their words. */
+/** /ko/so-cap — Korean TOPIK I: 60 sessions (Tuesday and Saturday) in four parts of 15 minutes each, and the review of their words. */
+const dayMonth = (d: Date) => `${['CN', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7'][d.getUTCDay()]} ${d.getUTCDate()}/${d.getUTCMonth() + 1}`;
+
 export default function KoCoursePage() {
   const cards = useKoCards();
   const parts = useKoParts();
@@ -23,7 +25,7 @@ export default function KoCoursePage() {
   const lessonDone = (n: number) => PARTS.every((p) => done.has(`${n}:${p.id}`));
   const next = COURSE.find((l) => !lessonDone(l.n));
   const nextPart = next && PARTS.find((p) => !done.has(`${next.n}:${p.id}`));
-  const words = cards.data.filter((c) => isCourseId(c.word_id));
+  const words = cards.data.filter((c) => wordById(c.word_id));
   const now = Date.now();
   const due = words.filter((c) => Date.parse(c.due_at) <= now).length;
   const hangulLeft = ITEMS.filter((i) => !cards.data.some((c) => c.word_id === i.id)).length;
@@ -34,10 +36,9 @@ export default function KoCoursePage() {
       id: l.n,
       n: l.n,
       title: l.vi,
-      sub: l.title,
-      subLang: 'ko',
-      hint: `Bài ${l.n}: ${l.vi} · ${l.grammar.map((g) => g.pattern).join(' · ')} · ${partsDone}/${PARTS.length} phần`,
-      to: `/ko/so-cap/bai-${l.n}`,
+      sub: `${dayMonth(sessionDate(l.n))} · ${l.title}`,
+            hint: `Buổi ${l.n} (${dayMonth(sessionDate(l.n))}): ${l.vi} · ${l.grammar.map((g) => g.pattern).join(' · ')} · ${partsDone}/${PARTS.length} phần`,
+      to: `/ko/so-cap/buoi-${l.n}`,
       state: partsDone === PARTS.length ? 'done' : l.n === next?.n ? 'current' : 'open',
       progress: { done: partsDone, total: PARTS.length },
     };
@@ -48,9 +49,9 @@ export default function KoCoursePage() {
       <PageBanner
         icon={GraduationCap}
         tone="violet"
-        title="Tiếng Hàn sơ cấp 1"
-        description="30 bài (≈ giáo trình 1A–1B), mỗi bài 3 phần ~15–20 phút: từ vựng → ngữ pháp → hội thoại & câu. Mỗi ngày: ôn từ đến hạn trước, rồi học một phần. Chọn bài nào cũng được."
-        aside={`Đã xong ${finished}/${COURSE.length} bài`}
+        title="Tiếng Hàn TOPIK I"
+        description={`${COURSE.length} buổi, học thứ 3 và thứ 7, mỗi buổi 1 tiếng gồm ${PARTS.length} phần ${PART_MINUTES} phút: từ vựng → ngữ pháp → hội thoại & câu → ôn & luyện. Trọn bộ từ vựng, ngữ pháp và ngữ cảnh của TOPIK I.`}
+        aside={`Đã xong ${finished}/${COURSE.length} buổi`}
       />
       {hangulLeft > 0 && (
         <p className="rounded-lg bg-warning/10 px-3 py-2 text-sm">
@@ -66,7 +67,7 @@ export default function KoCoursePage() {
             <div>
               <h2 className="text-lg font-semibold">Ôn từ vựng</h2>
               <p className="text-sm text-muted-foreground">
-                {due ? `${due} từ đến hạn ôn` : words.length ? 'Không còn từ nào đến hạn.' : 'Học phần Từ vựng của bài 1 để bắt đầu.'} · đã học {words.length}/{COURSE_WORDS.length} từ
+                {due ? `${due} từ đến hạn ôn` : words.length ? 'Không còn từ nào đến hạn.' : 'Học phần Từ vựng của buổi 1 để bắt đầu.'} · đã học {words.length}/{COURSE_WORDS.length} từ
               </p>
             </div>
           </div>
@@ -86,16 +87,16 @@ export default function KoCoursePage() {
               </span>
             </ProgressRing>
             <div>
-              <h2 className="text-lg font-semibold">{next ? `Bài ${next.n}: ${next.vi}` : 'Đã học xong sơ cấp 1!'}</h2>
+              <h2 className="text-lg font-semibold">{next ? `Buổi ${next.n}: ${next.vi}` : 'Đã học xong TOPIK I!'}</h2>
               <p className="text-sm text-muted-foreground" lang="ko">
                 {next?.title}
               </p>
-              {nextPart && <p className="text-sm text-muted-foreground">Phần tiếp: {nextPart.name}</p>}
+              {next && <p className="text-sm text-muted-foreground">{dayMonth(sessionDate(next.n))}{nextPart ? ` · phần tiếp: ${nextPart.name} (${PART_MINUTES} phút)` : ''}</p>}
             </div>
           </div>
           {next && nextPart && (
             <Button asChild size="lg" className="mt-auto" variant={due ? 'outline' : 'default'}>
-              <Link to={`/ko/so-cap/bai-${next.n}?phan=${nextPart.id}`}>
+              <Link to={`/ko/so-cap/buoi-${next.n}?phan=${nextPart.id}`}>
                 Học {nextPart.name.toLowerCase()} <ArrowRight />
               </Link>
             </Button>
@@ -105,9 +106,9 @@ export default function KoCoursePage() {
 
       <section aria-labelledby="ko-lessons" className="space-y-3">
         <h2 id="ko-lessons" className="flex items-center gap-2 font-semibold">
-          <BookOpen className="size-4" aria-hidden /> Bản đồ 30 bài
+          <BookOpen className="size-4" aria-hidden /> Lộ trình {COURSE.length} buổi
         </h2>
-        <LessonMap label="Các bài sơ cấp 1" nodes={nodes} perRow={5} rowTitle={(a, b) => `Bài ${a.n}–${b.n}`} />
+        <LessonMap label="Các buổi học TOPIK I" nodes={nodes} perRow={5} rowTitle={(a, b) => `Buổi ${a.n}–${b.n}`} />
       </section>
       <p className="text-xs text-muted-foreground">
         Gõ chữ Hàn trên Windows: Cài đặt → Thời gian & ngôn ngữ → Ngôn ngữ → Thêm ngôn ngữ → 한국어. Chuyển bàn phím bằng Win + Space, phím Right Alt (한/영) đổi Hàn ↔ Anh.
