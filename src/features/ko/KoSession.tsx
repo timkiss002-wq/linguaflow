@@ -1,10 +1,10 @@
-import { ArrowRight, CheckCircle2, Keyboard, RotateCcw, Volume2, X } from 'lucide-react';
+import { ArrowRight, CheckCircle2, Keyboard, Volume2, X } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent as ReactKeyboardEvent } from 'react';
 import { toast } from 'sonner';
+import { SessionBar, SessionDone } from '@/components/Session';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
-import { Progress } from '@/components/ui/progress';
 import { SpeechErrorNotice } from '@/features/audio/SpeechErrorNotice';
 import { useSpeech } from '@/features/audio/useSpeech';
 import { useSrsMode } from '@/features/hsk/api';
@@ -186,7 +186,8 @@ export function KoSession({ ids, cards, isNew, onDone }: { ids: string[]; cards:
 
   return (
     <div className="mx-auto max-w-2xl space-y-4">
-      <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
+      <SessionBar value={(done / total) * 100} label="Tiến độ" count={`Nhóm ${batch + 1}/${Math.ceil(practice.length / BATCH)} · ${pos + 1}/${round.cards.length}`} onExit={onDone} exitLabel="Dừng (nhóm đang làm chưa được lưu)" />
+      <div className="flex justify-center text-sm">
         <ol className="flex items-center gap-1">
           {KO_STEPS.map((s, i) => (
             <li key={s} className="flex items-center gap-1">
@@ -195,11 +196,7 @@ export function KoSession({ ids, cards, isNew, onDone }: { ids: string[]; cards:
             </li>
           ))}
         </ol>
-        <span className="tabular-nums text-muted-foreground">
-          Nhóm {batch + 1}/{Math.ceil(practice.length / BATCH)} · {pos + 1}/{round.cards.length}
-        </span>
       </div>
-      <Progress value={(done / total) * 100} label="Tiến độ" />
       {speech.error && <SpeechErrorNotice error={speech.error} language="ko" />}
 
       <Card className="space-y-5 p-6 sm:p-8" data-testid="ko-card" data-step={round.step}>
@@ -353,20 +350,14 @@ export function KoSession({ ids, cards, isNew, onDone }: { ids: string[]; cards:
         )}
       </Card>
       <p className="text-center text-xs text-muted-foreground">{info.help}</p>
-      <div className="text-center">
-        <Button variant="ghost" size="sm" onClick={onDone}>
-          Dừng (nhóm đang làm chưa được lưu)
-        </Button>
-      </div>
     </div>
   );
 }
 
 function Done({ results, onDone }: { results: { item: KoItem; rating: Rating }[]; onDone: () => void }) {
+  const remembered = results.filter((r) => r.rating === 'good' || r.rating === 'easy').length;
   return (
-    <div className="mx-auto max-w-xl space-y-5 text-center">
-      <CheckCircle2 className="mx-auto size-10 text-success" />
-      <h2 className="text-2xl font-semibold">Xong {results.length} chữ</h2>
+    <SessionDone title={`Xong ${results.length} chữ`} remembered={remembered} total={results.length} rememberedNote="chữ nhớ chắc" onDone={onDone}>
       <Card className="divide-y p-0 text-left">
         {results.map((r) => (
           <div key={r.item.id} className="flex items-center justify-between gap-3 px-4 py-2 text-sm">
@@ -380,9 +371,6 @@ function Done({ results, onDone }: { results: { item: KoItem; rating: Rating }[]
           </div>
         ))}
       </Card>
-      <Button onClick={onDone} autoFocus>
-        <RotateCcw /> Xong
-      </Button>
-    </div>
+    </SessionDone>
   );
 }

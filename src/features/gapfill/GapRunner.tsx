@@ -145,7 +145,7 @@ export function GapRunner({
         </details>
       )}
       <div className="flex items-center gap-3">
-        <Progress value={(run.done.filter((id) => list.includes(id)).length / list.length) * 100} className="h-2 flex-1" />
+        <Progress value={(run.done.filter((id) => list.includes(id)).length / list.length) * 100} className="h-2.5 flex-1" />
         <span className="text-xs tabular-nums text-muted-foreground">
           {run.round === 2 && 'Làm lại · '}Câu {k + 1}/{list.length}
         </span>

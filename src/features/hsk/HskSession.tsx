@@ -1,10 +1,10 @@
-import { ArrowRight, CheckCircle2, Eye, Lightbulb, RotateCcw, Volume2, X } from 'lucide-react';
+import { ArrowRight, CheckCircle2, Eye, Lightbulb, Volume2, X } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent as ReactKeyboardEvent } from 'react';
 import { toast } from 'sonner';
+import { SessionBar, SessionDone } from '@/components/Session';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
-import { Progress } from '@/components/ui/progress';
 import { SpeechErrorNotice } from '@/features/audio/SpeechErrorNotice';
 import { useSpeech } from '@/features/audio/useSpeech';
 import { toPinyin } from '@/lib/chinese/pinyin';
@@ -174,7 +174,8 @@ export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook;
 
   return (
     <div className="mx-auto max-w-2xl space-y-4">
-      <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
+      <SessionBar value={(doneSteps / totalSteps) * 100} label="Tiến độ" count={`Nhóm ${batch + 1}/${Math.ceil(practice.length / BATCH)} · từ ${pos + 1}/${round.cards.length}`} onExit={onDone} exitLabel="Dừng (nhóm đang làm chưa được lưu)" />
+      <div className="flex justify-center text-sm">
         <ol className="flex flex-wrap items-center gap-1" aria-label="Các cấp luyện">
           {STEPS.map((s, i) => {
             const at = round.step === s;
@@ -190,11 +191,7 @@ export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook;
             );
           })}
         </ol>
-        <span className="tabular-nums text-muted-foreground">
-          Nhóm {batch + 1}/{Math.ceil(practice.length / BATCH)} · từ {pos + 1}/{round.cards.length}
-        </span>
       </div>
-      <Progress value={(doneSteps / totalSteps) * 100} label="Tiến độ" />
       {speech.error && <SpeechErrorNotice error={speech.error} language="zh" />}
 
       <Card className="space-y-5 p-6 sm:p-8" data-testid="hsk-card" data-step={round.step}>
@@ -302,11 +299,6 @@ export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook;
         )}
       </Card>
       <p className="text-center text-xs text-muted-foreground">{info.help}</p>
-      <div className="text-center">
-        <Button variant="ghost" size="sm" onClick={onDone}>
-          Dừng (nhóm đang làm chưa được lưu)
-        </Button>
-      </div>
     </div>
   );
 }
@@ -390,12 +382,7 @@ function Feedback({ answer, word, example, onSay }: { answer: Answer; word: HskW
 function Done({ results, onDone }: { results: { word: HskWord; rating: Rating }[]; onDone: () => void }) {
   const remembered = results.filter((r) => r.rating === 'good' || r.rating === 'easy').length;
   return (
-    <div className="mx-auto max-w-xl space-y-5 text-center">
-      <CheckCircle2 className="mx-auto size-10 text-success" />
-      <div>
-        <h2 className="text-2xl font-semibold">Xong {results.length} từ</h2>
-        <p className="text-muted-foreground">{remembered} từ nhớ chắc mặt chữ</p>
-      </div>
+    <SessionDone title={`Xong ${results.length} từ`} remembered={remembered} total={results.length} rememberedNote="từ nhớ chắc mặt chữ" onDone={onDone}>
       {results.length > 0 && (
         <Card className="divide-y p-0 text-left">
           {results.map((r) => (
@@ -413,10 +400,6 @@ function Done({ results, onDone }: { results: { word: HskWord; rating: Rating }[
           ))}
         </Card>
       )}
-      <Button onClick={onDone} autoFocus>
-        <RotateCcw /> Xong
-      </Button>
-    </div>
+    </SessionDone>
   );
 }
-

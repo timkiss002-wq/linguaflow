@@ -211,7 +211,7 @@ export function WriteRunner({
             Câu {pos + 1}/{order.length}
           </span>
         </div>
-        <Progress value={(pos / order.length) * 100} className="h-1.5" label="Tiến độ" />
+        <Progress value={(pos / order.length) * 100} className="h-2.5" label="Tiến độ" />
       </div>
 
       <Card>
