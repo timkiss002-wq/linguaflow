@@ -108,7 +108,7 @@ export default function KoCoursePage() {
         <h2 id="ko-lessons" className="flex items-center gap-2 font-semibold">
           <BookOpen className="size-4" aria-hidden /> Lộ trình {COURSE.length} buổi
         </h2>
-        <LessonMap label="Các buổi học TOPIK I" nodes={nodes} perRow={6} rowTitle={(a, b) => `Buổi ${a.n}–${b.n}`} />
+        <LessonMap label="Các buổi học TOPIK I" nodes={nodes} perRow={5} rowTitle={(a, b) => `Buổi ${a.n}–${b.n}`} />
       </section>
       <p className="text-xs text-muted-foreground">
         Gõ chữ Hàn trên Windows: Cài đặt → Thời gian & ngôn ngữ → Ngôn ngữ → Thêm ngôn ngữ → 한국어. Chuyển bàn phím bằng Win + Space, phím Right Alt (한/영) đổi Hàn ↔ Anh.
