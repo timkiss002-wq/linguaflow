@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button';
 import { DayTasks } from '@/features/roadmap/DayTasks';
 import { useRoadmapContext } from '@/features/roadmap/useRoadmap';
 import { DAYS, addDays, dayByDate, phaseOf, todayKey, toDate, weekByNumber } from '@/lib/roadmap/plan';
+import { PART_MINUTES, partCount } from '@/lib/roadmap/parts';
 import { dayLock, dayStatus, tasksOf } from '@/lib/roadmap/progress';
 
 /** /lo-trinh/:date — the tasks of one day, with the words to learn and links to each exercise. */
@@ -32,6 +33,7 @@ export default function RoadmapDayPage() {
   const prev = dayByDate(addDays(date, -1));
   const next = dayByDate(addDays(date, 1));
   const minutes = tasksOf(day, ctx).reduce((m, t) => m + t.minutes, 0);
+  const parts = partCount(tasksOf(day, ctx));
   const label = toDate(date).toLocaleDateString('vi-VN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
   const index = DAYS.indexOf(day) + 1;
 
@@ -64,7 +66,7 @@ export default function RoadmapDayPage() {
         </p>
         <h1 className="mt-1 text-2xl font-bold tracking-tight first-letter:uppercase">{label}</h1>
         <p className="mt-1 text-sm text-muted-foreground">
-          {s.total ? `${s.done}/${s.total} việc xong` : 'Ngày nghỉ'} · khoảng {minutes} phút{day.note ? ` · ${day.note}` : ''}
+          {s.total ? `${s.done}/${s.total} việc xong` : 'Ngày nghỉ'} · {parts > 0 ? `${parts} phần × ${PART_MINUTES} phút (khoảng ${minutes} phút, nghỉ 5 phút giữa các phần)` : `khoảng ${minutes} phút`}{day.note ? ` · ${day.note}` : ''}
           {date > today && (dayLock(day, ctx) ? ' · chưa mở, xem trước' : ' · học vượt')}
         </p>
         <p className="mt-2 rounded-lg bg-muted px-3 py-2 text-sm">{week.focus}</p>
