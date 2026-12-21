@@ -1,4 +1,4 @@
-import { BookA, GraduationCap, Languages, type LucideIcon, MessagesSquare, Sun, X } from 'lucide-react';
+import { BookA, GraduationCap, Languages, type LucideIcon, MessagesSquare, Route, Sun, X } from 'lucide-react';
 import { Link, Outlet, useLocation } from 'react-router-dom';
 import { Logo } from '@/components/Logo';
 import { Button } from '@/components/ui/button';
@@ -33,6 +33,7 @@ const ZH: SiteConfig = {
   name: 'Tiếng Trung',
   items: [
     { to: '/zh', label: 'Hôm nay', hint: 'Ôn từ đến hạn và học từ mới', icon: Sun, tile: 'bg-orange-100 text-orange-700 dark:bg-orange-500/20 dark:text-orange-200', end: true },
+    { to: '/zh/lo-trinh', label: 'Lộ trình', hint: 'HSK4 trong 25 ngày, 4 phần × 15 phút', icon: Route, tile: 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-200', end: false },
     { to: '/zh/tu-vung', label: 'Từ vựng', hint: 'Danh sách HSK4 – HSK6', icon: BookA, tile: 'bg-sky-100 text-sky-700 dark:bg-sky-500/20 dark:text-sky-200', end: false },
     { to: '/zh/ngu-phap', label: 'Ngữ pháp', hint: 'Ngữ pháp HSK4 và sắp xếp câu', icon: Languages, tile: 'bg-violet-100 text-violet-700 dark:bg-violet-500/20 dark:text-violet-200', end: false },
     { to: '/zh/hskk', label: 'HSKK', hint: 'Ôn luyện nói HSKK: 1 phút gợi ý + 7 phút gõ bài', icon: MessagesSquare, tile: 'bg-rose-100 text-rose-700 dark:bg-rose-500/20 dark:text-rose-200', end: false },

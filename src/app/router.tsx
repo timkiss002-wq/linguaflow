@@ -68,6 +68,7 @@ const ZhHomePage = lazy(() => import('@/pages/zh/ZhHomePage'));
 const ZhStudyPage = lazy(() => import('@/pages/zh/ZhStudyPage'));
 const ZhWordsPage = lazy(() => import('@/pages/zh/ZhWordsPage'));
 const ZhGrammarPage = lazy(() => import('@/pages/zh/ZhGrammarPage'));
+const ZhRoadPage = lazy(() => import('@/pages/zh/ZhRoadPage'));
 const HskkPage = lazy(() => import('@/pages/zh/HskkPage'));
 const KoHomePage = lazy(() => import('@/pages/ko/KoHomePage'));
 const KoStudyPage = lazy(() => import('@/pages/ko/KoStudyPage'));
@@ -117,6 +118,7 @@ export const router = createBrowserRouter([
         children: [
           { path: '/zh', element: page(<ZhHomePage />) },
           { path: '/zh/tu-vung', element: page(<ZhWordsPage />) },
+          { path: '/zh/lo-trinh', element: page(<ZhRoadPage />) },
           { path: '/zh/ngu-phap', element: page(<ZhGrammarPage />) },
           { path: '/zh/tu-vung/luyen', element: page(<ZhTypingPage />) },
           { path: '/zh/hoc/:kind', element: page(<ZhStudyPage />) },
