@@ -60,13 +60,13 @@ export function useSpeech(language: SpeechLanguage, overrides: { volume?: number
 
   /** Plays items one after another with a short pause until done or interrupted. */
   const playAll = useCallback(
-    async (items: { key: string; text: string }[], rate: number) => {
+    async (items: { key: string; text: string }[], rate: number, gap = 700) => {
       const seq = ++sequenceId.current;
       for (const [i, item] of items.entries()) {
         if (seq !== sequenceId.current) return;
         const result = await playOne(item.key, item.text, rate);
         if (result !== 'ended' || seq !== sequenceId.current) return;
-        if (i < items.length - 1) await pause(700);
+        if (i < items.length - 1) await pause(gap);
       }
     },
     [playOne],

@@ -87,6 +87,7 @@ export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook;
 
   useEffect(() => {
     if (preview || !card) return;
+    speech.stop();
     if (round?.step === 'listen') say(card.word.hz);
     setTimeout(() => input.current?.focus(), 30);
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -101,7 +102,11 @@ export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook;
     if (!card || answer) return;
     setAnswer(a);
     setMarks((m) => ({ ...m, [card.word.id]: [...(m[card.word.id] ?? []), a.mark] }));
-    if (round?.step !== 'listen') say(card.word.hz);
+    if (round?.step !== 'listen') {
+      // the word, a second of silence, then the example sentence (when the round shows one)
+      const items = [{ key: `hsk:${card.word.hz}`, text: card.word.hz }, ...(sentence ? [{ key: `hsk:ex:${sentence.example.zh}`, text: sentence.example.zh }] : [])];
+      void speech.playAll(items, 0.85, 1000);
+    }
   };
 
   const submit = () => {
