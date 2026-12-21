@@ -16,6 +16,7 @@ import { SEEDED } from '@/lib/hsk/words';
 const GOALS = [10, 15, 20, 30, 40];
 
 const TILES: Tile[] = [
+  { to: '/zh/lo-trinh', label: 'Lộ trình', note: 'HSK4 trong 25 ngày', glyph: '路' },
   { to: '/zh/tu-vung', label: 'Từ vựng', note: 'Danh sách HSK4 – HSK6', glyph: '词' },
   { to: '/zh/ngu-phap', label: 'Ngữ pháp', note: 'Sắp xếp câu', glyph: '句' },
   { to: '/zh/hskk', label: 'HSKK', note: 'Luyện nói bằng gõ', glyph: '说' },
