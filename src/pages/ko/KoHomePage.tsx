@@ -1,6 +1,7 @@
-import { ArrowRight, BookA, CheckCircle2, GraduationCap, Layers, Lock, RotateCcw } from 'lucide-react';
+import { ArrowRight, BookA, GraduationCap, Layers, RotateCcw } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { ErrorState } from '@/components/ErrorState';
+import { LessonMap, type MapNode } from '@/components/LessonMap';
 import { Button } from '@/components/ui/button';
 import { Skeleton } from '@/components/ui/skeleton';
 import { Bar, ContinueHero, HubHeader, TaskRow } from '@/features/hub/Hub';
@@ -9,7 +10,6 @@ import { FeatureTiles, type Tile } from '@/features/path/FeatureTiles';
 import { localDay } from '@/lib/hsk/plan';
 import { COURSE_WORDS, isCourseId } from '@/lib/ko/course';
 import { ITEMS, LESSONS, lessonItems } from '@/lib/ko/hangul';
-import { cn } from '@/lib/utils';
 
 const TILES: Tile[] = [
   { to: '/ko/so-cap', label: 'Sơ cấp 1', note: '30 bài', icon: GraduationCap, bg: 'from-violet-500 to-violet-700' },
@@ -34,6 +34,22 @@ export default function KoHomePage() {
   const mastered = hangul.filter((c) => c.status === 'mastered').length;
 
   const reviewDone = due.length === 0;
+  const hangulNodes: MapNode[] = LESSONS.map((l) => {
+    const items = lessonItems(l.n);
+    const learnt = items.filter((i) => byId.has(i.id)).length;
+    const done = learnt === items.length;
+    return {
+      id: l.n,
+      n: l.n,
+      title: l.title,
+      sub: items.map((i) => i.text).join(' '),
+      subLang: 'ko',
+      hint: `Bài ${l.n}: ${l.title} · ${learnt}/${items.length} chữ`,
+      to: `/ko/hoc/bai-${l.n}`,
+      state: done ? 'done' : l.n === nextLesson?.n ? 'current' : 'locked',
+      progress: { done: learnt, total: items.length },
+    };
+  });
   const words = cards.data.length - hangul.length;
 
   return (
@@ -98,41 +114,11 @@ export default function KoHomePage() {
           )}
         </section>
 
-        <section className="overflow-hidden rounded-2xl border bg-card shadow-soft" aria-labelledby="ko-lessons">
-          <h2 id="ko-lessons" className="border-b px-4 py-3 font-bold">
+        <section aria-labelledby="ko-lessons" className="space-y-3">
+          <h2 id="ko-lessons" className="font-bold">
             Các bài bảng chữ cái
           </h2>
-          <ol className="divide-y">
-            {LESSONS.map((l) => {
-              const items = lessonItems(l.n);
-              const learnt = items.filter((i) => byId.has(i.id)).length;
-              const done = learnt === items.length;
-              const open = done || l.n === nextLesson?.n;
-              return (
-                <li key={l.n} className={cn('flex items-center gap-3 px-4 py-3', !open && 'opacity-60')}>
-                  <span className={cn('flex size-10 shrink-0 items-center justify-center rounded-xl text-sm font-bold', done ? 'bg-success/15 text-success' : open ? 'bg-primary text-primary-foreground' : 'bg-muted text-muted-foreground')}>
-                    {done ? <CheckCircle2 className="size-5" /> : open ? l.n : <Lock className="size-4" />}
-                  </span>
-                  <span className="min-w-0 flex-1">
-                    <span className="block font-semibold">
-                      Bài {l.n}: {l.title}
-                    </span>
-                    <span className="block truncate text-lg" lang="ko">
-                      {items.map((i) => i.text).join(' ')}
-                    </span>
-                  </span>
-                  <span className="text-xs tabular-nums text-muted-foreground">
-                    {learnt}/{items.length}
-                  </span>
-                  {open && (
-                    <Button asChild size="sm" variant={done ? 'ghost' : 'default'}>
-                      <Link to={`/ko/hoc/bai-${l.n}`}>{done ? 'Học lại' : 'Học'}</Link>
-                    </Button>
-                  )}
-                </li>
-              );
-            })}
-          </ol>
+          <LessonMap label="Các bài bảng chữ cái" nodes={hangulNodes} perRow={4} />
         </section>
       </div>
 

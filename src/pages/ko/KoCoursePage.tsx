@@ -1,6 +1,7 @@
-import { ArrowRight, BookOpen, CheckCircle2, GraduationCap, RotateCcw } from 'lucide-react';
+import { ArrowRight, BookOpen, GraduationCap, RotateCcw } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { ErrorState } from '@/components/ErrorState';
+import { LessonMap, type MapNode } from '@/components/LessonMap';
 import { PageBanner } from '@/features/hub/Hub';
 import { ProgressRing } from '@/components/ProgressRing';
 import { Button } from '@/components/ui/button';
@@ -9,7 +10,6 @@ import { Skeleton } from '@/components/ui/skeleton';
 import { useKoCards, useKoParts } from '@/features/ko/api';
 import { COURSE, COURSE_WORDS, isCourseId, PARTS } from '@/lib/ko/course';
 import { ITEMS } from '@/lib/ko/hangul';
-import { cn } from '@/lib/utils';
 
 /** /ko/so-cap — Korean beginner course 1: 30 lessons in three parts each, and the review of their words. */
 export default function KoCoursePage() {
@@ -28,6 +28,20 @@ export default function KoCoursePage() {
   const due = words.filter((c) => Date.parse(c.due_at) <= now).length;
   const hangulLeft = ITEMS.filter((i) => !cards.data.some((c) => c.word_id === i.id)).length;
   const finished = COURSE.filter((l) => lessonDone(l.n)).length;
+  const nodes: MapNode[] = COURSE.map((l) => {
+    const partsDone = PARTS.filter((p) => done.has(`${l.n}:${p.id}`)).length;
+    return {
+      id: l.n,
+      n: l.n,
+      title: l.vi,
+      sub: l.title,
+      subLang: 'ko',
+      hint: `Bài ${l.n}: ${l.vi} · ${l.grammar.map((g) => g.pattern).join(' · ')} · ${partsDone}/${PARTS.length} phần`,
+      to: `/ko/so-cap/bai-${l.n}`,
+      state: partsDone === PARTS.length ? 'done' : l.n === next?.n ? 'current' : 'open',
+      progress: { done: partsDone, total: PARTS.length },
+    };
+  });
 
   return (
     <div className="space-y-6">
@@ -89,40 +103,12 @@ export default function KoCoursePage() {
         </Card>
       </div>
 
-      <Card className="overflow-hidden rounded-2xl p-0">
-        <h2 className="flex items-center gap-2 border-b px-4 py-3 font-semibold">
-          <BookOpen className="size-4" aria-hidden /> Các bài học
+      <section aria-labelledby="ko-lessons" className="space-y-3">
+        <h2 id="ko-lessons" className="flex items-center gap-2 font-semibold">
+          <BookOpen className="size-4" aria-hidden /> Bản đồ 30 bài
         </h2>
-        <ol className="divide-y">
-          {COURSE.map((l) => {
-            const all = lessonDone(l.n);
-            return (
-              <li key={l.n}>
-                <Link to={`/ko/so-cap/bai-${l.n}`} className="flex items-center gap-4 px-4 py-3 hover:bg-accent/40">
-                  <span className={cn('flex size-10 shrink-0 items-center justify-center rounded-xl text-sm font-bold', all ? 'bg-success/15 text-success' : l.n === next?.n ? 'bg-primary text-primary-foreground' : 'bg-violet-100 text-violet-700 dark:bg-violet-500/20 dark:text-violet-200')}>
-                    {all ? <CheckCircle2 className="size-4" /> : l.n}
-                  </span>
-                  <span className="min-w-0 flex-1">
-                    <span className="block font-medium">
-                      Bài {l.n}: {l.vi}
-                    </span>
-                    <span className="block truncate text-sm text-muted-foreground" lang="ko">
-                      {l.title} · {l.grammar.map((g) => g.pattern).join(' · ')}
-                    </span>
-                  </span>
-                  <span className="hidden gap-1 sm:flex">
-                    {PARTS.map((p) => (
-                      <span key={p.id} className={cn('rounded-full border px-2 py-0.5 text-xs', done.has(`${l.n}:${p.id}`) ? 'border-success/40 bg-success/10 text-success' : 'text-muted-foreground')}>
-                        {p.name}
-                      </span>
-                    ))}
-                  </span>
-                </Link>
-              </li>
-            );
-          })}
-        </ol>
-      </Card>
+        <LessonMap label="Các bài sơ cấp 1" nodes={nodes} perRow={5} rowTitle={(a, b) => `Bài ${a.n}–${b.n}`} />
+      </section>
       <p className="text-xs text-muted-foreground">
         Gõ chữ Hàn trên Windows: Cài đặt → Thời gian & ngôn ngữ → Ngôn ngữ → Thêm ngôn ngữ → 한국어. Chuyển bàn phím bằng Win + Space, phím Right Alt (한/영) đổi Hàn ↔ Anh.
       </p>

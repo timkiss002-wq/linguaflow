@@ -1,6 +1,7 @@
 import { BookA, CheckCircle2, Languages, Lock } from 'lucide-react';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
+import { LessonMap } from '@/components/LessonMap';
 import { Button } from '@/components/ui/button';
 import { GRAMMAR_CHAPTERS, VOCAB_CHAPTERS, daysToExam, trackState, type PathChapter, type TrackId } from '@/lib/path';
 import { formatDay, todayKey, TARGET_BAND } from '@/lib/roadmap/plan';
@@ -19,6 +20,7 @@ export function PathPanel({ wide = false }: { wide?: boolean }) {
   // each track is half of the way
   const overall = Math.floor(states.reduce((n, t) => n + t.pct, 0) / states.length);
   const [tab, setTab] = useState<TrackId>('grammar');
+  const active = states.find((t) => t.id === tab)!;
 
   return (
     <section className="rounded-2xl border bg-card p-5 shadow-soft" aria-label="Lộ trình" data-testid="path-panel">
@@ -56,10 +58,26 @@ export function PathPanel({ wide = false }: { wide?: boolean }) {
         ))}
       </div>
 
-      <ol className={cn('mt-3 space-y-2 overflow-y-auto pr-1', wide ? 'grid gap-2 space-y-0 sm:grid-cols-2' : 'max-h-[28rem]')}>
-        {states
-          .find((t) => t.id === tab)!
-          .chapters.map((c) => (
+      {wide ? (
+        <div className="mt-3">
+          <LessonMap
+            label={`Các chương ${active.title.toLowerCase()}`}
+            perRow={6}
+            rowTitle={(a, b) => `Chương ${a.n}–${b.n}`}
+            nodes={active.chapters.map((c) => ({
+              id: c.id,
+              n: c.n,
+              title: c.title,
+              sub: `nên xong ${formatDay(c.due).replace(/^\S+ /, '')}`,
+              hint: `Chương ${c.n}: ${c.title}`,
+              to: `/chang/${c.id}`,
+              state: c.state === 'done' ? 'done' : c.state === 'current' ? 'current' : c.state === 'locked' ? 'locked' : 'open',
+            }))}
+          />
+        </div>
+      ) : (
+      <ol className="mt-3 max-h-[28rem] space-y-2 overflow-y-auto pr-1">
+        {active.chapters.map((c) => (
             <li key={c.id} className={cn('rounded-xl border px-3 py-2.5', c.state === 'current' && 'border-primary bg-accent/60', c.state === 'locked' && 'opacity-60')} data-chapter-state={c.state}>
               <p className="flex justify-between gap-2 text-xs text-muted-foreground">
                 <span>
@@ -77,6 +95,7 @@ export function PathPanel({ wide = false }: { wide?: boolean }) {
             </li>
           ))}
       </ol>
+      )}
     </section>
   );
 }
