@@ -2,9 +2,11 @@ import { BookA, GraduationCap, Languages, type LucideIcon, MessagesSquare, Sun, 
 import { Link, Outlet, useLocation } from 'react-router-dom';
 import { Logo } from '@/components/Logo';
 import { Button } from '@/components/ui/button';
+import { TypingSoundButton } from '@/features/profile/TypingSoundButton';
 import { BottomTabs } from './BottomNav';
 import { RailFrame } from './Rail';
 import { SiteSwitch } from './SiteSwitch';
+import { TodayChip } from './TodayMini';
 import { UserMenu } from './UserMenu';
 
 /**
@@ -69,11 +71,14 @@ function SiteLayout({ site }: { site: SiteConfig }) {
       <div className="min-h-screen" data-site={site.lang}>
         <header className="sticky top-0 z-40 flex h-14 items-center justify-between border-b bg-background/90 px-4 backdrop-blur sm:px-6">
           <Logo to={site.home} />
-          <Button asChild variant="ghost" size="sm">
-            <Link to={focus.exit} aria-label="Thoát chế độ tập trung">
-              <X /> Thoát
-            </Link>
-          </Button>
+          <div className="flex items-center gap-1">
+            <TypingSoundButton />
+            <Button asChild variant="ghost" size="sm">
+              <Link to={focus.exit} aria-label="Thoát chế độ tập trung">
+                <X /> Thoát
+              </Link>
+            </Button>
+          </div>
         </header>
         <main className="mx-auto w-full max-w-5xl px-4 py-6 sm:px-6 lg:py-8">
           <Outlet />
@@ -101,6 +106,10 @@ function SiteLayout({ site }: { site: SiteConfig }) {
             <p className="flex-1 text-sm font-semibold">
               <span lang={site.lang}>{site.badge}</span> · {title}
             </p>
+            <div className="flex shrink-0 items-center gap-3">
+              <TypingSoundButton />
+              <TodayChip />
+            </div>
           </div>
         </div>
         <main className="min-w-0 pb-24 lg:pb-0">
