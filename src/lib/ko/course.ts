@@ -1,10 +1,11 @@
-import courseJson from '../../../content/ko/course1.json';
+import courseJson from '../../../content/ko/topik1.json';
 import { shuffle } from '@/lib/hsk/session';
 
 /**
- * Korean beginner course 1 (≈ textbook 1A–1B): 30 lessons, each in three parts of about 15–20 minutes —
- * words (listen and choose, short words typed), grammar (explanation, then choose the right form) and talk
- * (a short dialogue, then listen → meaning and build the sentence from word tiles).
+ * Korean course for TOPIK I: 60 sessions of one hour (Tuesday and Saturday), each in four parts of 15 minutes —
+ * words (listen and choose, short words typed), grammar (explanation, then choose the right form), talk
+ * (a short dialogue, then listen → meaning and build the sentence from word tiles) and review
+ * (mixed questions from the sessions before it).
  */
 export interface KoWord {
   id: string;
@@ -29,14 +30,26 @@ export const COURSE: KoLesson[] = (courseJson as { lessons: KoLesson[] }).lesson
 export const COURSE_WORDS: KoWord[] = COURSE.flatMap((l) => l.words);
 export const lessonByN = (n: number) => COURSE.find((l) => l.n === n);
 export const wordById = (id: string) => COURSE_WORDS.find((w) => w.id === id);
-export const isCourseId = (id: string) => /^ko-l\d/.test(id);
+/** ids of course words, including those of the earlier 30-lesson course (`ko-l…`), which are kept in the database */
+export const isCourseId = (id: string) => /^ko-[lt]\d/.test(id);
 
-export type KoPart = 'words' | 'grammar' | 'talk';
+/** Tuesday and Saturday, starting Tuesday 22 Dec 2026: session 1 is a Tuesday, session 2 the Saturday after. */
+const FIRST_SESSION = Date.UTC(2026, 11, 22);
+export function sessionDate(n: number): Date {
+  const week = Math.floor((n - 1) / 2);
+  const dayOffset = (n - 1) % 2 === 0 ? 0 : 4;
+  return new Date(FIRST_SESSION + (week * 7 + dayOffset) * 86_400_000);
+}
+
+export type KoPart = 'words' | 'grammar' | 'talk' | 'review';
 export const PARTS: { id: KoPart; name: string; help: string }[] = [
   { id: 'words', name: 'Từ vựng', help: 'Nghe và chọn nghĩa, nghe và chọn chữ, gõ từ ngắn. Từ học xong được đưa vào ôn tập.' },
   { id: 'grammar', name: 'Ngữ pháp', help: 'Đọc giải thích và ví dụ, rồi chọn dạng đúng.' },
   { id: 'talk', name: 'Hội thoại & câu', help: 'Nghe hội thoại, rồi nghe câu → chọn nghĩa và ghép câu từ các thẻ từ.' },
+  { id: 'review', name: 'Ôn & luyện', help: 'Trộn từ vựng, ngữ pháp và câu của các buổi trước để nhớ lâu hơn.' },
 ];
+/** each part is meant to take about this long */
+export const PART_MINUTES = 15;
 
 /* ---------- questions ---------- */
 
@@ -133,6 +146,18 @@ export function talkQuestions(lesson: KoLesson, seed: number): Question[] {
     return { kind: 'tiles', key: `t${i}`, prompt: s.vi, say: s.ko, tiles, answer };
   });
   return [...shuffle(meaning, seed + 3), ...shuffle(build, seed + 4)];
+}
+
+/** Review: words of the three sessions before, then grammar and sentences of the previous one (the first session reviews itself). */
+export function reviewQuestions(lesson: KoLesson, seed: number): Question[] {
+  const earlier = COURSE.filter((l) => l.n < lesson.n && l.n >= lesson.n - 3);
+  const source = earlier.length ? earlier : [lesson];
+  const prev = source[source.length - 1]!;
+  const words = shuffle(source.flatMap((l) => l.words), seed).slice(0, 10);
+  const wordQs = wordQuestions(words, seed + 1, COURSE_WORDS).slice(0, words.length);
+  const grammarQs = grammarQuestions(prev, seed + 2).slice(0, 5);
+  const talkQs = talkQuestions(prev, seed + 3).slice(0, 5);
+  return [...wordQs, ...grammarQs, ...talkQs].map((q, i) => ({ ...q, key: `r${i}-${q.key}` }));
 }
 
 /** Hangul only: spaces and punctuation do not count. */

@@ -40,13 +40,16 @@ export function useSaveKoBatch() {
 
 export interface KoPartRow {
   lesson: number;
-  part: 'words' | 'grammar' | 'talk';
+  part: 'words' | 'grammar' | 'talk' | 'review';
   score: number;
   total: number;
   done_at: string;
 }
 
-/** Finished parts of the beginner course lessons. */
+/** The TOPIK I course is stored from lesson 101 on, so it stays apart from the earlier 30-lesson course (lessons 1–30). */
+const SESSION_OFFSET = 100;
+
+/** Finished parts of the TOPIK I course sessions. */
 export function useKoParts() {
   const user = useUser();
   return useQuery({
@@ -54,7 +57,7 @@ export function useKoParts() {
     queryFn: async (): Promise<KoPartRow[]> => {
       const { data, error } = await getSupabase().from('ko_lesson_parts').select('lesson,part,score,total,done_at');
       if (error) throw error;
-      return data as KoPartRow[];
+      return (data as KoPartRow[]).filter((r) => r.lesson > SESSION_OFFSET).map((r) => ({ ...r, lesson: r.lesson - SESSION_OFFSET }));
     },
   });
 }
@@ -65,7 +68,9 @@ export function useSaveKoPart() {
   return useMutation({
     mutationFn: async (row: Omit<KoPartRow, 'done_at'>) => {
       const full = { ...row, done_at: new Date().toISOString() };
-      const { error } = await getSupabase().from('ko_lesson_parts').upsert(full, { onConflict: 'user_id,lesson,part' });
+      const { error } = await getSupabase()
+        .from('ko_lesson_parts')
+        .upsert({ ...full, lesson: full.lesson + SESSION_OFFSET }, { onConflict: 'user_id,lesson,part' });
       if (error) throw error;
       return full;
     },

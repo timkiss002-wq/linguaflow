@@ -1,0 +1,237 @@
+=== 11 | 음식과 맛 | Món ăn và vị
+W:
+음식 | đồ ăn, món ăn
+김치 | kim chi
+불고기 | bulgogi (thịt nướng ướp)
+비빔밥 | cơm trộn
+김밥 | kimbap
+라면 | mì gói
+떡볶이 | tteokbokki
+삼겹살 | thịt ba chỉ nướng
+냉면 | mì lạnh
+국 | canh
+찌개 | món hầm
+반찬 | đồ ăn kèm
+고기 | thịt
+생선 | cá
+야채 | rau
+과일 | trái cây
+계란 | trứng
+우유 | sữa
+차 | trà
+주스 | nước ép
+달다 | ngọt
+짜다 | mặn
+시다 | chua
+맵다 | cay (매워요)
+식사 | bữa ăn
+맛 | vị
+숟가락 | thìa
+젓가락 | đũa
+같이 | cùng nhau
+맛있게 드세요 | chúc ăn ngon
+G: V-(으)세요 | 세요,으세요 | Đuôi kính ngữ lịch sự: dùng để hỏi, mời hoặc yêu cầu nhẹ người trên/người lạ ("xin hãy…", "ngài có… không?"). Gốc động từ không có patchim + 세요, có patchim + 으세요.
+어서 오[세요].|Xin mời vào.
+여기 앉[으세요].|Xin mời ngồi đây.
+많이 드[세요].|Xin mời ăn nhiều.
+책을 읽[으세요].|Hãy đọc sách.
+G: V-ㅂ니다/습니다 | 갑니다,먹습니다,마십니다,공부합니다,읽습니다 | Đuôi trang trọng (văn nói nghi thức, tin tức, thuyết trình): gốc không patchim + ㅂ니다, có patchim + 습니다. Câu hỏi: -ㅂ니까?/-습니까?
+저는 밥을 [먹습니다].|Tôi ăn cơm (trang trọng).
+저는 학교에 [갑니다].|Tôi đến trường (trang trọng).
+저는 커피를 [마십니다].|Tôi uống cà phê (trang trọng).
+저는 한국어를 [공부합니다].|Tôi học tiếng Hàn (trang trọng).
+저는 신문을 [읽습니다].|Tôi đọc báo (trang trọng).
+D:
+가: 점심에 뭐 먹어요?|Trưa bạn ăn gì?
+나: 비빔밥을 먹어요. 같이 드세요.|Tôi ăn bibimbap. Cùng ăn nhé.
+가: 비빔밥은 매워요?|Bibimbap có cay không?
+나: 아니요, 맵지 않아요. 아주 맛있어요.|Không, không cay. Rất ngon.
+가: 그래요? 저도 비빔밥을 먹어요.|Vậy à? Tôi cũng ăn bibimbap.
+나: 맛있게 드세요.|Chúc bạn ăn ngon miệng.
+
+=== 12 | 식당에서 | Ở nhà hàng
+W:
+메뉴 | thực đơn
+주문하다 | gọi món
+손님 | khách
+종업원 | nhân viên phục vụ
+자리 | chỗ ngồi
+예약하다 | đặt chỗ
+계산하다 | thanh toán
+영수증 | hóa đơn
+카드 | thẻ
+현금 | tiền mặt
+인분 | suất, phần
+영화 | phim
+배고프다 | đói (배고파요)
+배부르다 | no (배불러요)
+목마르다 | khát (목말라요)
+더 | thêm, hơn
+많이 | nhiều
+천천히 | từ từ, chậm rãi
+빨리 | nhanh, mau
+포장하다 | gói mang về
+시키다 | gọi (món)
+추천하다 | giới thiệu, đề cử
+먼저 | trước
+맛집 | quán ngon
+G: V-고 싶어요 | 고 싶어요,고 싶지 않아요,지 않아요 | "Muốn làm V": gốc động từ + 고 싶어요. Phủ định: -고 싶지 않아요. Chủ ngữ thường là ngôi thứ nhất (hoặc ngôi thứ hai trong câu hỏi).
+저는 불고기를 먹[고 싶어요].|Tôi muốn ăn bulgogi.
+오늘은 일하[고 싶지 않아요].|Hôm nay tôi không muốn làm việc.
+저는 한국에 가[고 싶어요].|Tôi muốn đến Hàn Quốc.
+저는 커피를 마시[지 않아요].|Tôi không uống cà phê.
+G: V-(으)ㄹ까요? | 먹을까요,갈까요,볼까요,마실까요,할까요 | Hỏi ý người nghe hoặc rủ làm cùng: "chúng ta… nhé?". Gốc không patchim + ㄹ까요, có patchim + 을까요. Trả lời đồng ý: 좋아요.
+같이 점심을 [먹을까요]?|Mình cùng ăn trưa nhé?
+내일 영화를 [볼까요]?|Ngày mai mình xem phim nhé?
+같이 커피를 [마실까요]?|Mình cùng uống cà phê nhé?
+같이 공부 [할까요]?|Mình cùng học nhé?
+같이 시장에 [갈까요]?|Mình cùng đi chợ nhé?
+D:
+종업원: 어서 오세요. 몇 분이세요?|Xin mời vào. Quý khách đi mấy người ạ?
+손님: 두 명이에요.|Hai người.
+종업원: 여기 앉으세요. 메뉴 여기 있어요.|Mời ngồi đây. Thực đơn đây ạ.
+손님: 뭐가 맛있어요?|Món nào ngon?
+종업원: 불고기를 추천해요.|Tôi giới thiệu bulgogi.
+손님: 그럼 불고기 이 인분 주세요.|Vậy cho tôi hai suất bulgogi.
+
+=== 13 | 카페에서 | Quán cà phê và đồ ăn vặt
+W:
+카페 | quán cà phê
+아메리카노 | americano
+라테 | latte
+홍차 | trà đen
+녹차 | trà xanh
+케이크 | bánh kem
+아이스크림 | kem
+샌드위치 | bánh sandwich
+쿠키 | bánh quy
+초콜릿 | socola
+설탕 | đường
+얼음 | đá
+컵 | cốc
+빨대 | ống hút
+간식 | đồ ăn vặt
+디저트 | món tráng miệng
+와이파이 | wifi
+기다리다 | chờ
+나오다 | ra, được mang ra
+들어가다 | đi vào
+나가다 | đi ra
+열다 | mở
+닫다 | đóng
+찾다 | tìm
+놓다 | đặt, để
+G: V-(으)ㄹ게요 | 할게요,갈게요,먹을게요,마실게요,기다릴게요 | Nói ý định/lời hứa của mình ngay lúc nói ("để tôi…", "tôi sẽ…"), có cảm giác báo cho người nghe. Chủ ngữ luôn là "tôi". Gốc không patchim + ㄹ게요, có patchim + 을게요.
+제가 [할게요].|Để tôi làm.
+저는 아메리카노를 [마실게요].|Tôi sẽ uống americano.
+여기에서 [기다릴게요].|Tôi sẽ chờ ở đây.
+먼저 [갈게요].|Tôi đi trước nhé.
+제가 케이크를 [먹을게요].|Tôi sẽ ăn bánh kem.
+G: V-(으)ㄹ래요? | 마실래요,먹을래요,볼래요,갈래요,할래요 | Hỏi hoặc nói mong muốn/ý định nhất thời (thân mật): "bạn muốn… không?", "tôi muốn…". Gốc không patchim + ㄹ래요, có patchim + 을래요.
+커피 [마실래요]?|Bạn uống cà phê không?
+같이 케이크 [먹을래요]?|Cùng ăn bánh không?
+저는 아이스크림을 [먹을래요].|Tôi muốn ăn kem.
+우리 영화 [볼래요]?|Mình xem phim không?
+저는 오늘 안 [갈래요].|Hôm nay tôi không muốn đi.
+D:
+가: 뭐 마실래요?|Bạn uống gì?
+나: 저는 아메리카노를 마실래요. 지수 씨는요?|Tôi uống americano. Còn Ji-su?
+가: 저는 녹차를 마실게요. 케이크도 먹을래요?|Tôi uống trà xanh. Bạn ăn bánh nữa không?
+나: 네, 좋아요. 제가 주문할게요.|Vâng, được. Để tôi gọi món.
+가: 그럼 저는 자리를 찾을게요.|Vậy tôi đi tìm chỗ.
+나: 네, 기다릴게요.|Vâng, tôi chờ.
+
+=== 14 | 시장과 가게 | Mua sắm ở chợ và cửa hàng
+W:
+물건 | đồ vật, hàng hóa
+가격 | giá cả
+할인하다 | giảm giá
+세일 | khuyến mãi
+봉투 | túi
+거스름돈 | tiền thừa
+신선하다 | tươi
+배 | lê; bụng; thuyền
+귤 | quýt
+딸기 | dâu tây
+수박 | dưa hấu
+바나나 | chuối
+포도 | nho
+토마토 | cà chua
+감자 | khoai tây
+양파 | hành tây
+마늘 | tỏi
+파 | hành lá
+배추 | cải thảo
+두부 | đậu phụ
+돼지고기 | thịt lợn
+소고기 | thịt bò
+닭고기 | thịt gà
+오징어 | mực
+새우 | tôm
+G: N(으)로 | 으로,로 | Tiểu từ chỉ phương tiện/công cụ/ngôn ngữ ("bằng"). Danh từ có patchim + 으로; không có patchim hoặc patchim ㄹ + 로.
+카드[로] 계산해요.|Tôi thanh toán bằng thẻ.
+현금[으로] 계산해요.|Tôi thanh toán bằng tiền mặt.
+숟가락[으로] 먹어요.|Tôi ăn bằng thìa.
+연필[로] 써요.|Tôi viết bằng bút chì.
+한국어[로] 말해요.|Tôi nói bằng tiếng Hàn.
+G: N만 | 만,도 | Tiểu từ "chỉ": nhấn mạnh chỉ N mà không phải cái khác. Có thể đi cùng 은/는, 이/가, 을/를.
+저는 커피[만] 마셔요.|Tôi chỉ uống cà phê.
+저는 커피[도] 마셔요.|Tôi cũng uống cà phê.
+우유[만] 있어요.|Chỉ có sữa.
+우유[도] 있어요.|Cũng có sữa.
+D:
+가: 이 사과는 얼마예요?|Táo này bao nhiêu?
+나: 한 개에 천오백 원이에요.|1.500 won một quả.
+가: 비싸요. 할인해요?|Đắt quá. Có giảm giá không?
+나: 네, 다섯 개에 오천 원이에요.|Vâng, năm quả 5.000 won.
+가: 그럼 다섯 개 주세요. 카드로 계산할게요.|Vậy cho tôi năm quả. Tôi thanh toán bằng thẻ.
+나: 네, 감사합니다.|Vâng, cảm ơn.
+
+=== 15 | 옷과 색깔 | Quần áo và màu sắc
+W:
+색깔 | màu sắc
+빨간색 | màu đỏ
+파란색 | màu xanh dương
+노란색 | màu vàng
+초록색 | màu xanh lá
+검은색 | màu đen
+하얀색 | màu trắng
+분홍색 | màu hồng
+갈색 | màu nâu
+회색 | màu xám
+치마 | váy
+바지 | quần
+셔츠 | áo sơ mi
+티셔츠 | áo phông
+코트 | áo khoác dài
+양말 | tất
+구두 | giày da
+운동화 | giày thể thao
+청바지 | quần jean
+입다 | mặc
+신다 | đi, mang (giày, tất)
+끼다 | đeo (nhẫn, kính)
+사이즈 | cỡ, kích cỡ
+어울리다 | hợp, vừa
+길다 | dài
+짧다 | ngắn
+어때요 | thế nào
+키 | chiều cao
+G: A-(으)ㄴ N | 예쁜,큰,작은,비싼,긴 | Tính từ bổ nghĩa cho danh từ đứng sau: gốc không patchim + ㄴ (예쁘다 → 예쁜), có patchim + 은 (작다 → 작은). 있다/없다 đi cùng 는 (맛있는, 재미없는).
+저는 [예쁜] 옷을 사요.|Tôi mua bộ đồ đẹp.
+저는 [큰] 가방이 있어요.|Tôi có một cái cặp to.
+[작은] 신발이 있어요.|Có đôi giày nhỏ.
+이것은 [비싼] 코트예요.|Đây là chiếc áo khoác đắt tiền.
+저는 [긴] 치마를 입어요.|Tôi mặc váy dài.
+G: V-고 | 고,그리고 | Nối hai động từ/tính từ: "và, rồi", theo thứ tự thời gian hoặc liệt kê. Đứng ngay sau gốc từ, không chia thì ở vế đầu.
+이 옷은 예쁘[고] 싸요.|Cái áo này đẹp và rẻ.
+저는 아침에 밥을 먹[고] 회사에 가요.|Tôi ăn sáng rồi đi làm.
+어머니는 선생님이[고] 아버지는 의사예요.|Mẹ là giáo viên và bố là bác sĩ.
+동생은 키가 크[고] 예뻐요.|Em tôi cao và xinh.
+D:
+가: 이 파란색 셔츠는 어때요?|Cái áo sơ mi xanh này thế nào?
+나: 예뻐요. 그런데 조금 커요.|Đẹp. Nhưng hơi to.
+가: 작은 사이즈도 있어요.|Có cả cỡ nhỏ nữa.
+나: 그럼 작은 사이즈로 주세요.|Vậy cho tôi cỡ nhỏ.
+가: 네, 여기 있어요. 하얀색 바지도 잘 어울려요.|Vâng, đây ạ. Quần trắng cũng rất hợp.
+나: 좋아요. 이것도 주세요.|Tốt. Cho tôi cái này nữa.

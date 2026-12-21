@@ -1,0 +1,233 @@
+=== 6 | 몇 시예요? | Giờ giấc và địa điểm hằng ngày
+W:
+시 | giờ
+반 | rưỡi
+시간 | thời gian, tiếng đồng hồ
+아침 | buổi sáng, bữa sáng
+점심 | buổi trưa, bữa trưa
+저녁 | buổi tối, bữa tối
+밤 | đêm
+오전 | buổi sáng (trước 12 giờ)
+오후 | buổi chiều (sau 12 giờ)
+지금 | bây giờ
+언제 | khi nào
+학교 | trường học
+회사 | công ty
+집 | nhà
+은행 | ngân hàng
+병원 | bệnh viện
+식당 | nhà hàng, quán ăn
+시장 | chợ
+공원 | công viên
+도서관 | thư viện
+회의 | cuộc họp
+수업 | giờ học
+약속 | cuộc hẹn
+주말 | cuối tuần
+G: N시 N분 | 시,분 | Giờ dùng số thuần Hàn + 시 (한 시, 두 시…); phút dùng số Hán-Hàn + 분 (오 분, 십 분…). 반 là "rưỡi". Hỏi giờ: 몇 시예요?
+지금 두 [시]예요.|Bây giờ là hai giờ.
+지금 세 시 십 [분]이에요.|Bây giờ là ba giờ mười phút.
+아침 일곱 [시] 반이에요.|Bảy giờ rưỡi sáng.
+지금 몇 [시]예요?|Bây giờ mấy giờ?
+G: N에 (thời điểm) | 에,가 | Gắn sau từ chỉ thời điểm cụ thể (giờ, thứ, buổi) với nghĩa "vào lúc". Không dùng với 오늘, 어제, 내일, 지금, 언제.
+회의가 세 시[에] 있어요.|Cuộc họp lúc ba giờ.
+약속이 토요일[에] 있어요.|Có cuộc hẹn vào thứ bảy.
+수업이 오후[에] 있어요.|Có giờ học vào buổi chiều.
+저녁[에] 약속이 있어요.|Buổi tối có cuộc hẹn.
+D:
+가: 지금 몇 시예요?|Bây giờ mấy giờ?
+나: 지금 두 시 반이에요.|Bây giờ là hai giờ rưỡi.
+가: 회의가 몇 시에 있어요?|Cuộc họp lúc mấy giờ?
+나: 세 시에 있어요.|Lúc ba giờ.
+가: 약속이 언제 있어요?|Khi nào bạn có cuộc hẹn?
+나: 토요일 저녁에 있어요.|Tối thứ bảy.
+
+=== 7 | 어디에 있어요? | Vị trí và nơi chốn
+W:
+위 | trên
+아래 | dưới
+앞 | trước
+뒤 | sau
+옆 | bên cạnh
+안 | trong
+밖 | ngoài
+사이 | giữa
+어디 | ở đâu
+여기 | ở đây
+거기 | ở đó
+저기 | ở kia
+근처 | gần đây
+건물 | tòa nhà
+방 | phòng
+화장실 | nhà vệ sinh
+부엌 | bếp
+거실 | phòng khách
+침대 | giường
+냉장고 | tủ lạnh
+소파 | ghế sofa
+가게 | cửa hàng
+편의점 | cửa hàng tiện lợi
+우체국 | bưu điện
+서울 | Seoul
+G: 위/아래/앞/뒤/옆/안 에 있어요 | 위,아래,앞,뒤,옆,안 | N1 + vị trí + 에 있어요: "N2 ở trên/dưới/trước/sau/cạnh/trong N1". Hỏi vị trí: 어디에 있어요?
+책이 책상 [위]에 있어요.|Sách ở trên bàn.
+신발이 침대 [아래]에 있어요.|Giày ở dưới giường.
+은행은 우체국 [옆]에 있어요.|Ngân hàng ở cạnh bưu điện.
+화장실은 방 [안]에 있어요.|Nhà vệ sinh ở trong phòng.
+가방이 의자 [뒤]에 있어요.|Cặp ở sau ghế.
+G: N와/과 | 와,과 | "Và, cùng với". Danh từ có patchim + 과, không có patchim + 와. Trong lời nói hằng ngày hay dùng 하고 hoặc (이)랑, không phân biệt patchim.
+사과[와] 빵이 있어요.|Có táo và bánh mì.
+연필[과] 책이 있어요.|Có bút chì và sách.
+의자[와] 책상이 있어요.|Có ghế và bàn.
+책[과] 가방이 있어요.|Có sách và cặp.
+D:
+가: 실례합니다. 화장실이 어디에 있어요?|Xin lỗi, nhà vệ sinh ở đâu ạ?
+나: 저기 있어요. 저 건물 안에 있어요.|Ở kia. Trong tòa nhà kia.
+가: 은행은 어디에 있어요?|Ngân hàng ở đâu?
+나: 은행은 우체국 옆에 있어요.|Ngân hàng ở cạnh bưu điện.
+가: 근처에 편의점이 있어요?|Gần đây có cửa hàng tiện lợi không?
+나: 네, 은행 앞에 있어요.|Có, ở trước ngân hàng.
+
+=== 8 | 하루 일과 | Sinh hoạt hằng ngày
+W:
+가다 | đi
+오다 | đến
+먹다 | ăn
+마시다 | uống
+자다 | ngủ
+일어나다 | thức dậy
+보다 | xem, nhìn
+읽다 | đọc
+쓰다 | viết; dùng
+공부하다 | học
+일하다 | làm việc
+만나다 | gặp
+사다 | mua
+하다 | làm
+씻다 | rửa, tắm
+운동하다 | tập thể dục
+요리하다 | nấu ăn
+청소하다 | dọn dẹp
+전화하다 | gọi điện
+배우다 | học (một kỹ năng)
+가르치다 | dạy
+쉬다 | nghỉ ngơi
+앉다 | ngồi
+밥 | cơm, bữa ăn
+신문 | báo
+그리고 | và, rồi
+G: V-아요/어요 | 아요,어요,해요 | Đuôi câu lịch sự ở hiện tại. Gốc động từ có nguyên âm cuối ㅏ/ㅗ + 아요; nguyên âm khác + 어요; 하다 → 해요. Gốc không có patchim thường rút gọn: 가+아요 = 가요, 만나+아요 = 만나요, 마시+어요 = 마셔요, 보+아요 = 봐요.
+밥을 먹[어요].|Tôi ăn cơm.
+의자에 앉[아요].|Tôi ngồi xuống ghế.
+저는 매일 운동[해요].|Tôi tập thể dục mỗi ngày.
+손을 씻[어요].|Tôi rửa tay.
+저는 한국어를 공부[해요].|Tôi học tiếng Hàn.
+G: N을/를 | 을,를 | Tiểu từ tân ngữ, đứng sau danh từ chịu tác động của động từ. Có patchim + 을, không có patchim + 를.
+밥[을] 먹어요.|Tôi ăn cơm.
+커피[를] 마셔요.|Tôi uống cà phê.
+책[을] 읽어요.|Tôi đọc sách.
+친구[를] 만나요.|Tôi gặp bạn.
+한국어[를] 공부해요.|Tôi học tiếng Hàn.
+D:
+가: 저는 아침에 일곱 시에 일어나요.|Tôi thức dậy lúc bảy giờ sáng.
+나: 아침에 뭐 해요?|Buổi sáng bạn làm gì?
+가: 밥을 먹어요. 그리고 신문을 읽어요.|Tôi ăn cơm. Rồi tôi đọc báo.
+나: 저는 아침에 운동해요.|Buổi sáng tôi tập thể dục.
+가: 저녁에는 한국어를 공부해요.|Buổi tối tôi học tiếng Hàn.
+나: 저도 한국어를 공부해요.|Tôi cũng học tiếng Hàn.
+
+=== 9 | 안 해요 | Tính từ, phủ định và tần suất
+W:
+좋다 | tốt, thích
+많다 | nhiều
+작다 | nhỏ
+싸다 | rẻ
+비싸다 | đắt
+맛있다 | ngon
+맛없다 | dở
+재미있다 | thú vị
+재미없다 | chán
+피곤하다 | mệt
+조용하다 | yên tĩnh
+복잡하다 | đông đúc, phức tạp
+깨끗하다 | sạch sẽ
+유명하다 | nổi tiếng
+크다 | to, lớn (커요)
+예쁘다 | đẹp (예뻐요)
+바쁘다 | bận (바빠요)
+나쁘다 | xấu (나빠요)
+매일 | mỗi ngày
+자주 | thường xuyên
+항상 | luôn luôn
+아주 | rất
+너무 | quá
+별로 | không… lắm
+잘 | giỏi, kỹ, tốt
+그런데 | nhưng, mà
+조금 | một chút
+그래요 | vậy à, đúng vậy
+G: 안 + V/A | 안,아주,너무 | Đặt 안 trước động từ hoặc tính từ để phủ định ("không"). Với động từ dạng N하다, đặt 안 trước 하다: 공부 안 해요. 아주 (rất) và 너무 (quá) đặt trước tính từ để chỉ mức độ.
+오늘은 [안] 바빠요.|Hôm nay tôi không bận.
+이 가방은 [아주] 비싸요.|Cái cặp này rất đắt.
+이 식당은 [너무] 복잡해요.|Quán này quá đông.
+저는 커피를 [안] 마셔요.|Tôi không uống cà phê.
+G: V/A-지 않아요 | 지 않아요,아요,어요 | Phủ định dạng dài, nghĩa giống 안: gốc động từ/tính từ + 지 않아요. Hay dùng trong văn viết và lời nói trang trọng hơn.
+저는 커피를 마시[지 않아요].|Tôi không uống cà phê.
+이 식당은 맛있[지 않아요].|Quán này không ngon.
+오늘은 바쁘[지 않아요].|Hôm nay tôi không bận.
+이 방은 복잡하[지 않아요].|Căn phòng này không bừa bộn.
+D:
+가: 그 한국 식당이 맛있어요?|Quán ăn Hàn đó có ngon không?
+나: 네, 아주 맛있어요. 그런데 조금 비싸요.|Vâng, rất ngon. Nhưng hơi đắt.
+가: 사람이 많아요?|Có đông người không?
+나: 아니요, 많지 않아요. 조용해요.|Không, không đông. Yên tĩnh.
+가: 저는 커피를 안 마셔요.|Tôi không uống cà phê.
+나: 그래요? 저는 매일 마셔요.|Vậy à? Tôi uống mỗi ngày.
+
+=== 10 | 가족 | Gia đình
+W:
+가족 | gia đình
+아버지 | bố
+어머니 | mẹ
+부모님 | bố mẹ
+형 | anh (em trai gọi)
+오빠 | anh (em gái gọi)
+누나 | chị (em trai gọi)
+언니 | chị (em gái gọi)
+동생 | em
+남동생 | em trai
+여동생 | em gái
+할아버지 | ông
+할머니 | bà
+아들 | con trai
+딸 | con gái
+아이 | đứa trẻ
+남편 | chồng
+아내 | vợ
+남자 | đàn ông, con trai
+여자 | phụ nữ, con gái
+이모 | dì (chị em của mẹ)
+삼촌 | chú, cậu
+우리 | chúng tôi, của chúng tôi
+모두 | tất cả
+주다 | cho, tặng
+말하다 | nói
+선물 | quà
+드리다 | biếu, dâng (kính ngữ của 주다)
+G: N의 | 의,가 | Tiểu từ sở hữu "của": N1의 N2 = N2 của N1. Trong lời nói hay lược bỏ 의; 저의 thường nói thành 제, 나의 thành 내.
+이것은 선생님[의] 책이에요.|Đây là sách của thầy giáo.
+이 사람은 마이 씨[의] 언니예요.|Người này là chị của Mai.
+저것은 아버지[의] 시계예요.|Kia là đồng hồ của bố.
+이 가방은 동생[의] 가방이에요.|Cái cặp này là cặp của em.
+G: N에게/한테/께 | 에게,께 | Tiểu từ chỉ người nhận hành động, "cho/với N". 에게 dùng trong văn viết và nói, 한테 là dạng nói thân mật cùng nghĩa; 께 là dạng kính ngữ dùng với người bề trên.
+동생[에게] 선물을 줘요.|Tôi tặng quà cho em.
+친구[에게] 전화해요.|Tôi gọi điện cho bạn.
+할머니[께] 선물을 드려요.|Tôi biếu quà cho bà.
+부모님[께] 전화해요.|Tôi gọi điện cho bố mẹ.
+D:
+가: 가족이 몇 명이에요?|Gia đình bạn có mấy người?
+나: 모두 네 명이에요. 부모님과 동생이 있어요.|Tất cả bốn người. Có bố mẹ và em.
+가: 동생은 학생이에요?|Em bạn là học sinh à?
+나: 네, 동생은 대학생이에요.|Vâng, em tôi là sinh viên đại học.
+가: 부모님은 회사원이에요?|Bố mẹ bạn là nhân viên công ty à?
+나: 아니요, 아버지는 의사예요. 어머니는 선생님이에요.|Không, bố tôi là bác sĩ. Mẹ tôi là giáo viên.

@@ -13,13 +13,14 @@ import { useKoCards, useKoParts, useSaveKoBatch, useSaveKoPart } from '@/feature
 import { KoQuiz, type QuizResult } from '@/features/ko/course/KoQuiz';
 import { wordCards } from '@/features/ko/course/save';
 import { toUserMessage } from '@/lib/errors';
-import { COURSE, grammarQuestions, lessonByN, PARTS, talkQuestions, wordQuestions, type KoLesson, type KoPart } from '@/lib/ko/course';
+import { COURSE, grammarQuestions, lessonByN, PART_MINUTES, PARTS, reviewQuestions, sessionDate, talkQuestions, wordQuestions, type KoLesson, type KoPart } from '@/lib/ko/course';
 import { cn } from '@/lib/utils';
 
-/** /ko/so-cap/bai-:n?phan=words|grammar|talk — one lesson of the beginner course. */
+/** /ko/so-cap/buoi-:n?phan=words|grammar|talk|review — one session of the TOPIK I course. */
+const dateLabel = (d: Date) => `${['Chủ nhật', 'Thứ 2', 'Thứ 3', 'Thứ 4', 'Thứ 5', 'Thứ 6', 'Thứ 7'][d.getUTCDay()]} ${d.getUTCDate()}/${d.getUTCMonth() + 1}/${d.getUTCFullYear()}`;
 export default function KoLessonPage() {
   const { lesson: slug = '' } = useParams();
-  const lesson = lessonByN(Number(/^bai-(\d+)$/.exec(slug)?.[1] ?? NaN));
+  const lesson = lessonByN(Number(/^(?:buoi|bai)-(\d+)$/.exec(slug)?.[1] ?? NaN));
   const [search, setSearch] = useSearchParams();
   const parts = useKoParts();
   if (!lesson) return <Navigate to="/ko/so-cap" replace />;
@@ -31,7 +32,7 @@ export default function KoLessonPage() {
   return (
     <div className="mx-auto max-w-3xl space-y-5">
       <header>
-        <p className="text-xs font-medium text-muted-foreground">Sơ cấp 1 · Bài {lesson.n}/{COURSE.length}</p>
+        <p className="text-xs font-medium text-muted-foreground">TOPIK I · Buổi {lesson.n}/{COURSE.length} · {dateLabel(sessionDate(lesson.n))}</p>
         <h1 className="text-2xl font-bold tracking-tight">
           <span lang="ko">{lesson.title}</span> · {lesson.vi}
         </h1>
@@ -45,7 +46,7 @@ export default function KoLessonPage() {
             className={cn('flex items-center gap-1.5 rounded-full border px-3 py-1 text-sm', part === p.id ? 'border-primary bg-primary text-primary-foreground' : 'bg-card hover:border-primary/40')}
             aria-current={part === p.id ? 'step' : undefined}
           >
-            {done.has(p.id) ? <CheckCircle2 className="size-4" aria-hidden /> : <span className="tabular-nums">{i + 1}.</span>} {p.name}
+            {done.has(p.id) ? <CheckCircle2 className="size-4" aria-hidden /> : <span className="tabular-nums">{i + 1}.</span>} {p.name} <span className="text-xs opacity-70">{PART_MINUTES}′</span>
           </button>
         ))}
       </nav>
@@ -68,7 +69,8 @@ function PartView({ lesson, part, doneBefore, onNext }: { lesson: KoLesson; part
   const nextPart = PARTS[PARTS.findIndex((p) => p.id === part) + 1];
   const nextLesson = lessonByN(lesson.n + 1);
 
-  const questions = () => (part === 'words' ? wordQuestions(lesson.words, seed) : part === 'grammar' ? grammarQuestions(lesson, seed) : talkQuestions(lesson, seed));
+  const questions = () =>
+    part === 'words' ? wordQuestions(lesson.words, seed) : part === 'grammar' ? grammarQuestions(lesson, seed) : part === 'talk' ? talkQuestions(lesson, seed) : reviewQuestions(lesson, seed);
 
   const finish = (r: QuizResult) => {
     setResult(r);
@@ -99,7 +101,7 @@ function PartView({ lesson, part, doneBefore, onNext }: { lesson: KoLesson; part
         </p>
         <div className="flex flex-wrap justify-center gap-2">
           <Button variant="outline" onClick={() => setStage('learn')}>
-            Xem lại bài
+            Xem lại phần này
           </Button>
           {nextPart ? (
             <Button onClick={() => onNext(nextPart.id)}>
@@ -107,13 +109,13 @@ function PartView({ lesson, part, doneBefore, onNext }: { lesson: KoLesson; part
             </Button>
           ) : nextLesson ? (
             <Button asChild>
-              <Link to={`/ko/so-cap/bai-${nextLesson.n}?phan=words`}>
-                Bài {nextLesson.n} <ArrowRight />
+              <Link to={`/ko/so-cap/buoi-${nextLesson.n}?phan=words`}>
+                Buổi {nextLesson.n} <ArrowRight />
               </Link>
             </Button>
           ) : (
             <Button asChild>
-              <Link to="/ko/so-cap">Về sơ cấp 1</Link>
+              <Link to="/ko/so-cap">Về lộ trình</Link>
             </Button>
           )}
         </div>
@@ -127,6 +129,7 @@ function PartView({ lesson, part, doneBefore, onNext }: { lesson: KoLesson; part
       {part === 'words' && <WordList lesson={lesson} say={say} />}
       {part === 'grammar' && <GrammarNotes lesson={lesson} say={say} />}
       {part === 'talk' && <Dialogue lesson={lesson} say={say} />}
+      {part === 'review' && <ReviewIntro lesson={lesson} />}
       <div className="flex justify-end">
         <Button size="lg" onClick={() => setStage('quiz')}>
           {doneBefore ? 'Luyện lại' : 'Bắt đầu luyện'} <ArrowRight />
@@ -216,6 +219,20 @@ function Dialogue({ lesson, say }: { lesson: KoLesson; say: (t: string, rate?: n
           </li>
         ))}
       </ul>
+    </Card>
+  );
+}
+
+function ReviewIntro({ lesson }: { lesson: KoLesson }) {
+  const from = Math.max(1, lesson.n - 3);
+  return (
+    <Card className="space-y-2 p-5 text-sm leading-relaxed">
+      <p>
+        {lesson.n === 1
+          ? 'Buổi đầu chưa có bài cũ, nên phần này ôn lại chính từ và câu của buổi 1.'
+          : `Phần này trộn từ vựng của buổi ${from}${from < lesson.n - 1 ? `–${lesson.n - 1}` : ''} với ngữ pháp và câu của buổi ${lesson.n - 1}: khoảng 20 câu hỏi, đủ trong ${PART_MINUTES} phút.`}
+      </p>
+      <p className="text-muted-foreground">Sai câu nào, hãy đọc lại phần đáp án hiện ra rồi làm tiếp — không cần làm lại từ đầu.</p>
     </Card>
   );
 }

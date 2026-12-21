@@ -1,0 +1,235 @@
+=== 1 | 안녕하세요 | Chào hỏi và giới thiệu bản thân
+W:
+안녕하세요 | xin chào
+안녕히 가세요 | tạm biệt (nói với người ra về)
+안녕히 계세요 | tạm biệt (nói với người ở lại)
+감사합니다 | cảm ơn
+죄송합니다 | xin lỗi
+괜찮아요 | không sao
+실례합니다 | xin lỗi (làm phiền)
+처음 뵙겠습니다 | rất hân hạnh lần đầu gặp
+만나서 반갑습니다 | rất vui được gặp
+잘 부탁드립니다 | mong được giúp đỡ
+어서 오세요 | xin mời vào
+네 | vâng, dạ
+아니요 | không
+저 | tôi (khiêm nhường)
+나 | tôi (thân mật)
+제 | của tôi
+이름 | tên
+사람 | người
+씨 | anh/chị (gọi sau tên)
+친구 | bạn bè
+학생 | học sinh, sinh viên
+선생님 | giáo viên, thầy cô
+회사원 | nhân viên công ty
+의사 | bác sĩ
+누구 | ai
+뭐 | cái gì
+G: 은/는 | 은,는 | Tiểu từ chủ đề, nghĩa "còn…, thì…". Danh từ có patchim (phụ âm cuối) + 은, không có patchim + 는.
+저[는] 학생이에요.|Tôi là sinh viên.
+이름[은] 민수예요.|Tên tôi là Min-su.
+선생님[은] 한국 사람이에요.|Cô giáo là người Hàn Quốc.
+친구[는] 의사예요.|Bạn tôi là bác sĩ.
+G: N이에요/예요 | 이에요,예요 | "Là N" (lịch sự). Có patchim + 이에요, không có patchim + 예요. Câu hỏi: giữ nguyên, lên giọng cuối câu.
+저는 학생[이에요].|Tôi là sinh viên.
+저는 의사[예요].|Tôi là bác sĩ.
+제 친구는 회사원[이에요].|Bạn tôi là nhân viên công ty.
+이름은 수진[이에요].|Tên là Su-jin.
+D:
+가: 안녕하세요? 저는 민수예요.|Xin chào, tôi là Min-su.
+나: 안녕하세요? 저는 마이예요.|Xin chào, tôi là Mai.
+가: 만나서 반갑습니다.|Rất vui được gặp bạn.
+나: 마이 씨는 학생이에요?|Bạn Mai là sinh viên à? 
+가: 네, 저는 학생이에요. 민수 씨는요?|Vâng, tôi là sinh viên. Còn Min-su?
+나: 저는 회사원이에요.|Tôi là nhân viên công ty.
+
+=== 2 | 나라와 직업 | Quốc gia và nghề nghiệp
+W:
+한국 | Hàn Quốc
+베트남 | Việt Nam
+중국 | Trung Quốc
+일본 | Nhật Bản
+미국 | Mỹ
+영국 | Anh
+프랑스 | Pháp
+독일 | Đức
+태국 | Thái Lan
+호주 | Úc
+나라 | đất nước
+외국인 | người nước ngoài
+직업 | nghề nghiệp
+가수 | ca sĩ
+배우 | diễn viên
+요리사 | đầu bếp
+경찰 | cảnh sát
+간호사 | y tá
+은행원 | nhân viên ngân hàng
+공무원 | công chức
+기자 | nhà báo
+운전사 | tài xế
+군인 | quân nhân
+대학생 | sinh viên đại học
+G: 이/가 | 이,가 | Tiểu từ chủ ngữ: đánh dấu người/vật làm chủ ngữ, thường dùng khi nêu thông tin mới hoặc sau từ hỏi như 누구. Có patchim + 이, không có patchim + 가.
+누구[가] 의사예요?|Ai là bác sĩ?
+마이 씨[가] 학생이에요.|Chính Mai là sinh viên.
+친구[가] 기자예요.|Bạn tôi là nhà báo.
+저[가] 요리사예요.|Chính tôi là đầu bếp.
+G: N이/가 아니에요 | 이 아니에요,가 아니에요 | "Không phải là N". Có patchim + 이 아니에요, không có patchim + 가 아니에요.
+저는 학생[이 아니에요].|Tôi không phải là sinh viên.
+저는 의사[가 아니에요].|Tôi không phải là bác sĩ.
+마이 씨는 가수[가 아니에요].|Mai không phải là ca sĩ.
+민수 씨는 한국 사람[이 아니에요].|Min-su không phải là người Hàn Quốc.
+D:
+가: 직업이 뭐예요?|Nghề nghiệp của bạn là gì?
+나: 저는 요리사예요. 민수 씨는요?|Tôi là đầu bếp. Còn Min-su?
+가: 저는 은행원이에요.|Tôi là nhân viên ngân hàng.
+나: 한국 사람이에요?|Bạn là người Hàn Quốc à?
+가: 네, 한국 사람이에요. 마이 씨는 중국 사람이에요?|Vâng. Mai là người Trung Quốc à?
+나: 아니요, 중국 사람이 아니에요. 베트남 사람이에요.|Không, tôi không phải người Trung Quốc. Tôi là người Việt Nam.
+
+=== 3 | 이게 뭐예요? | Đồ vật quanh ta
+W:
+이것 | cái này
+그것 | cái đó
+저것 | cái kia
+이게 | cái này (là)
+책 | sách
+가방 | cặp, túi xách
+연필 | bút chì
+볼펜 | bút bi
+공책 | vở
+지우개 | cục tẩy
+책상 | bàn học
+의자 | ghế
+시계 | đồng hồ
+휴대폰 | điện thoại di động
+컴퓨터 | máy tính
+안경 | kính
+우산 | ô, dù
+지갑 | ví
+열쇠 | chìa khóa
+신발 | giày
+모자 | mũ
+옷 | quần áo
+물 | nước
+커피 | cà phê
+사전 | từ điển
+한국어 | tiếng Hàn
+영어 | tiếng Anh
+G: 이/그/저 N | 이,그,저 | 이 = này (gần người nói), 그 = đó (gần người nghe hoặc vừa nhắc tới), 저 = kia (xa cả hai). Luôn đứng trước danh từ.
+[이] 책은 사전이에요. (cuốn ở gần tôi)|Cuốn sách này là từ điển.
+[그] 가방은 선생님 가방이에요. (cái ở gần bạn)|Cái cặp đó là cặp của thầy giáo.
+[저] 사람은 가수예요. (người ở xa)|Người kia là ca sĩ.
+[이] 시계는 한국 시계예요. (cái ở gần tôi)|Chiếc đồng hồ này là đồng hồ Hàn Quốc.
+G: 있어요/없어요 | 있어요,없어요 | "Có" / "không có". Vật có mặt dùng 이/가 있어요, không có dùng 이/가 없어요.
+연필이 [있어요].|Có bút chì.
+우산이 [없어요].|Không có ô.
+지갑이 [있어요]?|Có ví không?
+휴대폰이 [없어요].|Không có điện thoại.
+D:
+가: 이게 뭐예요?|Đây là cái gì?
+나: 그것은 사전이에요.|Đó là từ điển.
+가: 저것도 사전이에요?|Cái kia cũng là từ điển à?
+나: 아니요, 저것은 공책이에요.|Không, cái kia là vở.
+가: 연필이 있어요?|Bạn có bút chì không?
+나: 네, 있어요. 지우개는 없어요.|Có. Tẩy thì không có.
+
+=== 4 | 하나, 둘, 셋 | Số thuần Hàn và đơn vị đếm
+W:
+하나 | một
+둘 | hai
+셋 | ba
+넷 | bốn (trước đơn vị đếm: 네)
+다섯 | năm
+여섯 | sáu
+일곱 | bảy
+여덟 | tám
+아홉 | chín
+열 | mười; sốt
+스물 | hai mươi
+서른 | ba mươi
+한 | một (trước đơn vị đếm)
+두 | hai (trước đơn vị đếm)
+세 | ba (trước đơn vị đếm)
+개 | cái (đồ vật)
+명 | người
+분 | vị (người, kính trọng); phút
+마리 | con (động vật)
+권 | quyển
+잔 | ly, cốc
+병 | chai; bệnh
+장 | tờ, tấm
+살 | tuổi
+몇 | mấy, bao nhiêu
+강아지 | chó con
+사과 | táo
+빵 | bánh mì
+주세요 | xin cho tôi
+G: N도 | 도,는 | "Cũng". Thay cho 은/는, 이/가, 을/를; không dùng chung với chúng. Dùng 는 khi muốn đối lập.
+저는 학생이에요. 마이 씨[도] 학생이에요.|Tôi là sinh viên. Mai cũng là sinh viên.
+저는 베트남 사람이에요. 친구[도] 베트남 사람이에요.|Tôi là người Việt Nam. Bạn tôi cũng là người Việt Nam.
+저는 의사예요. 친구[는] 의사가 아니에요.|Tôi là bác sĩ. Còn bạn tôi không phải là bác sĩ.
+빵이 있어요. 커피[도] 있어요.|Có bánh mì. Cũng có cà phê.
+G: 수 + 단위명사 | 개,명,마리,권,잔 | Số thuần Hàn (한, 두, 세, 네…) + đơn vị đếm: 개 (vật), 명 (người), 마리 (con vật), 권 (sách), 잔 (ly).
+사과가 세 [개] 있어요.|Có ba quả táo.
+학생이 다섯 [명] 있어요.|Có năm học sinh.
+강아지가 두 [마리] 있어요.|Có hai con chó con.
+책이 네 [권] 있어요.|Có bốn quyển sách.
+커피 한 [잔] 주세요.|Cho tôi một ly cà phê.
+D:
+가: 사과가 몇 개 있어요?|Có mấy quả táo?
+나: 사과가 다섯 개 있어요.|Có năm quả táo.
+가: 빵도 있어요?|Có cả bánh mì không?
+나: 네, 빵이 세 개 있어요.|Vâng, có ba cái bánh mì.
+가: 커피 두 잔 주세요.|Cho tôi hai ly cà phê.
+나: 네, 여기 있어요.|Vâng, đây ạ.
+
+=== 5 | 날짜와 돈 | Số Hán-Hàn, ngày tháng, tiền
+W:
+일 | một; ngày; việc, công việc
+이 | hai
+삼 | ba
+사 | bốn
+오 | năm
+육 | sáu
+칠 | bảy
+팔 | tám; cánh tay
+구 | chín
+십 | mười
+백 | trăm
+천 | nghìn
+만 | mười nghìn
+년 | năm
+월 | tháng
+오늘 | hôm nay
+어제 | hôm qua
+내일 | ngày mai
+생일 | sinh nhật
+원 | won (tiền Hàn)
+얼마 | bao nhiêu (tiền)
+며칠 | ngày mấy
+월요일 | thứ hai
+화요일 | thứ ba
+수요일 | thứ tư
+목요일 | thứ năm
+금요일 | thứ sáu
+토요일 | thứ bảy
+일요일 | chủ nhật
+G: N년 N월 N일 | 년,월,일 | Ngày tháng đọc theo thứ tự năm → tháng → ngày, dùng số Hán-Hàn. Tháng 6 là 유월, tháng 10 là 시월 (đọc đặc biệt).
+이천이십육 [년] 십이 월 이십이 일이에요.|Là ngày 22 tháng 12 năm 2026.
+오늘은 십이 [월] 이십이 일이에요.|Hôm nay là ngày 22 tháng 12.
+내일은 십이 월 이십삼 [일]이에요.|Ngày mai là ngày 23 tháng 12.
+제 생일은 오 [월] 오 일이에요.|Sinh nhật tôi là ngày 5 tháng 5.
+G: 얼마 / 몇 | 얼마,몇 | 얼마 hỏi giá tiền hoặc lượng không đếm rõ; 몇 hỏi số đếm được và đi với đơn vị (몇 개, 몇 월, 몇 명).
+이 가방은 [얼마]예요?|Cái cặp này bao nhiêu tiền?
+사과가 [몇] 개 있어요?|Có mấy quả táo?
+오늘은 [몇] 월 며칠이에요?|Hôm nay là ngày mấy tháng mấy?
+이 시계는 [얼마]예요?|Chiếc đồng hồ này giá bao nhiêu?
+D:
+가: 오늘은 며칠이에요?|Hôm nay là ngày mấy?
+나: 십이 월 이십육 일이에요. 토요일이에요.|Là ngày 26 tháng 12. Thứ bảy.
+가: 내일은 일요일이에요?|Ngày mai là chủ nhật à?
+나: 네, 맞아요.|Vâng, đúng rồi.
+가: 이 책은 얼마예요?|Quyển sách này bao nhiêu?
+나: 만 이천 원이에요.|12.000 won.

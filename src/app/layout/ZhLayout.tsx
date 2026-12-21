@@ -51,7 +51,7 @@ const KO: SiteConfig = {
   name: 'Tiếng Hàn',
   items: [
     { to: '/ko', label: 'Hôm nay', hint: 'Bài học Hangul và ôn tập', icon: Sun, tile: 'bg-orange-100 text-orange-700 dark:bg-orange-500/20 dark:text-orange-200', end: true },
-    { to: '/ko/so-cap', label: 'Sơ cấp 1', hint: '30 bài: từ vựng, ngữ pháp, hội thoại', icon: GraduationCap, tile: 'bg-violet-100 text-violet-700 dark:bg-violet-500/20 dark:text-violet-200', end: false },
+    { to: '/ko/so-cap', label: 'TOPIK I', hint: '60 buổi: từ vựng, ngữ pháp, hội thoại', icon: GraduationCap, tile: 'bg-violet-100 text-violet-700 dark:bg-violet-500/20 dark:text-violet-200', end: false },
     { to: '/ko/bang-chu-cai', label: 'Bảng chữ', hint: 'Bảng chữ cái Hangul, cách đọc, ghép khối', icon: BookA, tile: 'bg-sky-100 text-sky-700 dark:bg-sky-500/20 dark:text-sky-200', end: false },
   ],
   focus: [
