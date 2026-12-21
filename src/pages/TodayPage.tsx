@@ -1,7 +1,7 @@
-import { CalendarClock, FastForward, Flame, Layers, Play, Timer } from 'lucide-react';
+import { CalendarClock, FastForward, Flame, Layers, Timer } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { Button } from '@/components/ui/button';
 import { useDashboardSummary } from '@/features/dashboard/api';
+import { ContinueHero } from '@/features/hub/Hub';
 import { greeting } from '@/features/hub/greeting';
 import { ChapterRow } from '@/features/path/ChapterRow';
 import { FeatureTiles } from '@/features/path/FeatureTiles';
@@ -64,6 +64,13 @@ export default function TodayPage() {
           </Link>
         )}
 
+        <ContinueHero
+          done={s.done}
+          total={s.total}
+          next={next && { title: next.task.title, detail: next.day.date === today ? undefined : `${next.day.date < today ? 'Còn nợ từ' : 'Học vượt'} ${formatDay(next.day.date)}`, to: hrefFor(next.task)! }}
+          finishedDetail={ahead ? `Muốn học thêm thì mở ngày ${formatDay(ahead.date)} ở bên dưới.` : 'Nghỉ ngơi đi, mai gặp lại.'}
+        />
+
         <FeatureTiles />
 
         <section className="space-y-4 rounded-2xl border bg-card p-4 shadow-soft sm:p-5" aria-labelledby="today-tasks">
@@ -74,13 +81,6 @@ export default function TodayPage() {
                 {s.done}/{s.total}
               </span>
             </h2>
-            {next && (
-              <Button asChild data-testid="next-task">
-                <Link to={hrefFor(next.task)!} title={next.task.title}>
-                  <Play aria-hidden /> Tiếp theo
-                </Link>
-              </Button>
-            )}
           </div>
 
           {owedTotal > 0 && (

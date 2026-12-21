@@ -7,7 +7,7 @@ import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { Skeleton } from '@/components/ui/skeleton';
 import { FeatureTiles, type Tile } from '@/features/path/FeatureTiles';
-import { Bar, HubHeader, TaskRow } from '@/features/hub/Hub';
+import { Bar, ContinueHero, HubHeader, TaskRow } from '@/features/hub/Hub';
 import { useHskBook, useHskCards, useHskSettings, useStartHsk, useUnlockMore, useUpdateHskSettings } from '@/features/hsk/api';
 import { toUserMessage } from '@/lib/errors';
 import { BATCH, DEFAULT_HSK_SETTINGS, progress, today, unlockStep } from '@/lib/hsk/plan';
@@ -69,6 +69,18 @@ export default function ZhHomePage() {
     <div className="grid grid-cols-[minmax(0,1fr)] items-start gap-5 xl:grid-cols-[minmax(0,1fr)_340px]">
       <div className="min-w-0 space-y-5">
         <HubHeader chip={<><GraduationCap className="size-4" aria-hidden /> Đã học {started} từ</>} />
+        <ContinueHero
+          done={Number(reviewDone) + Number(newDone)}
+          total={2}
+          next={
+            !reviewDone
+              ? { title: `Ôn ${t.due.length} từ đến hạn`, detail: `${Math.ceil(t.due.length / BATCH)} lượt, mỗi lượt ${reviewBatch} từ`, to: '/zh/hoc/on' }
+              : !newDone
+                ? { title: `Học ${Math.min(BATCH, t.nextNew.length)} từ mới`, detail: `Hôm nay ${t.newDone}/${t.newAllowed} từ mới`, to: '/zh/hoc/moi' }
+                : undefined
+          }
+          finishedDetail={started >= book.data.all.length ? 'Đã học hết danh sách HSK4 – HSK6.' : 'Muốn học thêm thì bấm “Mở khóa thêm” ở phần từ mới bên dưới.'}
+        />
         <FeatureTiles tiles={TILES} />
 
         <section className="space-y-4 rounded-2xl border bg-card p-4 shadow-soft sm:p-5" aria-labelledby="zh-today">

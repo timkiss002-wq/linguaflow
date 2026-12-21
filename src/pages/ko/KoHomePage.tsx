@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { ErrorState } from '@/components/ErrorState';
 import { Button } from '@/components/ui/button';
 import { Skeleton } from '@/components/ui/skeleton';
-import { Bar, HubHeader, TaskRow } from '@/features/hub/Hub';
+import { Bar, ContinueHero, HubHeader, TaskRow } from '@/features/hub/Hub';
 import { useKoCards } from '@/features/ko/api';
 import { FeatureTiles, type Tile } from '@/features/path/FeatureTiles';
 import { localDay } from '@/lib/hsk/plan';
@@ -40,6 +40,17 @@ export default function KoHomePage() {
     <div className="grid grid-cols-[minmax(0,1fr)] items-start gap-5 xl:grid-cols-[minmax(0,1fr)_340px]">
       <div className="min-w-0 space-y-5">
         <HubHeader chip={<><GraduationCap className="size-4" aria-hidden /> {hangul.length}/{ITEMS.length} chữ Hangul</>} />
+        <ContinueHero
+          done={Number(reviewDone && hangul.length > 0)}
+          total={2}
+          next={
+            !reviewDone
+              ? { title: `Ôn ${due.length} chữ đến hạn`, to: '/ko/hoc/on' }
+              : nextLesson
+                ? { title: `Bài ${nextLesson.n}: ${nextLesson.title}`, detail: 'Bài bảng chữ cái tiếp theo', to: `/ko/hoc/bai-${nextLesson.n}` }
+                : { title: 'Học tiếp sơ cấp 1', detail: 'Mỗi ngày 15–20 phút, chọn bài nào cũng được', to: '/ko/so-cap' }
+          }
+        />
         <FeatureTiles tiles={TILES} />
 
         <section className="space-y-4 rounded-2xl border bg-card p-4 shadow-soft sm:p-5" aria-labelledby="ko-today">

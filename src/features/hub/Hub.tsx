@@ -1,5 +1,8 @@
-import { CheckCircle2, Circle, type LucideIcon } from 'lucide-react';
+import { CheckCircle2, Circle, Play, Trophy, type LucideIcon } from 'lucide-react';
 import type { ReactNode } from 'react';
+import { Link } from 'react-router-dom';
+import { ProgressRing } from '@/components/ProgressRing';
+import { Button } from '@/components/ui/button';
 import { useProfile } from '@/features/profile/api';
 import { TONE, type Tone } from '@/lib/ui/tones';
 import { cn } from '@/lib/utils';
@@ -82,5 +85,56 @@ export function Bar({ label, note, value, max, bar = 'bg-primary' }: { label: Re
         <div className={cn('h-full rounded-full', bar)} style={{ width: `${pct}%` }} />
       </div>
     </div>
+  );
+}
+
+/**
+ * The same "keep going" card on the home page of all three sites: a ring of today's tasks, the one thing to do next and a single big button.
+ * With nothing left it turns into a quiet "done for today" card (the learner may still study ahead from the pages below).
+ */
+export function ContinueHero({
+  done,
+  total,
+  next,
+  finishedTitle = 'Hôm nay xong rồi',
+  finishedDetail,
+  testId = 'continue-hero',
+}: {
+  done: number;
+  total: number;
+  next?: { title: string; detail?: ReactNode; to: string };
+  finishedTitle?: string;
+  finishedDetail?: ReactNode;
+  testId?: string;
+}) {
+  const finished = !next;
+  return (
+    <section
+      className={cn('flex flex-wrap items-center gap-x-5 gap-y-3 rounded-2xl border p-5 shadow-soft', finished ? 'border-success/40 bg-success/5' : 'bg-gradient-to-r from-accent/70 via-card to-warm-soft/50')}
+      aria-label="Việc tiếp theo"
+      data-testid={testId}
+    >
+      <ProgressRing value={finished ? total : done} max={Math.max(1, total)} size={84} stroke={9}>
+        {finished ? (
+          <Trophy className="size-7 text-success animate-in zoom-in-50 duration-500 motion-reduce:animate-none" aria-hidden />
+        ) : (
+          <span className="text-lg font-bold tabular-nums" aria-label={`${done} trên ${total} việc hôm nay`}>
+            {done}/{total}
+          </span>
+        )}
+      </ProgressRing>
+      <div className="min-w-0 flex-1">
+        <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">{finished ? 'Hôm nay' : 'Việc tiếp theo'}</p>
+        <h2 className="text-xl font-bold leading-snug">{finished ? finishedTitle : next.title}</h2>
+        {(finished ? finishedDetail : next.detail) && <p className="mt-0.5 text-sm text-muted-foreground">{finished ? finishedDetail : next.detail}</p>}
+      </div>
+      {next && (
+        <Button asChild size="lg" data-testid="next-task">
+          <Link to={next.to}>
+            <Play aria-hidden /> Học tiếp
+          </Link>
+        </Button>
+      )}
+    </section>
   );
 }
