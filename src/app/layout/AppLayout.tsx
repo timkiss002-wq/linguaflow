@@ -2,6 +2,7 @@ import { X } from 'lucide-react';
 import { Link, Outlet, useLocation } from 'react-router-dom';
 import { Logo } from '@/components/Logo';
 import { Button } from '@/components/ui/button';
+import { useSiteTheme } from '@/lib/ui/site';
 import { cn } from '@/lib/utils';
 import { TypingSoundButton } from '@/features/profile/TypingSoundButton';
 import { DailyGoalReminder } from '@/features/review/DailyGoalReminder';
@@ -26,6 +27,7 @@ export function AppLayout() {
 }
 
 function Shell() {
+  useSiteTheme();
   const { pathname } = useLocation();
   const area = sectionFor(pathname)?.id;
   // Doing one task (dictation, a test, writing, typing practice): no menu, just a way out.
@@ -55,7 +57,7 @@ function Shell() {
   }
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen">
       <Rail />
       {/* phones and tablets: logo and account on top, the areas in the bottom bar */}
       <header className="flex h-14 items-center gap-3 border-b bg-card px-4 sm:px-6 lg:hidden" data-testid="app-header">

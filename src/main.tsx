@@ -9,6 +9,9 @@ import '@fontsource/be-vietnam-pro/400.css';
 import '@fontsource/be-vietnam-pro/500.css';
 import '@fontsource/be-vietnam-pro/600.css';
 import '@fontsource/be-vietnam-pro/700.css';
+import '@fontsource-variable/bricolage-grotesque/wght.css';
+import '@fontsource/noto-serif-sc/700.css';
+import '@fontsource/gowun-batang/700.css';
 import './index.css';
 
 const root = createRoot(document.getElementById('root')!);

@@ -1,4 +1,4 @@
-import { ArrowRight, BookA, GraduationCap, Layers, RotateCcw } from 'lucide-react';
+import { ArrowRight, BookA, GraduationCap, RotateCcw } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { ErrorState } from '@/components/ErrorState';
 import { LessonMap, type MapNode } from '@/components/LessonMap';
@@ -12,9 +12,9 @@ import { COURSE_WORDS, isCourseId } from '@/lib/ko/course';
 import { ITEMS, LESSONS, lessonItems } from '@/lib/ko/hangul';
 
 const TILES: Tile[] = [
-  { to: '/ko/so-cap', label: 'Sơ cấp 1', note: '30 bài', icon: GraduationCap, bg: 'from-violet-500 to-violet-700' },
-  { to: '/ko/bang-chu-cai', label: 'Bảng chữ', note: 'Hangul và cách đọc', icon: BookA, bg: 'from-sky-500 to-sky-700' },
-  { to: '/ko/so-cap/on', label: 'Ôn từ sơ cấp', note: 'Từ đã học trong bài', icon: Layers, bg: 'from-amber-600 to-orange-700' },
+  { to: '/ko/so-cap', label: 'Sơ cấp 1', note: '30 bài', glyph: '한' },
+  { to: '/ko/bang-chu-cai', label: 'Bảng chữ', note: 'Hangul và cách đọc', glyph: 'ㄱ' },
+  { to: '/ko/so-cap/on', label: 'Ôn từ sơ cấp', note: 'Từ đã học trong bài', glyph: '복', warm: true },
 ];
 
 /** Korean "Hôm nay": review what is due, then the next Hangul lesson (each lesson opens when the one before is learnt). */

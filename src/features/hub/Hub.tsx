@@ -1,10 +1,11 @@
-import { CheckCircle2, Circle, Play, Trophy, type LucideIcon } from 'lucide-react';
+import { CheckCircle2, Circle, Play, type LucideIcon } from 'lucide-react';
 import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { ProgressRing } from '@/components/ProgressRing';
 import { Button } from '@/components/ui/button';
 import { useProfile } from '@/features/profile/api';
-import { TONE, type Tone } from '@/lib/ui/tones';
+import { SITE_GLYPH, useSite } from '@/lib/ui/site';
+import type { Tone } from '@/lib/ui/tones';
 import { cn } from '@/lib/utils';
 import { greeting } from './greeting';
 
@@ -24,20 +25,14 @@ export function HubHeader({ chip }: { chip?: ReactNode }) {
   );
 }
 
-const BANNER = {
-  teal: { box: 'border-teal-200 from-teal-50 via-emerald-50 to-sky-50 dark:border-teal-500/30 dark:from-teal-500/10 dark:via-emerald-500/5 dark:to-sky-500/10', icon: 'bg-teal-600' },
-  violet: { box: 'border-violet-200 from-violet-50 via-fuchsia-50 to-sky-50 dark:border-violet-500/30 dark:from-violet-500/10 dark:via-fuchsia-500/5 dark:to-sky-500/10', icon: 'bg-violet-600' },
-  sky: { box: 'border-sky-200 from-sky-50 via-cyan-50 to-teal-50 dark:border-sky-500/30 dark:from-sky-500/10 dark:via-cyan-500/5 dark:to-teal-500/10', icon: 'bg-sky-600' },
-  rose: { box: 'border-rose-200 from-rose-50 via-orange-50 to-amber-50 dark:border-rose-500/30 dark:from-rose-500/10 dark:via-orange-500/5 dark:to-amber-500/10', icon: 'bg-rose-600' },
-};
+/** The tone argument is kept so callers need no change; the banner takes the colours of the current site instead of its own rainbow. */
+export type BannerTone = 'teal' | 'violet' | 'sky' | 'rose';
 
-export function PageBanner({ icon: Icon, tone, title, description, aside }: { icon: LucideIcon; tone: keyof typeof BANNER; title: string; description: ReactNode; aside?: ReactNode }) {
+export function PageBanner({ icon: Icon, tone, title, description, aside }: { icon: LucideIcon; tone: BannerTone; title: string; description: ReactNode; aside?: ReactNode }) {
   return (
-    <div className={cn('mb-6 flex flex-col gap-3 rounded-2xl border bg-gradient-to-r p-4 sm:flex-row sm:items-center sm:justify-between sm:px-5', BANNER[tone].box)}>
+    <div className="mb-6 flex flex-col gap-3 rounded-xl border-l-4 border-l-primary bg-card p-4 shadow-soft sm:flex-row sm:items-center sm:justify-between sm:px-5" data-tone={tone}>
       <div className="flex min-w-0 items-start gap-3">
-        <span className={cn('flex size-10 shrink-0 items-center justify-center rounded-xl text-white', BANNER[tone].icon)}>
-          <Icon className="size-5" aria-hidden />
-        </span>
+        <Icon className="mt-0.5 size-6 shrink-0 text-primary" strokeWidth={1.8} aria-hidden />
         <div className="min-w-0 text-sm">
           <h1 className="text-lg font-bold">{title}</h1>
           <div className="text-muted-foreground">{description}</div>
@@ -53,7 +48,7 @@ export function TaskRow({ icon: Icon, tone, area, title, done, next, children, t
   return (
     <div className={cn('rounded-xl border bg-card p-4', done && 'border-success/40 bg-success/5', next && 'border-primary/50 shadow-soft ring-1 ring-primary/30')} data-testid={testId}>
       <div className="flex items-start gap-3">
-        <span className={cn('mt-0.5 flex size-10 shrink-0 items-center justify-center rounded-xl', done ? 'bg-success/15 text-success' : TONE[tone].tile)}>
+        <span data-tone={tone} className={cn('mt-0.5 flex size-10 shrink-0 items-center justify-center rounded-lg', done ? 'bg-success/15 text-success' : 'bg-accent text-accent-foreground')}>
           <Icon className="size-5" aria-hidden />
         </span>
         <div className="min-w-0 flex-1">
@@ -92,6 +87,19 @@ export function Bar({ label, note, value, max, bar = 'bg-primary' }: { label: Re
  * The same "keep going" card on the home page of all three sites: a ring of today's tasks, the one thing to do next and a single big button.
  * With nothing left it turns into a quiet "done for today" card (the learner may still study ahead from the pages below).
  */
+/** What the learner gets for a finished day: a tick in red pen, a vermilion 完 seal, or 끝 — not a cup. */
+function DoneStamp({ site }: { site: 'en' | 'zh' | 'ko' }) {
+  const mark = site === 'zh' ? '完' : site === 'ko' ? '끝' : '✓';
+  return (
+    <span
+      aria-hidden
+      className={cn('flex items-center justify-center font-bold leading-none text-warm animate-in zoom-in-50 duration-500 motion-reduce:animate-none', SITE_GLYPH[site].font, site === 'zh' ? 'size-10 -rotate-6 border-2 border-primary text-2xl text-primary' : 'text-4xl')}
+    >
+      {mark}
+    </span>
+  );
+}
+
 export function ContinueHero({
   done,
   total,
@@ -108,15 +116,16 @@ export function ContinueHero({
   testId?: string;
 }) {
   const finished = !next;
+  const site = useSite();
   return (
     <section
-      className={cn('flex flex-wrap items-center gap-x-5 gap-y-3 rounded-2xl border p-5 shadow-soft', finished ? 'border-success/40 bg-success/5' : 'bg-gradient-to-r from-accent/70 via-card to-warm-soft/50')}
+      className={cn('flex flex-wrap items-center gap-x-5 gap-y-3 rounded-2xl border p-5 shadow-soft', finished ? 'border-success/40 bg-success/5' : 'bg-card')}
       aria-label="Việc tiếp theo"
       data-testid={testId}
     >
       <ProgressRing value={finished ? total : done} max={Math.max(1, total)} size={84} stroke={9}>
         {finished ? (
-          <Trophy className="size-7 text-success animate-in zoom-in-50 duration-500 motion-reduce:animate-none" aria-hidden />
+          <DoneStamp site={site} />
         ) : (
           <span className="text-lg font-bold tabular-nums" aria-label={`${done} trên ${total} việc hôm nay`}>
             {done}/{total}
