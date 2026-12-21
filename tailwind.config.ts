@@ -10,6 +10,11 @@ export default {
       fontFamily: {
         sans: ['"Be Vietnam Pro"', '"Noto Sans SC"', 'system-ui', 'sans-serif'],
         han: ['"Noto Sans SC"', '"PingFang SC"', '"Microsoft YaHei"', 'sans-serif'],
+        // headings: the English site sets its own face; the other two keep the body face
+        display: ['var(--font-display)', '"Be Vietnam Pro"', 'system-ui', 'sans-serif'],
+        // big characters on the Chinese and Korean sites: print-like serif faces
+        hanzi: ['"Noto Serif SC"', '"Songti SC"', 'serif'],
+        hangul: ['"Gowun Batang"', '"Noto Serif KR"', 'serif'],
       },
       colors: {
         border: 'hsl(var(--border))',
@@ -29,10 +34,11 @@ export default {
         card: { DEFAULT: 'hsl(var(--card))', foreground: 'hsl(var(--card-foreground))' },
         sidebar: { DEFAULT: 'hsl(var(--sidebar))', foreground: 'hsl(var(--sidebar-foreground))' },
       },
-      borderRadius: { xl: 'calc(var(--radius) + 4px)', lg: 'var(--radius)', md: 'calc(var(--radius) - 4px)', sm: 'calc(var(--radius) - 6px)' },
+      // every site sets its own --radius: the exercise book is square-cornered, the seal almost, the Korean site softer
+      borderRadius: { '2xl': 'calc(var(--radius) + 8px)', xl: 'calc(var(--radius) + 4px)', lg: 'var(--radius)', md: 'max(2px, calc(var(--radius) - 4px))', sm: 'max(1px, calc(var(--radius) - 6px))' },
       boxShadow: {
-        soft: '0 1px 2px rgb(30 41 59 / 0.04), 0 4px 16px -4px rgb(30 41 59 / 0.08)',
-        lift: '0 2px 4px rgb(30 41 59 / 0.05), 0 12px 32px -8px rgb(30 41 59 / 0.16)',
+        soft: 'var(--shadow-soft)',
+        lift: 'var(--shadow-lift)',
       },
     },
   },

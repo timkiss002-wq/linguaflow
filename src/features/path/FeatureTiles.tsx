@@ -1,38 +1,55 @@
-import { BookA, BookOpen, Languages, Layers, PenLine, type LucideIcon } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { SITE_GLYPH, useSite } from '@/lib/ui/site';
 import { cn } from '@/lib/utils';
 
 export interface Tile {
   to: string;
   label: string;
   note: string;
-  icon: LucideIcon;
-  bg: string;
+  /** the big mark of the tile: a letter, a character or a block of Hangul */
+  glyph: string;
+  /** colour the glyph with the site's second colour (the red pen, the persimmon) */
+  warm?: boolean;
 }
 
 const TILES: Tile[] = [
-  { to: '/grammar', label: 'Ngữ pháp', note: 'Bài học và dịch câu', icon: Languages, bg: 'from-violet-500 to-violet-700' },
-  { to: '/vocabulary', label: 'Từ vựng', note: 'Sổ từ của bạn', icon: BookA, bg: 'from-sky-500 to-sky-700' },
-  { to: '/review', label: 'Ôn tập', note: 'Thẻ đến hạn', icon: Layers, bg: 'from-amber-600 to-orange-700' },
-  { to: '/ielts/reading', label: 'Reading', note: 'Đề IELTS', icon: BookOpen, bg: 'from-emerald-600 to-emerald-800' },
-  { to: '/cau-ngu-phap', label: 'Writing & Speaking', note: 'Câu đục lỗ', icon: PenLine, bg: 'from-rose-500 to-rose-700' },
+  { to: '/grammar', label: 'Ngữ pháp', note: 'Bài học và dịch câu', glyph: 'S+V' },
+  { to: '/vocabulary', label: 'Từ vựng', note: 'Sổ từ của bạn', glyph: 'Aa' },
+  { to: '/review', label: 'Ôn tập', note: 'Thẻ đến hạn', glyph: '✓', warm: true },
+  { to: '/ielts/reading', label: 'Reading', note: 'Đề IELTS', glyph: 'T/F' },
+  { to: '/cau-ngu-phap', label: 'Writing & Speaking', note: 'Câu đục lỗ', glyph: '¶' },
 ];
 
-/** Big picture-like shortcuts above the plan of the day; the pictures are drawn with shapes and our own icons. */
+/**
+ * Shortcuts above the plan of the day. The picture of each is a typeset mark taken from the language itself — S+V and a red tick on the
+ * English site, a character in a 田字格 box on the Chinese one, a Hangul block on the Korean one — not an icon on a gradient.
+ */
 export function FeatureTiles({ tiles = TILES }: { tiles?: Tile[] }) {
+  const site = useSite();
+  const font = SITE_GLYPH[site].font;
   return (
     <ul className={cn('grid grid-cols-2 gap-3 sm:grid-cols-3', tiles.length > 3 && 'lg:grid-cols-5')} aria-label="Học theo kỹ năng">
       {tiles.map((t) => (
         <li key={t.to}>
-          <Link to={t.to} className={cn('relative block h-28 overflow-hidden rounded-2xl bg-gradient-to-br p-3 text-white shadow-soft transition hover:-translate-y-0.5 hover:shadow-lift focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2', t.bg)}>
-            <svg viewBox="0 0 120 100" className="absolute -bottom-3 -right-4 h-24 opacity-25" aria-hidden>
-              <circle cx="70" cy="55" r="42" fill="white" />
-              <circle cx="28" cy="20" r="12" fill="white" />
-              <rect x="86" y="6" width="20" height="20" rx="5" fill="white" transform="rotate(18 96 16)" />
-            </svg>
-            <t.icon className="absolute bottom-3 right-3 size-10 drop-shadow" strokeWidth={1.6} aria-hidden />
-            <span className="relative block font-bold leading-tight">{t.label}</span>
-            <span className="relative mt-0.5 block text-xs text-white/90">{t.note}</span>
+          <Link
+            to={t.to}
+            className="group flex min-h-28 items-stretch justify-between gap-2 overflow-hidden rounded-xl border bg-card p-3 shadow-soft transition-colors hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+          >
+            <span className="flex min-w-0 flex-col justify-between">
+              <span className="font-semibold leading-tight">{t.label}</span>
+              <span className="text-xs text-muted-foreground">{t.note}</span>
+            </span>
+            <span
+              aria-hidden
+              className={cn(
+                'flex shrink-0 items-center justify-center self-center font-bold leading-none',
+                font,
+                site === 'zh' ? 'tianzi size-12 border border-primary/40 text-2xl' : site === 'ko' ? 'size-12 rounded-xl bg-accent text-2xl' : 'text-3xl tracking-tight',
+                t.warm ? 'text-warm' : 'text-primary',
+              )}
+            >
+              {t.glyph}
+            </span>
           </Link>
         </li>
       ))}

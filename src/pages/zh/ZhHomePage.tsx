@@ -1,4 +1,4 @@
-import { ArrowRight, BookA, BookOpenCheck, GraduationCap, Languages, Lock, MessagesSquare, RotateCcw, Sparkles, Unlock } from 'lucide-react';
+import { ArrowRight, BookOpenCheck, GraduationCap, Lock, RotateCcw, Sparkles, Unlock } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { toast } from 'sonner';
 import { ErrorState } from '@/components/ErrorState';
@@ -16,9 +16,9 @@ import { SEEDED } from '@/lib/hsk/words';
 const GOALS = [10, 15, 20, 30, 40];
 
 const TILES: Tile[] = [
-  { to: '/zh/tu-vung', label: 'Từ vựng', note: 'Danh sách HSK4 – HSK6', icon: BookA, bg: 'from-sky-500 to-sky-700' },
-  { to: '/zh/ngu-phap', label: 'Ngữ pháp', note: 'Sắp xếp câu', icon: Languages, bg: 'from-violet-500 to-violet-700' },
-  { to: '/zh/hskk', label: 'HSKK', note: 'Luyện nói bằng gõ', icon: MessagesSquare, bg: 'from-rose-500 to-rose-700' },
+  { to: '/zh/tu-vung', label: 'Từ vựng', note: 'Danh sách HSK4 – HSK6', glyph: '词' },
+  { to: '/zh/ngu-phap', label: 'Ngữ pháp', note: 'Sắp xếp câu', glyph: '句' },
+  { to: '/zh/hskk', label: 'HSKK', note: 'Luyện nói bằng gõ', glyph: '说' },
 ];
 
 export default function ZhHomePage() {

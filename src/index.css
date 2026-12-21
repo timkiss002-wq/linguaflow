@@ -37,6 +37,11 @@
     --sidebar: 0 0% 100%;
     --sidebar-foreground: 222 25% 28%;
     --radius: 0.875rem;
+    --shadow-soft: 0 1px 2px rgb(30 41 59 / 0.04), 0 4px 16px -4px rgb(30 41 59 / 0.08);
+    --shadow-lift: 0 2px 4px rgb(30 41 59 / 0.05), 0 12px 32px -8px rgb(30 41 59 / 0.16);
+    --font-display: 'Be Vietnam Pro';
+    /* the colour of the marker beside the current menu row */
+    --mark: var(--primary);
     /* Chart series colour, validated (dataviz checks) against the light card surface. */
     --chart-1: #008c7c;
     --chart-grid: #ebe6dd;
@@ -85,6 +90,99 @@
     --viz-4: #c98500;
   }
 
+
+  /*
+   * One identity per language (light mode), taken from what the learner holds in their hands:
+   *  en — the exercise book: ballpoint-blue ink, the teacher's red pen, highlighter yellow, ruled paper with a red margin;
+   *  zh — practice paper: ink, vermilion seal, a faint 田字格 grid;
+   *  ko — celadon green and persimmon, with Hangul syllable blocks.
+   * Every text pair is ≥ 4.5:1 and every control boundary ≥ 3:1 against its surface.
+   */
+  html[data-site='en']:not(.dark) {
+    --background: 220 60% 97%;
+    --foreground: 223 48% 16%;
+    --card: 0 0% 100%;
+    --card-foreground: 223 48% 16%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 223 48% 16%;
+    --primary: 225 71% 42%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 52% 94%;
+    --secondary-foreground: 223 48% 16%;
+    --muted: 220 52% 94%;
+    --muted-foreground: 220 19% 40%;
+    --accent: 221 71% 93%;
+    --accent-foreground: 224 69% 31%;
+    --warm: 0 66% 47%;
+    --warm-soft: 51 100% 83%;
+    --warm-foreground: 6 74% 27%;
+    --border: 220 44% 88%;
+    --input: 222 21% 56%;
+    --ring: 225 71% 42%;
+    --sidebar: 0 0% 100%;
+    --radius: 0.25rem;
+    --shadow-soft: 0 2px 0 hsl(220 44% 85%);
+    --shadow-lift: 0 4px 0 hsl(221 60% 78%);
+    --font-display: 'Bricolage Grotesque Variable';
+    --mark: var(--warm);
+    --chart-1: #1f44b8;
+  }
+  html[data-site='zh']:not(.dark) {
+    --background: 70 19% 94%;
+    --foreground: 15 6% 12%;
+    --card: 60 25% 98%;
+    --card-foreground: 15 6% 12%;
+    --popover: 60 25% 98%;
+    --popover-foreground: 15 6% 12%;
+    --primary: 4 72% 42%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 60 15% 89%;
+    --secondary-foreground: 15 6% 12%;
+    --muted: 60 15% 89%;
+    --muted-foreground: 43 4% 34%;
+    --accent: 14 49% 90%;
+    --accent-foreground: 5 75% 28%;
+    --warm: 43 74% 27%;
+    --warm-soft: 45 55% 86%;
+    --warm-foreground: 43 84% 20%;
+    --border: 55 13% 83%;
+    --input: 55 4% 50%;
+    --ring: 4 72% 42%;
+    --sidebar: 60 25% 98%;
+    --radius: 0.125rem;
+    --shadow-soft: none;
+    --shadow-lift: 0 0 0 2px hsl(4 72% 42%);
+    --chart-1: #b7281e;
+  }
+  html[data-site='ko']:not(.dark) {
+    --background: 132 20% 95%;
+    --foreground: 145 26% 13%;
+    --card: 0 0% 100%;
+    --card-foreground: 145 26% 13%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 145 26% 13%;
+    --primary: 142 45% 34%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 135 19% 92%;
+    --secondary-foreground: 145 26% 13%;
+    --muted: 135 19% 92%;
+    --muted-foreground: 140 10% 35%;
+    --accent: 135 37% 89%;
+    --accent-foreground: 145 50% 21%;
+    --warm: 17 88% 40%;
+    --warm-soft: 27 91% 91%;
+    --warm-foreground: 18 91% 29%;
+    --border: 134 16% 84%;
+    --input: 137 7% 52%;
+    --ring: 142 45% 34%;
+    --sidebar: 0 0% 100%;
+    --radius: 1rem;
+    --shadow-soft: 0 6px 18px -10px hsl(145 40% 20% / 0.22);
+    --shadow-lift: 0 10px 26px -10px hsl(145 40% 20% / 0.3);
+    --mark: var(--warm);
+    --chart-1: #2f7d4b;
+  }
+
   /* Exam room colour options (as in the computer-delivered IELTS settings). */
   [data-exam-theme='cream'] {
     --background: 42 50% 90%;
@@ -129,7 +227,38 @@
   h3 {
     @apply tracking-tight;
   }
+  h1,
+  h2 {
+    font-family: var(--font-display), 'Be Vietnam Pro', system-ui, sans-serif;
+  }
+  /* the paper under each site (light mode, wide screens): ruled lines and a red margin / a faint practice grid */
+  html[data-site='en']:not(.dark) body {
+    background-image: repeating-linear-gradient(to bottom, transparent 0 31px, hsl(221 55% 86% / 0.7) 31px 32px);
+    background-attachment: fixed;
+  }
+  @media (min-width: 1024px) {
+    html[data-site='en']:not(.dark) body {
+      background-image: linear-gradient(to right, transparent 0 calc(15rem + 1.25rem), hsl(0 66% 62% / 0.5) calc(15rem + 1.25rem) calc(15rem + 1.25rem + 1px), transparent calc(15rem + 1.25rem + 1px)),
+        repeating-linear-gradient(to bottom, transparent 0 31px, hsl(221 55% 86% / 0.7) 31px 32px);
+    }
+  }
+  html[data-site='zh']:not(.dark) body {
+    background-image: linear-gradient(to right, hsl(55 13% 85% / 0.7) 1px, transparent 1px), linear-gradient(to bottom, hsl(55 13% 85% / 0.7) 1px, transparent 1px);
+    background-size: 48px 48px;
+    background-attachment: fixed;
+  }
+  html[data-site='ko']:not(.dark) body {
+    background-image: radial-gradient(hsl(135 20% 80% / 0.7) 1px, transparent 1.2px);
+    background-size: 24px 24px;
+    background-attachment: fixed;
+  }
   :lang(zh) {
     @apply font-han;
   }
+}
+
+/* a character in a 田字格 practice box: a thin cross through the middle */
+.tianzi {
+  background-image: linear-gradient(to right, transparent calc(50% - 0.5px), hsl(var(--primary) / 0.3) calc(50% - 0.5px) calc(50% + 0.5px), transparent calc(50% + 0.5px)),
+    linear-gradient(to bottom, transparent calc(50% - 0.5px), hsl(var(--primary) / 0.3) calc(50% - 0.5px) calc(50% + 0.5px), transparent calc(50% + 0.5px));
 }

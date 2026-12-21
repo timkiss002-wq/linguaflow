@@ -1,21 +1,23 @@
 import { Link } from 'react-router-dom';
+import { SITE_GLYPH, useSite, type Site } from '@/lib/ui/site';
 import { cn } from '@/lib/utils';
 
-export function LogoMark({ className }: { className?: string }) {
+/** A square stamp with one letter of the language being studied: A, 字 or 한. */
+export function LogoMark({ className, site = 'en' }: { className?: string; site?: Site }) {
+  const g = SITE_GLYPH[site];
   return (
-    <svg viewBox="0 0 32 32" className={cn('size-8', className)} aria-hidden>
-      <rect width="32" height="32" rx="8" className="fill-primary" />
-      <path d="M7 20c3-6 6-6 9 0s6 6 9 0" stroke="white" strokeWidth="2.6" fill="none" strokeLinecap="round" />
-      <path d="M7 13c3-6 6-6 9 0s6 6 9 0" stroke="#99f6e4" strokeWidth="2.6" fill="none" strokeLinecap="round" />
-    </svg>
+    <span aria-hidden className={cn('flex size-8 shrink-0 items-center justify-center rounded-md bg-primary text-lg font-bold leading-none text-primary-foreground', g.font, site === 'zh' && '-rotate-3 rounded-sm', className)}>
+      {g.logo}
+    </span>
   );
 }
 
 export function Logo({ to = '/', className }: { to?: string; className?: string }) {
+  const site = useSite();
   return (
     <Link to={to} className={cn('inline-flex items-center gap-2 font-semibold tracking-tight', className)}>
-      <LogoMark />
-      <span className="text-lg">LinguaFlow</span>
+      <LogoMark site={site} />
+      <span className="font-display text-lg">LinguaFlow</span>
     </Link>
   );
 }

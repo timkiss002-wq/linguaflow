@@ -57,13 +57,11 @@ export function RailFrame({ home, items, label, testId }: { home: string; items:
             title={s.hint}
             aria-current={s.on ? 'page' : undefined}
             className={cn(
-              'flex items-center gap-3 rounded-xl px-2 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
-              s.on ? 'bg-accent font-semibold text-accent-foreground' : 'text-foreground/80 hover:bg-muted hover:text-foreground',
+              'relative flex items-center gap-3 rounded-lg py-2 pl-4 pr-2 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
+              s.on ? 'bg-accent font-semibold text-accent-foreground before:absolute before:inset-y-1.5 before:left-0 before:w-1 before:rounded-full before:bg-[hsl(var(--mark))]' : 'text-foreground/80 hover:bg-muted hover:text-foreground',
             )}
           >
-            <span className={cn('flex size-8 shrink-0 items-center justify-center rounded-lg', s.tile)}>
-              <s.icon className="size-4" aria-hidden />
-            </span>
+            <s.icon className={cn('size-[18px] shrink-0', s.on ? 'text-primary' : 'text-muted-foreground')} strokeWidth={1.8} aria-hidden />
             <span className="flex-1">{s.label}</span>
             {!!s.badge && (
               <span className="min-w-5 rounded-full bg-primary px-1.5 text-center text-xs font-semibold text-primary-foreground tabular-nums" title={s.badgeTitle}>

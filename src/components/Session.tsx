@@ -1,4 +1,4 @@
-import { RotateCcw, Trophy, X } from "lucide-react";
+import { RotateCcw, X } from "lucide-react";
 import type { ReactNode } from "react";
 import { ProgressRing } from "@/components/ProgressRing";
 import { Button } from "@/components/ui/button";
@@ -87,10 +87,12 @@ export function SessionDone({
           size={96}
           stroke={10}
         >
-          <Trophy
-            className="size-8 text-success animate-in zoom-in-50 duration-500 motion-reduce:animate-none"
+          <span
             aria-hidden
-          />
+            className="text-4xl font-bold leading-none text-warm animate-in zoom-in-50 duration-500 motion-reduce:animate-none"
+          >
+            ✓
+          </span>
         </ProgressRing>
         <div>
           <h2 className="text-2xl font-semibold">{title}</h2>

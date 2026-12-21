@@ -3,6 +3,7 @@ import { Link, Outlet, useLocation } from 'react-router-dom';
 import { Logo } from '@/components/Logo';
 import { Button } from '@/components/ui/button';
 import { TypingSoundButton } from '@/features/profile/TypingSoundButton';
+import { useSiteTheme } from '@/lib/ui/site';
 import { BottomTabs } from './BottomNav';
 import { RailFrame } from './Rail';
 import { SiteSwitch } from './SiteSwitch';
@@ -63,6 +64,7 @@ export const ZhLayout = () => <SiteLayout site={ZH} />;
 export const KoLayout = () => <SiteLayout site={KO} />;
 
 function SiteLayout({ site }: { site: SiteConfig }) {
+  useSiteTheme();
   const ITEMS = site.items;
   const { pathname } = useLocation();
   const focus = site.focus.find((f) => pathname.startsWith(f.prefix));
@@ -89,7 +91,7 @@ function SiteLayout({ site }: { site: SiteConfig }) {
   const items = ITEMS.map((i) => ({ ...i, on: i.end ? pathname === i.to : pathname === i.to || pathname.startsWith(`${i.to}/`) }));
   const title = items.find((i) => i.on)?.label ?? site.name;
   return (
-    <div className="min-h-screen bg-background" data-site={site.lang}>
+    <div className="min-h-screen" data-site={site.lang}>
       <RailFrame home={site.home} items={items} label={`Menu ${site.name}`} testId={`${site.lang}-rail`} />
       <header className="flex h-14 items-center gap-3 border-b bg-card px-4 sm:px-6 lg:hidden">
         <Logo to={site.home} />
