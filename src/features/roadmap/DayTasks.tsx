@@ -39,6 +39,7 @@ import { useImportWords } from '@/features/vocabulary/api';
 import { topicById } from '@/lib/grammar/drills';
 import { practiceOf } from '@/lib/practice/results';
 import { activeWordsOf, wordsOf, type Day, type Task, type TaskKind } from '@/lib/roadmap/plan';
+import { partLabel, partSpans } from '@/lib/roadmap/parts';
 import { hrefFor, isDone, lockReason, setManualDone, tasksOf, topicState, type Context } from '@/lib/roadmap/progress';
 import { TONE, type Tone } from '@/lib/ui/tones';
 import { cn } from '@/lib/utils';
@@ -148,18 +149,21 @@ const PRACTICE_KINDS: TaskKind[] = ['vocab-translate', 'grammar-fix', 'grammar-s
  * outline buttons, so a page of ten tasks has a single obvious place to start.
  */
 export function DayTasks({ day, ctx, compact, nextId }: { day: Day; ctx: Context; compact?: boolean; nextId?: string }) {
+  const tasks = tasksOf(day, ctx);
+  const spans = partSpans(tasks);
   return (
     <ul className="space-y-2.5" aria-label={`Việc ngày ${day.date}`}>
-      {tasksOf(day, ctx).map((t) => (
+      {tasks.map((t) => (
         <li key={t.id}>
-          <TaskCard task={t} day={day} ctx={ctx} compact={compact} emphasis={nextId === undefined ? undefined : nextId === t.id ? 'next' : 'quiet'} />
+          <TaskCard task={t} day={day} ctx={ctx} compact={compact} part={spans.has(t.id) ? partLabel(spans.get(t.id)!) : undefined} emphasis={nextId === undefined ? undefined : nextId === t.id ? 'next' : 'quiet'} />
         </li>
       ))}
     </ul>
   );
 }
 
-export function TaskCard({ task, day, ctx, compact, showDate, emphasis }: { task: Task; day: Day; ctx: Context; compact?: boolean; showDate?: string; emphasis?: 'next' | 'quiet' }) {
+/** `part`: where the task falls on the day's line of 15-minute parts, e.g. "phần 1–2". */
+export function TaskCard({ task, day, ctx, compact, showDate, emphasis, part }: { task: Task; day: Day; ctx: Context; compact?: boolean; showDate?: string; emphasis?: 'next' | 'quiet'; part?: string }) {
   const done = isDone(task, ctx);
   const lock = lockReason(task, day, ctx);
   const next = emphasis === 'next' && !done && !lock;
@@ -184,7 +188,7 @@ export function TaskCard({ task, day, ctx, compact, showDate, emphasis }: { task
             {next && <span className="mr-1.5 rounded bg-primary px-1.5 py-0.5 font-semibold text-primary-foreground">Làm tiếp</span>}
             {showDate && <span className="mr-1.5 rounded bg-amber-100 px-1.5 py-0.5 text-amber-800 dark:bg-amber-500/15 dark:text-amber-300">{showDate}</span>}
             {AREA[task.kind]}
-            {task.minutes > 0 && ` · ${task.minutes} phút`}
+            {task.minutes > 0 && ` · ${part ? `${part} · ` : ''}${task.minutes} phút`}
           </p>
           <p className={cn('font-semibold leading-snug', done && !rest && 'text-muted-foreground')}>
             {task.title}
