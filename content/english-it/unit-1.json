@@ -1,0 +1,574 @@
+{
+ "exercises": [
+  {
+   "id": "1.3",
+   "title": "Bài 1.3 – Dạng từ",
+   "intro": "Viết dạng từ trong ngoặc.",
+   "kind": "input",
+   "items": [
+    {
+     "id": "1",
+     "q": "mechanise → ____ (noun)",
+     "a": [
+      "mechanisation"
+     ],
+     "w": "Động từ đuôi -ise → danh từ đuôi -isation: sự cơ giới hóa."
+    },
+    {
+     "id": "2",
+     "q": "urban → ____ (noun)",
+     "a": [
+      "urbanisation"
+     ],
+     "w": "urban (thuộc đô thị) → urbanise → urbanisation: sự đô thị hóa."
+    },
+    {
+     "id": "3",
+     "q": "modern → ____ (verb)",
+     "a": [
+      "modernise"
+     ],
+     "w": "Tính từ + -ise → động từ: hiện đại hóa."
+    },
+    {
+     "id": "4",
+     "q": "optimise → ____ (noun)",
+     "a": [
+      "optimisation"
+     ],
+     "w": "-ise → -isation: sự tối ưu hóa."
+    },
+    {
+     "id": "5",
+     "q": "predict → ____ (noun)",
+     "a": [
+      "prediction"
+     ],
+     "w": "Động từ đuôi -ct + -ion: sự dự đoán."
+    },
+    {
+     "id": "6",
+     "q": "store → ____ (noun)",
+     "a": [
+      "storage"
+     ],
+     "w": "store (lưu trữ) → storage: sự lưu trữ, bộ nhớ. Ví dụ: cloud storage."
+    },
+    {
+     "id": "7",
+     "q": "available → ____ (noun)",
+     "a": [
+      "availability"
+     ],
+     "w": "Tính từ đuôi -able → danh từ đuôi -ability: tính sẵn sàng."
+    },
+    {
+     "id": "8",
+     "q": "redundant → ____ (noun)",
+     "a": [
+      "redundancy"
+     ],
+     "w": "Tính từ đuôi -ant → danh từ đuôi -ancy: sự dư thừa, dự phòng."
+    },
+    {
+     "id": "9",
+     "q": "industry → ____ (adjective)",
+     "a": [
+      "industrial"
+     ],
+     "w": "Bỏ -y, thêm -ial: thuộc công nghiệp."
+    },
+    {
+     "id": "10",
+     "q": "revolution → ____ (adjective)",
+     "a": [
+      "revolutionary"
+     ],
+     "w": "Danh từ + -ary: mang tính cách mạng."
+    }
+   ]
+  },
+  {
+   "id": "3.1",
+   "title": "Bài 3.1 – Chọn dạng đúng",
+   "intro": "Chọn quá khứ đơn hoặc hiện tại hoàn thành. Có thể bấm phím 1 hoặc 2.",
+   "kind": "choice",
+   "items": [
+    {
+     "id": "1",
+     "q": "The steam engine ____ to the First Industrial Revolution in the 18th century.",
+     "a": [
+      "led"
+     ],
+     "w": "“in the 18th century” là thời điểm đã kết thúc → quá khứ đơn.",
+     "o": [
+      "led",
+      "has led"
+     ]
+    },
+    {
+     "id": "2",
+     "q": "The term Industry 4.0 ____ in 2011.",
+     "a": [
+      "was first mentioned"
+     ],
+     "w": "“in 2011” → quá khứ đơn, bị động: was + V3.",
+     "o": [
+      "was first mentioned",
+      "has first been mentioned"
+     ]
+    },
+    {
+     "id": "3",
+     "q": "Since 2011, Industry 4.0 ____ to many advanced countries.",
+     "a": [
+      "has spread"
+     ],
+     "w": "“Since 2011” → hiện tại hoàn thành.",
+     "o": [
+      "spread",
+      "has spread"
+     ]
+    },
+    {
+     "id": "4",
+     "q": "In 2013, a German government report ____ the keyword again.",
+     "a": [
+      "used"
+     ],
+     "w": "“In 2013” → quá khứ đơn.",
+     "o": [
+      "used",
+      "has used"
+     ]
+    },
+    {
+     "id": "5",
+     "q": "AI ____ the way people work in recent years.",
+     "a": [
+      "has changed"
+     ],
+     "w": "“in recent years” → hiện tại hoàn thành.",
+     "o": [
+      "changed",
+      "has changed"
+     ]
+    },
+    {
+     "id": "6",
+     "q": "Sixty years ago, computers ____ as big as apartments.",
+     "a": [
+      "were"
+     ],
+     "w": "“ago” → quá khứ đơn.",
+     "o": [
+      "were",
+      "have been"
+     ]
+    },
+    {
+     "id": "7",
+     "q": "I ____ a virtual reality headset.",
+     "a": [
+      "have never used"
+     ],
+     "w": "Nói về trải nghiệm từ trước đến nay (never) → hiện tại hoàn thành.",
+     "o": [
+      "never used",
+      "have never used"
+     ]
+    },
+    {
+     "id": "8",
+     "q": "Cloud storage ____ very popular so far.",
+     "a": [
+      "has become"
+     ],
+     "w": "“so far” → hiện tại hoàn thành.",
+     "o": [
+      "became",
+      "has become"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3.2",
+   "title": "Bài 3.2 – Chia động từ",
+   "intro": "Chia động từ trong ngoặc ở quá khứ đơn hoặc hiện tại hoàn thành. Các câu nối thành một đoạn văn.",
+   "kind": "input",
+   "items": [
+    {
+     "id": "1",
+     "q": "The Third Industrial Revolution ____ (begin) in the 1960s with computers.",
+     "a": [
+      "began"
+     ],
+     "w": "“in the 1960s” → quá khứ đơn: begin → began."
+    },
+    {
+     "id": "2",
+     "q": "Since then, digital technology ____ (develop) very fast.",
+     "a": [
+      "has developed"
+     ],
+     "w": "“Since then” → hiện tại hoàn thành; chủ ngữ số ít → has."
+    },
+    {
+     "id": "3",
+     "q": "In 2011, German experts ____ (introduce) the term Industry 4.0.",
+     "a": [
+      "introduced"
+     ],
+     "w": "“In 2011” → quá khứ đơn."
+    },
+    {
+     "id": "4",
+     "q": "Over the last ten years, many factories ____ (install) IoT sensors,",
+     "a": [
+      "have installed"
+     ],
+     "w": "“Over the last ten years” → hiện tại hoàn thành."
+    },
+    {
+     "id": "5",
+     "q": "and companies ____ (move) their data to the cloud.",
+     "a": [
+      "have moved"
+     ],
+     "w": "Vẫn thuộc “Over the last ten years” ở vế trước → hiện tại hoàn thành."
+    },
+    {
+     "id": "6",
+     "q": "My university ____ (open) an AI lab last year.",
+     "a": [
+      "opened"
+     ],
+     "w": "“last year” → quá khứ đơn."
+    },
+    {
+     "id": "7",
+     "q": "Up to now, the lab ____ (train) more than 200 students.",
+     "a": [
+      "has trained"
+     ],
+     "w": "“Up to now” → hiện tại hoàn thành."
+    },
+    {
+     "id": "8",
+     "q": "I ____ (not finish) my AI course yet,",
+     "a": [
+      "have not finished"
+     ],
+     "w": "“yet” → hiện tại hoàn thành phủ định."
+    },
+    {
+     "id": "9",
+     "q": "but I ____ (already complete) two projects.",
+     "a": [
+      "have already completed"
+     ],
+     "w": "already đứng giữa have và V3."
+    },
+    {
+     "id": "10",
+     "q": "Last week, my team ____ (present) a model",
+     "a": [
+      "presented"
+     ],
+     "w": "“Last week” → quá khứ đơn."
+    },
+    {
+     "id": "11",
+     "q": "that ____ (predict) students’ exam results.",
+     "a": [
+      "predicted"
+     ],
+     "w": "Cùng mốc “Last week” với vế trước → quá khứ đơn."
+    }
+   ]
+  },
+  {
+   "id": "3.3",
+   "title": "Bài 3.3 – Tìm và sửa lỗi",
+   "intro": "Mỗi câu có một lỗi. Viết lại cả câu cho đúng.",
+   "kind": "long",
+   "items": [
+    {
+     "id": "1",
+     "q": "Industry 4.0 has appeared at the Hannover fair in 2011.",
+     "a": [
+      "Industry 4.0 appeared at the Hannover fair in 2011."
+     ],
+     "w": "“in 2011” → quá khứ đơn: appeared."
+    },
+    {
+     "id": "2",
+     "q": "I use cloud storage since 2020.",
+     "a": [
+      "I have used cloud storage since 2020.",
+      "I have been using cloud storage since 2020."
+     ],
+     "w": "“since 2020” → hiện tại hoàn thành: have used."
+    },
+    {
+     "id": "3",
+     "q": "The First Industrial Revolution has started in the 18th century.",
+     "a": [
+      "The First Industrial Revolution started in the 18th century."
+     ],
+     "w": "“in the 18th century” → quá khứ đơn: started."
+    },
+    {
+     "id": "4",
+     "q": "Many workers lost their jobs since robots arrived in the factory.",
+     "a": [
+      "Many workers have lost their jobs since robots arrived in the factory."
+     ],
+     "w": "Mệnh đề chính đi với since → hiện tại hoàn thành; sau since giữ quá khứ đơn."
+    },
+    {
+     "id": "5",
+     "q": "We have visited a smart factory last month.",
+     "a": [
+      "We visited a smart factory last month."
+     ],
+     "w": "“last month” → quá khứ đơn: visited."
+    },
+    {
+     "id": "6",
+     "q": "Did you ever use a smart home device?",
+     "a": [
+      "Have you ever used a smart home device?"
+     ],
+     "w": "Hỏi về trải nghiệm: Have you ever + V3."
+    }
+   ]
+  },
+  {
+   "id": "3.4",
+   "title": "Bài 3.4 – Viết lại câu",
+   "intro": "Viết tiếp phần còn thiếu, giữ nguyên nghĩa.",
+   "kind": "long",
+   "items": [
+    {
+     "id": "1",
+     "q": "I started learning Python two years ago. → I have ____.",
+     "a": [
+      "been learning Python for two years",
+      "learned Python for two years",
+      "learnt Python for two years"
+     ],
+     "w": "started + V-ing … ago → have been V-ing / have V3 + for + khoảng thời gian."
+    },
+    {
+     "id": "2",
+     "q": "This is the first time I have used a VR headset. → I have never ____.",
+     "a": [
+      "used a VR headset before",
+      "used a VR headset"
+     ],
+     "w": "This is the first time… → have never + V3 + before."
+    },
+    {
+     "id": "3",
+     "q": "I last updated my laptop three months ago. → I haven’t ____.",
+     "a": [
+      "updated my laptop for three months"
+     ],
+     "w": "last + quá khứ đơn … ago → haven’t + V3 + for + khoảng thời gian."
+    },
+    {
+     "id": "4",
+     "q": "The company started using cloud computing in 2019. → The company has ____.",
+     "a": [
+      "used cloud computing since 2019",
+      "been using cloud computing since 2019"
+     ],
+     "w": "started … in 2019 → has V3 / has been V-ing + since 2019."
+    }
+   ]
+  }
+ ],
+ "ai": [
+  {
+   "id": "A",
+   "title": "Dịch câu với dạng từ",
+   "after": [
+    "1.3"
+   ],
+   "items": [
+    {
+     "id": "1",
+     "vi": "Sự cơ giới hóa đã thay đổi các nhà máy.",
+     "en": "Mechanisation changed factories."
+    },
+    {
+     "id": "2",
+     "vi": "Sự đô thị hóa rất nhanh ở Việt Nam.",
+     "en": "Urbanisation is very fast in Vietnam."
+    },
+    {
+     "id": "3",
+     "vi": "Công ty muốn hiện đại hóa nhà máy của mình.",
+     "en": "The company wants to modernise its factory."
+    },
+    {
+     "id": "4",
+     "vi": "Tối ưu hóa giúp chương trình chạy nhanh hơn.",
+     "en": "Optimisation helps the program run faster."
+    },
+    {
+     "id": "5",
+     "vi": "Mô hình này đưa ra một dự đoán tốt.",
+     "en": "This model makes a good prediction."
+    },
+    {
+     "id": "6",
+     "vi": "Tôi dùng lưu trữ đám mây mỗi ngày.",
+     "en": "I use cloud storage every day."
+    },
+    {
+     "id": "7",
+     "vi": "Tính sẵn sàng của hệ thống rất quan trọng.",
+     "en": "The availability of the system is very important."
+    },
+    {
+     "id": "8",
+     "vi": "Cơ sở dữ liệu tốt giảm sự dư thừa dữ liệu.",
+     "en": "A good database reduces data redundancy."
+    },
+    {
+     "id": "9",
+     "vi": "Robot công nghiệp làm việc trong các nhà máy.",
+     "en": "Industrial robots work in factories."
+    },
+    {
+     "id": "10",
+     "vi": "AI là một công nghệ mang tính cách mạng.",
+     "en": "AI is a revolutionary technology."
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Dịch câu: quá khứ đơn hay hiện tại hoàn thành",
+   "after": [
+    "3.1",
+    "3.2"
+   ],
+   "items": [
+    {
+     "id": "1",
+     "vi": "Tôi đã mua chiếc laptop này năm ngoái.",
+     "en": "I bought this laptop last year."
+    },
+    {
+     "id": "2",
+     "vi": "Tôi đã dùng chiếc laptop này được hai năm.",
+     "en": "I have used this laptop for two years."
+    },
+    {
+     "id": "3",
+     "vi": "Trường tôi đã mở một phòng lab AI vào năm 2024.",
+     "en": "My university opened an AI lab in 2024."
+    },
+    {
+     "id": "4",
+     "vi": "Từ năm 2020, nhiều công ty đã dùng điện toán đám mây.",
+     "en": "Since 2020, many companies have used cloud computing."
+    },
+    {
+     "id": "5",
+     "vi": "Nhóm tôi đã hoàn thành dự án tuần trước.",
+     "en": "My team completed the project last week."
+    },
+    {
+     "id": "6",
+     "vi": "Tôi chưa hoàn thành bài tập của mình.",
+     "en": "I have not finished my homework yet."
+    },
+    {
+     "id": "7",
+     "vi": "Mười năm trước, điện thoại thông minh rất đắt.",
+     "en": "Ten years ago, smartphones were very expensive."
+    },
+    {
+     "id": "8",
+     "vi": "Internet đã thay đổi cuộc sống của chúng ta trong những năm gần đây.",
+     "en": "The Internet has changed our lives in recent years."
+    },
+    {
+     "id": "9",
+     "vi": "Các kỹ sư đã lắp đặt 20 cảm biến hôm qua.",
+     "en": "The engineers installed 20 sensors yesterday."
+    },
+    {
+     "id": "10",
+     "vi": "Bạn đã bao giờ dùng máy in 3D chưa?",
+     "en": "Have you ever used a 3D printer?"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Dịch câu: for, since, ago, never",
+   "after": [
+    "3.3",
+    "3.4"
+   ],
+   "items": [
+    {
+     "id": "1",
+     "vi": "Tôi đã học Python được một năm.",
+     "en": "I have learned Python for one year."
+    },
+    {
+     "id": "2",
+     "vi": "Tôi bắt đầu học Python một năm trước.",
+     "en": "I started learning Python one year ago."
+    },
+    {
+     "id": "3",
+     "vi": "Tôi chưa bao giờ dùng kính thực tế ảo.",
+     "en": "I have never used a VR headset."
+    },
+    {
+     "id": "4",
+     "vi": "Công ty đã dùng robot từ năm 2019.",
+     "en": "The company has used robots since 2019."
+    },
+    {
+     "id": "5",
+     "vi": "Công ty bắt đầu dùng robot vào năm 2019.",
+     "en": "The company started using robots in 2019."
+    },
+    {
+     "id": "6",
+     "vi": "Tôi đã không cập nhật điện thoại trong ba tháng.",
+     "en": "I have not updated my phone for three months."
+    },
+    {
+     "id": "7",
+     "vi": "Đây là lần đầu tiên tôi dùng ứng dụng này.",
+     "en": "This is the first time I have used this app."
+    },
+    {
+     "id": "8",
+     "vi": "Chúng tôi đã đến thăm một nhà máy thông minh tháng trước.",
+     "en": "We visited a smart factory last month."
+    },
+    {
+     "id": "9",
+     "vi": "Nhiều công nhân đã học các kỹ năng mới từ năm 2022.",
+     "en": "Many workers have learned new skills since 2022."
+    },
+    {
+     "id": "10",
+     "vi": "Cuộc cách mạng công nghiệp lần thứ nhất bắt đầu vào thế kỷ 18.",
+     "en": "The First Industrial Revolution started in the 18th century."
+    }
+   ]
+  }
+ ]
+}

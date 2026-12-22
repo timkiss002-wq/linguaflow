@@ -1,4 +1,4 @@
-import { BookA, BookOpen, BookOpenCheck, Home, Languages, Layers, LineChart, Map, MessagesSquare, PenLine, Timer, type LucideIcon } from 'lucide-react';
+import { BookA, BookOpen, BookOpenCheck, Cpu, Home, Languages, Layers, LineChart, Map, MessagesSquare, PenLine, Timer, type LucideIcon } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
 import { Logo } from '@/components/Logo';
 import { useDueToday } from '@/features/dashboard/api';
@@ -25,6 +25,7 @@ const ITEMS: Item[] = [
   { to: '/cau-ngu-phap', label: 'Writing & Speaking', icon: PenLine, tile: 'bg-rose-100 text-rose-700 dark:bg-rose-500/20 dark:text-rose-200', also: ['/cau-duc-lo', '/writing'] },
   { to: '/truyen', label: 'Truyện tranh', icon: MessagesSquare, tile: 'bg-pink-100 text-pink-700 dark:bg-pink-500/20 dark:text-pink-200' },
   { to: '/bai-tap', label: 'Bài tập tổng hợp', icon: BookOpenCheck, tile: 'bg-indigo-100 text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-200' },
+  { to: '/tieng-anh-cntt', label: 'Tiếng Anh CNTT', icon: Cpu, tile: 'bg-lime-100 text-lime-700 dark:bg-lime-500/20 dark:text-lime-200' },
   { to: '/statistics', label: 'Tiến độ', icon: LineChart, tile: 'bg-cyan-100 text-cyan-700 dark:bg-cyan-500/20 dark:text-cyan-200', also: ['/insights'] },
 ];
 
