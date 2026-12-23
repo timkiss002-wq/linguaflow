@@ -51,8 +51,8 @@ export default function RoadmapPage() {
 
 const CHIP: Record<DayStatus['state'], string> = {
   done: 'bg-success text-success-foreground border-success',
-  partial: 'bg-amber-100 text-amber-900 border-amber-300 dark:bg-amber-500/20 dark:text-amber-200 dark:border-amber-500/40',
-  missed: 'bg-rose-50 text-rose-800 border-rose-300 dark:bg-rose-500/10 dark:text-rose-200 dark:border-rose-500/40',
+  partial: 'bg-warning/15 text-warning border-warning/40',
+  missed: 'bg-destructive/5 text-destructive border-destructive/40',
   today: 'bg-primary text-primary-foreground border-primary',
   future: 'bg-card text-muted-foreground border-border',
   empty: 'bg-muted text-muted-foreground border-transparent',

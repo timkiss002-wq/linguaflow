@@ -76,7 +76,7 @@ export default function ReviewPage() {
 
       {/* Daily goal */}
       {goal && (
-        <Card className={cn('mb-5 flex flex-col gap-4 p-5 sm:flex-row sm:items-center', goal.done ? 'border-emerald-200 bg-emerald-50/60 dark:border-emerald-500/30 dark:bg-emerald-500/5' : 'border-primary/20 bg-accent/40')} data-testid="daily-goal">
+        <Card className={cn('mb-5 flex flex-col gap-4 p-5 sm:flex-row sm:items-center', goal.done ? 'border-success/40 bg-success/5' : 'border-primary/20 bg-accent/40')} data-testid="daily-goal">
           <Ring value={goal.learned} max={goal.goal} done={goal.done} />
           <div className="flex-1 space-y-1">
             <p className="text-lg font-semibold">{goal.done ? 'Xong mục tiêu hôm nay! 🎉' : `Mục tiêu: học ${DAILY_NEW_GOAL} từ mới mỗi ngày`}</p>
@@ -187,7 +187,7 @@ export default function ReviewPage() {
               <Card className="flex flex-col justify-between gap-4 p-5">
                 <div>
                   <h2 className="flex items-center gap-1.5 font-semibold">
-                    <Zap className="size-4 text-amber-500" aria-hidden /> Lật thẻ nhanh
+                    <Zap className="size-4 text-warning" aria-hidden /> Lật thẻ nhanh
                   </h2>
                   <p className="mt-1 text-sm text-muted-foreground">Khi ít thời gian: xem thẻ, tự chấm Again / Hard / Good / Easy.</p>
                 </div>
@@ -228,10 +228,10 @@ function Ring({ value, max, done }: { value: number; max: number; done: boolean 
     <div className="relative size-20 shrink-0" aria-label={`${value} trên ${max} từ mới hôm nay`} role="img">
       <svg viewBox="0 0 72 72" className="size-20 -rotate-90">
         <circle cx="36" cy="36" r={r} fill="none" strokeWidth="7" className="stroke-muted" />
-        <circle cx="36" cy="36" r={r} fill="none" strokeWidth="7" strokeLinecap="round" strokeDasharray={c} strokeDashoffset={c * (1 - pct)} className={done ? 'stroke-emerald-500' : 'stroke-primary'} />
+        <circle cx="36" cy="36" r={r} fill="none" strokeWidth="7" strokeLinecap="round" strokeDasharray={c} strokeDashoffset={c * (1 - pct)} className={done ? 'stroke-success' : 'stroke-primary'} />
       </svg>
       <span className="absolute inset-0 flex items-center justify-center text-lg font-bold tabular-nums">
-        {done ? <CheckCircle2 className="size-7 text-emerald-600" aria-hidden /> : `${value}/${max}`}
+        {done ? <CheckCircle2 className="size-7 text-success" aria-hidden /> : `${value}/${max}`}
       </span>
     </div>
   );

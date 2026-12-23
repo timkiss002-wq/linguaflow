@@ -1,5 +1,6 @@
 import { ArrowRight, CheckCircle2, RotateCcw, XCircle } from 'lucide-react';
 import { useEffect, useState, type ReactNode } from 'react';
+import { ProgressRing } from '@/components/ProgressRing';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Progress } from '@/components/ui/progress';
@@ -65,11 +66,13 @@ export function McqRunner({ items, onFinish, extra, doneText = 'Đạt yêu cầ
     return (
       <Card>
         <CardContent className="space-y-4 pt-6 text-center">
-          <p className="text-5xl" aria-hidden>
-            {passed ? '🏆' : pct >= 60 ? '👍' : '💪'}
-          </p>
+          <ProgressRing value={score} max={Math.max(1, items.length)} size={112} stroke={10} className="mx-auto">
+            <span className="text-2xl font-bold tabular-nums" aria-hidden>
+              {pct}%
+            </span>
+          </ProgressRing>
           <h2 className="text-2xl font-bold">
-            {score}/{items.length} câu đúng ngay lần đầu ({pct}%)
+            {score}/{items.length} câu đúng ngay lần đầu
           </h2>
           <p className="text-muted-foreground" data-testid="mcq-status">
             {passed ? `${doneText}${doneText.includes('hôm nay') ? ' Câu sai sẽ quay lại ở những ngày sau.' : ''}` : exam ? 'Chưa đạt 50%. Xem lại các câu sai rồi làm đề khác.' : `Chưa đạt 50%. Làm lại ${wrong.length} câu sai — chọn đúng là qua.`}
@@ -139,11 +142,11 @@ export function McqRunner({ items, onFinish, extra, doneText = 'Đạt yêu cầ
                   onClick={() => choose(k)}
                   disabled={picked !== null}
                   className={cn(
-                    'flex min-h-12 items-center gap-3 rounded-xl border px-4 py-2.5 text-left font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
+                    'flex min-h-14 items-center gap-3 rounded-xl border px-4 py-2.5 text-left font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
                     state === 'idle' && 'bg-card hover:border-primary/50 hover:bg-accent/60',
                     state === 'right' && 'border-success bg-success/10 text-foreground',
                     state === 'wrong' && 'border-destructive bg-destructive/10 text-foreground',
-                    state === 'other' && 'bg-card opacity-60',
+                    state === 'other' && 'bg-card text-muted-foreground',
                   )}
                   data-option={k}
                 >

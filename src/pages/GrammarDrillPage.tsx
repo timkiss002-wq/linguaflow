@@ -44,7 +44,7 @@ function Lesson({ topic, onStart }: { topic: GrammarTopic; onStart: () => void }
     <div className="space-y-5">
       <Back />
       <div>
-        <p className="text-sm font-medium text-teal-700 dark:text-teal-300">
+        <p className="text-sm font-medium text-primary">
           Band {topic.band} · {topic.title_en}
         </p>
         <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">{topic.title_vi}</h1>
@@ -75,7 +75,7 @@ function Lesson({ topic, onStart }: { topic: GrammarTopic; onStart: () => void }
         <Card>
           <CardContent className="space-y-2 pt-5">
             <h2 className="flex items-center gap-1.5 font-semibold">
-              <Lightbulb className="size-4 text-amber-500" aria-hidden /> Lưu ý — lỗi hay gặp
+              <Lightbulb className="size-4 text-warning" aria-hidden /> Lưu ý — lỗi hay gặp
             </h2>
             <ul className="list-disc space-y-1.5 pl-5 text-sm">
               {topic.tips_vi.map((t) => (
@@ -135,7 +135,7 @@ function Quiz({ topic, onLearn, onNext }: { topic: GrammarTopic; onLearn: () => 
     <div className="mx-auto max-w-3xl space-y-4">
       <Back />
       <div>
-        <p className="text-sm font-medium text-teal-700 dark:text-teal-300">
+        <p className="text-sm font-medium text-primary">
           Bước 2 · nhận diện · cần đúng ngay lần đầu {Math.ceil(items.length * PASS)}/{items.length} — chưa đạt thì chỉ làm lại câu sai
         </p>
         <h1 className="text-2xl font-bold tracking-tight">{topic.title_vi}</h1>
@@ -170,8 +170,8 @@ function Quiz({ topic, onLearn, onNext }: { topic: GrammarTopic; onLearn: () => 
                         className={cn(
                           'rounded-lg border px-3 py-2 text-left text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
                           on && !checked && 'border-primary bg-primary/10',
-                          good && 'border-emerald-500 bg-emerald-50 dark:bg-emerald-500/10',
-                          bad && 'border-rose-500 bg-rose-50 dark:bg-rose-500/10',
+                          good && 'border-success bg-success/5',
+                          bad && 'border-destructive bg-destructive/5',
                           !checked && !on && 'hover:bg-muted',
                         )}
                         lang="en"
@@ -183,7 +183,7 @@ function Quiz({ topic, onLearn, onNext }: { topic: GrammarTopic; onLearn: () => 
                   })}
                 </div>
                 {(checked || !open.includes(i)) && (
-                  <p className={cn('flex items-start gap-1.5 text-sm', isRight(i) ? 'text-emerald-700 dark:text-emerald-300' : 'text-rose-700 dark:text-rose-300')}>
+                  <p className={cn('flex items-start gap-1.5 text-sm', isRight(i) ? 'text-success' : 'text-destructive')}>
                     {isRight(i) ? <Check className="mt-0.5 size-4 shrink-0" aria-hidden /> : <X className="mt-0.5 size-4 shrink-0" aria-hidden />}
                     <span>{q.why_vi}</span>
                   </p>
@@ -233,12 +233,12 @@ function Quiz({ topic, onLearn, onNext }: { topic: GrammarTopic; onLearn: () => 
 
 function Formula({ topic, compact }: { topic: GrammarTopic; compact?: boolean }) {
   return (
-    <Card className="border-teal-200 bg-teal-50/60 dark:border-teal-500/30 dark:bg-teal-500/5">
+    <Card className="border-primary/40 bg-primary/5">
       <CardContent className={cn('space-y-2', compact ? 'pt-4 text-sm' : 'pt-5')}>
         <h2 className="font-semibold">Công thức</h2>
         <ul className="space-y-1.5">
           {topic.formula.map((f) => (
-            <li key={f} className="rounded-md bg-background/80 px-3 py-1.5 font-mono text-[13px] leading-relaxed ring-1 ring-teal-100 dark:ring-teal-500/20">
+            <li key={f} className="rounded-md bg-background/80 px-3 py-1.5 font-mono text-[13px] leading-relaxed ring-1 ring-primary/40">
               {f}
             </li>
           ))}
@@ -258,7 +258,7 @@ function Drill({ topic }: { topic: GrammarTopic }) {
     <div className="mx-auto max-w-3xl space-y-4">
       <div className="flex items-center justify-between gap-3">
         <Back />
-        <button type="button" onClick={() => setShowFormula((v) => !v)} className="flex items-center gap-1 text-sm text-teal-700 hover:underline dark:text-teal-300" aria-expanded={showFormula}>
+        <button type="button" onClick={() => setShowFormula((v) => !v)} className="flex items-center gap-1 text-sm text-primary hover:underline" aria-expanded={showFormula}>
           <BookOpen className="size-4" aria-hidden /> {showFormula ? 'Ẩn công thức' : 'Xem công thức'}
         </button>
       </div>

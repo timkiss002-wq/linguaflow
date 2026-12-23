@@ -17,17 +17,18 @@ import { analyze } from '@/lib/writing/analyze';
 import { TASK_RULES, assembleEssay, checkFrame, countWords, modelEssay, slotOf, templateParts, type GuidedPrompt, type GuidedType } from '@/lib/writing/guided';
 import { cn } from '@/lib/utils';
 
-export default function Exam1912TaskPage() {
+/** /on-writing/:taskId — one step of an essay of the Writing review. */
+export default function WritingReviewTaskPage() {
   const { taskId = '' } = useParams();
   const task = examTask(taskId);
   if (!task) return <EmptyState icon={PenLine} title="Không tìm thấy bài này" action={<BackButton />} />;
   return (
     <>
       <PageHeader
-        title={task.title}
+        title={'prompt' in task ? `${examPrompt(task.prompt).title}: ${task.title.toLowerCase()}` : task.title}
         description={
-          <Link to="/thi-19-12" className="inline-flex items-center gap-1 hover:underline">
-            <ArrowLeft className="size-3.5" aria-hidden /> Lộ trình thi 19/12
+          <Link to="/on-writing" className="inline-flex items-center gap-1 hover:underline">
+            <ArrowLeft className="size-3.5" aria-hidden /> Ôn Writing
           </Link>
         }
       />
@@ -38,7 +39,7 @@ export default function Exam1912TaskPage() {
 
 const BackButton = () => (
   <Button asChild variant="outline">
-    <Link to="/thi-19-12">Về lộ trình</Link>
+    <Link to="/on-writing">Về Ôn Writing</Link>
   </Button>
 );
 
@@ -199,7 +200,7 @@ function Write({ taskId, prompt, limit, outline }: { taskId: string; prompt: Gui
     try {
       const metrics = analyze(draft.body, { language: 'en', kind: 'essay', minLength: minWords, targets: [], seconds: draft.seconds });
       // The task id is not in writing_tasks; the save then stores the essay without one.
-      await save.mutateAsync({ language: 'en', taskId: prompt.task, title: `Thi 19/12 — ${prompt.title}`, prompt: prompt.prompt, targets: [], body: draft.body.trim(), metrics, seconds: draft.seconds });
+      await save.mutateAsync({ language: 'en', taskId: prompt.task, title: `Ôn Writing — ${prompt.title}`, prompt: prompt.prompt, targets: [], body: draft.body.trim(), metrics, seconds: draft.seconds });
     } catch (e) {
       toast.error(`Chưa lưu được lên máy chủ (bài vẫn còn trên máy này). ${toUserMessage(e)}`);
     } finally {

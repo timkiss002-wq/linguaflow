@@ -237,8 +237,8 @@ export function KoSession({ ids, cards, isNew, onDone }: { ids: string[]; cards:
                   className={cn(
                     'flex items-center gap-3 rounded-xl border-2 p-3 text-left transition',
                     !answer && 'hover:border-primary/50 hover:bg-accent/60',
-                    answer && right && 'border-emerald-500 bg-emerald-50 dark:bg-emerald-500/10',
-                    answer && picked && !right && 'border-rose-500 bg-rose-50 dark:bg-rose-500/10',
+                    answer && right && 'border-success bg-success/5',
+                    answer && picked && !right && 'border-destructive bg-destructive/5',
                     answer && !right && !picked && 'opacity-50',
                   )}
                 >
@@ -281,9 +281,9 @@ export function KoSession({ ids, cards, isNew, onDone }: { ids: string[]; cards:
         )}
 
         {answer && (
-          <div className={cn('space-y-2 rounded-xl border p-4 text-sm', answer.mark === 'right' ? 'border-emerald-300 bg-emerald-50 dark:bg-emerald-500/10' : 'border-rose-300 bg-rose-50 dark:bg-rose-500/10')} role="status" data-mark={answer.mark}>
+          <div className={cn('space-y-2 rounded-xl border p-4 text-sm', answer.mark === 'right' ? 'border-success/40 bg-success/5' : 'border-destructive/40 bg-destructive/5')} role="status" data-mark={answer.mark}>
             <p className="flex items-center gap-1.5 font-semibold">
-              {answer.mark === 'right' ? <CheckCircle2 className="size-4 text-emerald-600" /> : <X className="size-4 text-rose-600" />}
+              {answer.mark === 'right' ? <CheckCircle2 className="size-4 text-success" /> : <X className="size-4 text-destructive" />}
               {answer.mark === 'right' ? 'Đúng!' : 'Chưa đúng'}
               {answer.typed && answer.mark === 'wrong' && (
                 <span className="font-normal">

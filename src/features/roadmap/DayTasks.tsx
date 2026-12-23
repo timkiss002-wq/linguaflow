@@ -186,7 +186,7 @@ export function TaskCard({ task, day, ctx, compact, showDate, emphasis, part }: 
         <div className="min-w-0 flex-1">
           <p className="text-xs font-medium text-muted-foreground">
             {next && <span className="mr-1.5 rounded bg-primary px-1.5 py-0.5 font-semibold text-primary-foreground">Làm tiếp</span>}
-            {showDate && <span className="mr-1.5 rounded bg-amber-100 px-1.5 py-0.5 text-amber-800 dark:bg-amber-500/15 dark:text-amber-300">{showDate}</span>}
+            {showDate && <span className="mr-1.5 rounded bg-warning/15 px-1.5 py-0.5 text-warning">{showDate}</span>}
             {AREA[task.kind]}
             {task.minutes > 0 && ` · ${part ? `${part} · ` : ''}${task.minutes} phút`}
           </p>
@@ -206,7 +206,7 @@ export function TaskCard({ task, day, ctx, compact, showDate, emphasis, part }: 
             </p>
           )}
           {lock && !done && (
-            <p className="mt-1.5 flex items-center gap-1 text-xs font-medium text-amber-700 dark:text-amber-300">
+            <p className="mt-1.5 flex items-center gap-1 text-xs font-medium text-warning">
               <Lock className="size-3.5" aria-hidden /> {lock}
             </p>
           )}

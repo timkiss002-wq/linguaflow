@@ -101,8 +101,8 @@ export default function TranslateDialoguePage() {
             );
           })}
           {reviewing > 0 && (
-            <li className="flex items-center gap-3 rounded-lg border border-amber-300 bg-amber-50 px-3 py-2 text-sm dark:border-amber-500/40 dark:bg-amber-500/10">
-              <Target className="size-6 text-amber-600" aria-hidden />
+            <li className="flex items-center gap-3 rounded-lg border border-warning/40 bg-warning/5 px-3 py-2 text-sm">
+              <Target className="size-6 text-warning" aria-hidden />
               <span>
                 <span className="font-medium">{reviewing} câu ôn lỗi</span>
                 <span className="block text-xs text-muted-foreground">Câu từng sai và câu luyện đúng điểm ngữ pháp bạn yếu</span>

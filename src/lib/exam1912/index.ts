@@ -1,12 +1,12 @@
 /**
- * Writing sprint 13/12 → 19/12/2026 for the centre test, in the teacher's own template (class I1262).
- * The path goes: copy the frame → translate sentence by sentence → write the whole essay → write it against the clock.
+ * Writing review: seven essays in the teacher's own template (class I1262), each practised the same way —
+ * translate sentence by sentence → write the whole essay with the outline → write it against the clock.
+ * It began as the sprint for the centre test of 19/12/2026, hence the names of this folder, the content file and the
+ * task ids: the ids are the keys of saved progress and drafts, so they must not change.
  * Pure data and helpers. Content: content/exam-1912.json.
  */
 import content from '../../../content/exam-1912.json';
 import { guidedPrompt, type ChartSpec, type GuidedPrompt, type GuidedType } from '@/lib/writing/guided';
-
-export const EXAM_DATE = '2026-12-19';
 
 export const EXAM_TYPES = content.types as GuidedType[];
 
@@ -33,130 +33,57 @@ export const EXAM_PROMPTS: GuidedPrompt[] = (content.prompts as RawPrompt[]).map
 export const examType = (id: string) => EXAM_TYPES.find((t) => t.id === id)!;
 export const examPrompt = (id: string) => EXAM_PROMPTS.find((p) => p.id === id)!;
 
-export type ExamTask = { id: string; title: string; detail: string; minutes: number; optional?: boolean } & (
+export type ExamTask = { id: string; title: string; detail: string; minutes: number } & (
   | { kind: 'frame'; type: string }
   | { kind: 'translate'; prompt: string; level: 1 | 2 }
   | { kind: 'write'; prompt: string; limit: number; outline: boolean }
   | { kind: 'check'; items: string[] }
 );
 
-export interface ExamDay {
-  date: string;
-  label: string;
-  goal: string;
-  tasks: ExamTask[];
+/** One essay and the steps to practise it, in order. */
+export interface ReviewEssay {
+  prompt: string;
+  steps: ExamTask[];
 }
 
-const SELF_CHECK = [
-  'Đếm từ: Task 2 ít nhất 250, Task 1 ít nhất 150',
-  'Đọc to từng câu; câu quá dài thì tách thành 2 câu đơn',
-  'Dò 6 lỗi hay gặp (ở cuối trang lộ trình)',
-  'Viết lại 3 câu sai nhất',
-];
-
-export const EXAM_DAYS: ExamDay[] = [
+export const WARM_UP: ExamTask[] = [
+  { id: 'd13-frame', kind: 'frame', type: 'thay-opinion', title: 'Gõ lại khung Opinion', detail: '15 cụm cố định của thầy', minutes: 25 },
   {
-    date: '2026-12-13',
-    label: 'Chủ nhật 13/12',
-    goal: 'Làm quen khung Opinion (khoảng 40 phút).',
-    tasks: [
-      { id: 'd13-frame', kind: 'frame', type: 'thay-opinion', title: 'Gõ lại khung Opinion', detail: '15 cụm cố định của thầy', minutes: 25 },
-      {
-        id: 'd13-read',
-        kind: 'check',
-        title: 'Đọc 4 đề Task 2 và gọi tên dạng',
-        detail: 'Gạch từ khóa, chưa cần viết',
-        minutes: 15,
-        items: [
-          'Đề “education / leisure activities” → Opinion',
-          'Đề “children learn by watching television” → Opinion',
-          'Đề “computer games / sports” → Two-part (2 câu hỏi)',
-          'Đề “television content / viewing time” → Discuss both views',
-        ],
-      },
-    ],
-  },
-  {
-    date: '2026-12-14',
-    label: 'Thứ Hai 14/12',
-    goal: 'Bài Opinion đầu tiên và bài Maps đầu tiên.',
-    tasks: [
-      { id: 'd14-a-tr', kind: 'translate', prompt: 'a', level: 1, title: 'Opinion A: dịch từng câu', detail: 'Có khung và từ gợi ý', minutes: 45 },
-      { id: 'd14-a-wr', kind: 'write', prompt: 'a', limit: 55, outline: true, title: 'Opinion A: tự viết cả bài', detail: 'Được xem dàn ý và khung', minutes: 55 },
-      { id: 'd14-map-tr', kind: 'translate', prompt: 'map', level: 1, title: 'Maps: dịch từng câu', detail: 'Làng Riverside', minutes: 25 },
-      { id: 'd14-check', kind: 'check', title: 'Tự chữa bài hôm nay', detail: 'Ghi lại 3 lỗi mình hay mắc', minutes: 30, items: SELF_CHECK },
-    ],
-  },
-  {
-    date: '2026-12-15',
-    label: 'Thứ Ba 15/12',
-    goal: 'Opinion lần 2, Maps tự viết, làm quen Process.',
-    tasks: [
-      { id: 'd15-b-tr', kind: 'translate', prompt: 'b', level: 1, title: 'Opinion B: dịch từng câu', detail: 'Trẻ học qua tivi', minutes: 40 },
-      { id: 'd15-b-wr', kind: 'write', prompt: 'b', limit: 45, outline: true, title: 'Opinion B: tự viết cả bài', detail: '45 phút, được xem dàn ý', minutes: 45 },
-      { id: 'd15-map-wr', kind: 'write', prompt: 'map', limit: 25, outline: true, title: 'Maps: tự viết cả bài', detail: '25 phút', minutes: 25 },
-      { id: 'd15-pro-tr', kind: 'translate', prompt: 'process', level: 1, title: 'Process: dịch từng câu', detail: 'Tái chế chai thủy tinh', minutes: 30, optional: true },
-    ],
-  },
-  {
-    date: '2026-12-16',
-    label: 'Thứ Tư 16/12',
-    goal: 'Dạng Two-part, Process và Line graph.',
-    tasks: [
-      { id: 'd16-c-tr', kind: 'translate', prompt: 'c', level: 1, title: 'Two-part C: dịch từng câu', detail: 'Game và thể thao', minutes: 40 },
-      { id: 'd16-c-wr', kind: 'write', prompt: 'c', limit: 50, outline: true, title: 'Two-part C: tự viết cả bài', detail: 'Trả lời đủ cả 2 câu hỏi', minutes: 50 },
-      { id: 'd16-pro-wr', kind: 'write', prompt: 'process', limit: 25, outline: true, title: 'Process: tự viết cả bài', detail: '25 phút', minutes: 25 },
-      { id: 'd16-line-tr', kind: 'translate', prompt: 'line', level: 1, title: 'Line graph: dịch từng câu', detail: 'Đồ uống mỗi người', minutes: 30, optional: true },
-    ],
-  },
-  {
-    date: '2026-12-17',
-    label: 'Thứ Năm 17/12',
-    goal: 'Thi thử 1: đúng 60 phút, không xem dàn ý.',
-    tasks: [
-      { id: 'd17-d-tr', kind: 'translate', prompt: 'd', level: 2, title: 'Discuss D: dịch từng câu', detail: 'Chỉ có chức năng câu, không có khung', minutes: 45, optional: true },
-      { id: 'd17-d-wr', kind: 'write', prompt: 'd', limit: 40, outline: false, title: 'Thi thử Task 2 (Discuss)', detail: '40 phút', minutes: 40 },
-      { id: 'd17-line-wr', kind: 'write', prompt: 'line', limit: 20, outline: false, title: 'Thi thử Task 1 (Line graph)', detail: '20 phút', minutes: 20 },
-      { id: 'd17-check', kind: 'check', title: 'Chữa bài thi thử', detail: 'Xem mình hụt giờ ở đâu', minutes: 40, items: SELF_CHECK },
-    ],
-  },
-  {
-    date: '2026-12-18',
-    label: 'Thứ Sáu 18/12',
-    goal: 'Thi thử 2, rồi nghỉ sớm.',
-    tasks: [
-      { id: 'd18-a-wr', kind: 'write', prompt: 'a', limit: 40, outline: false, title: 'Thi thử Task 2 (Opinion, viết lại)', detail: '40 phút. Nếu bài B yếu hơn thì mở lại bài B ngày 15/12 và chọn Viết lại từ đầu', minutes: 40 },
-      { id: 'd18-map-wr', kind: 'write', prompt: 'map', limit: 20, outline: false, title: 'Thi thử Task 1 (Maps)', detail: '20 phút', minutes: 20 },
-      { id: 'd18-check', kind: 'check', title: 'Đọc lại lỗi của mình rồi dừng học', detail: 'Ngủ sớm', minutes: 20, items: ['Đọc lại danh sách lỗi đã ghi', 'Đọc lại khung Opinion và Two-part', 'Dừng học Writing sau 21:00'] },
-    ],
-  },
-  {
-    date: EXAM_DATE,
-    label: 'Thứ Bảy 19/12 (ngày thi)',
-    goal: 'Không viết bài mới.',
-    tasks: [
-      {
-        id: 'd19-exam',
-        kind: 'check',
-        title: 'Trước giờ thi',
-        detail: '10 phút',
-        minutes: 10,
-        items: [
-          'Đọc lại khung Opinion, Two-part và danh sách lỗi',
-          'Trong phòng thi: đọc cả hai đề trước',
-          'Task 2 khoảng 40 phút (5 phút lập ý, 30 viết, 5 soát), Task 1 khoảng 20 phút',
-          'Không bỏ trống đoạn nào',
-        ],
-      },
+    id: 'd13-read',
+    kind: 'check',
+    title: 'Đọc 4 đề Task 2 và gọi tên dạng',
+    detail: 'Gạch từ khóa, chưa cần viết',
+    minutes: 15,
+    items: [
+      'Đề “education / leisure activities” → Opinion',
+      'Đề “children learn by watching television” → Opinion',
+      'Đề “computer games / sports” → Two-part (2 câu hỏi)',
+      'Đề “television content / viewing time” → Discuss both views',
     ],
   },
 ];
 
-export const EXAM_TASKS: ExamTask[] = EXAM_DAYS.flatMap((d) => d.tasks);
+const translate = (id: string, prompt: string, minutes: number, level: 1 | 2 = 1): ExamTask => ({
+  id, prompt, minutes, level, kind: 'translate', title: 'Dịch từng câu', detail: level === 1 ? 'Có khung và từ gợi ý' : 'Chỉ có chức năng câu, không có khung',
+});
+const write = (id: string, prompt: string, limit: number): ExamTask => ({ id, prompt, limit, minutes: limit, outline: true, kind: 'write', title: 'Tự viết cả bài', detail: 'Được xem dàn ý và khung' });
+const timed = (id: string, prompt: string, limit: number): ExamTask => ({ id, prompt, limit, minutes: limit, outline: false, kind: 'write', title: 'Viết bấm giờ', detail: 'Không xem dàn ý' });
+
+export const TASK2_ESSAYS: ReviewEssay[] = [
+  { prompt: 'a', steps: [translate('d14-a-tr', 'a', 45), write('d14-a-wr', 'a', 55), timed('d18-a-wr', 'a', 40)] },
+  { prompt: 'b', steps: [translate('d15-b-tr', 'b', 40), write('d15-b-wr', 'b', 45)] },
+  { prompt: 'c', steps: [translate('d16-c-tr', 'c', 40), write('d16-c-wr', 'c', 50)] },
+  { prompt: 'd', steps: [translate('d17-d-tr', 'd', 45, 2), timed('d17-d-wr', 'd', 40)] },
+];
+
+export const TASK1_ESSAYS: ReviewEssay[] = [
+  { prompt: 'map', steps: [translate('d14-map-tr', 'map', 25), write('d15-map-wr', 'map', 25), timed('d18-map-wr', 'map', 20)] },
+  { prompt: 'process', steps: [translate('d15-pro-tr', 'process', 30), write('d16-pro-wr', 'process', 25)] },
+  { prompt: 'line', steps: [translate('d16-line-tr', 'line', 30), timed('d17-line-wr', 'line', 20)] },
+];
+
+export const EXAM_TASKS: ExamTask[] = [...WARM_UP, ...[...TASK2_ESSAYS, ...TASK1_ESSAYS].flatMap((e) => e.steps)];
 export const examTask = (id: string) => EXAM_TASKS.find((t) => t.id === id);
-
-/** Whole days left until the test, from a local yyyy-mm-dd. */
-export const daysLeft = (today: string) => Math.round((Date.parse(EXAM_DATE) - Date.parse(today)) / 86_400_000);
 
 export const COMMON_MISTAKES = [
   'Câu thiếu động từ, hoặc câu “Because…” đứng một mình.',

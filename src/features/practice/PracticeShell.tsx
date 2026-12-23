@@ -8,6 +8,7 @@ import { useRoadmapContext } from '@/features/roadmap/useRoadmap';
 import { PRACTICE_PASS, practiceOf, practicePassed, savePractice } from '@/lib/practice/results';
 import { dayByDate, formatDay, type Day, type Task, type TaskKind } from '@/lib/roadmap/plan';
 import { lockReason, refreshRoadmap } from '@/lib/roadmap/progress';
+import { cn } from '@/lib/utils';
 
 /** Finds the day's task of a practice kind; renders the frame (back link, title, lock, best score) around the exercise. */
 export function PracticeShell({
@@ -16,6 +17,7 @@ export function PracticeShell({
   title,
   intro,
   empty,
+  wide = false,
   children,
 }: {
   date: string;
@@ -23,6 +25,8 @@ export function PracticeShell({
   title: string;
   intro: ReactNode;
   empty: string;
+  /** room for a column beside the exercise */
+  wide?: boolean;
   children: (args: { day: Day; task: Task; save: (score: number, total: number, answers?: unknown, passed?: boolean) => void }) => ReactNode;
 }) {
   const ctx = useRoadmapContext();
@@ -51,13 +55,16 @@ export function PracticeShell({
     else if (!passed) toast('Chưa đạt — chỉ cần làm lại những câu sai.');
   };
   return (
-    <div className="mx-auto max-w-3xl space-y-5">
+    <div className={cn('mx-auto space-y-5', wide ? 'max-w-5xl' : 'max-w-3xl')}>
       <Link to={`/lo-trinh/${date}`} className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground hover:underline">
         <ArrowLeft className="size-3.5" aria-hidden /> {formatDay(date)}
       </Link>
       <header>
         <h1 className="text-2xl font-bold tracking-tight">{title}</h1>
-        <div className="mt-1 text-sm text-muted-foreground">{intro}</div>
+        <details className="mt-1 text-sm text-muted-foreground">
+          <summary className="w-fit cursor-pointer font-medium text-primary hover:underline">Cách làm bài này</summary>
+          <div className="mt-1.5 max-w-3xl leading-relaxed">{intro}</div>
+        </details>
         {best && (best.total > 0 || practicePassed(task.id)) && (
           <p className="mt-1 text-sm text-muted-foreground">
             {best.total > 0 && `Đúng ngay lần đầu cao nhất: ${best.best}/${best.total}`}
@@ -66,7 +73,7 @@ export function PracticeShell({
         )}
       </header>
       {lock ? (
-        <p className="flex items-center gap-1.5 rounded-lg bg-amber-50 px-3 py-2 text-sm font-medium text-amber-800 dark:bg-amber-500/10 dark:text-amber-300">
+        <p className="flex items-center gap-1.5 rounded-lg bg-warning/5 px-3 py-2 text-sm font-medium text-warning">
           <Lock className="size-4" aria-hidden /> {lock}
         </p>
       ) : (

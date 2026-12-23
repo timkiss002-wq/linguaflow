@@ -65,7 +65,7 @@ export default function TranslateStoryPage() {
           }}
           extra={
             <div className="w-full space-y-3">
-              <section aria-label="Bản tiếng Anh" className="rounded-xl border bg-emerald-50/60 p-4 dark:bg-emerald-500/10">
+              <section aria-label="Bản tiếng Anh" className="rounded-xl border bg-primary/5 p-4">
                 <p className="text-sm font-semibold">Bản tiếng Anh hoàn chỉnh (đáp án mẫu)</p>
                 <p className="mt-1 leading-relaxed" lang="en">
                   {story.lines.map((l) => l.en[0]).join(' ')}

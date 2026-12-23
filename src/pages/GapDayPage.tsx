@@ -19,7 +19,7 @@ const INTRO = (
 export default function GapDayPage() {
   const { date = '' } = useParams();
   return (
-    <PracticeShell date={date} kind="gapfill" title="Câu đục lỗ Writing & Speaking" intro={INTRO} empty="Bài này có vào mọi ngày học của lộ trình.">
+    <PracticeShell date={date} kind="gapfill" title="Câu đục lỗ Writing & Speaking" intro={INTRO} empty="Bài này có vào mọi ngày học của lộ trình." wide>
       {({ task, save }) => <Run date={date} task={task} save={save} />}
     </PracticeShell>
   );

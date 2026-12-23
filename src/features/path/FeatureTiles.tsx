@@ -33,7 +33,11 @@ export function FeatureTiles({ tiles = TILES }: { tiles?: Tile[] }) {
         <li key={t.to}>
           <Link
             to={t.to}
-            className="group flex min-h-28 items-stretch justify-between gap-2 overflow-hidden rounded-xl border bg-card p-3 shadow-soft transition-colors hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+            className={cn(
+              'group flex min-h-28 justify-between gap-2 overflow-hidden rounded-xl border bg-card p-3 shadow-soft transition-colors hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2',
+              // five narrow tiles: the mark on top, so no label has to wrap beside it
+              site === 'en' ? 'h-full flex-col-reverse p-4' : 'items-stretch',
+            )}
           >
             <span className="flex min-w-0 flex-col justify-between">
               <span className="font-semibold leading-tight">{t.label}</span>
@@ -42,9 +46,10 @@ export function FeatureTiles({ tiles = TILES }: { tiles?: Tile[] }) {
             <span
               aria-hidden
               className={cn(
-                'flex shrink-0 items-center justify-center self-center font-bold leading-none',
+                'flex shrink-0 items-center justify-center font-bold leading-none',
+                site === 'en' ? 'self-start' : 'self-center',
                 font,
-                site === 'zh' ? 'tianzi size-12 border border-primary/40 text-2xl' : site === 'ko' ? 'size-12 rounded-xl bg-accent text-2xl' : 'text-3xl tracking-tight',
+                site === 'zh' ? 'tianzi size-12 border border-primary/40 text-2xl' : site === 'ko' ? 'size-12 rounded-xl bg-accent text-2xl' : 'h-8 text-2xl tracking-tight',
                 t.warm ? 'text-warm' : 'text-primary',
               )}
             >

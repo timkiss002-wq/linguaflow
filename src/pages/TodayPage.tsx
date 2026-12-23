@@ -1,4 +1,4 @@
-import { CalendarClock, FastForward, Flame, Layers, Timer } from 'lucide-react';
+import { CalendarClock, FastForward, Flame, Layers } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useDashboardSummary } from '@/features/dashboard/api';
 import { ContinueHero } from '@/features/hub/Hub';
@@ -12,8 +12,6 @@ import { DayTasks, TaskCard } from '@/features/roadmap/DayTasks';
 import { useRoadmapContext } from '@/features/roadmap/useRoadmap';
 import { DAYS, START, dayByDate, formatDay, todayKey, type TaskKind } from '@/lib/roadmap/plan';
 import { backlog, dayStatus, hrefFor, isStartable, lessonsOf, isDone, nextOpenDay } from '@/lib/roadmap/progress';
-import { EXAM_END } from '@/lib/exam/schedule';
-import { EXAM_DATE } from '@/lib/exam1912';
 import { dueCount } from '@/lib/wordform-srs';
 
 /**
@@ -54,17 +52,8 @@ export default function TodayPage() {
           </p>
         </header>
 
-        {todayKey() <= EXAM_DATE && (
-          <Link to="/thi-19-12" className="flex items-center justify-between gap-3 rounded-2xl border border-primary/40 bg-primary/5 px-4 py-3 transition-colors hover:border-primary" data-testid="exam-banner">
-            <span>
-              <span className="block font-semibold">Thi Writing 19/12</span>
-              <span className="block text-sm text-muted-foreground">Lộ trình theo khung của thầy, mỗi ngày một ít</span>
-            </span>
-            <Timer className="size-5 shrink-0 text-primary" aria-hidden />
-          </Link>
-        )}
-
         <ContinueHero
+          art
           done={s.done}
           total={s.total}
           next={next && { title: next.task.title, detail: next.day.date === today ? undefined : `${next.day.date < today ? 'Còn nợ từ' : 'Học vượt'} ${formatDay(next.day.date)}`, to: hrefFor(next.task)! }}
@@ -84,7 +73,7 @@ export default function TodayPage() {
           </div>
 
           {owedTotal > 0 && (
-            <details className="rounded-xl border border-amber-300 bg-amber-50 p-3 dark:border-amber-500/40 dark:bg-amber-500/10">
+            <details className="rounded-xl border border-warning/40 bg-warning/5 p-3">
               <summary className="flex cursor-pointer items-center gap-1.5 text-sm font-semibold">
                 <CalendarClock className="size-4" aria-hidden /> Còn từ những ngày trước · {owedTotal} việc
               </summary>
@@ -106,15 +95,6 @@ export default function TodayPage() {
               <Layers className="size-4 shrink-0" aria-hidden />
             </Link>
           )}
-          {today <= EXAM_END && (
-            <p className="flex items-center gap-2 rounded-xl border border-rose-200 bg-rose-50 px-4 py-2.5 text-sm dark:border-rose-500/30 dark:bg-rose-500/10" data-testid="exam-ahead">
-              <FastForward className="size-4 shrink-0" aria-hidden />
-              <span>
-                <b>Trước buổi kiểm tra 19/12:</b> có thời gian thì làm trước bài của các ngày sau, theo thứ tự nào cũng được.
-              </span>
-            </p>
-          )}
-
           {groups.map((g) => (
             <section key={g.id} aria-label={g.title} className="space-y-2.5" data-group={g.id}>
               {(g.id !== 'other' || g.day.tasks.length > 0) && <h3 className="text-sm font-semibold text-muted-foreground">{g.title}</h3>}

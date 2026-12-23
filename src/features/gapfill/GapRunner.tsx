@@ -19,6 +19,7 @@ import {
   type Run,
   type Structure,
 } from '@/lib/gapfill';
+import { useMediaQuery } from '@/hooks/useMediaQuery';
 import { cn } from '@/lib/utils';
 
 const PASS = 0.5;
@@ -29,7 +30,7 @@ export function StructureLesson({ structure, className }: { structure: Structure
     <div className={cn('space-y-3 text-sm', className)}>
       <ul className="space-y-1">
         {structure.formulas.map((f) => (
-          <li key={f} className="rounded-md bg-primary/5 px-3 py-1.5 font-medium" lang="en">
+          <li key={f} className="rounded-lg bg-card px-3 py-1.5 font-medium" lang="en">
             {f}
           </li>
         ))}
@@ -78,6 +79,7 @@ export function GapRunner({
     writeRun(date, r);
     setRun(r);
   };
+  const wideScreen = useMediaQuery('(min-width: 1024px)');
   const list = run.round === 1 ? ids : wrongIds(run).filter((id) => ids.includes(id));
   const current = list.find((id) => !run.done.includes(id));
   const item = current ? itemById(current) : undefined;
@@ -135,39 +137,42 @@ export function GapRunner({
   const k = list.indexOf(current!);
   const structure = structureOf(item!.id)!;
   return (
-    <div className="space-y-4">
+    <div className={cn('space-y-4', openedStructure && 'lg:grid lg:grid-cols-[minmax(0,1fr)_20rem] lg:items-start lg:gap-6 lg:space-y-0')}>
+      {/* the lesson stays beside the sentences on wide screens, so the question is never pushed below the fold */}
       {openedStructure && (
-        <details className="rounded-xl border border-primary/30 bg-primary/5 p-4" open={k === 0 && run.round === 1 && !Object.keys(run.first).length}>
+        <details className="rounded-2xl border bg-accent/50 p-4 lg:sticky lg:top-20 lg:order-2" open={wideScreen || (k === 0 && run.round === 1 && !Object.keys(run.first).length)}>
           <summary className="flex cursor-pointer items-center gap-2 font-semibold">
-            <BookOpen className="size-4" aria-hidden /> Cấu trúc mới hôm nay: {openedStructure.name}
+            <BookOpen className="size-4 shrink-0 text-primary" aria-hidden /> Cấu trúc mới hôm nay: {openedStructure.name}
           </summary>
           <StructureLesson structure={openedStructure} className="mt-3" />
         </details>
       )}
-      <div className="flex items-center gap-3">
-        <Progress value={(run.done.filter((id) => list.includes(id)).length / list.length) * 100} className="h-2.5 flex-1" />
-        <span className="text-xs tabular-nums text-muted-foreground">
-          {run.round === 2 && 'Làm lại · '}Câu {k + 1}/{list.length}
-        </span>
+      <div className="min-w-0 space-y-4">
+        <div className="flex items-center gap-3">
+          <Progress value={(run.done.filter((id) => list.includes(id)).length / list.length) * 100} className="h-2.5 flex-1" />
+          <span className="text-xs tabular-nums text-muted-foreground">
+            {run.round === 2 && 'Làm lại · '}Câu {k + 1}/{list.length}
+          </span>
+        </div>
+        <Sentence
+          key={`${run.round}:${item!.id}`}
+          item={item!}
+          structure={structure}
+          isNew={fresh.includes(item!.id)}
+          graded={run.round === 1 && !run.first[item!.id]}
+          onChecked={(results) => {
+            // the first check of a sentence on round 1 is its score
+            if (run.round !== 1 || run.first[item!.id]) return;
+            update({ ...run, first: { ...run.first, [item!.id]: results } });
+          }}
+          onDone={() => {
+            const r = readRun(date);
+            // the spaced-repetition step: right only when every blank was right on the first try
+            if (r.round === 1 && r.first[item!.id]) recordAnswer(item!.id, r.first[item!.id]!.every(Boolean), date);
+            update({ ...r, done: [...r.done.filter((x) => x !== item!.id), item!.id] });
+          }}
+        />
       </div>
-      <Sentence
-        key={`${run.round}:${item!.id}`}
-        item={item!}
-        structure={structure}
-        isNew={fresh.includes(item!.id)}
-        graded={run.round === 1 && !run.first[item!.id]}
-        onChecked={(results) => {
-          // the first check of a sentence on round 1 is its score
-          if (run.round !== 1 || run.first[item!.id]) return;
-          update({ ...run, first: { ...run.first, [item!.id]: results } });
-        }}
-        onDone={() => {
-          const r = readRun(date);
-          // the spaced-repetition step: right only when every blank was right on the first try
-          if (r.round === 1 && r.first[item!.id]) recordAnswer(item!.id, r.first[item!.id]!.every(Boolean), date);
-          update({ ...r, done: [...r.done.filter((x) => x !== item!.id), item!.id] });
-        }}
-      />
     </div>
   );
 }
@@ -283,7 +288,7 @@ function Sentence({
 
   let n = -1;
   return (
-    <section className="space-y-4 rounded-xl border bg-card p-5">
+    <section className="space-y-5 rounded-2xl border bg-card p-6 shadow-soft">
       <div className="flex flex-wrap items-center gap-2">
         <Badge variant={item.kind === 'W' ? 'default' : 'accent'}>{item.kind === 'W' ? 'Writing' : 'Speaking'}</Badge>
         <Badge variant="outline">{structure.name}</Badge>
@@ -297,7 +302,7 @@ function Sentence({
 
       <p className="text-lg font-medium leading-relaxed">{item.vi}</p>
 
-      <p className="text-lg leading-[2.6rem]" lang="en">
+      <p className="text-lg leading-[3.25rem]" lang="en">
         {item.parts.map((p, idx) => {
           if (typeof p === 'string') return <Fragment key={idx}>{p}</Fragment>;
           const i = ++n;
@@ -325,7 +330,7 @@ function Sentence({
                     onChange={(e) => type(at, e.target.value)}
                     onKeyDown={onKey(at)}
                     className={cn(
-                      'h-9 rounded-md border-b-2 bg-muted/40 px-1 text-center outline-none focus:bg-primary/5 focus:ring-2 focus:ring-ring',
+                      'h-10 rounded-lg border-b-2 bg-muted px-1 text-center outline-none focus:bg-accent focus:ring-2 focus:ring-ring',
                       good === true && 'border-success bg-success/10 text-success',
                       good === false && 'border-destructive bg-destructive/10',
                       good === undefined && 'border-primary/40',

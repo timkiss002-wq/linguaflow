@@ -28,19 +28,19 @@ export interface Section {
 }
 
 export const SECTIONS: Section[] = [
-  { id: 'home', label: 'Hôm nay', hint: 'Việc cần làm hôm nay trong lộ trình', to: '/dashboard', icon: Sun, match: ['/dashboard', '/onboarding'] },
+  { id: 'home', label: 'Hôm nay', hint: 'Việc cần làm hôm nay trong lộ trình', to: '/dashboard', icon: Sun, match: ['/dashboard', '/onboarding', '/trac-nghiem', '/tfng', '/dich-hoi-thoai', '/dich-truyen', '/on-ngu-phap', '/on-tap-loi', '/on-tap-tuan', '/tu-noi', '/lap-luan', '/dat-cau-hoi', '/bai-doc'] },
   { id: 'path', label: 'Lộ trình', hint: 'Lộ trình ngữ pháp và từ vựng tới IELTS 7.0', to: '/lo-trinh', icon: Map, match: ['/lo-trinh', '/chang'] },
   {
     // All exam practice in one place: IELTS Reading · Writing, grammar, free writing and its mistakes.
     id: 'practice',
     label: 'Luyện thi',
     hint: 'Writing & Speaking · Ngữ pháp · Reading · Truyện tranh',
-    to: '/ielts/reading',
+    to: '/cau-ngu-phap',
     icon: GraduationCap,
-    match: ['/thi-19-12', '/ielts', '/writing', '/cau-ngu-phap', '/cau-duc-lo', '/grammar', '/truyen', '/bai-tap', '/tieng-anh-cntt'],
+    match: ['/on-writing', '/ielts', '/writing', '/cau-ngu-phap', '/cau-duc-lo', '/grammar', '/truyen', '/bai-tap', '/tieng-anh-cntt'],
     tabs: [
-      { to: '/thi-19-12', label: 'Thi Writing 19/12' },
       { to: '/cau-ngu-phap', label: 'Writing & Speaking', also: ['/cau-duc-lo'] },
+      { to: '/on-writing', label: 'Ôn Writing' },
       { to: '/grammar', label: 'Ngữ pháp & dịch câu' },
       { to: '/ielts/reading', label: 'Reading', also: ['/ielts/passage3'] },
       { to: '/truyen', label: 'Truyện tranh' },
@@ -87,7 +87,7 @@ export function sectionFor(pathname: string): Section | undefined {
 }
 
 /** Pages where the learner is doing one task: no menu, nothing else competing for attention. */
-const FOCUS_ROUTES = ['/lo-trinh/kiem-tra', '/writing/new/:taskId', '/writing/guided/frame/:typeId', '/writing/guided/:promptId', '/ielts/:testId', '/vocabulary/practice', '/word-form-on-lai', '/writing-notebook/practice', '/grammar/:topicId', '/chang/:chapterId', '/ielts/passage3/:setId', '/ielts/passage3/edit/:key', '/truyen/:bookId/:chapterId', '/trac-nghiem/:date', '/tfng/:date', '/cau-duc-lo/:date'];
+const FOCUS_ROUTES = ['/lo-trinh/kiem-tra', '/writing/new/:taskId', '/writing/guided/frame/:typeId', '/writing/guided/:promptId', '/ielts/:testId', '/vocabulary/practice', '/word-form-on-lai', '/writing-notebook/practice', '/grammar/:topicId', '/chang/:chapterId', '/ielts/passage3/:setId', '/ielts/passage3/edit/:key', '/truyen/:bookId/:chapterId', '/trac-nghiem/:date', '/tfng/:date', '/dich-hoi-thoai/:date', '/dich-truyen/:date', '/cau-duc-lo/:date', '/on-writing/:taskId'];
 /** List pages whose path would otherwise look like a focus route (e.g. /ielts/reading vs /ielts/:testId). */
 const LIST_ROUTES = ['/ielts/reading', '/ielts/passage3'];
 export const isFocusRoute = (pathname: string) => !LIST_ROUTES.includes(pathname) && FOCUS_ROUTES.some((p) => matchPath(p, pathname));

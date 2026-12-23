@@ -146,8 +146,8 @@ function Session({ set }: { set: P3Set }) {
                 className={cn(
                   'size-8 rounded-full border text-sm font-medium transition',
                   k === i && 'border-2 border-foreground',
-                  s.checked && s.res?.ansOk && 'border-emerald-400 bg-emerald-100 text-emerald-900 dark:bg-emerald-500/20 dark:text-emerald-200',
-                  s.checked && !s.res?.ansOk && 'border-rose-300 bg-rose-100 text-rose-900 dark:bg-rose-500/20 dark:text-rose-200',
+                  s.checked && s.res?.ansOk && 'border-success bg-success/15 text-success',
+                  s.checked && !s.res?.ansOk && 'border-destructive/40 bg-destructive/15 text-destructive',
                 )}
               >
                 {k + 1}
@@ -195,7 +195,7 @@ function Session({ set }: { set: P3Set }) {
                   data-pill={p.id}
                   className={cn(
                     'mx-0.5 inline-flex items-center gap-1 rounded-lg border-2 px-2 py-0 align-baseline leading-normal transition',
-                    done ? 'border-transparent text-neutral-900' : 'border-dashed border-rose-400 bg-background text-rose-700 dark:text-rose-300',
+                    done ? 'border-transparent text-neutral-900' : 'border-dashed border-destructive bg-background text-destructive',
                     current === p.id && 'ring-2 ring-foreground ring-offset-2 ring-offset-card',
                   )}
                   style={done ? { background: st.none[p.id] ? 'hsl(var(--muted))' : meta.color[p.id] } : undefined}
@@ -204,7 +204,7 @@ function Session({ set }: { set: P3Set }) {
                   {isGap ? '______' : p.v}
                   {!done && <span className="text-sm font-bold">?</span>}
                   {st.none[p.id] && <CircleSlash className="size-3.5" aria-label="không có trong bài" />}
-                  {res && res.ok !== null && (res.ok ? <Check className="size-4 text-emerald-700" aria-label="đúng" /> : <X className="size-4 text-rose-700" aria-label="sai" />)}
+                  {res && res.ok !== null && (res.ok ? <Check className="size-4 text-success" aria-label="đúng" /> : <X className="size-4 text-destructive" aria-label="sai" />)}
                 </button>
               );
             })}
@@ -295,7 +295,7 @@ function Steps({ step }: { step: number }) {
           key={n}
           className={cn(
             'flex items-center gap-1 rounded-full px-2 py-0.5',
-            step === n ? 'bg-primary text-primary-foreground' : step > n ? 'bg-emerald-100 text-emerald-800 dark:bg-emerald-500/15 dark:text-emerald-300' : 'bg-muted text-muted-foreground',
+            step === n ? 'bg-primary text-primary-foreground' : step > n ? 'bg-success/15 text-success' : 'bg-muted text-muted-foreground',
           )}
         >
           {step > n ? <Check className="size-3" aria-hidden /> : <span className="font-bold">{n}</span>} {label}
@@ -312,8 +312,8 @@ function Answers({ set, i, st, enabled, onPick }: { set: P3Set; i: number; st: I
       'rounded-xl border-2 px-3 py-2 text-left text-sm transition disabled:cursor-not-allowed',
       !st.checked && !enabled && 'opacity-50',
       st.ans === v && !st.checked && 'border-foreground bg-muted',
-      st.checked && v === item.ans && 'border-emerald-500 bg-emerald-50 dark:bg-emerald-500/10',
-      st.checked && st.ans === v && v !== item.ans && 'border-rose-400 bg-rose-50 dark:bg-rose-500/10',
+      st.checked && v === item.ans && 'border-success bg-success/5',
+      st.checked && st.ans === v && v !== item.ans && 'border-destructive bg-destructive/5',
       enabled && 'hover:border-foreground/40',
     );
   if (set.type === 'tfng' || set.type === 'ynng')
@@ -376,14 +376,14 @@ function Feedback({ set, i, st, meta }: { set: P3Set; i: number; st: ItemState; 
     return out;
   };
   return (
-    <div className={cn('space-y-2 rounded-xl border-l-4 p-4 text-sm', res.ansOk ? 'border-emerald-500 bg-emerald-50/60 dark:bg-emerald-500/5' : 'border-rose-500 bg-rose-50/60 dark:bg-rose-500/5')}>
+    <div className={cn('space-y-2 rounded-xl border-l-4 p-4 text-sm', res.ansOk ? 'border-success bg-success/5' : 'border-destructive bg-destructive/5')}>
       <p className="flex flex-wrap items-baseline gap-x-3">
         <b className="text-base">{answerLabel(set, item, item.ans)}</b>
         <span className="text-muted-foreground">bạn chọn: {answerLabel(set, item, st.ans)}</span>
-        <span className={cn('ml-auto font-bold tracking-wide', res.ansOk ? 'text-emerald-700 dark:text-emerald-400' : 'text-rose-700 dark:text-rose-400')}>{res.ansOk ? 'ĐÚNG' : 'SAI'}</span>
+        <span className={cn('ml-auto font-bold tracking-wide', res.ansOk ? 'text-success' : 'text-destructive')}>{res.ansOk ? 'ĐÚNG' : 'SAI'}</span>
       </p>
       {sentences.length > 0 && (
-        <blockquote className="border-l-2 border-amber-500/60 pl-3 font-serif italic leading-relaxed" lang="en" data-testid="p3-evidence">
+        <blockquote className="border-l-2 border-warning pl-3 font-serif italic leading-relaxed" lang="en" data-testid="p3-evidence">
           {sentences.map((x, k) => (
             <p key={k}>{tint(x)}</p>
           ))}
@@ -397,7 +397,7 @@ function Feedback({ set, i, st, meta }: { set: P3Set; i: number; st: ItemState; 
           const mine = st.none[x.id] ? '∅ không có trong bài' : (st.sel[x.id] ?? []).map((k) => tokens[k]?.w).join(' ');
           return (
             <li key={x.id} className="flex flex-wrap items-baseline gap-x-1.5">
-              {x.ok === null ? <span className="text-muted-foreground">•</span> : x.ok ? <Check className="size-3.5 self-center text-emerald-600" /> : <X className="size-3.5 self-center text-rose-600" />}
+              {x.ok === null ? <span className="text-muted-foreground">•</span> : x.ok ? <Check className="size-3.5 self-center text-success" /> : <X className="size-3.5 self-center text-destructive" />}
               <b lang="en">{label}</b>
               {set.keyless ? (
                 <>

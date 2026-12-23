@@ -36,7 +36,7 @@ function Marked({ text }: { text: string }) {
     <>
       {text.split(/(\[[^\]]+\])/).map((p, i) =>
         p.startsWith('[') && p.endsWith(']') ? (
-          <mark key={i} className="rounded bg-amber-200/70 px-1 text-foreground underline decoration-amber-500 decoration-2 underline-offset-4 dark:bg-amber-500/30">
+          <mark key={i} className="rounded bg-warning/15 px-1 text-foreground underline decoration-warning decoration-2 underline-offset-4">
             {p.slice(1, -1)}
           </mark>
         ) : (
@@ -218,7 +218,7 @@ export function WriteRunner({
         <CardContent className="space-y-5 pt-6">
           <div className={cn(item!.scene && 'flex items-center gap-4')}>
             {item!.scene && (
-              <div className="flex size-24 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-sky-50 to-teal-50 text-4xl leading-none ring-1 ring-border dark:from-sky-500/10 dark:to-teal-500/10" aria-hidden>
+              <div className="flex size-24 shrink-0 items-center justify-center rounded-2xl bg-accent text-4xl leading-none" aria-hidden>
                 <span className="text-center [word-break:keep-all]">{item!.scene}</span>
               </div>
             )}
@@ -227,7 +227,7 @@ export function WriteRunner({
               {item!.task ?? (mode === 'fix' ? 'Câu có một lỗi — sửa lại cho đúng' : mode === 'gap' ? 'Điền dạng đúng của từ trong ngoặc' : 'Dịch sang tiếng Anh')}
               {item!.label && <span className="ml-2 rounded bg-muted px-1.5 py-0.5 normal-case tracking-normal">{item!.label}</span>}
             </p>
-            <p className={cn('mt-1 text-xl font-semibold leading-snug sm:text-2xl', mode === 'fix' && 'decoration-rose-400 decoration-wavy underline-offset-4')} lang={mode === 'translate' && !MARKED.test(item!.prompt) ? 'vi' : 'en'} data-testid="prompt">
+            <p className={cn('mt-1 text-xl font-semibold leading-snug sm:text-2xl', mode === 'fix' && 'decoration-destructive decoration-wavy underline-offset-4')} lang={mode === 'translate' && !MARKED.test(item!.prompt) ? 'vi' : 'en'} data-testid="prompt">
               <Marked text={item!.prompt} />
             </p>
             {item!.letters && (
@@ -235,7 +235,7 @@ export function WriteRunner({
                 {item!.letters}
               </p>
             )}
-            {!firstRound && <p className="mt-1 text-xs font-medium text-amber-700 dark:text-amber-300">Làm lại câu sai</p>}
+            {!firstRound && <p className="mt-1 text-xs font-medium text-warning">Làm lại câu sai</p>}
             {mode === 'translate' && item!.mustUse && (
               <p className="mt-1 text-sm text-muted-foreground">
                 Dùng: <b lang="en">{item!.mustUse}</b>
@@ -271,7 +271,7 @@ export function WriteRunner({
               aria-label="Câu của bạn"
             />
             {hint && item!.hint ? (
-              <p className="flex items-center gap-1.5 rounded-md bg-amber-50 px-3 py-2 text-sm text-amber-900 dark:bg-amber-500/10 dark:text-amber-200">
+              <p className="flex items-center gap-1.5 rounded-md bg-warning/5 px-3 py-2 text-sm text-warning">
                 <Lightbulb className="size-4 shrink-0" aria-hidden /> Gợi ý: <span>{item!.hint}</span>
               </p>
             ) : (
@@ -282,7 +282,7 @@ export function WriteRunner({
                 </button>
               )
             )}
-            {note && <p className="text-sm font-medium text-amber-700 dark:text-amber-300">{note}</p>}
+            {note && <p className="text-sm font-medium text-warning">{note}</p>}
           </div>
 
           {result && <Feedback result={result} item={item!} />}
@@ -328,7 +328,7 @@ function Feedback({ result, item }: { result: Checked; item: WriteItem }) {
     <div
       className={cn(
         'space-y-2 rounded-xl border p-4',
-        result.verdict === 'correct' ? 'border-emerald-300 bg-emerald-50 dark:border-emerald-500/40 dark:bg-emerald-500/10' : result.verdict === 'spelling' ? 'border-amber-300 bg-amber-50 dark:border-amber-500/40 dark:bg-amber-500/10' : 'border-rose-300 bg-rose-50 dark:border-rose-500/40 dark:bg-rose-500/10',
+        result.verdict === 'correct' ? 'border-success/40 bg-success/5' : result.verdict === 'spelling' ? 'border-warning/40 bg-warning/5' : 'border-destructive/40 bg-destructive/5',
       )}
       role="status"
       data-verdict={result.verdict}
@@ -336,15 +336,15 @@ function Feedback({ result, item }: { result: Checked; item: WriteItem }) {
       <p className="flex items-center gap-1.5 font-semibold">
         {result.verdict === 'correct' ? (
           <>
-            <CheckCircle2 className="size-5 text-emerald-600" aria-hidden /> Chính xác!
+            <CheckCircle2 className="size-5 text-success" aria-hidden /> Chính xác!
           </>
         ) : result.verdict === 'spelling' ? (
           <>
-            <CheckCircle2 className="size-5 text-amber-600" aria-hidden /> Đúng — chỉ sai chính tả
+            <CheckCircle2 className="size-5 text-warning" aria-hidden /> Đúng — chỉ sai chính tả
           </>
         ) : (
           <>
-            <X className="size-5 text-rose-600" aria-hidden /> Chưa đúng — so với đáp án gần nhất:
+            <X className="size-5 text-destructive" aria-hidden /> Chưa đúng — so với đáp án gần nhất:
           </>
         )}
       </p>
@@ -374,13 +374,13 @@ function Diagnosis({ findings }: { findings: Finding[] }) {
   const inRouter = useInRouterContext();
   if (!findings.length) return null;
   return (
-    <div className="rounded-lg border border-rose-200 bg-white/70 p-3 text-sm dark:border-rose-500/30 dark:bg-transparent" data-testid="diagnosis">
+    <div className="rounded-lg border border-destructive/40 bg-card p-3 text-sm" data-testid="diagnosis">
       <p className="font-semibold">Bạn sai ở đâu</p>
       <ul className="mt-1 space-y-1">
         {findings.map((f) => (
           <li key={f.text} className="flex flex-wrap items-baseline gap-x-2">
             {f.tag && TAGS[f.tag] ? (
-              <span className="rounded bg-rose-100 px-1.5 py-0.5 text-xs font-medium text-rose-800 dark:bg-rose-500/15 dark:text-rose-200">{TAGS[f.tag]!.name}</span>
+              <span className="rounded bg-destructive/15 px-1.5 py-0.5 text-xs font-medium text-destructive">{TAGS[f.tag]!.name}</span>
             ) : (
               <span className="rounded bg-muted px-1.5 py-0.5 text-xs font-medium">Từ vựng</span>
             )}
@@ -496,7 +496,7 @@ function Summary({
                     </p>
                     {a && (
                       <p className="text-muted-foreground" lang="en">
-                        Bạn viết: <span className="text-rose-700 dark:text-rose-300">{a.typed}</span>
+                        Bạn viết: <span className="text-destructive">{a.typed}</span>
                       </p>
                     )}
                     <p lang="en">

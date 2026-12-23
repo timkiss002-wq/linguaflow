@@ -21,7 +21,7 @@ interface SiteConfig {
   badge: string;
   lang: string;
   name: string;
-  items: { to: string; label: string; hint: string; icon: LucideIcon; tile: string; end: boolean }[];
+  items: { to: string; label: string; hint: string; icon: LucideIcon; end: boolean }[];
   /** focus pages (no menu) and where their exit goes */
   focus: { prefix: string; exit: string }[];
 }
@@ -32,11 +32,11 @@ const ZH: SiteConfig = {
   lang: 'zh',
   name: 'Tiếng Trung',
   items: [
-    { to: '/zh', label: 'Hôm nay', hint: 'Ôn từ đến hạn và học từ mới', icon: Sun, tile: 'bg-orange-100 text-orange-700 dark:bg-orange-500/20 dark:text-orange-200', end: true },
-    { to: '/zh/lo-trinh', label: 'Lộ trình', hint: 'HSK4 trong 25 ngày, 4 phần × 15 phút', icon: Route, tile: 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-200', end: false },
-    { to: '/zh/tu-vung', label: 'Từ vựng', hint: 'Danh sách HSK4 – HSK6', icon: BookA, tile: 'bg-sky-100 text-sky-700 dark:bg-sky-500/20 dark:text-sky-200', end: false },
-    { to: '/zh/ngu-phap', label: 'Ngữ pháp', hint: 'Ngữ pháp HSK4 và sắp xếp câu', icon: Languages, tile: 'bg-violet-100 text-violet-700 dark:bg-violet-500/20 dark:text-violet-200', end: false },
-    { to: '/zh/hskk', label: 'HSKK', hint: 'Ôn luyện nói HSKK: 1 phút gợi ý + 7 phút gõ bài', icon: MessagesSquare, tile: 'bg-rose-100 text-rose-700 dark:bg-rose-500/20 dark:text-rose-200', end: false },
+    { to: '/zh', label: 'Hôm nay', hint: 'Ôn từ đến hạn và học từ mới', icon: Sun, end: true },
+    { to: '/zh/lo-trinh', label: 'Lộ trình', hint: 'HSK4 trong 25 ngày, 4 phần × 15 phút', icon: Route, end: false },
+    { to: '/zh/tu-vung', label: 'Từ vựng', hint: 'Danh sách HSK4 – HSK6', icon: BookA, end: false },
+    { to: '/zh/ngu-phap', label: 'Ngữ pháp', hint: 'Ngữ pháp HSK4 và sắp xếp câu', icon: Languages, end: false },
+    { to: '/zh/hskk', label: 'HSKK', hint: 'Ôn luyện nói HSKK: 1 phút gợi ý + 7 phút gõ bài', icon: MessagesSquare, end: false },
   ],
   focus: [
     { prefix: '/zh/hoc', exit: '/zh' },
@@ -51,9 +51,9 @@ const KO: SiteConfig = {
   lang: 'ko',
   name: 'Tiếng Hàn',
   items: [
-    { to: '/ko', label: 'Hôm nay', hint: 'Bài học Hangul và ôn tập', icon: Sun, tile: 'bg-orange-100 text-orange-700 dark:bg-orange-500/20 dark:text-orange-200', end: true },
-    { to: '/ko/so-cap', label: 'TOPIK I', hint: '60 buổi: từ vựng, ngữ pháp, hội thoại', icon: GraduationCap, tile: 'bg-violet-100 text-violet-700 dark:bg-violet-500/20 dark:text-violet-200', end: false },
-    { to: '/ko/bang-chu-cai', label: 'Bảng chữ', hint: 'Bảng chữ cái Hangul, cách đọc, ghép khối', icon: BookA, tile: 'bg-sky-100 text-sky-700 dark:bg-sky-500/20 dark:text-sky-200', end: false },
+    { to: '/ko', label: 'Hôm nay', hint: 'Bài học Hangul và ôn tập', icon: Sun, end: true },
+    { to: '/ko/so-cap', label: 'TOPIK I', hint: '60 buổi: từ vựng, ngữ pháp, hội thoại', icon: GraduationCap, end: false },
+    { to: '/ko/bang-chu-cai', label: 'Bảng chữ', hint: 'Bảng chữ cái Hangul, cách đọc, ghép khối', icon: BookA, end: false },
   ],
   focus: [
     { prefix: '/ko/hoc', exit: '/ko' },
@@ -71,7 +71,7 @@ function SiteLayout({ site }: { site: SiteConfig }) {
   const focus = site.focus.find((f) => pathname.startsWith(f.prefix));
   if (focus) {
     return (
-      <div className="min-h-screen" data-site={site.lang}>
+      <div className="min-h-screen bg-background" data-site={site.lang}>
         <header className="sticky top-0 z-40 flex h-14 items-center justify-between border-b bg-background/90 px-4 backdrop-blur sm:px-6">
           <Logo to={site.home} />
           <div className="flex items-center gap-1">

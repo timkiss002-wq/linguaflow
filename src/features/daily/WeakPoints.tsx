@@ -16,7 +16,7 @@ export function WeakPoints({ log }: { log?: ErrorLog }) {
           {weak.map((t) => (
             <li key={t.id} className="rounded-lg border bg-card px-3 py-2 text-sm">
               <span className="font-medium">{t.name}</span>
-              <span className="ml-2 rounded-full bg-rose-100 px-2 py-0.5 text-xs font-medium text-rose-700 tabular-nums dark:bg-rose-500/15 dark:text-rose-300">sai {Math.round(t.weight)} lần gần đây</span>
+              <span className="ml-2 rounded-full bg-destructive/15 px-2 py-0.5 text-xs font-medium text-destructive tabular-nums">sai {Math.round(t.weight)} lần gần đây</span>
               <p className="mt-0.5 text-muted-foreground">{t.tip}</p>
             </li>
           ))}

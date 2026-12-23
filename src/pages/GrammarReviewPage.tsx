@@ -21,8 +21,8 @@ export default function GrammarReviewPage() {
     return (
       <div className="space-y-4">
         <p className="text-sm text-muted-foreground">Ôn lại ngữ pháp · {formatDay(date)}</p>
-        <div className="flex items-start gap-3 rounded-xl border border-emerald-300 bg-emerald-50 p-4 dark:border-emerald-500/40 dark:bg-emerald-500/10">
-          <CheckCircle2 className="mt-0.5 size-5 text-emerald-600" aria-hidden />
+        <div className="flex items-start gap-3 rounded-xl border border-success/40 bg-success/5 p-4">
+          <CheckCircle2 className="mt-0.5 size-5 text-success" aria-hidden />
           <div>
             <p className="font-semibold">Hôm nay không cần ôn</p>
             <p className="text-sm text-muted-foreground">Chưa có điểm ngữ pháp nào sai từ {REVIEW_AT} lần trở lên. Việc này đã được đánh dấu xong.</p>
@@ -95,7 +95,7 @@ function Review({ tag, date }: { tag: string; date?: string }) {
         <h1 className="text-2xl font-bold tracking-tight">{info.name}</h1>
         {weight >= 1 && (
           <p className="text-sm">
-            <span className="rounded-full bg-rose-100 px-2 py-0.5 text-xs font-medium text-rose-700 tabular-nums dark:bg-rose-500/15 dark:text-rose-300">sai {Math.round(weight)} lần gần đây</span>{' '}
+            <span className="rounded-full bg-destructive/15 px-2 py-0.5 text-xs font-medium text-destructive tabular-nums">sai {Math.round(weight)} lần gần đây</span>{' '}
             <span className="text-muted-foreground">ở bài dịch và trắc nghiệm. Làm đúng các câu dưới đây thì số này giảm dần.</span>
           </p>
         )}

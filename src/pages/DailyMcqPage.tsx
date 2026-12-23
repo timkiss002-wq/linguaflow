@@ -34,21 +34,23 @@ export default function DailyMcqPage() {
 
   if (started)
     return (
-      <McqRunner
-        items={items}
-        onFinish={(score, total, passed) => savePractice(taskId, score, total, passed)}
-        extra={
-          <Button asChild variant="outline">
-            <Link to={`/tfng/${date}`}>
-              Sang True / False / Not Given <ArrowRight />
-            </Link>
-          </Button>
-        }
-      />
+      <div className="mx-auto max-w-3xl">
+        <McqRunner
+          items={items}
+          onFinish={(score, total, passed) => savePractice(taskId, score, total, passed)}
+          extra={
+            <Button asChild variant="outline">
+              <Link to={`/tfng/${date}`}>
+                Sang True / False / Not Given <ArrowRight />
+              </Link>
+            </Button>
+          }
+        />
+      </div>
     );
 
   return (
-    <div className="space-y-5">
+    <div className="mx-auto max-w-3xl space-y-5">
       <header className="space-y-1">
         <p className="text-sm text-muted-foreground">Trắc nghiệm hằng ngày · {formatDay(date)}</p>
         <h1 className="text-2xl font-bold tracking-tight">Ngữ pháp & word form</h1>

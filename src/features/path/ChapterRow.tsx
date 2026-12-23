@@ -13,7 +13,7 @@ export function ChapterRow({ track, store }: { track: TrackId; store: PathStore 
   if (!c) return <p className="rounded-xl border bg-card px-4 py-3 text-sm font-medium">Đã qua hết các chương của chặng này.</p>;
   const late = daysBehind(c, todayKey());
   return (
-    <div className="flex items-center gap-3 rounded-xl border border-primary/40 bg-accent/50 px-4 py-3" data-testid={`chapter-${track}`}>
+    <div className="flex items-center gap-3 rounded-xl border bg-accent/50 px-4 py-3" data-testid={`chapter-${track}`}>
       <span className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-primary text-primary-foreground">
         <Flag className="size-4" aria-hidden />
       </span>
@@ -24,7 +24,7 @@ export function ChapterRow({ track, store }: { track: TrackId; store: PathStore 
         </p>
         <p className="truncate font-semibold">{c.title}</p>
       </div>
-      <Button asChild size="sm">
+      <Button asChild size="sm" variant="outline" className="h-9">
         <Link to={`/chang/${c.id}`}>
           Vào chương <ArrowRight aria-hidden />
         </Link>

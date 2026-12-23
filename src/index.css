@@ -26,9 +26,9 @@
     --warm-foreground: 15 79% 34%;
     --destructive: 0 74% 42%;
     --destructive-foreground: 0 0% 100%;
-    --success: 142 72% 29%;
+    --success: 142 72% 25%;
     --success-foreground: 0 0% 100%;
-    --warning: 26 90% 37%;
+    --warning: 26 90% 33%;
     --warning-foreground: 0 0% 100%;
     --border: 36 27% 85%;
     /* boundaries of inputs, unchecked switches and status rings: 3.8:1 on white */
@@ -42,6 +42,8 @@
     --font-display: 'Be Vietnam Pro';
     /* the colour of the marker beside the current menu row */
     --mark: var(--primary);
+    /* outline of secondary buttons (their label carries the contrast) */
+    --button-border: var(--input);
     /* Chart series colour, validated (dataviz checks) against the light card surface. */
     --chart-1: #008c7c;
     --chart-grid: #ebe6dd;
@@ -93,39 +95,66 @@
 
   /*
    * One identity per language (light mode), taken from what the learner holds in their hands:
-   *  en — the exercise book: ballpoint-blue ink, the teacher's red pen, highlighter yellow, ruled paper with a red margin;
+   *  en — a plain bright page beside a night-blue menu (.rail); yellow marks what to do next (the .hero card) and streaks;
    *  zh — practice paper: ink, vermilion seal, a faint 田字格 grid;
    *  ko — celadon green and persimmon, with Hangul syllable blocks.
    * Every text pair is ≥ 4.5:1 and every control boundary ≥ 3:1 against its surface.
    */
   html[data-site='en']:not(.dark) {
-    --background: 220 60% 97%;
-    --foreground: 223 48% 16%;
+    --background: 220 24% 97%;
+    --foreground: 228 40% 15%;
     --card: 0 0% 100%;
-    --card-foreground: 223 48% 16%;
+    --card-foreground: 228 40% 15%;
     --popover: 0 0% 100%;
-    --popover-foreground: 223 48% 16%;
-    --primary: 225 71% 42%;
+    --popover-foreground: 228 40% 15%;
+    --primary: 229 52% 33%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 220 52% 94%;
-    --secondary-foreground: 223 48% 16%;
-    --muted: 220 52% 94%;
-    --muted-foreground: 220 19% 40%;
-    --accent: 221 71% 93%;
-    --accent-foreground: 224 69% 31%;
-    --warm: 0 66% 47%;
-    --warm-soft: 51 100% 83%;
-    --warm-foreground: 6 74% 27%;
-    --border: 220 44% 88%;
-    --input: 222 21% 56%;
-    --ring: 225 71% 42%;
+    --secondary: 216 36% 94%;
+    --secondary-foreground: 222 47% 14%;
+    --muted: 216 36% 94%;
+    --muted-foreground: 218 17% 38%;
+    --accent: 225 60% 95%;
+    --accent-foreground: 229 52% 30%;
+    --warm: 36 100% 33%;
+    --warm-soft: 46 100% 84%;
+    --warm-foreground: 34 95% 23%;
+    --border: 216 30% 88%;
+    --input: 218 14% 55%;
+    --ring: 229 52% 40%;
     --sidebar: 0 0% 100%;
-    --radius: 0.25rem;
-    --shadow-soft: 0 2px 0 hsl(220 44% 85%);
-    --shadow-lift: 0 4px 0 hsl(221 60% 78%);
-    --font-display: 'Bricolage Grotesque Variable';
-    --mark: var(--warm);
-    --chart-1: #1f44b8;
+    --shadow-soft: 0 1px 2px hsl(221 40% 30% / 0.05), 0 6px 18px -8px hsl(221 40% 30% / 0.12);
+    --shadow-lift: 0 2px 4px hsl(221 40% 30% / 0.06), 0 14px 30px -10px hsl(221 40% 30% / 0.2);
+    --mark: var(--primary);
+    --chart-1: #2a3a80;
+    --radius: 0.75rem;
+    --font-display: 'Be Vietnam Pro';
+    --button-border: var(--border);
+  }
+  html[data-site='en']:not(.dark) .hero {
+    --card: 229 50% 24%;
+    --foreground: 0 0% 100%;
+    --muted-foreground: 226 45% 86%;
+    --muted: 229 36% 40%;
+    --border: 229 50% 24%;
+    --primary: 45 100% 60%;
+    --primary-foreground: 229 50% 18%;
+    --accent: 229 40% 34%;
+    --warm: 45 100% 60%;
+    --warm-soft: 229 36% 44%;
+    --ring: 45 100% 60%;
+  }
+  html[data-site='en']:not(.dark) .rail {
+    --card: 229 50% 17%;
+    --foreground: 226 60% 96%;
+    --muted: 229 36% 26%;
+    --muted-foreground: 226 30% 76%;
+    --accent: 229 40% 29%;
+    --accent-foreground: 0 0% 100%;
+    --primary: 45 100% 60%;
+    --primary-foreground: 229 50% 18%;
+    --border: 229 34% 29%;
+    --mark: 45 100% 60%;
+    --ring: 45 100% 60%;
   }
   html[data-site='zh']:not(.dark) {
     --background: 70 19% 94%;
@@ -231,17 +260,7 @@
   h2 {
     font-family: var(--font-display), 'Be Vietnam Pro', system-ui, sans-serif;
   }
-  /* the paper under each site (light mode, wide screens): ruled lines and a red margin / a faint practice grid */
-  html[data-site='en']:not(.dark) body {
-    background-image: repeating-linear-gradient(to bottom, transparent 0 31px, hsl(221 55% 86% / 0.7) 31px 32px);
-    background-attachment: fixed;
-  }
-  @media (min-width: 1024px) {
-    html[data-site='en']:not(.dark) body {
-      background-image: linear-gradient(to right, transparent 0 calc(15rem + 1.25rem), hsl(0 66% 62% / 0.5) calc(15rem + 1.25rem) calc(15rem + 1.25rem + 1px), transparent calc(15rem + 1.25rem + 1px)),
-        repeating-linear-gradient(to bottom, transparent 0 31px, hsl(221 55% 86% / 0.7) 31px 32px);
-    }
-  }
+  /* the paper under the Chinese and Korean menus (light mode): a faint practice grid, a dot grid. Reading and practising happen on a plain page. */
   html[data-site='zh']:not(.dark) body {
     background-image: linear-gradient(to right, hsl(55 13% 85% / 0.7) 1px, transparent 1px), linear-gradient(to bottom, hsl(55 13% 85% / 0.7) 1px, transparent 1px);
     background-size: 48px 48px;

@@ -59,7 +59,7 @@ export default function WeekMistakesPage() {
                 {owed.slice(0, 8).map(({ day, task: t }) => (
                   <li key={t.id} className="flex items-center justify-between gap-2 rounded-lg border bg-card px-3 py-2 text-sm">
                     <span>
-                      <span className="mr-1.5 rounded bg-amber-100 px-1.5 py-0.5 text-xs text-amber-800 dark:bg-amber-500/15 dark:text-amber-300">{formatDay(day.date)}</span>
+                      <span className="mr-1.5 rounded bg-warning/15 px-1.5 py-0.5 text-xs text-warning">{formatDay(day.date)}</span>
                       {t.title}
                     </span>
                     {t.href && (

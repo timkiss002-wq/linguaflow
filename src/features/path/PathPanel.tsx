@@ -78,7 +78,7 @@ export function PathPanel({ wide = false }: { wide?: boolean }) {
       ) : (
       <ol className="mt-3 max-h-[28rem] space-y-2 overflow-y-auto pr-1">
         {active.chapters.map((c) => (
-            <li key={c.id} className={cn('rounded-xl border px-3 py-2.5', c.state === 'current' && 'border-primary bg-accent/60', c.state === 'locked' && 'opacity-60')} data-chapter-state={c.state}>
+            <li key={c.id} className={cn('rounded-xl border px-3 py-2.5', c.state === 'current' && 'border-primary bg-accent/60', c.state === 'locked' && 'bg-muted/40 text-muted-foreground')} data-chapter-state={c.state}>
               <p className="flex justify-between gap-2 text-xs text-muted-foreground">
                 <span>
                   Chương {c.n} · nên xong {formatDay(c.due).replace(/^\S+ /, '')}
@@ -88,7 +88,7 @@ export function PathPanel({ wide = false }: { wide?: boolean }) {
               </p>
               <p className="text-sm font-semibold">{c.title}</p>
               {c.state !== 'locked' && (
-                <Button asChild size="sm" variant={c.state === 'current' ? 'default' : 'ghost'} className="mt-1.5">
+                <Button asChild size="sm" variant={c.state === 'current' ? 'outline' : 'ghost'} className="mt-1.5">
                   <Link to={`/chang/${c.id}`}>{c.state === 'current' ? 'Học và kiểm tra' : 'Xem lại'}</Link>
                 </Button>
               )}
