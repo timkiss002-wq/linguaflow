@@ -62,7 +62,7 @@ export function ExamEditor({ task }: { task: WritingTask }) {
         <Card className="max-w-2xl">
           <CardHeader>
             <CardTitle className="flex items-center gap-2">
-              <Timer className="size-5 text-rose-600" aria-hidden /> Thi thử IELTS Writing Task {taskNumber(task)}
+              <Timer className="size-5 text-primary" aria-hidden /> Thi thử IELTS Writing Task {taskNumber(task)}
             </CardTitle>
             <CardDescription>Như trong phòng thi: viết một mình, hết giờ là nộp.</CardDescription>
           </CardHeader>

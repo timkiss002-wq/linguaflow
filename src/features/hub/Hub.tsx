@@ -2,6 +2,7 @@ import { CheckCircle2, Circle, Play, type LucideIcon } from 'lucide-react';
 import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { ProgressRing } from '@/components/ProgressRing';
+import { StudyScene } from '@/components/StudyScene';
 import { Button } from '@/components/ui/button';
 import { useProfile } from '@/features/profile/api';
 import { SITE_GLYPH, useSite } from '@/lib/ui/site';
@@ -106,6 +107,7 @@ export function ContinueHero({
   next,
   finishedTitle = 'Hôm nay xong rồi',
   finishedDetail,
+  art = false,
   testId = 'continue-hero',
 }: {
   done: number;
@@ -113,13 +115,15 @@ export function ContinueHero({
   next?: { title: string; detail?: ReactNode; to: string };
   finishedTitle?: string;
   finishedDetail?: ReactNode;
+  /** the desk drawing on the right (wide screens) */
+  art?: boolean;
   testId?: string;
 }) {
   const finished = !next;
   const site = useSite();
   return (
     <section
-      className={cn('flex flex-wrap items-center gap-x-5 gap-y-3 rounded-2xl border p-5 shadow-soft', finished ? 'border-success/40 bg-success/5' : 'bg-card')}
+      className={cn('flex flex-wrap items-center gap-x-5 gap-y-3 rounded-2xl border p-5 text-foreground shadow-soft', finished ? 'border-success/40 bg-success/5' : 'hero bg-card')}
       aria-label="Việc tiếp theo"
       data-testid={testId}
     >
@@ -132,8 +136,8 @@ export function ContinueHero({
           </span>
         )}
       </ProgressRing>
-      <div className="min-w-0 flex-1">
-        <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">{finished ? 'Hôm nay' : 'Việc tiếp theo'}</p>
+      <div className="min-w-0 flex-1 basis-44">
+        <p className="text-sm font-medium text-muted-foreground">{finished ? 'Hôm nay' : 'Việc tiếp theo'}</p>
         <h2 className="text-xl font-bold leading-snug">{finished ? finishedTitle : next.title}</h2>
         {(finished ? finishedDetail : next.detail) && <p className="mt-0.5 text-sm text-muted-foreground">{finished ? finishedDetail : next.detail}</p>}
       </div>
@@ -144,6 +148,7 @@ export function ContinueHero({
           </Link>
         </Button>
       )}
+      {art && <StudyScene className="hidden h-28 shrink-0 2xl:block" />}
     </section>
   );
 }

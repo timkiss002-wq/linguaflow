@@ -1,6 +1,6 @@
 import { useSyncExternalStore } from 'react';
 
-/** Which sprint tasks are done, kept on this device. */
+/** Which steps of the Writing review are done (synced to the account by lib/sync). */
 const KEY = 'lf.exam1912.done';
 const listeners = new Set<() => void>();
 let memory = '[]';

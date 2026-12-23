@@ -43,7 +43,7 @@ export function P3Streak() {
   const days = [...new Set([...p.days, ...activeDays()])];
   return (
     <span className="inline-flex items-center gap-1.5 rounded-full border bg-card px-3 py-1.5 text-sm" title="Số ngày luyện liên tiếp">
-      <Flame className={cn('size-4', done.length ? 'text-orange-500' : 'text-muted-foreground')} aria-hidden />
+      <Flame className={cn('size-4', done.length ? 'text-warning' : 'text-muted-foreground')} aria-hidden />
       <b>{streak(days)}</b> ngày
     </span>
   );
@@ -89,7 +89,7 @@ function SetRow({ set }: { set: P3Set }) {
         <span className="block truncate text-xs text-muted-foreground">{set.topic}</span>
       </span>
       {d ? (
-        <span className="flex shrink-0 items-center gap-1 text-xs font-semibold text-emerald-700 dark:text-emerald-400">
+        <span className="flex shrink-0 items-center gap-1 text-xs font-semibold text-success">
           <CheckCircle2 className="size-3.5" aria-hidden /> {d.score}/{d.total}
         </span>
       ) : sum.checked ? (
@@ -152,7 +152,7 @@ export function Cambridge() {
               Cam {b}
               {n > 0 && (
                 <span
-                  className={cn('ml-1.5 rounded-full px-1.5 text-xs', book === b ? 'bg-primary-foreground/20' : 'bg-emerald-100 text-emerald-800 dark:bg-emerald-500/20 dark:text-emerald-200')}
+                  className={cn('ml-1.5 rounded-full px-1.5 text-xs', book === b ? 'bg-primary-foreground/20' : 'bg-success/15 text-success')}
                 >
                   {n}
                 </span>
@@ -276,7 +276,7 @@ export function Notes() {
       <div className="flex flex-wrap items-center gap-2 rounded-xl border bg-card p-3">
         <p className="mr-auto text-sm text-muted-foreground">
           {rows.length} cặp ·{' '}
-          <button type="button" onClick={() => setOnlyMissed((v) => !v)} className={cn('rounded font-medium text-rose-600 underline-offset-2 hover:underline dark:text-rose-400', onlyMissed && 'underline')} aria-pressed={onlyMissed}>
+          <button type="button" onClick={() => setOnlyMissed((v) => !v)} className={cn('rounded font-medium text-destructive underline-offset-2 hover:underline', onlyMissed && 'underline')} aria-pressed={onlyMissed}>
             {missed.length} cặp bạn ghép sai{onlyMissed ? ' (đang lọc)' : ''}
           </button>
         </p>
@@ -302,8 +302,8 @@ export function Notes() {
           </thead>
           <tbody className="divide-y">
             {shown.map((r, k) => (
-              <tr key={k} className={cn(r.missed && 'bg-rose-50/60 dark:bg-rose-500/5')}>
-                <td className={cn('px-3 py-2', r.missed && 'border-l-4 border-rose-400')} lang="en">
+              <tr key={k} className={cn(r.missed && 'bg-destructive/5')}>
+                <td className={cn('px-3 py-2', r.missed && 'border-l-4 border-destructive')} lang="en">
                   {r.question}
                 </td>
                 <td className="px-3 py-2 font-medium" lang="en">

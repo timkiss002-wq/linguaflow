@@ -28,7 +28,7 @@ export default function WordFormReviewPage() {
         {back}
         <Card>
           <CardContent className="space-y-3 pt-6 text-center">
-            <CheckCircle2 className="mx-auto size-10 text-emerald-600" aria-hidden />
+            <CheckCircle2 className="mx-auto size-10 text-success" aria-hidden />
             <h2 className="text-2xl font-bold">
               {result.right}/{result.total} câu đúng ngay lần đầu
             </h2>

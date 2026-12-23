@@ -118,10 +118,10 @@ export default function Passage3ImportPage() {
           </div>
 
           {(tried || nQuestions > 0) && parsed.errors.length > 0 && (
-            <ul className="space-y-1 rounded-xl border border-amber-300 bg-amber-50 p-3 text-sm dark:border-amber-500/40 dark:bg-amber-500/10">
+            <ul className="space-y-1 rounded-xl border border-warning/40 bg-warning/5 p-3 text-sm">
               {parsed.errors.map((e) => (
                 <li key={e} className="flex gap-2">
-                  <AlertTriangle className="mt-0.5 size-4 shrink-0 text-amber-600" aria-hidden /> {e}
+                  <AlertTriangle className="mt-0.5 size-4 shrink-0 text-warning" aria-hidden /> {e}
                 </li>
               ))}
             </ul>

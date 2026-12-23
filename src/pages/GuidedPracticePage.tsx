@@ -350,7 +350,7 @@ function Finish({
                       role="tab"
                       aria-selected={modelBand === b}
                       onClick={() => setModelBand(b)}
-                      className={cn('rounded-full px-3 py-1 text-xs font-medium ring-1 ring-border', modelBand === b ? 'bg-rose-600 text-white ring-rose-600' : 'text-muted-foreground hover:text-foreground')}
+                      className={cn('rounded-full px-3 py-1 text-xs font-medium ring-1 ring-border', modelBand === b ? 'bg-primary text-primary-foreground ring-primary' : 'text-muted-foreground hover:text-foreground')}
                     >
                       Band {b}
                     </button>

@@ -36,7 +36,7 @@ function Shell() {
     // back to the page this task was opened from (e.g. /grammar/passive → /grammar), else the area's first page
     const exit = section?.tabs?.filter((t) => pathname.startsWith(`${t.to}/`)).sort((a, b) => b.to.length - a.to.length)[0]?.to ?? section?.to ?? '/dashboard';
     return (
-      <div className="min-h-screen" data-section={area}>
+      <div className="min-h-screen bg-background" data-section={area}>
         <header className="sticky top-0 z-40 flex h-14 items-center justify-between border-b bg-background/90 px-4 backdrop-blur sm:px-6">
           <Logo to="/dashboard" />
           <div className="flex items-center gap-1">

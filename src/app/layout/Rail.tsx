@@ -1,51 +1,26 @@
-import { BookA, BookOpen, BookOpenCheck, Cpu, Home, Languages, Layers, LineChart, Map, MessagesSquare, PenLine, Timer, type LucideIcon } from 'lucide-react';
+import { type LucideIcon } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
 import { Logo } from '@/components/Logo';
 import { useDueToday } from '@/features/dashboard/api';
 import { cn } from '@/lib/utils';
+import { sectionFor, SECTIONS } from './nav';
 import { SiteSwitch } from './SiteSwitch';
 import { UserMenu } from './UserMenu';
-
-interface Item {
-  to: string;
-  label: string;
-  icon: LucideIcon;
-  tile: string;
-  also?: string[];
-}
-
-const ITEMS: Item[] = [
-  { to: '/dashboard', label: 'Trang chủ', icon: Home, tile: 'bg-teal-100 text-teal-700 dark:bg-teal-500/20 dark:text-teal-200' },
-  { to: '/thi-19-12', label: 'Thi Writing 19/12', icon: Timer, tile: 'bg-red-100 text-red-700 dark:bg-red-500/20 dark:text-red-200' },
-  { to: '/lo-trinh', label: 'Lộ trình học tập', icon: Map, tile: 'bg-orange-100 text-orange-700 dark:bg-orange-500/20 dark:text-orange-200', also: ['/chang'] },
-  { to: '/grammar', label: 'Ngữ pháp', icon: Languages, tile: 'bg-violet-100 text-violet-700 dark:bg-violet-500/20 dark:text-violet-200' },
-  { to: '/vocabulary', label: 'Từ vựng', icon: BookA, tile: 'bg-sky-100 text-sky-700 dark:bg-sky-500/20 dark:text-sky-200', also: ['/word-forms', '/writing-notebook'] },
-  { to: '/review', label: 'Ôn tập', icon: Layers, tile: 'bg-amber-100 text-amber-700 dark:bg-amber-500/20 dark:text-amber-200' },
-  { to: '/ielts/reading', label: 'Reading', icon: BookOpen, tile: 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-200', also: ['/ielts'] },
-  { to: '/cau-ngu-phap', label: 'Writing & Speaking', icon: PenLine, tile: 'bg-rose-100 text-rose-700 dark:bg-rose-500/20 dark:text-rose-200', also: ['/cau-duc-lo', '/writing'] },
-  { to: '/truyen', label: 'Truyện tranh', icon: MessagesSquare, tile: 'bg-pink-100 text-pink-700 dark:bg-pink-500/20 dark:text-pink-200' },
-  { to: '/bai-tap', label: 'Bài tập tổng hợp', icon: BookOpenCheck, tile: 'bg-indigo-100 text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-200' },
-  { to: '/tieng-anh-cntt', label: 'Tiếng Anh CNTT', icon: Cpu, tile: 'bg-lime-100 text-lime-700 dark:bg-lime-500/20 dark:text-lime-200' },
-  { to: '/statistics', label: 'Tiến độ', icon: LineChart, tile: 'bg-cyan-100 text-cyan-700 dark:bg-cyan-500/20 dark:text-cyan-200', also: ['/insights'] },
-];
-
-const under = (path: string, prefix: string) => path === prefix || path.startsWith(`${prefix}/`);
 
 export interface RailItem {
   to: string;
   label: string;
   icon: LucideIcon;
-  tile: string;
   on: boolean;
   hint?: string;
   badge?: number;
   badgeTitle?: string;
 }
 
-/** The desktop sidebar shared by the three sites: logo, site switch, one labelled row per place with its own colour, the account at the bottom. */
+/** The desktop sidebar shared by the three sites: logo, site switch, one labelled row per place, the account at the bottom. */
 export function RailFrame({ home, items, label, testId }: { home: string; items: RailItem[]; label: string; testId: string }) {
   return (
-    <aside className="fixed inset-y-0 left-0 z-40 hidden w-60 flex-col border-r bg-card px-3 py-4 lg:flex" data-testid={testId}>
+    <aside className="rail fixed inset-y-0 left-0 z-40 hidden w-60 flex-col border-r bg-card px-3 py-4 text-foreground lg:flex" data-testid={testId}>
       <Logo to={home} className="mb-3 px-2" />
       <div className="mb-3 px-1">
         <SiteSwitch />
@@ -79,14 +54,17 @@ export function RailFrame({ home, items, label, testId }: { home: string; items:
   );
 }
 
-/** Desktop main menu of the English site. */
+/** Desktop main menu of the English site: the same five areas as the phone's bottom bar; their pages are tabs above the content. */
 export function Rail() {
-  const { pathname } = useLocation();
+  const active = sectionFor(useLocation().pathname)?.id;
   const due = useDueToday();
-  const items = ITEMS.map((s) => ({
-    ...s,
-    on: [s.to, ...(s.also ?? [])].some((p) => under(pathname, p)),
-    ...(s.to === '/review' && due ? { badge: due, badgeTitle: `${due} thẻ cần ôn hôm nay` } : {}),
+  const items = SECTIONS.map((s) => ({
+    to: s.to,
+    label: s.label,
+    icon: s.icon,
+    hint: s.hint,
+    on: active === s.id,
+    ...(s.id === 'words' && due ? { badge: due, badgeTitle: `${due} thẻ cần ôn hôm nay` } : {}),
   }));
   return <RailFrame home="/dashboard" items={items} label="Menu chính" testId="rail" />;
 }

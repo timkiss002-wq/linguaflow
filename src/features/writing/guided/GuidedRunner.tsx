@@ -182,7 +182,7 @@ export function GuidedRunner({
               <p className="rounded-md bg-muted/60 px-3 py-2 font-mono text-[15px]" data-testid="template">
                 {templateParts(item.slot).map((p, i) =>
                   p.fixed ? (
-                    <strong key={i} className="text-rose-700 dark:text-rose-300">
+                    <strong key={i} className="text-primary">
                       {p.text}
                     </strong>
                   ) : (
@@ -357,7 +357,7 @@ export function GuidedRunner({
               <p className="text-sm font-medium">Khung bài</p>
               <ol className="space-y-1 text-xs">
                 {items.map((it, i) => (
-                  <li key={it.slot.id} className={cn('rounded px-1.5 py-0.5', i === index ? 'bg-rose-100 font-medium dark:bg-rose-500/15' : 'text-muted-foreground')}>
+                  <li key={it.slot.id} className={cn('rounded px-1.5 py-0.5', i === index ? 'bg-primary/15 font-medium' : 'text-muted-foreground')}>
                     {it.slot.t}
                   </li>
                 ))}

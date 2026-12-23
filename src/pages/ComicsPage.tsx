@@ -49,7 +49,7 @@ export default function ComicsPage() {
                           Phần {i + 1} · {c.month}
                         </span>
                         {done.length === KINDS.length && (
-                          <span className="absolute right-2 top-2 flex items-center gap-1 rounded-full bg-emerald-700 px-2 py-0.5 text-xs font-semibold text-white">
+                          <span className="absolute right-2 top-2 flex items-center gap-1 rounded-full bg-success px-2 py-0.5 text-xs font-semibold text-success-foreground">
                             <CheckCircle2 className="size-3.5" aria-hidden /> Đã xong
                           </span>
                         )}

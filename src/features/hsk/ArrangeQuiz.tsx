@@ -92,7 +92,7 @@ export function ArrangeQuiz({ sentences, onExit }: { sentences: GrammarSentence[
             </button>
           ))}
         </div>
-        <div className={cn('flex min-h-16 flex-wrap items-center gap-1.5 border-b-2 pb-2', right === true && 'border-emerald-500', right === false && 'border-rose-500')} aria-label="Câu của bạn" data-testid="arrange-answer">
+        <div className={cn('flex min-h-16 flex-wrap items-center gap-1.5 border-b-2 pb-2', right === true && 'border-success', right === false && 'border-destructive')} aria-label="Câu của bạn" data-testid="arrange-answer">
           {picked.map((i, k) => (
             <button key={i} type="button" disabled={right !== null} onClick={() => setPicked(picked.filter((_, n) => n !== k))} className="rounded-md bg-accent px-2 py-1 text-xl" lang="zh" title="Bỏ ra">
               {pieces[i]}
@@ -115,9 +115,9 @@ export function ArrangeQuiz({ sentences, onExit }: { sentences: GrammarSentence[
             </Button>
           </div>
         ) : (
-          <div className={cn('space-y-1 rounded-xl border p-4', right ? 'border-emerald-300 bg-emerald-50 dark:border-emerald-500/40 dark:bg-emerald-500/10' : 'border-rose-300 bg-rose-50 dark:border-rose-500/40 dark:bg-rose-500/10')} role="status">
+          <div className={cn('space-y-1 rounded-xl border p-4', right ? 'border-success/40 bg-success/5' : 'border-destructive/40 bg-destructive/5')} role="status">
             <p className="flex items-center gap-1.5 text-sm font-semibold">
-              {right ? <CheckCircle2 className="size-4 text-emerald-600" aria-hidden /> : <X className="size-4 text-rose-600" aria-hidden />}
+              {right ? <CheckCircle2 className="size-4 text-success" aria-hidden /> : <X className="size-4 text-destructive" aria-hidden />}
               {right ? 'Đúng!' : 'Chưa đúng — câu này sẽ quay lại ở cuối.'}
             </p>
             <p className="text-2xl" lang="zh">

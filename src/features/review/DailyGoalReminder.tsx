@@ -92,7 +92,7 @@ export function DailyGoalReminder() {
               <Bell className="size-3.5" /> Nhắc tôi
             </Button>
           )}
-          <Button asChild size="sm">
+          <Button asChild size="sm" variant="outline">
             <Link to="/review">Học ngay</Link>
           </Button>
           <button

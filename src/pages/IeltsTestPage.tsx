@@ -101,7 +101,7 @@ function Setup({ test }: { test: PracticeTest }) {
           <Card>
             <CardHeader className="pb-2">
               <CardTitle className="flex items-center gap-2 text-base">
-                <Icon className="size-5 text-teal-600" aria-hidden /> Cả bài — 40 câu
+                <Icon className="size-5 text-primary" aria-hidden /> Cả bài — 40 câu
               </CardTitle>
               <CardDescription>Làm như thi thật để biết band ước lượng.</CardDescription>
             </CardHeader>
@@ -144,7 +144,7 @@ function ReadingTools({ size, onSize, count, onClear }: { size: TextSize; onSize
   return (
     <div className="mb-3 flex flex-wrap items-center justify-between gap-2 text-sm text-muted-foreground">
       <p className="flex items-center gap-1.5">
-        <Highlighter className="size-4 text-amber-600" aria-hidden /> Bôi đen chữ trong bài đọc để tô vàng; bấm vào chỗ đã tô để bỏ.
+        <Highlighter className="size-4 text-warning" aria-hidden /> Bôi đen chữ trong bài đọc để tô vàng; bấm vào chỗ đã tô để bỏ.
         {count > 0 && (
           <button type="button" onClick={onClear} className="ml-1 text-primary hover:underline">
             Xoá {count} chỗ tô
@@ -335,7 +335,7 @@ function Runner({ test, partIds, mode, onRestart }: { test: PracticeTest; partId
                 type="button"
                 onClick={() => setTab(i)}
                 aria-current={i === tab}
-                className={cn('shrink-0 rounded-full px-4 py-1.5 text-sm font-medium ring-1 ring-border', i === tab ? 'bg-teal-600 text-white ring-teal-600' : 'bg-card text-muted-foreground hover:text-foreground')}
+                className={cn('shrink-0 rounded-full px-4 py-1.5 text-sm font-medium ring-1 ring-border', i === tab ? 'bg-primary text-primary-foreground ring-primary' : 'bg-card text-muted-foreground hover:text-foreground')}
               >
                 {p.title} <span className="ml-1 text-xs opacity-80 tabular-nums">{results ? `${qs.filter(({ q }) => marks[q.n] === 'correct').length}/${qs.length}` : `${done}/${qs.length}`}</span>
               </button>
@@ -535,7 +535,7 @@ function AudioPanel({
             className="flex cursor-pointer items-center gap-2 text-xs"
             title="Đọc chậm lại và ngắt nhẹ trước từ khóa, tên được đánh vần và con số — như cách bài thi thật nhấn rõ thông tin quan trọng"
           >
-            <input type="checkbox" className="size-4 accent-teal-600" checked={stress} onChange={(e) => onStress(e.target.checked)} data-testid="stress" />
+            <input type="checkbox" className="size-4 accent-primary" checked={stress} onChange={(e) => onStress(e.target.checked)} data-testid="stress" />
             Nhấn rõ từ khóa
           </label>
         </div>
@@ -570,12 +570,12 @@ function Transcript({ part, active, p }: { part: TestPart; active: number | null
             ref={(el) => {
               lineRefs.current[i] = el;
             }}
-            className={cn('flex gap-2 rounded-md px-1.5 py-1 transition-colors', i === playingLine && 'bg-teal-50 dark:bg-teal-500/10', i === evLine && 'ring-1 ring-amber-400')}
+            className={cn('flex gap-2 rounded-md px-1.5 py-1 transition-colors', i === playingLine && 'bg-primary/5', i === evLine && 'ring-1 ring-warning')}
           >
             <button
               type="button"
               onClick={() => p.playLine(i)}
-              className="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full border text-muted-foreground hover:border-teal-600 hover:text-teal-700"
+              className="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full border text-muted-foreground hover:border-primary hover:text-primary"
               aria-label={`Nghe lại câu ${i + 1}`}
               data-line={i}
             >

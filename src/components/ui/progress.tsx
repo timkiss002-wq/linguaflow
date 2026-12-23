@@ -9,7 +9,7 @@ export function Progress({ value, className, label }: { value: number; className
       aria-valuemax={100}
       aria-valuenow={Math.round(pct)}
       aria-label={label}
-      className={cn('h-1.5 w-full overflow-hidden rounded-full bg-muted', className)}
+      className={cn('h-2.5 w-full overflow-hidden rounded-full bg-muted', className)}
     >
       <div className="h-full rounded-full bg-primary transition-[width] duration-500 motion-reduce:transition-none" style={{ width: `${pct}%` }} />
     </div>

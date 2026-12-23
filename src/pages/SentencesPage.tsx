@@ -76,7 +76,7 @@ export default function SentencesPage() {
       </header>
 
       {lock && (
-        <p className="flex items-center gap-1.5 rounded-lg bg-amber-50 px-3 py-2 text-sm font-medium text-amber-800 dark:bg-amber-500/10 dark:text-amber-300">
+        <p className="flex items-center gap-1.5 rounded-lg bg-warning/5 px-3 py-2 text-sm font-medium text-warning">
           <Lock className="size-4" aria-hidden /> {lock}
         </p>
       )}

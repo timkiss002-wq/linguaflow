@@ -20,7 +20,7 @@ export function TodayChip() {
       <span className="flex items-center gap-1 font-semibold">
         <Flame className="size-3.5 text-warm" aria-hidden /> {streak}
       </span>
-      <span className={done ? 'font-medium text-emerald-700 dark:text-emerald-400' : 'text-muted-foreground tabular-nums'}>
+      <span className={done ? 'font-medium text-success' : 'text-muted-foreground tabular-nums'}>
         {minutes}/{goal} phút
       </span>
     </span>

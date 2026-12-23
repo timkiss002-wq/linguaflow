@@ -130,7 +130,7 @@ export default function IeltsTestsPage({ skill }: { skill: Skill }) {
             <label key={ty} className="flex cursor-pointer items-start gap-2.5 text-sm">
               <input
                 type="checkbox"
-                className="mt-0.5 size-4 accent-amber-600"
+                className="mt-0.5 size-4 accent-primary"
                 checked={(picked as string[]).includes(ty)}
                 onChange={(e) => set('type', (e.target.checked ? [...picked, ty] : picked.filter((x) => x !== ty)).join(',') || null)}
               />
@@ -259,9 +259,9 @@ function GoalBanner({ skill, attempts }: { skill: Skill; attempts: IeltsAttempt[
   const bands = attempts.filter((a) => a.band !== null).map((a) => Number(a.band));
   const best = bands.length ? Math.max(...bands) : null;
   return (
-    <div className="mb-6 flex flex-col gap-3 rounded-2xl border border-amber-200 bg-gradient-to-r from-amber-50 via-orange-50 to-rose-50 p-4 sm:flex-row sm:items-center sm:justify-between sm:px-5 dark:border-amber-500/30 dark:from-amber-500/10 dark:via-orange-500/5 dark:to-rose-500/10">
+    <div className="mb-6 flex flex-col gap-3 rounded-2xl border bg-accent/60 p-4 sm:flex-row sm:items-center sm:justify-between sm:px-5">
       <div className="flex items-start gap-3">
-        <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-amber-700 text-white">
+        <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-primary text-primary-foreground">
           <Target className="size-5" aria-hidden />
         </span>
         <div className="text-sm">
@@ -310,11 +310,11 @@ function PartCard({ test, part, index, unit, stat, loading }: { test: PracticeTe
           {test.pack ? `${part.title} · ${index + 1}` : `${unit} ${index + 1}`}
         </span>
         {pct !== null && (
-          <span className={cn('absolute right-2 top-2 rounded-full px-2 py-0.5 text-xs font-semibold', pct >= 70 ? 'bg-emerald-700 text-white' : 'bg-white/90 text-slate-900')}>{pct}% đúng</span>
+          <span className={cn('absolute right-2 top-2 rounded-full px-2 py-0.5 text-xs font-semibold', pct >= 70 ? 'bg-success text-success-foreground' : 'bg-white/90 text-slate-900')}>{pct}% đúng</span>
         )}
       </Cover>
       <div className="flex flex-1 flex-col gap-2 p-3">
-        <p className="line-clamp-2 text-sm font-semibold group-hover:text-amber-700 dark:group-hover:text-amber-300">
+        <p className="line-clamp-2 text-sm font-semibold group-hover:text-primary">
           <span className="text-muted-foreground">[{test.title.replace(/^.*—\s*/, '')}]</span> {part.heading}
         </p>
         <ul className="space-y-0.5 text-xs text-muted-foreground">
@@ -324,7 +324,7 @@ function PartCard({ test, part, index, unit, stat, loading }: { test: PracticeTe
         </ul>
         <p className="mt-auto flex items-center justify-between pt-1 text-xs text-muted-foreground">
           <span>{n} câu</span>
-          <span className="font-medium text-amber-700 dark:text-amber-300">{stat ? 'Làm lại →' : 'Làm bài →'}</span>
+          <span className="font-medium text-primary">{stat ? 'Làm lại →' : 'Làm bài →'}</span>
         </p>
       </div>
     </Link>
@@ -337,7 +337,7 @@ function FullCard({ test, attempts, loading }: { test: PracticeTest; attempts: I
   return (
     <Card className="flex flex-col overflow-hidden" data-test={test.id}>
       <Cover seed={test.id} topic={test.parts.map((p) => p.heading).join(' ')}>
-        <span className="absolute bottom-0 left-0 rounded-tr-lg bg-amber-700 px-2.5 py-1 text-xs font-semibold text-white">Full đề</span>
+        <span className="absolute bottom-0 left-0 rounded-tr-lg bg-primary px-2.5 py-1 text-xs font-semibold text-primary-foreground">Full đề</span>
         {loading ? null : best ? (
           <Badge className="absolute right-2 top-2">Band tốt nhất {fmtBand(Number(best.band))}</Badge>
         ) : (

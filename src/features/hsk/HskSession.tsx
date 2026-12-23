@@ -220,7 +220,7 @@ export function HskSession({ book, ids, cards, isNew, onDone }: { book: HskBook;
             <div className="space-y-2">
               <p className="text-2xl leading-relaxed sm:text-3xl" lang="zh">
                 <Annotated text={sentence.before} notes={sentence.example.notes} />
-                <span className={cn('mx-1 inline-block min-w-16 border-b-2 px-1 text-center font-semibold', answer ? (answer.mark === 'wrong' ? 'border-rose-500 text-rose-600' : 'border-emerald-500 text-emerald-700 dark:text-emerald-400') : 'border-primary text-primary')}>
+                <span className={cn('mx-1 inline-block min-w-16 border-b-2 px-1 text-center font-semibold', answer ? (answer.mark === 'wrong' ? 'border-destructive text-destructive' : 'border-success text-success') : 'border-primary text-primary')}>
                   {answer ? word.hz : ' '}
                 </span>
                 <Annotated text={sentence.after} notes={sentence.example.notes} />
@@ -346,15 +346,15 @@ function Preview({ words, batch, batches, onSay, onStart }: { words: HskWord[]; 
 function Feedback({ answer, word, example, onSay }: { answer: Answer; word: HskWord; example: { zh: string; vi: string; notes?: { w: string; py: string; vi: string }[] } | null; onSay: (t: string, key?: string) => void }) {
   const good = answer.mark === 'right';
   return (
-    <div className={cn('space-y-2 rounded-xl border p-4 text-sm', good ? 'border-emerald-300 bg-emerald-50 dark:border-emerald-500/40 dark:bg-emerald-500/10' : 'border-rose-300 bg-rose-50 dark:border-rose-500/40 dark:bg-rose-500/10')} role="status" data-mark={answer.mark}>
+    <div className={cn('space-y-2 rounded-xl border p-4 text-sm', good ? 'border-success/40 bg-success/5' : 'border-destructive/40 bg-destructive/5')} role="status" data-mark={answer.mark}>
       <p className="flex items-center gap-1.5 font-semibold">
-        {good ? <CheckCircle2 className="size-4 text-emerald-600" aria-hidden /> : <X className="size-4 text-rose-600" aria-hidden />}
+        {good ? <CheckCircle2 className="size-4 text-success" aria-hidden /> : <X className="size-4 text-destructive" aria-hidden />}
         {good ? 'Đúng!' : 'Chưa đúng'}
         {answer.note && <span className="font-normal">· {answer.note}</span>}
       </p>
       {!good && (
         <p lang="zh">
-          Bạn gõ: <del className="text-rose-700 dark:text-rose-300">{answer.typed}</del>
+          Bạn gõ: <del className="text-destructive">{answer.typed}</del>
         </p>
       )}
       <div className="flex items-center gap-3">

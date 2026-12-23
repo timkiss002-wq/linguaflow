@@ -18,6 +18,8 @@ it('has five areas without Listening, dictation or Chinese, and a page belongs t
   expect(tabs).not.toContain('/speaking');
   expect(tabs).not.toContain('/cum-tu');
   expect(tabs).not.toContain('/on-thi');
+  expect(tabs).not.toContain('/thi-19-12');
+  expect(tabFor(sectionFor('/on-writing/d14-a-tr'), '/on-writing/d14-a-tr')?.label).toBe('Ôn Writing');
 });
 
 it('opens the placement test in focus mode but not the day pages', () => {

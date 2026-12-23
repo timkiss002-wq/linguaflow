@@ -182,8 +182,8 @@ function Session({ language, cards, mode, onDone }: { language: 'en' | 'zh'; car
                     className={cn(
                       'flex items-start gap-3 rounded-xl border-2 p-3 text-left transition',
                       !answered && 'hover:border-primary/50 hover:bg-accent/60',
-                      answered && right && 'border-emerald-500 bg-emerald-50 dark:bg-emerald-500/10',
-                      answered && picked && !right && 'border-rose-500 bg-rose-50 dark:bg-rose-500/10',
+                      answered && right && 'border-success bg-success/5',
+                      answered && picked && !right && 'border-destructive bg-destructive/5',
                       answered && !right && !picked && 'opacity-50',
                     )}
                     data-option={i}
@@ -201,7 +201,7 @@ function Session({ language, cards, mode, onDone }: { language: 'en' | 'zh'; car
           <Prompt label={card.gap.family ? 'Điền dạng đúng của từ trong ngoặc' : 'Điền từ còn thiếu'}>
             <p className="text-xl leading-relaxed sm:text-2xl" lang={lang}>
               {card.gap.before}
-              <span className={cn('mx-1 inline-block min-w-24 border-b-2 px-1 text-center font-semibold', answered ? (answered.mark === 'wrong' ? 'border-rose-500 text-rose-600' : 'border-emerald-500 text-emerald-700 dark:text-emerald-400') : 'border-primary text-primary')}>
+              <span className={cn('mx-1 inline-block min-w-24 border-b-2 px-1 text-center font-semibold', answered ? (answered.mark === 'wrong' ? 'border-destructive text-destructive' : 'border-success text-success') : 'border-primary text-primary')}>
                 {answered ? card.gap.answer : typed || ' '}
               </span>
               <span className="text-primary">({card.gap.base})</span>
@@ -300,15 +300,15 @@ function Feedback({ answered, card, step, typed, lang }: { answered: Answered; c
   const w = card.word;
   const good = answered.mark !== 'wrong';
   return (
-    <div className={cn('space-y-1.5 rounded-xl border p-4 text-sm', good ? 'border-emerald-300 bg-emerald-50 dark:border-emerald-500/40 dark:bg-emerald-500/10' : 'border-rose-300 bg-rose-50 dark:border-rose-500/40 dark:bg-rose-500/10')} role="status" data-mark={answered.mark}>
+    <div className={cn('space-y-1.5 rounded-xl border p-4 text-sm', good ? 'border-success/40 bg-success/5' : 'border-destructive/40 bg-destructive/5')} role="status" data-mark={answered.mark}>
       <p className="flex items-center gap-1.5 font-semibold">
-        {good ? <CheckCircle2 className="size-4 text-emerald-600" aria-hidden /> : <X className="size-4 text-rose-600" aria-hidden />}
+        {good ? <CheckCircle2 className="size-4 text-success" aria-hidden /> : <X className="size-4 text-destructive" aria-hidden />}
         {answered.mark === 'right' ? 'Đúng!' : answered.mark === 'close' ? 'Gần đúng — sai chính tả' : 'Chưa đúng'}
         {answered.note && answered.mark === 'wrong' && <span className="font-normal">· {answered.note}</span>}
       </p>
       {step !== 'mcq' && answered.mark !== 'right' && (
         <p lang={lang}>
-          Bạn gõ: <del className="text-rose-700 dark:text-rose-300">{typed}</del> → đáp án: <b>{step === 'gap' ? card.gap!.answer : w.term}</b>
+          Bạn gõ: <del className="text-destructive">{typed}</del> → đáp án: <b>{step === 'gap' ? card.gap!.answer : w.term}</b>
         </p>
       )}
       <p>
