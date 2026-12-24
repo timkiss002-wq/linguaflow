@@ -86,6 +86,14 @@ describe('csv', () => {
     expect(back.rows[0]).toMatchObject({ term: 'decision', review_input: 'decison', part_of_speech: 'noun', examples: ['Make a decision, quickly.'], reading: '/dɪˈsɪʒn/', context_sentence: 'We made a decision.' });
   });
 
+  it('imports a Chinese sheet', () => {
+    const r = importVocabularyCsv('Chữ Hán,Pinyin,Nghĩa,Topic,Ví dụ 1\n人民,rén mín,nhân dân,HSK4,人民很高兴。\n民族,mín zú,dân tộc,HSK4,');
+    expect(r.rows.map((w) => [w.term, w.reading, w.meaning_vi, w.topic, w.examples])).toEqual([
+      ['人民', 'rén mín', 'nhân dân', 'HSK4', ['人民很高兴。']],
+      ['民族', 'mín zú', 'dân tộc', 'HSK4', []],
+    ]);
+  });
+
   it('rejects files without a word column', () => {
     expect(importVocabularyCsv('a,b\n1,2').rows).toEqual([]);
   });

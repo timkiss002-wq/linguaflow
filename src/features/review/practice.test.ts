@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { VocabWord } from '@/features/vocabulary/api';
 import { buildIndex, type Family } from '@/lib/wordforms';
-import { buildCards, makeGap, makeMcq, markGap, markWord, ratingFor } from './practice';
+import { buildCards, makeGap, makeMcq, markGap, markWord, ratingFor, stepLabel } from './practice';
 
 const w = (term: string, extra: Partial<VocabWord> = {}) =>
   ({ id: term, term, language: 'en', meaning_vi: null, part_of_speech: null, context_sentence: null, examples: [], repetitions: 0, ...extra }) as VocabWord;
@@ -86,4 +86,30 @@ it('builds a card for every word', () => {
   expect(cards).toHaveLength(3);
   expect(cards[0]!.gap?.answer).toBe('decision');
   expect(cards[0]!.mcq?.options).toContain('quyết định');
+});
+
+describe('Chinese words', () => {
+  const zh = (term: string, meaning_vi: string, extra: Partial<VocabWord> = {}) => w(term, { language: 'zh', meaning_vi, ...extra });
+  const dagai = zh('大概', 'khoảng', { context_sentence: '他大概三十岁。', examples: ['大概是这样。'] });
+  const notebook = [dagai, zh('大约', 'Khoảng'), zh('左右', 'khoảng '), zh('安全', 'an toàn'), zh('按时', 'đúng giờ'), w('about', { meaning_vi: 'khoảng' })];
+
+  it('blank the word itself out of its example, with the meaning beside the gap', () => {
+    expect(makeGap(dagai, index, 0)).toMatchObject({ before: '他', answer: '大概', after: '三十岁。', base: 'khoảng', family: null });
+    expect(makeGap(zh('安全', 'an toàn'), index, 0)).toBeNull();
+    expect([stepLabel('gap', 'zh'), stepLabel('gap', 'en')]).toEqual(['Điền chữ vào câu', 'Điền dạng từ']);
+  });
+
+  it('are marked by their characters, and the same-sound slip is explained', () => {
+    expect(markWord('再见', ' 再见。', 'zh')).toEqual({ mark: 'right', note: null });
+    for (const slip of ['在见', '载见']) expect(markWord('再见', slip, 'zh'), slip).toEqual({ mark: 'wrong', note: 'Đúng âm nhưng sai chữ, nhìn kỹ mặt chữ' });
+    expect(markWord('安全', '安静', 'zh')).toEqual({ mark: 'wrong', note: null });
+    expect(markWord('安全', 'anquan', 'zh').mark).toBe('wrong');
+  });
+
+  it('know the other Chinese words with the very same meaning', () => {
+    const cards = buildCards([dagai, notebook[3]!], notebook, index, 1);
+    expect(cards.map((c) => c.same)).toEqual([['大约', '左右'], []]);
+    expect(cards[0]!.mcq!.options.filter((o) => o.trim().toLowerCase() === 'khoảng')).toHaveLength(1);
+    expect(buildCards([w('about', { meaning_vi: 'khoảng' })], notebook, index, 1)[0]!.same).toEqual([]);
+  });
 });

@@ -95,7 +95,7 @@ export function AddWordDialog({ defaultLanguage }: { defaultLanguage: Language }
             <Label htmlFor="aw-topic">Topic</Label>
             <NativeSelect id="aw-topic" value={topic} onChange={(e) => setTopic(e.target.value)}>
               <option value="">—</option>
-              {topicOptions(vocab.data).map((t) => (
+              {topicOptions(vocab.data, language).map((t) => (
                 <option key={t} value={t}>
                   {t}
                 </option>

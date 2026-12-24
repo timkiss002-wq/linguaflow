@@ -1,36 +1,6 @@
-import { pinyin } from 'pinyin-pro';
 import type { Rating } from '@/lib/srs/sm2';
-import type { HskExample, HskWord } from './words';
 
-/**
- * A batch of 10 words is practised in three rounds, like the English review (every word in round 1, then round 2 …):
- *   1. listen → type the characters,
- *   2. look at the characters → type exactly those characters,
- *   3. fill the gap in an example sentence by typing the characters (no options, no pinyin).
- * Nothing is shown as a hint by default; in round 3 the learner can click to see the Vietnamese meaning of the sentence.
- * A wrong typed answer must be copied correctly before going on. The mistakes decide the next review date.
- */
-export type Step = 'listen' | 'copy' | 'cloze';
-export const STEPS: Step[] = ['listen', 'copy', 'cloze'];
-export const STEP_INFO: Record<Step, { level: number; title: string; help: string }> = {
-  listen: { level: 1, title: 'Nghe → gõ chữ Hán', help: 'Nghe từ rồi gõ đúng chữ Hán.' },
-  copy: { level: 2, title: 'Nhìn chữ → gõ lại', help: 'Nhìn kỹ chữ Hán rồi gõ lại đúng chữ đó.' },
-  cloze: { level: 3, title: 'Điền chữ vào câu', help: 'Gõ chữ Hán còn thiếu trong câu. Bí quá thì bấm “Gợi ý” để xem nghĩa tiếng Việt của câu.' },
-};
-
-export interface Gap {
-  before: string;
-  after: string;
-  example: HskExample;
-}
-
-export interface Card {
-  word: HskWord;
-  /** round 3: an example with the word blanked, to be typed back */
-  cloze: Gap | null;
-}
-
-export const hasStep = (c: Card, s: Step) => (s === 'cloze' ? Boolean(c.cloze) : true);
+/** Shared by the Korean sessions and the Chinese sentence building. */
 
 /** Small deterministic PRNG so options do not reshuffle on re-render. */
 function rng(seed: number) {
@@ -52,45 +22,7 @@ export function shuffle<T>(xs: T[], seed: number): T[] {
   return a;
 }
 
-export function splitAt(ex: HskExample, hz: string): Gap | null {
-  const i = ex.zh.indexOf(hz);
-  if (i < 0) return null;
-  return { before: ex.zh.slice(0, i), after: ex.zh.slice(i + hz.length), example: ex };
-}
-
-const toneless = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\s+/g, '').toLowerCase();
-const readingOf = (hz: string) => toneless(pinyin(hz, { toneType: 'none', type: 'string' }));
-
-export function buildCard(word: HskWord, seed: number): Card {
-  const gaps = word.ex.map((e) => splitAt(e, word.hz)).filter((g): g is Gap => Boolean(g));
-  // alternate which example is used, so a later review sees the other one
-  const flip = seed % 2 === 1 && gaps.length > 1;
-  return { word, cloze: (flip ? gaps[1] : gaps[0]) ?? null };
-}
-
 export type Mark = 'right' | 'wrong';
-
-export interface Checked {
-  mark: Mark;
-  /** why it is wrong, in Vietnamese */
-  note: string | null;
-}
-
-/** Characters only: spaces, punctuation and full/half width do not matter. */
-export const normalizeHan = (s: string) => s.normalize('NFKC').replace(/[\s\p{P}\p{S}]/gu, '');
-
-export function checkTyped(expected: string, typed: string, isWord?: (s: string) => boolean): Checked {
-  const t = normalizeHan(typed);
-  if (!t) return { mark: 'wrong', note: null };
-  if (t === normalizeHan(expected)) return { mark: 'right', note: null };
-  if (!/\p{Script=Han}/u.test(t)) return { mark: 'wrong', note: 'Cần gõ chữ Hán (bật bộ gõ tiếng Trung).' };
-  // the usual mistake when typing pinyin: right sound, wrong candidate picked
-  if (readingOf(t) === readingOf(expected)) {
-    if (isWord?.(t) && pinyin(t) === pinyin(normalizeHan(expected))) return { mark: 'right', note: `“${t}” cũng đọc như vậy — từ cần gõ là ${expected}.` };
-    return { mark: 'wrong', note: 'Đúng âm nhưng sai chữ — nhìn kỹ mặt chữ.' };
-  }
-  return { mark: 'wrong', note: null };
-}
 
 /** Same rules as the English review: all right → Good (Easy once well known), one miss → Hard, two or more → Again. */
 export function ratingFor(marks: Mark[], repetitions: number): Rating {

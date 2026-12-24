@@ -1,7 +1,7 @@
 import { ArrowRight, Bell, CalendarClock, CheckCircle2, Layers, ListChecks, Plus, Shapes, Sparkles, SpellCheck2, Zap } from 'lucide-react';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { useStudyLanguage } from '@/features/study/context';
+import { useNotebookPaths, useStudyLanguage } from '@/features/study/context';
 import { toast } from 'sonner';
 import { EmptyState } from '@/components/EmptyState';
 import { ErrorState } from '@/components/ErrorState';
@@ -12,7 +12,7 @@ import { Skeleton } from '@/components/ui/skeleton';
 import { useProfile } from '@/features/profile/api';
 import { DEFAULT_SETTINGS } from '@/features/profile/schemas';
 import { useNewReviewedToday } from '@/features/review/api';
-import { DAILY_NEW_GOAL, newLimitFor, useAddStarterWords, useDailyGoal } from '@/features/review/goal';
+import { useAddStarterWords, useDailyGoal, useNewLimit } from '@/features/review/goal';
 import { PracticeSession } from '@/features/review/PracticeSession';
 import { buildReviewQueue, forecast } from '@/features/review/queue';
 import { ReviewSession, type Direction } from '@/features/review/ReviewSession';
@@ -23,28 +23,52 @@ import { cn } from '@/lib/utils';
 
 type Kind = 'practice' | 'flash';
 
+/** What the page says about each language; everything else on it is the same. */
+const TEXT = {
+  en: {
+    title: 'Ôn tập từ vựng tiếng Anh',
+    how: ' nó — chọn nghĩa, điền dạng từ, rồi dịch lại.',
+    list: 'từ IELTS',
+    more: ' từ IELTS gợi ý',
+    steps: [
+      { icon: ListChecks, t: 'Chọn nghĩa', d: 'Nhìn từ, chọn nghĩa tiếng Việt đúng' },
+      { icon: Shapes, t: 'Điền dạng từ', d: 'Điền đúng dạng trong họ từ vào câu' },
+      { icon: SpellCheck2, t: 'Dịch sang từ', d: 'Nhìn nghĩa, tự gõ lại từ' },
+    ],
+  },
+  zh: {
+    title: 'Ôn tập từ vựng tiếng Trung',
+    how: ' nó — chọn nghĩa, điền chữ vào câu, rồi dịch lại.',
+    list: 'từ HSK',
+    more: ' từ HSK tiếp theo',
+    steps: [
+      { icon: ListChecks, t: 'Chọn nghĩa', d: 'Nhìn chữ Hán, chọn nghĩa tiếng Việt đúng' },
+      { icon: Shapes, t: 'Điền chữ vào câu', d: 'Gõ chữ Hán còn thiếu trong câu' },
+      { icon: SpellCheck2, t: 'Dịch sang từ', d: 'Nhìn nghĩa, tự gõ lại chữ Hán' },
+    ],
+  },
+} as const;
+
+/** /review and /zh/on-tap: spaced review of the notebook of the site's language. */
 export default function ReviewPage() {
   const vocab = useVocabulary();
   const newToday = useNewReviewedToday();
   const goal = useDailyGoal();
   const starter = useAddStarterWords();
   const settings = useProfile().data?.settings ?? DEFAULT_SETTINGS;
-  const { lang: study } = useStudyLanguage();
+  const { lang: language } = useStudyLanguage();
+  const paths = useNotebookPaths();
+  const newLimit = useNewLimit();
   const [direction, setDirection] = useState<Direction>('forward');
   const [session, setSession] = useState<{ kind: Kind; queue: VocabWord[] } | null>(null);
 
   if (vocab.isError || newToday.isError) return <ErrorState error={vocab.error ?? newToday.error} onRetry={() => (vocab.refetch(), newToday.refetch())} />;
-  if (!vocab.data || !newToday.data) return <Skeleton className="h-96" />;
+  if (!vocab.data || !newToday.data || newLimit === undefined) return <Skeleton className="h-96" />;
 
   const words = vocab.data;
   const mode: SrsMode = settings.srsMode === 'fixed' ? { mode: 'fixed', intervals: settings.fixedIntervals } : { mode: 'sm2' };
-  const newLimit = newLimitFor(settings.newPerDay);
-  const deck = (language: 'en' | 'zh') =>
-    buildReviewQueue(words, { language, newLimit, newDoneToday: words.filter((w) => w.language === language && newToday.data.has(w.id)).length });
-  const en = deck('en');
-  const zh = deck('zh');
-  const language = study;
-  const current = language === 'en' ? en : zh;
+  const text = TEXT[language];
+  const current = buildReviewQueue(words, { language, newLimit, newDoneToday: words.filter((w) => w.language === language && newToday.data.has(w.id)).length });
 
   if (session?.kind === 'practice') return <PracticeSession language={language} queue={session.queue} all={words} mode={mode} onDone={() => setSession(null)} />;
   if (session?.kind === 'flash') return <ReviewSession language={language} queue={session.queue} mode={mode} direction={direction} onDone={() => setSession(null)} />;
@@ -53,11 +77,13 @@ export default function ReviewPage() {
   const max = Math.max(1, ...days.map((d) => d.count));
   const left = goal ? Math.max(0, goal.goal - goal.learned) : 0;
   const short = goal && !goal.done && goal.available < left;
+  // English adds a full day's words; the Chinese list only what is missing for today, so it is learnt in order, day by day
+  const more = language === 'zh' && goal ? Math.max(1, left - goal.available) : goal?.goal ?? 0;
 
   const addStarter = async (n: number) => {
     try {
       const r = await starter.add(n);
-      toast.success(r.inserted ? `Đã thêm ${r.inserted} từ IELTS vào sổ — bắt đầu học nhé!` : 'Bạn đã có hết các từ gợi ý trong sổ.');
+      toast.success(r.inserted ? `Đã thêm ${r.inserted} ${text.list} vào sổ — bắt đầu học nhé!` : 'Bạn đã có hết các từ gợi ý trong sổ.');
     } catch (e) {
       toast.error(toUserMessage(e));
     }
@@ -67,9 +93,10 @@ export default function ReviewPage() {
     <>
       <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">Ôn tập từ vựng {language === 'zh' ? 'tiếng Trung' : 'tiếng Anh'}</h1>
+          <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">{text.title}</h1>
           <p className="mt-1 max-w-2xl text-sm text-muted-foreground">
-            Lặp lại ngắt quãng (spaced repetition): từ quay lại đúng lúc bạn sắp quên. Mỗi từ được ôn bằng cách <b>dùng</b> nó — chọn nghĩa, điền dạng từ, rồi dịch lại.
+            Lặp lại ngắt quãng (spaced repetition): từ quay lại đúng lúc bạn sắp quên. Mỗi từ được ôn bằng cách <b>dùng</b>
+            {text.how}
           </p>
         </div>
       </div>
@@ -79,30 +106,40 @@ export default function ReviewPage() {
         <Card className={cn('mb-5 flex flex-col gap-4 p-5 sm:flex-row sm:items-center', goal.done ? 'border-success/40 bg-success/5' : 'border-primary/20 bg-accent/40')} data-testid="daily-goal">
           <Ring value={goal.learned} max={goal.goal} done={goal.done} />
           <div className="flex-1 space-y-1">
-            <p className="text-lg font-semibold">{goal.done ? 'Xong mục tiêu hôm nay! 🎉' : `Mục tiêu: học ${DAILY_NEW_GOAL} từ mới mỗi ngày`}</p>
+            <p className="text-lg font-semibold">{goal.done ? 'Xong mục tiêu hôm nay! 🎉' : `Mục tiêu: học ${goal.goal} từ mới mỗi ngày`}</p>
             <p className="text-sm text-muted-foreground">
               {goal.done
                 ? `Bạn đã học ${goal.learned} từ mới hôm nay. Ôn thêm các từ đến hạn để nhớ lâu hơn.`
-                : `Hôm nay bạn đã học ${goal.learned} từ — còn ${left} từ nữa. Chưa xong, LinguaFlow sẽ nhắc trên màn hình.`}
+                : `Hôm nay bạn đã học ${goal.learned} từ — còn ${left} từ nữa.${language === 'en' ? ' Chưa xong, LinguaFlow sẽ nhắc trên màn hình.' : ''}`}
             </p>
-            {short && (
+            {language === 'zh' && goal.done && (
               <p className="text-sm">
-                Sổ từ chỉ còn {goal.available} từ mới.{' '}
-                {language === 'en' && (
-                  <>
-                    <button type="button" className="font-medium text-primary hover:underline disabled:opacity-50" disabled={!starter.ready || starter.pending} onClick={() => addStarter(DAILY_NEW_GOAL)}>
-                      <Plus className="inline size-3.5" /> Thêm {DAILY_NEW_GOAL} từ IELTS gợi ý
-                    </button>{' '}
-                    hoặc{' '}
-                  </>
-                )}
-                <Link to="/dashboard" className="font-medium text-primary hover:underline">
-                  thêm từ trong việc hôm nay
+                Muốn học thêm từ mới thì bấm “Mở khóa thêm” ở trang{' '}
+                <Link to={paths.home} className="font-medium text-primary hover:underline">
+                  Hôm nay
                 </Link>
                 .
               </p>
             )}
-            {!goal.done && typeof Notification !== 'undefined' && Notification.permission === 'default' && (
+            {short && (
+              <p className="text-sm">
+                Sổ từ chỉ còn {goal.available} từ mới.{' '}
+                <button type="button" className="font-medium text-primary hover:underline disabled:opacity-50" disabled={!starter.ready || starter.pending} onClick={() => addStarter(more)}>
+                  <Plus className="inline size-3.5" /> Thêm {more}
+                  {text.more}
+                </button>{' '}
+                {language === 'en' && (
+                  <>
+                    hoặc{' '}
+                    <Link to={paths.home} className="font-medium text-primary hover:underline">
+                      thêm từ trong việc hôm nay
+                    </Link>
+                    .
+                  </>
+                )}
+              </p>
+            )}
+            {language === 'en' && !goal.done && typeof Notification !== 'undefined' && Notification.permission === 'default' && (
               <p className="flex items-center gap-1 text-xs text-muted-foreground">
                 <Bell className="size-3.5" aria-hidden /> Bấm “Nhắc tôi” trên thanh mục tiêu ở trang Hôm nay để nhận thông báo lúc 12h và 20h nếu chưa học xong.
               </p>
@@ -117,15 +154,10 @@ export default function ReviewPage() {
           title="Sổ từ còn trống"
           description="Mỗi từ bạn lưu sẽ thành một thẻ ôn tập."
           action={
-            language === 'en' ? (
-              <Button size="sm" onClick={() => addStarter(DAILY_NEW_GOAL)} disabled={!starter.ready || starter.pending}>
-                <Plus /> Thêm {DAILY_NEW_GOAL} từ IELTS gợi ý
-              </Button>
-            ) : (
-              <Button variant="outline" size="sm" asChild>
-                <Link to="/dashboard">Lấy từ trong việc hôm nay</Link>
-              </Button>
-            )
+            <Button size="sm" onClick={() => addStarter(more)} disabled={!starter.ready || starter.pending || !more}>
+              <Plus /> Thêm {more}
+              {text.more}
+            </Button>
           }
         />
       ) : (
@@ -164,11 +196,7 @@ export default function ReviewPage() {
                   <span className="rounded-full bg-accent px-2.5 py-0.5 text-sm font-semibold text-accent-foreground tabular-nums">{current.queue.length} từ</span>
                 </div>
                 <ol className="grid gap-2 sm:grid-cols-3">
-                  {[
-                    { icon: ListChecks, t: 'Chọn nghĩa', d: 'Nhìn từ, chọn nghĩa tiếng Việt đúng' },
-                    { icon: Shapes, t: 'Điền dạng từ', d: 'Điền đúng dạng trong họ từ vào câu' },
-                    { icon: SpellCheck2, t: 'Dịch sang từ', d: 'Nhìn nghĩa, tự gõ lại từ' },
-                  ].map((s, i) => (
+                  {text.steps.map((s, i) => (
                     <li key={s.t} className="rounded-lg bg-muted/50 p-3 text-sm">
                       <p className="flex items-center gap-1.5 font-medium">
                         <span className="flex size-5 items-center justify-center rounded-full bg-primary text-[11px] font-bold text-primary-foreground">{i + 1}</span>

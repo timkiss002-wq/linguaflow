@@ -5,7 +5,7 @@ import { PageBanner } from '@/features/hub/Hub';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { Skeleton } from '@/components/ui/skeleton';
-import { useHskBook, useHskCards } from '@/features/hsk/api';
+import { useHskBook, useLearntWords } from '@/features/hsk/api';
 import { ArrangeQuiz } from '@/features/hsk/ArrangeQuiz';
 import { nextWordFor, POINTS, usableOf, type GrammarSentence } from '@/lib/hsk/grammar';
 import { shuffle } from '@/lib/hsk/session';
@@ -16,15 +16,14 @@ const ROUND = 10;
 /** /zh/ngu-phap: HSK4 grammar and sentence building, only with words the learner has already learnt. */
 export default function ZhGrammarPage() {
   const book = useHskBook();
-  const cards = useHskCards();
+  const words = useLearntWords();
   const [round, setRound] = useState<GrammarSentence[] | null>(null);
-  const failed = book.error ?? cards.error;
-  if (failed) return <ErrorState error={failed} onRetry={() => void Promise.all([book.refetch(), cards.refetch()])} />;
-  if (!book.data || !cards.data) return <Skeleton className="h-96" />;
+  if (words.error) return <ErrorState error={words.error} onRetry={() => void words.refetch()} />;
+  if (!book.data || !words.data) return <Skeleton className="h-96" />;
   if (round) return <ArrangeQuiz sentences={round} onExit={() => setRound(null)} />;
 
   // before "Bắt đầu" the first 100 words already count as learnt
-  const learnt = new Set(cards.data.length ? cards.data.map((c) => c.word_id) : seededIds(book.data));
+  const learnt = new Set(words.data.length ? words.data.map((c) => c.word_id) : seededIds(book.data));
   const all = POINTS.flatMap((p) => usableOf(p, learnt));
   const start = (list: GrammarSentence[]) => setRound(shuffle(list, Date.now() % 100_000).slice(0, ROUND));
 
@@ -40,8 +39,8 @@ export default function ZhGrammarPage() {
           const waiting = nextWordFor(p, learnt);
           return (
             <Card key={p.id} className="flex flex-col overflow-hidden rounded-2xl transition hover:-translate-y-0.5 hover:shadow-lift" data-testid="grammar-point">
-              <div className="border-b bg-violet-50 px-5 py-4 text-center dark:bg-violet-500/10">
-                <p className="text-base font-semibold text-violet-800 dark:text-violet-200" lang="zh">
+              <div className="border-b bg-accent px-5 py-4 text-center">
+                <p className="text-base font-semibold text-accent-foreground" lang="zh">
                   {p.pattern}
                 </p>
               </div>

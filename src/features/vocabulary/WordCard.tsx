@@ -35,7 +35,7 @@ export function WordCard({ target, language, onDone }: { target: LookupTarget; l
   const [meaning, setMeaning] = useState('');
   const [pos, setPos] = useState<Pos | ''>('');
   const [topic, setTopic] = useState('');
-  const topics = useMemo(() => topicOptions(vocab.data), [vocab.data]);
+  const topics = useMemo(() => topicOptions(vocab.data, language), [vocab.data, language]);
 
   // Pre-fill from the shared dictionary / English dictionary once they arrive (never overwrite typing).
   const sharedMeaning = shared.data?.[0]?.meaning_vi;

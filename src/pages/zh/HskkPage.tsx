@@ -9,7 +9,7 @@ import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { Skeleton } from '@/components/ui/skeleton';
 import { HskkHint } from '@/features/hsk/HskkHint';
-import { useDeleteHskkAnswer, useHskBook, useHskCards, useHskkAnswers, type HskkAnswer } from '@/features/hsk/api';
+import { useDeleteHskkAnswer, useHskBook, useHskkAnswers, useLearntWords, type HskkAnswer } from '@/features/hsk/api';
 import { toUserMessage } from '@/lib/errors';
 import { hanCount, mmss, promptById, PROMPTS, suggest } from '@/lib/hsk/hskk';
 import { LEVELS, levelOf, type HskLevel } from '@/lib/hsk/words';
@@ -18,7 +18,7 @@ import { cn } from '@/lib/utils';
 /** HSKK speaking prompts at the learner's HSK level: 1 minute of ideas, 7 minutes to type, saved without grading. */
 export default function HskkPage() {
   const book = useHskBook();
-  const cards = useHskCards();
+  const words = useLearntWords();
   const answers = useHskkAnswers();
   const del = useDeleteHskkAnswer();
   const [picked, setPicked] = useState<HskLevel | null>(null);
@@ -27,18 +27,18 @@ export default function HskkPage() {
 
   // the level being learnt now = the level of the next new word in the sheet's order
   const current = useMemo<HskLevel>(() => {
-    if (!book.data || !cards.data) return 4;
-    const started = new Set(cards.data.map((c) => c.word_id));
+    if (!book.data || !words.data) return 4;
+    const started = new Set(words.data.map((c) => c.word_id));
     const next = book.data.all.find((w) => !started.has(w.id));
     return next ? levelOf(next.id) : 6;
-  }, [book.data, cards.data]);
+  }, [book.data, words.data]);
   const level = picked ?? current;
 
-  const failed = book.error ?? cards.error ?? answers.error;
-  if (failed) return <ErrorState error={failed} onRetry={() => void Promise.all([book.refetch(), cards.refetch(), answers.refetch()])} />;
-  if (!book.data || !cards.data || !answers.data) return <Skeleton className="h-96" />;
+  const failed = words.error ?? answers.error;
+  if (failed) return <ErrorState error={failed} onRetry={() => void Promise.all([words.refetch(), answers.refetch()])} />;
+  if (!book.data || !words.data || !answers.data) return <Skeleton className="h-96" />;
 
-  const learned = new Set(cards.data.map((c) => book.data.byId.get(c.word_id)?.hz).filter((x): x is string => Boolean(x)));
+  const learned = new Set(words.data.map((c) => book.data.byId.get(c.word_id)?.hz).filter((x): x is string => Boolean(x)));
   const done = new Set(answers.data.map((a) => a.prompt_id));
   const today = suggest(level, learned, done);
   const list = PROMPTS.filter((p) => p.level === level);

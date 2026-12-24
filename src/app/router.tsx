@@ -66,8 +66,6 @@ const QuestionsPage = lazy(() => import('@/pages/QuestionsPage'));
 const TfngPage = lazy(() => import('@/pages/TfngPage'));
 const ComicChapterPage = lazy(() => import('@/pages/ComicChapterPage'));
 const ZhHomePage = lazy(() => import('@/pages/zh/ZhHomePage'));
-const ZhStudyPage = lazy(() => import('@/pages/zh/ZhStudyPage'));
-const ZhWordsPage = lazy(() => import('@/pages/zh/ZhWordsPage'));
 const ZhGrammarPage = lazy(() => import('@/pages/zh/ZhGrammarPage'));
 const ZhRoadPage = lazy(() => import('@/pages/zh/ZhRoadPage'));
 const HskkPage = lazy(() => import('@/pages/zh/HskkPage'));
@@ -77,7 +75,6 @@ const KoAlphabetPage = lazy(() => import('@/pages/ko/KoAlphabetPage'));
 const KoCoursePage = lazy(() => import('@/pages/ko/KoCoursePage'));
 const KoLessonPage = lazy(() => import('@/pages/ko/KoLessonPage'));
 const KoCourseReviewPage = lazy(() => import('@/pages/ko/KoCourseReviewPage'));
-const ZhTypingPage = lazy(() => import('@/pages/zh/ZhTypingPage'));
 const HskkRoomPage = lazy(() => import('@/pages/zh/HskkRoomPage'));
 
 const page = (el: ReactNode) => <Suspense fallback={<FullPageSpinner />}>{el}</Suspense>;
@@ -118,11 +115,13 @@ export const router = createBrowserRouter([
         ),
         children: [
           { path: '/zh', element: page(<ZhHomePage />) },
-          { path: '/zh/tu-vung', element: page(<ZhWordsPage />) },
+          // the notebook and its review are the English pages, with the words of this site
+          { path: '/zh/tu-vung', element: page(<VocabularyPage />) },
+          { path: '/zh/tu-vung/luyen', element: page(<VocabularyPracticePage />) },
+          { path: '/zh/on-tap', element: page(<ReviewPage />) },
+          { path: '/zh/hoc/*', element: <Navigate to="/zh/on-tap" replace /> },
           { path: '/zh/lo-trinh', element: page(<ZhRoadPage />) },
           { path: '/zh/ngu-phap', element: page(<ZhGrammarPage />) },
-          { path: '/zh/tu-vung/luyen', element: page(<ZhTypingPage />) },
-          { path: '/zh/hoc/:kind', element: page(<ZhStudyPage />) },
           { path: '/zh/hskk', element: page(<HskkPage />) },
           { path: '/zh/hskk/lam/:promptId', element: page(<HskkRoomPage />) },
         ],

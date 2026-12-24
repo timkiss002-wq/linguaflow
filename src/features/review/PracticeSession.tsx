@@ -8,6 +8,7 @@ import { Progress } from '@/components/ui/progress';
 import { SpeechErrorNotice } from '@/features/audio/SpeechErrorNotice';
 import { useSpeech } from '@/features/audio/useSpeech';
 import { useStudySession } from '@/features/dictation/api';
+import { ZhGloss } from '@/features/hsk/ZhGloss';
 import { PosBadge } from '@/features/vocabulary/PosBadge';
 import type { VocabWord } from '@/features/vocabulary/api';
 import { useWordFamilies, useWordFamilyIndex } from '@/features/wordforms/api';
@@ -17,7 +18,7 @@ import { formatDuration } from '@/lib/format';
 import { schedule, type Rating, type SrsMode } from '@/lib/srs/sm2';
 import { cn } from '@/lib/utils';
 import { useRecordReview } from './api';
-import { STEPS, STEP_LABEL, buildCards, hasStep, markGap, markWord, ratingFor, type Mark, type PracticeCard, type Step } from './practice';
+import { STEPS, buildCards, hasStep, markGap, markWord, ratingFor, stepLabel, type Mark, type PracticeCard, type Step } from './practice';
 
 const BATCH = 10;
 
@@ -39,6 +40,7 @@ interface Answered {
  * Review by using each word: three rounds over a batch of up to 10 cards —
  * choose the meaning, fill the gap with the right word form, translate back to the word.
  * When a batch is done, each card is scheduled from its mistakes (no self-grading).
+ * A Chinese word is learnt from its characters, so its pinyin and sound only come after the answer.
  */
 export function PracticeSession(props: { language: 'en' | 'zh'; queue: VocabWord[]; all: VocabWord[]; mode: SrsMode; onDone: () => void }) {
   const families = useWordFamilies();
@@ -79,7 +81,7 @@ function Session({ language, cards, mode, onDone }: { language: 'en' | 'zh'; car
   const doneSteps = Object.values(marks).reduce((n, m) => n + m.length, 0);
 
   useEffect(() => {
-    if (round?.step === 'mcq' && card) void speech.play(`p:${card.word.id}`, card.word.term, 0.9);
+    if (round?.step === 'mcq' && card && language === 'en') void speech.play(`p:${card.word.id}`, card.word.term, 0.9);
     if (round?.step === 'gap' || round?.step === 'translate') setTimeout(() => input.current?.focus(), 30);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [stepIdx, pos, batch]);
@@ -88,7 +90,7 @@ function Session({ language, cards, mode, onDone }: { language: 'en' | 'zh'; car
     if (!card || answered) return;
     setAnswered(a);
     setMarks((m) => ({ ...m, [card.word.id]: [...(m[card.word.id] ?? []), a.mark] }));
-    if (round?.step !== 'mcq') void speech.play(`p2:${card.word.id}`, round?.step === 'gap' ? card.gap!.answer : card.word.term, 0.9);
+    if (round?.step !== 'mcq' || language === 'zh') void speech.play(`p2:${card.word.id}`, round?.step === 'gap' ? card.gap!.answer : card.word.term, 0.9);
   };
 
   const finishBatch = () => {
@@ -134,8 +136,10 @@ function Session({ language, cards, mode, onDone }: { language: 'en' | 'zh'; car
 
   const w = card.word;
   const submitTyped = () => {
-    if (!typed.trim()) return;
-    if (round.step === 'gap') answer(markGap(card.gap!, typed, index, language));
+    const t = typed.trim();
+    if (!t) return;
+    if (card.same.includes(t)) answer({ mark: 'right', note: `“${t}” cũng có nghĩa này, từ đang ôn là ${w.term}` });
+    else if (round.step === 'gap') answer(markGap(card.gap!, typed, index, language));
     else answer(markWord(w.term, typed, language));
   };
 
@@ -150,7 +154,7 @@ function Session({ language, cards, mode, onDone }: { language: 'en' | 'zh'; car
               <li key={s} className="flex items-center gap-1">
                 {i > 0 && <ArrowRight className="size-3 text-muted-foreground" aria-hidden />}
                 <span className={cn('rounded-full px-2.5 py-0.5 text-xs font-medium', at ? 'bg-primary text-primary-foreground' : past ? 'bg-accent text-accent-foreground' : 'bg-muted text-muted-foreground')} aria-current={at ? 'step' : undefined}>
-                  {i + 1}. {STEP_LABEL[s]}
+                  {i + 1}. {stepLabel(s, language)}
                 </span>
               </li>
             );
@@ -167,7 +171,7 @@ function Session({ language, cards, mode, onDone }: { language: 'en' | 'zh'; car
         {round.step === 'mcq' && card.mcq && (
           <>
             <Prompt label="Chọn nghĩa tiếng Việt">
-              <WordHead w={w} lang={lang} onSpeak={() => speech.play(`p3:${w.id}`, w.term, 0.9)} />
+              <WordHead w={w} lang={lang} answered={Boolean(answered)} onSpeak={() => speech.play(`p3:${w.id}`, w.term, 0.9)} />
             </Prompt>
             <div className="grid gap-2 sm:grid-cols-2">
               {card.mcq.options.map((o, i) => {
@@ -204,7 +208,9 @@ function Session({ language, cards, mode, onDone }: { language: 'en' | 'zh'; car
               <span className={cn('mx-1 inline-block min-w-24 border-b-2 px-1 text-center font-semibold', answered ? (answered.mark === 'wrong' ? 'border-destructive text-destructive' : 'border-success text-success') : 'border-primary text-primary')}>
                 {answered ? card.gap.answer : typed || ' '}
               </span>
-              <span className="text-primary">({card.gap.base})</span>
+              <span className="text-primary" lang={language === 'zh' ? 'vi' : undefined}>
+                ({card.gap.base})
+              </span>
               {card.gap.after}
             </p>
           </Prompt>
@@ -219,7 +225,7 @@ function Session({ language, cards, mode, onDone }: { language: 'en' | 'zh'; car
 
         {round.step === 'flip' && (
           <Prompt label="Bạn còn nhớ từ này không?">
-            <WordHead w={w} lang={lang} onSpeak={() => speech.play(`p4:${w.id}`, w.term, 0.9)} />
+            <WordHead w={w} lang={lang} answered={Boolean(answered)} onSpeak={() => speech.play(`p4:${w.id}`, w.term, 0.9)} />
             {answered && <p className="text-lg">{w.meaning_vi ?? '—'}</p>}
           </Prompt>
         )}
@@ -232,15 +238,29 @@ function Session({ language, cards, mode, onDone }: { language: 'en' | 'zh'; car
               submitTyped();
             }}
           >
-            <Input ref={input} value={typed} onChange={(e) => setTyped(e.target.value)} lang={lang} className="h-12 text-lg" placeholder={round.step === 'gap' ? 'Gõ từ vào chỗ trống…' : 'Gõ từ…'} autoComplete="off" autoCorrect="off" autoCapitalize="off" spellCheck={false} aria-label="Câu trả lời" />
+            <Input
+              ref={input}
+              value={typed}
+              onChange={(e) => setTyped(e.target.value)}
+              // a Chinese keyboard: Enter picks the characters, it must not send the answer
+              onKeyDown={(e) => e.key === 'Enter' && (e.nativeEvent.isComposing || e.keyCode === 229) && e.preventDefault()}
+              lang={lang}
+              className="h-12 text-lg"
+              placeholder={round.step === 'gap' ? 'Gõ từ vào chỗ trống…' : 'Gõ từ…'}
+              autoComplete="off"
+              autoCorrect="off"
+              autoCapitalize="off"
+              spellCheck={false}
+              aria-label="Câu trả lời"
+            />
             <Button type="submit" className="h-12" disabled={!typed.trim()}>
               Kiểm tra
             </Button>
           </form>
         )}
-        {round.step === 'translate' && !answered && language === 'en' && (
+        {round.step === 'translate' && !answered && (language === 'en' || w.term.trim().length > 1) && (
           <button type="button" className="text-sm text-muted-foreground hover:text-foreground" onClick={() => setTyped(w.term.slice(0, 1))}>
-            Gợi ý chữ cái đầu
+            {language === 'zh' ? 'Gợi ý chữ đầu' : 'Gợi ý chữ cái đầu'}
           </button>
         )}
         {round.step === 'flip' && !answered && (
@@ -279,7 +299,7 @@ function Prompt({ label, children }: { label: string; children: React.ReactNode 
   );
 }
 
-function WordHead({ w, lang, onSpeak }: { w: VocabWord; lang: string; onSpeak: () => void }) {
+function WordHead({ w, lang, answered, onSpeak }: { w: VocabWord; lang: string; answered: boolean; onSpeak: () => void }) {
   return (
     <div className="space-y-2">
       <div className="flex items-center justify-center gap-2">
@@ -290,7 +310,8 @@ function WordHead({ w, lang, onSpeak }: { w: VocabWord; lang: string; onSpeak: (
           <Volume2 />
         </Button>
       </div>
-      {w.reading && <p className="text-muted-foreground">{w.reading}</p>}
+      {/* Chinese: an empty line until the answer, so the options do not jump */}
+      {w.reading && <p className="text-muted-foreground">{lang !== 'zh' || answered ? w.reading : '\u00a0'}</p>}
       <PosBadge pos={w.part_of_speech} />
     </div>
   );
@@ -304,16 +325,18 @@ function Feedback({ answered, card, step, typed, lang }: { answered: Answered; c
       <p className="flex items-center gap-1.5 font-semibold">
         {good ? <CheckCircle2 className="size-4 text-success" aria-hidden /> : <X className="size-4 text-destructive" aria-hidden />}
         {answered.mark === 'right' ? 'Đúng!' : answered.mark === 'close' ? 'Gần đúng — sai chính tả' : 'Chưa đúng'}
-        {answered.note && answered.mark === 'wrong' && <span className="font-normal">· {answered.note}</span>}
+        {answered.note && answered.mark !== 'close' && <span className="font-normal">· {answered.note}</span>}
       </p>
       {step !== 'mcq' && answered.mark !== 'right' && (
-        <p lang={lang}>
-          Bạn gõ: <del className="text-destructive">{typed}</del> → đáp án: <b>{step === 'gap' ? card.gap!.answer : w.term}</b>
+        <p lang={lang === 'zh' ? 'vi' : lang}>
+          Bạn gõ: <del className="text-destructive" lang={lang}>{typed}</del> → đáp án: <b lang={lang}>{step === 'gap' ? card.gap!.answer : w.term}</b>
         </p>
       )}
       <p>
-        <b lang={lang}>{w.term}</b> = {w.meaning_vi ?? '—'}
+        <b lang={lang}>{w.term}</b>
+        {lang === 'zh' && w.reading && ` (${w.reading})`} = {w.meaning_vi ?? '—'}
       </p>
+      {step === 'gap' && lang === 'zh' && <ZhGloss text={card.gap!.before + card.gap!.answer + card.gap!.after} pinyin={false} />}
       {step === 'gap' && card.gap?.why && <p className="text-muted-foreground">Vì sao: {card.gap.why}</p>}
       {step === 'gap' && card.gap?.family && (
         <p className="text-muted-foreground" lang={lang}>
@@ -323,6 +346,7 @@ function Feedback({ answered, card, step, typed, lang }: { answered: Answered; c
       {step !== 'gap' && w.context_sentence && (
         <p className="text-muted-foreground" lang={lang}>
           “{w.context_sentence}”
+          {lang === 'zh' && <ZhGloss text={w.context_sentence} pinyin={false} />}
         </p>
       )}
     </div>

@@ -47,7 +47,8 @@ export function ReviewInput({ word, className }: { word: VocabWord; className?: 
       aria-label={`Ôn từ vựng: ${word.term}`}
       placeholder="gõ lại từ…"
       className={cn(
-        'w-full min-w-28 rounded border border-transparent bg-transparent px-1.5 py-1 text-sm hover:border-input focus:border-primary focus:bg-background focus:outline-none',
+        'w-full min-w-28 rounded border border-transparent bg-transparent px-1.5 py-1 hover:border-input focus:border-primary focus:bg-background focus:outline-none',
+        lang === 'zh' ? 'text-base' : 'text-sm',
         className,
       )}
     />

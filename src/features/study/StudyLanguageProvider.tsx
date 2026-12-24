@@ -1,11 +1,8 @@
 import { useMemo, type ReactNode } from 'react';
-import { StudyLanguageContext } from './context';
+import { StudyLanguageContext, type StudyLanguage } from './context';
 
-/**
- * LinguaFlow now teaches English only (the IELTS path). The study-language context stays so the shared code that
- * still reads it keeps working; it is always English.
- */
-export function StudyLanguageProvider({ children }: { children: ReactNode }) {
-  const value = useMemo(() => ({ lang: 'en' as const, setLang: () => {}, chosenToday: true }), []);
+/** The language of the site around it: English (IELTS), or Chinese under /zh. The shared vocabulary pages read it. */
+export function StudyLanguageProvider({ lang = 'en', children }: { lang?: StudyLanguage; children: ReactNode }) {
+  const value = useMemo(() => ({ lang, setLang: () => {}, chosenToday: true }), [lang]);
   return <StudyLanguageContext.Provider value={value}>{children}</StudyLanguageContext.Provider>;
 }

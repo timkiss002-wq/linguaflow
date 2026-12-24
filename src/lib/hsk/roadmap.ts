@@ -47,9 +47,9 @@ export function hsk4Road(book: HskBook): RoadDay[] {
       to,
       point,
       parts: [
-        { id: 'review', title: 'Ôn từ đến hạn', detail: `1 lượt ${BATCH} từ, nghe → gõ → chữ → điền câu`, to: '/zh/hoc/on', words: [] },
-        { id: 'new1', title: `Từ mới ${from}–${mid}`, detail: show(first), to: '/zh/hoc/moi', words: first },
-        ...(second.length ? [{ id: 'new2' as const, title: `Từ mới ${mid + 1}–${to}`, detail: show(second), to: '/zh/hoc/moi', words: second }] : []),
+        { id: 'review', title: 'Ôn từ đến hạn', detail: `1 lượt ${BATCH} từ: chọn nghĩa → điền chữ vào câu → dịch sang từ`, to: '/zh/on-tap', words: [] },
+        { id: 'new1', title: `Từ mới ${from}–${mid}`, detail: show(first), to: '/zh/on-tap', words: first },
+        ...(second.length ? [{ id: 'new2' as const, title: `Từ mới ${mid + 1}–${to}`, detail: show(second), to: '/zh/on-tap', words: second }] : []),
         { id: 'grammar', title: `Ngữ pháp: ${point.title}`, detail: point.pattern, to: '/zh/ngu-phap', words: [] },
       ],
     });

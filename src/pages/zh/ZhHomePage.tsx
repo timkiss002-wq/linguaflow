@@ -8,40 +8,43 @@ import { Card } from '@/components/ui/card';
 import { Skeleton } from '@/components/ui/skeleton';
 import { FeatureTiles, type Tile } from '@/features/path/FeatureTiles';
 import { Bar, ContinueHero, HubHeader, TaskRow } from '@/features/hub/Hub';
-import { useHskBook, useHskCards, useHskSettings, useStartHsk, useUnlockMore, useUpdateHskSettings } from '@/features/hsk/api';
+import { useHskBook, useHskSettings, useLearnToday, useLearntWords, useStartHsk, useUnlockMore, useUpdateHskSettings, useZhToday } from '@/features/hsk/api';
+import { NOTEBOOK_PATHS } from '@/features/study/context';
 import { toUserMessage } from '@/lib/errors';
-import { BATCH, DEFAULT_HSK_SETTINGS, progress, today, unlockStep } from '@/lib/hsk/plan';
+import { BATCH, DEFAULT_HSK_SETTINGS, progress, unlockStep } from '@/lib/hsk/plan';
 import { SEEDED } from '@/lib/hsk/words';
 
 const GOALS = [10, 15, 20, 30, 40];
 
 const TILES: Tile[] = [
-  { to: '/zh/lo-trinh', label: 'Lộ trình', note: 'HSK4 trong 25 ngày', glyph: '路' },
-  { to: '/zh/tu-vung', label: 'Từ vựng', note: 'Danh sách HSK4 – HSK6', glyph: '词' },
+  { to: '/zh/lo-trinh', label: 'Lộ trình', note: 'HSK4 · 25 ngày', glyph: '路' },
+  { to: '/zh/tu-vung', label: 'Từ vựng', note: 'Sổ từ của bạn', glyph: '词' },
+  { to: '/zh/on-tap', label: 'Ôn tập', note: 'Thẻ đến hạn', glyph: '✓', warm: true },
   { to: '/zh/ngu-phap', label: 'Ngữ pháp', note: 'Sắp xếp câu', glyph: '句' },
   { to: '/zh/hskk', label: 'HSKK', note: 'Luyện nói bằng gõ', glyph: '说' },
 ];
 
 export default function ZhHomePage() {
   const book = useHskBook();
-  const cards = useHskCards();
+  const learnt = useLearntWords();
+  const plan = useZhToday();
   const settings = useHskSettings();
+  const learn = useLearnToday();
   const start = useStartHsk();
   const unlock = useUnlockMore();
   const update = useUpdateHskSettings();
 
-  const failed = book.error ?? cards.error ?? settings.error;
-  if (failed) return <ErrorState error={failed} onRetry={() => void Promise.all([book.refetch(), cards.refetch(), settings.refetch()])} />;
-  if (!book.data || !cards.data || settings.data === undefined) return <Skeleton className="h-96" />;
+  if (plan.error) return <ErrorState error={plan.error} onRetry={() => void plan.refetch()} />;
+  if (!book.data || !learnt.data || !plan.data || settings.data === undefined) return <Skeleton className="h-96" />;
 
   if (settings.data === null) {
     return (
       <div className="mx-auto max-w-2xl">
-        <PageHeader title="Học chữ Hán HSK4 – HSK6" description="Nhớ nghĩa, nhớ âm nhưng nhìn chữ chưa nhận ra? Ở đây mỗi từ được luyện bằng cách gõ lại mặt chữ, ôn theo lịch lặp lại ngắt quãng." />
+        <PageHeader title="Học chữ Hán HSK4 – HSK6" description="Nhớ nghĩa, nhớ âm nhưng nhìn chữ chưa nhận ra? Ở đây mỗi từ được nhận mặt chữ rồi gõ lại, ôn theo lịch lặp lại ngắt quãng như phần tiếng Anh." />
         <Card className="space-y-4 p-6">
           <ul className="list-disc space-y-1.5 pl-5 text-sm">
-            <li>Mỗi ngày {DEFAULT_HSK_SETTINGS.daily_new} từ mới theo đúng thứ tự trong sheet của bạn, học {BATCH} từ một lượt.</li>
-            <li>3 bước: nghe → gõ chữ Hán · nhìn chữ Hán → gõ lại đúng chữ đó · điền chữ Hán vào câu (không gợi ý, trừ khi bấm xem nghĩa tiếng Việt).</li>
+            <li>Mỗi ngày {DEFAULT_HSK_SETTINGS.daily_new} từ mới theo đúng thứ tự trong sheet của bạn, học {BATCH} từ một lượt. Từ nào học cũng nằm trong Sổ từ.</li>
+            <li>3 bước: nhìn chữ Hán chọn nghĩa · điền chữ Hán vào câu · nhìn nghĩa gõ lại chữ Hán. Pinyin chỉ hiện sau khi trả lời.</li>
             <li>
               {SEEDED} từ HSK4 đầu tiên (爱情 → {book.data.byId.get(`h4-${String(SEEDED).padStart(4, '0')}`)?.hz}) coi như đã học: vào ôn luôn, mỗi ngày 20 từ trong {Math.ceil(SEEDED / 20)} ngày. Từ mới bắt đầu từ từ thứ {SEEDED + 1}.
             </li>
@@ -56,31 +59,33 @@ export default function ZhHomePage() {
   }
 
   const s = settings.data;
-  const t = today(book.data, cards.data, s);
-  const levels = progress(book.data, cards.data);
-  const started = cards.data.length;
-  const hard = [...cards.data].filter((c) => c.lapses > 0).sort((a, b) => b.lapses - a.lapses).slice(0, 8);
-  const reviewBatch = Math.min(BATCH, t.due.length);
-  const reviewDone = t.due.length === 0;
-  const newDone = t.nextNew.length === 0;
+  const t = plan.data;
+  const words = book.data.byId;
+  const levels = progress(book.data, learnt.data);
+  // a word that is in the lists of two levels is still one word
+  const mine = [...new Map(learnt.data.map((c) => [words.get(c.word_id)!.hz, c])).values()];
+  const hard = mine.filter((c) => c.lapses > 0).sort((a, b) => b.lapses - a.lapses).slice(0, 8);
+  const reviewBatch = Math.min(BATCH, t.due);
+  const reviewDone = t.due === 0;
+  const newDone = t.newLeft === 0;
   const total = levels.reduce((n, l) => n + l.total, 0);
   const learntAll = levels.reduce((n, l) => n + l.started, 0);
 
   return (
     <div className="grid grid-cols-[minmax(0,1fr)] items-start gap-5 xl:grid-cols-[minmax(0,1fr)_340px]">
       <div className="min-w-0 space-y-5">
-        <HubHeader chip={<><GraduationCap className="size-4" aria-hidden /> Đã học {started} từ</>} />
+        <HubHeader chip={<><GraduationCap className="size-4" aria-hidden /> Đã học {mine.length} từ</>} />
         <ContinueHero
           done={Number(reviewDone) + Number(newDone)}
           total={2}
           next={
             !reviewDone
-              ? { title: `Ôn ${t.due.length} từ đến hạn`, detail: `${Math.ceil(t.due.length / BATCH)} lượt, mỗi lượt ${reviewBatch} từ`, to: '/zh/hoc/on' }
+              ? { title: `Ôn ${t.due} từ đến hạn`, detail: `${Math.ceil(t.due / BATCH)} lượt, mỗi lượt ${reviewBatch} từ`, to: NOTEBOOK_PATHS.zh.review }
               : !newDone
-                ? { title: `Học ${Math.min(BATCH, t.nextNew.length)} từ mới`, detail: `Hôm nay ${t.newDone}/${t.newAllowed} từ mới`, to: '/zh/hoc/moi' }
+                ? { title: `Học ${t.newLeft} từ mới`, detail: `Hôm nay ${t.newDone}/${t.newAllowed} từ mới`, ...learn }
                 : undefined
           }
-          finishedDetail={started >= book.data.all.length ? 'Đã học hết danh sách HSK4 – HSK6.' : 'Muốn học thêm thì bấm “Mở khóa thêm” ở phần từ mới bên dưới.'}
+          finishedDetail={t.listDone ? 'Đã học hết danh sách HSK4 – HSK6.' : 'Muốn học thêm thì bấm “Mở khóa thêm” ở phần từ mới bên dưới.'}
         />
         <FeatureTiles tiles={TILES} />
 
@@ -92,9 +97,9 @@ export default function ZhHomePage() {
 
           <TaskRow testId="zh-review" icon={RotateCcw} tone="amber" area="Ôn tập · làm trước" title="Ôn từ đến hạn" done={reviewDone} next={!reviewDone}>
             <p className="mt-1 text-sm text-muted-foreground">
-              {t.due.length ? (
+              {t.due ? (
                 <>
-                  <b className="text-foreground">{t.due.length}</b> từ đến hạn · đã ôn {t.reviewedToday} từ hôm nay
+                  <b className="text-foreground">{t.due}</b> từ đến hạn · đã ôn {t.reviewedToday} từ hôm nay
                 </>
               ) : (
                 <>Không còn từ nào đến hạn{t.reviewedToday ? ` · đã ôn ${t.reviewedToday} từ hôm nay` : ''}.</>
@@ -102,8 +107,8 @@ export default function ZhHomePage() {
             </p>
             {!reviewDone && (
               <Button asChild size="sm" className="mt-3">
-                <Link to="/zh/hoc/on">
-                  Ôn {t.due.length} từ ({Math.ceil(t.due.length / BATCH)} lượt × {reviewBatch}) <ArrowRight />
+                <Link to={NOTEBOOK_PATHS.zh.review}>
+                  Ôn {t.due} từ ({Math.ceil(t.due / BATCH)} lượt × {reviewBatch}) <ArrowRight />
                 </Link>
               </Button>
             )}
@@ -126,21 +131,17 @@ export default function ZhHomePage() {
               </select>{' '}
               từ/ngày{t.newAllowed > s.daily_new ? ` · đã mở khóa thêm ${t.newAllowed - s.daily_new}` : ''}
             </p>
-            {t.nextNew.length > 0 ? (
+            {!newDone ? (
               <>
                 <p className="mt-2 truncate rounded-lg bg-muted/60 px-3 py-2 text-lg" lang="zh" title="Các từ tiếp theo">
-                  {t.nextNew
-                    .slice(0, 10)
-                    .map((id) => book.data.byId.get(id)?.hz)
-                    .join('、')}
+                  {t.next.slice(0, 10).join('、')}
                 </p>
-                <Button asChild size="sm" className="mt-3" variant={reviewDone ? 'default' : 'outline'}>
-                  <Link to="/zh/hoc/moi">
-                    Học {Math.min(BATCH, t.nextNew.length)} từ mới <ArrowRight />
-                  </Link>
+                <Button size="sm" className="mt-3" variant={reviewDone ? 'default' : 'outline'} onClick={learn.go} disabled={learn.busy}>
+                  Học {t.newLeft} từ mới <ArrowRight />
                 </Button>
+                <p className="mt-2 text-xs text-muted-foreground">Các từ này được lưu vào Sổ từ, rồi học ở trang Ôn tập.</p>
               </>
-            ) : started >= book.data.all.length ? (
+            ) : t.listDone ? (
               <p className="mt-2 text-sm">Đã học hết danh sách HSK4 – HSK6.</p>
             ) : (
               <div className="mt-3 flex flex-wrap items-center gap-3">
@@ -178,7 +179,7 @@ export default function ZhHomePage() {
             <h2 className="font-semibold">Từ hay quên mặt chữ</h2>
             <div className="mt-3 flex flex-wrap gap-2">
               {hard.map((c) => {
-                const w = book.data.byId.get(c.word_id);
+                const w = words.get(c.word_id);
                 return (
                   w && (
                     <span key={c.word_id} className="rounded-xl border bg-muted/40 px-3 py-1.5" title={`${w.py} — ${w.vi} · quên ${c.lapses} lần`}>

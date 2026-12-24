@@ -2,6 +2,7 @@ import { ChevronDown, ChevronRight, Volume2 } from 'lucide-react';
 import { Fragment, useState } from 'react';
 import { toast } from 'sonner';
 import { useSpeech } from '@/features/audio/useSpeech';
+import { useStudyLanguage } from '@/features/study/context';
 import { useMediaQuery } from '@/hooks/useMediaQuery';
 import { toUserMessage } from '@/lib/errors';
 import { reviewCheck } from '@/lib/vocab/check';
@@ -33,7 +34,8 @@ export function VocabularyList({ words, allWords, selected, onSelect, hideWords 
   const [open, setOpen] = useState<string | null>(null);
   const speechEn = useSpeech('en');
   const speechZh = useSpeech('zh');
-  const topics = topicOptions(allWords).map((t) => ({ value: t, label: t }));
+  const { lang: study } = useStudyLanguage();
+  const topics = topicOptions(allWords, study).map((t) => ({ value: t, label: t }));
   const posOptions = POS.map((p) => ({ value: p, label: POS_LABEL[p] }));
 
   const save = (w: VocabWord, patch: Parameters<typeof update.mutate>[0]['patch']) => {
@@ -64,7 +66,7 @@ export function VocabularyList({ words, allWords, selected, onSelect, hideWords 
                 <input type="checkbox" aria-label="Select all" checked={allOn} onChange={(e) => onSelect(words.map((w) => w.id), e.target.checked)} />
               </th>
               <th className="w-8 p-2" />
-              <th className="min-w-40 p-2">Từ mới</th>
+              <th className={cn('p-2', study === 'zh' ? 'min-w-28' : 'min-w-40')}>Từ mới</th>
               <th className="w-24 whitespace-nowrap p-2">Loại từ</th>
               <th className="w-28 p-2">Phiên âm</th>
               <th className="min-w-52 p-2">Giải thích</th>
@@ -94,7 +96,7 @@ export function VocabularyList({ words, allWords, selected, onSelect, hideWords 
                       </button>
                     </td>
                     <td className="p-2 font-medium">
-                      {hidden(w) ? masked(w) : <EditableCell label="Word" value={w.term} lang={lang} maxLength={100} onSave={(v) => v && save(w, { term: v })} />}
+                      {hidden(w) ? masked(w) : <EditableCell label="Word" value={w.term} lang={lang} maxLength={100} className={lang === 'zh' ? 'text-xl leading-tight' : undefined} onSave={(v) => v && save(w, { term: v })} />}
                     </td>
                     <td className="p-2">
                       <div className="flex items-center gap-1">
@@ -102,7 +104,7 @@ export function VocabularyList({ words, allWords, selected, onSelect, hideWords 
                         <PosWarning word={w} onFix={(pos) => save(w, { part_of_speech: pos })} />
                       </div>
                     </td>
-                    <td className="p-2 text-muted-foreground">
+                    <td className={cn('p-2 text-muted-foreground', lang === 'zh' && 'whitespace-nowrap')}>
                       {hidden(w) ? null : <EditableCell label="Reading" value={w.reading} maxLength={100} onSave={(v) => save(w, { reading: v || null })} />}
                     </td>
                     <td className="max-w-64 p-2">
@@ -159,13 +161,13 @@ export function VocabularyList({ words, allWords, selected, onSelect, hideWords 
                 <div className="min-w-0 flex-1">
                   <div className="flex flex-wrap items-center gap-2">
                     {hidden(w) ? masked(w) : (
-                      <span className="text-base font-semibold" lang={lang}>
+                      <span className={cn('font-semibold', lang === 'zh' ? 'text-xl' : 'text-base')} lang={lang}>
                         {w.term}
                       </span>
                     )}
                     <PosBadge pos={w.part_of_speech} />
                     <PosWarning word={w} onFix={(pos) => save(w, { part_of_speech: pos })} />
-                    <span className="text-xs text-muted-foreground">{w.reading}</span>
+                    <span className="text-xs text-muted-foreground">{lang === 'zh' && hidden(w) ? null : w.reading}</span>
                   </div>
                   <p className="text-sm">{w.meaning_vi ?? <span className="text-muted-foreground">No meaning yet</span>}</p>
                   <div className="mt-2 flex items-center gap-2">
