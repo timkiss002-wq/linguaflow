@@ -39,6 +39,11 @@ kiểm tra trình độ thích ứng cũ đã được bỏ (đường dẫn cũ
 - **Câu chuẩn S-V-O** (`/cau-svo`, `/cau-svo/:date`): lý thuyết 5 thành phần (S, V, O, C, A) + 6 mẫu câu; mỗi ngày gán
   nhãn 6 câu, xếp lại 3 câu, viết 3 câu từ tiếng Việt; 24 bộ khó dần (`content/svo.json`).
   Ba bài này có mỗi ngày thứ Hai – thứ Bảy (S-V-O ở giai đoạn 2 chỉ thứ Hai, Tư, Sáu), cần ≥ 80% để xong.
+- **Ôn từ trong ngữ cảnh** (`/bai-tap?de=on-tu-1`, `on-tu-2`, 12/2026): Luyện thi → Bài tập tổng hợp → "Ôn từ 1", "Ôn từ 2".
+  Mỗi bài 34 câu, chỉ hỏi từ có trong `content/roadmap/vocab.json` (có test kiểm tra): 10 câu CLOSEST, 10 câu OPPOSITE, một
+  đoạn điền 8 ô, một bài đọc với đoạn tóm tắt 6 ô kéo thả từ 11 cụm. Chấm xong có nghĩa của từng lựa chọn, câu chứa đáp án
+  trong bài đọc với các cặp paraphrase cùng màu. Làm xong phần nào, từ cùng nghĩa / trái nghĩa của phần đó hiện trong **Bảng
+  paraphrase** và lưu được vào Sổ từ. Nội dung: `content/exercise-sets/vocab-*.json`; logic: `src/lib/vocab-context/`.
 - **Kiểm tra trình độ** (`/lo-trinh/kiem-tra`): bài làm ngày 14/11/2026, làm lại 10/01 và 07/03, so với lần đầu.
 - Logic lộ trình: `src/lib/roadmap/plan.ts` (thuần, có test), tiến độ: `src/lib/roadmap/progress.ts` (lưu trong trình duyệt).
 

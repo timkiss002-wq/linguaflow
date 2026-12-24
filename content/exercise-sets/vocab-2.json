@@ -1,0 +1,1380 @@
+{
+ "_note": "Vocabulary in context, written for LinguaFlow from the learner's own list (content/roadmap/vocab.json). Studies named in the passage: Klein et al. 2007 (doi 10.1098/rspb.2006.3721), Pywell et al. 2015 (doi 10.1098/rspb.2015.1740), Tschumi et al. 2015 (doi 10.1098/rspb.2015.1369), Blaauw & Isaacs 2014 (doi 10.1111/1365-2664.12257).",
+ "id": "on-tu-2",
+ "title": "Ôn từ 2",
+ "theme": "Môi trường, nông nghiệp, kinh tế, lịch sử, luật",
+ "closest": [
+  {
+   "id": "vb2:1",
+   "label": "CLOSEST in meaning: chọn từ gần nghĩa nhất với phần gạch chân",
+   "q": "The city plans to <u>curb</u> traffic by charging drivers a daily fee.",
+   "o": [
+    "measure",
+    "restrict",
+    "encourage",
+    "study"
+   ],
+   "g": [
+    "đo đếm",
+    "hạn chế",
+    "khuyến khích",
+    "nghiên cứu"
+   ],
+   "a": 1,
+   "w": "curb traffic = restrict traffic: hạn chế lượng xe.\nDịch: Thành phố dự định hạn chế xe cộ bằng cách thu phí tài xế mỗi ngày.",
+   "t": "curb",
+   "vi": "kiềm chế, hạn chế",
+   "syn": [
+    {
+     "w": "restrict",
+     "pos": "verb",
+     "vi": "hạn chế",
+     "ex": "The law will restrict the use of plastic bags."
+    },
+    {
+     "w": "limit",
+     "pos": "verb",
+     "vi": "giới hạn, hạn chế",
+     "ex": "We must limit the number of cars in the centre."
+    }
+   ],
+   "ant": []
+  },
+  {
+   "id": "vb2:2",
+   "label": "CLOSEST in meaning: chọn từ gần nghĩa nhất với phần gạch chân",
+   "q": "Too much salt in the soil is <u>detrimental</u> to most crops.",
+   "o": [
+    "harmful",
+    "similar",
+    "familiar",
+    "essential"
+   ],
+   "g": [
+    "có hại",
+    "tương tự",
+    "quen thuộc",
+    "thiết yếu"
+   ],
+   "a": 0,
+   "w": "detrimental to = harmful to: có hại cho.\nDịch: Quá nhiều muối trong đất có hại cho phần lớn cây trồng.",
+   "t": "detrimental",
+   "vi": "có hại, bất lợi",
+   "syn": [
+    {
+     "w": "harmful",
+     "pos": "adj",
+     "vi": "có hại",
+     "ex": "Smoke is harmful to your lungs."
+    },
+    {
+     "w": "damaging",
+     "pos": "adj",
+     "vi": "gây hại",
+     "ex": "Long droughts are damaging to farms."
+    }
+   ],
+   "ant": [
+    {
+     "w": "beneficial",
+     "pos": "adj",
+     "vi": "có lợi",
+     "ex": "Earthworms are beneficial to the soil."
+    }
+   ]
+  },
+  {
+   "id": "vb2:3",
+   "label": "CLOSEST in meaning: chọn từ gần nghĩa nhất với phần gạch chân",
+   "q": "Mushrooms <u>thrive</u> in dark, damp places.",
+   "o": [
+    "wither",
+    "flourish",
+    "hibernate",
+    "decay"
+   ],
+   "g": [
+    "héo úa",
+    "phát triển tốt",
+    "ngủ đông",
+    "mục nát"
+   ],
+   "a": 1,
+   "w": "thrive = flourish: phát triển mạnh. Bẫy: wither (héo úa) là từ trái nghĩa.\nDịch: Nấm phát triển mạnh ở nơi tối và ẩm.",
+   "t": "thrive",
+   "vi": "phát triển mạnh",
+   "syn": [
+    {
+     "w": "flourish",
+     "pos": "verb",
+     "vi": "phát triển rực rỡ, nở rộ",
+     "ex": "Small shops flourish in this street."
+    },
+    {
+     "w": "do well",
+     "pos": "phrase",
+     "vi": "phát triển tốt, làm tốt",
+     "ex": "These flowers do well in the shade."
+    }
+   ],
+   "ant": [
+    {
+     "w": "wither",
+     "pos": "verb",
+     "vi": "héo, tàn",
+     "ex": "Without rain, the crops will wither."
+    }
+   ]
+  },
+  {
+   "id": "vb2:4",
+   "label": "CLOSEST in meaning: chọn từ gần nghĩa nhất với phần gạch chân",
+   "q": "Selling organic vegetables to hotels has become a <u>lucrative</u> business.",
+   "o": [
+    "risky",
+    "seasonal",
+    "voluntary",
+    "profitable"
+   ],
+   "g": [
+    "rủi ro",
+    "theo mùa",
+    "tự nguyện",
+    "có lãi"
+   ],
+   "a": 3,
+   "w": "lucrative = very profitable: sinh lời cao, béo bở.\nDịch: Bán rau hữu cơ cho khách sạn đã trở thành một việc kinh doanh sinh lời cao.",
+   "t": "lucrative",
+   "vi": "sinh lời cao, béo bở",
+   "syn": [
+    {
+     "w": "profitable",
+     "pos": "adj",
+     "vi": "có lãi, sinh lời",
+     "ex": "The farm is now profitable."
+    },
+    {
+     "w": "well-paid",
+     "pos": "adj",
+     "vi": "được trả lương cao (công việc)",
+     "ex": "He left a well-paid job in a bank."
+    }
+   ],
+   "ant": []
+  },
+  {
+   "id": "vb2:5",
+   "label": "CLOSEST in meaning: chọn từ gần nghĩa nhất với phần gạch chân",
+   "q": "Years of drought left the farm <u>on the brink of</u> bankruptcy.",
+   "o": [
+    "very close to",
+    "responsible for",
+    "afraid of",
+    "far from"
+   ],
+   "g": [
+    "rất gần, sắp",
+    "chịu trách nhiệm về",
+    "sợ",
+    "còn xa mới"
+   ],
+   "a": 0,
+   "w": "on the brink of = very close to: trên bờ vực, sắp rơi vào.\nDịch: Nhiều năm hạn hán đã đẩy trang trại tới bờ vực phá sản.",
+   "t": "on the brink of",
+   "vi": "trên bờ vực của",
+   "syn": [
+    {
+     "w": "close to",
+     "pos": "phrase",
+     "vi": "gần, sắp",
+     "ex": "The species is close to extinction."
+    },
+    {
+     "w": "on the verge of",
+     "pos": "phrase",
+     "vi": "sắp, trên bờ vực",
+     "ex": "The company is on the verge of collapse."
+    }
+   ],
+   "ant": []
+  },
+  {
+   "id": "vb2:6",
+   "label": "CLOSEST in meaning: chọn từ gần nghĩa nhất với phần gạch chân",
+   "q": "Factories now face <u>stringent</u> rules on the disposal of chemicals.",
+   "o": [
+    "strict",
+    "unclear",
+    "unfair",
+    "recent"
+   ],
+   "g": [
+    "nghiêm ngặt",
+    "không rõ ràng",
+    "không công bằng",
+    "gần đây"
+   ],
+   "a": 0,
+   "w": "stringent rules = strict rules: quy định nghiêm ngặt.\nDịch: Các nhà máy hiện phải tuân theo quy định nghiêm ngặt về việc xử lý hóa chất.",
+   "t": "stringent",
+   "vi": "nghiêm ngặt, chặt chẽ",
+   "syn": [
+    {
+     "w": "strict",
+     "pos": "adj",
+     "vi": "nghiêm ngặt, nghiêm khắc",
+     "ex": "The school has strict rules about phones."
+    },
+    {
+     "w": "tough",
+     "pos": "adj",
+     "vi": "cứng rắn, nghiêm khắc",
+     "ex": "The city introduced tough laws on noise."
+    }
+   ],
+   "ant": []
+  },
+  {
+   "id": "vb2:7",
+   "label": "CLOSEST in meaning: chọn từ gần nghĩa nhất với phần gạch chân",
+   "q": "Inspectors were accused of <u>turning a blind eye to</u> illegal fishing.",
+   "o": [
+    "preventing",
+    "paying for",
+    "reporting",
+    "ignoring"
+   ],
+   "g": [
+    "ngăn chặn",
+    "trả tiền cho",
+    "báo cáo",
+    "phớt lờ"
+   ],
+   "a": 3,
+   "w": "turn a blind eye to = ignore: biết mà cố tình làm ngơ.\nDịch: Các thanh tra bị cáo buộc làm ngơ trước nạn đánh bắt cá trái phép.",
+   "t": "turn a blind eye to",
+   "vi": "nhắm mắt làm ngơ",
+   "syn": [
+    {
+     "w": "ignore",
+     "pos": "verb",
+     "vi": "phớt lờ, làm ngơ",
+     "ex": "Do not ignore the warning signs."
+    },
+    {
+     "w": "overlook",
+     "pos": "verb",
+     "vi": "bỏ qua, làm ngơ",
+     "ex": "The teacher decided to overlook his mistake."
+    }
+   ],
+   "ant": []
+  },
+  {
+   "id": "vb2:8",
+   "label": "CLOSEST in meaning: chọn từ gần nghĩa nhất với phần gạch chân",
+   "q": "Many smallholders struggle to <u>make ends meet</u>.",
+   "o": [
+    "sell their products",
+    "earn enough to live on",
+    "find workers",
+    "expand their land"
+   ],
+   "g": [
+    "bán sản phẩm",
+    "kiếm đủ sống",
+    "tìm người làm",
+    "mở rộng đất"
+   ],
+   "a": 1,
+   "w": "make ends meet = earn enough to live on: kiếm đủ tiền trang trải cuộc sống.\nDịch: Nhiều nông dân nhỏ chật vật kiếm đủ sống.",
+   "t": "make ends meet",
+   "vi": "kiếm đủ sống",
+   "syn": [
+    {
+     "w": "get by",
+     "pos": "phrase",
+     "vi": "xoay xở đủ sống",
+     "ex": "They get by on one small salary."
+    }
+   ],
+   "ant": []
+  },
+  {
+   "id": "vb2:9",
+   "label": "CLOSEST in meaning: chọn từ gần nghĩa nhất với phần gạch chân",
+   "q": "The region is <u>renowned</u> for its vineyards.",
+   "o": [
+    "envied",
+    "blamed",
+    "well known",
+    "criticised"
+   ],
+   "g": [
+    "khiến người khác ghen tị",
+    "bị đổ lỗi",
+    "nổi tiếng",
+    "bị chỉ trích"
+   ],
+   "a": 2,
+   "w": "renowned for = well known for: nổi tiếng về.\nDịch: Vùng này nổi tiếng về các vườn nho.",
+   "t": "renowned",
+   "vi": "nổi tiếng, lừng danh",
+   "syn": [
+    {
+     "w": "well known",
+     "pos": "phrase",
+     "vi": "nổi tiếng",
+     "ex": "The town is well known for its cheese."
+    },
+    {
+     "w": "celebrated",
+     "pos": "adj",
+     "vi": "nổi tiếng, được ca ngợi",
+     "ex": "She is a celebrated writer."
+    }
+   ],
+   "ant": []
+  },
+  {
+   "id": "vb2:10",
+   "label": "CLOSEST in meaning: chọn từ gần nghĩa nhất với phần gạch chân",
+   "q": "The treaty was a <u>pivotal</u> moment in the country's history.",
+   "o": [
+    "peaceful",
+    "shameful",
+    "crucial",
+    "brief"
+   ],
+   "g": [
+    "hòa bình",
+    "đáng xấu hổ",
+    "then chốt, rất quan trọng",
+    "ngắn ngủi"
+   ],
+   "a": 2,
+   "w": "pivotal = crucial: then chốt, quyết định hướng đi về sau.\nDịch: Hiệp ước là một thời điểm then chốt trong lịch sử đất nước.",
+   "t": "pivotal",
+   "vi": "then chốt, mang tính bước ngoặt",
+   "syn": [
+    {
+     "w": "crucial",
+     "pos": "adj",
+     "vi": "then chốt, rất quan trọng",
+     "ex": "Water is crucial for every crop."
+    },
+    {
+     "w": "decisive",
+     "pos": "adj",
+     "vi": "mang tính quyết định",
+     "ex": "It was the decisive battle of the war."
+    }
+   ],
+   "ant": []
+  }
+ ],
+ "opposite": [
+  {
+   "id": "vb2:11",
+   "label": "OPPOSITE in meaning: chọn từ trái nghĩa nhất với phần gạch chân",
+   "q": "Cutting down the forest will only <u>exacerbate</u> the problem.",
+   "o": [
+    "ease",
+    "repeat",
+    "worsen",
+    "explain"
+   ],
+   "g": [
+    "làm dịu bớt",
+    "lặp lại",
+    "làm xấu thêm",
+    "giải thích"
+   ],
+   "a": 0,
+   "w": "exacerbate (làm trầm trọng thêm) ≠ ease (làm dịu bớt). Bẫy: worsen đồng nghĩa với exacerbate.\nDịch: Chặt rừng sẽ chỉ làm vấn đề trầm trọng thêm.",
+   "t": "exacerbate",
+   "vi": "làm trầm trọng thêm",
+   "syn": [
+    {
+     "w": "worsen",
+     "pos": "verb",
+     "vi": "làm xấu thêm; xấu đi",
+     "ex": "Heavy rain will worsen the flooding."
+    }
+   ],
+   "ant": [
+    {
+     "w": "ease",
+     "pos": "verb",
+     "vi": "làm dịu bớt, giảm nhẹ",
+     "ex": "New trains should ease the pressure on roads."
+    }
+   ]
+  },
+  {
+   "id": "vb2:12",
+   "label": "OPPOSITE in meaning: chọn từ trái nghĩa nhất với phần gạch chân",
+   "q": "The valley is known for its <u>fertile</u> soil.",
+   "o": [
+    "rich",
+    "dark",
+    "barren",
+    "heavy"
+   ],
+   "g": [
+    "màu mỡ",
+    "sẫm màu",
+    "cằn cỗi",
+    "nặng"
+   ],
+   "a": 2,
+   "w": "fertile (màu mỡ) ≠ barren (cằn cỗi). Bẫy: rich soil cũng là đất màu mỡ.\nDịch: Thung lũng này nổi tiếng vì đất đai màu mỡ.",
+   "t": "fertile",
+   "vi": "màu mỡ, phì nhiêu",
+   "syn": [
+    {
+     "w": "rich",
+     "pos": "adj",
+     "vi": "màu mỡ (đất); giàu",
+     "ex": "Rice grows well in rich soil."
+    },
+    {
+     "w": "productive",
+     "pos": "adj",
+     "vi": "cho năng suất cao",
+     "ex": "The most productive land is near the river."
+    }
+   ],
+   "ant": [
+    {
+     "w": "barren",
+     "pos": "adj",
+     "vi": "cằn cỗi",
+     "ex": "Nothing grows on this barren land."
+    }
+   ]
+  },
+  {
+   "id": "vb2:13",
+   "label": "OPPOSITE in meaning: chọn từ trái nghĩa nhất với phần gạch chân",
+   "q": "Many people felt that the judge had been too <u>lenient</u>.",
+   "o": [
+    "honest",
+    "harsh",
+    "merciful",
+    "slow"
+   ],
+   "g": [
+    "trung thực",
+    "khắc nghiệt, nặng tay",
+    "khoan dung, nhân từ",
+    "chậm"
+   ],
+   "a": 1,
+   "w": "lenient (nhẹ tay, khoan dung) ≠ harsh (nặng tay). Bẫy: merciful đồng nghĩa với lenient.\nDịch: Nhiều người cảm thấy vị thẩm phán đã quá nhẹ tay.",
+   "t": "lenient",
+   "vi": "khoan dung, nhẹ tay",
+   "syn": [
+    {
+     "w": "merciful",
+     "pos": "adj",
+     "vi": "khoan dung, nhân từ",
+     "ex": "The king was merciful to his enemies."
+    }
+   ],
+   "ant": [
+    {
+     "w": "harsh",
+     "pos": "adj",
+     "vi": "khắc nghiệt, nặng tay",
+     "ex": "Ten years in prison is a harsh sentence."
+    }
+   ]
+  },
+  {
+   "id": "vb2:14",
+   "label": "OPPOSITE in meaning: chọn từ trái nghĩa nhất với phần gạch chân",
+   "q": "Coffee prices have been <u>volatile</u> this year.",
+   "o": [
+    "high",
+    "steady",
+    "unfair",
+    "unpredictable"
+   ],
+   "g": [
+    "cao",
+    "ổn định, đều đặn",
+    "không công bằng",
+    "khó đoán"
+   ],
+   "a": 1,
+   "w": "volatile (biến động mạnh) ≠ steady (ổn định). Bẫy: unpredictable gần nghĩa với volatile.\nDịch: Giá cà phê năm nay biến động mạnh.",
+   "t": "volatile",
+   "vi": "biến động mạnh, bất ổn",
+   "syn": [
+    {
+     "w": "unpredictable",
+     "pos": "adj",
+     "vi": "khó đoán, thất thường",
+     "ex": "The weather here is unpredictable."
+    },
+    {
+     "w": "unstable",
+     "pos": "adj",
+     "vi": "không ổn định",
+     "ex": "The country has an unstable government."
+    }
+   ],
+   "ant": [
+    {
+     "w": "steady",
+     "pos": "adj",
+     "vi": "ổn định, đều đặn",
+     "ex": "Sales have shown steady growth."
+    }
+   ]
+  },
+  {
+   "id": "vb2:15",
+   "label": "OPPOSITE in meaning: chọn từ trái nghĩa nhất với phần gạch chân",
+   "q": "The new law <u>prohibits</u> hunting in the national park.",
+   "o": [
+    "permits",
+    "bans",
+    "taxes",
+    "describes"
+   ],
+   "g": [
+    "cho phép",
+    "cấm",
+    "đánh thuế",
+    "mô tả"
+   ],
+   "a": 0,
+   "w": "prohibit (cấm) ≠ permit (cho phép). Bẫy: ban đồng nghĩa với prohibit.\nDịch: Luật mới cấm săn bắn trong vườn quốc gia.",
+   "t": "prohibit",
+   "vi": "cấm",
+   "syn": [
+    {
+     "w": "ban",
+     "pos": "verb",
+     "vi": "cấm",
+     "ex": "The city wants to ban old cars."
+    }
+   ],
+   "ant": [
+    {
+     "w": "permit",
+     "pos": "verb",
+     "vi": "cho phép",
+     "ex": "The park does not permit fires."
+    }
+   ]
+  },
+  {
+   "id": "vb2:16",
+   "label": "OPPOSITE in meaning: chọn từ trái nghĩa nhất với phần gạch chân",
+   "q": "Most of the land is owned by <u>affluent</u> families.",
+   "o": [
+    "local",
+    "wealthy",
+    "large",
+    "needy"
+   ],
+   "g": [
+    "ở địa phương",
+    "giàu có",
+    "đông người",
+    "nghèo khó, túng thiếu"
+   ],
+   "a": 3,
+   "w": "affluent (giàu có) ≠ needy (nghèo khó). Impoverished trong vocab của bạn cũng trái nghĩa với affluent. Bẫy: wealthy đồng nghĩa.\nDịch: Phần lớn đất đai thuộc về các gia đình giàu có.",
+   "t": "affluent",
+   "vi": "giàu có, sung túc",
+   "syn": [
+    {
+     "w": "wealthy",
+     "pos": "adj",
+     "vi": "giàu có",
+     "ex": "The house belongs to a wealthy family."
+    },
+    {
+     "w": "well off",
+     "pos": "phrase",
+     "vi": "khá giả",
+     "ex": "Her parents are quite well off."
+    }
+   ],
+   "ant": [
+    {
+     "w": "needy",
+     "pos": "adj",
+     "vi": "nghèo khó, túng thiếu",
+     "ex": "The charity gives food to needy families."
+    }
+   ]
+  },
+  {
+   "id": "vb2:17",
+   "label": "OPPOSITE in meaning: chọn từ trái nghĩa nhất với phần gạch chân",
+   "q": "Few plants can survive in such <u>arid</u> conditions.",
+   "o": [
+    "hot",
+    "dry",
+    "humid",
+    "windy"
+   ],
+   "g": [
+    "nóng",
+    "khô",
+    "ẩm ướt",
+    "nhiều gió"
+   ],
+   "a": 2,
+   "w": "arid (khô cằn) ≠ humid (ẩm ướt). Humid là tính từ của humidity (độ ẩm). Bẫy: dry gần nghĩa với arid.\nDịch: Ít loài cây sống được trong điều kiện khô cằn như vậy.",
+   "t": "arid",
+   "vi": "khô cằn",
+   "syn": [
+    {
+     "w": "parched",
+     "pos": "adj",
+     "vi": "khô nẻ",
+     "ex": "The parched fields needed rain."
+    }
+   ],
+   "ant": [
+    {
+     "w": "humid",
+     "pos": "adj",
+     "vi": "ẩm ướt, nồm",
+     "ex": "Summers in Hanoi are hot and humid."
+    }
+   ]
+  },
+  {
+   "id": "vb2:18",
+   "label": "OPPOSITE in meaning: chọn từ trái nghĩa nhất với phần gạch chân",
+   "q": "The beach was still <u>pristine</u> when the first hotels were built.",
+   "o": [
+    "unspoilt",
+    "polluted",
+    "empty",
+    "narrow"
+   ],
+   "g": [
+    "còn nguyên sơ",
+    "ô nhiễm",
+    "vắng vẻ",
+    "hẹp"
+   ],
+   "a": 1,
+   "w": "pristine (nguyên sơ) ≠ polluted (ô nhiễm). Bẫy: unspoilt đồng nghĩa với pristine.\nDịch: Bãi biển vẫn còn nguyên sơ khi những khách sạn đầu tiên được xây.",
+   "t": "pristine",
+   "vi": "nguyên sơ, còn nguyên vẹn",
+   "syn": [
+    {
+     "w": "unspoilt",
+     "pos": "adj",
+     "vi": "còn nguyên sơ, chưa bị tàn phá",
+     "ex": "The island still has unspoilt beaches."
+    }
+   ],
+   "ant": [
+    {
+     "w": "polluted",
+     "pos": "adj",
+     "vi": "bị ô nhiễm",
+     "ex": "The river is too polluted to swim in."
+    }
+   ]
+  },
+  {
+   "id": "vb2:19",
+   "label": "OPPOSITE in meaning: chọn từ trái nghĩa nhất với phần gạch chân",
+   "q": "The airline has been <u>in the red</u> for three years.",
+   "o": [
+    "losing money",
+    "training pilots",
+    "cutting routes",
+    "making a profit"
+   ],
+   "g": [
+    "thua lỗ",
+    "đào tạo phi công",
+    "cắt giảm đường bay",
+    "có lãi"
+   ],
+   "a": 3,
+   "w": "in the red (thua lỗ, mắc nợ) ≠ making a profit (có lãi). Trái nghĩa cũng nói in the black. Bẫy: losing money đồng nghĩa.\nDịch: Hãng hàng không này đã thua lỗ suốt ba năm.",
+   "t": "in the red",
+   "vi": "đang nợ, thua lỗ",
+   "syn": [
+    {
+     "w": "lose money",
+     "pos": "phrase",
+     "vi": "thua lỗ",
+     "ex": "Many start-ups lose money in the first year."
+    }
+   ],
+   "ant": [
+    {
+     "w": "make a profit",
+     "pos": "phrase",
+     "vi": "có lãi",
+     "ex": "It took two years to make a profit."
+    },
+    {
+     "w": "in the black",
+     "pos": "idiom",
+     "vi": "có lãi, không mắc nợ",
+     "ex": "After years of losses, the firm is in the black."
+    }
+   ]
+  },
+  {
+   "id": "vb2:20",
+   "label": "OPPOSITE in meaning: chọn từ trái nghĩa nhất với phần gạch chân",
+   "q": "The farm still relies on <u>obsolete</u> machinery.",
+   "o": [
+    "up-to-date",
+    "outdated",
+    "expensive",
+    "heavy"
+   ],
+   "g": [
+    "hiện đại, cập nhật",
+    "lỗi thời",
+    "đắt tiền",
+    "nặng"
+   ],
+   "a": 0,
+   "w": "obsolete (lỗi thời) ≠ up-to-date (hiện đại). Bẫy: outdated đồng nghĩa với obsolete.\nDịch: Trang trại vẫn dựa vào máy móc lỗi thời.",
+   "t": "obsolete",
+   "vi": "lỗi thời, không còn dùng",
+   "syn": [
+    {
+     "w": "outdated",
+     "pos": "adj",
+     "vi": "lạc hậu, cũ kỹ",
+     "ex": "The hospital uses outdated equipment."
+    }
+   ],
+   "ant": [
+    {
+     "w": "up-to-date",
+     "pos": "adj",
+     "vi": "hiện đại, cập nhật",
+     "ex": "We need up-to-date information."
+    }
+   ]
+  }
+ ],
+ "cloze": {
+  "title": "Protecting the past",
+  "text": "Every year, ancient objects are stolen from tombs and ruins and sold abroad. Some of these artefacts date (21) ______ to a time long before writing was invented. Once they have been removed from the ground, archaeologists can no longer tell (22) ______ they were used, and part of a country's history is lost for ever.\n\nMany governments have (23) ______ strict laws against this trade. In Egypt, for example, anyone (24) ______ of smuggling antiquities can spend years in prison. However, the rules are difficult to (25) ______ because many sites are remote and there are too few guards. Some experts believe that local people should play a bigger (26) ______ in protecting their own heritage. When villagers earn money (27) ______ tourism, they have a good reason to (28) ______ the monuments rather than help the thieves.",
+  "vi": "Mỗi năm, nhiều cổ vật bị đánh cắp từ lăng mộ và phế tích rồi bán ra nước ngoài. Một số hiện vật có từ thời rất lâu trước khi chữ viết ra đời. Một khi chúng đã bị lấy khỏi lòng đất, các nhà khảo cổ không còn biết được chúng từng được dùng như thế nào, và một phần lịch sử của đất nước mất đi mãi mãi.\n\nNhiều chính phủ đã thông qua luật nghiêm khắc chống lại việc buôn bán này. Ở Ai Cập chẳng hạn, người bị kết tội buôn lậu cổ vật có thể phải ngồi tù nhiều năm. Tuy nhiên, các quy định này khó thực thi vì nhiều di chỉ ở nơi hẻo lánh và có quá ít người canh gác. Một số chuyên gia tin rằng người dân địa phương nên đóng vai trò lớn hơn trong việc bảo vệ di sản của chính họ. Khi dân làng kiếm được tiền từ du lịch, họ có lý do chính đáng để bảo tồn các di tích thay vì tiếp tay cho kẻ trộm.",
+  "items": [
+   {
+    "id": "vb2:21",
+    "label": "Chọn từ đúng cho ô đang tô trong bài",
+    "q": "(21)",
+    "o": [
+     "from",
+     "since",
+     "until",
+     "back"
+    ],
+    "a": 3,
+    "w": "date back to: có từ (một thời điểm trong quá khứ). Date from không đi kèm to: date from the fifth century.",
+    "g": [
+     "date from: có từ (không đi với to)",
+     "kể từ",
+     "cho tới",
+     "date back to: có từ thời…"
+    ]
+   },
+   {
+    "id": "vb2:22",
+    "label": "Chọn từ đúng cho ô đang tô trong bài",
+    "q": "(22)",
+    "o": [
+     "who",
+     "how",
+     "what",
+     "which"
+    ],
+    "a": 1,
+    "w": "tell how they were used: biết chúng được dùng như thế nào. Muốn dùng what phải có for ở cuối: what they were used for."
+   },
+   {
+    "id": "vb2:23",
+    "label": "Chọn từ đúng cho ô đang tô trong bài",
+    "q": "(23)",
+    "o": [
+     "told",
+     "held",
+     "passed",
+     "raised"
+    ],
+    "a": 2,
+    "w": "pass a law: thông qua một đạo luật.",
+    "g": [
+     "kể",
+     "tổ chức",
+     "thông qua",
+     "nâng lên, nêu ra"
+    ]
+   },
+   {
+    "id": "vb2:24",
+    "label": "Chọn từ đúng cho ô đang tô trong bài",
+    "q": "(24)",
+    "o": [
+     "arrested",
+     "convicted",
+     "charged",
+     "punished"
+    ],
+    "a": 1,
+    "w": "Chỉ convicted đi với of: be convicted of. Các từ kia: arrested for, charged with, punished for.",
+    "g": [
+     "bị bắt",
+     "bị kết tội",
+     "bị buộc tội",
+     "bị phạt"
+    ]
+   },
+   {
+    "id": "vb2:25",
+    "label": "Chọn từ đúng cho ô đang tô trong bài",
+    "q": "(25)",
+    "o": [
+     "enforce",
+     "reinforce",
+     "endorse",
+     "force"
+    ],
+    "a": 0,
+    "w": "enforce a rule: buộc mọi người tuân theo quy định.",
+    "g": [
+     "thực thi",
+     "củng cố, gia cố",
+     "tán thành, ủng hộ",
+     "ép buộc"
+    ]
+   },
+   {
+    "id": "vb2:26",
+    "label": "Chọn từ đúng cho ô đang tô trong bài",
+    "q": "(26)",
+    "o": [
+     "act",
+     "rule",
+     "role",
+     "step"
+    ],
+    "a": 2,
+    "w": "play a role in: đóng vai trò trong.",
+    "g": [
+     "hành động",
+     "quy tắc",
+     "vai trò",
+     "bước"
+    ]
+   },
+   {
+    "id": "vb2:27",
+    "label": "Chọn từ đúng cho ô đang tô trong bài",
+    "q": "(27)",
+    "o": [
+     "from",
+     "of",
+     "to",
+     "at"
+    ],
+    "a": 0,
+    "w": "earn money from something: kiếm tiền từ việc gì.",
+    "g": [
+     "từ",
+     "của",
+     "tới",
+     "ở"
+    ]
+   },
+   {
+    "id": "vb2:28",
+    "label": "Chọn từ đúng cho ô đang tô trong bài",
+    "q": "(28)",
+    "o": [
+     "reserve",
+     "deserve",
+     "observe",
+     "preserve"
+    ],
+    "a": 3,
+    "w": "preserve a monument: bảo tồn di tích. Bốn từ này viết gần giống nhau nhưng nghĩa khác hẳn.",
+    "g": [
+     "đặt trước, dành riêng",
+     "xứng đáng",
+     "quan sát",
+     "bảo tồn"
+    ]
+   }
+  ],
+  "rows": [
+   {
+    "t": "artefact",
+    "vi": "hiện vật, đồ tạo tác",
+    "syn": [
+     {
+      "w": "relic",
+      "pos": "noun",
+      "vi": "di vật, tàn tích",
+      "ex": "The museum bought a relic from the Roman period."
+     }
+    ],
+    "ant": []
+   },
+   {
+    "t": "convict",
+    "vi": "kết án",
+    "syn": [],
+    "ant": [
+     {
+      "w": "acquit",
+      "pos": "verb",
+      "vi": "tuyên trắng án",
+      "ex": "The court decided to acquit him."
+     }
+    ],
+    "from": "vb2:24"
+   },
+   {
+    "t": "enforce",
+    "vi": "thực thi (pháp luật)",
+    "syn": [
+     {
+      "w": "implement",
+      "pos": "verb",
+      "vi": "thi hành, áp dụng",
+      "ex": "The council will implement the new rules in May."
+     }
+    ],
+    "ant": [],
+    "from": "vb2:25"
+   },
+   {
+    "t": "heritage",
+    "vi": "di sản",
+    "syn": [
+     {
+      "w": "legacy",
+      "pos": "noun",
+      "vi": "di sản để lại",
+      "ex": "The old town is a legacy of the French period."
+     }
+    ],
+    "ant": []
+   },
+   {
+    "t": "preserve",
+    "vi": "bảo tồn, giữ gìn",
+    "syn": [
+     {
+      "w": "look after",
+      "pos": "phrase",
+      "vi": "chăm sóc, giữ gìn",
+      "ex": "Volunteers look after the old temple."
+     },
+     {
+      "w": "protect",
+      "pos": "verb",
+      "vi": "bảo vệ",
+      "ex": "We must protect our historic buildings."
+     }
+    ],
+    "ant": [],
+    "from": "vb2:28"
+   }
+  ]
+ },
+ "summary": {
+  "passageTitle": "Flowers among the crops",
+  "passage": [
+   [
+    "A",
+    "For much of the twentieth century, farmers in many countries were encouraged to use every corner of their land. Hedges were pulled up, meadows were ploughed and a single crop often stretched as far as the eye could see. Crop yields rose, but the insects that had lived beside the fields began to dwindle. The loss was more serious than it seemed. According to a review published in 2007, about three quarters of the world's leading food crops rely, at least in part, on animals such as bees for pollination."
+   ],
+   [
+    "B",
+    "One answer is surprisingly simple: to sow strips of wild flowers and grasses along the edges of fields. It is easy to assume that giving up arable land must mean a poorer harvest. A six-year experiment on a commercial farm in central England put that assumption to the test. Up to 8 per cent of the land was taken out of production and turned into habitat for wildlife. Total output did not fall, because the land that was still farmed produced more than usual, and for some crops the total even rose."
+   ],
+   [
+    "C",
+    "The strips help in two ways. They provide food for pollinating insects, and they shelter the predators that hunt crop pests. In a Swiss study published in 2015, wheat fields beside specially chosen flowers suffered 61 per cent less damage from a common beetle than ordinary fields. The researchers described the strips as a viable alternative to insecticides, the pesticides used to kill insects."
+   ],
+   [
+    "D",
+    "There is a financial argument as well. Seeds and preparation cost money, and it may take several years for the flowers to have any effect. On blueberry farms in Michigan, in the United States, fields next to wild flowers eventually produced more and heavier berries. By the fourth year, the extra revenue was greater than the cost of sowing and looking after the strips."
+   ],
+   [
+    "E",
+    "Flower strips are not a cure for everything. They cannot replace a lost wetland or an old meadow, and many farmers still depend on government subsidies to pay for them during the early years. Nevertheless, the evidence suggests that leaving a little space for nature can make a farm more sustainable and, in the long run, more profitable."
+   ]
+  ],
+  "title": "How wild flowers help farmers",
+  "text": "Most of the world's major food crops depend to some degree on [29]. An English experiment showed that setting land aside for wildlife did not result in [30]. The strips also provide shelter for the [31] of insects that eat crops, and a study in Switzerland suggested that farmers could use them instead of [32]. On blueberry farms in the United States, the strips brought in [33] after about four years, although many growers need [34] at the beginning.",
+  "box": [
+   {
+    "t": "regular rainfall",
+    "vi": "lượng mưa đều đặn"
+   },
+   {
+    "t": "natural enemies",
+    "vi": "thiên địch"
+   },
+   {
+    "t": "higher prices",
+    "vi": "giá cao hơn"
+   },
+   {
+    "t": "state support",
+    "vi": "hỗ trợ của nhà nước"
+   },
+   {
+    "t": "visiting insects",
+    "vi": "côn trùng ghé tới"
+   },
+   {
+    "t": "favourite plants",
+    "vi": "loại cây ưa thích"
+   },
+   {
+    "t": "chemical sprays",
+    "vi": "thuốc phun hóa học"
+   },
+   {
+    "t": "foreign visitors",
+    "vi": "khách nước ngoài"
+   },
+   {
+    "t": "smaller harvests",
+    "vi": "vụ thu hoạch kém hơn"
+   },
+   {
+    "t": "modern machinery",
+    "vi": "máy móc hiện đại"
+   },
+   {
+    "t": "extra income",
+    "vi": "thu nhập thêm"
+   }
+  ],
+  "questions": [
+   {
+    "n": 29,
+    "text": "Most of the world's major food crops depend to some degree on visiting insects.",
+    "answer": "visiting insects",
+    "evidence": "about three quarters of the world's leading food crops rely, at least in part, on animals such as bees for pollination",
+    "evidence_vi": "Theo một bài tổng quan công bố năm 2007, khoảng ba phần tư số cây lương thực hàng đầu thế giới phụ thuộc, ít nhất là một phần, vào động vật như ong để thụ phấn.",
+    "keys": [
+     [
+      "Most of the world's major food crops",
+      "about three quarters of the world's leading food crops"
+     ],
+     [
+      "depend to some degree on",
+      "rely, at least in part, on"
+     ],
+     [
+      "visiting insects",
+      "animals such as bees"
+     ]
+    ],
+    "explain_vi": "rely on = depend on, at least in part = to some degree. Ong thụ phấn khi ghé từng bông hoa, nên animals such as bees = visiting insects. Bài không nói tới regular rainfall."
+   },
+   {
+    "n": 30,
+    "text": "An English experiment showed that setting land aside for wildlife did not result in smaller harvests.",
+    "answer": "smaller harvests",
+    "evidence": "Up to 8 per cent of the land was taken out of production and turned into habitat for wildlife. Total output did not fall",
+    "evidence_vi": "Có tới 8% diện tích đất được ngừng canh tác và chuyển thành nơi sống cho động vật hoang dã. Tổng sản lượng không giảm, vì phần đất còn canh tác cho năng suất cao hơn bình thường, và với một số cây trồng, tổng sản lượng thậm chí còn tăng.",
+    "keys": [
+     [
+      "setting land aside for wildlife",
+      "taken out of production and turned into habitat for wildlife"
+     ],
+     [
+      "did not result in smaller harvests",
+      "Total output did not fall"
+     ]
+    ],
+    "explain_vi": "output did not fall (sản lượng không giảm) = did not result in smaller harvests. Chú ý câu tóm tắt đã có sẵn not."
+   },
+   {
+    "n": 31,
+    "text": "The strips also provide shelter for the natural enemies of insects that eat crops, and a study in Switzerland suggested that farmers could use them instead of chemical sprays.",
+    "answer": "natural enemies",
+    "evidence": "they shelter the predators that hunt crop pests",
+    "evidence_vi": "Chúng cung cấp thức ăn cho côn trùng thụ phấn và làm nơi trú cho các loài săn mồi chuyên bắt sâu hại cây trồng.",
+    "keys": [
+     [
+      "provide shelter for",
+      "shelter"
+     ],
+     [
+      "natural enemies",
+      "predators"
+     ],
+     [
+      "insects that eat crops",
+      "crop pests"
+     ]
+    ],
+    "explain_vi": "predators that hunt crop pests (loài săn sâu hại) = natural enemies of insects that eat crops."
+   },
+   {
+    "n": 32,
+    "text": "The strips also provide shelter for the natural enemies of insects that eat crops, and a study in Switzerland suggested that farmers could use them instead of chemical sprays.",
+    "answer": "chemical sprays",
+    "evidence": "a viable alternative to insecticides, the pesticides used to kill insects",
+    "evidence_vi": "Các nhà nghiên cứu mô tả những dải hoa này là giải pháp khả thi thay cho thuốc diệt côn trùng.",
+    "keys": [
+     [
+      "could use them instead of",
+      "a viable alternative to"
+     ],
+     [
+      "chemical sprays",
+      "insecticides"
+     ]
+    ],
+    "explain_vi": "alternative to (thay cho) = instead of; insecticides (thuốc diệt côn trùng) là một loại chemical sprays."
+   },
+   {
+    "n": 33,
+    "text": "On blueberry farms in the United States, the strips brought in extra income after about four years, although many growers need state support at the beginning.",
+    "answer": "extra income",
+    "evidence": "By the fourth year, the extra revenue was greater than the cost of sowing and looking after the strips",
+    "evidence_vi": "Đến năm thứ tư, doanh thu tăng thêm đã lớn hơn chi phí gieo trồng và chăm sóc các dải hoa.",
+    "keys": [
+     [
+      "extra income",
+      "extra revenue"
+     ],
+     [
+      "after about four years",
+      "By the fourth year"
+     ]
+    ],
+    "explain_vi": "revenue (doanh thu) = income. Foreign visitors (khách nước ngoài) là bẫy: bài không nhắc tới du lịch."
+   },
+   {
+    "n": 34,
+    "text": "On blueberry farms in the United States, the strips brought in extra income after about four years, although many growers need state support at the beginning.",
+    "answer": "state support",
+    "evidence": "many farmers still depend on government subsidies to pay for them during the early years",
+    "evidence_vi": "Chúng không thể thay thế một vùng đất ngập nước đã mất hay một đồng cỏ lâu đời, và nhiều nông dân vẫn phải dựa vào trợ cấp của chính phủ để chi trả trong những năm đầu.",
+    "keys": [
+     [
+      "many growers need",
+      "many farmers still depend on"
+     ],
+     [
+      "state support",
+      "government subsidies"
+     ],
+     [
+      "at the beginning",
+      "during the early years"
+     ]
+    ],
+    "explain_vi": "government subsidies (trợ cấp của chính phủ) = state support; the early years = at the beginning."
+   }
+  ],
+  "rows": [
+   {
+    "t": "output",
+    "vi": "sản lượng",
+    "syn": [
+     {
+      "w": "production",
+      "pos": "noun",
+      "vi": "sản lượng; việc sản xuất",
+      "ex": "Rice production rose last year."
+     }
+    ],
+    "ant": [],
+    "from": "vb2:30"
+   },
+   {
+    "t": "predator",
+    "vi": "động vật săn mồi",
+    "syn": [
+     {
+      "w": "natural enemy",
+      "pos": "phrase",
+      "vi": "thiên địch, kẻ thù tự nhiên",
+      "ex": "The owl is the natural enemy of the mouse."
+     }
+    ],
+    "ant": [],
+    "from": "vb2:31"
+   },
+   {
+    "t": "pesticide",
+    "vi": "thuốc trừ sâu",
+    "syn": [
+     {
+      "w": "chemical spray",
+      "pos": "phrase",
+      "vi": "thuốc phun hóa học",
+      "ex": "A chemical spray killed the weeds."
+     }
+    ],
+    "ant": [],
+    "from": "vb2:32"
+   },
+   {
+    "t": "revenue",
+    "vi": "doanh thu",
+    "syn": [
+     {
+      "w": "income",
+      "pos": "noun",
+      "vi": "thu nhập",
+      "ex": "Tourism is the main source of income."
+     }
+    ],
+    "ant": [],
+    "from": "vb2:33"
+   },
+   {
+    "t": "subsidy",
+    "vi": "tiền trợ cấp",
+    "syn": [
+     {
+      "w": "financial support",
+      "pos": "phrase",
+      "vi": "hỗ trợ tài chính",
+      "ex": "The state offers financial support to farmers."
+     }
+    ],
+    "ant": [],
+    "from": "vb2:34"
+   },
+   {
+    "t": "dwindle",
+    "vi": "giảm dần, thu nhỏ lại",
+    "syn": [
+     {
+      "w": "diminish",
+      "pos": "verb",
+      "vi": "giảm bớt",
+      "ex": "The number of bees continues to diminish."
+     }
+    ],
+    "ant": []
+   },
+   {
+    "t": "viable",
+    "vi": "khả thi, có thể tồn tại được",
+    "syn": [
+     {
+      "w": "workable",
+      "pos": "adj",
+      "vi": "khả thi, làm được",
+      "ex": "We need a workable plan."
+     }
+    ],
+    "ant": []
+   }
+  ],
+  "vocab": [
+   {
+    "w": "meadow",
+    "vi": "đồng cỏ"
+   },
+   {
+    "w": "plough",
+    "vi": "cày; cái cày"
+   },
+   {
+    "w": "crop yield",
+    "vi": "sản lượng cây trồng"
+   },
+   {
+    "w": "dwindle",
+    "vi": "giảm dần, thu nhỏ lại"
+   },
+   {
+    "w": "pollinate",
+    "vi": "thụ phấn"
+   },
+   {
+    "w": "sow",
+    "vi": "gieo hạt"
+   },
+   {
+    "w": "arable",
+    "vi": "(đất) trồng trọt được"
+   },
+   {
+    "w": "harvest",
+    "vi": "vụ thu hoạch; thu hoạch"
+   },
+   {
+    "w": "assumption",
+    "vi": "giả định, điều cho là đúng"
+   },
+   {
+    "w": "wildlife",
+    "vi": "động vật hoang dã"
+   },
+   {
+    "w": "output",
+    "vi": "sản lượng"
+   },
+   {
+    "w": "predator",
+    "vi": "động vật săn mồi"
+   },
+   {
+    "w": "pest",
+    "vi": "sâu bệnh, loài gây hại"
+   },
+   {
+    "w": "pesticide",
+    "vi": "thuốc trừ sâu"
+   },
+   {
+    "w": "viable",
+    "vi": "khả thi, có thể tồn tại được"
+   },
+   {
+    "w": "revenue",
+    "vi": "doanh thu"
+   },
+   {
+    "w": "cure",
+    "vi": "chữa khỏi; trong bài: phương thuốc"
+   },
+   {
+    "w": "wetland",
+    "vi": "vùng đất ngập nước"
+   },
+   {
+    "w": "subsidy",
+    "vi": "tiền trợ cấp"
+   },
+   {
+    "w": "sustainable",
+    "vi": "bền vững"
+   },
+   {
+    "w": "profitable",
+    "vi": "có lợi nhuận, sinh lời"
+   }
+  ]
+ }
+}

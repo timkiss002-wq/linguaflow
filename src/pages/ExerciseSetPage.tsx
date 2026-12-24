@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import set1 from '../../content/exercise-sets/set-1.json';
 import set2 from '../../content/exercise-sets/set-2.json';
 import { PageHeader } from '@/components/PageHeader';
@@ -6,32 +7,46 @@ import { Button } from '@/components/ui/button';
 import { McqRunner } from '@/features/daily/McqRunner';
 import { GrammarRetry } from '@/features/exercise/GrammarRetry';
 import { weakRules } from '@/features/exercise/review';
+import { VocabSetView } from '@/features/vocab-context/VocabSetView';
 import { readWrong } from '@/lib/practice-daily';
 import { practiceOf, savePractice } from '@/lib/practice/results';
+import { VOCAB_SETS, setSize } from '@/lib/vocab-context';
 
 const SETS = [
   { id: 'set-1', title: 'Đề 1', parts: set1.parts },
   { id: 'set-2', title: 'Đề 2', parts: set2.parts },
 ];
 
-/** /bai-tap — mixed sets (grammar, synonyms/antonyms, cloze, short reading) that can be done at any time. */
+/**
+ * /bai-tap — mixed sets (grammar, synonyms/antonyms, cloze, short reading) and "Ôn từ" sets (the learner's own words in
+ * context, with their paraphrases) that can be done at any time. ?de=on-tu-1 opens a set directly.
+ */
 export default function ExerciseSetPage() {
-  const [setId, setSetId] = useState(SETS[0]!.id);
+  const [params, setParams] = useSearchParams();
   const [partId, setPartId] = useState(SETS[0]!.parts[0]!.id);
   const [retry, setRetry] = useState(false);
   const [, setFinished] = useState(0);
   const weakCount = weakRules(readWrong()).length;
-  const set = SETS.find((s) => s.id === setId)!;
+  const vocabSet = VOCAB_SETS.find((s) => s.id === params.get('de'));
+  const set = SETS.find((s) => s.id === params.get('de')) ?? SETS[0]!;
+  const setId = vocabSet?.id ?? set.id;
   const part = set.parts.find((p) => p.id === partId)!;
   const taskId = `bai-tap:${set.id}:${part.id}`;
   const best = practiceOf(taskId);
 
   return (
     <div className="space-y-5 pb-6">
-      <PageHeader title="Bài tập tổng hợp" description="Mỗi đề 32 câu: ngữ pháp, từ vựng, điền từ và đọc hiểu. Cần đúng ngay lần đầu ≥ 50%; chưa đạt thì chỉ làm lại câu sai." />
+      <PageHeader
+        title="Bài tập tổng hợp"
+        description={
+          vocabSet && !retry
+            ? `${vocabSet.title}: ${setSize(vocabSet)} câu dùng từ trong vocab của bạn (${vocabSet.theme.toLowerCase()}). Cần đúng ngay lần đầu ≥ 50%; chưa đạt thì chỉ làm lại câu sai.`
+            : 'Mỗi đề 32 câu: ngữ pháp, từ vựng, điền từ và đọc hiểu. Cần đúng ngay lần đầu ≥ 50%; chưa đạt thì chỉ làm lại câu sai.'
+        }
+      />
       <div className="flex flex-wrap gap-2" role="group" aria-label="Chọn đề">
-        {SETS.map((s) => (
-          <Button key={s.id} variant={!retry && s.id === setId ? 'secondary' : 'ghost'} aria-pressed={!retry && s.id === setId} onClick={() => { setRetry(false); setSetId(s.id); }}>
+        {[...SETS, ...VOCAB_SETS].map((s) => (
+          <Button key={s.id} variant={!retry && s.id === setId ? 'secondary' : 'ghost'} aria-pressed={!retry && s.id === setId} onClick={() => { setRetry(false); setParams({ de: s.id }, { replace: true }); }}>
             {s.title}
           </Button>
         ))}
@@ -41,6 +56,8 @@ export default function ExerciseSetPage() {
       </div>
       {retry ? (
         <GrammarRetry />
+      ) : vocabSet ? (
+        <VocabSetView key={vocabSet.id} set={vocabSet} />
       ) : (
         <>
           <div className="flex flex-wrap gap-2" role="group" aria-label="Chọn phần">

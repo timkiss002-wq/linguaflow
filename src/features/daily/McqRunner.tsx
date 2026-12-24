@@ -6,6 +6,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Progress } from '@/components/ui/progress';
 import { recordAnswer, type Mcq } from '@/lib/practice-daily';
 import { cn } from '@/lib/utils';
+import { Stem } from './Stem';
 
 const PASS = 0.5;
 const LETTERS = ['A', 'B', 'C', 'D'];
@@ -13,8 +14,23 @@ const LETTERS = ['A', 'B', 'C', 'D'];
 /**
  * Multiple choice, one question at a time: pick an option (or press 1–4 / A–D), see right or wrong with the reason,
  * go on. The first round is scored; under 50 % only the questions answered wrong are done again, until right.
+ * `onStep` follows the question on screen (null on the result) — for a text beside it whose gaps fill in.
  */
-export function McqRunner({ items, onFinish, extra, doneText = 'Đạt yêu cầu — đã xong bài hôm nay.', exam = false }: { items: Mcq[]; onFinish: (score: number, total: number, passed: boolean) => void; extra?: ReactNode; doneText?: string; exam?: boolean }) {
+export function McqRunner({
+  items,
+  onFinish,
+  onStep,
+  extra,
+  doneText = 'Đạt yêu cầu — đã xong bài hôm nay.',
+  exam = false,
+}: {
+  items: Mcq[];
+  onFinish: (score: number, total: number, passed: boolean) => void;
+  onStep?: (id: string | null, answered: boolean) => void;
+  extra?: ReactNode;
+  doneText?: string;
+  exam?: boolean;
+}) {
   const [order, setOrder] = useState(() => items.map((_, i) => i));
   const [pos, setPos] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
@@ -36,6 +52,11 @@ export function McqRunner({ items, onFinish, extra, doneText = 'Đạt yêu cầ
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [done]);
 
+  useEffect(() => {
+    onStep?.(done ? null : item!.id, picked !== null);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [done, pos, picked]);
+
   const choose = (k: number) => {
     if (picked !== null || !item) return;
     setPicked(k);
@@ -55,7 +76,12 @@ export function McqRunner({ items, onFinish, extra, doneText = 'Đạt yêu cầ
       if (done || (e.target as HTMLElement)?.tagName === 'INPUT') return;
       const n = '1234'.indexOf(e.key) >= 0 ? '1234'.indexOf(e.key) : 'abcd'.indexOf(e.key.toLowerCase());
       if (picked === null && n >= 0 && item && n < item.o.length) choose(n);
-      else if (picked !== null && e.key === 'Enter') next();
+      else if (picked !== null && e.key === 'Enter' && !(e.target as HTMLElement)?.closest?.('a, button')) {
+        // a focused button (usually "Câu tiếp") presses itself; without this, the same key press would also press
+        // "Làm lại" on the result that has just appeared, and the result would never be seen
+        e.preventDefault();
+        next();
+      }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
@@ -98,7 +124,7 @@ export function McqRunner({ items, onFinish, extra, doneText = 'Đạt yêu cầ
                 first[i] === false ? (
                   <li key={m.id} className="space-y-0.5 px-3 py-2">
                     <p className="font-medium" lang="en">
-                      {m.q}
+                      <Stem text={m.q} />
                     </p>
                     <p>
                       Đáp án: <b lang="en">{m.o[m.a]}</b>
@@ -119,7 +145,7 @@ export function McqRunner({ items, onFinish, extra, doneText = 'Đạt yêu cầ
       <div>
         <div className="mb-1 flex justify-between gap-2 text-sm text-muted-foreground">
           <span>{round > 1 ? 'Làm lại câu sai' : item!.label}</span>
-          <span className="tabular-nums">
+          <span className="shrink-0 tabular-nums">
             Câu {pos + 1}/{order.length}
           </span>
         </div>
@@ -129,7 +155,7 @@ export function McqRunner({ items, onFinish, extra, doneText = 'Đạt yêu cầ
         <CardContent className="space-y-5 pt-6">
           {round > 1 && <p className="text-xs font-medium text-muted-foreground">{item!.label}</p>}
           <p className="text-xl font-semibold leading-snug sm:text-2xl" lang="en" data-testid="mcq-question">
-            {item!.q}
+            <Stem text={item!.q} />
           </p>
           <div className="grid gap-2 sm:grid-cols-2" role="group" aria-label="Các lựa chọn">
             {item!.o.map((o, k) => {
@@ -143,6 +169,7 @@ export function McqRunner({ items, onFinish, extra, doneText = 'Đạt yêu cầ
                   disabled={picked !== null}
                   className={cn(
                     'flex min-h-14 items-center gap-3 rounded-xl border px-4 py-2.5 text-left font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
+                    item!.g && 'min-h-[4.25rem]', // room for the meaning, so nothing jumps when it appears
                     state === 'idle' && 'bg-card hover:border-primary/50 hover:bg-accent/60',
                     state === 'right' && 'border-success bg-success/10 text-foreground',
                     state === 'wrong' && 'border-destructive bg-destructive/10 text-foreground',
@@ -153,7 +180,10 @@ export function McqRunner({ items, onFinish, extra, doneText = 'Đạt yêu cầ
                   <span className={cn('flex size-7 shrink-0 items-center justify-center rounded-md text-xs font-bold', state === 'right' ? 'bg-success text-success-foreground' : state === 'wrong' ? 'bg-destructive text-destructive-foreground' : 'bg-muted text-muted-foreground')}>
                     {LETTERS[k]}
                   </span>
-                  <span lang="en">{o}</span>
+                  <span className="min-w-0">
+                    <span lang="en">{o}</span>
+                    {picked !== null && item!.g?.[k] && <span className="block text-sm font-normal text-muted-foreground">{item!.g[k]}</span>}
+                  </span>
                 </button>
               );
             })}

@@ -1,0 +1,1418 @@
+{
+ "_note": "Vocabulary in context, written for LinguaFlow from the learner's own list (content/roadmap/vocab.json). Studies named in the passage: Steel 2007 (doi 10.1037/0033-2909.133.1.65), Gustavson et al. 2014 (doi 10.1177/0956797614526260), Sirois & Pychyl 2013 (doi 10.1111/spc3.12011), Wohl et al. 2010 (doi 10.1016/j.paid.2010.01.029).",
+ "id": "on-tu-1",
+ "title": "Ôn từ 1",
+ "theme": "Tâm lý, học tập, công việc, sức khỏe",
+ "closest": [
+  {
+   "id": "vb1:1",
+   "label": "CLOSEST in meaning: chọn từ gần nghĩa nhất với phần gạch chân",
+   "q": "Learning to <u>cope with</u> pressure is part of any demanding job.",
+   "o": [
+    "handle",
+    "avoid",
+    "increase",
+    "measure"
+   ],
+   "g": [
+    "xử lý, xoay xở với",
+    "né tránh",
+    "làm tăng",
+    "đo lường"
+   ],
+   "a": 0,
+   "w": "cope with pressure = handle pressure: đối phó, xoay xở với áp lực.\nDịch: Học cách đối phó với áp lực là một phần của mọi công việc đòi hỏi cao.",
+   "t": "cope with",
+   "vi": "đối phó, xoay xở với",
+   "syn": [
+    {
+     "w": "handle",
+     "pos": "verb",
+     "vi": "xử lý, giải quyết",
+     "ex": "He can handle difficult customers calmly."
+    },
+    {
+     "w": "deal with",
+     "pos": "phrase",
+     "vi": "đối phó, giải quyết",
+     "ex": "We need a better way to deal with complaints."
+    }
+   ],
+   "ant": []
+  },
+  {
+   "id": "vb1:2",
+   "label": "CLOSEST in meaning: chọn từ gần nghĩa nhất với phần gạch chân",
+   "q": "For most first-year students, speaking in front of two hundred people is <u>daunting</u>.",
+   "o": [
+    "intimidating",
+    "tiring",
+    "rewarding",
+    "routine"
+   ],
+   "g": [
+    "đáng sợ, khiến người ta e ngại",
+    "mệt mỏi",
+    "đáng công, bõ công",
+    "quen thuộc, lặp lại"
+   ],
+   "a": 0,
+   "w": "daunting = intimidating: khiến người ta nản lòng, e ngại vì quá khó.\nDịch: Với phần lớn sinh viên năm nhất, nói trước hai trăm người là điều đáng sợ.",
+   "t": "daunting",
+   "vi": "gây nản lòng, đáng sợ",
+   "syn": [
+    {
+     "w": "intimidating",
+     "pos": "adj",
+     "vi": "đáng sợ, khiến người ta e ngại",
+     "ex": "The interview room felt cold and intimidating."
+    },
+    {
+     "w": "overwhelming",
+     "pos": "adj",
+     "vi": "quá sức, gây choáng ngợp",
+     "ex": "The amount of work was overwhelming."
+    }
+   ],
+   "ant": []
+  },
+  {
+   "id": "vb1:3",
+   "label": "CLOSEST in meaning: chọn từ gần nghĩa nhất với phần gạch chân",
+   "q": "Patients need to feel that their nurse is <u>competent</u>.",
+   "o": [
+    "cautious",
+    "cheerful",
+    "capable",
+    "popular"
+   ],
+   "g": [
+    "thận trọng",
+    "vui vẻ",
+    "có năng lực",
+    "được yêu mến"
+   ],
+   "a": 2,
+   "w": "competent = capable: có đủ năng lực để làm tốt việc.\nDịch: Bệnh nhân cần cảm thấy y tá của mình có năng lực.",
+   "t": "competent",
+   "vi": "có năng lực, thành thạo",
+   "syn": [
+    {
+     "w": "capable",
+     "pos": "adj",
+     "vi": "có năng lực, có khả năng",
+     "ex": "She is a very capable manager."
+    },
+    {
+     "w": "skilled",
+     "pos": "adj",
+     "vi": "lành nghề, có kỹ năng",
+     "ex": "The hospital needs more skilled nurses."
+    }
+   ],
+   "ant": []
+  },
+  {
+   "id": "vb1:4",
+   "label": "CLOSEST in meaning: chọn từ gần nghĩa nhất với phần gạch chân",
+   "q": "Curiosity is a <u>trait</u> shared by most good researchers.",
+   "o": [
+    "duty",
+    "weakness",
+    "hobby",
+    "characteristic"
+   ],
+   "g": [
+    "nhiệm vụ",
+    "điểm yếu",
+    "sở thích",
+    "đặc điểm, nét tính cách"
+   ],
+   "a": 3,
+   "w": "trait = characteristic: nét riêng trong tính cách của một người.\nDịch: Tò mò là nét tính cách chung của phần lớn nhà nghiên cứu giỏi.",
+   "t": "trait",
+   "vi": "nét tính cách, đặc điểm",
+   "syn": [
+    {
+     "w": "characteristic",
+     "pos": "noun",
+     "vi": "đặc điểm, nét đặc trưng",
+     "ex": "Kindness is a characteristic of good teachers."
+    },
+    {
+     "w": "quality",
+     "pos": "noun",
+     "vi": "phẩm chất; chất lượng",
+     "ex": "Honesty is a quality that I admire."
+    }
+   ],
+   "ant": []
+  },
+  {
+   "id": "vb1:5",
+   "label": "CLOSEST in meaning: chọn từ gần nghĩa nhất với phần gạch chân",
+   "q": "Even one night without sleep can <u>impair</u> your memory.",
+   "o": [
+    "train",
+    "weaken",
+    "protect",
+    "sharpen"
+   ],
+   "g": [
+    "rèn luyện",
+    "làm yếu đi",
+    "bảo vệ",
+    "làm nhạy bén hơn"
+   ],
+   "a": 1,
+   "w": "impair memory = weaken memory: làm trí nhớ kém đi.\nDịch: Chỉ một đêm không ngủ cũng có thể làm suy giảm trí nhớ của bạn.",
+   "t": "impair",
+   "vi": "làm suy giảm",
+   "syn": [
+    {
+     "w": "weaken",
+     "pos": "verb",
+     "vi": "làm yếu đi",
+     "ex": "A long illness can weaken the heart."
+    },
+    {
+     "w": "damage",
+     "pos": "verb",
+     "vi": "gây tổn hại",
+     "ex": "Loud music can damage your hearing."
+    }
+   ],
+   "ant": [
+    {
+     "w": "sharpen",
+     "pos": "verb",
+     "vi": "mài sắc; làm nhạy bén hơn",
+     "ex": "Chess can sharpen your mind."
+    }
+   ]
+  },
+  {
+   "id": "vb1:6",
+   "label": "CLOSEST in meaning: chọn từ gần nghĩa nhất với phần gạch chân",
+   "q": "She <u>burned the midnight oil</u> to finish her dissertation.",
+   "o": [
+    "worked late into the night",
+    "skipped several lectures",
+    "asked for extra time",
+    "hired a private tutor"
+   ],
+   "g": [
+    "làm việc tới khuya",
+    "bỏ vài buổi học",
+    "xin thêm thời gian",
+    "thuê gia sư riêng"
+   ],
+   "a": 0,
+   "w": "burn the midnight oil = work late into the night: thức khuya để học hoặc làm việc.\nDịch: Cô ấy thức khuya làm việc để hoàn thành luận văn.",
+   "t": "burn the midnight oil",
+   "vi": "thức khuya học hoặc làm việc",
+   "syn": [
+    {
+     "w": "work late into the night",
+     "pos": "phrase",
+     "vi": "làm việc tới khuya",
+     "ex": "Many nurses work late into the night."
+    },
+    {
+     "w": "stay up late",
+     "pos": "phrase",
+     "vi": "thức khuya",
+     "ex": "Do not stay up late before an exam."
+    }
+   ],
+   "ant": []
+  },
+  {
+   "id": "vb1:7",
+   "label": "CLOSEST in meaning: chọn từ gần nghĩa nhất với phần gạch chân",
+   "q": "Good training helps the company <u>retain</u> its best staff.",
+   "o": [
+    "reward",
+    "hold on to",
+    "dismiss",
+    "recruit"
+   ],
+   "g": [
+    "khen thưởng",
+    "giữ lại, giữ chân",
+    "sa thải",
+    "tuyển dụng"
+   ],
+   "a": 1,
+   "w": "retain staff = hold on to staff: giữ chân nhân viên. Khi nói về kiến thức, retain nghĩa là ghi nhớ.\nDịch: Đào tạo tốt giúp công ty giữ chân những nhân viên giỏi nhất.",
+   "t": "retain",
+   "vi": "ghi nhớ; giữ lại",
+   "syn": [
+    {
+     "w": "hold on to",
+     "pos": "phrase",
+     "vi": "giữ lại, không để mất",
+     "ex": "Small firms struggle to hold on to skilled workers."
+    }
+   ],
+   "ant": []
+  },
+  {
+   "id": "vb1:8",
+   "label": "CLOSEST in meaning: chọn từ gần nghĩa nhất với phần gạch chân",
+   "q": "Some scientists believe that our fear of snakes is <u>innate</u>.",
+   "o": [
+    "learned",
+    "harmful",
+    "temporary",
+    "inborn"
+   ],
+   "g": [
+    "do học mà có",
+    "có hại",
+    "tạm thời",
+    "bẩm sinh"
+   ],
+   "a": 3,
+   "w": "innate = inborn: có sẵn từ khi sinh ra. Bẫy: learned (do học mà có) là từ trái nghĩa.\nDịch: Một số nhà khoa học tin rằng nỗi sợ rắn của chúng ta là bẩm sinh.",
+   "t": "innate",
+   "vi": "bẩm sinh",
+   "syn": [
+    {
+     "w": "inborn",
+     "pos": "adj",
+     "vi": "bẩm sinh",
+     "ex": "She has an inborn talent for music."
+    },
+    {
+     "w": "natural",
+     "pos": "adj",
+     "vi": "tự nhiên; bẩm sinh",
+     "ex": "He has a natural gift for languages."
+    }
+   ],
+   "ant": [
+    {
+     "w": "learned",
+     "pos": "adj",
+     "vi": "do học mà có",
+     "ex": "Fear of dogs is often a learned behaviour."
+    }
+   ]
+  },
+  {
+   "id": "vb1:9",
+   "label": "CLOSEST in meaning: chọn từ gần nghĩa nhất với phần gạch chân",
+   "q": "Older people are more <u>susceptible</u> to infections.",
+   "o": [
+    "allergic",
+    "vulnerable",
+    "resistant",
+    "accustomed"
+   ],
+   "g": [
+    "dị ứng",
+    "dễ bị tổn thương, dễ mắc",
+    "có sức đề kháng",
+    "quen với"
+   ],
+   "a": 1,
+   "w": "susceptible to infections = vulnerable to infections: dễ bị nhiễm bệnh. Bẫy: resistant to là từ trái nghĩa.\nDịch: Người lớn tuổi dễ bị nhiễm bệnh hơn.",
+   "t": "susceptible",
+   "vi": "dễ mắc phải, dễ bị ảnh hưởng",
+   "syn": [
+    {
+     "w": "vulnerable",
+     "pos": "adj",
+     "vi": "dễ bị tổn thương, dễ mắc phải",
+     "ex": "Young children are vulnerable to this disease."
+    },
+    {
+     "w": "at risk of",
+     "pos": "phrase",
+     "vi": "có nguy cơ bị",
+     "ex": "Smokers are at risk of heart disease."
+    }
+   ],
+   "ant": [
+    {
+     "w": "resistant",
+     "pos": "adj",
+     "vi": "kháng lại, có sức đề kháng",
+     "ex": "Some bacteria are resistant to drugs."
+    }
+   ]
+  },
+  {
+   "id": "vb1:10",
+   "label": "CLOSEST in meaning: chọn từ gần nghĩa nhất với phần gạch chân",
+   "q": "A small bonus can be a powerful <u>incentive</u> for sales staff.",
+   "o": [
+    "surprise",
+    "target",
+    "motivation",
+    "punishment"
+   ],
+   "g": [
+    "điều bất ngờ",
+    "chỉ tiêu",
+    "động lực",
+    "hình phạt"
+   ],
+   "a": 2,
+   "w": "incentive = motivation: thứ thúc đẩy người ta cố gắng hơn.\nDịch: Một khoản thưởng nhỏ có thể là động lực mạnh cho nhân viên bán hàng.",
+   "t": "incentive",
+   "vi": "động lực, sự khuyến khích",
+   "syn": [
+    {
+     "w": "motivation",
+     "pos": "noun",
+     "vi": "động lực",
+     "ex": "Praise gives children the motivation to try again."
+    },
+    {
+     "w": "encouragement",
+     "pos": "noun",
+     "vi": "sự khích lệ",
+     "ex": "A few kind words were all the encouragement she needed."
+    }
+   ],
+   "ant": []
+  }
+ ],
+ "opposite": [
+  {
+   "id": "vb1:11",
+   "label": "OPPOSITE in meaning: chọn từ trái nghĩa nhất với phần gạch chân",
+   "q": "As a child he was <u>timid</u> and often hid behind his mother.",
+   "o": [
+    "lonely",
+    "bold",
+    "shy",
+    "gentle"
+   ],
+   "g": [
+    "cô đơn",
+    "mạnh dạn, táo bạo",
+    "nhút nhát",
+    "dịu dàng"
+   ],
+   "a": 1,
+   "w": "timid (rụt rè) ≠ bold (mạnh dạn). Bẫy: shy đồng nghĩa với timid.\nDịch: Hồi nhỏ, cậu ấy rụt rè và hay trốn sau lưng mẹ.",
+   "t": "timid",
+   "vi": "rụt rè, nhút nhát",
+   "syn": [
+    {
+     "w": "shy",
+     "pos": "adj",
+     "vi": "nhút nhát",
+     "ex": "He was too shy to ask a question."
+    }
+   ],
+   "ant": [
+    {
+     "w": "bold",
+     "pos": "adj",
+     "vi": "mạnh dạn, táo bạo",
+     "ex": "It was a bold decision to leave a safe job."
+    }
+   ]
+  },
+  {
+   "id": "vb1:12",
+   "label": "OPPOSITE in meaning: chọn từ trái nghĩa nhất với phần gạch chân",
+   "q": "Shoppers like to think that their choices are <u>rational</u>.",
+   "o": [
+    "personal",
+    "illogical",
+    "cheap",
+    "sensible"
+   ],
+   "g": [
+    "mang tính cá nhân",
+    "phi logic, vô lý",
+    "rẻ",
+    "hợp lý, khôn ngoan"
+   ],
+   "a": 1,
+   "w": "rational (có lý trí) ≠ illogical (phi logic). Irrational cũng đúng nghĩa này. Bẫy: sensible gần nghĩa với rational.\nDịch: Người mua sắm thích nghĩ rằng lựa chọn của họ là có lý trí.",
+   "t": "rational",
+   "vi": "có lý trí, hợp lý",
+   "syn": [
+    {
+     "w": "sensible",
+     "pos": "adj",
+     "vi": "hợp lý, biết điều",
+     "ex": "Saving money is a sensible habit."
+    },
+    {
+     "w": "logical",
+     "pos": "adj",
+     "vi": "hợp lý, có logic",
+     "ex": "There is a logical reason for the delay."
+    }
+   ],
+   "ant": [
+    {
+     "w": "illogical",
+     "pos": "adj",
+     "vi": "phi logic, vô lý",
+     "ex": "It is illogical to spend more than you earn."
+    }
+   ]
+  },
+  {
+   "id": "vb1:13",
+   "label": "OPPOSITE in meaning: chọn từ trái nghĩa nhất với phần gạch chân",
+   "q": "At this school, maths is <u>compulsory</u> until the age of sixteen.",
+   "o": [
+    "popular",
+    "difficult",
+    "optional",
+    "mandatory"
+   ],
+   "g": [
+    "được ưa chuộng",
+    "khó",
+    "tự chọn, không bắt buộc",
+    "bắt buộc"
+   ],
+   "a": 2,
+   "w": "compulsory (bắt buộc) ≠ optional (tự chọn). Bẫy: mandatory đồng nghĩa với compulsory.\nDịch: Ở trường này, toán là môn bắt buộc cho tới năm mười sáu tuổi.",
+   "t": "compulsory",
+   "vi": "bắt buộc",
+   "syn": [
+    {
+     "w": "mandatory",
+     "pos": "adj",
+     "vi": "bắt buộc (theo luật)",
+     "ex": "Safety training is mandatory for all staff."
+    },
+    {
+     "w": "required",
+     "pos": "adj",
+     "vi": "bắt buộc, cần có",
+     "ex": "A passport is required for this trip."
+    }
+   ],
+   "ant": [
+    {
+     "w": "optional",
+     "pos": "adj",
+     "vi": "tự chọn, không bắt buộc",
+     "ex": "The last question is optional."
+    },
+    {
+     "w": "voluntary",
+     "pos": "adj",
+     "vi": "tự nguyện",
+     "ex": "Overtime here is voluntary."
+    }
+   ]
+  },
+  {
+   "id": "vb1:14",
+   "label": "OPPOSITE in meaning: chọn từ trái nghĩa nhất với phần gạch chân",
+   "q": "New staff found the atmosphere in the office rather <u>hostile</u>.",
+   "o": [
+    "formal",
+    "unfriendly",
+    "welcoming",
+    "noisy"
+   ],
+   "g": [
+    "trang trọng",
+    "không thân thiện",
+    "niềm nở, thân thiện",
+    "ồn ào"
+   ],
+   "a": 2,
+   "w": "hostile (thù địch, lạnh lùng) ≠ welcoming (niềm nở). Bẫy: unfriendly đồng nghĩa với hostile.\nDịch: Nhân viên mới thấy không khí trong văn phòng khá lạnh lùng, thù địch.",
+   "t": "hostile",
+   "vi": "thù địch",
+   "syn": [
+    {
+     "w": "unfriendly",
+     "pos": "adj",
+     "vi": "không thân thiện",
+     "ex": "The guard was cold and unfriendly."
+    }
+   ],
+   "ant": [
+    {
+     "w": "welcoming",
+     "pos": "adj",
+     "vi": "niềm nở, thân thiện",
+     "ex": "The village was small but welcoming."
+    }
+   ]
+  },
+  {
+   "id": "vb1:15",
+   "label": "OPPOSITE in meaning: chọn từ trái nghĩa nhất với phần gạch chân",
+   "q": "After three failed interviews, he became <u>pessimistic</u> about his prospects.",
+   "o": [
+    "gloomy",
+    "careless",
+    "curious",
+    "hopeful"
+   ],
+   "g": [
+    "ảm đạm, bi quan",
+    "bất cẩn",
+    "tò mò",
+    "đầy hy vọng, lạc quan"
+   ],
+   "a": 3,
+   "w": "pessimistic (bi quan) ≠ hopeful (lạc quan). Bẫy: gloomy đồng nghĩa với pessimistic. Prospects là triển vọng.\nDịch: Sau ba lần phỏng vấn trượt, anh ấy trở nên bi quan về triển vọng của mình.",
+   "t": "pessimistic",
+   "vi": "bi quan",
+   "syn": [
+    {
+     "w": "gloomy",
+     "pos": "adj",
+     "vi": "ảm đạm, bi quan",
+     "ex": "The report gives a gloomy picture of the economy."
+    }
+   ],
+   "ant": [
+    {
+     "w": "hopeful",
+     "pos": "adj",
+     "vi": "đầy hy vọng, lạc quan",
+     "ex": "Doctors are hopeful about the new treatment."
+    },
+    {
+     "w": "optimistic",
+     "pos": "adj",
+     "vi": "lạc quan",
+     "ex": "She is optimistic about the future."
+    }
+   ]
+  },
+  {
+   "id": "vb1:16",
+   "label": "OPPOSITE in meaning: chọn từ trái nghĩa nhất với phần gạch chân",
+   "q": "She takes medication every day for <u>chronic</u> back pain.",
+   "o": [
+    "mild",
+    "long-lasting",
+    "severe",
+    "temporary"
+   ],
+   "g": [
+    "nhẹ",
+    "kéo dài",
+    "dữ dội",
+    "tạm thời"
+   ],
+   "a": 3,
+   "w": "chronic (kéo dài, mãn tính) ≠ temporary (tạm thời). Chronic nói về thời gian, không nói về mức độ đau, nên mild không phải từ trái nghĩa.\nDịch: Cô ấy uống thuốc mỗi ngày vì chứng đau lưng mãn tính.",
+   "t": "chronic",
+   "vi": "mãn tính, kinh niên",
+   "syn": [
+    {
+     "w": "long-lasting",
+     "pos": "adj",
+     "vi": "kéo dài, lâu dài",
+     "ex": "Stress can have long-lasting effects on health."
+    }
+   ],
+   "ant": [
+    {
+     "w": "temporary",
+     "pos": "adj",
+     "vi": "tạm thời",
+     "ex": "He found a temporary job in a café."
+    }
+   ]
+  },
+  {
+   "id": "vb1:17",
+   "label": "OPPOSITE in meaning: chọn từ trái nghĩa nhất với phần gạch chân",
+   "q": "Many office workers lead <u>sedentary</u> lives.",
+   "o": [
+    "active",
+    "stressful",
+    "inactive",
+    "modern"
+   ],
+   "g": [
+    "năng động, vận động nhiều",
+    "căng thẳng",
+    "ít vận động",
+    "hiện đại"
+   ],
+   "a": 0,
+   "w": "sedentary (ngồi nhiều, ít vận động) ≠ active (vận động nhiều). Bẫy: inactive đồng nghĩa với sedentary.\nDịch: Nhiều nhân viên văn phòng có lối sống ít vận động.",
+   "t": "sedentary",
+   "vi": "ít vận động, ngồi nhiều",
+   "syn": [
+    {
+     "w": "inactive",
+     "pos": "adj",
+     "vi": "ít vận động, không hoạt động",
+     "ex": "People who are inactive gain weight more easily."
+    }
+   ],
+   "ant": [
+    {
+     "w": "active",
+     "pos": "adj",
+     "vi": "năng động, vận động nhiều",
+     "ex": "My grandmother is still active at eighty."
+    }
+   ]
+  },
+  {
+   "id": "vb1:18",
+   "label": "OPPOSITE in meaning: chọn từ trái nghĩa nhất với phần gạch chân",
+   "q": "Despite winning three awards, she has remained <u>humble</u>.",
+   "o": [
+    "modest",
+    "arrogant",
+    "calm",
+    "wealthy"
+   ],
+   "g": [
+    "khiêm tốn",
+    "kiêu ngạo",
+    "bình tĩnh",
+    "giàu có"
+   ],
+   "a": 1,
+   "w": "humble (khiêm tốn) ≠ arrogant (kiêu ngạo). Bẫy: modest đồng nghĩa với humble.\nDịch: Dù đã giành ba giải thưởng, cô ấy vẫn khiêm tốn.",
+   "t": "humble",
+   "vi": "khiêm tốn",
+   "syn": [
+    {
+     "w": "modest",
+     "pos": "adj",
+     "vi": "khiêm tốn",
+     "ex": "He is modest about his success."
+    }
+   ],
+   "ant": [
+    {
+     "w": "arrogant",
+     "pos": "adj",
+     "vi": "kiêu ngạo",
+     "ex": "Nobody likes an arrogant boss."
+    }
+   ]
+  },
+  {
+   "id": "vb1:19",
+   "label": "OPPOSITE in meaning: chọn từ trái nghĩa nhất với phần gạch chân",
+   "q": "The factory had to <u>lay off</u> two hundred workers last month.",
+   "o": [
+    "hire",
+    "supervise",
+    "dismiss",
+    "train"
+   ],
+   "g": [
+    "tuyển, thuê",
+    "giám sát",
+    "sa thải",
+    "đào tạo"
+   ],
+   "a": 0,
+   "w": "lay off (cho nghỉ việc vì cắt giảm) ≠ hire (tuyển). Cũng nói take on. Bẫy: dismiss gần nghĩa với lay off.\nDịch: Tháng trước nhà máy phải cho hai trăm công nhân nghỉ việc.",
+   "t": "lay off",
+   "vi": "cho nghỉ việc (do cắt giảm)",
+   "syn": [
+    {
+     "w": "dismiss",
+     "pos": "verb",
+     "vi": "sa thải",
+     "ex": "The company may dismiss staff who break the rules."
+    }
+   ],
+   "ant": [
+    {
+     "w": "hire",
+     "pos": "verb",
+     "vi": "tuyển, thuê",
+     "ex": "We need to hire another driver."
+    },
+    {
+     "w": "take on",
+     "pos": "phrase",
+     "vi": "tuyển thêm; nhận thêm (việc)",
+     "ex": "The hotel will take on fifty new staff this summer."
+    }
+   ]
+  },
+  {
+   "id": "vb1:20",
+   "label": "OPPOSITE in meaning: chọn từ trái nghĩa nhất với phần gạch chân",
+   "q": "He was <u>on edge</u> all morning, waiting for the exam results.",
+   "o": [
+    "relaxed",
+    "silent",
+    "nervous",
+    "busy"
+   ],
+   "g": [
+    "thoải mái, thư giãn",
+    "im lặng",
+    "lo lắng, hồi hộp",
+    "bận rộn"
+   ],
+   "a": 0,
+   "w": "on edge (căng thẳng, bồn chồn) ≠ relaxed (thoải mái). Bẫy: nervous đồng nghĩa với on edge.\nDịch: Anh ấy bồn chồn cả buổi sáng để chờ kết quả thi.",
+   "t": "on edge",
+   "vi": "căng thẳng, bồn chồn",
+   "syn": [
+    {
+     "w": "nervous",
+     "pos": "adj",
+     "vi": "lo lắng, hồi hộp",
+     "ex": "I always feel nervous before a test."
+    },
+    {
+     "w": "tense",
+     "pos": "adj",
+     "vi": "căng thẳng",
+     "ex": "The players looked tense before the final."
+    }
+   ],
+   "ant": [
+    {
+     "w": "relaxed",
+     "pos": "adj",
+     "vi": "thoải mái, thư giãn",
+     "ex": "She looked relaxed after the holiday."
+    }
+   ]
+  }
+ ],
+ "cloze": {
+  "title": "When work takes over",
+  "text": "Burnout is a state of extreme tiredness caused by long-term stress at work. It usually develops slowly. At first, employees simply take (21) ______ more tasks than they can handle. They work overtime, skip lunch and stop seeing their friends. After a few months, the heavy workload begins to put a (22) ______ on their health. Some people suffer from insomnia, (23) ______ others lose interest in a job they once loved. Their productivity falls, (24) ______ makes them feel even worse.\n\nManagers can help to prevent burnout. They should learn to (25) ______ the early symptoms, share the work fairly and encourage staff to use their holidays. Employees also need to set clear boundaries (26) ______ their job and their private life. Those who talk openly about stress usually recover more quickly than those who (27) ______ their feelings. In short, a good work-life (28) ______ protects both the worker and the company.",
+  "vi": "Kiệt sức vì công việc là tình trạng mệt mỏi cùng cực do căng thẳng lâu dài ở nơi làm việc. Nó thường tiến triển chậm. Lúc đầu, nhân viên chỉ nhận nhiều việc hơn mức họ kham nổi. Họ làm thêm giờ, bỏ bữa trưa và thôi gặp bạn bè. Sau vài tháng, khối lượng công việc lớn bắt đầu gây áp lực lên sức khỏe. Một số người bị mất ngủ, trong khi người khác mất hứng thú với công việc mình từng yêu thích. Năng suất của họ giảm, điều đó khiến họ cảm thấy còn tệ hơn.\n\nNgười quản lý có thể giúp ngăn tình trạng này. Họ nên học cách nhận ra các triệu chứng sớm, chia việc công bằng và khuyến khích nhân viên dùng ngày nghỉ. Nhân viên cũng cần đặt ranh giới rõ ràng giữa công việc và đời sống riêng. Người nói chuyện cởi mở về căng thẳng thường hồi phục nhanh hơn người kìm nén cảm xúc. Tóm lại, cân bằng tốt giữa công việc và cuộc sống bảo vệ cả người lao động lẫn công ty.",
+  "items": [
+   {
+    "id": "vb1:21",
+    "label": "Chọn từ đúng cho ô đang tô trong bài",
+    "q": "(21)",
+    "o": [
+     "on",
+     "off",
+     "out",
+     "after"
+    ],
+    "a": 0,
+    "w": "take on a task: nhận thêm một việc.",
+    "g": [
+     "take on: nhận thêm (việc)",
+     "take off: cất cánh; cởi ra",
+     "take out: lấy ra",
+     "take after: giống (người trong nhà)"
+    ]
+   },
+   {
+    "id": "vb1:22",
+    "label": "Chọn từ đúng cho ô đang tô trong bài",
+    "q": "(22)",
+    "o": [
+     "danger",
+     "harm",
+     "strain",
+     "damage"
+    ],
+    "a": 2,
+    "w": "put a strain on something: gây áp lực, tạo gánh nặng cho. Harm và damage đi với do hoặc cause: do harm to, cause damage to.",
+    "g": [
+     "sự nguy hiểm",
+     "sự tổn hại",
+     "áp lực, gánh nặng",
+     "thiệt hại"
+    ]
+   },
+   {
+    "id": "vb1:23",
+    "label": "Chọn từ đúng cho ô đang tô trong bài",
+    "q": "(23)",
+    "o": [
+     "despite",
+     "while",
+     "unless",
+     "because of"
+    ],
+    "a": 1,
+    "w": "while nối hai mệnh đề đối chiếu nhau: một số người…, còn người khác…. Sau despite và because of phải là danh từ.",
+    "g": [
+     "mặc dù (+ danh từ)",
+     "trong khi",
+     "trừ khi",
+     "vì (+ danh từ)"
+    ]
+   },
+   {
+    "id": "vb1:24",
+    "label": "Chọn từ đúng cho ô đang tô trong bài",
+    "q": "(24)",
+    "o": [
+     "who",
+     "that",
+     "what",
+     "which"
+    ],
+    "a": 3,
+    "w": "which thay cho cả ý phía trước (năng suất giảm). Sau dấu phẩy không dùng that."
+   },
+   {
+    "id": "vb1:25",
+    "label": "Chọn từ đúng cho ô đang tô trong bài",
+    "q": "(25)",
+    "o": [
+     "realise",
+     "recognise",
+     "remind",
+     "regard"
+    ],
+    "a": 1,
+    "w": "recognise a symptom: nhận ra một triệu chứng. Realise đi với một sự thật: realise that you are tired.",
+    "g": [
+     "nhận thức được (một sự thật)",
+     "nhận ra (khi nhìn thấy)",
+     "nhắc nhở",
+     "xem như"
+    ]
+   },
+   {
+    "id": "vb1:26",
+    "label": "Chọn từ đúng cho ô đang tô trong bài",
+    "q": "(26)",
+    "o": [
+     "between",
+     "from",
+     "with",
+     "among"
+    ],
+    "a": 0,
+    "w": "boundaries between A and B: ranh giới giữa A và B.",
+    "g": [
+     "giữa (hai bên)",
+     "từ",
+     "với",
+     "giữa (nhiều hơn hai)"
+    ]
+   },
+   {
+    "id": "vb1:27",
+    "label": "Chọn từ đúng cho ô đang tô trong bài",
+    "q": "(27)",
+    "o": [
+     "impress",
+     "express",
+     "compress",
+     "suppress"
+    ],
+    "a": 3,
+    "w": "suppress your feelings: kìm nén cảm xúc. Câu này đối lập với những người talk openly, nên không chọn express (bày tỏ).",
+    "g": [
+     "gây ấn tượng",
+     "bày tỏ",
+     "nén lại",
+     "kìm nén"
+    ]
+   },
+   {
+    "id": "vb1:28",
+    "label": "Chọn từ đúng cho ô đang tô trong bài",
+    "q": "(28)",
+    "o": [
+     "equality",
+     "measure",
+     "balance",
+     "weight"
+    ],
+    "a": 2,
+    "w": "work-life balance: cân bằng giữa công việc và cuộc sống.",
+    "g": [
+     "sự bình đẳng",
+     "biện pháp; sự đo lường",
+     "sự cân bằng",
+     "cân nặng"
+    ]
+   }
+  ],
+  "rows": [
+   {
+    "t": "put a strain on",
+    "vi": "gây áp lực, tạo gánh nặng cho",
+    "syn": [
+     {
+      "w": "put pressure on",
+      "pos": "phrase",
+      "vi": "gây áp lực lên",
+      "ex": "Rising prices put pressure on family budgets."
+     }
+    ],
+    "ant": [],
+    "from": "vb1:22"
+   },
+   {
+    "t": "insomnia",
+    "vi": "chứng mất ngủ",
+    "syn": [
+     {
+      "w": "sleeplessness",
+      "pos": "noun",
+      "vi": "sự mất ngủ",
+      "ex": "Stress is a common cause of sleeplessness."
+     }
+    ],
+    "ant": []
+   },
+   {
+    "t": "symptom",
+    "vi": "triệu chứng",
+    "syn": [
+     {
+      "w": "sign",
+      "pos": "noun",
+      "vi": "dấu hiệu",
+      "ex": "A fever is often the first sign of flu."
+     }
+    ],
+    "ant": []
+   },
+   {
+    "t": "suppress",
+    "vi": "kìm nén",
+    "syn": [
+     {
+      "w": "hold back",
+      "pos": "phrase",
+      "vi": "kìm lại, nén lại",
+      "ex": "She could not hold back her tears."
+     }
+    ],
+    "ant": [
+     {
+      "w": "express",
+      "pos": "verb",
+      "vi": "bày tỏ",
+      "ex": "Children should feel free to express their feelings."
+     }
+    ],
+    "from": "vb1:27"
+   },
+   {
+    "t": "burnout",
+    "vi": "sự kiệt sức (do làm việc quá tải)",
+    "syn": [
+     {
+      "w": "exhaustion",
+      "pos": "noun",
+      "vi": "sự kiệt sức",
+      "ex": "He collapsed from exhaustion."
+     }
+    ],
+    "ant": []
+   }
+  ]
+ },
+ "summary": {
+  "passageTitle": "Putting things off",
+  "passage": [
+   [
+    "A",
+    "Almost everyone procrastinates from time to time. We tidy a desk instead of starting an essay, or answer unimportant messages while a deadline moves closer. For up to one adult in five, however, delay is a chronic habit that affects study, work and even health. Such people used to be dismissed as lazy or badly organised. Psychologists now regard that assumption as far too simple."
+   ],
+   [
+    "B",
+    "In 2007 Piers Steel, a psychologist at the University of Calgary in Canada, published a major review of earlier research. He found that the nature of the task matters a great deal: the more tedious or unpleasant a job seems, the more likely it is to be postponed. Character counts as well. Impulsive people, who find it hard to resist whatever is attractive at the moment, were among the worst offenders. Perfectionism, which is often blamed, turned out to have little to do with the problem."
+   ],
+   [
+    "C",
+    "Genes appear to play a part too. In 2014 researchers at the University of Colorado compared identical twins, who share all their genes, with non-identical twins. They concluded that the tendency to procrastinate is partly hereditary and closely tied to impulsive behaviour. One possible explanation lies in the distant past. For our ancestors, who could never be sure of their next meal, acting at once made perfect sense; planning for distant goals became important only much later."
+   ],
+   [
+    "D",
+    "Other experts see delay as a way of coping with emotions rather than with time. When a task causes anxiety or boredom, putting it aside brings instant relief. Unfortunately, the relief soon fades, and guilt about the delay is added to the original distress. A study of first-year students at Carleton University in Ottawa, published in 2010, suggests how this circle can be broken. Students who had put off studying for one examination but managed to forgive themselves procrastinated less before the next."
+   ],
+   [
+    "E",
+    "Practical steps help as well. A large project is less daunting when it is divided into small pieces, and a quiet room with few distractions makes it easier to begin. Relying on willpower alone is rarely enough. Working at the same time every day, by contrast, gradually turns the first and hardest step into a habit."
+   ]
+  ],
+  "title": "Why people delay their work",
+  "text": "A review published in 2007 showed that people are most likely to put off [29]. It also linked the habit with [30], while the wish to be perfect mattered very little. A later study of twins suggested that [31] are partly responsible for the tendency. Postponing a task can offer [32] to someone who is worried or bored, but in the end it adds to that person's [33]. Research at a Canadian university found that students delayed less when they treated themselves with [34].",
+  "box": [
+   {
+    "t": "mental suffering",
+    "vi": "sự đau khổ về tinh thần"
+   },
+   {
+    "t": "creative projects",
+    "vi": "dự án sáng tạo"
+   },
+   {
+    "t": "inherited factors",
+    "vi": "yếu tố di truyền"
+   },
+   {
+    "t": "high standards",
+    "vi": "tiêu chuẩn cao"
+   },
+   {
+    "t": "greater kindness",
+    "vi": "sự tử tế hơn"
+   },
+   {
+    "t": "dull activities",
+    "vi": "việc tẻ nhạt"
+   },
+   {
+    "t": "lasting happiness",
+    "vi": "niềm vui lâu dài"
+   },
+   {
+    "t": "poor self-control",
+    "vi": "khả năng tự chủ kém"
+   },
+   {
+    "t": "childhood memories",
+    "vi": "ký ức tuổi thơ"
+   },
+   {
+    "t": "short-term comfort",
+    "vi": "sự dễ chịu nhất thời"
+   },
+   {
+    "t": "strict discipline",
+    "vi": "kỷ luật nghiêm khắc"
+   }
+  ],
+  "questions": [
+   {
+    "n": 29,
+    "text": "A review published in 2007 showed that people are most likely to put off dull activities.",
+    "answer": "dull activities",
+    "evidence": "the more tedious or unpleasant a job seems, the more likely it is to be postponed",
+    "evidence_vi": "Ông nhận thấy bản chất của công việc ảnh hưởng rất nhiều: việc càng có vẻ tẻ nhạt hoặc khó chịu thì càng dễ bị hoãn lại.",
+    "keys": [
+     [
+      "most likely to put off",
+      "more likely it is to be postponed"
+     ],
+     [
+      "dull",
+      "tedious"
+     ],
+     [
+      "activities",
+      "a job"
+     ]
+    ],
+    "explain_vi": "tedious = dull (tẻ nhạt), postpone = put off (trì hoãn). Bài không nhắc tới creative projects."
+   },
+   {
+    "n": 30,
+    "text": "It also linked the habit with poor self-control, while the wish to be perfect mattered very little.",
+    "answer": "poor self-control",
+    "evidence": "Impulsive people, who find it hard to resist whatever is attractive at the moment, were among the worst offenders. Perfectionism, which is often blamed, turned out to have little to do with the problem",
+    "evidence_vi": "Những người bốc đồng, vốn khó cưỡng lại bất cứ thứ gì hấp dẫn ngay trước mắt, nằm trong nhóm hay mắc lỗi này nhất. Tính cầu toàn, thứ thường bị đổ lỗi, hóa ra hầu như không liên quan tới vấn đề.",
+    "keys": [
+     [
+      "poor self-control",
+      "find it hard to resist whatever is attractive at the moment"
+     ],
+     [
+      "the wish to be perfect",
+      "Perfectionism"
+     ],
+     [
+      "mattered very little",
+      "have little to do with the problem"
+     ]
+    ],
+    "explain_vi": "impulsive (bốc đồng), khó cưỡng lại cám dỗ = poor self-control. High standards là bẫy: nó gần với perfectionism, thứ mà bài nói là hầu như không liên quan."
+   },
+   {
+    "n": 31,
+    "text": "A later study of twins suggested that inherited factors are partly responsible for the tendency.",
+    "answer": "inherited factors",
+    "evidence": "the tendency to procrastinate is partly hereditary",
+    "evidence_vi": "Họ kết luận rằng khuynh hướng trì hoãn một phần là do di truyền và gắn chặt với hành vi bốc đồng.",
+    "keys": [
+     [
+      "inherited factors",
+      "hereditary"
+     ],
+     [
+      "partly",
+      "partly"
+     ],
+     [
+      "the tendency",
+      "the tendency to procrastinate"
+     ]
+    ],
+    "explain_vi": "hereditary (di truyền) = inherited. Childhood memories (ký ức tuổi thơ) không có trong bài."
+   },
+   {
+    "n": 32,
+    "text": "Postponing a task can offer short-term comfort to someone who is worried or bored, but in the end it adds to that person's mental suffering.",
+    "answer": "short-term comfort",
+    "evidence": "putting it aside brings instant relief. Unfortunately, the relief soon fades",
+    "evidence_vi": "Khi một việc gây lo âu hoặc buồn chán, gác nó sang một bên mang lại cảm giác nhẹ nhõm tức thì. Đáng tiếc là cảm giác đó sớm phai đi, và cảm giác tội lỗi vì trì hoãn lại cộng thêm vào nỗi khổ sở ban đầu.",
+    "keys": [
+     [
+      "Postponing a task",
+      "putting it aside"
+     ],
+     [
+      "short-term",
+      "soon fades"
+     ],
+     [
+      "comfort",
+      "instant relief"
+     ],
+     [
+      "worried",
+      "anxiety"
+     ],
+     [
+      "bored",
+      "boredom"
+     ]
+    ],
+    "explain_vi": "relief (sự nhẹ nhõm) = comfort; soon fades (sớm phai đi) cho biết nó chỉ short-term. Vì vậy lasting happiness (niềm vui lâu dài) sai."
+   },
+   {
+    "n": 33,
+    "text": "Postponing a task can offer short-term comfort to someone who is worried or bored, but in the end it adds to that person's mental suffering.",
+    "answer": "mental suffering",
+    "evidence": "guilt about the delay is added to the original distress",
+    "evidence_vi": "Đáng tiếc là cảm giác nhẹ nhõm sớm phai đi, và cảm giác tội lỗi vì trì hoãn lại cộng thêm vào nỗi khổ sở ban đầu.",
+    "keys": [
+     [
+      "adds to",
+      "is added to"
+     ],
+     [
+      "mental suffering",
+      "the original distress"
+     ]
+    ],
+    "explain_vi": "distress (sự khổ sở, lo lắng tột độ) = mental suffering. Cụm adds to trong tóm tắt ứng với is added to trong bài."
+   },
+   {
+    "n": 34,
+    "text": "Research at a Canadian university found that students delayed less when they treated themselves with greater kindness.",
+    "answer": "greater kindness",
+    "evidence": "managed to forgive themselves procrastinated less before the next",
+    "evidence_vi": "Những sinh viên từng trì hoãn ôn tập cho một kỳ thi nhưng tha thứ được cho bản thân thì ít trì hoãn hơn trước kỳ thi kế tiếp.",
+    "keys": [
+     [
+      "treated themselves with greater kindness",
+      "managed to forgive themselves"
+     ],
+     [
+      "delayed less",
+      "procrastinated less"
+     ]
+    ],
+    "explain_vi": "forgive themselves (tha thứ cho bản thân) = treat themselves with greater kindness. Strict discipline (kỷ luật nghiêm khắc) là ý ngược lại."
+   }
+  ],
+  "rows": [
+   {
+    "t": "tedious",
+    "vi": "tẻ nhạt, chán ngắt",
+    "syn": [
+     {
+      "w": "dull",
+      "pos": "adj",
+      "vi": "tẻ nhạt, buồn tẻ",
+      "ex": "The lecture was long and dull."
+     }
+    ],
+    "ant": [],
+    "from": "vb1:29"
+   },
+   {
+    "t": "procrastinate",
+    "vi": "trì hoãn",
+    "syn": [
+     {
+      "w": "put off",
+      "pos": "phrase",
+      "vi": "trì hoãn",
+      "ex": "Do not put off your homework until Sunday."
+     },
+     {
+      "w": "postpone",
+      "pos": "verb",
+      "vi": "hoãn lại",
+      "ex": "They decided to postpone the meeting."
+     }
+    ],
+    "ant": []
+   },
+   {
+    "t": "impulsive",
+    "vi": "bốc đồng",
+    "syn": [
+     {
+      "w": "hasty",
+      "pos": "adj",
+      "vi": "vội vàng, hấp tấp",
+      "ex": "It was a hasty decision."
+     }
+    ],
+    "ant": [
+     {
+      "w": "self-controlled",
+      "pos": "adj",
+      "vi": "biết tự chủ",
+      "ex": "A good driver stays calm and self-controlled."
+     }
+    ],
+    "from": "vb1:30"
+   },
+   {
+    "t": "hereditary",
+    "vi": "di truyền (từ cha mẹ)",
+    "syn": [
+     {
+      "w": "inherited",
+      "pos": "adj",
+      "vi": "được di truyền, thừa hưởng",
+      "ex": "Eye colour is inherited from our parents."
+     }
+    ],
+    "ant": [],
+    "from": "vb1:31"
+   },
+   {
+    "t": "relieve",
+    "vi": "làm dịu, giảm (đau)",
+    "syn": [
+     {
+      "w": "ease",
+      "pos": "verb",
+      "vi": "làm dịu bớt, giảm nhẹ",
+      "ex": "This cream should ease the pain."
+     },
+     {
+      "w": "comfort",
+      "pos": "noun",
+      "vi": "sự dễ chịu, sự an ủi (gần nghĩa với relief)",
+      "ex": "Music brings her comfort after a hard day."
+     }
+    ],
+    "ant": [],
+    "from": "vb1:32"
+   },
+   {
+    "t": "distress",
+    "vi": "sự đau khổ, lo lắng tột độ",
+    "syn": [
+     {
+      "w": "suffering",
+      "pos": "noun",
+      "vi": "sự đau khổ",
+      "ex": "The war caused great suffering."
+     }
+    ],
+    "ant": [],
+    "from": "vb1:33"
+   },
+   {
+    "t": "assumption",
+    "vi": "giả định, điều cho là đúng",
+    "syn": [
+     {
+      "w": "belief",
+      "pos": "noun",
+      "vi": "niềm tin, điều cho là đúng",
+      "ex": "It is a common belief that fish is good for the brain."
+     }
+    ],
+    "ant": []
+   }
+  ],
+  "vocab": [
+   {
+    "w": "procrastinate",
+    "vi": "trì hoãn"
+   },
+   {
+    "w": "chronic",
+    "vi": "mãn tính, kinh niên"
+   },
+   {
+    "w": "dismiss",
+    "vi": "sa thải; gạt bỏ; trong bài: dismissed as lazy, bị coi là lười"
+   },
+   {
+    "w": "assumption",
+    "vi": "giả định, điều cho là đúng"
+   },
+   {
+    "w": "tedious",
+    "vi": "tẻ nhạt, chán ngắt"
+   },
+   {
+    "w": "impulsive",
+    "vi": "bốc đồng"
+   },
+   {
+    "w": "offender",
+    "vi": "người phạm tội; trong bài: người hay mắc lỗi này"
+   },
+   {
+    "w": "tendency",
+    "vi": "xu hướng, khuynh hướng"
+   },
+   {
+    "w": "hereditary",
+    "vi": "di truyền (từ cha mẹ)"
+   },
+   {
+    "w": "ancestor",
+    "vi": "tổ tiên"
+   },
+   {
+    "w": "cope with",
+    "vi": "đối phó, xoay xở với"
+   },
+   {
+    "w": "anxiety",
+    "vi": "sự lo âu"
+   },
+   {
+    "w": "relieve",
+    "vi": "làm dịu, giảm (đau); trong bài: relief, sự nhẹ nhõm"
+   },
+   {
+    "w": "guilt",
+    "vi": "cảm giác tội lỗi"
+   },
+   {
+    "w": "distress",
+    "vi": "sự đau khổ, lo lắng tột độ"
+   },
+   {
+    "w": "daunting",
+    "vi": "gây nản lòng, đáng sợ"
+   },
+   {
+    "w": "distraction",
+    "vi": "sự xao nhãng"
+   },
+   {
+    "w": "willpower",
+    "vi": "ý chí"
+   }
+  ]
+ }
+}
