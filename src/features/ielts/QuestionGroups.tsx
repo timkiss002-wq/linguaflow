@@ -283,7 +283,7 @@ function Tinted({ text, sentence = text, tints, onWord }: { text: string; senten
  * After marking: the answer, where it is in the text, the sentence that gives it, and why —
  * the same fixed order for every question, so the eye learns where to look.
  */
-function Feedback({
+export function Feedback({
   q,
   type,
   mark,

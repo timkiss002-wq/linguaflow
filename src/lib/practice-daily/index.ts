@@ -14,8 +14,11 @@ import { todayKey } from '@/lib/roadmap/plan';
 export interface Mcq {
   /** stable id, used for the "answered wrong before" list */
   id: string;
+  /** the question; words the question is about can be underlined: "to <u>cope with</u> stress" */
   q: string;
   o: string[];
+  /** Vietnamese meaning of each option, shown once the question is answered */
+  g?: string[];
   a: number;
   w: string;
   /** small label: topic or word family */
