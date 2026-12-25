@@ -7,9 +7,10 @@ import { Card } from '@/components/ui/card';
 import { Skeleton } from '@/components/ui/skeleton';
 import { useHskBook, useLearntWords } from '@/features/hsk/api';
 import { ArrangeQuiz } from '@/features/hsk/ArrangeQuiz';
+import { knownIds } from '@/features/hsk/notebook';
 import { nextWordFor, POINTS, usableOf, type GrammarSentence } from '@/lib/hsk/grammar';
 import { shuffle } from '@/lib/hsk/session';
-import { SEEDED, seededIds } from '@/lib/hsk/words';
+import { SEEDED } from '@/lib/hsk/words';
 
 const ROUND = 10;
 
@@ -22,8 +23,7 @@ export default function ZhGrammarPage() {
   if (!book.data || !words.data) return <Skeleton className="h-96" />;
   if (round) return <ArrangeQuiz sentences={round} onExit={() => setRound(null)} />;
 
-  // before "Bắt đầu" the first 100 words already count as learnt
-  const learnt = new Set(words.data.length ? words.data.map((c) => c.word_id) : seededIds(book.data));
+  const learnt = knownIds(book.data, words.data);
   const all = POINTS.flatMap((p) => usableOf(p, learnt));
   const start = (list: GrammarSentence[]) => setRound(shuffle(list, Date.now() % 100_000).slice(0, ROUND));
 

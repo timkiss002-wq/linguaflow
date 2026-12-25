@@ -1,7 +1,7 @@
 import { buildReviewQueue, isNewCard } from '@/features/review/queue';
 import type { VocabWord } from '@/features/vocabulary/api';
 import { allowedToday, localDay, type HskCard, type HskSettings, type LearntWord } from '@/lib/hsk/plan';
-import { levelOf, type HskBook, type HskWord } from '@/lib/hsk/words';
+import { levelOf, seededIds, type HskBook, type HskWord } from '@/lib/hsk/words';
 import { SRS } from '@/lib/srs/config';
 import type { VocabRow } from '@/lib/vocab/csv';
 import type { TablesInsert } from '@/types/database';
@@ -47,6 +47,9 @@ export function learntWords(book: HskBook, words: VocabWord[]): LearntWord[] {
     .filter((w) => w.language === 'zh' && !isNewCard(w))
     .flatMap((w) => (book.idsOf.get(w.term.trim()) ?? []).map((word_id) => ({ word_id, status: w.status, lapses: w.lapses })));
 }
+
+/** The ids that open sentences; before "Bắt đầu" the first 100 words already count as learnt. */
+export const knownIds = (book: HskBook, learnt: LearntWord[]) => new Set(learnt.length ? learnt.map((w) => w.word_id) : seededIds(book));
 
 export interface ZhToday {
   /** cards due now, words the learner added themselves included */
