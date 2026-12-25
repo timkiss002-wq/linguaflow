@@ -1,5 +1,5 @@
-import { Check, Lightbulb, RotateCcw, X } from 'lucide-react';
-import { useEffect, useRef, useState, type KeyboardEvent as ReactKeyboardEvent, type ReactNode } from 'react';
+import { RotateCcw } from 'lucide-react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { Button } from '@/components/ui/button';
 import type { Highlight } from '@/features/ielts/highlights';
 import { Passage, type TextSize } from '@/features/ielts/Passage';
@@ -9,9 +9,9 @@ import { locateQuote } from '@/lib/ielts/locate';
 import { PRACTICE_PASS } from '@/lib/practice/results';
 import { recordAnswer } from '@/lib/practice-daily';
 import { cn } from '@/lib/utils';
-import { clearGap, gapId, putAnswer, splitSummary, type VocabSet } from '@/lib/vocab-context';
-
-const LETTERS = 'ABCDEFGHIJKLMNOP';
+import { gapId, splitSummary, type VocabSet } from '@/lib/vocab-context';
+import { useWordBox } from './useWordBox';
+import { DropGap, MarkedGap, WordBoxHelp, WordBoxKeys, WordChips } from './wordBox';
 
 /** The text size the learner chose for the Reading tests; smaller by default because the passage shares the screen. */
 function textSize(): TextSize {
@@ -22,13 +22,6 @@ function textSize(): TextSize {
   }
 }
 
-/** Enter and Space press a span that acts as a button (a real <button> cannot be dragged in every browser). */
-const pressOnKey = (run: () => void) => (e: ReactKeyboardEvent) => {
-  if (e.key !== 'Enter' && e.key !== ' ') return;
-  e.preventDefault();
-  run();
-};
-
 /**
  * IELTS "complete the summary" with a box of phrases: drag a phrase into a gap, or click the phrase and then the gap
  * (or the gap first), or press its letter. The first check is scored; under 50 % only the wrong gaps are done again.
@@ -37,12 +30,6 @@ const pressOnKey = (run: () => void) => (e: ReactKeyboardEvent) => {
 export function SummaryDrag({ set, onFinish, extra }: { set: VocabSet; onFinish: (score: number, total: number, passed: boolean) => void; extra?: ReactNode }) {
   const data = set.summary;
   const nums = data.questions.map((q) => q.n);
-  const [placed, setPlaced] = useState<Record<number, string>>({});
-  // the gap clicked before any phrase: the next phrase goes there
-  const [gap, setGap] = useState<number | null>(null);
-  // the phrase clicked, or being dragged
-  const [held, setHeld] = useState<string | null>(null);
-  const [over, setOver] = useState<number | null>(null);
   const [checked, setChecked] = useState(false);
   const [first, setFirst] = useState<Record<number, boolean> | null>(null);
   // gaps already right when the wrong ones are done again
@@ -50,34 +37,16 @@ export function SummaryDrag({ set, onFinish, extra }: { set: VocabSet; onFinish:
   const [evidence, setEvidence] = useState<number | null>(null);
   const [highlights, setHighlights] = useState<Highlight[]>([]);
   const [size] = useState(textSize);
+  const box = useWordBox({ gaps: nums, words: data.box.map((b) => b.t), locked, off: checked });
+  const { placed, setPlaced, empty } = box;
   const checkButton = useRef<HTMLButtonElement>(null);
   const lookup = useWordLookup('en');
 
   const answerOf = (n: number) => data.questions.find((q) => q.n === n)!.answer;
   const isRight = (n: number) => placed[n] === answerOf(n);
-  const empty = nums.filter((n) => !placed[n]);
   const wrong = nums.filter((n) => !isRight(n));
   const score = first ? Object.values(first).filter(Boolean).length : 0;
   const passed = first !== null && (score / nums.length >= PRACTICE_PASS || (checked && !wrong.length));
-
-  const put = (n: number, phrase: string) => {
-    if (locked.includes(n)) return;
-    setPlaced((p) => putAnswer(p, n, phrase));
-    setHeld(null);
-    setGap(null);
-    setOver(null);
-  };
-  const pressPhrase = (phrase: string) => {
-    if (Object.values(placed).includes(phrase)) return;
-    if (gap !== null) put(gap, phrase);
-    else setHeld((h) => (h === phrase ? null : phrase));
-  };
-  const pressGap = (n: number) => {
-    if (locked.includes(n)) return;
-    if (held) return put(n, held);
-    if (placed[n]) setPlaced((p) => clearGap(p, n));
-    setGap((g) => (g === n && !placed[n] ? null : n));
-  };
 
   const check = () => {
     const marks = Object.fromEntries(nums.map((n) => [n, isRight(n)]));
@@ -86,8 +55,7 @@ export function SummaryDrag({ set, onFinish, extra }: { set: VocabSet; onFinish:
       for (const n of nums) recordAnswer(gapId(set, n), marks[n]!);
     }
     setChecked(true);
-    setHeld(null);
-    setGap(null);
+    box.letGo();
     const s = Object.values(first ?? marks).filter(Boolean).length;
     onFinish(s, nums.length, s / nums.length >= PRACTICE_PASS || Object.values(marks).every(Boolean));
   };
@@ -108,28 +76,6 @@ export function SummaryDrag({ set, onFinish, extra }: { set: VocabSet; onFinish:
   useEffect(() => {
     if (full) checkButton.current?.focus({ preventScroll: true });
   }, [full]);
-
-  useEffect(() => {
-    const onKey = (e: KeyboardEvent) => {
-      const el = e.target as HTMLElement | null;
-      if (checked || e.ctrlKey || e.metaKey || e.altKey || e.shiftKey || (el && (/^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName) || el.isContentEditable))) return;
-      const open = nums.filter((n) => !locked.includes(n));
-      const letter = e.key.length === 1 ? LETTERS.indexOf(e.key.toUpperCase()) : -1;
-      const phrase = letter >= 0 ? data.box[letter]?.t : undefined;
-      if (phrase) {
-        const to = gap ?? empty[0];
-        if (to !== undefined && !Object.values(placed).includes(phrase)) put(to, phrase);
-      } else if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
-        const at = gap === null ? (e.key === 'ArrowRight' ? -1 : 0) : open.indexOf(gap);
-        setGap(open[(at + (e.key === 'ArrowRight' ? 1 : -1) + open.length) % open.length] ?? null);
-      } else if (e.key === 'Backspace' && gap !== null) {
-        // only a chosen gap: a Vietnamese keyboard sends its own Backspace when two letters become one (a + j → ạ)
-        setPlaced((p) => clearGap(p, gap));
-      }
-    };
-    window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
-  });
 
   return (
     <div className="grid items-start gap-4 lg:grid-cols-2">
@@ -172,122 +118,17 @@ export function SummaryDrag({ set, onFinish, extra }: { set: VocabSet; onFinish:
             {splitSummary(data.text).map((p, i) => {
               if (p.t === 'txt') return <span key={i}>{p.v}</span>;
               const { n } = p;
-              const phrase = placed[n];
-              const right = isRight(n);
-              const fixed = checked || locked.includes(n);
-              const box = 'mx-0.5 inline-flex min-h-9 max-w-full items-center justify-center gap-1.5 rounded-lg border px-3 py-1 align-middle text-base font-medium leading-snug';
-              if (fixed)
-                return (
-                  <span key={i} data-gap={n} data-mark={right ? 'right' : 'wrong'}>
-                    <span className={cn(box, right ? 'border-success bg-success/10' : 'border-destructive bg-destructive/10')}>
-                      <span className="text-xs font-bold text-muted-foreground">{n}</span>
-                      {right ? <Check className="size-4 shrink-0 text-success" aria-label="Đúng" /> : <X className="size-4 shrink-0 text-destructive" aria-label="Sai" />}
-                      {right ? phrase : phrase && <s>{phrase}</s>}
-                    </span>
-                    {!right && <b className="ml-1 text-success">{answerOf(n)}</b>}
-                  </span>
-                );
-              return (
-                <span
-                  key={i}
-                  role="button"
-                  tabIndex={0}
-                  data-gap={n}
-                  aria-label={phrase ? `Ô ${n}: ${phrase}. Bấm để bỏ ra` : `Ô ${n}, trống`}
-                  aria-pressed={gap === n}
-                  draggable={Boolean(phrase)}
-                  onDragStart={(e) => {
-                    e.dataTransfer.setData('text/plain', phrase ?? '');
-                    e.dataTransfer.effectAllowed = 'move';
-                  }}
-                  onDragEnd={() => setOver(null)}
-                  onDragOver={(e) => {
-                    e.preventDefault();
-                    if (over !== n) setOver(n);
-                  }}
-                  onDragLeave={() => setOver((o) => (o === n ? null : o))}
-                  onDrop={(e) => {
-                    e.preventDefault();
-                    const t = e.dataTransfer.getData('text/plain');
-                    if (data.box.some((b) => b.t === t)) put(n, t);
-                  }}
-                  onClick={() => pressGap(n)}
-                  onKeyDown={pressOnKey(() => pressGap(n))}
-                  className={cn(
-                    box,
-                    'min-w-36 cursor-pointer select-none transition-colors hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
-                    phrase ? 'cursor-grab border-primary/40 bg-accent text-accent-foreground' : 'border-dashed border-input bg-muted/60 font-bold text-primary',
-                    held && !phrase && 'border-primary bg-accent',
-                    (gap === n || over === n) && 'border-solid border-primary ring-2 ring-primary/30',
-                  )}
-                >
-                  {phrase ?? n}
-                </span>
-              );
+              return checked || locked.includes(n) ? <MarkedGap key={i} n={n} word={placed[n]} answer={answerOf(n)} /> : <DropGap key={i} box={box} n={n} />;
             })}
           </div>
         </section>
 
         {!checked ? (
           <>
-            <p className="flex gap-1.5 text-sm text-muted-foreground">
-              <Lightbulb className="mt-0.5 size-4 shrink-0 text-warning" aria-hidden />
-              Kéo đáp án thả vào ô trống, hoặc bấm đáp án rồi bấm ô trống.
-            </p>
-            <div
-              className="flex flex-wrap gap-1.5"
-              role="group"
-              aria-label="Các đáp án"
-              lang="en"
-              onDragOver={(e) => e.preventDefault()}
-              onDrop={(e) => {
-                // dropped back into the box
-                const t = e.dataTransfer.getData('text/plain');
-                const n = nums.find((k) => placed[k] === t);
-                if (n !== undefined && !locked.includes(n)) setPlaced((p) => clearGap(p, n));
-              }}
-            >
-              {data.box.map((b, i) => {
-                const used = Object.values(placed).includes(b.t);
-                return (
-                  <span
-                    key={b.t}
-                    role="button"
-                    tabIndex={used ? -1 : 0}
-                    data-phrase={b.t}
-                    aria-disabled={used}
-                    aria-pressed={held === b.t}
-                    draggable={!used}
-                    onDragStart={(e) => {
-                      e.dataTransfer.setData('text/plain', b.t);
-                      e.dataTransfer.effectAllowed = 'move';
-                      // after the browser has taken its picture of the phrase
-                      setTimeout(() => setHeld(b.t));
-                    }}
-                    onDragEnd={() => {
-                      setHeld(null);
-                      setOver(null);
-                    }}
-                    onClick={() => pressPhrase(b.t)}
-                    onKeyDown={pressOnKey(() => pressPhrase(b.t))}
-                    className={cn(
-                      'inline-flex select-none items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-[15px] font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
-                      used ? 'border-dashed text-muted-foreground opacity-50' : 'cursor-grab border-input/60 bg-card shadow-sm hover:border-primary hover:bg-accent active:cursor-grabbing',
-                      held === b.t && 'border-primary bg-accent ring-2 ring-primary/30',
-                    )}
-                  >
-                    <span className="text-xs font-bold text-muted-foreground" aria-hidden>
-                      {LETTERS[i]}
-                    </span>
-                    {b.t}
-                  </span>
-                );
-              })}
-            </div>
+            <WordBoxHelp />
+            <WordChips box={box} lang="en" />
             <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
-              <p className="text-xs text-muted-foreground">
-                Phím tắt: A–{LETTERS[data.box.length - 1]} để điền lần lượt, ← → để chọn ô, Backspace để xóa ô đang chọn.
-              </p>
+              <WordBoxKeys words={data.box.length} />
               <Button ref={checkButton} onClick={check} variant={full ? 'default' : 'outline'} data-check>
                 {empty.length ? `Kiểm tra (còn ${empty.length} ô trống)` : 'Kiểm tra'}
               </Button>
