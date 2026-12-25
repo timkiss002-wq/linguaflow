@@ -16,7 +16,7 @@ kiểm tra trình độ thích ứng cũ đã được bỏ (đường dẫn cũ
   trật tự từ, although / despite, điều kiện loại 3.
 - **Từ vựng**: `content/roadmap/vocab.json` lấy từ Google Sheet "Vocab Ielts" (tuần 1–10 + "Ielts reading chưa thuộc";
   từ đã Check TRUE không xếp lại) và 143 từ bổ sung (Media, Urbanisation, Globalisation & Tourism, Science). Nút "Thêm
-  vào Sổ từ" nhập từ của ngày vào sổ; "Rút … từ" đưa các từ chưa học ra lại để dành học sau; việc từ vựng tự đánh dấu xong khi mọi từ đã được ôn.
+  vào Sổ từ" nhập từ của ngày vào sổ; "Rút … từ" đưa các từ của ngày ra khỏi sổ để dành học sau; việc từ vựng tự đánh dấu xong khi mọi từ đã được ôn.
   Đây là **từ vựng thụ động** (chỉ cần nhận ra khi đọc: Anh → Việt, từ đồng nghĩa, đoán loại từ từ đuôi).
 - **Từ vựng chủ động** (`content/roadmap/active-vocab.json`, bản giống hệt trong các tab "CĐ 01–18" của Google Sheet):
   ~510 collocation cho Writing theo 18 chủ đề (15 chủ đề có tuần trong lộ trình, 3 chủ đề tự học thêm). Thứ Hai – thứ

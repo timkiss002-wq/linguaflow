@@ -272,12 +272,12 @@ function WordList({ task, ctx, locked }: { task: Task; ctx: Context; locked: boo
   const states = words.map((w) => ctx.notebook?.(w.t));
   const missing = words.filter((_, i) => !states[i]?.inNotebook);
   const practised = states.filter((s) => s?.practised).length;
-  // the words that can be kept for later: in the notebook but never studied, so taking them out loses nothing
+  // the day's words in the notebook, studied or not: all of them can be taken out and kept for later
   const { data: notebook } = useVocabulary();
   const takeWords = useDeleteWords();
   const restore = useRestoreWords();
   const terms = new Set(words.map((w) => normaliseTerm(w.t)));
-  const unstudied = (notebook ?? []).filter((w) => w.language === 'en' && terms.has(normaliseTerm(w.term)) && !w.review_correct && !w.repetitions && !w.last_reviewed_at && !w.last_typed_at);
+  const saved = (notebook ?? []).filter((w) => w.language === 'en' && terms.has(normaliseTerm(w.term)));
   const add = () =>
     importWords.mutate(
       {
@@ -289,19 +289,22 @@ function WordList({ task, ctx, locked }: { task: Task; ctx: Context; locked: boo
         onError: () => toast.error('Không thêm được từ. Thử lại sau.'),
       },
     );
-  const takeOut = () =>
+  const takeOut = () => {
+    // a day finished by reviewing its words stays finished without them
+    if (isDone(task, ctx)) setManualDone(task.id, true);
     takeWords.mutate(
-      unstudied.map((w) => w.id),
+      saved.map((w) => w.id),
       {
         onSuccess: (ids) =>
           toast.success(`Đã rút ${ids.length} từ khỏi Sổ từ.`, {
             description: 'Các từ vẫn nằm ở ngày này. Khi nào học thì bấm Thêm vào Sổ từ.',
             duration: 10_000,
-            action: { label: 'Hoàn tác', onClick: () => restore.mutate(unstudied, { onError: () => toast.error('Không đưa lại được từ. Bấm Thêm vào Sổ từ ở ngày này.') }) },
+            action: { label: 'Hoàn tác', onClick: () => restore.mutate(saved, { onError: () => toast.error('Không đưa lại được từ. Bấm Thêm vào Sổ từ ở ngày này.') }) },
           }),
         onError: () => toast.error('Không rút được từ. Thử lại sau.'),
       },
     );
+  };
   return (
     <div className="mt-2 space-y-2">
       <div className="overflow-hidden rounded-lg border">
@@ -346,9 +349,9 @@ function WordList({ task, ctx, locked }: { task: Task; ctx: Context; locked: boo
             <Plus /> Thêm {missing.length} từ vào Sổ từ
           </Button>
         )}
-        {unstudied.length > 0 && (
+        {saved.length > 0 && (
           <Button size="sm" variant="outline" onClick={takeOut} disabled={takeWords.isPending || restore.isPending}>
-            <Minus /> Rút {unstudied.length} từ chưa ôn khỏi Sổ từ
+            <Minus /> Rút {saved.length} từ khỏi Sổ từ
           </Button>
         )}
       </div>
