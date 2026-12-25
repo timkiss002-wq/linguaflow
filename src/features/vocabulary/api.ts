@@ -121,6 +121,24 @@ export function useDeleteWords() {
   });
 }
 
+/** Puts words just taken out back exactly as they were. A word added again in the meantime is left alone. */
+export function useRestoreWords() {
+  const user = useUser();
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: async (words: VocabWord[]) => {
+      // the lesson title comes from another table and term_normalized is computed by the database
+      const rows = words.map((w) => Object.fromEntries(Object.entries(w).filter(([k]) => k !== 'lesson' && k !== 'term_normalized')) as Omit<VocabWord, 'lesson' | 'term_normalized'>);
+      const { error } = await getSupabase().from('vocabulary').upsert(rows, { onConflict: 'user_id,language,term_normalized', ignoreDuplicates: true }).select('id');
+      if (error) throw error;
+    },
+    onSettled: () => {
+      qc.invalidateQueries({ queryKey: vocabKeys.all(user.id) });
+      qc.invalidateQueries({ queryKey: ['dashboard'] });
+    },
+  });
+}
+
 /** Bulk import (CSV, words of the HSK list). Words already in the notebook are skipped, not overwritten. */
 export function useImportWords() {
   const user = useUser();

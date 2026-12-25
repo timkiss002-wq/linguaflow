@@ -19,6 +19,7 @@ import {
   Languages,
   Layers,
   Lock,
+  Minus,
   NotebookPen,
   PenLine,
   Plus,
@@ -35,12 +36,12 @@ import { Link } from 'react-router-dom';
 import { toast } from 'sonner';
 import { Button } from '@/components/ui/button';
 import { PosBadge } from '@/features/vocabulary/PosBadge';
-import { useImportWords } from '@/features/vocabulary/api';
+import { useDeleteWords, useImportWords, useRestoreWords, useVocabulary } from '@/features/vocabulary/api';
 import { topicById } from '@/lib/grammar/drills';
 import { practiceOf } from '@/lib/practice/results';
 import { activeWordsOf, wordsOf, type Day, type Task, type TaskKind } from '@/lib/roadmap/plan';
 import { partLabel, partSpans } from '@/lib/roadmap/parts';
-import { hrefFor, isDone, lockReason, setManualDone, tasksOf, topicState, type Context } from '@/lib/roadmap/progress';
+import { hrefFor, isDone, lockReason, normaliseTerm, setManualDone, tasksOf, topicState, type Context } from '@/lib/roadmap/progress';
 import { TONE, type Tone } from '@/lib/ui/tones';
 import { cn } from '@/lib/utils';
 
@@ -271,6 +272,12 @@ function WordList({ task, ctx, locked }: { task: Task; ctx: Context; locked: boo
   const states = words.map((w) => ctx.notebook?.(w.t));
   const missing = words.filter((_, i) => !states[i]?.inNotebook);
   const practised = states.filter((s) => s?.practised).length;
+  // the words that can be kept for later: in the notebook but never studied, so taking them out loses nothing
+  const { data: notebook } = useVocabulary();
+  const takeWords = useDeleteWords();
+  const restore = useRestoreWords();
+  const terms = new Set(words.map((w) => normaliseTerm(w.t)));
+  const unstudied = (notebook ?? []).filter((w) => w.language === 'en' && terms.has(normaliseTerm(w.term)) && !w.review_correct && !w.repetitions && !w.last_reviewed_at && !w.last_typed_at);
   const add = () =>
     importWords.mutate(
       {
@@ -280,6 +287,19 @@ function WordList({ task, ctx, locked }: { task: Task; ctx: Context; locked: boo
       {
         onSuccess: (r) => toast.success(`Đã thêm ${r.inserted} từ vào Sổ từ${r.duplicates ? ` (${r.duplicates} từ đã có)` : ''}.`),
         onError: () => toast.error('Không thêm được từ. Thử lại sau.'),
+      },
+    );
+  const takeOut = () =>
+    takeWords.mutate(
+      unstudied.map((w) => w.id),
+      {
+        onSuccess: (ids) =>
+          toast.success(`Đã rút ${ids.length} từ khỏi Sổ từ.`, {
+            description: 'Các từ vẫn nằm ở ngày này. Khi nào học thì bấm Thêm vào Sổ từ.',
+            duration: 10_000,
+            action: { label: 'Hoàn tác', onClick: () => restore.mutate(unstudied, { onError: () => toast.error('Không đưa lại được từ. Bấm Thêm vào Sổ từ ở ngày này.') }) },
+          }),
+        onError: () => toast.error('Không rút được từ. Thử lại sau.'),
       },
     );
   return (
@@ -324,6 +344,11 @@ function WordList({ task, ctx, locked }: { task: Task; ctx: Context; locked: boo
         {ctx.notebook && missing.length > 0 && !locked && (
           <Button size="sm" variant="outline" onClick={add} disabled={importWords.isPending}>
             <Plus /> Thêm {missing.length} từ vào Sổ từ
+          </Button>
+        )}
+        {unstudied.length > 0 && (
+          <Button size="sm" variant="outline" onClick={takeOut} disabled={takeWords.isPending || restore.isPending}>
+            <Minus /> Rút {unstudied.length} từ chưa ôn khỏi Sổ từ
           </Button>
         )}
       </div>
