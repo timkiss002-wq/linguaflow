@@ -13,6 +13,7 @@ export const SYNCED_KEYS = [
   'wordfamily:v1',
   'gapfill:v1',
   'zh-gap:v1',
+  'zh-arrange:v1',
   'lf.daily.v1',
   'lf.p3daily.v1',
   'lf.p3skills.v1',

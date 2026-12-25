@@ -81,6 +81,11 @@ và cùng trang Từ vựng với tiếng Anh.
   (2, 4, 7, 15, 30 ngày), còn lại là câu mới của từ vừa học. Câu viết ở `content/zh/gap.txt`; sửa xong chạy
   `npx vite-node scripts/build-zh-gap.ts` (kiểm tra luật trên rồi ghi `gap.json` kèm pinyin). Tiến độ ở `zh-gap:v1`, đồng bộ theo
   tài khoản. Logic: `src/lib/hsk/gap.ts`; phần kéo thả dùng chung với IELTS (`src/features/vocab-context/wordBox.tsx`).
+- **Ngữ pháp · Sắp xếp câu** (`/zh/ngu-phap`, bài mỗi ngày ở `/zh/ngu-phap/hom-nay`): 54 điểm ngữ pháp, 339 câu xếp bằng kéo thả
+  (排列词语成句). Mỗi ngày đọc 1 điểm mới rồi xếp 5 câu: câu của điểm đó và tối đa 2 câu ôn (sai → hôm sau; đúng → 2, 4, 7, 15, 30
+  ngày). Dồn từ 3 câu sai thì hôm đó chỉ ôn. Câu chỉ dùng HSK1–3 và từ HSK4 đã học; điểm mở khi có ít nhất 3 câu mở. Nội dung ở
+  `content/zh/arrange.txt` (kèm các thứ tự khác cũng đúng); sửa xong chạy `npx vite-node scripts/build-zh-arrange.ts`, câu mới thêm vào
+  cuối mỗi điểm vì số thứ tự là mã câu. Tiến độ ở `zh-arrange:v1`, đồng bộ theo tài khoản. Logic: `src/lib/hsk/arrange.ts`.
 - **Ôn luyện HSKK** (`/zh/hskk`): 55 đề nói theo cấp HSK (HSK4: 30, HSK5: 15, HSK6: 10, `content/zh/hskk.json`), không AI,
   không micro. 8 phút: 1 phút xem gợi ý (cách triển khai, ý tưởng, từ trong sheet nên dùng) → gợi ý ẩn → 7 phút gõ bài.
   Hết giờ (hoặc nộp sớm) bài tự lưu vào bảng `hskk_answers`, không chấm điểm. Đề gợi ý hôm nay ưu tiên đề có nhiều từ đã học.

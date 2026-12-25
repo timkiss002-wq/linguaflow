@@ -1,14 +1,29 @@
 {
- "$comment": "Ngữ pháp HSK4 và câu sắp xếp (排列词语成句). Câu do Claude viết; need / off do scripts/zh-need.ts ghi.",
+ "$comment": "Ghi từ content/zh/arrange.txt bằng scripts/build-zh-arrange.ts, đừng sửa tay.",
  "points": [
   {
    "id": "ba",
    "title": "Câu chữ 把",
    "pattern": "S + 把 + O + V + phần kết quả",
-   "explain": "Dùng khi nói đã làm gì với một vật cụ thể: vật chuyển đi đâu, thành ra sao. Sau động từ phải có thêm phần kết quả (了, 好, 在…).",
+   "explain": "Dùng khi nói đã làm gì với một vật cụ thể: vật chuyển đi đâu, thành ra sao.",
+   "note": "Sau động từ phải có phần kết quả (了, 好, 在…). 别, 不, 没, 请 đứng trước 把.",
+   "examples": [
+    {
+     "zh": "我把水喝完了。",
+     "py": "wǒ bǎ shuǐ hē wán le.",
+     "vi": "Tôi uống hết nước rồi."
+    },
+    {
+     "zh": "你把椅子搬过来。",
+     "py": "nǐ bǎ yǐ zi bān guò lái.",
+     "vi": "Bạn chuyển cái ghế qua đây."
+    }
+   ],
    "sentences": [
     {
+     "id": "ba-1",
      "zh": "请把门关上。",
+     "py": "qǐng bǎ mén guān shàng.",
      "vi": "Xin đóng cửa lại.",
      "parts": [
       "请",
@@ -18,7 +33,9 @@
      ]
     },
     {
+     "id": "ba-2",
      "zh": "我把作业做完了。",
+     "py": "wǒ bǎ zuò yè zuò wán le.",
      "vi": "Tôi làm xong bài tập rồi.",
      "parts": [
       "我",
@@ -28,7 +45,9 @@
      ]
     },
     {
+     "id": "ba-3",
      "zh": "他把书放在桌子上了。",
+     "py": "tā bǎ shū fàng zài zhuō zi shàng le.",
      "vi": "Anh ấy để sách lên bàn rồi.",
      "parts": [
       "他",
@@ -39,7 +58,9 @@
      ]
     },
     {
+     "id": "ba-4",
      "zh": "请把你的名字写在这儿。",
+     "py": "qǐng bǎ nǐ de míng zi xiě zài zhèr.",
      "vi": "Hãy viết tên bạn ở đây.",
      "parts": [
       "请",
@@ -49,7 +70,9 @@
      ]
     },
     {
+     "id": "ba-5",
      "zh": "妈妈把衣服洗干净了。",
+     "py": "mā ma bǎ yī fu xǐ gān jìng le.",
      "vi": "Mẹ giặt sạch quần áo rồi.",
      "parts": [
       "妈妈",
@@ -59,7 +82,9 @@
      ]
     },
     {
+     "id": "ba-6",
      "zh": "别把手机忘在教室里。",
+     "py": "bié bǎ shǒu jī wàng zài jiào shì lǐ.",
      "vi": "Đừng bỏ quên điện thoại trong lớp.",
      "parts": [
       "别",
@@ -69,16 +94,161 @@
      ]
     },
     {
+     "id": "ba-7",
      "zh": "请把这个工作安排好。",
+     "py": "qǐng bǎ zhè ge gōng zuò ān pái hǎo.",
      "vi": "Hãy sắp xếp ổn thỏa công việc này.",
+     "need": [
+      "h4-0002"
+     ],
      "parts": [
       "请",
       "把",
       "这个工作",
       "安排好"
-     ],
+     ]
+    },
+    {
+     "id": "ba-8",
+     "zh": "他没把这件事告诉经理。",
+     "py": "tā méi bǎ zhè jiàn shì gào sù jīng lǐ.",
+     "vi": "Anh ấy không nói chuyện này cho giám đốc.",
+     "parts": [
+      "他",
+      "没",
+      "把这件事",
+      "告诉",
+      "经理"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trangngu",
+   "title": "Trật tự câu cơ bản",
+   "pattern": "S + khi nào + ở đâu / với ai + V + O",
+   "explain": "Tiếng Trung đặt thời gian và nơi chốn trước động từ, ngược với tiếng Việt.",
+   "note": "Thời gian đứng ngay trước hoặc ngay sau chủ ngữ, không đứng cuối câu.",
+   "examples": [
+    {
+     "zh": "我每天在家吃早饭。",
+     "py": "wǒ měi tiān zài jiā chī zǎo fàn.",
+     "vi": "Hằng ngày tôi ăn sáng ở nhà."
+    },
+    {
+     "zh": "她昨天在商店买了一条裙子。",
+     "py": "tā zuó tiān zài shāng diàn mǎi le yì tiáo qún zi.",
+     "vi": "Hôm qua cô ấy mua một cái váy ở cửa hàng."
+    }
+   ],
+   "sentences": [
+    {
+     "id": "trangngu-1",
+     "zh": "我明天在图书馆等你。",
+     "py": "wǒ míng tiān zài tú shū guǎn děng nǐ.",
+     "vi": "Ngày mai tôi đợi bạn ở thư viện.",
      "need": [
-      "h4-0002"
+      "h4-0087"
+     ],
+     "parts": [
+      "我",
+      "明天",
+      "在图书馆",
+      "等你"
+     ],
+     "alt": [
+      "明天我在图书馆等你"
+     ]
+    },
+    {
+     "id": "trangngu-2",
+     "zh": "他每天晚上在房间里写作业。",
+     "py": "tā měi tiān wǎn shang zài fáng jiān lǐ xiě zuò yè.",
+     "vi": "Tối nào anh ấy cũng làm bài tập trong phòng.",
+     "parts": [
+      "他",
+      "每天晚上",
+      "在房间里",
+      "写作业"
+     ],
+     "alt": [
+      "每天晚上他在房间里写作业"
+     ]
+    },
+    {
+     "id": "trangngu-3",
+     "zh": "我们上个星期在学校见过面。",
+     "py": "wǒ men shàng gè xīng qī zài xué xiào jiàn guò miàn.",
+     "vi": "Tuần trước chúng tôi đã gặp nhau ở trường.",
+     "parts": [
+      "我们",
+      "上个星期",
+      "在学校",
+      "见过面"
+     ],
+     "alt": [
+      "上个星期我们在学校见过面"
+     ]
+    },
+    {
+     "id": "trangngu-4",
+     "zh": "弟弟下午跟朋友一起打篮球。",
+     "py": "dì di xià wǔ gēn péng you yì qǐ dǎ lán qiú.",
+     "vi": "Buổi chiều em trai chơi bóng rổ cùng bạn.",
+     "parts": [
+      "弟弟",
+      "下午",
+      "跟朋友一起",
+      "打篮球"
+     ],
+     "alt": [
+      "下午弟弟跟朋友一起打篮球"
+     ]
+    },
+    {
+     "id": "trangngu-5",
+     "zh": "爸爸从早上九点工作到下午五点。",
+     "py": "bà ba cóng zǎo shang jiǔ diǎn gōng zuò dào xià wǔ wǔ diǎn.",
+     "vi": "Bố làm việc từ 9 giờ sáng đến 5 giờ chiều.",
+     "parts": [
+      "爸爸",
+      "从早上九点",
+      "工作到",
+      "下午五点"
+     ]
+    },
+    {
+     "id": "trangngu-6",
+     "zh": "经理下个月去北京出差。",
+     "py": "jīng lǐ xià gè yuè qù Běi jīng chū chāi.",
+     "vi": "Tháng sau giám đốc đi Bắc Kinh công tác.",
+     "need": [
+      "h4-0052"
+     ],
+     "parts": [
+      "经理",
+      "下个月",
+      "去北京",
+      "出差"
+     ],
+     "alt": [
+      "下个月经理去北京出差"
+     ]
+    },
+    {
+     "id": "trangngu-7",
+     "zh": "我打算周末跟同学去爬山。",
+     "py": "wǒ dǎ suàn zhōu mò gēn tóng xué qù pá shān.",
+     "vi": "Tôi định cuối tuần đi leo núi với bạn học.",
+     "parts": [
+      "我打算",
+      "周末",
+      "跟同学",
+      "去爬山"
+     ],
+     "alt": [
+      "周末我打算跟同学去爬山",
+      "我打算跟同学周末去爬山"
      ]
     }
    ]
@@ -88,9 +258,24 @@
    "title": "Câu bị động 被",
    "pattern": "S (chịu tác động) + 被 + (người làm) + V + kết quả",
    "explain": "Chủ ngữ là bên bị tác động. Thường đi với việc không mong muốn.",
+   "note": "Sau động từ cũng phải có kết quả. 没, 不 đứng trước 被.",
+   "examples": [
+    {
+     "zh": "我的伞被人拿走了。",
+     "py": "wǒ de sǎn bèi rén ná zǒu le.",
+     "vi": "Ô của tôi bị người ta lấy mất rồi."
+    },
+    {
+     "zh": "鱼被小猫吃了。",
+     "py": "yú bèi xiǎo māo chī le.",
+     "vi": "Cá bị mèo con ăn mất rồi."
+    }
+   ],
    "sentences": [
     {
+     "id": "bei-1",
      "zh": "我的自行车被哥哥骑走了。",
+     "py": "wǒ de zì xíng chē bèi gē ge qí zǒu le.",
      "vi": "Xe đạp của tôi bị anh trai đi mất rồi.",
      "parts": [
       "我的自行车",
@@ -100,7 +285,9 @@
      ]
     },
     {
+     "id": "bei-2",
      "zh": "蛋糕被弟弟吃完了。",
+     "py": "dàn gāo bèi dì di chī wán le.",
      "vi": "Bánh kem bị em trai ăn hết rồi.",
      "parts": [
       "蛋糕",
@@ -110,39 +297,182 @@
      ]
     },
     {
-     "zh": "那本书被人拿走了。",
-     "vi": "Quyển sách đó bị người ta lấy đi rồi.",
+     "id": "bei-3",
+     "zh": "那本书被同学借走了。",
+     "py": "nà běn shū bèi tóng xué jiè zǒu le.",
+     "vi": "Quyển sách đó bị bạn học mượn mất rồi.",
      "parts": [
       "那本书",
       "被",
-      "人",
-      "拿走了"
+      "同学",
+      "借走了"
      ]
     },
     {
+     "id": "bei-4",
      "zh": "窗户被风打开了。",
+     "py": "chuāng hù bèi fēng dǎ kāi le.",
      "vi": "Cửa sổ bị gió thổi mở.",
+     "need": [
+      "h4-0058"
+     ],
      "parts": [
       "窗户",
       "被",
       "风",
       "打开了"
-     ],
-     "need": [
-      "h4-0058"
      ]
     },
     {
+     "id": "bei-5",
      "zh": "他被老师批评了。",
+     "py": "tā bèi lǎo shī pī píng le.",
      "vi": "Cậu ấy bị thầy giáo phê bình.",
+     "need": [
+      "h4-0325"
+     ],
      "parts": [
       "他",
       "被",
       "老师",
       "批评了"
-     ],
+     ]
+    },
+    {
+     "id": "bei-6",
+     "zh": "我的手机没被弟弟用坏。",
+     "py": "wǒ de shǒu jī méi bèi dì di yòng huài.",
+     "vi": "Điện thoại của tôi không bị em trai dùng hỏng.",
+     "parts": [
+      "我的手机",
+      "没",
+      "被",
+      "弟弟",
+      "用坏"
+     ]
+    },
+    {
+     "id": "bei-7",
+     "zh": "他的错误被经理发现了。",
+     "py": "tā de cuò wù bèi jīng lǐ fā xiàn le.",
+     "vi": "Lỗi của anh ấy bị giám đốc phát hiện rồi.",
      "need": [
-      "h4-0325"
+      "h4-0063"
+     ],
+     "parts": [
+      "他的错误",
+      "被",
+      "经理",
+      "发现了"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shide",
+   "title": "Nhấn mạnh 是…的",
+   "pattern": "S + 是 + thời gian / nơi / cách / người + V + 的",
+   "explain": "Việc đã xảy ra rồi, câu nhấn vào khi nào, ở đâu, bằng cách nào, ai làm.",
+   "note": "Điều muốn nhấn đứng ngay sau 是, 的 đứng cuối câu.",
+   "examples": [
+    {
+     "zh": "我是坐飞机来的。",
+     "py": "wǒ shì zuò fēi jī lái de.",
+     "vi": "Tôi đến bằng máy bay."
+    },
+    {
+     "zh": "他是去年来中国的。",
+     "py": "tā shì qù nián lái Zhōng guó de.",
+     "vi": "Anh ấy đến Trung Quốc năm ngoái."
+    }
+   ],
+   "sentences": [
+    {
+     "id": "shide-1",
+     "zh": "我是昨天晚上到北京的。",
+     "py": "wǒ shì zuó tiān wǎn shang dào Běi jīng de.",
+     "vi": "Tôi đến Bắc Kinh vào tối qua.",
+     "parts": [
+      "我",
+      "是",
+      "昨天晚上",
+      "到北京的"
+     ]
+    },
+    {
+     "id": "shide-2",
+     "zh": "你是怎么知道的？",
+     "py": "nǐ shì zěn me zhī dào de?",
+     "vi": "Làm sao bạn biết được?",
+     "parts": [
+      "你",
+      "是",
+      "怎么",
+      "知道的"
+     ]
+    },
+    {
+     "id": "shide-3",
+     "zh": "他们是在学校认识的。",
+     "py": "tā men shì zài xué xiào rèn shi de.",
+     "vi": "Họ quen nhau ở trường.",
+     "parts": [
+      "他们",
+      "是",
+      "在学校",
+      "认识的"
+     ]
+    },
+    {
+     "id": "shide-4",
+     "zh": "这件衣服是在哪儿买的？",
+     "py": "zhè jiàn yī fu shì zài nǎr mǎi de?",
+     "vi": "Cái áo này mua ở đâu?",
+     "parts": [
+      "这件衣服",
+      "是",
+      "在哪儿",
+      "买的"
+     ]
+    },
+    {
+     "id": "shide-5",
+     "zh": "我是跟妈妈一起来的。",
+     "py": "wǒ shì gēn mā ma yì qǐ lái de.",
+     "vi": "Tôi đến cùng mẹ.",
+     "parts": [
+      "我",
+      "是",
+      "跟妈妈一起",
+      "来的"
+     ]
+    },
+    {
+     "id": "shide-6",
+     "zh": "这个蛋糕是我姐姐做的。",
+     "py": "zhè ge dàn gāo shì wǒ jiě jie zuò de.",
+     "vi": "Cái bánh kem này là chị tôi làm.",
+     "parts": [
+      "这个蛋糕",
+      "是",
+      "我姐姐",
+      "做的"
+     ]
+    },
+    {
+     "id": "shide-7",
+     "zh": "这张表格是谁打印的？",
+     "py": "zhè zhāng biǎo gé shì shéi dǎ yìn de?",
+     "vi": "Tờ biểu mẫu này ai in?",
+     "need": [
+      "h4-0021",
+      "h4-0067"
+     ],
+     "parts": [
+      "这张表格",
+      "是",
+      "谁",
+      "打印的"
      ]
     }
    ]
@@ -151,10 +481,25 @@
    "id": "bi",
    "title": "So sánh 比",
    "pattern": "A + 比 + B + tính từ (+ mức chênh)",
-   "explain": "So sánh hơn. Không dùng 很 trước tính từ; mức chênh đặt sau: 大两岁, 好一点儿, 高得多.",
+   "explain": "So sánh hơn. Mức chênh đặt sau tính từ: 大两岁, 好一点儿, 高得多.",
+   "note": "Không dùng 很, 非常 trước tính từ; muốn nhấn thì dùng 更, 还.",
+   "examples": [
+    {
+     "zh": "他比我高。",
+     "py": "tā bǐ wǒ gāo.",
+     "vi": "Anh ấy cao hơn tôi."
+    },
+    {
+     "zh": "这个比那个便宜十块钱。",
+     "py": "zhè ge bǐ nà ge pián yi shí kuài qián.",
+     "vi": "Cái này rẻ hơn cái kia mười đồng."
+    }
+   ],
    "sentences": [
     {
+     "id": "bi-1",
      "zh": "今天比昨天热。",
+     "py": "jīn tiān bǐ zuó tiān rè.",
      "vi": "Hôm nay nóng hơn hôm qua.",
      "parts": [
       "今天",
@@ -164,7 +509,9 @@
      ]
     },
     {
+     "id": "bi-2",
      "zh": "我哥哥比我大两岁。",
+     "py": "wǒ gē ge bǐ wǒ dà liǎng suì.",
      "vi": "Anh tôi lớn hơn tôi hai tuổi.",
      "parts": [
       "我哥哥",
@@ -174,7 +521,9 @@
      ]
     },
     {
+     "id": "bi-3",
      "zh": "这件衣服比那件贵一点儿。",
+     "py": "zhè jiàn yī fu bǐ nà jiàn guì yì diǎnr.",
      "vi": "Cái áo này đắt hơn cái kia một chút.",
      "parts": [
       "这件衣服",
@@ -184,20 +533,24 @@
      ]
     },
     {
+     "id": "bi-4",
      "zh": "坐飞机比坐火车快得多。",
+     "py": "zuò fēi jī bǐ zuò huǒ chē kuài de duō.",
      "vi": "Đi máy bay nhanh hơn đi tàu nhiều.",
+     "need": [
+      "h4-0085"
+     ],
      "parts": [
       "坐飞机",
       "比",
       "坐火车",
       "快得多"
-     ],
-     "need": [
-      "h4-0085"
      ]
     },
     {
+     "id": "bi-5",
      "zh": "他的汉语比以前好多了。",
+     "py": "tā de Hàn yǔ bǐ yǐ qián hǎo duō le.",
      "vi": "Tiếng Trung của anh ấy tốt hơn trước nhiều.",
      "parts": [
       "他的汉语",
@@ -205,769 +558,140 @@
       "以前",
       "好多了"
      ]
-    }
-   ]
-  },
-  {
-   "id": "meiyou",
-   "title": "Không bằng 没有",
-   "pattern": "A + 没有 + B + (这么/那么) + tính từ",
-   "explain": "Phủ định của so sánh 比: A không đến mức như B.",
-   "sentences": [
-    {
-     "zh": "今天没有昨天那么热。",
-     "vi": "Hôm nay không nóng bằng hôm qua.",
-     "parts": [
-      "今天",
-      "没有",
-      "昨天",
-      "那么热"
-     ]
     },
     {
-     "zh": "我没有姐姐那么高。",
-     "vi": "Tôi không cao bằng chị.",
+     "id": "bi-6",
+     "zh": "这次考试比上次更难。",
+     "py": "zhè cì kǎo shì bǐ shàng cì gèng nán.",
+     "vi": "Bài thi lần này còn khó hơn lần trước.",
      "parts": [
-      "我",
-      "没有",
-      "姐姐",
-      "那么高"
-     ]
-    },
-    {
-     "zh": "这个问题没有那个难。",
-     "vi": "Câu này không khó bằng câu kia.",
-     "parts": [
-      "这个问题",
-      "没有",
-      "那个",
+      "这次考试",
+      "比",
+      "上次",
+      "更",
       "难"
      ]
-    },
-    {
-     "zh": "走路没有开车快。",
-     "vi": "Đi bộ không nhanh bằng lái xe.",
-     "parts": [
-      "走路",
-      "没有",
-      "开车",
-      "快"
-     ]
     }
    ]
   },
   {
-   "id": "suiran",
-   "title": "Tuy… nhưng…",
-   "pattern": "虽然 A，但是 B",
-   "explain": "Hai vế trái ngược. Tiếng Trung giữ cả 虽然 và 但是.",
-   "sentences": [
+   "id": "jieguo",
+   "title": "Bổ ngữ kết quả",
+   "pattern": "V + 完 / 好 / 到 / 见 / 懂 / 错 (+ O) + 了",
+   "explain": "Chữ đứng ngay sau động từ cho biết việc làm ra kết quả gì.",
+   "note": "Phủ định dùng 没 và bỏ 了: 没看完, 没听懂.",
+   "examples": [
     {
-     "zh": "虽然很累，但是我很高兴。",
-     "vi": "Tuy rất mệt nhưng tôi rất vui.",
-     "parts": [
-      "虽然",
-      "很累，",
-      "但是",
-      "我很高兴"
-     ]
+     "zh": "我写完作业了。",
+     "py": "wǒ xiě wán zuò yè le.",
+     "vi": "Tôi viết xong bài tập rồi."
     },
     {
-     "zh": "虽然下雨了，但是他还是去了。",
-     "vi": "Tuy trời mưa nhưng anh ấy vẫn đi.",
-     "parts": [
-      "虽然",
-      "下雨了，",
-      "但是",
-      "他还是去了"
-     ]
-    },
-    {
-     "zh": "虽然汉字很难，可是我喜欢写。",
-     "vi": "Tuy chữ Hán khó nhưng tôi thích viết.",
-     "parts": [
-      "虽然",
-      "汉字很难，",
-      "可是",
-      "我喜欢写"
-     ],
-     "need": [
-      "h4-0255"
-     ]
-    },
-    {
-     "zh": "他虽然很忙，但是每天都运动。",
-     "vi": "Anh ấy tuy bận nhưng ngày nào cũng tập.",
-     "parts": [
-      "他",
-      "虽然",
-      "很忙，",
-      "但是",
-      "每天都运动"
-     ],
-     "alt": [
-      "虽然他很忙，但是每天都运动。"
-     ]
+     "zh": "你听见了吗？",
+     "py": "nǐ tīng jiàn le ma?",
+     "vi": "Bạn nghe thấy chưa?"
     }
-   ]
-  },
-  {
-   "id": "yinwei",
-   "title": "Vì… nên…",
-   "pattern": "因为 A，所以 B",
-   "explain": "Nguyên nhân rồi kết quả. Giữ cả hai từ nối.",
+   ],
    "sentences": [
     {
-     "zh": "因为天气不好，所以我们没去。",
-     "vi": "Vì thời tiết xấu nên chúng tôi không đi.",
-     "parts": [
-      "因为",
-      "天气不好，",
-      "所以",
-      "我们没去"
-     ]
-    },
-    {
-     "zh": "因为他病了，所以没来上课。",
-     "vi": "Vì cậu ấy ốm nên không đến lớp.",
-     "parts": [
-      "因为",
-      "他病了，",
-      "所以",
-      "没来上课"
-     ]
-    },
-    {
-     "zh": "因为堵车，所以我来晚了。",
-     "vi": "Vì tắc đường nên tôi đến muộn.",
-     "parts": [
-      "因为",
-      "堵车，",
-      "所以",
-      "我来晚了"
-     ],
-     "need": [
-      "h4-0097"
-     ]
-    },
-    {
-     "zh": "我因为工作很忙，所以没给你打电话。",
-     "vi": "Tôi vì công việc bận nên chưa gọi cho bạn.",
+     "id": "jieguo-1",
+     "zh": "我已经做完今天的作业了。",
+     "py": "wǒ yǐ jīng zuò wán jīn tiān de zuò yè le.",
+     "vi": "Tôi đã làm xong bài tập hôm nay rồi.",
      "parts": [
       "我",
-      "因为",
-      "工作很忙，",
-      "所以",
-      "没给你打电话"
+      "已经",
+      "做完",
+      "今天的作业",
+      "了"
      ],
      "alt": [
-      "因为我工作很忙，所以没给你打电话。"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "budan",
-   "title": "Không những… mà còn…",
-   "pattern": "不但 / 不仅 A，而且 B",
-   "explain": "Vế sau tiến thêm một bậc.",
-   "sentences": [
-    {
-     "zh": "他不但会唱歌，而且会跳舞。",
-     "vi": "Anh ấy không những biết hát mà còn biết nhảy.",
-     "parts": [
-      "他",
-      "不但会唱歌，",
-      "而且",
-      "会跳舞"
+      "今天的作业我已经做完了"
      ]
     },
     {
-     "zh": "这个菜不但好吃，而且很便宜。",
-     "vi": "Món này không những ngon mà còn rẻ.",
+     "id": "jieguo-2",
+     "zh": "你听懂老师的话了吗？",
+     "py": "nǐ tīng dǒng lǎo shī de huà le ma?",
+     "vi": "Bạn nghe hiểu lời thầy chưa?",
      "parts": [
-      "这个菜",
-      "不但好吃，",
-      "而且",
-      "很便宜"
-     ]
-    },
-    {
-     "zh": "她不仅漂亮，而且很聪明。",
-     "vi": "Cô ấy không chỉ xinh mà còn thông minh.",
-     "parts": [
-      "她",
-      "不仅漂亮，",
-      "而且",
-      "很聪明"
-     ],
-     "need": [
-      "h4-0031"
-     ]
-    },
-    {
-     "zh": "抽烟不仅对自己不好，而且对别人也不好。",
-     "vi": "Hút thuốc không chỉ hại mình mà còn hại người khác.",
-     "parts": [
-      "抽烟",
-      "不仅对自己不好，",
-      "而且",
-      "对别人也不好"
-     ],
-     "need": [
-      "h4-0031",
-      "h4-0051",
-      "h6-0139"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "ruguo",
-   "title": "Nếu… thì…",
-   "pattern": "如果 A，(主语) 就 B",
-   "explain": "Giả thiết và kết quả; 就 đứng sau chủ ngữ của vế sau.",
-   "sentences": [
-    {
-     "zh": "如果明天下雨，我们就不去了。",
-     "vi": "Nếu mai mưa thì chúng ta không đi nữa.",
-     "parts": [
-      "如果",
-      "明天下雨，",
-      "我们",
-      "就不去了"
-     ]
-    },
-    {
-     "zh": "如果你有时间，就来我家吧。",
-     "vi": "Nếu bạn rảnh thì đến nhà tôi nhé.",
-     "parts": [
-      "如果",
-      "你有时间，",
-      "就",
-      "来我家吧"
-     ]
-    },
-    {
-     "zh": "如果不知道，你就问老师。",
-     "vi": "Nếu không biết thì bạn hỏi thầy.",
-     "parts": [
-      "如果",
-      "不知道，",
       "你",
-      "就问老师"
+      "听懂",
+      "老师的话",
+      "了吗"
+     ],
+     "alt": [
+      "老师的话你听懂了吗"
      ]
     },
     {
-     "zh": "如果你喜欢，我就送给你。",
-     "vi": "Nếu bạn thích thì tôi tặng bạn.",
+     "id": "jieguo-3",
+     "zh": "我没看见你的手机。",
+     "py": "wǒ méi kàn jiàn nǐ de shǒu jī.",
+     "vi": "Tôi không nhìn thấy điện thoại của bạn.",
      "parts": [
-      "如果",
-      "你喜欢，",
       "我",
-      "就送给你"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "zhiyao",
-   "title": "Chỉ cần… là…",
-   "pattern": "只要 A，就 B",
-   "explain": "Điều kiện đủ: chỉ cần có A thì B xảy ra.",
-   "sentences": [
-    {
-     "zh": "只要你来，我就很高兴。",
-     "vi": "Chỉ cần bạn đến là tôi vui.",
-     "parts": [
-      "只要",
-      "你来，",
-      "我就很高兴"
+      "没",
+      "看见",
+      "你的手机"
      ],
-     "need": [
-      "h4-0571"
+     "alt": [
+      "你的手机我没看见"
      ]
     },
     {
-     "zh": "只要多听多说，汉语就会越来越好。",
-     "vi": "Chỉ cần nghe nói nhiều, tiếng Trung sẽ ngày càng tốt.",
-     "parts": [
-      "只要",
-      "多听多说，",
-      "汉语",
-      "就会越来越好"
-     ],
-     "need": [
-      "h4-0571"
-     ]
-    },
-    {
-     "zh": "只要有时间，他就去运动。",
-     "vi": "Chỉ cần có thời gian là anh ấy đi tập.",
-     "parts": [
-      "只要",
-      "有时间，",
-      "他",
-      "就去运动"
-     ],
-     "need": [
-      "h4-0571"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "zhiyou",
-   "title": "Chỉ có… mới…",
-   "pattern": "只有 A，才 B",
-   "explain": "Điều kiện bắt buộc: không có A thì không có B.",
-   "sentences": [
-    {
-     "zh": "只有努力学习，才能学好汉语。",
-     "vi": "Chỉ có chăm học mới học giỏi tiếng Trung.",
-     "parts": [
-      "只有",
-      "努力学习，",
-      "才能",
-      "学好汉语"
-     ]
-    },
-    {
-     "zh": "只有你去，他才会去。",
-     "vi": "Chỉ khi bạn đi anh ấy mới đi.",
-     "parts": [
-      "只有",
-      "你去，",
-      "他",
-      "才会去"
-     ]
-    },
-    {
-     "zh": "只有休息好，才能工作好。",
-     "vi": "Chỉ có nghỉ ngơi tốt mới làm việc tốt.",
-     "parts": [
-      "只有",
-      "休息好，",
-      "才能",
-      "工作好"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lian",
-   "title": "Đến cả… cũng…",
-   "pattern": "连 + thứ bất ngờ + 都/也 + V",
-   "explain": "Nhấn mạnh trường hợp khó tin nhất.",
-   "sentences": [
-    {
-     "zh": "他连自己的名字都不会写。",
-     "vi": "Đến tên mình nó cũng không biết viết.",
+     "id": "jieguo-4",
+     "zh": "他终于找到自己的护照了。",
+     "py": "tā zhōng yú zhǎo dào zì jǐ de hù zhào le.",
+     "vi": "Cuối cùng anh ấy đã tìm thấy hộ chiếu của mình.",
      "parts": [
       "他",
-      "连",
-      "自己的名字",
-      "都不会写"
+      "终于",
+      "找到",
+      "自己的护照",
+      "了"
      ],
-     "need": [
-      "h4-0286"
+     "alt": [
+      "自己的护照他终于找到了"
      ]
     },
     {
-     "zh": "我忙得连饭都没吃。",
-     "vi": "Tôi bận đến cơm cũng chưa ăn.",
+     "id": "jieguo-5",
+     "zh": "晚饭已经准备好了。",
+     "py": "wǎn fàn yǐ jīng zhǔn bèi hǎo le.",
+     "vi": "Bữa tối đã chuẩn bị xong rồi.",
      "parts": [
-      "我忙得",
-      "连",
-      "饭",
-      "都没吃"
-     ],
-     "need": [
-      "h4-0085",
-      "h4-0286"
-     ]
-    },
-    {
-     "zh": "这个字连老师也不认识。",
-     "vi": "Chữ này đến thầy giáo cũng không biết.",
-     "parts": [
-      "这个字",
-      "连",
-      "老师",
-      "也不认识"
-     ],
-     "need": [
-      "h4-0286"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "yuelaiyue",
-   "title": "Ngày càng 越来越 / 越…越…",
-   "pattern": "越来越 + tính từ；越 A 越 B",
-   "explain": "Mức độ tăng dần theo thời gian hoặc theo vế trước. Không thêm 很.",
-   "sentences": [
-    {
-     "zh": "天气越来越冷了。",
-     "vi": "Thời tiết ngày càng lạnh.",
-     "parts": [
-      "天气",
-      "越来越",
-      "冷了"
-     ]
-    },
-    {
-     "zh": "他的汉语越来越好了。",
-     "vi": "Tiếng Trung của anh ấy ngày càng tốt.",
-     "parts": [
-      "他的汉语",
-      "越来越",
+      "晚饭",
+      "已经",
+      "准备",
       "好了"
      ]
     },
     {
-     "zh": "雨越下越大。",
-     "vi": "Mưa càng lúc càng to.",
+     "id": "jieguo-6",
+     "zh": "你写错了两个汉字。",
+     "py": "nǐ xiě cuò le liǎng gè hàn zì.",
+     "vi": "Bạn viết sai hai chữ Hán.",
      "parts": [
-      "雨",
-      "越下",
-      "越大"
-     ]
-    },
-    {
-     "zh": "我越看越喜欢。",
-     "vi": "Tôi càng xem càng thích.",
-     "parts": [
-      "我",
-      "越看",
-      "越喜欢"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "yibian",
-   "title": "Vừa… vừa…",
-   "pattern": "一边 + V1，一边 + V2",
-   "explain": "Hai hành động cùng lúc.",
-   "sentences": [
-    {
-     "zh": "我一边吃饭，一边看电视。",
-     "vi": "Tôi vừa ăn vừa xem tivi.",
-     "parts": [
-      "我",
-      "一边",
-      "吃饭，",
-      "一边",
-      "看电视"
-     ]
-    },
-    {
-     "zh": "她一边唱歌，一边跳舞。",
-     "vi": "Cô ấy vừa hát vừa nhảy.",
-     "parts": [
-      "她",
-      "一边",
-      "唱歌，",
-      "一边",
-      "跳舞"
-     ]
-    },
-    {
-     "zh": "爸爸一边喝茶，一边看报纸。",
-     "vi": "Bố vừa uống trà vừa đọc báo.",
-     "parts": [
-      "爸爸",
-      "一边",
-      "喝茶，",
-      "一边",
-      "看报纸"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "yijiu",
-   "title": "Vừa… là…",
-   "pattern": "一 + V1 + 就 + V2",
-   "explain": "Việc sau xảy ra ngay sau việc trước.",
-   "sentences": [
-    {
-     "zh": "我一到家就给你打电话。",
-     "vi": "Tôi về đến nhà là gọi cho bạn ngay.",
-     "parts": [
-      "我",
-      "一到家",
-      "就",
-      "给你打电话"
-     ]
-    },
-    {
-     "zh": "他一看书就想睡觉。",
-     "vi": "Cậu ấy cứ đọc sách là buồn ngủ.",
-     "parts": [
-      "他",
-      "一看书",
-      "就",
-      "想睡觉"
-     ]
-    },
-    {
-     "zh": "老师一进来，大家就不说话了。",
-     "vi": "Thầy vừa vào là mọi người im ngay.",
-     "parts": [
-      "老师",
-      "一进来，",
-      "大家",
-      "就不说话了"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "chule",
-   "title": "Ngoài… ra",
-   "pattern": "除了 A 以外，都 B / 还 B",
-   "explain": "都: trừ A ra, còn lại đều… ; 还/也: ngoài A còn thêm…",
-   "sentences": [
-    {
-     "zh": "除了他以外，大家都来了。",
-     "vi": "Ngoài anh ấy ra, mọi người đều đến.",
-     "parts": [
-      "除了",
-      "他以外，",
-      "大家",
-      "都来了"
-     ]
-    },
-    {
-     "zh": "除了汉语以外，我还会说英语。",
-     "vi": "Ngoài tiếng Trung, tôi còn biết tiếng Anh.",
-     "parts": [
-      "除了",
-      "汉语以外，",
-      "我",
-      "还会说英语"
-     ]
-    },
-    {
-     "zh": "除了游泳，他也喜欢打篮球。",
-     "vi": "Ngoài bơi, anh ấy cũng thích bóng rổ.",
-     "parts": [
-      "除了",
-      "游泳，",
-      "他",
-      "也喜欢打篮球"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "buguan",
-   "title": "Bất kể… đều…",
-   "pattern": "不管 / 无论 A (câu hỏi)，都 B",
-   "explain": "Vế đầu phải có dạng hỏi: 多…, 什么, 谁, A 不 A.",
-   "sentences": [
-    {
-     "zh": "不管天气怎么样，我都要去。",
-     "vi": "Dù thời tiết thế nào tôi cũng đi.",
-     "parts": [
-      "不管",
-      "天气怎么样，",
-      "我",
-      "都要去"
-     ],
-     "need": [
-      "h4-0029"
-     ]
-    },
-    {
-     "zh": "不管多忙，他都给妈妈打电话。",
-     "vi": "Bận mấy anh ấy cũng gọi cho mẹ.",
-     "parts": [
-      "不管",
-      "多忙，",
-      "他",
-      "都给妈妈打电话"
-     ],
-     "need": [
-      "h4-0029"
-     ]
-    },
-    {
-     "zh": "不管你喜欢不喜欢，都要学习。",
-     "vi": "Dù thích hay không cũng phải học.",
-     "parts": [
-      "不管",
-      "你喜欢不喜欢，",
-      "都",
-      "要学习"
-     ],
-     "need": [
-      "h4-0029"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "jishi",
-   "title": "Cho dù… cũng…",
-   "pattern": "即使 A，也 B",
-   "explain": "Giả thiết nhượng bộ: kể cả khi A xảy ra, B vẫn không đổi.",
-   "sentences": [
-    {
-     "zh": "即使下雨，我们也要去。",
-     "vi": "Kể cả mưa chúng tôi cũng đi.",
-     "parts": [
-      "即使",
-      "下雨，",
-      "我们",
-      "也要去"
-     ],
-     "need": [
-      "h4-0191"
-     ]
-    },
-    {
-     "zh": "即使很累，他也每天学习汉语。",
-     "vi": "Dù rất mệt anh ấy vẫn học tiếng Trung mỗi ngày.",
-     "parts": [
-      "即使",
-      "很累，",
-      "他",
-      "也每天学习汉语"
-     ],
-     "need": [
-      "h4-0191"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "budebu",
-   "title": "Đành phải 不得不",
-   "pattern": "S + 不得不 + V",
-   "explain": "Buộc phải làm, không còn cách khác.",
-   "sentences": [
-    {
-     "zh": "因为没有公共汽车了，我不得不走路回家。",
-     "vi": "Vì hết xe buýt, tôi đành đi bộ về.",
-     "parts": [
-      "因为没有公共汽车了，",
-      "我",
-      "不得不",
-      "走路回家"
-     ],
-     "need": [
-      "h4-0028"
-     ]
-    },
-    {
-     "zh": "他病了，不得不在家休息。",
-     "vi": "Anh ấy ốm, đành nghỉ ở nhà.",
-     "parts": [
-      "他病了，",
-      "不得不",
-      "在家休息"
-     ],
-     "need": [
-      "h4-0028"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "lianzi",
-   "title": "Câu khiến 让 / 使 / 叫",
-   "pattern": "A + 让 + B + V / tính từ",
-   "explain": "Ai/cái gì khiến hoặc bảo ai làm gì.",
-   "sentences": [
-    {
-     "zh": "妈妈不让我玩电脑。",
-     "vi": "Mẹ không cho tôi chơi máy tính.",
-     "parts": [
-      "妈妈",
-      "不让",
-      "我",
-      "玩电脑"
-     ]
-    },
-    {
-     "zh": "这个消息让大家很高兴。",
-     "vi": "Tin này làm mọi người rất vui.",
-     "parts": [
-      "这个消息",
-      "让",
-      "大家",
-      "很高兴"
-     ],
-     "need": [
-      "h4-0471"
-     ]
-    },
-    {
-     "zh": "老师让我们回答问题。",
-     "vi": "Thầy bảo chúng tôi trả lời câu hỏi.",
-     "parts": [
-      "老师",
-      "让",
-      "我们",
-      "回答问题"
-     ]
-    },
-    {
-     "zh": "经理让他明天出差。",
-     "vi": "Giám đốc bảo anh ấy mai đi công tác.",
-     "parts": [
-      "经理",
-      "让",
-      "他",
-      "明天出差"
-     ],
-     "need": [
-      "h4-0052"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "buyu",
-   "title": "Bổ ngữ khả năng",
-   "pattern": "V + 得 / 不 + kết quả",
-   "explain": "Làm được hay không làm được: 听得懂 / 听不懂, 看得见 / 看不见.",
-   "sentences": [
-    {
-     "zh": "老师说的话，我听得懂。",
-     "vi": "Lời thầy nói tôi nghe hiểu được.",
-     "parts": [
-      "老师说的话，",
-      "我",
-      "听得懂"
-     ],
-     "need": [
-      "h4-0085"
-     ]
-    },
-    {
-     "zh": "黑板上的字，你看得清楚吗？",
-     "vi": "Chữ trên bảng bạn nhìn rõ không?",
-     "parts": [
-      "黑板上的字，",
       "你",
-      "看得清楚吗"
-     ],
-     "need": [
-      "h4-0085"
+      "写错了",
+      "两个",
+      "汉字"
      ]
     },
     {
-     "zh": "这么多菜，我们吃不完。",
-     "vi": "Nhiều món thế này ta ăn không hết.",
+     "id": "jieguo-7",
+     "zh": "我还没看完这本书。",
+     "py": "wǒ hái méi kàn wán zhè běn shū.",
+     "vi": "Tôi vẫn chưa đọc xong quyển sách này.",
      "parts": [
-      "这么多菜，",
-      "我们",
-      "吃不完"
+      "我",
+      "还没",
+      "看完",
+      "这本书"
+     ],
+     "alt": [
+      "这本书我还没看完"
      ]
     }
    ]
@@ -977,35 +701,64 @@
    "title": "Bổ ngữ trạng thái 得",
    "pattern": "S + V + 得 + tính từ",
    "explain": "Nhận xét hành động diễn ra thế nào. Có tân ngữ thì lặp động từ: 说汉语说得很好.",
-   "sentences": [
+   "note": "得 đứng ngay sau động từ, trước 很 + tính từ.",
+   "examples": [
     {
-     "zh": "他跑得很快。",
-     "vi": "Anh ấy chạy rất nhanh.",
-     "parts": [
-      "他",
-      "跑得",
-      "很快"
-     ],
+     "zh": "他说得很清楚。",
+     "py": "tā shuō de hěn qīng chu.",
+     "vi": "Anh ấy nói rất rõ.",
      "need": [
       "h4-0085"
      ]
     },
     {
+     "zh": "她写汉字写得很好。",
+     "py": "tā xiě hàn zì xiě de hěn hǎo.",
+     "vi": "Cô ấy viết chữ Hán rất đẹp.",
+     "need": [
+      "h4-0085"
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "id": "de-1",
+     "zh": "他跑得非常快。",
+     "py": "tā pǎo de fēi cháng kuài.",
+     "vi": "Anh ấy chạy vô cùng nhanh.",
+     "need": [
+      "h4-0085"
+     ],
+     "parts": [
+      "他",
+      "跑得",
+      "非常",
+      "快"
+     ]
+    },
+    {
+     "id": "de-2",
      "zh": "她唱歌唱得很好听。",
+     "py": "tā chàng gē chàng de hěn hǎo tīng.",
      "vi": "Cô ấy hát rất hay.",
+     "need": [
+      "h4-0085"
+     ],
      "parts": [
       "她",
       "唱歌",
       "唱得",
       "很好听"
-     ],
-     "need": [
-      "h4-0085"
      ]
     },
     {
+     "id": "de-3",
      "zh": "你今天起得真早。",
+     "py": "nǐ jīn tiān qǐ de zhēn zǎo.",
      "vi": "Hôm nay bạn dậy sớm thật.",
+     "need": [
+      "h4-0085"
+     ],
      "parts": [
       "你",
       "今天",
@@ -1013,10 +766,5576 @@
       "真早"
      ],
      "alt": [
-      "今天你起得真早。"
-     ],
+      "今天你起得真早"
+     ]
+    },
+    {
+     "id": "de-4",
+     "zh": "他开车开得太快了。",
+     "py": "tā kāi chē kāi de tài kuài le.",
+     "vi": "Anh ấy lái xe nhanh quá.",
      "need": [
       "h4-0085"
+     ],
+     "parts": [
+      "他",
+      "开车",
+      "开得",
+      "太快了"
+     ]
+    },
+    {
+     "id": "de-5",
+     "zh": "这个问题你回答得很好。",
+     "py": "zhè ge wèn tí nǐ huí dá de hěn hǎo.",
+     "vi": "Câu hỏi này bạn trả lời rất tốt.",
+     "need": [
+      "h4-0085"
+     ],
+     "parts": [
+      "这个问题",
+      "你",
+      "回答得",
+      "很好"
+     ],
+     "alt": [
+      "你这个问题回答得很好"
+     ]
+    },
+    {
+     "id": "de-6",
+     "zh": "他们昨天表演得非常成功。",
+     "py": "tā men zuó tiān biǎo yǎn de fēi cháng chéng gōng.",
+     "vi": "Hôm qua họ biểu diễn vô cùng thành công.",
+     "need": [
+      "h4-0023",
+      "h4-0045",
+      "h4-0085"
+     ],
+     "parts": [
+      "他们",
+      "昨天",
+      "表演得",
+      "非常",
+      "成功"
+     ],
+     "alt": [
+      "昨天他们表演得非常成功"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dingngu",
+   "title": "Định ngữ dài với 的",
+   "pattern": "(cụm bổ nghĩa) + 的 + danh từ",
+   "explain": "Tiếng Việt nói \"quyển sách tôi mua hôm qua\", tiếng Trung đặt cả cụm đó lên trước: 我昨天买的书.",
+   "note": "Danh từ chính luôn đứng cuối cụm, ngay sau 的 (hoặc sau 的 + 那个).",
+   "examples": [
+    {
+     "zh": "这是我昨天买的书。",
+     "py": "zhè shì wǒ zuó tiān mǎi de shū.",
+     "vi": "Đây là quyển sách tôi mua hôm qua."
+    },
+    {
+     "zh": "穿红衣服的人是我姐姐。",
+     "py": "chuān hóng yī fu de rén shì wǒ jiě jie.",
+     "vi": "Người mặc áo đỏ là chị tôi."
+    }
+   ],
+   "sentences": [
+    {
+     "id": "dingngu-1",
+     "zh": "这是我昨天买的裙子。",
+     "py": "zhè shì wǒ zuó tiān mǎi de qún zi.",
+     "vi": "Đây là cái váy tôi mua hôm qua.",
+     "parts": [
+      "这是",
+      "我昨天",
+      "买的",
+      "裙子"
+     ]
+    },
+    {
+     "id": "dingngu-2",
+     "zh": "妈妈做的菜很好吃。",
+     "py": "mā ma zuò de cài hěn hǎo chī.",
+     "vi": "Món mẹ nấu rất ngon.",
+     "parts": [
+      "妈妈",
+      "做的",
+      "菜",
+      "很好吃"
+     ]
+    },
+    {
+     "id": "dingngu-3",
+     "zh": "你刚才说的话我没听懂。",
+     "py": "nǐ gāng cái shuō de huà wǒ méi tīng dǒng.",
+     "vi": "Lời bạn vừa nói tôi nghe không hiểu.",
+     "parts": [
+      "你",
+      "刚才",
+      "说的话",
+      "我没听懂"
+     ],
+     "alt": [
+      "刚才你说的话我没听懂",
+      "我没听懂你刚才说的话"
+     ]
+    },
+    {
+     "id": "dingngu-4",
+     "zh": "坐在我旁边的那个人是我同学。",
+     "py": "zuò zài wǒ páng biān de nà ge rén shì wǒ tóng xué.",
+     "vi": "Người ngồi cạnh tôi là bạn học của tôi.",
+     "parts": [
+      "坐在",
+      "我旁边的",
+      "那个人",
+      "是我同学"
+     ]
+    },
+    {
+     "id": "dingngu-5",
+     "zh": "他住的房子离学校很近。",
+     "py": "tā zhù de fáng zi lí xué xiào hěn jìn.",
+     "vi": "Căn nhà anh ấy ở rất gần trường.",
+     "parts": [
+      "他",
+      "住的",
+      "房子",
+      "离学校很近"
+     ]
+    },
+    {
+     "id": "dingngu-6",
+     "zh": "我最喜欢的季节是秋天。",
+     "py": "wǒ zuì xǐ huan de jì jié shì qiū tiān.",
+     "vi": "Mùa tôi thích nhất là mùa thu.",
+     "parts": [
+      "我最喜欢的",
+      "季节",
+      "是",
+      "秋天"
+     ],
+     "alt": [
+      "秋天是我最喜欢的季节"
+     ]
+    },
+    {
+     "id": "dingngu-7",
+     "zh": "北京是一个很有名的城市。",
+     "py": "Běi jīng shì yí gè hěn yǒu míng de chéng shì.",
+     "vi": "Bắc Kinh là một thành phố rất nổi tiếng.",
+     "parts": [
+      "北京",
+      "是",
+      "一个",
+      "很有名的",
+      "城市"
+     ],
+     "alt": [
+      "北京是很有名的一个城市"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "buyu",
+   "title": "Bổ ngữ khả năng",
+   "pattern": "V + 得 / 不 + kết quả",
+   "explain": "Làm được hay không làm được: 听得懂 / 听不懂, 看得见 / 看不见.",
+   "note": "得, 不 chen vào giữa động từ và kết quả; không nói 不听懂.",
+   "examples": [
+    {
+     "zh": "我听不懂他说的话。",
+     "py": "wǒ tīng bù dǒng tā shuō de huà.",
+     "vi": "Tôi nghe không hiểu lời anh ấy nói."
+    },
+    {
+     "zh": "这么小的字，我看不清楚。",
+     "py": "zhè me xiǎo de zì, wǒ kàn bù qīng chu.",
+     "vi": "Chữ nhỏ thế này tôi nhìn không rõ."
+    }
+   ],
+   "sentences": [
+    {
+     "id": "buyu-1",
+     "zh": "老师说的话，你听得懂吗？",
+     "py": "lǎo shī shuō de huà, nǐ tīng de dǒng ma?",
+     "vi": "Lời thầy nói bạn nghe có hiểu không?",
+     "need": [
+      "h4-0085"
+     ],
+     "parts": [
+      "老师说的话，",
+      "你",
+      "听得懂",
+      "吗"
+     ],
+     "alt": [
+      "你听得懂老师说的话吗"
+     ]
+    },
+    {
+     "id": "buyu-2",
+     "zh": "黑板上的字，你看得清楚吗？",
+     "py": "hēi bǎn shàng de zì, nǐ kàn de qīng chu ma?",
+     "vi": "Chữ trên bảng bạn nhìn rõ không?",
+     "need": [
+      "h4-0085"
+     ],
+     "parts": [
+      "黑板上的字，",
+      "你",
+      "看得清楚",
+      "吗"
+     ],
+     "alt": [
+      "你看得清楚黑板上的字吗"
+     ]
+    },
+    {
+     "id": "buyu-3",
+     "zh": "这么多菜，我们两个人吃不完。",
+     "py": "zhè me duō cài, wǒ men liǎng gè rén chī bù wán.",
+     "vi": "Nhiều món thế này hai đứa mình ăn không hết.",
+     "parts": [
+      "这么多菜，",
+      "我们",
+      "两个人",
+      "吃不完"
+     ],
+     "alt": [
+      "我们两个人吃不完这么多菜"
+     ]
+    },
+    {
+     "id": "buyu-4",
+     "zh": "我怎么也找不到我的眼镜。",
+     "py": "wǒ zěn me yě zhǎo bú dào wǒ de yǎn jìng.",
+     "vi": "Tôi tìm thế nào cũng không thấy kính của mình.",
+     "need": [
+      "h4-0499"
+     ],
+     "parts": [
+      "我",
+      "怎么也",
+      "找不到",
+      "我的眼镜"
+     ],
+     "alt": [
+      "我的眼镜我怎么也找不到"
+     ]
+    },
+    {
+     "id": "buyu-5",
+     "zh": "他一个人搬不动这张桌子。",
+     "py": "tā yí gè rén bān bú dòng zhè zhāng zhuō zi.",
+     "vi": "Một mình anh ấy không chuyển nổi cái bàn này.",
+     "parts": [
+      "他",
+      "一个人",
+      "搬不动",
+      "这张桌子"
+     ],
+     "alt": [
+      "这张桌子他一个人搬不动"
+     ]
+    },
+    {
+     "id": "buyu-6",
+     "zh": "今天的作业我做得完。",
+     "py": "jīn tiān de zuò yè wǒ zuò de wán.",
+     "vi": "Bài tập hôm nay tôi làm xong được.",
+     "need": [
+      "h4-0085"
+     ],
+     "parts": [
+      "今天的",
+      "作业",
+      "我",
+      "做得完"
+     ],
+     "alt": [
+      "我做得完今天的作业",
+      "我今天的作业做得完"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quxiang",
+   "title": "Bổ ngữ xu hướng",
+   "pattern": "V + 来 / 去；V + 出来 / 起来 / 进去…",
+   "explain": "Cho biết hướng của hành động: 来 về phía người nói, 去 ra xa.",
+   "note": "Nơi chốn chen vào giữa: 走进教室来, 跑回家去.",
+   "examples": [
+    {
+     "zh": "他走进教室来了。",
+     "py": "tā zǒu jìn jiào shì lái le.",
+     "vi": "Anh ấy đi vào lớp rồi."
+    },
+    {
+     "zh": "请你把书拿出来。",
+     "py": "qǐng nǐ bǎ shū ná chū lái.",
+     "vi": "Bạn lấy sách ra đi."
+    }
+   ],
+   "sentences": [
+    {
+     "id": "quxiang-1",
+     "zh": "外面太冷了，你快进来吧。",
+     "py": "wài miàn tài lěng le, nǐ kuài jìn lái ba.",
+     "vi": "Ngoài trời lạnh lắm, bạn mau vào đi.",
+     "parts": [
+      "外面太冷了，",
+      "你",
+      "快",
+      "进来吧"
+     ],
+     "alt": [
+      "你快进来吧外面太冷了"
+     ]
+    },
+    {
+     "id": "quxiang-2",
+     "zh": "他从房间里走出来了。",
+     "py": "tā cóng fáng jiān lǐ zǒu chū lái le.",
+     "vi": "Anh ấy từ trong phòng đi ra rồi.",
+     "parts": [
+      "他",
+      "从房间里",
+      "走",
+      "出来了"
+     ]
+    },
+    {
+     "id": "quxiang-3",
+     "zh": "请明天把护照带来。",
+     "py": "qǐng míng tiān bǎ hù zhào dài lái.",
+     "vi": "Ngày mai hãy mang hộ chiếu đến nhé.",
+     "parts": [
+      "请",
+      "明天",
+      "把护照",
+      "带来"
+     ],
+     "alt": [
+      "明天请把护照带来"
+     ]
+    },
+    {
+     "id": "quxiang-4",
+     "zh": "孩子们都跑回家去了。",
+     "py": "hái zi men dōu pǎo huí jiā qù le.",
+     "vi": "Bọn trẻ đều chạy về nhà rồi.",
+     "parts": [
+      "孩子们",
+      "都",
+      "跑回家",
+      "去了"
+     ]
+    },
+    {
+     "id": "quxiang-5",
+     "zh": "小狗从外面跑进来了。",
+     "py": "xiǎo gǒu cóng wài miàn pǎo jìn lái le.",
+     "vi": "Chú chó con từ bên ngoài chạy vào rồi.",
+     "parts": [
+      "小狗",
+      "从外面",
+      "跑",
+      "进来了"
+     ]
+    },
+    {
+     "id": "quxiang-6",
+     "zh": "弟弟从书包里拿出一本书来。",
+     "py": "dì di cóng shū bāo lǐ ná chū yì běn shū lái.",
+     "vi": "Em trai lấy từ trong cặp ra một quyển sách.",
+     "parts": [
+      "弟弟",
+      "从书包里",
+      "拿出",
+      "一本书来"
+     ]
+    },
+    {
+     "id": "quxiang-7",
+     "zh": "我终于想起来他的名字了。",
+     "py": "wǒ zhōng yú xiǎng qǐ lái tā de míng zi le.",
+     "vi": "Cuối cùng tôi nhớ ra tên anh ấy rồi.",
+     "parts": [
+      "我",
+      "终于",
+      "想起来",
+      "他的名字了"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zhe",
+   "title": "Trạng thái kéo dài 着",
+   "pattern": "V + 着；nơi chốn + V + 着 + vật / người",
+   "explain": "Hành động hoặc trạng thái đang được giữ nguyên. Câu \"ở đâu có gì\" bắt đầu bằng nơi chốn.",
+   "note": "Số lượng đứng sau 着: 放着一本书. Không thêm 在 trước nơi chốn đầu câu.",
+   "examples": [
+    {
+     "zh": "桌子上放着一本书。",
+     "py": "zhuō zi shàng fàng zhe yì běn shū.",
+     "vi": "Trên bàn đặt một quyển sách."
+    },
+    {
+     "zh": "门开着。",
+     "py": "mén kāi zhe.",
+     "vi": "Cửa đang mở."
+    }
+   ],
+   "sentences": [
+    {
+     "id": "zhe-1",
+     "zh": "桌子上放着一个大蛋糕。",
+     "py": "zhuō zi shàng fàng zhe yí gè dà dàn gāo.",
+     "vi": "Trên bàn có đặt một cái bánh kem lớn.",
+     "parts": [
+      "桌子上",
+      "放着",
+      "一个",
+      "大蛋糕"
+     ]
+    },
+    {
+     "id": "zhe-2",
+     "zh": "教室里坐着很多学生。",
+     "py": "jiào shì lǐ zuò zhe hěn duō xué sheng.",
+     "vi": "Trong lớp có rất nhiều học sinh đang ngồi.",
+     "parts": [
+      "教室里",
+      "坐着",
+      "很多",
+      "学生"
+     ]
+    },
+    {
+     "id": "zhe-3",
+     "zh": "他喜欢听着音乐写作业。",
+     "py": "tā xǐ huan tīng zhe yīn yuè xiě zuò yè.",
+     "vi": "Anh ấy thích vừa nghe nhạc vừa làm bài tập.",
+     "parts": [
+      "他",
+      "喜欢",
+      "听着音乐",
+      "写作业"
+     ]
+    },
+    {
+     "id": "zhe-4",
+     "zh": "老师手里拿着一本书。",
+     "py": "lǎo shī shǒu lǐ ná zhe yì běn shū.",
+     "vi": "Trong tay thầy giáo cầm một quyển sách.",
+     "parts": [
+      "老师",
+      "手里",
+      "拿着",
+      "一本书"
+     ]
+    },
+    {
+     "id": "zhe-5",
+     "zh": "她今天穿着一条漂亮的裙子。",
+     "py": "tā jīn tiān chuān zhe yì tiáo piào liang de qún zi.",
+     "vi": "Hôm nay cô ấy mặc một chiếc váy đẹp.",
+     "parts": [
+      "她",
+      "今天",
+      "穿着",
+      "一条",
+      "漂亮的裙子"
+     ],
+     "alt": [
+      "今天她穿着一条漂亮的裙子"
+     ]
+    },
+    {
+     "id": "zhe-6",
+     "zh": "房间里的灯还开着。",
+     "py": "fáng jiān lǐ de dēng hái kāi zhe.",
+     "vi": "Đèn trong phòng vẫn đang bật.",
+     "parts": [
+      "房间里的",
+      "灯",
+      "还",
+      "开着"
+     ]
+    },
+    {
+     "id": "zhe-7",
+     "zh": "窗户旁边站着一个小女孩儿。",
+     "py": "chuāng hù páng biān zhàn zhe yí gè xiǎo nǚ háir.",
+     "vi": "Bên cửa sổ có một bé gái đang đứng.",
+     "need": [
+      "h4-0058"
+     ],
+     "parts": [
+      "窗户旁边",
+      "站着",
+      "一个",
+      "小女孩儿"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shiliang",
+   "title": "Bổ ngữ thời lượng",
+   "pattern": "S + V + 了 + bao lâu (+ 的) + O",
+   "explain": "Khoảng thời gian làm việc gì đứng sau động từ, trước tân ngữ.",
+   "note": "Thời điểm (昨天, 八点) đứng trước động từ; thời lượng (三年, 半个小时) đứng sau.",
+   "examples": [
+    {
+     "zh": "我学了三年汉语。",
+     "py": "wǒ xué le sān nián Hàn yǔ.",
+     "vi": "Tôi học tiếng Trung ba năm rồi."
+    },
+    {
+     "zh": "他睡了八个小时。",
+     "py": "tā shuì le bā gè xiǎo shí.",
+     "vi": "Anh ấy ngủ tám tiếng."
+    }
+   ],
+   "sentences": [
+    {
+     "id": "shiliang-1",
+     "zh": "我朋友学了两年汉语。",
+     "py": "wǒ péng you xué le liǎng nián Hàn yǔ.",
+     "vi": "Bạn tôi học tiếng Trung hai năm.",
+     "parts": [
+      "我朋友",
+      "学了",
+      "两年",
+      "汉语"
+     ]
+    },
+    {
+     "id": "shiliang-2",
+     "zh": "他每天运动一个小时。",
+     "py": "tā měi tiān yùn dòng yí gè xiǎo shí.",
+     "vi": "Mỗi ngày anh ấy tập thể thao một tiếng.",
+     "parts": [
+      "他",
+      "每天",
+      "运动",
+      "一个小时"
+     ],
+     "alt": [
+      "每天他运动一个小时"
+     ]
+    },
+    {
+     "id": "shiliang-3",
+     "zh": "我们坐了三个小时的飞机。",
+     "py": "wǒ men zuò le sān gè xiǎo shí de fēi jī.",
+     "vi": "Chúng tôi đi máy bay ba tiếng.",
+     "parts": [
+      "我们",
+      "坐了",
+      "三个小时的",
+      "飞机"
+     ]
+    },
+    {
+     "id": "shiliang-4",
+     "zh": "我在门口等了你半个小时。",
+     "py": "wǒ zài mén kǒu děng le nǐ bàn gè xiǎo shí.",
+     "vi": "Tôi đợi bạn ở cửa nửa tiếng.",
+     "need": [
+      "h4-0087"
+     ],
+     "parts": [
+      "我",
+      "在门口",
+      "等了你",
+      "半个小时"
+     ],
+     "alt": [
+      "在门口我等了你半个小时"
+     ]
+    },
+    {
+     "id": "shiliang-5",
+     "zh": "她在这个公司工作了五年。",
+     "py": "tā zài zhè ge gōng sī gōng zuò le wǔ nián.",
+     "vi": "Cô ấy làm ở công ty này năm năm.",
+     "parts": [
+      "她",
+      "在这个公司",
+      "工作了",
+      "五年"
+     ]
+    },
+    {
+     "id": "shiliang-6",
+     "zh": "昨天晚上我只睡了四个小时。",
+     "py": "zuó tiān wǎn shang wǒ zhǐ shuì le sì gè xiǎo shí.",
+     "vi": "Tối qua tôi chỉ ngủ bốn tiếng.",
+     "parts": [
+      "昨天晚上",
+      "我",
+      "只睡了",
+      "四个小时"
+     ],
+     "alt": [
+      "我昨天晚上只睡了四个小时"
+     ]
+    },
+    {
+     "id": "shiliang-7",
+     "zh": "这本书我看了一个星期。",
+     "py": "zhè běn shū wǒ kàn le yí gè xīng qī.",
+     "vi": "Quyển sách này tôi đọc mất một tuần.",
+     "parts": [
+      "这本书",
+      "我",
+      "看了",
+      "一个星期"
+     ],
+     "alt": [
+      "我这本书看了一个星期"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lianzi",
+   "title": "Câu khiến 让 / 使 / 叫",
+   "pattern": "A + 让 + B + V / tính từ",
+   "explain": "Ai hoặc cái gì khiến, bảo, cho phép ai làm gì.",
+   "note": "不, 没 đứng trước 让, không đứng sau.",
+   "examples": [
+    {
+     "zh": "妈妈让我去超市买牛奶。",
+     "py": "mā ma ràng wǒ qù chāo shì mǎi niú nǎi.",
+     "vi": "Mẹ bảo tôi đi siêu thị mua sữa."
+    },
+    {
+     "zh": "他的话让我很难过。",
+     "py": "tā de huà ràng wǒ hěn nán guò.",
+     "vi": "Lời anh ấy làm tôi rất buồn."
+    }
+   ],
+   "sentences": [
+    {
+     "id": "lianzi-1",
+     "zh": "这个消息让大家很高兴。",
+     "py": "zhè ge xiāo xi ràng dà jiā hěn gāo xìng.",
+     "vi": "Tin này làm mọi người rất vui.",
+     "need": [
+      "h4-0471"
+     ],
+     "parts": [
+      "这个消息",
+      "让",
+      "大家",
+      "很高兴"
+     ]
+    },
+    {
+     "id": "lianzi-2",
+     "zh": "妈妈不让我玩电脑。",
+     "py": "mā ma bú ràng wǒ wán diàn nǎo.",
+     "vi": "Mẹ không cho tôi chơi máy tính.",
+     "parts": [
+      "妈妈",
+      "不让",
+      "我",
+      "玩电脑"
+     ]
+    },
+    {
+     "id": "lianzi-3",
+     "zh": "老师让我们回答问题。",
+     "py": "lǎo shī ràng wǒ men huí dá wèn tí.",
+     "vi": "Thầy bảo chúng tôi trả lời câu hỏi.",
+     "parts": [
+      "老师",
+      "让",
+      "我们",
+      "回答问题"
+     ]
+    },
+    {
+     "id": "lianzi-4",
+     "zh": "经理让他明天出差。",
+     "py": "jīng lǐ ràng tā míng tiān chū chāi.",
+     "vi": "Giám đốc bảo anh ấy mai đi công tác.",
+     "need": [
+      "h4-0052"
+     ],
+     "parts": [
+      "经理",
+      "让",
+      "他",
+      "明天出差"
+     ]
+    },
+    {
+     "id": "lianzi-5",
+     "zh": "他说的话让妈妈非常生气。",
+     "py": "tā shuō de huà ràng mā ma fēi cháng shēng qì.",
+     "vi": "Lời nó nói khiến mẹ vô cùng tức giận.",
+     "parts": [
+      "他说的话",
+      "让",
+      "妈妈",
+      "非常",
+      "生气"
+     ]
+    },
+    {
+     "id": "lianzi-6",
+     "zh": "医生叫爷爷多休息。",
+     "py": "yī shēng jiào yé ye duō xiū xi.",
+     "vi": "Bác sĩ bảo ông nghỉ ngơi nhiều.",
+     "parts": [
+      "医生",
+      "叫",
+      "爷爷",
+      "多休息"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jieci",
+   "title": "Giới từ 离 / 从…到 / 向 / 对 / 给",
+   "pattern": "S + giới từ + O + V / tính từ",
+   "explain": "离: cách; 从…到: từ…đến; 向: về phía; 对: đối với; 给: cho ai.",
+   "note": "Cả cụm giới từ đứng trước động từ, tính từ.",
+   "examples": [
+    {
+     "zh": "我家离学校很远。",
+     "py": "wǒ jiā lí xué xiào hěn yuǎn.",
+     "vi": "Nhà tôi cách trường rất xa."
+    },
+    {
+     "zh": "请向右走。",
+     "py": "qǐng xiàng yòu zǒu.",
+     "vi": "Xin đi về bên phải."
+    }
+   ],
+   "sentences": [
+    {
+     "id": "jieci-1",
+     "zh": "学校离火车站不太远。",
+     "py": "xué xiào lí huǒ chē zhàn bú tài yuǎn.",
+     "vi": "Trường học cách ga tàu không xa lắm.",
+     "parts": [
+      "学校",
+      "离",
+      "火车站",
+      "不太远"
+     ]
+    },
+    {
+     "id": "jieci-2",
+     "zh": "从这儿到机场需要一个小时。",
+     "py": "cóng zhèr dào jī chǎng xū yào yí gè xiǎo shí.",
+     "vi": "Từ đây đến sân bay cần một tiếng.",
+     "parts": [
+      "从这儿",
+      "到机场",
+      "需要",
+      "一个小时"
+     ]
+    },
+    {
+     "id": "jieci-3",
+     "zh": "你从这儿向左走。",
+     "py": "nǐ cóng zhèr xiàng zuǒ zǒu.",
+     "vi": "Bạn đi từ đây về bên trái.",
+     "parts": [
+      "你",
+      "从这儿",
+      "向左",
+      "走"
+     ],
+     "alt": [
+      "从这儿你向左走"
+     ]
+    },
+    {
+     "id": "jieci-4",
+     "zh": "他对中国文化很了解。",
+     "py": "tā duì Zhōng guó wén huà hěn liǎo jiě.",
+     "vi": "Anh ấy rất am hiểu văn hóa Trung Quốc.",
+     "parts": [
+      "他",
+      "对中国文化",
+      "很",
+      "了解"
+     ]
+    },
+    {
+     "id": "jieci-5",
+     "zh": "老师对每个学生都很好。",
+     "py": "lǎo shī duì měi gè xué sheng dōu hěn hǎo.",
+     "vi": "Thầy giáo đối với học sinh nào cũng tốt.",
+     "parts": [
+      "老师",
+      "对",
+      "每个学生",
+      "都很好"
+     ]
+    },
+    {
+     "id": "jieci-6",
+     "zh": "我每个星期给爷爷打一次电话。",
+     "py": "wǒ měi gè xīng qī gěi yé ye dǎ yí cì diàn huà.",
+     "vi": "Mỗi tuần tôi gọi cho ông một lần.",
+     "parts": [
+      "我",
+      "每个星期",
+      "给爷爷",
+      "打一次电话"
+     ],
+     "alt": [
+      "每个星期我给爷爷打一次电话"
+     ]
+    },
+    {
+     "id": "jieci-7",
+     "zh": "喝热水对感冒很有帮助。",
+     "py": "hē rè shuǐ duì gǎn mào hěn yǒu bāng zhù.",
+     "vi": "Uống nước nóng rất có ích khi bị cảm.",
+     "parts": [
+      "喝热水",
+      "对感冒",
+      "很",
+      "有帮助"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meiyou",
+   "title": "Không bằng 没有",
+   "pattern": "A + 没有 + B + (这么 / 那么) + tính từ",
+   "explain": "Phủ định của so sánh 比: A không đến mức như B.",
+   "note": "那么 đứng ngay trước tính từ. Không thêm 很.",
+   "examples": [
+    {
+     "zh": "他没有我高。",
+     "py": "tā méi yǒu wǒ gāo.",
+     "vi": "Anh ấy không cao bằng tôi."
+    },
+    {
+     "zh": "这儿没有北京那么冷。",
+     "py": "zhèr méi yǒu Běi jīng nà me lěng.",
+     "vi": "Ở đây không lạnh bằng Bắc Kinh."
+    }
+   ],
+   "sentences": [
+    {
+     "id": "meiyou-1",
+     "zh": "今天没有昨天那么热。",
+     "py": "jīn tiān méi yǒu zuó tiān nà me rè.",
+     "vi": "Hôm nay không nóng bằng hôm qua.",
+     "parts": [
+      "今天",
+      "没有",
+      "昨天",
+      "那么热"
+     ]
+    },
+    {
+     "id": "meiyou-2",
+     "zh": "我没有姐姐那么高。",
+     "py": "wǒ méi yǒu jiě jie nà me gāo.",
+     "vi": "Tôi không cao bằng chị.",
+     "parts": [
+      "我",
+      "没有",
+      "姐姐",
+      "那么高"
+     ]
+    },
+    {
+     "id": "meiyou-3",
+     "zh": "这个问题没有那个难。",
+     "py": "zhè ge wèn tí méi yǒu nà ge nán.",
+     "vi": "Câu này không khó bằng câu kia.",
+     "parts": [
+      "这个问题",
+      "没有",
+      "那个",
+      "难"
+     ]
+    },
+    {
+     "id": "meiyou-4",
+     "zh": "走路没有开车快。",
+     "py": "zǒu lù méi yǒu kāi chē kuài.",
+     "vi": "Đi bộ không nhanh bằng lái xe.",
+     "parts": [
+      "走路",
+      "没有",
+      "开车",
+      "快"
+     ]
+    },
+    {
+     "id": "meiyou-5",
+     "zh": "我说汉语没有他说得那么好。",
+     "py": "wǒ shuō Hàn yǔ méi yǒu tā shuō de nà me hǎo.",
+     "vi": "Tôi nói tiếng Trung không giỏi bằng anh ấy.",
+     "need": [
+      "h4-0085"
+     ],
+     "parts": [
+      "我说汉语",
+      "没有",
+      "他",
+      "说得",
+      "那么好"
+     ]
+    },
+    {
+     "id": "meiyou-6",
+     "zh": "这个城市的冬天没有北方那么冷。",
+     "py": "zhè ge chéng shì de dōng tiān méi yǒu běi fāng nà me lěng.",
+     "vi": "Mùa đông ở thành phố này không lạnh bằng miền Bắc.",
+     "parts": [
+      "这个城市的",
+      "冬天",
+      "没有",
+      "北方",
+      "那么冷"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yinwei",
+   "title": "Vì… nên… 因为…所以…",
+   "pattern": "因为 A，所以 B",
+   "explain": "Nguyên nhân rồi kết quả. Tiếng Trung giữ cả hai từ nối.",
+   "note": "因为 đứng trước hoặc sau chủ ngữ đều được; 所以 luôn đứng trước chủ ngữ của vế sau.",
+   "examples": [
+    {
+     "zh": "因为下雨，所以我没去跑步。",
+     "py": "yīn wèi xià yǔ, suǒ yǐ wǒ méi qù pǎo bù.",
+     "vi": "Vì mưa nên tôi không đi chạy bộ."
+    },
+    {
+     "zh": "因为太累了，所以他睡着了。",
+     "py": "yīn wèi tài lèi le, suǒ yǐ tā shuì zháo le.",
+     "vi": "Vì mệt quá nên anh ấy ngủ mất rồi."
+    }
+   ],
+   "sentences": [
+    {
+     "id": "yinwei-1",
+     "zh": "因为天气不好，所以我们没去。",
+     "py": "yīn wèi tiān qì bù hǎo, suǒ yǐ wǒ men méi qù.",
+     "vi": "Vì thời tiết xấu nên chúng tôi không đi.",
+     "parts": [
+      "因为",
+      "天气不好，",
+      "所以",
+      "我们没去"
+     ]
+    },
+    {
+     "id": "yinwei-2",
+     "zh": "因为他病了，所以没来上课。",
+     "py": "yīn wèi tā bìng le, suǒ yǐ méi lái shàng kè.",
+     "vi": "Vì cậu ấy ốm nên không đến lớp.",
+     "parts": [
+      "因为",
+      "他病了，",
+      "所以",
+      "没来上课"
+     ]
+    },
+    {
+     "id": "yinwei-3",
+     "zh": "因为堵车，所以我来晚了。",
+     "py": "yīn wèi dǔ chē, suǒ yǐ wǒ lái wǎn le.",
+     "vi": "Vì tắc đường nên tôi đến muộn.",
+     "need": [
+      "h4-0097"
+     ],
+     "parts": [
+      "因为",
+      "堵车，",
+      "所以",
+      "我来晚了"
+     ]
+    },
+    {
+     "id": "yinwei-4",
+     "zh": "我因为工作很忙，所以没给你打电话。",
+     "py": "wǒ yīn wèi gōng zuò hěn máng, suǒ yǐ méi gěi nǐ dǎ diàn huà.",
+     "vi": "Tôi vì công việc bận nên chưa gọi cho bạn.",
+     "parts": [
+      "我",
+      "因为",
+      "工作很忙，",
+      "所以",
+      "没给你打电话"
+     ],
+     "alt": [
+      "因为我工作很忙所以没给你打电话"
+     ]
+    },
+    {
+     "id": "yinwei-5",
+     "zh": "因为她很努力，所以成绩越来越好。",
+     "py": "yīn wèi tā hěn nǔ lì, suǒ yǐ chéng jì yuè lái yuè hǎo.",
+     "vi": "Vì cô ấy rất chăm nên thành tích ngày càng tốt.",
+     "parts": [
+      "因为",
+      "她很努力，",
+      "所以",
+      "成绩",
+      "越来越好"
+     ]
+    },
+    {
+     "id": "yinwei-6",
+     "zh": "因为票太贵了，所以我没买。",
+     "py": "yīn wèi piào tài guì le, suǒ yǐ wǒ méi mǎi.",
+     "vi": "Vì vé đắt quá nên tôi không mua.",
+     "parts": [
+      "因为",
+      "票",
+      "太贵了，",
+      "所以",
+      "我没买"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guo",
+   "title": "Đã từng 过",
+   "pattern": "S + (没) + V + 过 + O",
+   "explain": "Nói về trải nghiệm: đã từng hay chưa từng làm gì.",
+   "note": "Phủ định dùng 没 + V + 过, không dùng 不. Số lần đứng sau 过.",
+   "examples": [
+    {
+     "zh": "我去过北京。",
+     "py": "wǒ qù guò Běi jīng.",
+     "vi": "Tôi từng đi Bắc Kinh."
+    },
+    {
+     "zh": "他没学过汉语。",
+     "py": "tā méi xué guò Hàn yǔ.",
+     "vi": "Anh ấy chưa từng học tiếng Trung."
+    }
+   ],
+   "sentences": [
+    {
+     "id": "guo-1",
+     "zh": "我从来没坐过飞机。",
+     "py": "wǒ cóng lái méi zuò guò fēi jī.",
+     "vi": "Tôi chưa từng đi máy bay.",
+     "need": [
+      "h4-0060"
+     ],
+     "parts": [
+      "我",
+      "从来",
+      "没",
+      "坐过",
+      "飞机"
+     ],
+     "alt": [
+      "飞机我从来没坐过"
+     ]
+    },
+    {
+     "id": "guo-2",
+     "zh": "你吃过中国菜吗？",
+     "py": "nǐ chī guò Zhōng guó cài ma?",
+     "vi": "Bạn đã từng ăn món Trung Quốc chưa?",
+     "parts": [
+      "你",
+      "吃过",
+      "中国菜",
+      "吗"
+     ],
+     "alt": [
+      "中国菜你吃过吗"
+     ]
+    },
+    {
+     "id": "guo-3",
+     "zh": "我以前看过这个电影。",
+     "py": "wǒ yǐ qián kàn guò zhè ge diàn yǐng.",
+     "vi": "Trước đây tôi từng xem phim này.",
+     "parts": [
+      "我",
+      "以前",
+      "看过",
+      "这个电影"
+     ],
+     "alt": [
+      "以前我看过这个电影",
+      "这个电影我以前看过"
+     ]
+    },
+    {
+     "id": "guo-4",
+     "zh": "他没去过长城。",
+     "py": "tā méi qù guò Cháng chéng.",
+     "vi": "Anh ấy chưa từng đi Trường Thành.",
+     "need": [
+      "h4-0040"
+     ],
+     "parts": [
+      "他",
+      "没",
+      "去过",
+      "长城"
+     ],
+     "alt": [
+      "长城他没去过"
+     ]
+    },
+    {
+     "id": "guo-5",
+     "zh": "她在上海工作过两年。",
+     "py": "tā zài Shàng hǎi gōng zuò guò liǎng nián.",
+     "vi": "Cô ấy từng làm việc ở Thượng Hải hai năm.",
+     "parts": [
+      "她",
+      "在上海",
+      "工作过",
+      "两年"
+     ]
+    },
+    {
+     "id": "guo-6",
+     "zh": "我朋友见过那个医生两次。",
+     "py": "wǒ péng you jiàn guò nà ge yī shēng liǎng cì.",
+     "vi": "Bạn tôi từng gặp bác sĩ đó hai lần.",
+     "parts": [
+      "我朋友",
+      "见过",
+      "那个医生",
+      "两次"
+     ],
+     "alt": [
+      "那个医生我朋友见过两次"
+     ]
+    },
+    {
+     "id": "guo-7",
+     "zh": "这本书我看过三遍。",
+     "py": "zhè běn shū wǒ kàn guò sān biàn.",
+     "vi": "Quyển sách này tôi đọc ba lượt rồi.",
+     "need": [
+      "h4-0019"
+     ],
+     "parts": [
+      "这本书",
+      "我",
+      "看过",
+      "三遍"
+     ],
+     "alt": [
+      "我看过三遍这本书",
+      "我这本书看过三遍"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "suiran",
+   "title": "Tuy… nhưng… 虽然…但是…",
+   "pattern": "虽然 A，但是 / 可是 B",
+   "explain": "Hai vế trái ngược. Tiếng Trung giữ cả 虽然 và 但是.",
+   "note": "但是 luôn đứng đầu vế sau, trước chủ ngữ.",
+   "examples": [
+    {
+     "zh": "虽然很贵，但是我很喜欢。",
+     "py": "suī rán hěn guì, dàn shì wǒ hěn xǐ huan.",
+     "vi": "Tuy đắt nhưng tôi rất thích."
+    },
+    {
+     "zh": "虽然他很小，但是很聪明。",
+     "py": "suī rán tā hěn xiǎo, dàn shì hěn cōng ming.",
+     "vi": "Tuy cậu ấy còn nhỏ nhưng rất thông minh."
+    }
+   ],
+   "sentences": [
+    {
+     "id": "suiran-1",
+     "zh": "虽然很累，但是我很高兴。",
+     "py": "suī rán hěn lèi, dàn shì wǒ hěn gāo xìng.",
+     "vi": "Tuy rất mệt nhưng tôi rất vui.",
+     "parts": [
+      "虽然",
+      "很累，",
+      "但是",
+      "我很高兴"
+     ]
+    },
+    {
+     "id": "suiran-2",
+     "zh": "虽然下雨了，但是他还是去了。",
+     "py": "suī rán xià yǔ le, dàn shì tā hái shi qù le.",
+     "vi": "Tuy trời mưa nhưng anh ấy vẫn đi.",
+     "parts": [
+      "虽然",
+      "下雨了，",
+      "但是",
+      "他还是去了"
+     ]
+    },
+    {
+     "id": "suiran-3",
+     "zh": "虽然汉字很难，可是我喜欢写。",
+     "py": "suī rán hàn zì hěn nán, kě shì wǒ xǐ huan xiě.",
+     "vi": "Tuy chữ Hán khó nhưng tôi thích viết.",
+     "need": [
+      "h4-0255"
+     ],
+     "parts": [
+      "虽然",
+      "汉字很难，",
+      "可是",
+      "我喜欢写"
+     ]
+    },
+    {
+     "id": "suiran-4",
+     "zh": "他虽然很忙，但是每天都运动。",
+     "py": "tā suī rán hěn máng, dàn shì měi tiān dōu yùn dòng.",
+     "vi": "Anh ấy tuy bận nhưng ngày nào cũng tập.",
+     "parts": [
+      "他",
+      "虽然",
+      "很忙，",
+      "但是",
+      "每天都运动"
+     ],
+     "alt": [
+      "虽然他很忙但是每天都运动"
+     ]
+    },
+    {
+     "id": "suiran-5",
+     "zh": "虽然我们是邻居，但是很少见面。",
+     "py": "suī rán wǒ men shì lín jū, dàn shì hěn shǎo jiàn miàn.",
+     "vi": "Tuy là hàng xóm nhưng chúng tôi ít gặp nhau.",
+     "parts": [
+      "虽然",
+      "我们",
+      "是邻居，",
+      "但是",
+      "很少见面"
+     ],
+     "alt": [
+      "我们虽然是邻居但是很少见面"
+     ]
+    },
+    {
+     "id": "suiran-6",
+     "zh": "虽然这个菜不好看，但是很好吃。",
+     "py": "suī rán zhè ge cài bù hǎo kàn, dàn shì hěn hǎo chī.",
+     "vi": "Món này tuy không đẹp mắt nhưng rất ngon.",
+     "parts": [
+      "虽然",
+      "这个菜",
+      "不好看，",
+      "但是",
+      "很好吃"
+     ],
+     "alt": [
+      "这个菜虽然不好看但是很好吃"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zhengzai",
+   "title": "Đang làm 正在…呢",
+   "pattern": "S + 正在 (+ nơi chốn) + V + O (+ 呢)",
+   "explain": "Hành động đang diễn ra ngay lúc nói.",
+   "note": "Nơi chốn đứng sau 正在, trước động từ. 呢 đứng cuối câu.",
+   "examples": [
+    {
+     "zh": "他正在打电话呢。",
+     "py": "tā zhèng zài dǎ diàn huà ne.",
+     "vi": "Anh ấy đang gọi điện thoại."
+    },
+    {
+     "zh": "她正在公园里跑步。",
+     "py": "tā zhèng zài gōng yuán lǐ pǎo bù.",
+     "vi": "Cô ấy đang chạy bộ trong công viên."
+    }
+   ],
+   "sentences": [
+    {
+     "id": "zhengzai-1",
+     "zh": "妈妈正在厨房里做饭呢。",
+     "py": "mā ma zhèng zài chú fáng lǐ zuò fàn ne.",
+     "vi": "Mẹ đang nấu cơm trong bếp.",
+     "need": [
+      "h4-0056"
+     ],
+     "parts": [
+      "妈妈",
+      "正在",
+      "厨房里",
+      "做饭",
+      "呢"
+     ]
+    },
+    {
+     "id": "zhengzai-2",
+     "zh": "外面正在下着大雨。",
+     "py": "wài miàn zhèng zài xià zhe dà yǔ.",
+     "vi": "Bên ngoài đang mưa to.",
+     "parts": [
+      "外面",
+      "正在",
+      "下着",
+      "大雨"
+     ]
+    },
+    {
+     "id": "zhengzai-3",
+     "zh": "我到家的时候，他正在睡觉。",
+     "py": "wǒ dào jiā de shí hou, tā zhèng zài shuì jiào.",
+     "vi": "Lúc tôi về đến nhà, anh ấy đang ngủ.",
+     "parts": [
+      "我",
+      "到家的时候，",
+      "他",
+      "正在睡觉"
+     ]
+    },
+    {
+     "id": "zhengzai-4",
+     "zh": "弟弟正在房间里玩游戏呢。",
+     "py": "dì di zhèng zài fáng jiān lǐ wán yóu xì ne.",
+     "vi": "Em trai đang chơi trò chơi trong phòng.",
+     "parts": [
+      "弟弟",
+      "正在",
+      "房间里",
+      "玩游戏",
+      "呢"
+     ]
+    },
+    {
+     "id": "zhengzai-5",
+     "zh": "别说话，老师正在讲课呢。",
+     "py": "bié shuō huà, lǎo shī zhèng zài jiǎng kè ne.",
+     "vi": "Đừng nói chuyện, thầy đang giảng bài.",
+     "parts": [
+      "别说话，",
+      "老师",
+      "正在",
+      "讲课",
+      "呢"
+     ]
+    },
+    {
+     "id": "zhengzai-6",
+     "zh": "他们正在教室里考试。",
+     "py": "tā men zhèng zài jiào shì lǐ kǎo shì.",
+     "vi": "Họ đang thi trong lớp.",
+     "parts": [
+      "他们",
+      "正在",
+      "教室里",
+      "考试"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ruguo",
+   "title": "Nếu… thì… 如果…就…",
+   "pattern": "如果 A，(chủ ngữ) 就 B",
+   "explain": "Giả thiết và kết quả.",
+   "note": "就 đứng sau chủ ngữ của vế sau: 我就去, không nói 就我去.",
+   "examples": [
+    {
+     "zh": "如果你累了，就休息吧。",
+     "py": "rú guǒ nǐ lèi le, jiù xiū xi ba.",
+     "vi": "Nếu bạn mệt thì nghỉ đi."
+    },
+    {
+     "zh": "如果有问题，就问我。",
+     "py": "rú guǒ yǒu wèn tí, jiù wèn wǒ.",
+     "vi": "Nếu có câu hỏi thì hỏi tôi."
+    }
+   ],
+   "sentences": [
+    {
+     "id": "ruguo-1",
+     "zh": "如果明天下雨，我们就不去了。",
+     "py": "rú guǒ míng tiān xià yǔ, wǒ men jiù bú qù le.",
+     "vi": "Nếu mai mưa thì chúng ta không đi nữa.",
+     "parts": [
+      "如果",
+      "明天下雨，",
+      "我们",
+      "就不去了"
+     ],
+     "alt": [
+      "我们如果明天下雨就不去了"
+     ]
+    },
+    {
+     "id": "ruguo-2",
+     "zh": "如果你有时间，就来我家吧。",
+     "py": "rú guǒ nǐ yǒu shí jiān, jiù lái wǒ jiā ba.",
+     "vi": "Nếu bạn rảnh thì đến nhà tôi nhé.",
+     "parts": [
+      "如果",
+      "你有时间，",
+      "就",
+      "来我家吧"
+     ]
+    },
+    {
+     "id": "ruguo-3",
+     "zh": "如果不知道，你就问老师。",
+     "py": "rú guǒ bù zhī dào, nǐ jiù wèn lǎo shī.",
+     "vi": "Nếu không biết thì bạn hỏi thầy.",
+     "parts": [
+      "如果",
+      "不知道，",
+      "你",
+      "就问老师"
+     ],
+     "alt": [
+      "你如果不知道就问老师"
+     ]
+    },
+    {
+     "id": "ruguo-4",
+     "zh": "如果你喜欢，我就送给你。",
+     "py": "rú guǒ nǐ xǐ huan, wǒ jiù sòng gěi nǐ.",
+     "vi": "Nếu bạn thích thì tôi tặng bạn.",
+     "parts": [
+      "如果",
+      "你喜欢，",
+      "我",
+      "就送给你"
+     ]
+    },
+    {
+     "id": "ruguo-5",
+     "zh": "如果你不舒服，就去看医生。",
+     "py": "rú guǒ nǐ bù shū fu, jiù qù kàn yī shēng.",
+     "vi": "Nếu bạn không khỏe thì đi khám bác sĩ.",
+     "parts": [
+      "如果",
+      "你",
+      "不舒服，",
+      "就",
+      "去看医生"
+     ],
+     "alt": [
+      "你如果不舒服就去看医生"
+     ]
+    },
+    {
+     "id": "ruguo-6",
+     "zh": "如果坐地铁，半个小时就能到。",
+     "py": "rú guǒ zuò dì tiě, bàn gè xiǎo shí jiù néng dào.",
+     "vi": "Nếu đi tàu điện ngầm thì nửa tiếng là đến.",
+     "parts": [
+      "如果",
+      "坐地铁，",
+      "半个小时",
+      "就能到"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "youdianr",
+   "title": "有点儿 và 一点儿",
+   "pattern": "有点儿 + tính từ；tính từ + 一点儿",
+   "explain": "有点儿: hơi (thường là chê). 一点儿: hơn một chút, dùng khi so sánh hoặc yêu cầu.",
+   "note": "有点儿 đứng trước tính từ, 一点儿 đứng sau.",
+   "examples": [
+    {
+     "zh": "我今天有点儿累。",
+     "py": "wǒ jīn tiān yǒu diǎnr lèi.",
+     "vi": "Hôm nay tôi hơi mệt."
+    },
+    {
+     "zh": "请说慢一点儿。",
+     "py": "qǐng shuō màn yì diǎnr.",
+     "vi": "Xin nói chậm một chút."
+    }
+   ],
+   "sentences": [
+    {
+     "id": "youdianr-1",
+     "zh": "我觉得这双鞋有点儿大。",
+     "py": "wǒ jué de zhè shuāng xié yǒu diǎnr dà.",
+     "vi": "Tôi thấy đôi giày này hơi to.",
+     "parts": [
+      "我觉得",
+      "这双鞋",
+      "有点儿",
+      "大"
+     ]
+    },
+    {
+     "id": "youdianr-2",
+     "zh": "这儿的天气有点儿热。",
+     "py": "zhèr de tiān qì yǒu diǎnr rè.",
+     "vi": "Thời tiết ở đây hơi nóng.",
+     "parts": [
+      "这儿的",
+      "天气",
+      "有点儿",
+      "热"
+     ]
+    },
+    {
+     "id": "youdianr-3",
+     "zh": "请你说得慢一点儿。",
+     "py": "qǐng nǐ shuō de màn yì diǎnr.",
+     "vi": "Bạn hãy nói chậm một chút.",
+     "need": [
+      "h4-0085"
+     ],
+     "parts": [
+      "请",
+      "你",
+      "说得",
+      "慢一点儿"
+     ]
+    },
+    {
+     "id": "youdianr-4",
+     "zh": "有没有便宜一点儿的裤子？",
+     "py": "yǒu méi yǒu pián yi yì diǎnr de kù zi?",
+     "vi": "Có cái quần nào rẻ hơn một chút không?",
+     "parts": [
+      "有没有",
+      "便宜一点儿",
+      "的",
+      "裤子"
+     ]
+    },
+    {
+     "id": "youdianr-5",
+     "zh": "他今天有点儿不高兴。",
+     "py": "tā jīn tiān yǒu diǎnr bù gāo xìng.",
+     "vi": "Hôm nay anh ấy hơi không vui.",
+     "parts": [
+      "他",
+      "今天",
+      "有点儿",
+      "不高兴"
+     ],
+     "alt": [
+      "今天他有点儿不高兴"
+     ]
+    },
+    {
+     "id": "youdianr-6",
+     "zh": "这个菜好像有点儿咸。",
+     "py": "zhè ge cài hǎo xiàng yǒu diǎnr xián.",
+     "vi": "Món này hình như hơi mặn.",
+     "need": [
+      "h4-0170",
+      "h4-0462"
+     ],
+     "parts": [
+      "这个菜",
+      "好像",
+      "有点儿",
+      "咸"
+     ]
+    },
+    {
+     "id": "youdianr-7",
+     "zh": "明天你早一点儿来吧。",
+     "py": "míng tiān nǐ zǎo yì diǎnr lái ba.",
+     "vi": "Ngày mai bạn đến sớm một chút nhé.",
+     "parts": [
+      "明天",
+      "你",
+      "早一点儿",
+      "来吧"
+     ],
+     "alt": [
+      "你明天早一点儿来吧"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "budan",
+   "title": "Không những… mà còn… 不但…而且…",
+   "pattern": "不但 / 不仅 A，而且 B",
+   "explain": "Vế sau tiến thêm một bậc.",
+   "note": "Hai vế cùng chủ ngữ thì chủ ngữ đứng trước 不但.",
+   "examples": [
+    {
+     "zh": "他不但聪明，而且努力。",
+     "py": "tā bú dàn cōng ming, ér qiě nǔ lì.",
+     "vi": "Anh ấy không những thông minh mà còn chăm chỉ."
+    },
+    {
+     "zh": "这儿不但干净，而且安静。",
+     "py": "zhèr bú dàn gān jìng, ér qiě ān jìng.",
+     "vi": "Ở đây không những sạch mà còn yên tĩnh."
+    }
+   ],
+   "sentences": [
+    {
+     "id": "budan-1",
+     "zh": "他不但会唱歌，而且会跳舞。",
+     "py": "tā bú dàn huì chàng gē, ér qiě huì tiào wǔ.",
+     "vi": "Anh ấy không những biết hát mà còn biết nhảy.",
+     "parts": [
+      "他",
+      "不但会唱歌，",
+      "而且",
+      "会跳舞"
+     ]
+    },
+    {
+     "id": "budan-2",
+     "zh": "这个菜不但好吃，而且很便宜。",
+     "py": "zhè ge cài bú dàn hǎo chī, ér qiě hěn pián yi.",
+     "vi": "Món này không những ngon mà còn rẻ.",
+     "parts": [
+      "这个菜",
+      "不但好吃，",
+      "而且",
+      "很便宜"
+     ]
+    },
+    {
+     "id": "budan-3",
+     "zh": "她不仅漂亮，而且很聪明。",
+     "py": "tā bù jǐn piào liang, ér qiě hěn cōng ming.",
+     "vi": "Cô ấy không chỉ xinh mà còn thông minh.",
+     "need": [
+      "h4-0031"
+     ],
+     "parts": [
+      "她",
+      "不仅漂亮，",
+      "而且",
+      "很聪明"
+     ]
+    },
+    {
+     "id": "budan-4",
+     "zh": "抽烟不仅影响自己，而且影响家人。",
+     "py": "chōu yān bù jǐn yǐng xiǎng zì jǐ, ér qiě yǐng xiǎng jiā rén.",
+     "vi": "Hút thuốc không chỉ ảnh hưởng mình mà còn ảnh hưởng người nhà.",
+     "need": [
+      "h4-0031",
+      "h4-0051"
+     ],
+     "parts": [
+      "抽烟",
+      "不仅影响自己，",
+      "而且",
+      "影响",
+      "家人"
+     ]
+    },
+    {
+     "id": "budan-5",
+     "zh": "他不但没生气，而且还笑了。",
+     "py": "tā bú dàn méi shēng qì, ér qiě hái xiào le.",
+     "vi": "Anh ấy không những không giận mà còn cười.",
+     "parts": [
+      "他",
+      "不但",
+      "没生气，",
+      "而且",
+      "还笑了"
+     ]
+    },
+    {
+     "id": "budan-6",
+     "zh": "这家餐厅不仅菜好吃，而且服务员也热情。",
+     "py": "zhè jiā cān tīng bù jǐn cài hǎo chī, ér qiě fú wù yuán yě rè qíng.",
+     "vi": "Nhà hàng này không chỉ đồ ăn ngon mà nhân viên cũng nhiệt tình.",
+     "need": [
+      "h4-0031",
+      "h4-0037"
+     ],
+     "parts": [
+      "这家餐厅",
+      "不仅",
+      "菜好吃，",
+      "而且",
+      "服务员也热情"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yiyang",
+   "title": "Giống nhau 跟…一样",
+   "pattern": "A + 跟 + B + 一样 (+ tính từ)",
+   "explain": "A bằng B, giống B. Phủ định: 不一样.",
+   "note": "Tính từ đứng sau 一样: 一样高.",
+   "examples": [
+    {
+     "zh": "我跟他一样高。",
+     "py": "wǒ gēn tā yí yàng gāo.",
+     "vi": "Tôi cao bằng anh ấy."
+    },
+    {
+     "zh": "我的书跟你的一样。",
+     "py": "wǒ de shū gēn nǐ de yí yàng.",
+     "vi": "Sách của tôi giống của bạn."
+    }
+   ],
+   "sentences": [
+    {
+     "id": "yiyang-1",
+     "zh": "我的手机跟你的一样。",
+     "py": "wǒ de shǒu jī gēn nǐ de yí yàng.",
+     "vi": "Điện thoại của tôi giống của bạn.",
+     "parts": [
+      "我的手机",
+      "跟",
+      "你的",
+      "一样"
+     ]
+    },
+    {
+     "id": "yiyang-2",
+     "zh": "弟弟跟哥哥一样聪明。",
+     "py": "dì di gēn gē ge yí yàng cōng ming.",
+     "vi": "Em trai thông minh như anh trai.",
+     "parts": [
+      "弟弟",
+      "跟哥哥",
+      "一样",
+      "聪明"
+     ]
+    },
+    {
+     "id": "yiyang-3",
+     "zh": "今天跟昨天一样冷。",
+     "py": "jīn tiān gēn zuó tiān yí yàng lěng.",
+     "vi": "Hôm nay lạnh như hôm qua.",
+     "parts": [
+      "今天",
+      "跟昨天",
+      "一样",
+      "冷"
+     ]
+    },
+    {
+     "id": "yiyang-4",
+     "zh": "这两个词的意思不一样。",
+     "py": "zhè liǎng gè cí de yì si bù yí yàng.",
+     "vi": "Nghĩa của hai từ này không giống nhau.",
+     "parts": [
+      "这两个词的",
+      "意思",
+      "不",
+      "一样"
+     ]
+    },
+    {
+     "id": "yiyang-5",
+     "zh": "这条裙子跟那条一样贵。",
+     "py": "zhè tiáo qún zi gēn nà tiáo yí yàng guì.",
+     "vi": "Cái váy này đắt bằng cái kia.",
+     "parts": [
+      "这条裙子",
+      "跟",
+      "那条",
+      "一样",
+      "贵"
+     ]
+    },
+    {
+     "id": "yiyang-6",
+     "zh": "我的爱好跟他的差不多。",
+     "py": "wǒ de ài hào gēn tā de chà bù duō.",
+     "vi": "Sở thích của tôi gần giống của anh ấy.",
+     "need": [
+      "h4-0039"
+     ],
+     "parts": [
+      "我的爱好",
+      "跟",
+      "他的",
+      "差不多"
+     ]
+    },
+    {
+     "id": "yiyang-7",
+     "zh": "学汉语跟学英语一样有意思。",
+     "py": "xué Hàn yǔ gēn xué Yīng yǔ yí yàng yǒu yì si.",
+     "vi": "Học tiếng Trung thú vị như học tiếng Anh.",
+     "parts": [
+      "学汉语",
+      "跟学英语",
+      "一样",
+      "有意思"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yijiu",
+   "title": "Vừa… là… 一…就…",
+   "pattern": "一 + V1 + 就 + V2",
+   "explain": "Việc sau xảy ra ngay sau việc trước.",
+   "note": "一 và 就 đứng ngay trước động từ, sau chủ ngữ của mỗi vế.",
+   "examples": [
+    {
+     "zh": "我一下课就回家。",
+     "py": "wǒ yí xià kè jiù huí jiā.",
+     "vi": "Tôi tan học là về nhà ngay."
+    },
+    {
+     "zh": "天气一冷，他就感冒。",
+     "py": "tiān qì yì lěng, tā jiù gǎn mào.",
+     "vi": "Trời vừa lạnh là anh ấy cảm."
+    }
+   ],
+   "sentences": [
+    {
+     "id": "yijiu-1",
+     "zh": "我一到家就给你打电话。",
+     "py": "wǒ yí dào jiā jiù gěi nǐ dǎ diàn huà.",
+     "vi": "Tôi về đến nhà là gọi cho bạn ngay.",
+     "parts": [
+      "我",
+      "一到家",
+      "就",
+      "给你打电话"
+     ]
+    },
+    {
+     "id": "yijiu-2",
+     "zh": "他一看书就想睡觉。",
+     "py": "tā yí kàn shū jiù xiǎng shuì jiào.",
+     "vi": "Cậu ấy cứ đọc sách là buồn ngủ.",
+     "parts": [
+      "他",
+      "一看书",
+      "就",
+      "想睡觉"
+     ]
+    },
+    {
+     "id": "yijiu-3",
+     "zh": "老师一进来，大家就不说话了。",
+     "py": "lǎo shī yí jìn lái, dà jiā jiù bù shuō huà le.",
+     "vi": "Thầy vừa vào là mọi người im ngay.",
+     "parts": [
+      "老师",
+      "一进来，",
+      "大家",
+      "就不说话了"
+     ]
+    },
+    {
+     "id": "yijiu-4",
+     "zh": "她一紧张就说不出话。",
+     "py": "tā yì jǐn zhāng jiù shuō bù chū huà.",
+     "vi": "Cô ấy cứ căng thẳng là không nói nên lời.",
+     "need": [
+      "h4-0226"
+     ],
+     "parts": [
+      "她",
+      "一紧张",
+      "就",
+      "说不出话"
+     ]
+    },
+    {
+     "id": "yijiu-5",
+     "zh": "弟弟一下课就去打篮球。",
+     "py": "dì di yí xià kè jiù qù dǎ lán qiú.",
+     "vi": "Em trai cứ tan học là đi chơi bóng rổ.",
+     "parts": [
+      "弟弟",
+      "一下课",
+      "就",
+      "去打篮球"
+     ]
+    },
+    {
+     "id": "yijiu-6",
+     "zh": "我一出门就下雨了。",
+     "py": "wǒ yì chū mén jiù xià yǔ le.",
+     "vi": "Tôi vừa ra khỏi nhà thì trời mưa.",
+     "parts": [
+      "我",
+      "一出门",
+      "就",
+      "下雨了"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jiucai",
+   "title": "Sớm 就, muộn 才",
+   "pattern": "S + thời gian + 就 / 才 + V",
+   "explain": "就: sớm, nhanh hơn dự kiến. 才: muộn, chậm hơn dự kiến.",
+   "note": "Thời gian đứng trước 就, 才. Câu có 才 thường không có 了.",
+   "examples": [
+    {
+     "zh": "他六点就起床了。",
+     "py": "tā liù diǎn jiù qǐ chuáng le.",
+     "vi": "Sáu giờ anh ấy đã dậy rồi."
+    },
+    {
+     "zh": "我十点才起床。",
+     "py": "wǒ shí diǎn cái qǐ chuáng.",
+     "vi": "Mười giờ tôi mới dậy."
+    }
+   ],
+   "sentences": [
+    {
+     "id": "jiucai-1",
+     "zh": "他今天五点就起床了。",
+     "py": "tā jīn tiān wǔ diǎn jiù qǐ chuáng le.",
+     "vi": "Hôm nay mới năm giờ anh ấy đã dậy.",
+     "parts": [
+      "他",
+      "今天",
+      "五点",
+      "就",
+      "起床了"
+     ],
+     "alt": [
+      "今天他五点就起床了"
+     ]
+    },
+    {
+     "id": "jiucai-2",
+     "zh": "弟弟昨天十二点才睡觉。",
+     "py": "dì di zuó tiān shí èr diǎn cái shuì jiào.",
+     "vi": "Hôm qua mười hai giờ em trai mới ngủ.",
+     "parts": [
+      "弟弟",
+      "昨天",
+      "十二点",
+      "才",
+      "睡觉"
+     ],
+     "alt": [
+      "昨天弟弟十二点才睡觉"
+     ]
+    },
+    {
+     "id": "jiucai-3",
+     "zh": "会议上午九点才开始。",
+     "py": "huì yì shàng wǔ jiǔ diǎn cái kāi shǐ.",
+     "vi": "Chín giờ sáng cuộc họp mới bắt đầu.",
+     "parts": [
+      "会议",
+      "上午九点",
+      "才",
+      "开始"
+     ]
+    },
+    {
+     "id": "jiucai-4",
+     "zh": "她五岁就会游泳了。",
+     "py": "tā wǔ suì jiù huì yóu yǒng le.",
+     "vi": "Năm tuổi cô ấy đã biết bơi.",
+     "parts": [
+      "她",
+      "五岁",
+      "就",
+      "会游泳了"
+     ]
+    },
+    {
+     "id": "jiucai-5",
+     "zh": "我等了一个小时，他才来。",
+     "py": "wǒ děng le yí gè xiǎo shí, tā cái lái.",
+     "vi": "Tôi đợi một tiếng anh ấy mới đến.",
+     "need": [
+      "h4-0087"
+     ],
+     "parts": [
+      "我等了",
+      "一个小时，",
+      "他",
+      "才",
+      "来"
+     ]
+    },
+    {
+     "id": "jiucai-6",
+     "zh": "你怎么现在才告诉我？",
+     "py": "nǐ zěn me xiàn zài cái gào sù wǒ?",
+     "vi": "Sao bây giờ bạn mới nói cho tôi?",
+     "parts": [
+      "你怎么",
+      "现在",
+      "才",
+      "告诉我"
+     ],
+     "alt": [
+      "现在你怎么才告诉我"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yuelaiyue",
+   "title": "Ngày càng 越来越 / 越…越…",
+   "pattern": "越来越 + tính từ；越 A 越 B",
+   "explain": "Mức độ tăng dần theo thời gian hoặc theo vế trước.",
+   "note": "Không thêm 很, 非常 sau 越来越.",
+   "examples": [
+    {
+     "zh": "她越来越漂亮了。",
+     "py": "tā yuè lái yuè piào liang le.",
+     "vi": "Cô ấy ngày càng xinh."
+    },
+    {
+     "zh": "他越说越快。",
+     "py": "tā yuè shuō yuè kuài.",
+     "vi": "Anh ấy càng nói càng nhanh."
+    }
+   ],
+   "sentences": [
+    {
+     "id": "yuelaiyue-1",
+     "zh": "天气越来越冷了。",
+     "py": "tiān qì yuè lái yuè lěng le.",
+     "vi": "Thời tiết ngày càng lạnh.",
+     "parts": [
+      "天气",
+      "越来越",
+      "冷",
+      "了"
+     ]
+    },
+    {
+     "id": "yuelaiyue-2",
+     "zh": "他的汉语越来越好了。",
+     "py": "tā de Hàn yǔ yuè lái yuè hǎo le.",
+     "vi": "Tiếng Trung của anh ấy ngày càng tốt.",
+     "parts": [
+      "他的汉语",
+      "越来越",
+      "好",
+      "了"
+     ]
+    },
+    {
+     "id": "yuelaiyue-3",
+     "zh": "雨越下越大了。",
+     "py": "yǔ yuè xià yuè dà le.",
+     "vi": "Mưa càng lúc càng to.",
+     "parts": [
+      "雨",
+      "越下",
+      "越大",
+      "了"
+     ]
+    },
+    {
+     "id": "yuelaiyue-4",
+     "zh": "这个电影我越看越喜欢。",
+     "py": "zhè ge diàn yǐng wǒ yuè kàn yuè xǐ huan.",
+     "vi": "Phim này tôi càng xem càng thích.",
+     "parts": [
+      "这个电影",
+      "我",
+      "越看",
+      "越喜欢"
+     ],
+     "alt": [
+      "我这个电影越看越喜欢"
+     ]
+    },
+    {
+     "id": "yuelaiyue-5",
+     "zh": "学习汉语的人越来越多了。",
+     "py": "xué xí Hàn yǔ de rén yuè lái yuè duō le.",
+     "vi": "Người học tiếng Trung ngày càng nhiều.",
+     "parts": [
+      "学习汉语的人",
+      "越来越",
+      "多",
+      "了"
+     ]
+    },
+    {
+     "id": "yuelaiyue-6",
+     "zh": "这个孩子越长越像他爸爸。",
+     "py": "zhè ge hái zi yuè zhǎng yuè xiàng tā bà ba.",
+     "vi": "Đứa bé này càng lớn càng giống bố nó.",
+     "parts": [
+      "这个孩子",
+      "越长",
+      "越像",
+      "他爸爸"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mei",
+   "title": "Mỗi… đều… 每…都…",
+   "pattern": "每 + lượng từ + danh từ + 都 + V",
+   "explain": "Không có ngoại lệ: ngày nào cũng, ai cũng.",
+   "note": "Có 每 thì phần sau dùng 都, đứng ngay trước động từ.",
+   "examples": [
+    {
+     "zh": "我每天都喝牛奶。",
+     "py": "wǒ měi tiān dōu hē niú nǎi.",
+     "vi": "Ngày nào tôi cũng uống sữa."
+    },
+    {
+     "zh": "每个人都有自己的爱好。",
+     "py": "měi gè rén dōu yǒu zì jǐ de ài hào.",
+     "vi": "Ai cũng có sở thích riêng."
+    }
+   ],
+   "sentences": [
+    {
+     "id": "mei-1",
+     "zh": "他每个周末都去爬山。",
+     "py": "tā měi gè zhōu mò dōu qù pá shān.",
+     "vi": "Cuối tuần nào anh ấy cũng đi leo núi.",
+     "parts": [
+      "他",
+      "每个周末",
+      "都",
+      "去爬山"
+     ],
+     "alt": [
+      "每个周末他都去爬山"
+     ]
+    },
+    {
+     "id": "mei-2",
+     "zh": "每个孩子都喜欢听故事。",
+     "py": "měi gè hái zi dōu xǐ huan tīng gù shì.",
+     "vi": "Đứa trẻ nào cũng thích nghe kể chuyện.",
+     "parts": [
+      "每个孩子",
+      "都",
+      "喜欢",
+      "听故事"
+     ]
+    },
+    {
+     "id": "mei-3",
+     "zh": "我们每年都去旅游。",
+     "py": "wǒ men měi nián dōu qù lǚ yóu.",
+     "vi": "Năm nào chúng tôi cũng đi du lịch.",
+     "parts": [
+      "我们",
+      "每年",
+      "都",
+      "去旅游"
+     ],
+     "alt": [
+      "每年我们都去旅游"
+     ]
+    },
+    {
+     "id": "mei-4",
+     "zh": "爷爷每天早上都去公园锻炼。",
+     "py": "yé ye měi tiān zǎo shang dōu qù gōng yuán duàn liàn.",
+     "vi": "Sáng nào ông cũng ra công viên tập thể dục.",
+     "parts": [
+      "爷爷",
+      "每天早上",
+      "都",
+      "去公园",
+      "锻炼"
+     ],
+     "alt": [
+      "每天早上爷爷都去公园锻炼"
+     ]
+    },
+    {
+     "id": "mei-5",
+     "zh": "每次见面，她都很热情。",
+     "py": "měi cì jiàn miàn, tā dōu hěn rè qíng.",
+     "vi": "Lần nào gặp mặt cô ấy cũng rất nhiệt tình.",
+     "parts": [
+      "每次",
+      "见面，",
+      "她",
+      "都",
+      "很热情"
+     ]
+    },
+    {
+     "id": "mei-6",
+     "zh": "这里的每个人我都认识。",
+     "py": "zhè lǐ de měi gè rén wǒ dōu rèn shi.",
+     "vi": "Mọi người ở đây tôi đều quen.",
+     "parts": [
+      "这里的",
+      "每个人",
+      "我",
+      "都认识"
+     ],
+     "alt": [
+      "我这里的每个人都认识"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yibian",
+   "title": "Vừa… vừa… 一边…一边…",
+   "pattern": "一边 + V1，一边 + V2",
+   "explain": "Hai hành động cùng lúc, cùng một người làm.",
+   "note": "Chủ ngữ đứng trước 一边 thứ nhất.",
+   "examples": [
+    {
+     "zh": "他一边走，一边听音乐。",
+     "py": "tā yì biān zǒu, yì biān tīng yīn yuè.",
+     "vi": "Anh ấy vừa đi vừa nghe nhạc."
+    },
+    {
+     "zh": "别一边吃饭，一边说话。",
+     "py": "bié yì biān chī fàn, yì biān shuō huà.",
+     "vi": "Đừng vừa ăn vừa nói chuyện."
+    }
+   ],
+   "sentences": [
+    {
+     "id": "yibian-1",
+     "zh": "我一边吃饭，一边看电视。",
+     "py": "wǒ yì biān chī fàn, yì biān kàn diàn shì.",
+     "vi": "Tôi vừa ăn vừa xem tivi.",
+     "parts": [
+      "我",
+      "一边",
+      "吃饭，",
+      "一边",
+      "看电视"
+     ],
+     "alt": [
+      "我一边看电视一边吃饭"
+     ]
+    },
+    {
+     "id": "yibian-2",
+     "zh": "她一边唱歌，一边跳舞。",
+     "py": "tā yì biān chàng gē, yì biān tiào wǔ.",
+     "vi": "Cô ấy vừa hát vừa nhảy.",
+     "parts": [
+      "她",
+      "一边",
+      "唱歌，",
+      "一边",
+      "跳舞"
+     ],
+     "alt": [
+      "她一边跳舞一边唱歌"
+     ]
+    },
+    {
+     "id": "yibian-3",
+     "zh": "爸爸一边喝茶，一边看报纸。",
+     "py": "bà ba yì biān hē chá, yì biān kàn bào zhǐ.",
+     "vi": "Bố vừa uống trà vừa đọc báo.",
+     "parts": [
+      "爸爸",
+      "一边",
+      "喝茶，",
+      "一边",
+      "看报纸"
+     ],
+     "alt": [
+      "爸爸一边看报纸一边喝茶"
+     ]
+    },
+    {
+     "id": "yibian-4",
+     "zh": "他们一边爬山，一边说话。",
+     "py": "tā men yì biān pá shān, yì biān shuō huà.",
+     "vi": "Họ vừa leo núi vừa nói chuyện.",
+     "parts": [
+      "他们",
+      "一边",
+      "爬山，",
+      "一边",
+      "说话"
+     ],
+     "alt": [
+      "他们一边说话一边爬山"
+     ]
+    },
+    {
+     "id": "yibian-5",
+     "zh": "哥哥一边上大学，一边工作。",
+     "py": "gē ge yì biān shàng dà xué, yì biān gōng zuò.",
+     "vi": "Anh trai vừa học đại học vừa đi làm.",
+     "parts": [
+      "哥哥",
+      "一边",
+      "上大学，",
+      "一边",
+      "工作"
+     ],
+     "alt": [
+      "哥哥一边工作一边上大学"
+     ]
+    },
+    {
+     "id": "yibian-6",
+     "zh": "妈妈一边打电话，一边做饭。",
+     "py": "mā ma yì biān dǎ diàn huà, yì biān zuò fàn.",
+     "vi": "Mẹ vừa gọi điện vừa nấu cơm.",
+     "parts": [
+      "妈妈",
+      "一边",
+      "打电话，",
+      "一边",
+      "做饭"
+     ],
+     "alt": [
+      "妈妈一边做饭一边打电话"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "liandong",
+   "title": "Câu liên động",
+   "pattern": "S + V1 + O1 + V2 + O2",
+   "explain": "Hai hành động liên tiếp của cùng một người: đi đâu để làm gì, bằng cách gì làm gì.",
+   "note": "Việc làm trước, phương tiện nói trước: 坐地铁去上班.",
+   "examples": [
+    {
+     "zh": "我去超市买东西。",
+     "py": "wǒ qù chāo shì mǎi dōng xi.",
+     "vi": "Tôi đi siêu thị mua đồ."
+    },
+    {
+     "zh": "他坐公共汽车去学校。",
+     "py": "tā zuò gōng gòng qì chē qù xué xiào.",
+     "vi": "Anh ấy đi xe buýt đến trường."
+    }
+   ],
+   "sentences": [
+    {
+     "id": "liandong-1",
+     "zh": "我爸爸坐地铁去上班。",
+     "py": "wǒ bà ba zuò dì tiě qù shàng bān.",
+     "vi": "Bố tôi đi tàu điện ngầm đi làm.",
+     "parts": [
+      "我爸爸",
+      "坐地铁",
+      "去",
+      "上班"
+     ]
+    },
+    {
+     "id": "liandong-2",
+     "zh": "她要去机场接朋友。",
+     "py": "tā yào qù jī chǎng jiē péng you.",
+     "vi": "Cô ấy phải ra sân bay đón bạn.",
+     "parts": [
+      "她",
+      "要",
+      "去机场",
+      "接",
+      "朋友"
+     ]
+    },
+    {
+     "id": "liandong-3",
+     "zh": "我们经常用汉语写日记。",
+     "py": "wǒ men jīng cháng yòng Hàn yǔ xiě rì jì.",
+     "vi": "Chúng tôi thường viết nhật ký bằng tiếng Trung.",
+     "need": [
+      "h4-0362"
+     ],
+     "parts": [
+      "我们",
+      "经常",
+      "用汉语",
+      "写日记"
+     ]
+    },
+    {
+     "id": "liandong-4",
+     "zh": "妈妈去超市买了一些水果。",
+     "py": "mā ma qù chāo shì mǎi le yì xiē shuǐ guǒ.",
+     "vi": "Mẹ đi siêu thị mua một ít hoa quả.",
+     "parts": [
+      "妈妈",
+      "去超市",
+      "买了",
+      "一些水果"
+     ]
+    },
+    {
+     "id": "liandong-5",
+     "zh": "他骑自行车去学校上课。",
+     "py": "tā qí zì xíng chē qù xué xiào shàng kè.",
+     "vi": "Anh ấy đi xe đạp đến trường học.",
+     "parts": [
+      "他",
+      "骑自行车",
+      "去",
+      "学校",
+      "上课"
+     ]
+    },
+    {
+     "id": "liandong-6",
+     "zh": "你能来我家帮我搬东西吗？",
+     "py": "nǐ néng lái wǒ jiā bāng wǒ bān dōng xi ma?",
+     "vi": "Bạn đến nhà giúp tôi chuyển đồ được không?",
+     "parts": [
+      "你",
+      "能",
+      "来我家",
+      "帮我",
+      "搬东西吗"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chule",
+   "title": "Ngoài… ra 除了…以外",
+   "pattern": "除了 A 以外，都 B / 还 B",
+   "explain": "都: trừ A ra, còn lại đều…; 还, 也: ngoài A còn thêm…",
+   "note": "都, 还, 也 đứng sau chủ ngữ của vế sau.",
+   "examples": [
+    {
+     "zh": "除了星期天，我都要上班。",
+     "py": "chú le xīng qī tiān, wǒ dōu yào shàng bān.",
+     "vi": "Trừ chủ nhật ra tôi đều phải đi làm."
+    },
+    {
+     "zh": "除了茶以外，他还喜欢喝咖啡。",
+     "py": "chú le chá yǐ wài, tā hái xǐ huan hē kā fēi.",
+     "vi": "Ngoài trà, anh ấy còn thích uống cà phê."
+    }
+   ],
+   "sentences": [
+    {
+     "id": "chule-1",
+     "zh": "除了他以外，大家都来了。",
+     "py": "chú le tā yǐ wài, dà jiā dōu lái le.",
+     "vi": "Ngoài anh ấy ra, mọi người đều đến.",
+     "parts": [
+      "除了",
+      "他以外，",
+      "大家",
+      "都来了"
+     ]
+    },
+    {
+     "id": "chule-2",
+     "zh": "除了汉语以外，我还会说英语。",
+     "py": "chú le Hàn yǔ yǐ wài, wǒ hái huì shuō Yīng yǔ.",
+     "vi": "Ngoài tiếng Trung, tôi còn biết tiếng Anh.",
+     "parts": [
+      "除了",
+      "汉语以外，",
+      "我",
+      "还会说英语"
+     ],
+     "alt": [
+      "我除了汉语以外还会说英语"
+     ]
+    },
+    {
+     "id": "chule-3",
+     "zh": "除了游泳，他也喜欢打篮球。",
+     "py": "chú le yóu yǒng, tā yě xǐ huan dǎ lán qiú.",
+     "vi": "Ngoài bơi, anh ấy cũng thích bóng rổ.",
+     "parts": [
+      "除了",
+      "游泳，",
+      "他",
+      "也喜欢打篮球"
+     ],
+     "alt": [
+      "他除了游泳也喜欢打篮球"
+     ]
+    },
+    {
+     "id": "chule-4",
+     "zh": "除了这个字，别的我都认识。",
+     "py": "chú le zhè ge zì, bié de wǒ dōu rèn shi.",
+     "vi": "Ngoài chữ này ra, các chữ khác tôi đều biết.",
+     "parts": [
+      "除了",
+      "这个字，",
+      "别的",
+      "我都认识"
+     ]
+    },
+    {
+     "id": "chule-5",
+     "zh": "除了工作，爸爸还要照顾奶奶。",
+     "py": "chú le gōng zuò, bà ba hái yào zhào gu nǎi nai.",
+     "vi": "Ngoài công việc, bố còn phải chăm bà.",
+     "parts": [
+      "除了",
+      "工作，",
+      "爸爸",
+      "还要",
+      "照顾奶奶"
+     ],
+     "alt": [
+      "爸爸除了工作还要照顾奶奶"
+     ]
+    },
+    {
+     "id": "chule-6",
+     "zh": "除了北京以外，我还去过上海。",
+     "py": "chú le Běi jīng yǐ wài, wǒ hái qù guò Shàng hǎi.",
+     "vi": "Ngoài Bắc Kinh, tôi còn từng đi Thượng Hải.",
+     "parts": [
+      "除了",
+      "北京以外，",
+      "我",
+      "还",
+      "去过上海"
+     ],
+     "alt": [
+      "我除了北京以外还去过上海"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "xianzai",
+   "title": "Trước… rồi… 先…再 / 然后…",
+   "pattern": "先 + V1，再 / 然后 + V2",
+   "explain": "Thứ tự hai việc.",
+   "note": "先, 再 đứng sau chủ ngữ, ngay trước động từ.",
+   "examples": [
+    {
+     "zh": "我先洗澡，再吃饭。",
+     "py": "wǒ xiān xǐ zǎo, zài chī fàn.",
+     "vi": "Tôi tắm trước rồi ăn cơm."
+    },
+    {
+     "zh": "我们先去银行，然后去超市。",
+     "py": "wǒ men xiān qù yín háng, rán hòu qù chāo shì.",
+     "vi": "Chúng ta đi ngân hàng trước, sau đó đi siêu thị."
+    }
+   ],
+   "sentences": [
+    {
+     "id": "xianzai-1",
+     "zh": "我们先吃饭，再看电影吧。",
+     "py": "wǒ men xiān chī fàn, zài kàn diàn yǐng ba.",
+     "vi": "Chúng ta ăn cơm trước rồi xem phim nhé.",
+     "parts": [
+      "我们",
+      "先",
+      "吃饭，",
+      "再",
+      "看电影吧"
+     ]
+    },
+    {
+     "id": "xianzai-2",
+     "zh": "你先写完作业，再玩儿。",
+     "py": "nǐ xiān xiě wán zuò yè, zài wánr.",
+     "vi": "Con làm xong bài tập rồi hãy chơi.",
+     "parts": [
+      "你",
+      "先",
+      "写完作业，",
+      "再",
+      "玩儿"
+     ]
+    },
+    {
+     "id": "xianzai-3",
+     "zh": "她先去了超市，然后回家了。",
+     "py": "tā xiān qù le chāo shì, rán hòu huí jiā le.",
+     "vi": "Cô ấy đi siêu thị trước, sau đó về nhà.",
+     "parts": [
+      "她",
+      "先",
+      "去了超市，",
+      "然后",
+      "回家了"
+     ]
+    },
+    {
+     "id": "xianzai-4",
+     "zh": "你们先听一遍，然后回答问题。",
+     "py": "nǐ men xiān tīng yí biàn, rán hòu huí dá wèn tí.",
+     "vi": "Các em nghe một lượt trước, sau đó trả lời câu hỏi.",
+     "need": [
+      "h4-0019"
+     ],
+     "parts": [
+      "你们",
+      "先",
+      "听一遍，",
+      "然后",
+      "回答问题"
+     ]
+    },
+    {
+     "id": "xianzai-5",
+     "zh": "你应该先洗手，再吃水果。",
+     "py": "nǐ yīng gāi xiān xǐ shǒu, zài chī shuǐ guǒ.",
+     "vi": "Con nên rửa tay trước rồi ăn hoa quả.",
+     "parts": [
+      "你",
+      "应该",
+      "先",
+      "洗手，",
+      "再",
+      "吃水果"
+     ]
+    },
+    {
+     "id": "xianzai-6",
+     "zh": "飞机先到上海，然后去北京。",
+     "py": "fēi jī xiān dào Shàng hǎi, rán hòu qù Běi jīng.",
+     "vi": "Máy bay đến Thượng Hải trước, sau đó đi Bắc Kinh.",
+     "parts": [
+      "飞机",
+      "先",
+      "到上海，",
+      "然后",
+      "去北京"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yiye",
+   "title": "Một… cũng không 一…也 / 都 + 不 / 没",
+   "pattern": "S + 一 + lượng từ + (danh từ) + 也 / 都 + 不 / 没 + V",
+   "explain": "Phủ định hoàn toàn: một chút cũng không, một câu cũng không.",
+   "note": "Cả cụm 一… đứng trước động từ.",
+   "examples": [
+    {
+     "zh": "我一个字也不认识。",
+     "py": "wǒ yí gè zì yě bú rèn shi.",
+     "vi": "Tôi không biết một chữ nào."
+    },
+    {
+     "zh": "他一点儿也不累。",
+     "py": "tā yì diǎnr yě bú lèi.",
+     "vi": "Anh ấy không mệt chút nào."
+    }
+   ],
+   "sentences": [
+    {
+     "id": "yiye-1",
+     "zh": "我现在一点儿也不饿。",
+     "py": "wǒ xiàn zài yì diǎnr yě bú è.",
+     "vi": "Bây giờ tôi không đói chút nào.",
+     "parts": [
+      "我",
+      "现在",
+      "一点儿",
+      "也",
+      "不饿"
+     ],
+     "alt": [
+      "现在我一点儿也不饿"
+     ]
+    },
+    {
+     "id": "yiye-2",
+     "zh": "他刚才一句话也没说。",
+     "py": "tā gāng cái yí jù huà yě méi shuō.",
+     "vi": "Vừa nãy anh ấy không nói một câu nào.",
+     "parts": [
+      "他",
+      "刚才",
+      "一句话",
+      "也",
+      "没说"
+     ],
+     "alt": [
+      "刚才他一句话也没说"
+     ]
+    },
+    {
+     "id": "yiye-3",
+     "zh": "教室里一个人都没有。",
+     "py": "jiào shì lǐ yí gè rén dōu méi yǒu.",
+     "vi": "Trong lớp không có một ai.",
+     "parts": [
+      "教室里",
+      "一个人",
+      "都",
+      "没有"
+     ]
+    },
+    {
+     "id": "yiye-4",
+     "zh": "这次考试一点儿都不难。",
+     "py": "zhè cì kǎo shì yì diǎnr dōu bù nán.",
+     "vi": "Bài thi lần này không khó chút nào.",
+     "parts": [
+      "这次考试",
+      "一点儿",
+      "都",
+      "不难"
+     ]
+    },
+    {
+     "id": "yiye-5",
+     "zh": "我今天一杯水也没喝。",
+     "py": "wǒ jīn tiān yì bēi shuǐ yě méi hē.",
+     "vi": "Hôm nay tôi chưa uống một cốc nước nào.",
+     "parts": [
+      "我",
+      "今天",
+      "一杯水",
+      "也",
+      "没喝"
+     ],
+     "alt": [
+      "今天我一杯水也没喝"
+     ]
+    },
+    {
+     "id": "yiye-6",
+     "zh": "她一次也没迟到过。",
+     "py": "tā yí cì yě méi chí dào guò.",
+     "vi": "Cô ấy chưa từng đến muộn một lần nào.",
+     "parts": [
+      "她",
+      "一次",
+      "也",
+      "没",
+      "迟到过"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zhiyou",
+   "title": "Chỉ có… mới… 只有…才…",
+   "pattern": "只有 A，(chủ ngữ) 才 B",
+   "explain": "Điều kiện bắt buộc: không có A thì không có B.",
+   "note": "只有 đi với 才, đứng sau chủ ngữ của vế sau.",
+   "examples": [
+    {
+     "zh": "只有你去，我才去。",
+     "py": "zhǐ yǒu nǐ qù, wǒ cái qù.",
+     "vi": "Chỉ khi bạn đi tôi mới đi."
+    },
+    {
+     "zh": "只有多练习，才能说好。",
+     "py": "zhǐ yǒu duō liàn xí, cái néng shuō hǎo.",
+     "vi": "Chỉ có luyện nhiều mới nói tốt được."
+    }
+   ],
+   "sentences": [
+    {
+     "id": "zhiyou-1",
+     "zh": "只有努力学习，才能学好汉语。",
+     "py": "zhǐ yǒu nǔ lì xué xí, cái néng xué hǎo Hàn yǔ.",
+     "vi": "Chỉ có chăm học mới học giỏi tiếng Trung.",
+     "parts": [
+      "只有",
+      "努力学习，",
+      "才能",
+      "学好汉语"
+     ]
+    },
+    {
+     "id": "zhiyou-2",
+     "zh": "只有你去，他才会去。",
+     "py": "zhǐ yǒu nǐ qù, tā cái huì qù.",
+     "vi": "Chỉ khi bạn đi anh ấy mới đi.",
+     "parts": [
+      "只有",
+      "你去，",
+      "他",
+      "才会去"
+     ]
+    },
+    {
+     "id": "zhiyou-3",
+     "zh": "只有休息好，才能工作好。",
+     "py": "zhǐ yǒu xiū xi hǎo, cái néng gōng zuò hǎo.",
+     "vi": "Chỉ có nghỉ ngơi tốt mới làm việc tốt.",
+     "parts": [
+      "只有",
+      "休息好，",
+      "才能",
+      "工作好"
+     ]
+    },
+    {
+     "id": "zhiyou-4",
+     "zh": "只有妈妈做的菜，他才喜欢吃。",
+     "py": "zhǐ yǒu mā ma zuò de cài, tā cái xǐ huan chī.",
+     "vi": "Chỉ món mẹ nấu nó mới thích ăn.",
+     "parts": [
+      "只有",
+      "妈妈",
+      "做的菜，",
+      "他",
+      "才喜欢吃"
+     ],
+     "alt": [
+      "他只有妈妈做的菜才喜欢吃"
+     ]
+    },
+    {
+     "id": "zhiyou-5",
+     "zh": "只有多听多说，才能提高汉语水平。",
+     "py": "zhǐ yǒu duō tīng duō shuō, cái néng tí gāo Hàn yǔ shuǐ píng.",
+     "vi": "Chỉ có nghe nói nhiều mới nâng cao được trình độ tiếng Trung.",
+     "parts": [
+      "只有",
+      "多听多说，",
+      "才能",
+      "提高",
+      "汉语水平"
+     ]
+    },
+    {
+     "id": "zhiyou-6",
+     "zh": "只有周末，爸爸才有时间休息。",
+     "py": "zhǐ yǒu zhōu mò, bà ba cái yǒu shí jiān xiū xi.",
+     "vi": "Chỉ cuối tuần bố mới có thời gian nghỉ.",
+     "parts": [
+      "只有",
+      "周末，",
+      "爸爸",
+      "才",
+      "有时间休息"
+     ],
+     "alt": [
+      "爸爸只有周末才有时间休息"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "haishi",
+   "title": "Lựa chọn 还是 / 或者",
+   "pattern": "A 还是 B？ · A 或者 B",
+   "explain": "还是 dùng trong câu hỏi chọn một; 或者 dùng trong câu kể.",
+   "note": "Câu đã có 还是 thì không thêm 吗.",
+   "examples": [
+    {
+     "zh": "你喝茶还是喝咖啡？",
+     "py": "nǐ hē chá hái shi hē kā fēi?",
+     "vi": "Bạn uống trà hay uống cà phê?"
+    },
+    {
+     "zh": "我想去北京或者上海。",
+     "py": "wǒ xiǎng qù Běi jīng huò zhě Shàng hǎi.",
+     "vi": "Tôi muốn đi Bắc Kinh hoặc Thượng Hải."
+    }
+   ],
+   "sentences": [
+    {
+     "id": "haishi-1",
+     "zh": "你想坐地铁还是坐公共汽车？",
+     "py": "nǐ xiǎng zuò dì tiě hái shi zuò gōng gòng qì chē?",
+     "vi": "Bạn muốn đi tàu điện ngầm hay xe buýt?",
+     "parts": [
+      "你想",
+      "坐地铁",
+      "还是",
+      "坐公共汽车"
+     ],
+     "alt": [
+      "你想坐公共汽车还是坐地铁"
+     ]
+    },
+    {
+     "id": "haishi-2",
+     "zh": "我们星期六或者星期天见面吧。",
+     "py": "wǒ men xīng qī liù huò zhě xīng qī tiān jiàn miàn ba.",
+     "vi": "Chúng ta gặp nhau thứ bảy hoặc chủ nhật nhé.",
+     "parts": [
+      "我们",
+      "星期六",
+      "或者",
+      "星期天",
+      "见面吧"
+     ],
+     "alt": [
+      "我们星期天或者星期六见面吧",
+      "星期六或者星期天我们见面吧",
+      "星期天或者星期六我们见面吧"
+     ]
+    },
+    {
+     "id": "haishi-3",
+     "zh": "你喜欢春天还是秋天？",
+     "py": "nǐ xǐ huan chūn tiān hái shi qiū tiān?",
+     "vi": "Bạn thích mùa xuân hay mùa thu?",
+     "parts": [
+      "你",
+      "喜欢",
+      "春天",
+      "还是",
+      "秋天"
+     ],
+     "alt": [
+      "你喜欢秋天还是春天"
+     ]
+    },
+    {
+     "id": "haishi-4",
+     "zh": "你是今天走还是明天走？",
+     "py": "nǐ shì jīn tiān zǒu hái shi míng tiān zǒu?",
+     "vi": "Bạn đi hôm nay hay ngày mai?",
+     "parts": [
+      "你是",
+      "今天走",
+      "还是",
+      "明天走"
+     ],
+     "alt": [
+      "你是明天走还是今天走"
+     ]
+    },
+    {
+     "id": "haishi-5",
+     "zh": "打电话或者写短信都可以。",
+     "py": "dǎ diàn huà huò zhě xiě duǎn xìn dōu kě yǐ.",
+     "vi": "Gọi điện hoặc nhắn tin đều được.",
+     "need": [
+      "h4-0099"
+     ],
+     "parts": [
+      "打电话",
+      "或者",
+      "写短信",
+      "都",
+      "可以"
+     ],
+     "alt": [
+      "写短信或者打电话都可以"
+     ]
+    },
+    {
+     "id": "haishi-6",
+     "zh": "我们明天去爬山还是去游泳？",
+     "py": "wǒ men míng tiān qù pá shān hái shi qù yóu yǒng?",
+     "vi": "Ngày mai chúng ta đi leo núi hay đi bơi?",
+     "parts": [
+      "我们",
+      "明天",
+      "去爬山",
+      "还是",
+      "去游泳"
+     ],
+     "alt": [
+      "明天我们去爬山还是去游泳",
+      "我们明天去游泳还是去爬山",
+      "明天我们去游泳还是去爬山"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guanyu",
+   "title": "Về, đối với 关于 / 对于",
+   "pattern": "关于 + chủ đề + 的 + danh từ；对于 + ai / việc gì，…",
+   "explain": "关于: nội dung nói về cái gì. 对于: thái độ, cảm nhận đối với cái gì.",
+   "note": "关于… làm rõ danh từ thì đứng trước danh từ, có 的: 关于历史的书.",
+   "examples": [
+    {
+     "zh": "我想看关于中国历史的书。",
+     "py": "wǒ xiǎng kàn guān yú Zhōng guó lì shǐ de shū.",
+     "vi": "Tôi muốn đọc sách về lịch sử Trung Quốc."
+    },
+    {
+     "zh": "对于这个问题，大家都很关心。",
+     "py": "duì yú zhè ge wèn tí, dà jiā dōu hěn guān xīn.",
+     "vi": "Mọi người đều rất quan tâm đến vấn đề này.",
+     "need": [
+      "h4-0102"
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "id": "guanyu-1",
+     "zh": "我买了一本关于中国文化的书。",
+     "py": "wǒ mǎi le yì běn guān yú Zhōng guó wén huà de shū.",
+     "vi": "Tôi mua một quyển sách về văn hóa Trung Quốc.",
+     "parts": [
+      "我",
+      "买了",
+      "一本",
+      "关于中国文化的",
+      "书"
+     ],
+     "alt": [
+      "我买了关于中国文化的一本书"
+     ]
+    },
+    {
+     "id": "guanyu-2",
+     "zh": "这是一个关于爱情的故事。",
+     "py": "zhè shì yí gè guān yú ài qíng de gù shì.",
+     "vi": "Đây là một câu chuyện về tình yêu.",
+     "need": [
+      "h4-0001"
+     ],
+     "parts": [
+      "这是",
+      "一个",
+      "关于爱情的",
+      "故事"
+     ],
+     "alt": [
+      "这是关于爱情的一个故事"
+     ]
+    },
+    {
+     "id": "guanyu-3",
+     "zh": "关于这件事，我什么都不知道。",
+     "py": "guān yú zhè jiàn shì, wǒ shén me dōu bù zhī dào.",
+     "vi": "Về chuyện này tôi không biết gì cả.",
+     "parts": [
+      "关于",
+      "这件事，",
+      "我",
+      "什么都",
+      "不知道"
+     ],
+     "alt": [
+      "我关于这件事什么都不知道"
+     ]
+    },
+    {
+     "id": "guanyu-4",
+     "zh": "老师讲了很多关于动物的故事。",
+     "py": "lǎo shī jiǎng le hěn duō guān yú dòng wù de gù shì.",
+     "vi": "Cô giáo kể rất nhiều chuyện về động vật.",
+     "parts": [
+      "老师",
+      "讲了",
+      "很多",
+      "关于动物的",
+      "故事"
+     ],
+     "alt": [
+      "老师讲了关于动物的很多故事"
+     ]
+    },
+    {
+     "id": "guanyu-5",
+     "zh": "关于结婚，他们还没决定。",
+     "py": "guān yú jié hūn, tā men hái méi jué dìng.",
+     "vi": "Về chuyện kết hôn họ vẫn chưa quyết định.",
+     "parts": [
+      "关于",
+      "结婚，",
+      "他们",
+      "还没",
+      "决定"
+     ],
+     "alt": [
+      "他们关于结婚还没决定"
+     ]
+    },
+    {
+     "id": "guanyu-6",
+     "zh": "对于我来说，汉字很难。",
+     "py": "duì yú wǒ lái shuō, hàn zì hěn nán.",
+     "vi": "Đối với tôi, chữ Hán rất khó.",
+     "need": [
+      "h4-0102"
+     ],
+     "parts": [
+      "对于",
+      "我",
+      "来说，",
+      "汉字",
+      "很难"
+     ],
+     "alt": [
+      "汉字对于我来说很难"
+     ]
+    },
+    {
+     "id": "guanyu-7",
+     "zh": "对于学习，他非常认真。",
+     "py": "duì yú xué xí, tā fēi cháng rèn zhēn.",
+     "vi": "Đối với việc học, anh ấy vô cùng nghiêm túc.",
+     "need": [
+      "h4-0102"
+     ],
+     "parts": [
+      "对于",
+      "学习，",
+      "他",
+      "非常",
+      "认真"
+     ],
+     "alt": [
+      "他对于学习非常认真"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kuaiyao",
+   "title": "Sắp… 快要 / 就要…了",
+   "pattern": "S + 快要 / 就要 + V + 了",
+   "explain": "Việc sắp xảy ra.",
+   "note": "Có thời gian cụ thể thì dùng 就要, không dùng 快要: 明天就要走了.",
+   "examples": [
+    {
+     "zh": "快要下雨了。",
+     "py": "kuài yào xià yǔ le.",
+     "vi": "Sắp mưa rồi."
+    },
+    {
+     "zh": "火车就要开了。",
+     "py": "huǒ chē jiù yào kāi le.",
+     "vi": "Tàu sắp chạy rồi."
+    }
+   ],
+   "sentences": [
+    {
+     "id": "kuaiyao-1",
+     "zh": "天快要黑了。",
+     "py": "tiān kuài yào hēi le.",
+     "vi": "Trời sắp tối rồi.",
+     "parts": [
+      "天",
+      "快要",
+      "黑",
+      "了"
+     ]
+    },
+    {
+     "id": "kuaiyao-2",
+     "zh": "电影马上就要开始了。",
+     "py": "diàn yǐng mǎ shàng jiù yào kāi shǐ le.",
+     "vi": "Phim sắp bắt đầu ngay rồi.",
+     "parts": [
+      "电影",
+      "马上",
+      "就要",
+      "开始了"
+     ]
+    },
+    {
+     "id": "kuaiyao-3",
+     "zh": "我们快要考试了。",
+     "py": "wǒ men kuài yào kǎo shì le.",
+     "vi": "Chúng tôi sắp thi rồi.",
+     "parts": [
+      "我们",
+      "快要",
+      "考试",
+      "了"
+     ]
+    },
+    {
+     "id": "kuaiyao-4",
+     "zh": "春天就要来了。",
+     "py": "chūn tiān jiù yào lái le.",
+     "vi": "Mùa xuân sắp đến rồi.",
+     "parts": [
+      "春天",
+      "就要",
+      "来",
+      "了"
+     ]
+    },
+    {
+     "id": "kuaiyao-5",
+     "zh": "会议马上就要结束了。",
+     "py": "huì yì mǎ shàng jiù yào jié shù le.",
+     "vi": "Cuộc họp sắp kết thúc rồi.",
+     "parts": [
+      "会议",
+      "马上",
+      "就要",
+      "结束了"
+     ]
+    },
+    {
+     "id": "kuaiyao-6",
+     "zh": "姐姐下个月就要结婚了。",
+     "py": "jiě jie xià gè yuè jiù yào jié hūn le.",
+     "vi": "Tháng sau chị tôi kết hôn rồi.",
+     "parts": [
+      "姐姐",
+      "下个月",
+      "就要",
+      "结婚了"
+     ],
+     "alt": [
+      "下个月姐姐就要结婚了"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fuci",
+   "title": "Phó từ đứng trước động từ",
+   "pattern": "S + 从来 / 到底 / 大概 / 重新 / 本来 + V",
+   "explain": "从来不 / 没: chưa bao giờ. 到底: rốt cuộc. 大概: khoảng. 重新: làm lại. 本来: vốn dĩ.",
+   "note": "从来 luôn đi với 不 hoặc 没, đứng trước chúng.",
+   "examples": [
+    {
+     "zh": "他从来不迟到。",
+     "py": "tā cóng lái bù chí dào.",
+     "vi": "Anh ấy không bao giờ đến muộn.",
+     "need": [
+      "h4-0060"
+     ]
+    },
+    {
+     "zh": "你到底想去哪儿？",
+     "py": "nǐ dào dǐ xiǎng qù nǎr?",
+     "vi": "Rốt cuộc bạn muốn đi đâu?",
+     "need": [
+      "h4-0081"
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "id": "fuci-1",
+     "zh": "我爸爸从来不抽烟。",
+     "py": "wǒ bà ba cóng lái bù chōu yān.",
+     "vi": "Bố tôi không bao giờ hút thuốc.",
+     "need": [
+      "h4-0051",
+      "h4-0060"
+     ],
+     "parts": [
+      "我爸爸",
+      "从来",
+      "不",
+      "抽烟"
+     ]
+    },
+    {
+     "id": "fuci-2",
+     "zh": "你到底想买什么？",
+     "py": "nǐ dào dǐ xiǎng mǎi shén me?",
+     "vi": "Rốt cuộc bạn muốn mua gì?",
+     "need": [
+      "h4-0081"
+     ],
+     "parts": [
+      "你",
+      "到底",
+      "想",
+      "买什么"
+     ],
+     "alt": [
+      "到底你想买什么"
+     ]
+    },
+    {
+     "id": "fuci-3",
+     "zh": "从这儿到学校大概要二十分钟。",
+     "py": "cóng zhèr dào xué xiào dà gài yào èr shí fēn zhōng.",
+     "vi": "Từ đây đến trường mất khoảng hai mươi phút.",
+     "need": [
+      "h4-0071"
+     ],
+     "parts": [
+      "从这儿到学校",
+      "大概",
+      "要",
+      "二十分钟"
+     ]
+    },
+    {
+     "id": "fuci-4",
+     "zh": "请你重新写一遍。",
+     "py": "qǐng nǐ chóng xīn xiě yí biàn.",
+     "vi": "Bạn hãy viết lại một lượt.",
+     "need": [
+      "h4-0019",
+      "h4-0050"
+     ],
+     "parts": [
+      "请",
+      "你",
+      "重新",
+      "写一遍"
+     ]
+    },
+    {
+     "id": "fuci-5",
+     "zh": "我本来想去跑步的。",
+     "py": "wǒ běn lái xiǎng qù pǎo bù de.",
+     "vi": "Tôi vốn định đi chạy bộ.",
+     "need": [
+      "h4-0015"
+     ],
+     "parts": [
+      "我",
+      "本来",
+      "想",
+      "去跑步的"
+     ],
+     "alt": [
+      "本来我想去跑步的"
+     ]
+    },
+    {
+     "id": "fuci-6",
+     "zh": "他跟他哥哥差不多一样高。",
+     "py": "tā gēn tā gē ge chà bù duō yí yàng gāo.",
+     "vi": "Anh ấy cao gần bằng anh trai mình.",
+     "need": [
+      "h4-0039"
+     ],
+     "parts": [
+      "他",
+      "跟他哥哥",
+      "差不多",
+      "一样高"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "duoshao",
+   "title": "Nên nhiều, nên ít 多 / 少 + V",
+   "pattern": "(应该 / 要) + 多 / 少 + V + O",
+   "explain": "Khuyên làm nhiều hoặc ít việc gì.",
+   "note": "多, 少 đứng trước động từ: 多喝水, không nói 喝多水.",
+   "examples": [
+    {
+     "zh": "你要多喝水。",
+     "py": "nǐ yào duō hē shuǐ.",
+     "vi": "Bạn phải uống nhiều nước."
+    },
+    {
+     "zh": "晚上要少吃东西。",
+     "py": "wǎn shang yào shǎo chī dōng xi.",
+     "vi": "Buổi tối nên ăn ít thôi."
+    }
+   ],
+   "sentences": [
+    {
+     "id": "duoshao-1",
+     "zh": "感冒的时候应该多喝水。",
+     "py": "gǎn mào de shí hou yīng gāi duō hē shuǐ.",
+     "vi": "Khi bị cảm nên uống nhiều nước.",
+     "parts": [
+      "感冒的时候",
+      "应该",
+      "多",
+      "喝水"
+     ]
+    },
+    {
+     "id": "duoshao-2",
+     "zh": "孩子们应该多吃水果。",
+     "py": "hái zi men yīng gāi duō chī shuǐ guǒ.",
+     "vi": "Trẻ con nên ăn nhiều hoa quả.",
+     "parts": [
+      "孩子们",
+      "应该",
+      "多",
+      "吃水果"
+     ]
+    },
+    {
+     "id": "duoshao-3",
+     "zh": "要学好汉语，就要多听多说。",
+     "py": "yào xué hǎo Hàn yǔ, jiù yào duō tīng duō shuō.",
+     "vi": "Muốn giỏi tiếng Trung thì phải nghe nhiều nói nhiều.",
+     "parts": [
+      "要学好汉语，",
+      "就要",
+      "多",
+      "听多说"
+     ]
+    },
+    {
+     "id": "duoshao-4",
+     "zh": "医生让他少喝啤酒。",
+     "py": "yī shēng ràng tā shǎo hē pí jiǔ.",
+     "vi": "Bác sĩ bảo anh ấy uống ít bia thôi.",
+     "parts": [
+      "医生",
+      "让他",
+      "少",
+      "喝啤酒"
+     ]
+    },
+    {
+     "id": "duoshao-5",
+     "zh": "爸爸让我多帮助妈妈。",
+     "py": "bà ba ràng wǒ duō bāng zhù mā ma.",
+     "vi": "Bố bảo tôi giúp mẹ nhiều hơn.",
+     "parts": [
+      "爸爸",
+      "让我",
+      "多",
+      "帮助妈妈"
+     ]
+    },
+    {
+     "id": "duoshao-6",
+     "zh": "晚上睡觉前要少玩手机。",
+     "py": "wǎn shang shuì jiào qián yào shǎo wán shǒu jī.",
+     "vi": "Buổi tối trước khi ngủ nên ít chơi điện thoại.",
+     "parts": [
+      "晚上睡觉前",
+      "要",
+      "少",
+      "玩手机"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anzhao",
+   "title": "Theo 按照",
+   "pattern": "S + 按照 + quy định / yêu cầu / kế hoạch + V",
+   "explain": "Làm việc dựa theo một yêu cầu, quy định, kế hoạch.",
+   "note": "Cụm 按照… đứng trước động từ.",
+   "examples": [
+    {
+     "zh": "请按照老师说的做。",
+     "py": "qǐng àn zhào lǎo shī shuō de zuò.",
+     "vi": "Hãy làm theo lời thầy nói.",
+     "need": [
+      "h4-0005"
+     ]
+    },
+    {
+     "zh": "我们按照要求做完了。",
+     "py": "wǒ men àn zhào yāo qiú zuò wán le.",
+     "vi": "Chúng tôi làm xong theo yêu cầu.",
+     "need": [
+      "h4-0005"
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "id": "anzhao-1",
+     "zh": "请按照老师的要求完成作业。",
+     "py": "qǐng àn zhào lǎo shī de yāo qiú wán chéng zuò yè.",
+     "vi": "Hãy hoàn thành bài tập theo yêu cầu của thầy.",
+     "need": [
+      "h4-0005"
+     ],
+     "parts": [
+      "请",
+      "按照",
+      "老师的要求",
+      "完成作业"
+     ]
+    },
+    {
+     "id": "anzhao-2",
+     "zh": "她每天按照医生的要求吃药。",
+     "py": "tā měi tiān àn zhào yī shēng de yāo qiú chī yào.",
+     "vi": "Hằng ngày cô ấy uống thuốc theo yêu cầu của bác sĩ.",
+     "need": [
+      "h4-0005"
+     ],
+     "parts": [
+      "她",
+      "每天",
+      "按照",
+      "医生的要求",
+      "吃药"
+     ],
+     "alt": [
+      "每天她按照医生的要求吃药",
+      "按照医生的要求她每天吃药"
+     ]
+    },
+    {
+     "id": "anzhao-3",
+     "zh": "我们按照经理的安排开始工作。",
+     "py": "wǒ men àn zhào jīng lǐ de ān pái kāi shǐ gōng zuò.",
+     "vi": "Chúng tôi bắt đầu làm việc theo sắp xếp của giám đốc.",
+     "need": [
+      "h4-0002",
+      "h4-0005"
+     ],
+     "parts": [
+      "我们",
+      "按照",
+      "经理的安排",
+      "开始工作"
+     ],
+     "alt": [
+      "按照经理的安排我们开始工作"
+     ]
+    },
+    {
+     "id": "anzhao-4",
+     "zh": "大家都要按照学校的规定做。",
+     "py": "dà jiā dōu yào àn zhào xué xiào de guī dìng zuò.",
+     "vi": "Mọi người đều phải làm theo quy định của trường.",
+     "need": [
+      "h4-0005",
+      "h4-0159"
+     ],
+     "parts": [
+      "大家",
+      "都要",
+      "按照",
+      "学校的规定",
+      "做"
+     ],
+     "alt": [
+      "按照学校的规定大家都要做"
+     ]
+    },
+    {
+     "id": "anzhao-5",
+     "zh": "他们按照计划去了上海。",
+     "py": "tā men àn zhào jì huà qù le Shàng hǎi.",
+     "vi": "Họ đi Thượng Hải theo kế hoạch.",
+     "need": [
+      "h4-0005",
+      "h4-0192"
+     ],
+     "parts": [
+      "他们",
+      "按照",
+      "计划",
+      "去了上海"
+     ],
+     "alt": [
+      "按照计划他们去了上海"
+     ]
+    },
+    {
+     "id": "anzhao-6",
+     "zh": "请按照这个顺序排列词语。",
+     "py": "qǐng àn zhào zhè ge shùn xù pái liè cí yǔ.",
+     "vi": "Hãy sắp xếp các từ theo thứ tự này.",
+     "need": [
+      "h4-0005",
+      "h4-0059",
+      "h4-0322",
+      "h4-0407"
+     ],
+     "parts": [
+      "请",
+      "按照",
+      "这个顺序",
+      "排列",
+      "词语"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "buguan",
+   "title": "Bất kể… đều… 不管 / 无论…都…",
+   "pattern": "不管 / 无论 A (dạng hỏi)，(chủ ngữ) 都 B",
+   "explain": "Điều kiện nào kết quả cũng không đổi.",
+   "note": "Vế đầu phải có dạng hỏi: 多…, 什么, 谁, A 不 A.",
+   "examples": [
+    {
+     "zh": "不管是谁，都要买票。",
+     "py": "bù guǎn shì shéi, dōu yào mǎi piào.",
+     "vi": "Bất kể là ai cũng phải mua vé.",
+     "need": [
+      "h4-0029"
+     ]
+    },
+    {
+     "zh": "不管多累，他都去跑步。",
+     "py": "bù guǎn duō lèi, tā dōu qù pǎo bù.",
+     "vi": "Mệt mấy anh ấy cũng đi chạy bộ.",
+     "need": [
+      "h4-0029"
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "id": "buguan-1",
+     "zh": "不管天气怎么样，我都要去。",
+     "py": "bù guǎn tiān qì zěn me yàng, wǒ dōu yào qù.",
+     "vi": "Dù thời tiết thế nào tôi cũng đi.",
+     "need": [
+      "h4-0029"
+     ],
+     "parts": [
+      "不管",
+      "天气怎么样，",
+      "我",
+      "都要去"
+     ],
+     "alt": [
+      "我不管天气怎么样都要去"
+     ]
+    },
+    {
+     "id": "buguan-2",
+     "zh": "不管多忙，他都给妈妈打电话。",
+     "py": "bù guǎn duō máng, tā dōu gěi mā ma dǎ diàn huà.",
+     "vi": "Bận mấy anh ấy cũng gọi cho mẹ.",
+     "need": [
+      "h4-0029"
+     ],
+     "parts": [
+      "不管",
+      "多忙，",
+      "他",
+      "都给妈妈打电话"
+     ],
+     "alt": [
+      "他不管多忙都给妈妈打电话"
+     ]
+    },
+    {
+     "id": "buguan-3",
+     "zh": "不管你喜欢不喜欢，都要学习。",
+     "py": "bù guǎn nǐ xǐ huan bù xǐ huan, dōu yào xué xí.",
+     "vi": "Dù thích hay không cũng phải học.",
+     "need": [
+      "h4-0029"
+     ],
+     "parts": [
+      "不管",
+      "你喜欢不喜欢，",
+      "都",
+      "要学习"
+     ]
+    },
+    {
+     "id": "buguan-4",
+     "zh": "不管做什么工作，她都很认真。",
+     "py": "bù guǎn zuò shén me gōng zuò, tā dōu hěn rèn zhēn.",
+     "vi": "Dù làm việc gì cô ấy cũng rất nghiêm túc.",
+     "need": [
+      "h4-0029"
+     ],
+     "parts": [
+      "不管",
+      "做什么工作，",
+      "她",
+      "都",
+      "很认真"
+     ],
+     "alt": [
+      "她不管做什么工作都很认真"
+     ]
+    },
+    {
+     "id": "buguan-5",
+     "zh": "不管大家怎么说，我都相信你。",
+     "py": "bù guǎn dà jiā zěn me shuō, wǒ dōu xiāng xìn nǐ.",
+     "vi": "Dù mọi người nói gì tôi cũng tin bạn.",
+     "need": [
+      "h4-0029"
+     ],
+     "parts": [
+      "不管",
+      "大家",
+      "怎么说，",
+      "我",
+      "都",
+      "相信你"
+     ],
+     "alt": [
+      "我不管大家怎么说都相信你"
+     ]
+    },
+    {
+     "id": "buguan-6",
+     "zh": "无论遇到什么问题，他都不害怕。",
+     "py": "wú lùn yù dào shén me wèn tí, tā dōu bú hài pà.",
+     "vi": "Dù gặp vấn đề gì anh ấy cũng không sợ.",
+     "need": [
+      "h4-0458"
+     ],
+     "parts": [
+      "无论",
+      "遇到",
+      "什么问题，",
+      "他",
+      "都不害怕"
+     ],
+     "alt": [
+      "他无论遇到什么问题都不害怕"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "budebu",
+   "title": "Đành phải 不得不",
+   "pattern": "S + 不得不 + V",
+   "explain": "Buộc phải làm, không còn cách khác.",
+   "note": "不得不 đứng ngay trước động từ, sau chủ ngữ.",
+   "examples": [
+    {
+     "zh": "下大雨了，我们不得不回家。",
+     "py": "xià dà yǔ le, wǒ men bù dé bù huí jiā.",
+     "vi": "Mưa to, chúng tôi đành về nhà.",
+     "need": [
+      "h4-0028"
+     ]
+    },
+    {
+     "zh": "太晚了，我不得不走了。",
+     "py": "tài wǎn le, wǒ bù dé bù zǒu le.",
+     "vi": "Muộn quá rồi, tôi đành phải đi thôi.",
+     "need": [
+      "h4-0028"
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "id": "budebu-1",
+     "zh": "因为没有公共汽车了，我不得不走路回家。",
+     "py": "yīn wèi méi yǒu gōng gòng qì chē le, wǒ bù dé bù zǒu lù huí jiā.",
+     "vi": "Vì hết xe buýt, tôi đành đi bộ về.",
+     "need": [
+      "h4-0028"
+     ],
+     "parts": [
+      "因为没有公共汽车了，",
+      "我",
+      "不得不",
+      "走路回家"
+     ]
+    },
+    {
+     "id": "budebu-2",
+     "zh": "他病了，不得不在家休息。",
+     "py": "tā bìng le, bù dé bú zài jiā xiū xi.",
+     "vi": "Anh ấy ốm, đành nghỉ ở nhà.",
+     "need": [
+      "h4-0028"
+     ],
+     "parts": [
+      "他病了，",
+      "不得不",
+      "在家",
+      "休息"
+     ]
+    },
+    {
+     "id": "budebu-3",
+     "zh": "票卖完了，我们不得不明天再来。",
+     "py": "piào mài wán le, wǒ men bù dé bù míng tiān zài lái.",
+     "vi": "Vé bán hết rồi, chúng tôi đành mai quay lại.",
+     "need": [
+      "h4-0028"
+     ],
+     "parts": [
+      "票卖完了，",
+      "我们",
+      "不得不",
+      "明天再来"
+     ]
+    },
+    {
+     "id": "budebu-4",
+     "zh": "为了照顾孩子，她不得不离开公司。",
+     "py": "wèi le zhào gu hái zi, tā bù dé bù lí kāi gōng sī.",
+     "vi": "Để chăm con, cô ấy đành rời công ty.",
+     "need": [
+      "h4-0028"
+     ],
+     "parts": [
+      "为了",
+      "照顾孩子，",
+      "她",
+      "不得不",
+      "离开公司"
+     ],
+     "alt": [
+      "她为了照顾孩子不得不离开公司"
+     ]
+    },
+    {
+     "id": "budebu-5",
+     "zh": "电梯坏了，我不得不走上六楼。",
+     "py": "diàn tī huài le, wǒ bù dé bù zǒu shàng liù lóu.",
+     "vi": "Thang máy hỏng, tôi đành đi bộ lên tầng sáu.",
+     "need": [
+      "h4-0028"
+     ],
+     "parts": [
+      "电梯坏了，",
+      "我",
+      "不得不",
+      "走上",
+      "六楼"
+     ]
+    },
+    {
+     "id": "budebu-6",
+     "zh": "手机坏了，他不得不再买一个。",
+     "py": "shǒu jī huài le, tā bù dé bú zài mǎi yí gè.",
+     "vi": "Điện thoại hỏng, anh ấy đành mua cái khác.",
+     "need": [
+      "h4-0028"
+     ],
+     "parts": [
+      "手机坏了，",
+      "他",
+      "不得不",
+      "再买",
+      "一个"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jiran",
+   "title": "Đã… thì… 既然…就…",
+   "pattern": "既然 A，(chủ ngữ) 就 B",
+   "explain": "A là việc đã rồi, đã biết; từ đó đi đến B.",
+   "note": "Khác 如果: 既然 nói việc đã đúng, không phải giả thiết.",
+   "examples": [
+    {
+     "zh": "既然你来了，就一起吃饭吧。",
+     "py": "jì rán nǐ lái le, jiù yì qǐ chī fàn ba.",
+     "vi": "Đã đến rồi thì cùng ăn cơm nhé.",
+     "need": [
+      "h4-0195"
+     ]
+    },
+    {
+     "zh": "既然你累了，我们就休息吧。",
+     "py": "jì rán nǐ lèi le, wǒ men jiù xiū xi ba.",
+     "vi": "Bạn đã mệt thì chúng ta nghỉ nhé.",
+     "need": [
+      "h4-0195"
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "id": "jiran-1",
+     "zh": "既然你已经决定了，就别后悔。",
+     "py": "jì rán nǐ yǐ jīng jué dìng le, jiù bié hòu huǐ.",
+     "vi": "Bạn đã quyết định rồi thì đừng hối hận.",
+     "need": [
+      "h4-0175",
+      "h4-0195"
+     ],
+     "parts": [
+      "既然",
+      "你",
+      "已经决定了，",
+      "就",
+      "别后悔"
+     ],
+     "alt": [
+      "你既然已经决定了就别后悔"
+     ]
+    },
+    {
+     "id": "jiran-2",
+     "zh": "既然下雨了，我们就别出去了。",
+     "py": "jì rán xià yǔ le, wǒ men jiù bié chū qù le.",
+     "vi": "Đã mưa rồi thì chúng ta đừng ra ngoài nữa.",
+     "need": [
+      "h4-0195"
+     ],
+     "parts": [
+      "既然",
+      "下雨了，",
+      "我们",
+      "就",
+      "别出去了"
+     ]
+    },
+    {
+     "id": "jiran-3",
+     "zh": "既然你不舒服，就回家休息吧。",
+     "py": "jì rán nǐ bù shū fu, jiù huí jiā xiū xi ba.",
+     "vi": "Bạn đã không khỏe thì về nhà nghỉ đi.",
+     "need": [
+      "h4-0195"
+     ],
+     "parts": [
+      "既然",
+      "你",
+      "不舒服，",
+      "就",
+      "回家休息吧"
+     ],
+     "alt": [
+      "你既然不舒服就回家休息吧"
+     ]
+    },
+    {
+     "id": "jiran-4",
+     "zh": "既然大家都同意，我们就这么做吧。",
+     "py": "jì rán dà jiā dōu tóng yì, wǒ men jiù zhè me zuò ba.",
+     "vi": "Mọi người đã đồng ý thì chúng ta làm thế nhé.",
+     "need": [
+      "h4-0195"
+     ],
+     "parts": [
+      "既然",
+      "大家都同意，",
+      "我们",
+      "就",
+      "这么做吧"
+     ]
+    },
+    {
+     "id": "jiran-5",
+     "zh": "既然票这么贵，我们就不去了。",
+     "py": "jì rán piào zhè me guì, wǒ men jiù bú qù le.",
+     "vi": "Vé đã đắt thế thì chúng ta không đi nữa.",
+     "need": [
+      "h4-0195"
+     ],
+     "parts": [
+      "既然",
+      "票",
+      "这么贵，",
+      "我们",
+      "就",
+      "不去了"
+     ]
+    },
+    {
+     "id": "jiran-6",
+     "zh": "既然你喜欢她，就告诉她吧。",
+     "py": "jì rán nǐ xǐ huan tā, jiù gào sù tā ba.",
+     "vi": "Bạn đã thích cô ấy thì nói với cô ấy đi.",
+     "need": [
+      "h4-0195"
+     ],
+     "parts": [
+      "既然",
+      "你",
+      "喜欢她，",
+      "就",
+      "告诉她吧"
+     ],
+     "alt": [
+      "你既然喜欢她就告诉她吧"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fouze",
+   "title": "Nếu không thì… 否则",
+   "pattern": "A，否则 B",
+   "explain": "Phải làm A; không làm thì xảy ra B.",
+   "note": "否则 đứng đầu vế sau.",
+   "examples": [
+    {
+     "zh": "快走吧，否则要迟到了。",
+     "py": "kuài zǒu ba, fǒu zé yào chí dào le.",
+     "vi": "Đi nhanh lên, không thì muộn mất.",
+     "need": [
+      "h4-0120"
+     ]
+    },
+    {
+     "zh": "你要多穿衣服，否则会感冒。",
+     "py": "nǐ yào duō chuān yī fu, fǒu zé huì gǎn mào.",
+     "vi": "Bạn phải mặc nhiều áo vào, không thì cảm đấy.",
+     "need": [
+      "h4-0120"
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "id": "fouze-1",
+     "zh": "你应该早一点儿睡觉，否则明天会很累。",
+     "py": "nǐ yīng gāi zǎo yì diǎnr shuì jiào, fǒu zé míng tiān huì hěn lèi.",
+     "vi": "Bạn nên ngủ sớm, không thì mai sẽ rất mệt.",
+     "need": [
+      "h4-0120"
+     ],
+     "parts": [
+      "你",
+      "应该",
+      "早一点儿睡觉，",
+      "否则",
+      "明天会很累"
+     ]
+    },
+    {
+     "id": "fouze-2",
+     "zh": "多穿一点儿衣服，否则会生病的。",
+     "py": "duō chuān yì diǎnr yī fu, fǒu zé huì shēng bìng de.",
+     "vi": "Mặc thêm áo vào, không thì ốm đấy.",
+     "need": [
+      "h4-0120"
+     ],
+     "parts": [
+      "多穿",
+      "一点儿衣服，",
+      "否则",
+      "会",
+      "生病的"
+     ]
+    },
+    {
+     "id": "fouze-3",
+     "zh": "我们快走吧，否则来不及了。",
+     "py": "wǒ men kuài zǒu ba, fǒu zé lái bù jí le.",
+     "vi": "Chúng ta đi nhanh thôi, không thì không kịp mất.",
+     "need": [
+      "h4-0120",
+      "h4-0269"
+     ],
+     "parts": [
+      "我们",
+      "快",
+      "走吧，",
+      "否则",
+      "来不及了"
+     ]
+    },
+    {
+     "id": "fouze-4",
+     "zh": "你必须先报名，否则不能参加。",
+     "py": "nǐ bì xū xiān bào míng, fǒu zé bù néng cān jiā.",
+     "vi": "Bạn phải đăng ký trước, không thì không được tham gia.",
+     "need": [
+      "h4-0011",
+      "h4-0120"
+     ],
+     "parts": [
+      "你",
+      "必须",
+      "先报名，",
+      "否则",
+      "不能参加"
+     ]
+    },
+    {
+     "id": "fouze-5",
+     "zh": "出门时要带上地图，否则会迷路。",
+     "py": "chū mén shí yào dài shàng dì tú, fǒu zé huì mí lù.",
+     "vi": "Ra ngoài phải mang bản đồ, không thì lạc đường.",
+     "need": [
+      "h4-0120",
+      "h4-0304"
+     ],
+     "parts": [
+      "出门时",
+      "要",
+      "带上地图，",
+      "否则",
+      "会迷路"
+     ]
+    },
+    {
+     "id": "fouze-6",
+     "zh": "一定要认真检查，否则很容易出错。",
+     "py": "yí dìng yào rèn zhēn jiǎn chá, fǒu zé hěn róng yì chū cuò.",
+     "vi": "Nhất định phải kiểm tra kỹ, không thì rất dễ sai.",
+     "need": [
+      "h4-0120"
+     ],
+     "parts": [
+      "一定",
+      "要",
+      "认真检查，",
+      "否则",
+      "很容易出错"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lian",
+   "title": "Đến cả… cũng… 连…都 / 也…",
+   "pattern": "连 + thứ bất ngờ + 都 / 也 + V",
+   "explain": "Nhấn mạnh trường hợp khó tin nhất.",
+   "note": "Thứ được nhấn đứng ngay sau 连, động từ đứng sau 都 / 也.",
+   "examples": [
+    {
+     "zh": "他连饭也不吃。",
+     "py": "tā lián fàn yě bù chī.",
+     "vi": "Đến cơm anh ấy cũng không ăn.",
+     "need": [
+      "h4-0286"
+     ]
+    },
+    {
+     "zh": "这么简单的字，连小孩子都认识。",
+     "py": "zhè me jiǎn dān de zì, lián xiǎo hái zi dōu rèn shi.",
+     "vi": "Chữ đơn giản thế này đến trẻ con cũng biết.",
+     "need": [
+      "h4-0286"
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "id": "lian-1",
+     "zh": "他连自己的名字都不会写。",
+     "py": "tā lián zì jǐ de míng zi dōu bú huì xiě.",
+     "vi": "Đến tên mình nó cũng không biết viết.",
+     "need": [
+      "h4-0286"
+     ],
+     "parts": [
+      "他",
+      "连",
+      "自己的名字",
+      "都不会写"
+     ]
+    },
+    {
+     "id": "lian-2",
+     "zh": "我忙得连饭都没吃。",
+     "py": "wǒ máng de lián fàn dōu méi chī.",
+     "vi": "Tôi bận đến cơm cũng chưa ăn.",
+     "need": [
+      "h4-0085",
+      "h4-0286"
+     ],
+     "parts": [
+      "我忙得",
+      "连",
+      "饭",
+      "都没吃"
+     ]
+    },
+    {
+     "id": "lian-3",
+     "zh": "这个字连老师也不认识。",
+     "py": "zhè ge zì lián lǎo shī yě bú rèn shi.",
+     "vi": "Chữ này đến thầy giáo cũng không biết.",
+     "need": [
+      "h4-0286"
+     ],
+     "parts": [
+      "这个字",
+      "连",
+      "老师",
+      "也不认识"
+     ]
+    },
+    {
+     "id": "lian-4",
+     "zh": "她连一句汉语也不会说。",
+     "py": "tā lián yí jù Hàn yǔ yě bú huì shuō.",
+     "vi": "Đến một câu tiếng Trung cô ấy cũng không biết nói.",
+     "need": [
+      "h4-0286"
+     ],
+     "parts": [
+      "她",
+      "连",
+      "一句汉语",
+      "也",
+      "不会说"
+     ]
+    },
+    {
+     "id": "lian-5",
+     "zh": "这件事连他妻子都不知道。",
+     "py": "zhè jiàn shì lián tā qī zi dōu bù zhī dào.",
+     "vi": "Chuyện này đến vợ anh ấy cũng không biết.",
+     "need": [
+      "h4-0286"
+     ],
+     "parts": [
+      "这件事",
+      "连",
+      "他妻子",
+      "都",
+      "不知道"
+     ]
+    },
+    {
+     "id": "lian-6",
+     "zh": "他连周末也要工作。",
+     "py": "tā lián zhōu mò yě yào gōng zuò.",
+     "vi": "Đến cuối tuần anh ấy cũng phải làm việc.",
+     "need": [
+      "h4-0286"
+     ],
+     "parts": [
+      "他",
+      "连",
+      "周末",
+      "也",
+      "要工作"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jishi",
+   "title": "Cho dù… cũng… 即使…也…",
+   "pattern": "即使 A，(chủ ngữ) 也 B",
+   "explain": "Giả thiết nhượng bộ: kể cả khi A xảy ra, B vẫn không đổi.",
+   "note": "即使 đi với 也, đứng sau chủ ngữ của vế sau.",
+   "examples": [
+    {
+     "zh": "即使明天下雨，我也去。",
+     "py": "jí shǐ míng tiān xià yǔ, wǒ yě qù.",
+     "vi": "Dù mai có mưa tôi cũng đi.",
+     "need": [
+      "h4-0191"
+     ]
+    },
+    {
+     "zh": "即使再忙，也要吃饭。",
+     "py": "jí shǐ zài máng, yě yào chī fàn.",
+     "vi": "Dù bận nữa cũng phải ăn cơm.",
+     "need": [
+      "h4-0191"
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "id": "jishi-1",
+     "zh": "即使下雨，我们也要去。",
+     "py": "jí shǐ xià yǔ, wǒ men yě yào qù.",
+     "vi": "Kể cả mưa chúng tôi cũng đi.",
+     "need": [
+      "h4-0191"
+     ],
+     "parts": [
+      "即使",
+      "下雨，",
+      "我们",
+      "也要去"
+     ],
+     "alt": [
+      "我们即使下雨也要去"
+     ]
+    },
+    {
+     "id": "jishi-2",
+     "zh": "即使很累，他也每天学习汉语。",
+     "py": "jí shǐ hěn lèi, tā yě měi tiān xué xí Hàn yǔ.",
+     "vi": "Dù rất mệt anh ấy vẫn học tiếng Trung mỗi ngày.",
+     "need": [
+      "h4-0191"
+     ],
+     "parts": [
+      "即使",
+      "很累，",
+      "他",
+      "也每天学习汉语"
+     ],
+     "alt": [
+      "他即使很累也每天学习汉语"
+     ]
+    },
+    {
+     "id": "jishi-3",
+     "zh": "即使你不说，我也知道。",
+     "py": "jí shǐ nǐ bù shuō, wǒ yě zhī dào.",
+     "vi": "Dù bạn không nói tôi cũng biết.",
+     "need": [
+      "h4-0191"
+     ],
+     "parts": [
+      "即使",
+      "你不说，",
+      "我",
+      "也",
+      "知道"
+     ]
+    },
+    {
+     "id": "jishi-4",
+     "zh": "即使失败了，也不要放弃。",
+     "py": "jí shǐ shī bài le, yě bú yào fàng qì.",
+     "vi": "Dù thất bại cũng đừng bỏ cuộc.",
+     "need": [
+      "h4-0115",
+      "h4-0191",
+      "h4-0380"
+     ],
+     "parts": [
+      "即使",
+      "失败了，",
+      "也",
+      "不要",
+      "放弃"
+     ]
+    },
+    {
+     "id": "jishi-5",
+     "zh": "即使没有人帮忙，她也能完成。",
+     "py": "jí shǐ méi yǒu rén bāng máng, tā yě néng wán chéng.",
+     "vi": "Dù không ai giúp cô ấy cũng hoàn thành được.",
+     "need": [
+      "h4-0191"
+     ],
+     "parts": [
+      "即使",
+      "没有人帮忙，",
+      "她",
+      "也",
+      "能完成"
+     ]
+    },
+    {
+     "id": "jishi-6",
+     "zh": "即使工作再忙，也要注意身体。",
+     "py": "jí shǐ gōng zuò zài máng, yě yào zhù yì shēn tǐ.",
+     "vi": "Công việc có bận đến mấy cũng phải giữ sức khỏe.",
+     "need": [
+      "h4-0191"
+     ],
+     "parts": [
+      "即使",
+      "工作",
+      "再忙，",
+      "也要",
+      "注意身体"
+     ],
+     "alt": [
+      "工作即使再忙也要注意身体"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jinguan",
+   "title": "Mặc dù 尽管…还是 / 但是…",
+   "pattern": "尽管 A，(chủ ngữ) 还是 B",
+   "explain": "Giống 虽然: A là việc có thật, B vẫn xảy ra.",
+   "note": "还是 đứng sau chủ ngữ của vế sau; 但是 đứng trước chủ ngữ.",
+   "examples": [
+    {
+     "zh": "尽管很累，他还是来了。",
+     "py": "jǐn guǎn hěn lèi, tā hái shi lái le.",
+     "vi": "Mặc dù rất mệt anh ấy vẫn đến.",
+     "need": [
+      "h4-0225"
+     ]
+    },
+    {
+     "zh": "尽管下雨，比赛还是开始了。",
+     "py": "jǐn guǎn xià yǔ, bǐ sài hái shi kāi shǐ le.",
+     "vi": "Mặc dù mưa, trận đấu vẫn bắt đầu.",
+     "need": [
+      "h4-0225"
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "id": "jinguan-1",
+     "zh": "尽管外面下着雪，他还是去跑步了。",
+     "py": "jǐn guǎn wài miàn xià zhe xuě, tā hái shi qù pǎo bù le.",
+     "vi": "Mặc dù bên ngoài tuyết đang rơi, anh ấy vẫn đi chạy.",
+     "need": [
+      "h4-0225"
+     ],
+     "parts": [
+      "尽管",
+      "外面下着雪，",
+      "他",
+      "还是",
+      "去跑步了"
+     ],
+     "alt": [
+      "他尽管外面下着雪还是去跑步了"
+     ]
+    },
+    {
+     "id": "jinguan-2",
+     "zh": "尽管工作很忙，她还是每天学习。",
+     "py": "jǐn guǎn gōng zuò hěn máng, tā hái shi měi tiān xué xí.",
+     "vi": "Mặc dù công việc bận, cô ấy vẫn học mỗi ngày.",
+     "need": [
+      "h4-0225"
+     ],
+     "parts": [
+      "尽管",
+      "工作很忙，",
+      "她",
+      "还是",
+      "每天学习"
+     ]
+    },
+    {
+     "id": "jinguan-3",
+     "zh": "尽管这件衣服很贵，我还是买了。",
+     "py": "jǐn guǎn zhè jiàn yī fu hěn guì, wǒ hái shi mǎi le.",
+     "vi": "Mặc dù cái áo này đắt, tôi vẫn mua.",
+     "need": [
+      "h4-0225"
+     ],
+     "parts": [
+      "尽管",
+      "这件衣服",
+      "很贵，",
+      "我",
+      "还是",
+      "买了"
+     ],
+     "alt": [
+      "这件衣服尽管很贵我还是买了"
+     ]
+    },
+    {
+     "id": "jinguan-4",
+     "zh": "尽管他很努力，但是没有成功。",
+     "py": "jǐn guǎn tā hěn nǔ lì, dàn shì méi yǒu chéng gōng.",
+     "vi": "Mặc dù rất cố gắng nhưng anh ấy không thành công.",
+     "need": [
+      "h4-0045",
+      "h4-0225"
+     ],
+     "parts": [
+      "尽管",
+      "他",
+      "很努力，",
+      "但是",
+      "没有成功"
+     ],
+     "alt": [
+      "他尽管很努力但是没有成功"
+     ]
+    },
+    {
+     "id": "jinguan-5",
+     "zh": "尽管题很难，大家还是做完了。",
+     "py": "jǐn guǎn tí hěn nán, dà jiā hái shi zuò wán le.",
+     "vi": "Mặc dù đề khó, mọi người vẫn làm xong.",
+     "need": [
+      "h4-0225"
+     ],
+     "parts": [
+      "尽管",
+      "题很难，",
+      "大家",
+      "还是",
+      "做完了"
+     ]
+    },
+    {
+     "id": "jinguan-6",
+     "zh": "尽管我解释了很多次，他还是不明白。",
+     "py": "jǐn guǎn wǒ jiě shì le hěn duō cì, tā hái shi bù míng bai.",
+     "vi": "Mặc dù tôi đã giải thích nhiều lần, anh ấy vẫn không hiểu.",
+     "need": [
+      "h4-0224",
+      "h4-0225"
+     ],
+     "parts": [
+      "尽管",
+      "我",
+      "解释了很多次，",
+      "他",
+      "还是",
+      "不明白"
+     ],
+     "alt": [
+      "我尽管解释了很多次他还是不明白"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "laideji",
+   "title": "Kịp / không kịp 来得及 / 来不及",
+   "pattern": "(S) + 来得及 / 来不及 + V",
+   "explain": "Còn đủ hay không đủ thời gian làm việc gì.",
+   "note": "Đứng trước động từ. Cuối câu \"không kịp nữa rồi\" thêm 了.",
+   "examples": [
+    {
+     "zh": "现在去还来得及。",
+     "py": "xiàn zài qù hái lái de jí.",
+     "vi": "Bây giờ đi vẫn kịp.",
+     "need": [
+      "h4-0270"
+     ]
+    },
+    {
+     "zh": "来不及了，我们快走吧。",
+     "py": "lái bù jí le, wǒ men kuài zǒu ba.",
+     "vi": "Không kịp mất, chúng ta đi nhanh thôi.",
+     "need": [
+      "h4-0269"
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "id": "laideji-1",
+     "zh": "我们现在出发还来得及。",
+     "py": "wǒ men xiàn zài chū fā hái lái de jí.",
+     "vi": "Bây giờ chúng ta xuất phát vẫn kịp.",
+     "need": [
+      "h4-0053",
+      "h4-0270"
+     ],
+     "parts": [
+      "我们",
+      "现在",
+      "出发",
+      "还",
+      "来得及"
+     ],
+     "alt": [
+      "现在我们出发还来得及"
+     ]
+    },
+    {
+     "id": "laideji-2",
+     "zh": "我今天来不及吃早饭了。",
+     "py": "wǒ jīn tiān lái bù jí chī zǎo fàn le.",
+     "vi": "Hôm nay tôi không kịp ăn sáng rồi.",
+     "need": [
+      "h4-0269"
+     ],
+     "parts": [
+      "我",
+      "今天",
+      "来不及",
+      "吃早饭了"
+     ],
+     "alt": [
+      "今天我来不及吃早饭了"
+     ]
+    },
+    {
+     "id": "laideji-3",
+     "zh": "别着急，我们还来得及。",
+     "py": "bié zháo jí, wǒ men hái lái de jí.",
+     "vi": "Đừng vội, chúng ta vẫn kịp.",
+     "need": [
+      "h4-0270"
+     ],
+     "parts": [
+      "别着急，",
+      "我们",
+      "还",
+      "来得及"
+     ],
+     "alt": [
+      "我们还来得及别着急"
+     ]
+    },
+    {
+     "id": "laideji-4",
+     "zh": "时间太短，我来不及复习。",
+     "py": "shí jiān tài duǎn, wǒ lái bù jí fù xí.",
+     "vi": "Thời gian ngắn quá, tôi không kịp ôn tập.",
+     "need": [
+      "h4-0269"
+     ],
+     "parts": [
+      "时间太短，",
+      "我",
+      "来不及",
+      "复习"
+     ]
+    },
+    {
+     "id": "laideji-5",
+     "zh": "他来不及说再见，就走了。",
+     "py": "tā lái bù jí shuō zài jiàn, jiù zǒu le.",
+     "vi": "Anh ấy chưa kịp chào tạm biệt đã đi rồi.",
+     "need": [
+      "h4-0269"
+     ],
+     "parts": [
+      "他",
+      "来不及",
+      "说再见，",
+      "就",
+      "走了"
+     ]
+    },
+    {
+     "id": "laideji-6",
+     "zh": "火车快要开了，现在买票来不及了。",
+     "py": "huǒ chē kuài yào kāi le, xiàn zài mǎi piào lái bù jí le.",
+     "vi": "Tàu sắp chạy rồi, giờ mua vé không kịp nữa.",
+     "need": [
+      "h4-0269"
+     ],
+     "parts": [
+      "火车",
+      "快要开了，",
+      "现在",
+      "买票",
+      "来不及了"
+     ],
+     "alt": [
+      "火车快要开了买票现在来不及了"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "que",
+   "title": "Lại, thế mà 却",
+   "pattern": "A，(chủ ngữ) + 却 + V / tính từ",
+   "explain": "Vế sau trái với điều người ta nghĩ.",
+   "note": "却 đứng SAU chủ ngữ: 他却没来, không nói 却他没来.",
+   "examples": [
+    {
+     "zh": "他很有钱，却不快乐。",
+     "py": "tā hěn yǒu qián, què bú kuài lè.",
+     "vi": "Anh ấy giàu mà lại không vui.",
+     "need": [
+      "h4-0354"
+     ]
+    },
+    {
+     "zh": "房子很大，人却很少。",
+     "py": "fáng zi hěn dà, rén què hěn shǎo.",
+     "vi": "Nhà to mà người lại ít.",
+     "need": [
+      "h4-0354"
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "id": "que-1",
+     "zh": "大家都在笑，她却哭了。",
+     "py": "dà jiā dōu zài xiào, tā què kū le.",
+     "vi": "Mọi người đều cười, cô ấy lại khóc.",
+     "need": [
+      "h4-0354"
+     ],
+     "parts": [
+      "大家",
+      "都在笑，",
+      "她",
+      "却",
+      "哭了"
+     ]
+    },
+    {
+     "id": "que-2",
+     "zh": "我等了很久，他却没来。",
+     "py": "wǒ děng le hěn jiǔ, tā què méi lái.",
+     "vi": "Tôi đợi rất lâu, thế mà anh ấy không đến.",
+     "need": [
+      "h4-0087",
+      "h4-0354"
+     ],
+     "parts": [
+      "我",
+      "等了很久，",
+      "他",
+      "却",
+      "没来"
+     ]
+    },
+    {
+     "id": "que-3",
+     "zh": "他很聪明，却不努力。",
+     "py": "tā hěn cōng ming, què bù nǔ lì.",
+     "vi": "Cậu ấy thông minh mà lại không chăm.",
+     "need": [
+      "h4-0354"
+     ],
+     "parts": [
+      "他",
+      "很聪明，",
+      "却",
+      "不",
+      "努力"
+     ]
+    },
+    {
+     "id": "que-4",
+     "zh": "这个房间虽然小，却很干净。",
+     "py": "zhè ge fáng jiān suī rán xiǎo, què hěn gān jìng.",
+     "vi": "Phòng này tuy nhỏ mà lại rất sạch.",
+     "need": [
+      "h4-0354"
+     ],
+     "parts": [
+      "这个房间",
+      "虽然小，",
+      "却",
+      "很",
+      "干净"
+     ]
+    },
+    {
+     "id": "que-5",
+     "zh": "同事们都走了，他却还在工作。",
+     "py": "tóng shì men dōu zǒu le, tā què hái zài gōng zuò.",
+     "vi": "Đồng nghiệp đều về rồi, anh ấy lại vẫn làm việc.",
+     "need": [
+      "h4-0354"
+     ],
+     "parts": [
+      "同事们",
+      "都走了，",
+      "他",
+      "却",
+      "还在工作"
+     ]
+    },
+    {
+     "id": "que-6",
+     "zh": "她学汉语的时间不长，却说得很好。",
+     "py": "tā xué Hàn yǔ de shí jiān bù cháng, què shuō de hěn hǎo.",
+     "vi": "Cô ấy học tiếng Trung chưa lâu mà nói rất tốt.",
+     "need": [
+      "h4-0085",
+      "h4-0354"
+     ],
+     "parts": [
+      "她",
+      "学汉语的",
+      "时间不长，",
+      "却",
+      "说得很好"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nandao",
+   "title": "Chẳng lẽ 难道…吗",
+   "pattern": "难道 + câu phủ định / khẳng định + 吗",
+   "explain": "Câu hỏi vặn: người nói tin điều ngược lại.",
+   "note": "难道 đứng trước hoặc sau chủ ngữ đều được, cuối câu có 吗.",
+   "examples": [
+    {
+     "zh": "难道你不知道吗？",
+     "py": "nán dào nǐ bù zhī dào ma?",
+     "vi": "Chẳng lẽ bạn không biết?",
+     "need": [
+      "h4-0312"
+     ]
+    },
+    {
+     "zh": "难道我说错了吗？",
+     "py": "nán dào wǒ shuō cuò le ma?",
+     "vi": "Chẳng lẽ tôi nói sai?",
+     "need": [
+      "h4-0312"
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "id": "nandao-1",
+     "zh": "难道你忘了我的名字吗？",
+     "py": "nán dào nǐ wàng le wǒ de míng zi ma?",
+     "vi": "Chẳng lẽ bạn quên tên tôi rồi?",
+     "need": [
+      "h4-0312"
+     ],
+     "parts": [
+      "难道",
+      "你",
+      "忘了",
+      "我的名字",
+      "吗"
+     ],
+     "alt": [
+      "你难道忘了我的名字吗"
+     ]
+    },
+    {
+     "id": "nandao-2",
+     "zh": "难道你不想去北京吗？",
+     "py": "nán dào nǐ bù xiǎng qù Běi jīng ma?",
+     "vi": "Chẳng lẽ bạn không muốn đi Bắc Kinh?",
+     "need": [
+      "h4-0312"
+     ],
+     "parts": [
+      "难道",
+      "你",
+      "不想",
+      "去北京",
+      "吗"
+     ],
+     "alt": [
+      "你难道不想去北京吗"
+     ]
+    },
+    {
+     "id": "nandao-3",
+     "zh": "难道他真的不来了吗？",
+     "py": "nán dào tā zhēn de bù lái le ma?",
+     "vi": "Chẳng lẽ anh ấy không đến thật?",
+     "need": [
+      "h4-0312"
+     ],
+     "parts": [
+      "难道",
+      "他",
+      "真的",
+      "不来了",
+      "吗"
+     ],
+     "alt": [
+      "他难道真的不来了吗"
+     ]
+    },
+    {
+     "id": "nandao-4",
+     "zh": "这难道不是你的书吗？",
+     "py": "zhè nán dào bú shì nǐ de shū ma?",
+     "vi": "Đây chẳng phải sách của bạn sao?",
+     "need": [
+      "h4-0312"
+     ],
+     "parts": [
+      "这",
+      "难道",
+      "不是",
+      "你的书",
+      "吗"
+     ],
+     "alt": [
+      "难道这不是你的书吗"
+     ]
+    },
+    {
+     "id": "nandao-5",
+     "zh": "难道你们没看到通知吗？",
+     "py": "nán dào nǐ men méi kàn dào tōng zhī ma?",
+     "vi": "Chẳng lẽ các bạn không thấy thông báo?",
+     "need": [
+      "h4-0312",
+      "h4-0439"
+     ],
+     "parts": [
+      "难道",
+      "你们",
+      "没",
+      "看到通知",
+      "吗"
+     ],
+     "alt": [
+      "你们难道没看到通知吗"
+     ]
+    },
+    {
+     "id": "nandao-6",
+     "zh": "难道这不是一个好办法吗？",
+     "py": "nán dào zhè bú shì yí gè hǎo bàn fǎ ma?",
+     "vi": "Đây chẳng phải là một cách hay sao?",
+     "need": [
+      "h4-0312"
+     ],
+     "parts": [
+      "难道",
+      "这",
+      "不是",
+      "一个",
+      "好办法吗"
+     ],
+     "alt": [
+      "这难道不是一个好办法吗"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "suizhe",
+   "title": "Cùng với, theo 随着",
+   "pattern": "随着 + A + (的) + sự thay đổi，B + 越来越…",
+   "explain": "B thay đổi dần theo A.",
+   "note": "Cụm 随着… thường đứng đầu câu.",
+   "examples": [
+    {
+     "zh": "随着经济的发展，城市变化很大。",
+     "py": "suí zhe jīng jì de fā zhǎn, chéng shì biàn huà hěn dà.",
+     "vi": "Kinh tế phát triển, thành phố thay đổi nhiều.",
+     "need": [
+      "h4-0106",
+      "h4-0230",
+      "h4-0415"
+     ]
+    },
+    {
+     "zh": "随着天气变冷，人们穿得越来越多。",
+     "py": "suí zhe tiān qì biàn lěng, rén men chuān de yuè lái yuè duō.",
+     "vi": "Trời lạnh dần, người ta mặc ngày càng nhiều áo.",
+     "need": [
+      "h4-0085",
+      "h4-0415"
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "id": "suizhe-1",
+     "zh": "随着社会的发展，人们的生活越来越好。",
+     "py": "suí zhe shè huì de fā zhǎn, rén men de shēng huó yuè lái yuè hǎo.",
+     "vi": "Xã hội phát triển, đời sống con người ngày càng tốt.",
+     "need": [
+      "h4-0106",
+      "h4-0371",
+      "h4-0375",
+      "h4-0415"
+     ],
+     "parts": [
+      "随着",
+      "社会的发展，",
+      "人们的生活",
+      "越来越",
+      "好"
+     ],
+     "alt": [
+      "人们的生活随着社会的发展越来越好"
+     ]
+    },
+    {
+     "id": "suizhe-2",
+     "zh": "随着技术的发展，手机越来越便宜。",
+     "py": "suí zhe jì shù de fā zhǎn, shǒu jī yuè lái yuè pián yi.",
+     "vi": "Kỹ thuật phát triển, điện thoại ngày càng rẻ.",
+     "need": [
+      "h4-0106",
+      "h4-0194",
+      "h4-0415"
+     ],
+     "parts": [
+      "随着",
+      "技术的发展，",
+      "手机",
+      "越来越",
+      "便宜"
+     ],
+     "alt": [
+      "手机随着技术的发展越来越便宜"
+     ]
+    },
+    {
+     "id": "suizhe-3",
+     "zh": "随着天气变冷，感冒的人越来越多。",
+     "py": "suí zhe tiān qì biàn lěng, gǎn mào de rén yuè lái yuè duō.",
+     "vi": "Trời lạnh dần, người bị cảm ngày càng nhiều.",
+     "need": [
+      "h4-0415"
+     ],
+     "parts": [
+      "随着",
+      "天气变冷，",
+      "感冒的人",
+      "越来越",
+      "多"
+     ],
+     "alt": [
+      "感冒的人随着天气变冷越来越多"
+     ]
+    },
+    {
+     "id": "suizhe-4",
+     "zh": "随着年龄的增加，他越来越冷静。",
+     "py": "suí zhe nián líng de zēng jiā, tā yuè lái yuè lěng jìng.",
+     "vi": "Tuổi tăng dần, anh ấy ngày càng điềm tĩnh.",
+     "need": [
+      "h4-0276",
+      "h4-0317",
+      "h4-0415",
+      "h4-0552"
+     ],
+     "parts": [
+      "随着",
+      "年龄的增加，",
+      "他",
+      "越来越",
+      "冷静"
+     ],
+     "alt": [
+      "他随着年龄的增加越来越冷静"
+     ]
+    },
+    {
+     "id": "suizhe-5",
+     "zh": "随着比赛的进行，大家越来越紧张。",
+     "py": "suí zhe bǐ sài de jìn xíng, dà jiā yuè lái yuè jǐn zhāng.",
+     "vi": "Trận đấu diễn ra, mọi người ngày càng căng thẳng.",
+     "need": [
+      "h4-0226",
+      "h4-0227",
+      "h4-0415"
+     ],
+     "parts": [
+      "随着",
+      "比赛的进行，",
+      "大家",
+      "越来越",
+      "紧张"
+     ],
+     "alt": [
+      "大家随着比赛的进行越来越紧张"
+     ]
+    },
+    {
+     "id": "suizhe-6",
+     "zh": "随着互联网的发展，买东西越来越方便。",
+     "py": "suí zhe hù lián wǎng de fā zhǎn, mǎi dōng xi yuè lái yuè fāng biàn.",
+     "vi": "Internet phát triển, mua sắm ngày càng tiện.",
+     "need": [
+      "h4-0106",
+      "h4-0177",
+      "h4-0415"
+     ],
+     "parts": [
+      "随着",
+      "互联网的发展，",
+      "买东西",
+      "越来越",
+      "方便"
+     ],
+     "alt": [
+      "买东西随着互联网的发展越来越方便"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zhiyao",
+   "title": "Chỉ cần… là… 只要…就…",
+   "pattern": "只要 A，(chủ ngữ) 就 B",
+   "explain": "Điều kiện đủ: chỉ cần có A thì B xảy ra.",
+   "note": "只要 đi với 就; 只有 đi với 才.",
+   "examples": [
+    {
+     "zh": "只要努力，就会成功。",
+     "py": "zhǐ yào nǔ lì, jiù huì chéng gōng.",
+     "vi": "Chỉ cần cố gắng là sẽ thành công.",
+     "need": [
+      "h4-0045",
+      "h4-0571"
+     ]
+    },
+    {
+     "zh": "只要天气好，我就去。",
+     "py": "zhǐ yào tiān qì hǎo, wǒ jiù qù.",
+     "vi": "Chỉ cần thời tiết đẹp là tôi đi.",
+     "need": [
+      "h4-0571"
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "id": "zhiyao-1",
+     "zh": "只要你来，我就很高兴。",
+     "py": "zhǐ yào nǐ lái, wǒ jiù hěn gāo xìng.",
+     "vi": "Chỉ cần bạn đến là tôi vui.",
+     "need": [
+      "h4-0571"
+     ],
+     "parts": [
+      "只要",
+      "你来，",
+      "我",
+      "就很高兴"
+     ]
+    },
+    {
+     "id": "zhiyao-2",
+     "zh": "只要多听多说，汉语就会越来越好。",
+     "py": "zhǐ yào duō tīng duō shuō, Hàn yǔ jiù huì yuè lái yuè hǎo.",
+     "vi": "Chỉ cần nghe nói nhiều, tiếng Trung sẽ ngày càng tốt.",
+     "need": [
+      "h4-0571"
+     ],
+     "parts": [
+      "只要",
+      "多听多说，",
+      "汉语",
+      "就会",
+      "越来越好"
+     ]
+    },
+    {
+     "id": "zhiyao-3",
+     "zh": "只要有时间，他就去运动。",
+     "py": "zhǐ yào yǒu shí jiān, tā jiù qù yùn dòng.",
+     "vi": "Chỉ cần có thời gian là anh ấy đi tập.",
+     "need": [
+      "h4-0571"
+     ],
+     "parts": [
+      "只要",
+      "有时间，",
+      "他",
+      "就",
+      "去运动"
+     ],
+     "alt": [
+      "他只要有时间就去运动"
+     ]
+    },
+    {
+     "id": "zhiyao-4",
+     "zh": "只要你需要，我就会帮你。",
+     "py": "zhǐ yào nǐ xū yào, wǒ jiù huì bāng nǐ.",
+     "vi": "Chỉ cần bạn cần là tôi sẽ giúp.",
+     "need": [
+      "h4-0571"
+     ],
+     "parts": [
+      "只要",
+      "你需要，",
+      "我",
+      "就",
+      "会帮你"
+     ]
+    },
+    {
+     "id": "zhiyao-5",
+     "zh": "只要坚持锻炼，身体就会健康。",
+     "py": "zhǐ yào jiān chí duàn liàn, shēn tǐ jiù huì jiàn kāng.",
+     "vi": "Chỉ cần kiên trì tập luyện là người sẽ khỏe.",
+     "need": [
+      "h4-0203",
+      "h4-0571"
+     ],
+     "parts": [
+      "只要",
+      "坚持锻炼，",
+      "身体",
+      "就会",
+      "健康"
+     ]
+    },
+    {
+     "id": "zhiyao-6",
+     "zh": "只要吃了药，你的病就会好的。",
+     "py": "zhǐ yào chī le yào, nǐ de bìng jiù huì hǎo de.",
+     "vi": "Chỉ cần uống thuốc là bệnh của bạn sẽ khỏi.",
+     "need": [
+      "h4-0571"
+     ],
+     "parts": [
+      "只要",
+      "吃了药，",
+      "你的病",
+      "就",
+      "会好的"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "youyu",
+   "title": "Do… vì vậy… 由于 / 因此",
+   "pattern": "由于 A，B · A，因此 B",
+   "explain": "Nguyên nhân và kết quả, trang trọng hơn 因为…所以.",
+   "note": "由于 đứng đầu câu; 因此 đứng đầu vế sau.",
+   "examples": [
+    {
+     "zh": "由于下雨，比赛不能举行了。",
+     "py": "yóu yú xià yǔ, bǐ sài bù néng jǔ xíng le.",
+     "vi": "Do trời mưa, trận đấu không thể tổ chức.",
+     "need": [
+      "h4-0242",
+      "h4-0528"
+     ]
+    },
+    {
+     "zh": "他很努力，因此成绩很好。",
+     "py": "tā hěn nǔ lì, yīn cǐ chéng jì hěn hǎo.",
+     "vi": "Anh ấy rất chăm, vì vậy thành tích tốt.",
+     "need": [
+      "h4-0516"
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "id": "youyu-1",
+     "zh": "由于堵车，我们来晚了。",
+     "py": "yóu yú dǔ chē, wǒ men lái wǎn le.",
+     "vi": "Do tắc đường, chúng tôi đến muộn.",
+     "need": [
+      "h4-0097",
+      "h4-0528"
+     ],
+     "parts": [
+      "由于",
+      "堵车，",
+      "我们",
+      "来晚了"
+     ],
+     "alt": [
+      "我们由于堵车来晚了"
+     ]
+    },
+    {
+     "id": "youyu-2",
+     "zh": "由于天气的原因，航班推迟了。",
+     "py": "yóu yú tiān qì de yuán yīn, háng bān tuī chí le.",
+     "vi": "Do thời tiết, chuyến bay bị hoãn.",
+     "need": [
+      "h4-0168",
+      "h4-0443",
+      "h4-0528",
+      "h4-0542"
+     ],
+     "parts": [
+      "由于",
+      "天气的原因，",
+      "航班",
+      "推迟了"
+     ],
+     "alt": [
+      "航班由于天气的原因推迟了"
+     ]
+    },
+    {
+     "id": "youyu-3",
+     "zh": "他每天锻炼，因此身体很健康。",
+     "py": "tā měi tiān duàn liàn, yīn cǐ shēn tǐ hěn jiàn kāng.",
+     "vi": "Anh ấy tập mỗi ngày, vì vậy người rất khỏe.",
+     "need": [
+      "h4-0516"
+     ],
+     "parts": [
+      "他",
+      "每天锻炼，",
+      "因此",
+      "身体",
+      "很健康"
+     ]
+    },
+    {
+     "id": "youyu-4",
+     "zh": "由于工作压力大，他经常睡不好。",
+     "py": "yóu yú gōng zuò yā lì dà, tā jīng cháng shuì bù hǎo.",
+     "vi": "Do áp lực công việc lớn, anh ấy thường ngủ không ngon.",
+     "need": [
+      "h4-0491",
+      "h4-0528"
+     ],
+     "parts": [
+      "由于",
+      "工作压力大，",
+      "他",
+      "经常",
+      "睡不好"
+     ],
+     "alt": [
+      "他由于工作压力大经常睡不好"
+     ]
+    },
+    {
+     "id": "youyu-5",
+     "zh": "她对人很友好，因此朋友很多。",
+     "py": "tā duì rén hěn yǒu hǎo, yīn cǐ péng you hěn duō.",
+     "vi": "Cô ấy thân thiện, vì vậy có nhiều bạn.",
+     "need": [
+      "h4-0516",
+      "h4-0530"
+     ],
+     "parts": [
+      "她",
+      "对人很友好，",
+      "因此",
+      "朋友",
+      "很多"
+     ]
+    },
+    {
+     "id": "youyu-6",
+     "zh": "由于没有经验，他第一次失败了。",
+     "py": "yóu yú méi yǒu jīng yàn, tā dì yī cì shī bài le.",
+     "vi": "Do không có kinh nghiệm, lần đầu anh ấy thất bại.",
+     "need": [
+      "h4-0232",
+      "h4-0380",
+      "h4-0528"
+     ],
+     "parts": [
+      "由于",
+      "没有经验，",
+      "他",
+      "第一次",
+      "失败了"
+     ],
+     "alt": [
+      "他由于没有经验第一次失败了",
+      "他第一次由于没有经验失败了"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zuihao",
+   "title": "Tốt nhất nên 最好 / đành 只好",
+   "pattern": "S + 最好 / 只好 + V",
+   "explain": "最好: lời khuyên. 只好: không còn cách nào khác (như 不得不).",
+   "note": "Cả hai đứng sau chủ ngữ, trước động từ.",
+   "examples": [
+    {
+     "zh": "你最好早一点儿睡觉。",
+     "py": "nǐ zuì hǎo zǎo yì diǎnr shuì jiào.",
+     "vi": "Bạn tốt nhất nên ngủ sớm.",
+     "need": [
+      "h4-0593"
+     ]
+    },
+    {
+     "zh": "没有公共汽车了，我只好走路。",
+     "py": "méi yǒu gōng gòng qì chē le, wǒ zhǐ hǎo zǒu lù.",
+     "vi": "Hết xe buýt rồi, tôi đành đi bộ.",
+     "need": [
+      "h4-0570"
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "id": "zuihao-1",
+     "zh": "你最好先问问老师。",
+     "py": "nǐ zuì hǎo xiān wèn wen lǎo shī.",
+     "vi": "Bạn tốt nhất nên hỏi thầy trước.",
+     "need": [
+      "h4-0593"
+     ],
+     "parts": [
+      "你",
+      "最好",
+      "先",
+      "问问老师"
+     ]
+    },
+    {
+     "id": "zuihao-2",
+     "zh": "你最好不要告诉他。",
+     "py": "nǐ zuì hǎo bú yào gào sù tā.",
+     "vi": "Bạn tốt nhất đừng nói cho anh ấy.",
+     "need": [
+      "h4-0593"
+     ],
+     "parts": [
+      "你",
+      "最好",
+      "不要",
+      "告诉他"
+     ]
+    },
+    {
+     "id": "zuihao-3",
+     "zh": "没带伞，我只好等雨停。",
+     "py": "méi dài sǎn, wǒ zhǐ hǎo děng yǔ tíng.",
+     "vi": "Không mang ô, tôi đành đợi mưa tạnh.",
+     "need": [
+      "h4-0087",
+      "h4-0436",
+      "h4-0570"
+     ],
+     "parts": [
+      "没带伞，",
+      "我",
+      "只好",
+      "等雨停"
+     ]
+    },
+    {
+     "id": "zuihao-4",
+     "zh": "你最好提前一个小时到机场。",
+     "py": "nǐ zuì hǎo tí qián yí gè xiǎo shí dào jī chǎng.",
+     "vi": "Bạn tốt nhất nên đến sân bay sớm một tiếng.",
+     "need": [
+      "h4-0432",
+      "h4-0593"
+     ],
+     "parts": [
+      "你",
+      "最好",
+      "提前",
+      "一个小时",
+      "到机场"
+     ]
+    },
+    {
+     "id": "zuihao-5",
+     "zh": "我忘了带钥匙，只好等妈妈回来。",
+     "py": "wǒ wàng le dài yào shi, zhǐ hǎo děng mā ma huí lai.",
+     "vi": "Tôi quên mang chìa khóa, đành đợi mẹ về.",
+     "need": [
+      "h4-0087",
+      "h4-0507",
+      "h4-0570"
+     ],
+     "parts": [
+      "我",
+      "忘了带钥匙，",
+      "只好",
+      "等",
+      "妈妈回来"
+     ]
+    },
+    {
+     "id": "zuihao-6",
+     "zh": "电影票卖完了，我们只好回家。",
+     "py": "diàn yǐng piào mài wán le, wǒ men zhǐ hǎo huí jiā.",
+     "vi": "Vé xem phim bán hết rồi, chúng tôi đành về nhà.",
+     "need": [
+      "h4-0570"
+     ],
+     "parts": [
+      "电影票",
+      "卖完了，",
+      "我们",
+      "只好",
+      "回家"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zhide",
+   "title": "Đáng 值得",
+   "pattern": "A + 值得 + (ai) + V",
+   "explain": "Việc hoặc vật có giá trị, đáng để làm.",
+   "note": "Động từ đứng sau 值得: 值得看. Phủ định: 不值得.",
+   "examples": [
+    {
+     "zh": "这本书值得看。",
+     "py": "zhè běn shū zhí dé kàn.",
+     "vi": "Quyển sách này đáng đọc.",
+     "need": [
+      "h4-0567"
+     ]
+    },
+    {
+     "zh": "这个地方不值得去。",
+     "py": "zhè ge dì fāng bù zhí dé qù.",
+     "vi": "Chỗ này không đáng đi.",
+     "need": [
+      "h4-0567"
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "id": "zhide-1",
+     "zh": "这个问题值得我们认真讨论。",
+     "py": "zhè ge wèn tí zhí dé wǒ men rèn zhēn tǎo lùn.",
+     "vi": "Vấn đề này đáng để chúng ta thảo luận nghiêm túc.",
+     "need": [
+      "h4-0427",
+      "h4-0567"
+     ],
+     "parts": [
+      "这个问题",
+      "值得",
+      "我们",
+      "认真讨论"
+     ]
+    },
+    {
+     "id": "zhide-2",
+     "zh": "那个城市很值得去看看。",
+     "py": "nà ge chéng shì hěn zhí dé qù kàn kan.",
+     "vi": "Thành phố đó rất đáng đến xem.",
+     "need": [
+      "h4-0567"
+     ],
+     "parts": [
+      "那个城市",
+      "很",
+      "值得",
+      "去看看"
+     ]
+    },
+    {
+     "id": "zhide-3",
+     "zh": "他的经验值得大家学习。",
+     "py": "tā de jīng yàn zhí dé dà jiā xué xí.",
+     "vi": "Kinh nghiệm của anh ấy đáng để mọi người học tập.",
+     "need": [
+      "h4-0232",
+      "h4-0567"
+     ],
+     "parts": [
+      "他的经验",
+      "值得",
+      "大家",
+      "学习"
+     ]
+    },
+    {
+     "id": "zhide-4",
+     "zh": "这个电影值得再看一遍。",
+     "py": "zhè ge diàn yǐng zhí dé zài kàn yí biàn.",
+     "vi": "Phim này đáng xem lại một lượt.",
+     "need": [
+      "h4-0019",
+      "h4-0567"
+     ],
+     "parts": [
+      "这个电影",
+      "值得",
+      "再看",
+      "一遍"
+     ]
+    },
+    {
+     "id": "zhide-5",
+     "zh": "为这件小事生气不值得。",
+     "py": "wèi zhè jiàn xiǎo shì shēng qì bù zhí dé.",
+     "vi": "Tức giận vì chuyện nhỏ này không đáng.",
+     "need": [
+      "h4-0567"
+     ],
+     "parts": [
+      "为这件小事",
+      "生气",
+      "不",
+      "值得"
+     ]
+    },
+    {
+     "id": "zhide-6",
+     "zh": "他的话值得我们相信。",
+     "py": "tā de huà zhí dé wǒ men xiāng xìn.",
+     "vi": "Lời anh ấy đáng để chúng ta tin.",
+     "need": [
+      "h4-0567"
+     ],
+     "parts": [
+      "他的话",
+      "值得",
+      "我们",
+      "相信"
      ]
     }
    ]

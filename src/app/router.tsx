@@ -67,6 +67,7 @@ const TfngPage = lazy(() => import('@/pages/TfngPage'));
 const ComicChapterPage = lazy(() => import('@/pages/ComicChapterPage'));
 const ZhHomePage = lazy(() => import('@/pages/zh/ZhHomePage'));
 const ZhGrammarPage = lazy(() => import('@/pages/zh/ZhGrammarPage'));
+const ZhArrangeDayPage = lazy(() => import('@/pages/zh/ZhArrangeDayPage'));
 const ZhGapPage = lazy(() => import('@/pages/zh/ZhGapPage'));
 const ZhGapDayPage = lazy(() => import('@/pages/zh/ZhGapDayPage'));
 const ZhRoadPage = lazy(() => import('@/pages/zh/ZhRoadPage'));
@@ -126,6 +127,7 @@ export const router = createBrowserRouter([
           { path: '/zh/hoc/*', element: <Navigate to="/zh/on-tap" replace /> },
           { path: '/zh/lo-trinh', element: page(<ZhRoadPage />) },
           { path: '/zh/ngu-phap', element: page(<ZhGrammarPage />) },
+          { path: '/zh/ngu-phap/hom-nay', element: page(<ZhArrangeDayPage />) },
           { path: '/zh/hskk', element: page(<HskkPage />) },
           { path: '/zh/hskk/lam/:promptId', element: page(<HskkRoomPage />) },
         ],
