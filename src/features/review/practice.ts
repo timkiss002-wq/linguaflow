@@ -8,7 +8,7 @@ import { familyFor, gradeForm, lemmas, shuffle, splitExample, type Family, type 
 /**
  * "Use the word" review: every card is practised three ways, in rounds —
  *   1. choose the Vietnamese meaning (recognise),
- *   2. fill a gap with the right form of its word family (use it in a sentence),
+ *   2. fill a gap with the right form of its word family — a Chinese word: with the word itself (use it in a sentence),
  *   3. translate the meaning back into the word (recall).
  * The mistakes made decide the spaced-repetition rating, so the learner never has to grade themselves.
  */
@@ -16,6 +16,8 @@ import { familyFor, gradeForm, lemmas, shuffle, splitExample, type Family, type 
 export type Step = 'mcq' | 'gap' | 'translate';
 export const STEPS: Step[] = ['mcq', 'gap', 'translate'];
 export const STEP_LABEL: Record<Step, string> = { mcq: 'Chọn nghĩa', gap: 'Điền dạng từ', translate: 'Dịch sang từ' };
+/** Chinese words have one form: the gap asks for the word itself. */
+export const stepLabel = (s: Step, language: 'en' | 'zh') => (s === 'gap' && language === 'zh' ? 'Điền chữ vào câu' : STEP_LABEL[s]);
 
 export interface Mcq {
   options: string[];
@@ -38,6 +40,8 @@ export interface PracticeCard {
   word: VocabWord;
   mcq: Mcq | null;
   gap: Gap | null;
+  /** Chinese: other words of the notebook with the very same meaning (大概, 大约 = khoảng). Typing one of them is no mistake. */
+  same: string[];
 }
 
 /** The card can be practised this way (no meaning → no MCQ / translation; no sentence → no gap). */
@@ -89,7 +93,9 @@ export function buildCards(words: VocabWord[], all: VocabWord[], index: FamilyIn
   const familyMeanings = index?.families.flatMap((f) => f.members.map((m) => ({ meaning: m.meaning_vi ?? '', pos: m.pos }))) ?? [];
   return words.map((w, i) => {
     const pool = [...all.filter((x) => x.id !== w.id && x.language === w.language).map((x) => ({ meaning: x.meaning_vi ?? '', pos: x.part_of_speech })), ...(w.language === 'en' ? familyMeanings : [])];
-    return { word: w, mcq: makeMcq(w, pool, seed + i * 7), gap: makeGap(w, index, seed + i) };
+    const meaning = clean(w.meaning_vi).toLowerCase();
+    const same = w.language === 'zh' && meaning ? all.filter((x) => x.language === 'zh' && x.id !== w.id && clean(x.meaning_vi).toLowerCase() === meaning).map((x) => x.term.trim()) : [];
+    return { word: w, mcq: makeMcq(w, pool, seed + i * 7), gap: makeGap(w, index, seed + i), same };
   });
 }
 
@@ -115,8 +121,10 @@ export function markWord(expected: string, typed: string, language: 'en' | 'zh')
   if (!typed.trim()) return { mark: 'wrong', note: null };
   const r = language === 'zh' ? compareChinese(expected, typed, { ignorePunctuation: true }) : compareEnglish(expected, typed, { ignorePunctuation: true });
   if (r.isCorrect) return { mark: 'right', note: null };
-  const onlySpelling = Object.entries(r.counts).every(([k, v]) => v === 0 || k === 'misspelled' || k === 'punctuation');
-  return onlySpelling ? { mark: 'close', note: 'Sai chính tả' } : { mark: 'wrong', note: null };
+  const only = (...kinds: string[]) => Object.entries(r.counts).every(([k, v]) => v === 0 || k === 'punctuation' || kinds.includes(k));
+  // the usual slip of a pinyin keyboard: the right syllables, the wrong candidate picked
+  if (language === 'zh') return { mark: 'wrong', note: only('wrong_character', 'tone') ? 'Đúng âm nhưng sai chữ, nhìn kỹ mặt chữ' : null };
+  return only('misspelled') ? { mark: 'close', note: 'Sai chính tả' } : { mark: 'wrong', note: null };
 }
 
 /**

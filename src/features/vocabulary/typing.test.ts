@@ -1,5 +1,5 @@
 import type { VocabWord } from './api';
-import { buildQueue, checkTyping, exerciseFor, firstLetterHint } from './typing';
+import { buildQueue, checkTyping, exerciseFor, hintFor } from './typing';
 
 const w = (term: string, extra: Partial<VocabWord> = {}) =>
   ({ id: term, term, language: 'en', typing_level: 0, typing_streak: 0, last_typed_at: null, created_at: '2026-11-01T00:00:00Z', meaning_vi: 'nghĩa', context_sentence: null, examples: [], reading: null, ...extra }) as VocabWord;
@@ -42,7 +42,11 @@ it('checks with the dictation engine', () => {
   expect(checkTyping(w('超市', { language: 'zh' }), '超事').isCorrect).toBe(false);
 });
 
-it('builds first-letter hints', () => {
-  expect(firstLetterHint(w('make way for'))).toBe('m___ w__ f__');
-  expect(firstLetterHint(w('超市', { language: 'zh', reading: 'chāo shì' }))).toBe('chāo shì');
+it('hints with the first letters, and never with the pinyin of a Chinese word', () => {
+  expect(hintFor(w('make way for'), 'meaning')).toBe('m___ w__ f__');
+  const zh = w('超市', { language: 'zh', reading: 'chāo shì', meaning_vi: 'siêu thị' });
+  // heard: the meaning tells it from words that sound the same
+  expect(hintFor(zh, 'listen')).toBe('siêu thị');
+  expect(hintFor(zh, 'meaning')).toBe('超＿');
+  expect(hintFor(w('场', { language: 'zh', reading: 'chǎng' }), 'cloze')).toBe('Từ có 1 chữ');
 });

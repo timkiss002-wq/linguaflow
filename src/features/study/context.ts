@@ -14,6 +14,16 @@ export const StudyLanguageContext = createContext<StudyLanguageState>({ lang: 'e
 
 export const useStudyLanguage = () => useContext(StudyLanguageContext);
 
+/**
+ * The notebook (Sổ từ, Luyện gõ từ) and its review (Ôn tập) are the same pages on the English and the Chinese site;
+ * only the words and the addresses differ.
+ */
+export const NOTEBOOK_PATHS: Record<StudyLanguage, { words: string; practice: string; review: string; home: string }> = {
+  en: { words: '/vocabulary', practice: '/vocabulary/practice', review: '/review', home: '/dashboard' },
+  zh: { words: '/zh/tu-vung', practice: '/zh/tu-vung/luyen', review: '/zh/on-tap', home: '/zh' },
+};
+export const useNotebookPaths = () => NOTEBOOK_PATHS[useStudyLanguage().lang];
+
 /** flag: a short badge (flag emoji show as letters on Windows, so plain text is used). */
 export const STUDY_LABEL: Record<StudyLanguage, { name: string; native: string; flag: string; blurb: string }> = {
   en: { name: 'Tiếng Anh', native: 'English', flag: 'EN', blurb: 'IELTS Reading · Listening · Writing, ngữ pháp, từ vựng, bài nghe' },

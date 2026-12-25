@@ -87,10 +87,11 @@ export function vocabularyToCsv(rows: VocabRow[]): string {
 
 const HEADER_KEYS: Record<string, keyof VocabRow | 'example'> = {
   'từ mới': 'term', từ: 'term', word: 'term', term: 'term', 'từ vựng': 'term',
+  'chữ hán': 'term', 'hán tự': 'term', 汉字: 'term', 生词: 'term', 词语: 'term',
   'giải thích': 'meaning_vi', nghĩa: 'meaning_vi', meaning: 'meaning_vi', 'nghĩa tiếng việt': 'meaning_vi',
   topic: 'topic', 'chủ đề': 'topic',
   'loại từ': 'part_of_speech', type: 'part_of_speech', pos: 'part_of_speech', 'part of speech': 'part_of_speech',
-  'phiên âm': 'reading', ipa: 'reading', pinyin: 'reading',
+  'phiên âm': 'reading', ipa: 'reading', pinyin: 'reading', 拼音: 'reading',
   'ngữ cảnh': 'context_sentence', context: 'context_sentence',
   'ôn từ vựng': 'review_input', review: 'review_input',
 };

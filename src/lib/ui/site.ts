@@ -8,11 +8,11 @@ export const siteOf = (pathname: string): Site => (pathname === '/zh' || pathnam
 
 export const useSite = (): Site => siteOf(useLocation().pathname);
 
-/** Puts the site on <html> so the colours, fonts and paper of that site apply everywhere, dialogs included. */
+/** Puts the look of the site on <html> so its colours, fonts and paper apply everywhere, dialogs included. Chinese wears the English look. */
 export function useSiteTheme(): Site {
   const site = useSite();
   useEffect(() => {
-    document.documentElement.dataset.site = site;
+    document.documentElement.dataset.site = site === 'ko' ? 'ko' : 'en';
     return () => {
       delete document.documentElement.dataset.site;
     };

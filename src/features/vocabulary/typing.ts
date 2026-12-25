@@ -59,9 +59,16 @@ export function checkTyping(w: VocabWord, typed: string, sameFamily?: (a: string
     : compareEnglish(w.term, typed, { ignorePunctuation: true, sameFamily });
 }
 
-/** "demolish" → "d_______"; Chinese → its reading. */
-export function firstLetterHint(w: VocabWord): string {
-  if (w.language === 'zh') return w.reading ?? '';
+/**
+ * "demolish" → "d_______". Chinese never shows its pinyin: a word heard is told apart from its homophones by its
+ * meaning, otherwise the first character is given (安全 → 安＿).
+ */
+export function hintFor(w: VocabWord, mode: TypingMode): string {
+  if (w.language === 'zh') {
+    if (mode === 'listen' && w.meaning_vi) return w.meaning_vi;
+    const [first, ...rest] = [...w.term];
+    return rest.length ? first + '＿'.repeat(rest.length) : 'Từ có 1 chữ';
+  }
   return w.term
     .split(/(\s+)/)
     .map((part) => (/\s/.test(part) ? part : part[0] + '_'.repeat(Math.max(0, part.length - 1))))

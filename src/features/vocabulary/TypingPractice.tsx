@@ -10,11 +10,12 @@ import { useSpeech } from '@/features/audio/useSpeech';
 import { DiffView } from '@/features/dictation/DiffView';
 import { toUserMessage } from '@/lib/errors';
 import { cn } from '@/lib/utils';
+import { useNotebookPaths } from '@/features/study/context';
 import { useRecordTyping, type VocabWord } from './api';
 import { useWordFamilyIndex } from '@/features/wordforms/api';
 import { PosBadge } from './PosBadge';
 import { TypingDots } from './TypingDots';
-import { checkTyping, exerciseFor, firstLetterHint, MODE_INFO } from './typing';
+import { checkTyping, exerciseFor, hintFor, MODE_INFO } from './typing';
 import type { CompareResult } from '@/lib/compare';
 
 interface Result {
@@ -41,6 +42,7 @@ export function TypingPractice({ queue: initialQueue, onRestart }: { queue: Voca
   /** Set while a Pinyin/IME composition is active, so its Enter doesn't submit the answer. */
   const composing = useRef(false);
   const record = useRecordTyping();
+  const paths = useNotebookPaths();
   const familyIndex = useWordFamilyIndex();
   const inputRef = useRef<HTMLInputElement>(null);
   const interacted = useRef(false);
@@ -144,7 +146,7 @@ export function TypingPractice({ queue: initialQueue, onRestart }: { queue: Voca
             <RotateCcw /> Practise more
           </Button>
           <Button variant="outline" asChild>
-            <Link to="/vocabulary">Back to notebook</Link>
+            <Link to={paths.words}>Back to notebook</Link>
           </Button>
         </div>
       </div>
@@ -154,6 +156,8 @@ export function TypingPractice({ queue: initialQueue, onRestart }: { queue: Voca
   const mode = exercise!.mode;
   const lang = language === 'zh' ? 'zh' : 'en';
   const reveal = mode === 'copy' || phase !== 'answer';
+  // Chinese is learnt from the characters: the pinyin only comes after answering
+  const reading = language === 'zh' && phase === 'answer' ? null : word!.reading;
 
   return (
     <div className="mx-auto max-w-xl space-y-4">
@@ -174,11 +178,11 @@ export function TypingPractice({ queue: initialQueue, onRestart }: { queue: Voca
         {/* Prompt */}
         {mode === 'copy' && (
           <div className="text-center">
-            <p className="text-3xl font-semibold" lang={lang}>
+            <p className={cn('font-semibold', language === 'zh' ? 'text-5xl' : 'text-3xl')} lang={lang}>
               {word!.term}
             </p>
             <p className="mt-1 text-muted-foreground">
-              {word!.reading} {word!.meaning_vi && `· ${word!.meaning_vi}`}
+              {reading} {word!.meaning_vi && `${reading || language === 'en' ? '· ' : ''}${word!.meaning_vi}`}
             </p>
           </div>
         )}
@@ -221,8 +225,8 @@ export function TypingPractice({ queue: initialQueue, onRestart }: { queue: Voca
         {(mode === 'meaning' || mode === 'cloze' || mode === 'listen') && phase === 'answer' && (
           <div className="text-center">
             {showHint ? (
-              <p className="font-mono text-lg tracking-widest text-muted-foreground" lang={lang}>
-                {firstLetterHint(word!)}
+              <p className={cn('text-lg text-muted-foreground', language === 'en' && 'font-mono tracking-widest')} lang={mode === 'listen' && lang === 'zh' ? 'vi' : lang}>
+                {hintFor(word!, mode)}
               </p>
             ) : (
               <Button variant="ghost" size="sm" onClick={() => setShowHint(true)}>

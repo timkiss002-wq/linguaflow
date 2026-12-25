@@ -7,6 +7,7 @@ import { Input } from '@/components/ui/input';
 import { useSpeech } from '@/features/audio/useSpeech';
 import { toUserMessage } from '@/lib/errors';
 import { useUpdateWord, type VocabWord } from './api';
+import { ZhGloss } from '@/features/hsk/ZhGloss';
 import { FamilyGrid } from '@/features/wordforms/FamilyGrid';
 import { useWordFamilyIndex } from '@/features/wordforms/api';
 import { familyFor } from '@/lib/wordforms';
@@ -39,13 +40,14 @@ export function WordDetails({ word }: { word: VocabWord }) {
             <Button variant="ghost" size="icon" className="size-7 shrink-0" aria-label="Play context sentence" onClick={() => speech.play(`ctx:${word.id}`, word.context_sentence!, 1)}>
               <Volume2 />
             </Button>
-            <p lang={lang} className="pt-1">
+            <p lang={lang} className={lang === 'zh' ? 'text-base' : 'pt-1'}>
               {word.context_sentence}
               {word.lesson?.title && word.source_lesson_id && (
                 <Link to={`/lessons/${word.source_lesson_id}`} className="ml-2 text-xs text-primary hover:underline">
                   {word.lesson.title.split(' · ')[0]}
                 </Link>
               )}
+              {lang === 'zh' && <ZhGloss text={word.context_sentence} />}
             </p>
           </div>
         ) : (
@@ -59,8 +61,9 @@ export function WordDetails({ word }: { word: VocabWord }) {
           {examples.map((ex, i) => (
             <li key={i} className="group flex items-start gap-2">
               <span className="w-4 shrink-0 pt-1 text-right text-xs text-muted-foreground">{i + 1}</span>
-              <p lang={lang} className="flex-1 pt-0.5">
+              <p lang={lang} className={lang === 'zh' ? 'flex-1 text-base' : 'flex-1 pt-0.5'}>
                 {ex}
+                {lang === 'zh' && <ZhGloss text={ex} />}
               </p>
               <Button variant="ghost" size="icon" className="size-7 opacity-60 hover:opacity-100" aria-label={`Delete example ${i + 1}`} onClick={() => saveExamples(examples.filter((_, k) => k !== i))}>
                 <Trash2 />

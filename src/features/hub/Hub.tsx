@@ -5,7 +5,7 @@ import { ProgressRing } from '@/components/ProgressRing';
 import { StudyScene } from '@/components/StudyScene';
 import { Button } from '@/components/ui/button';
 import { useProfile } from '@/features/profile/api';
-import { SITE_GLYPH, useSite } from '@/lib/ui/site';
+import { SITE_GLYPH, useSite, type Site } from '@/lib/ui/site';
 import type { Tone } from '@/lib/ui/tones';
 import { cn } from '@/lib/utils';
 import { greeting } from './greeting';
@@ -88,15 +88,11 @@ export function Bar({ label, note, value, max, bar = 'bg-primary' }: { label: Re
  * The same "keep going" card on the home page of all three sites: a ring of today's tasks, the one thing to do next and a single big button.
  * With nothing left it turns into a quiet "done for today" card (the learner may still study ahead from the pages below).
  */
-/** What the learner gets for a finished day: a tick in red pen, a vermilion 完 seal, or 끝 — not a cup. */
-function DoneStamp({ site }: { site: 'en' | 'zh' | 'ko' }) {
-  const mark = site === 'zh' ? '完' : site === 'ko' ? '끝' : '✓';
+/** What the learner gets for a finished day: a tick in red pen, or 끝 — not a cup. */
+function DoneStamp({ site }: { site: Site }) {
   return (
-    <span
-      aria-hidden
-      className={cn('flex items-center justify-center font-bold leading-none text-warm animate-in zoom-in-50 duration-500 motion-reduce:animate-none', SITE_GLYPH[site].font, site === 'zh' ? 'size-10 -rotate-6 border-2 border-primary text-2xl text-primary' : 'text-4xl')}
-    >
-      {mark}
+    <span aria-hidden className={cn('flex items-center justify-center text-4xl font-bold leading-none text-warm animate-in zoom-in-50 duration-500 motion-reduce:animate-none', site === 'ko' ? SITE_GLYPH.ko.font : SITE_GLYPH.en.font)}>
+      {site === 'ko' ? '끝' : '✓'}
     </span>
   );
 }
@@ -112,7 +108,8 @@ export function ContinueHero({
 }: {
   done: number;
   total: number;
-  next?: { title: string; detail?: ReactNode; to: string };
+  /** where the button goes; `go` instead when something has to happen first (`busy` meanwhile) */
+  next?: { title: string; detail?: ReactNode } & ({ to: string } | { go: () => void; busy?: boolean });
   finishedTitle?: string;
   finishedDetail?: ReactNode;
   /** the desk drawing on the right (wide screens) */
@@ -141,11 +138,16 @@ export function ContinueHero({
         <h2 className="text-xl font-bold leading-snug">{finished ? finishedTitle : next.title}</h2>
         {(finished ? finishedDetail : next.detail) && <p className="mt-0.5 text-sm text-muted-foreground">{finished ? finishedDetail : next.detail}</p>}
       </div>
-      {next && (
+      {next && 'to' in next && (
         <Button asChild size="lg" data-testid="next-task">
           <Link to={next.to}>
             <Play aria-hidden /> Học tiếp
           </Link>
+        </Button>
+      )}
+      {next && 'go' in next && (
+        <Button size="lg" onClick={next.go} disabled={next.busy} data-testid="next-task">
+          <Play aria-hidden /> Học tiếp
         </Button>
       )}
       {art && <StudyScene className="hidden h-28 shrink-0 2xl:block" />}

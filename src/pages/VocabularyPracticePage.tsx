@@ -1,5 +1,5 @@
 import { ArrowLeft, Keyboard } from 'lucide-react';
-import { useStudyLanguage } from '@/features/study/context';
+import { useNotebookPaths, useStudyLanguage } from '@/features/study/context';
 import { useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { EmptyState } from '@/components/EmptyState';
@@ -15,11 +15,12 @@ export default function VocabularyPracticePage() {
   const [params] = useSearchParams();
   const [round, setRound] = useState(0);
   const { lang } = useStudyLanguage();
+  const paths = useNotebookPaths();
   const ids = params.get('ids')?.split(',').filter(Boolean);
 
   const back = (
     <Button variant="ghost" size="sm" asChild className="-ml-2 mb-4">
-      <Link to="/vocabulary">
+      <Link to={paths.words}>
         <ArrowLeft /> Notebook
       </Link>
     </Button>
@@ -30,6 +31,7 @@ export default function VocabularyPracticePage() {
 
   // Explicit ids only on the first round; "Practise more" continues with the normal queue.
   const queue = buildQueue(vocab.data, { ids: round === 0 ? ids : undefined, lang });
+  const empty = !vocab.data.some((w) => w.language === lang);
 
   return (
     <>
@@ -39,10 +41,10 @@ export default function VocabularyPracticePage() {
         <EmptyState
           icon={Keyboard}
           title="Nothing to practise right now"
-          description={vocab.data.length === 0 ? 'Save some words first — click any word in a lesson.' : 'Every word has reached the top typing level. They will come back in spaced review.'}
+          description={empty ? 'Save some words first — add today’s words to the notebook.' : 'Every word has reached the top typing level. They will come back in spaced review.'}
           action={
             <Button variant="outline" size="sm" asChild>
-              <Link to={vocab.data.length === 0 ? '/lessons' : '/vocabulary'}>{vocab.data.length === 0 ? 'Explore lessons' : 'Back to notebook'}</Link>
+              <Link to={empty ? paths.home : paths.words}>{empty ? 'Open today’s plan' : 'Back to notebook'}</Link>
             </Button>
           }
         />

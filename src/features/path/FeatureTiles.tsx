@@ -22,11 +22,10 @@ const TILES: Tile[] = [
 
 /**
  * Shortcuts above the plan of the day. The picture of each is a typeset mark taken from the language itself — S+V and a red tick on the
- * English site, a character in a 田字格 box on the Chinese one, a Hangul block on the Korean one — not an icon on a gradient.
+ * English site, a character on the Chinese one, a Hangul block on the Korean one — not an icon on a gradient.
  */
 export function FeatureTiles({ tiles = TILES }: { tiles?: Tile[] }) {
   const site = useSite();
-  const font = SITE_GLYPH[site].font;
   return (
     <ul className={cn('grid grid-cols-2 gap-3 sm:grid-cols-3', tiles.length > 3 && 'lg:grid-cols-5')} aria-label="Học theo kỹ năng">
       {tiles.map((t) => (
@@ -36,7 +35,7 @@ export function FeatureTiles({ tiles = TILES }: { tiles?: Tile[] }) {
             className={cn(
               'group flex min-h-28 justify-between gap-2 overflow-hidden rounded-xl border bg-card p-3 shadow-soft transition-colors hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2',
               // five narrow tiles: the mark on top, so no label has to wrap beside it
-              site === 'en' ? 'h-full flex-col-reverse p-4' : 'items-stretch',
+              site === 'ko' ? 'items-stretch' : 'h-full flex-col-reverse p-4',
             )}
           >
             <span className="flex min-w-0 flex-col justify-between">
@@ -47,9 +46,9 @@ export function FeatureTiles({ tiles = TILES }: { tiles?: Tile[] }) {
               aria-hidden
               className={cn(
                 'flex shrink-0 items-center justify-center font-bold leading-none',
-                site === 'en' ? 'self-start' : 'self-center',
-                font,
-                site === 'zh' ? 'tianzi size-12 border border-primary/40 text-2xl' : site === 'ko' ? 'size-12 rounded-xl bg-accent text-2xl' : 'h-8 text-2xl tracking-tight',
+                // the tick is the same red pen everywhere, not a character of the language
+                SITE_GLYPH[t.glyph === '✓' ? 'en' : site].font,
+                site === 'ko' ? 'size-12 self-center rounded-xl bg-accent text-2xl' : 'h-8 self-start text-2xl tracking-tight',
                 t.warm ? 'text-warm' : 'text-primary',
               )}
             >

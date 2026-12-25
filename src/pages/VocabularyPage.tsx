@@ -1,6 +1,6 @@
 import { ConfirmDialog } from '@/components/ConfirmDialog';
 import { BookOpen, ChevronDown, Download, Eye, EyeOff, Keyboard, Search, Trash2 } from 'lucide-react';
-import { useStudyLanguage } from '@/features/study/context';
+import { useNotebookPaths, useStudyLanguage } from '@/features/study/context';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { toast } from 'sonner';
@@ -31,11 +31,13 @@ function download(name: string, content: string) {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
+/** /vocabulary and /zh/tu-vung: the same notebook for the words of the site's language. */
 export default function VocabularyPage() {
   const vocab = useVocabulary();
   const remove = useDeleteWords();
   const [params, setParams] = useSearchParams();
   const { lang } = useStudyLanguage();
+  const paths = useNotebookPaths();
   // only the words of the language being studied
   const filters = useMemo(() => ({ ...parseVocabFilters(params), lang }), [params, lang]);
   const setFilters = useCallback((f: VocabFilters) => setParams(vocabFiltersToParams({ ...f, lang: undefined }), { replace: true }), [setParams]);
@@ -55,7 +57,7 @@ export default function VocabularyPage() {
   }, [search, filters, setFilters]);
   useEffect(() => setSearch(filters.q), [filters.q]);
 
-  const all = vocab.data ?? [];
+  const all = useMemo(() => (vocab.data ?? []).filter((w) => w.language === lang), [vocab.data, lang]);
   const words = filterWords(all, filters);
   const statusCounts = countByStatus(filterWords(all, filters, ['status']));
   const checkBase = filterWords(all, filters, ['check']);
@@ -84,7 +86,7 @@ export default function VocabularyPage() {
     });
   };
 
-  const practiceHref = (ids: string[]) => `/vocabulary/practice?${new URLSearchParams(ids.length ? { ids: ids.join(',') } : filters.lang ? { lang: filters.lang } : {})}`;
+  const practiceHref = (ids: string[]) => `${paths.practice}?${new URLSearchParams(ids.length ? { ids: ids.join(',') } : filters.lang ? { lang: filters.lang } : {})}`;
 
   return (
     <>
@@ -93,11 +95,11 @@ export default function VocabularyPage() {
         description="Các từ bạn đã lưu. Bấm vào ô bất kỳ để sửa."
         actions={
           <>
-            <ImportDialog />
+            <ImportDialog defaultLanguage={lang} />
             <Button size="sm" variant="outline" onClick={exportCsv} disabled={words.length === 0}>
               <Download /> Export CSV
             </Button>
-            <AddWordDialog defaultLanguage={filters.lang ?? 'en'} />
+            <AddWordDialog defaultLanguage={lang} />
           </>
         }
       />
@@ -149,7 +151,7 @@ export default function VocabularyPage() {
           </div>
           <NativeSelect aria-label="Topic" value={filters.topic ?? ''} onChange={(e) => setFilters({ ...filters, topic: e.target.value || undefined })}>
             <option value="">Mọi chủ đề</option>
-            {topicOptions(all).map((t) => (
+            {topicOptions(all, lang).map((t) => (
               <option key={t} value={t}>
                 {t}
               </option>
@@ -193,7 +195,7 @@ export default function VocabularyPage() {
             description="Thêm các từ của bài hôm nay chỉ với một nút ở trang Hôm nay, hoặc nhập bảng từ của bạn bằng Import CSV."
             action={
               <Button variant="outline" size="sm" asChild>
-                <Link to="/dashboard">Lấy từ trong việc hôm nay</Link>
+                <Link to={paths.home}>Lấy từ trong việc hôm nay</Link>
               </Button>
             }
           />

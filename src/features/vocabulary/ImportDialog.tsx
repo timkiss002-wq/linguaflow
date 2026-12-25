@@ -11,9 +11,9 @@ import { useImportWords, type Language } from './api';
 
 const MAX_BYTES = 2 * 1024 * 1024;
 
-export function ImportDialog() {
+export function ImportDialog({ defaultLanguage }: { defaultLanguage: Language }) {
   const [open, setOpen] = useState(false);
-  const [language, setLanguage] = useState<Language>('en');
+  const [language, setLanguage] = useState<Language>(defaultLanguage);
   const [parsed, setParsed] = useState<(ImportResult & { fileName: string }) | null>(null);
   const importWords = useImportWords();
 

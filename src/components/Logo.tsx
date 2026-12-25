@@ -6,7 +6,7 @@ import { cn } from '@/lib/utils';
 export function LogoMark({ className, site = 'en' }: { className?: string; site?: Site }) {
   const g = SITE_GLYPH[site];
   return (
-    <span aria-hidden className={cn('flex size-8 shrink-0 items-center justify-center rounded-md bg-primary text-lg font-bold leading-none text-primary-foreground', g.font, site === 'zh' && '-rotate-3 rounded-sm', className)}>
+    <span aria-hidden className={cn('flex size-8 shrink-0 items-center justify-center rounded-md bg-primary text-lg font-bold leading-none text-primary-foreground', g.font, className)}>
       {g.logo}
     </span>
   );

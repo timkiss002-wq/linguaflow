@@ -1,5 +1,6 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { useUser } from '@/features/auth/useAuth';
+import { toPinyin } from '@/lib/chinese/pinyin';
 import { getSupabase } from '@/lib/supabase';
 import { lookupEnglish } from '@/lib/vocab/dictionary';
 import { reviewCheck } from '@/lib/vocab/check';
@@ -15,21 +16,28 @@ export const vocabKeys = {
   lookup: (language: Language, term: string) => ['lookup', language, term] as const,
 };
 
-/** The whole notebook, newest first. Filtering happens in the browser so the sheet feels instant. */
+/** rows per request: the API never returns more than 1,000 */
+const PAGE = 1000;
+
+/** The whole notebook (English and Chinese), newest first. Filtering happens in the browser so the sheet feels instant. */
+async function fetchVocabulary(): Promise<VocabWord[]> {
+  const out: VocabWord[] = [];
+  for (let from = 0; ; from += PAGE) {
+    const { data, error } = await getSupabase()
+      .from('vocabulary')
+      .select('*, lesson:lessons(title)')
+      .order('created_at', { ascending: false })
+      .order('id')
+      .range(from, from + PAGE - 1);
+    if (error) throw error;
+    out.push(...(data as VocabWord[]));
+    if (data.length < PAGE) return out;
+  }
+}
+export const vocabularyQuery = (userId: string) => ({ queryKey: vocabKeys.all(userId), queryFn: fetchVocabulary });
+
 export function useVocabulary() {
-  const user = useUser();
-  return useQuery({
-    queryKey: vocabKeys.all(user.id),
-    queryFn: async (): Promise<VocabWord[]> => {
-      const { data, error } = await getSupabase()
-        .from('vocabulary')
-        .select('*, lesson:lessons(title)')
-        .order('created_at', { ascending: false })
-        .limit(5000);
-      if (error) throw error;
-      return data as VocabWord[];
-    },
-  });
+  return useQuery(vocabularyQuery(useUser().id));
 }
 
 export class DuplicateWordError extends Error {
@@ -113,7 +121,7 @@ export function useDeleteWords() {
   });
 }
 
-/** Bulk import (CSV). Words already in the notebook are skipped, not overwritten. */
+/** Bulk import (CSV, words of the HSK list). Words already in the notebook are skipped, not overwritten. */
 export function useImportWords() {
   const user = useUser();
   const qc = useQueryClient();
@@ -128,11 +136,13 @@ export function useImportWords() {
           meaning_vi: r.meaning_vi,
           topic: r.topic,
           part_of_speech: r.part_of_speech,
-          reading: r.reading,
+          reading: r.reading ?? (language === 'zh' ? toPinyin(r.term) : null),
           context_sentence: r.context_sentence,
           examples: r.examples,
           review_input: r.review_input ?? '',
           review_correct: reviewCheck(r.term, r.review_input ?? '', language),
+          // words added together keep their order
+          ...(r.created_at ? { created_at: r.created_at } : {}),
         }));
         const { data, error } = await getSupabase()
           .from('vocabulary')
@@ -200,6 +210,8 @@ export function useRecordTyping() {
   });
 }
 
+/** The Chinese notebook is sorted by HSK level. */
+const ZH_TOPICS = ['HSK4', 'HSK5', 'HSK6'];
 /** Topics from the learner's sheet plus anything they've used. */
 export const DEFAULT_TOPICS = [
   'Daily life',
@@ -215,9 +227,9 @@ export const DEFAULT_TOPICS = [
   'Travel',
 ];
 
-export function topicOptions(words: VocabWord[] | undefined): string[] {
-  const used = new Set(words?.map((w) => w.topic).filter((t): t is string => Boolean(t)));
-  const merged = [...DEFAULT_TOPICS];
+export function topicOptions(words: VocabWord[] | undefined, language: Language): string[] {
+  const used = new Set(words?.filter((w) => w.language === language).map((w) => w.topic).filter((t): t is string => Boolean(t)));
+  const merged = [...(language === 'zh' ? ZH_TOPICS : DEFAULT_TOPICS)];
   for (const t of used) if (!merged.some((m) => m.toLowerCase() === t.toLowerCase())) merged.push(t);
   return merged;
 }

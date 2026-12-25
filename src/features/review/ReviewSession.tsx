@@ -7,6 +7,7 @@ import { Progress } from '@/components/ui/progress';
 import { SpeechErrorNotice } from '@/features/audio/SpeechErrorNotice';
 import { useSpeech } from '@/features/audio/useSpeech';
 import { useStudySession } from '@/features/dictation/api';
+import { ZhGloss } from '@/features/hsk/ZhGloss';
 import { PosBadge } from '@/features/vocabulary/PosBadge';
 import type { VocabWord } from '@/features/vocabulary/api';
 import { toUserMessage } from '@/lib/errors';
@@ -177,6 +178,7 @@ export function ReviewSession({ language, queue: initial, mode, direction, onDon
             {card!.context_sentence && (
               <p className="rounded-md bg-muted/60 px-3 py-2 text-sm" lang={lang}>
                 <Highlight text={card!.context_sentence} term={card!.term} />
+                {lang === 'zh' && <ZhGloss text={card!.context_sentence} pinyin={false} />}
               </p>
             )}
             {card!.examples?.[0] && (

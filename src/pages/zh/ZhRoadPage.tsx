@@ -7,7 +7,7 @@ import { ProgressRing } from '@/components/ProgressRing';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { Skeleton } from '@/components/ui/skeleton';
-import { useHskBook, useHskCards } from '@/features/hsk/api';
+import { useHskBook, useLearnToday, useLearntWords } from '@/features/hsk/api';
 import { dayDone, DAILY_NEW, hsk4Road, hsk4Started, PART_MINUTES, partDone } from '@/lib/hsk/roadmap';
 import { SEEDED } from '@/lib/hsk/words';
 
@@ -16,12 +16,12 @@ const ICON = { review: RotateCcw, new1: BookOpenCheck, new2: BookOpenCheck, gram
 /** /zh/lo-trinh: the road through the rest of HSK4, 20 new words a day in four parts of 15 minutes. */
 export default function ZhRoadPage() {
   const book = useHskBook();
-  const cards = useHskCards();
-  const failed = book.error ?? cards.error;
-  if (failed) return <ErrorState error={failed} onRetry={() => void Promise.all([book.refetch(), cards.refetch()])} />;
-  if (!book.data || !cards.data) return <Skeleton className="h-96" />;
+  const words = useLearntWords();
+  const learn = useLearnToday();
+  if (words.error) return <ErrorState error={words.error} onRetry={() => void words.refetch()} />;
+  if (!book.data || !words.data) return <Skeleton className="h-96" />;
 
-  const started = new Set(cards.data.map((c) => c.word_id));
+  const started = new Set(words.data.map((c) => c.word_id));
   const road = hsk4Road(book.data);
   const today = road.find((d) => !dayDone(d, started));
   const doneDays = road.filter((d) => dayDone(d, started)).length;
@@ -35,7 +35,7 @@ export default function ZhRoadPage() {
       title: `Ngày ${d.n}`,
       sub: `Từ ${d.from}–${d.to} · ${d.point.title}`,
       hint: `Ngày ${d.n}: từ HSK4 ${d.from}–${d.to} · ngữ pháp ${d.point.title}`,
-      to: '/zh/hoc/moi',
+      to: '/zh/on-tap',
       state: dayDone(d, started) ? 'done' : d.n === today?.n ? 'current' : 'open',
       progress: { done, total: wordParts.length },
     };
@@ -64,15 +64,21 @@ export default function ZhRoadPage() {
                 <p className="mt-1 text-sm text-muted-foreground" lang={p.words.length ? 'zh' : undefined}>
                   {p.detail}
                 </p>
-                <Button asChild size="sm" variant="outline" className="mt-3">
-                  <Link to={p.to}>
+                {p.words.length ? (
+                  <Button size="sm" variant="outline" className="mt-3" onClick={learn.go} disabled={learn.busy}>
                     Mở <ArrowRight />
-                  </Link>
-                </Button>
+                  </Button>
+                ) : (
+                  <Button asChild size="sm" variant="outline" className="mt-3">
+                    <Link to={p.to}>
+                      Mở <ArrowRight />
+                    </Link>
+                  </Button>
+                )}
               </TaskRow>
             );
           })}
-          {!today && <p className="text-sm text-muted-foreground">Mở “Từ vựng” để học tiếp HSK5.</p>}
+          {!today && <p className="text-sm text-muted-foreground">Mở “Hôm nay” để học tiếp HSK5.</p>}
         </section>
         <Card className="flex flex-col items-center gap-3 rounded-2xl p-5 text-center">
           <ProgressRing value={doneDays} max={Math.max(1, road.length)} size={96}>
