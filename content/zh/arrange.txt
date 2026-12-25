@@ -1,0 +1,558 @@
+// Ngữ pháp và câu sắp xếp (排列词语成句) của trang /zh/ngu-phap. Sửa xong chạy: npx vite-node scripts/build-zh-arrange.ts
+// # id | tên | công thức | cách dùng      ! lưu ý về trật tự từ      = câu ví dụ | nghĩa
+// mảnh/mảnh/mảnh。 | nghĩa | thứ tự khác cũng đúng ; …
+# ba | Câu chữ 把 | S + 把 + O + V + phần kết quả | Dùng khi nói đã làm gì với một vật cụ thể: vật chuyển đi đâu, thành ra sao.
+! Sau động từ phải có phần kết quả (了, 好, 在…). 别, 不, 没, 请 đứng trước 把.
+= 我把水喝完了。 | Tôi uống hết nước rồi.
+= 你把椅子搬过来。 | Bạn chuyển cái ghế qua đây.
+请/把/门/关上。 | Xin đóng cửa lại.
+我/把/作业/做完了。 | Tôi làm xong bài tập rồi.
+他/把/书/放在/桌子上了。 | Anh ấy để sách lên bàn rồi.
+请/把/你的名字/写在这儿。 | Hãy viết tên bạn ở đây.
+妈妈/把/衣服/洗干净了。 | Mẹ giặt sạch quần áo rồi.
+别/把/手机/忘在教室里。 | Đừng bỏ quên điện thoại trong lớp.
+请/把/这个工作/安排好。 | Hãy sắp xếp ổn thỏa công việc này.
+他/没/把这件事/告诉/经理。 | Anh ấy không nói chuyện này cho giám đốc.
+# trangngu | Trật tự câu cơ bản | S + khi nào + ở đâu / với ai + V + O | Tiếng Trung đặt thời gian và nơi chốn trước động từ, ngược với tiếng Việt.
+! Thời gian đứng ngay trước hoặc ngay sau chủ ngữ, không đứng cuối câu.
+= 我每天在家吃早饭。 | Hằng ngày tôi ăn sáng ở nhà.
+= 她昨天在商店买了一条裙子。 | Hôm qua cô ấy mua một cái váy ở cửa hàng.
+我/明天/在图书馆/等你。 | Ngày mai tôi đợi bạn ở thư viện. | 明天我在图书馆等你
+他/每天晚上/在房间里/写作业。 | Tối nào anh ấy cũng làm bài tập trong phòng. | 每天晚上他在房间里写作业
+我们/上个星期/在学校/见过面。 | Tuần trước chúng tôi đã gặp nhau ở trường. | 上个星期我们在学校见过面
+弟弟/下午/跟朋友一起/打篮球。 | Buổi chiều em trai chơi bóng rổ cùng bạn. | 下午弟弟跟朋友一起打篮球
+爸爸/从早上九点/工作到/下午五点。 | Bố làm việc từ 9 giờ sáng đến 5 giờ chiều.
+经理/下个月/去北京/出差。 | Tháng sau giám đốc đi Bắc Kinh công tác. | 下个月经理去北京出差
+我打算/周末/跟同学/去爬山。 | Tôi định cuối tuần đi leo núi với bạn học. | 周末我打算跟同学去爬山 ; 我打算跟同学周末去爬山
+# bei | Câu bị động 被 | S (chịu tác động) + 被 + (người làm) + V + kết quả | Chủ ngữ là bên bị tác động. Thường đi với việc không mong muốn.
+! Sau động từ cũng phải có kết quả. 没, 不 đứng trước 被.
+= 我的伞被人拿走了。 | Ô của tôi bị người ta lấy mất rồi.
+= 鱼被小猫吃了。 | Cá bị mèo con ăn mất rồi.
+我的自行车/被/哥哥/骑走了。 | Xe đạp của tôi bị anh trai đi mất rồi.
+蛋糕/被/弟弟/吃完了。 | Bánh kem bị em trai ăn hết rồi.
+那本书/被/同学/借走了。 | Quyển sách đó bị bạn học mượn mất rồi.
+窗户/被/风/打开了。 | Cửa sổ bị gió thổi mở.
+他/被/老师/批评了。 | Cậu ấy bị thầy giáo phê bình.
+我的手机/没/被/弟弟/用坏。 | Điện thoại của tôi không bị em trai dùng hỏng.
+他的错误/被/经理/发现了。 | Lỗi của anh ấy bị giám đốc phát hiện rồi.
+# shide | Nhấn mạnh 是…的 | S + 是 + thời gian / nơi / cách / người + V + 的 | Việc đã xảy ra rồi, câu nhấn vào khi nào, ở đâu, bằng cách nào, ai làm.
+! Điều muốn nhấn đứng ngay sau 是, 的 đứng cuối câu.
+= 我是坐飞机来的。 | Tôi đến bằng máy bay.
+= 他是去年来中国的。 | Anh ấy đến Trung Quốc năm ngoái.
+我/是/昨天晚上/到北京的。 | Tôi đến Bắc Kinh vào tối qua.
+你/是/怎么/知道的？ | Làm sao bạn biết được?
+他们/是/在学校/认识的。 | Họ quen nhau ở trường.
+这件衣服/是/在哪儿/买的？ | Cái áo này mua ở đâu?
+我/是/跟妈妈一起/来的。 | Tôi đến cùng mẹ.
+这个蛋糕/是/我姐姐/做的。 | Cái bánh kem này là chị tôi làm.
+这张表格/是/谁/打印的？ | Tờ biểu mẫu này ai in?
+# bi | So sánh 比 | A + 比 + B + tính từ (+ mức chênh) | So sánh hơn. Mức chênh đặt sau tính từ: 大两岁, 好一点儿, 高得多.
+! Không dùng 很, 非常 trước tính từ; muốn nhấn thì dùng 更, 还.
+= 他比我高。 | Anh ấy cao hơn tôi.
+= 这个比那个便宜十块钱。 | Cái này rẻ hơn cái kia mười đồng.
+今天/比/昨天/热。 | Hôm nay nóng hơn hôm qua.
+我哥哥/比/我/大两岁。 | Anh tôi lớn hơn tôi hai tuổi.
+这件衣服/比/那件/贵一点儿。 | Cái áo này đắt hơn cái kia một chút.
+坐飞机/比/坐火车/快得多。 | Đi máy bay nhanh hơn đi tàu nhiều.
+他的汉语/比/以前/好多了。 | Tiếng Trung của anh ấy tốt hơn trước nhiều.
+这次考试/比/上次/更/难。 | Bài thi lần này còn khó hơn lần trước.
+# jieguo | Bổ ngữ kết quả | V + 完 / 好 / 到 / 见 / 懂 / 错 (+ O) + 了 | Chữ đứng ngay sau động từ cho biết việc làm ra kết quả gì.
+! Phủ định dùng 没 và bỏ 了: 没看完, 没听懂.
+= 我写完作业了。 | Tôi viết xong bài tập rồi.
+= 你听见了吗？ | Bạn nghe thấy chưa?
+我/已经/做完/今天的作业/了。 | Tôi đã làm xong bài tập hôm nay rồi. | 今天的作业我已经做完了
+你/听懂/老师的话/了吗？ | Bạn nghe hiểu lời thầy chưa? | 老师的话你听懂了吗
+我/没/看见/你的手机。 | Tôi không nhìn thấy điện thoại của bạn. | 你的手机我没看见
+他/终于/找到/自己的护照/了。 | Cuối cùng anh ấy đã tìm thấy hộ chiếu của mình. | 自己的护照他终于找到了
+晚饭/已经/准备/好了。 | Bữa tối đã chuẩn bị xong rồi.
+你/写错了/两个/汉字。 | Bạn viết sai hai chữ Hán.
+我/还没/看完/这本书。 | Tôi vẫn chưa đọc xong quyển sách này. | 这本书我还没看完
+# de | Bổ ngữ trạng thái 得 | S + V + 得 + tính từ | Nhận xét hành động diễn ra thế nào. Có tân ngữ thì lặp động từ: 说汉语说得很好.
+! 得 đứng ngay sau động từ, trước 很 + tính từ.
+= 他说得很清楚。 | Anh ấy nói rất rõ.
+= 她写汉字写得很好。 | Cô ấy viết chữ Hán rất đẹp.
+他/跑得/非常/快。 | Anh ấy chạy vô cùng nhanh.
+她/唱歌/唱得/很好听。 | Cô ấy hát rất hay.
+你/今天/起得/真早。 | Hôm nay bạn dậy sớm thật. | 今天你起得真早
+他/开车/开得/太快了。 | Anh ấy lái xe nhanh quá.
+这个问题/你/回答得/很好。 | Câu hỏi này bạn trả lời rất tốt. | 你这个问题回答得很好
+他们/昨天/表演得/非常/成功。 | Hôm qua họ biểu diễn vô cùng thành công. | 昨天他们表演得非常成功
+# dingngu | Định ngữ dài với 的 | (cụm bổ nghĩa) + 的 + danh từ | Tiếng Việt nói "quyển sách tôi mua hôm qua", tiếng Trung đặt cả cụm đó lên trước: 我昨天买的书.
+! Danh từ chính luôn đứng cuối cụm, ngay sau 的 (hoặc sau 的 + 那个).
+= 这是我昨天买的书。 | Đây là quyển sách tôi mua hôm qua.
+= 穿红衣服的人是我姐姐。 | Người mặc áo đỏ là chị tôi.
+这是/我昨天/买的/裙子。 | Đây là cái váy tôi mua hôm qua.
+妈妈/做的/菜/很好吃。 | Món mẹ nấu rất ngon.
+你/刚才/说的话/我没听懂。 | Lời bạn vừa nói tôi nghe không hiểu. | 刚才你说的话我没听懂 ; 我没听懂你刚才说的话
+坐在/我旁边的/那个人/是我同学。 | Người ngồi cạnh tôi là bạn học của tôi.
+他/住的/房子/离学校很近。 | Căn nhà anh ấy ở rất gần trường.
+我最喜欢的/季节/是/秋天。 | Mùa tôi thích nhất là mùa thu. | 秋天是我最喜欢的季节
+北京/是/一个/很有名的/城市。 | Bắc Kinh là một thành phố rất nổi tiếng. | 北京是很有名的一个城市
+# buyu | Bổ ngữ khả năng | V + 得 / 不 + kết quả | Làm được hay không làm được: 听得懂 / 听不懂, 看得见 / 看不见.
+! 得, 不 chen vào giữa động từ và kết quả; không nói 不听懂.
+= 我听不懂他说的话。 | Tôi nghe không hiểu lời anh ấy nói.
+= 这么小的字，我看不清楚。 | Chữ nhỏ thế này tôi nhìn không rõ.
+老师说的话，/你/听得懂/吗？ | Lời thầy nói bạn nghe có hiểu không? | 你听得懂老师说的话吗
+黑板上的字，/你/看得清楚/吗？ | Chữ trên bảng bạn nhìn rõ không? | 你看得清楚黑板上的字吗
+这么多菜，/我们/两个人/吃不完。 | Nhiều món thế này hai đứa mình ăn không hết. | 我们两个人吃不完这么多菜
+我/怎么也/找不到/我的眼镜。 | Tôi tìm thế nào cũng không thấy kính của mình. | 我的眼镜我怎么也找不到
+他/一个人/搬不动/这张桌子。 | Một mình anh ấy không chuyển nổi cái bàn này. | 这张桌子他一个人搬不动
+今天的/作业/我/做得完。 | Bài tập hôm nay tôi làm xong được. | 我做得完今天的作业 ; 我今天的作业做得完
+# quxiang | Bổ ngữ xu hướng | V + 来 / 去；V + 出来 / 起来 / 进去… | Cho biết hướng của hành động: 来 về phía người nói, 去 ra xa.
+! Nơi chốn chen vào giữa: 走进教室来, 跑回家去.
+= 他走进教室来了。 | Anh ấy đi vào lớp rồi.
+= 请你把书拿出来。 | Bạn lấy sách ra đi.
+外面太冷了，/你/快/进来吧。 | Ngoài trời lạnh lắm, bạn mau vào đi. | 你快进来吧外面太冷了
+他/从房间里/走/出来了。 | Anh ấy từ trong phòng đi ra rồi.
+请/明天/把护照/带来。 | Ngày mai hãy mang hộ chiếu đến nhé. | 明天请把护照带来
+孩子们/都/跑回家/去了。 | Bọn trẻ đều chạy về nhà rồi.
+小狗/从外面/跑/进来了。 | Chú chó con từ bên ngoài chạy vào rồi.
+弟弟/从书包里/拿出/一本书来。 | Em trai lấy từ trong cặp ra một quyển sách.
+我/终于/想起来/他的名字了。 | Cuối cùng tôi nhớ ra tên anh ấy rồi.
+# zhe | Trạng thái kéo dài 着 | V + 着；nơi chốn + V + 着 + vật / người | Hành động hoặc trạng thái đang được giữ nguyên. Câu "ở đâu có gì" bắt đầu bằng nơi chốn.
+! Số lượng đứng sau 着: 放着一本书. Không thêm 在 trước nơi chốn đầu câu.
+= 桌子上放着一本书。 | Trên bàn đặt một quyển sách.
+= 门开着。 | Cửa đang mở.
+桌子上/放着/一个/大蛋糕。 | Trên bàn có đặt một cái bánh kem lớn.
+教室里/坐着/很多/学生。 | Trong lớp có rất nhiều học sinh đang ngồi.
+他/喜欢/听着音乐/写作业。 | Anh ấy thích vừa nghe nhạc vừa làm bài tập.
+老师/手里/拿着/一本书。 | Trong tay thầy giáo cầm một quyển sách.
+她/今天/穿着/一条/漂亮的裙子。 | Hôm nay cô ấy mặc một chiếc váy đẹp. | 今天她穿着一条漂亮的裙子
+房间里的/灯/还/开着。 | Đèn trong phòng vẫn đang bật.
+窗户旁边/站着/一个/小女孩儿。 | Bên cửa sổ có một bé gái đang đứng.
+# shiliang | Bổ ngữ thời lượng | S + V + 了 + bao lâu (+ 的) + O | Khoảng thời gian làm việc gì đứng sau động từ, trước tân ngữ.
+! Thời điểm (昨天, 八点) đứng trước động từ; thời lượng (三年, 半个小时) đứng sau.
+= 我学了三年汉语。 | Tôi học tiếng Trung ba năm rồi.
+= 他睡了八个小时。 | Anh ấy ngủ tám tiếng.
+我朋友/学了/两年/汉语。 | Bạn tôi học tiếng Trung hai năm.
+他/每天/运动/一个小时。 | Mỗi ngày anh ấy tập thể thao một tiếng. | 每天他运动一个小时
+我们/坐了/三个小时的/飞机。 | Chúng tôi đi máy bay ba tiếng.
+我/在门口/等了你/半个小时。 | Tôi đợi bạn ở cửa nửa tiếng. | 在门口我等了你半个小时
+她/在这个公司/工作了/五年。 | Cô ấy làm ở công ty này năm năm.
+昨天晚上/我/只睡了/四个小时。 | Tối qua tôi chỉ ngủ bốn tiếng. | 我昨天晚上只睡了四个小时
+这本书/我/看了/一个星期。 | Quyển sách này tôi đọc mất một tuần. | 我这本书看了一个星期
+# lianzi | Câu khiến 让 / 使 / 叫 | A + 让 + B + V / tính từ | Ai hoặc cái gì khiến, bảo, cho phép ai làm gì.
+! 不, 没 đứng trước 让, không đứng sau.
+= 妈妈让我去超市买牛奶。 | Mẹ bảo tôi đi siêu thị mua sữa.
+= 他的话让我很难过。 | Lời anh ấy làm tôi rất buồn.
+这个消息/让/大家/很高兴。 | Tin này làm mọi người rất vui.
+妈妈/不让/我/玩电脑。 | Mẹ không cho tôi chơi máy tính.
+老师/让/我们/回答问题。 | Thầy bảo chúng tôi trả lời câu hỏi.
+经理/让/他/明天出差。 | Giám đốc bảo anh ấy mai đi công tác.
+他说的话/让/妈妈/非常/生气。 | Lời nó nói khiến mẹ vô cùng tức giận.
+医生/叫/爷爷/多休息。 | Bác sĩ bảo ông nghỉ ngơi nhiều.
+# jieci | Giới từ 离 / 从…到 / 向 / 对 / 给 | S + giới từ + O + V / tính từ | 离: cách; 从…到: từ…đến; 向: về phía; 对: đối với; 给: cho ai.
+! Cả cụm giới từ đứng trước động từ, tính từ.
+= 我家离学校很远。 | Nhà tôi cách trường rất xa.
+= 请向右走。 | Xin đi về bên phải.
+学校/离/火车站/不太远。 | Trường học cách ga tàu không xa lắm.
+从这儿/到机场/需要/一个小时。 | Từ đây đến sân bay cần một tiếng.
+你/从这儿/向左/走。 | Bạn đi từ đây về bên trái. | 从这儿你向左走
+他/对中国文化/很/了解。 | Anh ấy rất am hiểu văn hóa Trung Quốc.
+老师/对/每个学生/都很好。 | Thầy giáo đối với học sinh nào cũng tốt.
+我/每个星期/给爷爷/打一次电话。 | Mỗi tuần tôi gọi cho ông một lần. | 每个星期我给爷爷打一次电话
+喝热水/对感冒/很/有帮助。 | Uống nước nóng rất có ích khi bị cảm.
+# meiyou | Không bằng 没有 | A + 没有 + B + (这么 / 那么) + tính từ | Phủ định của so sánh 比: A không đến mức như B.
+! 那么 đứng ngay trước tính từ. Không thêm 很.
+= 他没有我高。 | Anh ấy không cao bằng tôi.
+= 这儿没有北京那么冷。 | Ở đây không lạnh bằng Bắc Kinh.
+今天/没有/昨天/那么热。 | Hôm nay không nóng bằng hôm qua.
+我/没有/姐姐/那么高。 | Tôi không cao bằng chị.
+这个问题/没有/那个/难。 | Câu này không khó bằng câu kia.
+走路/没有/开车/快。 | Đi bộ không nhanh bằng lái xe.
+我说汉语/没有/他/说得/那么好。 | Tôi nói tiếng Trung không giỏi bằng anh ấy.
+这个城市的/冬天/没有/北方/那么冷。 | Mùa đông ở thành phố này không lạnh bằng miền Bắc.
+# yinwei | Vì… nên… 因为…所以… | 因为 A，所以 B | Nguyên nhân rồi kết quả. Tiếng Trung giữ cả hai từ nối.
+! 因为 đứng trước hoặc sau chủ ngữ đều được; 所以 luôn đứng trước chủ ngữ của vế sau.
+= 因为下雨，所以我没去跑步。 | Vì mưa nên tôi không đi chạy bộ.
+= 因为太累了，所以他睡着了。 | Vì mệt quá nên anh ấy ngủ mất rồi.
+因为/天气不好，/所以/我们没去。 | Vì thời tiết xấu nên chúng tôi không đi.
+因为/他病了，/所以/没来上课。 | Vì cậu ấy ốm nên không đến lớp.
+因为/堵车，/所以/我来晚了。 | Vì tắc đường nên tôi đến muộn.
+我/因为/工作很忙，/所以/没给你打电话。 | Tôi vì công việc bận nên chưa gọi cho bạn. | 因为我工作很忙所以没给你打电话
+因为/她很努力，/所以/成绩/越来越好。 | Vì cô ấy rất chăm nên thành tích ngày càng tốt.
+因为/票/太贵了，/所以/我没买。 | Vì vé đắt quá nên tôi không mua.
+# guo | Đã từng 过 | S + (没) + V + 过 + O | Nói về trải nghiệm: đã từng hay chưa từng làm gì.
+! Phủ định dùng 没 + V + 过, không dùng 不. Số lần đứng sau 过.
+= 我去过北京。 | Tôi từng đi Bắc Kinh.
+= 他没学过汉语。 | Anh ấy chưa từng học tiếng Trung.
+我/从来/没/坐过/飞机。 | Tôi chưa từng đi máy bay. | 飞机我从来没坐过
+你/吃过/中国菜/吗？ | Bạn đã từng ăn món Trung Quốc chưa? | 中国菜你吃过吗
+我/以前/看过/这个电影。 | Trước đây tôi từng xem phim này. | 以前我看过这个电影 ; 这个电影我以前看过
+他/没/去过/长城。 | Anh ấy chưa từng đi Trường Thành. | 长城他没去过
+她/在上海/工作过/两年。 | Cô ấy từng làm việc ở Thượng Hải hai năm.
+我朋友/见过/那个医生/两次。 | Bạn tôi từng gặp bác sĩ đó hai lần. | 那个医生我朋友见过两次
+这本书/我/看过/三遍。 | Quyển sách này tôi đọc ba lượt rồi. | 我看过三遍这本书 ; 我这本书看过三遍
+# suiran | Tuy… nhưng… 虽然…但是… | 虽然 A，但是 / 可是 B | Hai vế trái ngược. Tiếng Trung giữ cả 虽然 và 但是.
+! 但是 luôn đứng đầu vế sau, trước chủ ngữ.
+= 虽然很贵，但是我很喜欢。 | Tuy đắt nhưng tôi rất thích.
+= 虽然他很小，但是很聪明。 | Tuy cậu ấy còn nhỏ nhưng rất thông minh.
+虽然/很累，/但是/我很高兴。 | Tuy rất mệt nhưng tôi rất vui.
+虽然/下雨了，/但是/他还是去了。 | Tuy trời mưa nhưng anh ấy vẫn đi.
+虽然/汉字很难，/可是/我喜欢写。 | Tuy chữ Hán khó nhưng tôi thích viết.
+他/虽然/很忙，/但是/每天都运动。 | Anh ấy tuy bận nhưng ngày nào cũng tập. | 虽然他很忙但是每天都运动
+虽然/我们/是邻居，/但是/很少见面。 | Tuy là hàng xóm nhưng chúng tôi ít gặp nhau. | 我们虽然是邻居但是很少见面
+虽然/这个菜/不好看，/但是/很好吃。 | Món này tuy không đẹp mắt nhưng rất ngon. | 这个菜虽然不好看但是很好吃
+# zhengzai | Đang làm 正在…呢 | S + 正在 (+ nơi chốn) + V + O (+ 呢) | Hành động đang diễn ra ngay lúc nói.
+! Nơi chốn đứng sau 正在, trước động từ. 呢 đứng cuối câu.
+= 他正在打电话呢。 | Anh ấy đang gọi điện thoại.
+= 她正在公园里跑步。 | Cô ấy đang chạy bộ trong công viên.
+妈妈/正在/厨房里/做饭/呢。 | Mẹ đang nấu cơm trong bếp.
+外面/正在/下着/大雨。 | Bên ngoài đang mưa to.
+我/到家的时候，/他/正在睡觉。 | Lúc tôi về đến nhà, anh ấy đang ngủ.
+弟弟/正在/房间里/玩游戏/呢。 | Em trai đang chơi trò chơi trong phòng.
+别说话，/老师/正在/讲课/呢。 | Đừng nói chuyện, thầy đang giảng bài.
+他们/正在/教室里/考试。 | Họ đang thi trong lớp.
+# ruguo | Nếu… thì… 如果…就… | 如果 A，(chủ ngữ) 就 B | Giả thiết và kết quả.
+! 就 đứng sau chủ ngữ của vế sau: 我就去, không nói 就我去.
+= 如果你累了，就休息吧。 | Nếu bạn mệt thì nghỉ đi.
+= 如果有问题，就问我。 | Nếu có câu hỏi thì hỏi tôi.
+如果/明天下雨，/我们/就不去了。 | Nếu mai mưa thì chúng ta không đi nữa. | 我们如果明天下雨就不去了
+如果/你有时间，/就/来我家吧。 | Nếu bạn rảnh thì đến nhà tôi nhé.
+如果/不知道，/你/就问老师。 | Nếu không biết thì bạn hỏi thầy. | 你如果不知道就问老师
+如果/你喜欢，/我/就送给你。 | Nếu bạn thích thì tôi tặng bạn.
+如果/你/不舒服，/就/去看医生。 | Nếu bạn không khỏe thì đi khám bác sĩ. | 你如果不舒服就去看医生
+如果/坐地铁，/半个小时/就能到。 | Nếu đi tàu điện ngầm thì nửa tiếng là đến.
+# youdianr | 有点儿 và 一点儿 | 有点儿 + tính từ；tính từ + 一点儿 | 有点儿: hơi (thường là chê). 一点儿: hơn một chút, dùng khi so sánh hoặc yêu cầu.
+! 有点儿 đứng trước tính từ, 一点儿 đứng sau.
+= 我今天有点儿累。 | Hôm nay tôi hơi mệt.
+= 请说慢一点儿。 | Xin nói chậm một chút.
+我觉得/这双鞋/有点儿/大。 | Tôi thấy đôi giày này hơi to.
+这儿的/天气/有点儿/热。 | Thời tiết ở đây hơi nóng.
+请/你/说得/慢一点儿。 | Bạn hãy nói chậm một chút.
+有没有/便宜一点儿/的/裤子？ | Có cái quần nào rẻ hơn một chút không?
+他/今天/有点儿/不高兴。 | Hôm nay anh ấy hơi không vui. | 今天他有点儿不高兴
+这个菜/好像/有点儿/咸。 | Món này hình như hơi mặn.
+明天/你/早一点儿/来吧。 | Ngày mai bạn đến sớm một chút nhé. | 你明天早一点儿来吧
+# budan | Không những… mà còn… 不但…而且… | 不但 / 不仅 A，而且 B | Vế sau tiến thêm một bậc.
+! Hai vế cùng chủ ngữ thì chủ ngữ đứng trước 不但.
+= 他不但聪明，而且努力。 | Anh ấy không những thông minh mà còn chăm chỉ.
+= 这儿不但干净，而且安静。 | Ở đây không những sạch mà còn yên tĩnh.
+他/不但会唱歌，/而且/会跳舞。 | Anh ấy không những biết hát mà còn biết nhảy. 
+这个菜/不但好吃，/而且/很便宜。 | Món này không những ngon mà còn rẻ.
+她/不仅漂亮，/而且/很聪明。 | Cô ấy không chỉ xinh mà còn thông minh.
+抽烟/不仅影响自己，/而且/影响/家人。 | Hút thuốc không chỉ ảnh hưởng mình mà còn ảnh hưởng người nhà.
+他/不但/没生气，/而且/还笑了。 | Anh ấy không những không giận mà còn cười.
+这家餐厅/不仅/菜好吃，/而且/服务员也热情。 | Nhà hàng này không chỉ đồ ăn ngon mà nhân viên cũng nhiệt tình.
+# yiyang | Giống nhau 跟…一样 | A + 跟 + B + 一样 (+ tính từ) | A bằng B, giống B. Phủ định: 不一样.
+! Tính từ đứng sau 一样: 一样高.
+= 我跟他一样高。 | Tôi cao bằng anh ấy.
+= 我的书跟你的一样。 | Sách của tôi giống của bạn.
+我的手机/跟/你的/一样。 | Điện thoại của tôi giống của bạn.
+弟弟/跟哥哥/一样/聪明。 | Em trai thông minh như anh trai.
+今天/跟昨天/一样/冷。 | Hôm nay lạnh như hôm qua.
+这两个词的/意思/不/一样。 | Nghĩa của hai từ này không giống nhau.
+这条裙子/跟/那条/一样/贵。 | Cái váy này đắt bằng cái kia.
+我的爱好/跟/他的/差不多。 | Sở thích của tôi gần giống của anh ấy.
+学汉语/跟学英语/一样/有意思。 | Học tiếng Trung thú vị như học tiếng Anh.
+# yijiu | Vừa… là… 一…就… | 一 + V1 + 就 + V2 | Việc sau xảy ra ngay sau việc trước.
+! 一 và 就 đứng ngay trước động từ, sau chủ ngữ của mỗi vế.
+= 我一下课就回家。 | Tôi tan học là về nhà ngay.
+= 天气一冷，他就感冒。 | Trời vừa lạnh là anh ấy cảm.
+我/一到家/就/给你打电话。 | Tôi về đến nhà là gọi cho bạn ngay.
+他/一看书/就/想睡觉。 | Cậu ấy cứ đọc sách là buồn ngủ.
+老师/一进来，/大家/就不说话了。 | Thầy vừa vào là mọi người im ngay.
+她/一紧张/就/说不出话。 | Cô ấy cứ căng thẳng là không nói nên lời.
+弟弟/一下课/就/去打篮球。 | Em trai cứ tan học là đi chơi bóng rổ.
+我/一出门/就/下雨了。 | Tôi vừa ra khỏi nhà thì trời mưa.
+# jiucai | Sớm 就, muộn 才 | S + thời gian + 就 / 才 + V | 就: sớm, nhanh hơn dự kiến. 才: muộn, chậm hơn dự kiến.
+! Thời gian đứng trước 就, 才. Câu có 才 thường không có 了.
+= 他六点就起床了。 | Sáu giờ anh ấy đã dậy rồi.
+= 我十点才起床。 | Mười giờ tôi mới dậy.
+他/今天/五点/就/起床了。 | Hôm nay mới năm giờ anh ấy đã dậy. | 今天他五点就起床了
+弟弟/昨天/十二点/才/睡觉。 | Hôm qua mười hai giờ em trai mới ngủ. | 昨天弟弟十二点才睡觉
+会议/上午九点/才/开始。 | Chín giờ sáng cuộc họp mới bắt đầu.
+她/五岁/就/会游泳了。 | Năm tuổi cô ấy đã biết bơi.
+我等了/一个小时，/他/才/来。 | Tôi đợi một tiếng anh ấy mới đến.
+你怎么/现在/才/告诉我？ | Sao bây giờ bạn mới nói cho tôi? | 现在你怎么才告诉我
+# yuelaiyue | Ngày càng 越来越 / 越…越… | 越来越 + tính từ；越 A 越 B | Mức độ tăng dần theo thời gian hoặc theo vế trước.
+! Không thêm 很, 非常 sau 越来越.
+= 她越来越漂亮了。 | Cô ấy ngày càng xinh.
+= 他越说越快。 | Anh ấy càng nói càng nhanh.
+天气/越来越/冷/了。 | Thời tiết ngày càng lạnh.
+他的汉语/越来越/好/了。 | Tiếng Trung của anh ấy ngày càng tốt.
+雨/越下/越大/了。 | Mưa càng lúc càng to.
+这个电影/我/越看/越喜欢。 | Phim này tôi càng xem càng thích. | 我这个电影越看越喜欢
+学习汉语的人/越来越/多/了。 | Người học tiếng Trung ngày càng nhiều.
+这个孩子/越长/越像/他爸爸。 | Đứa bé này càng lớn càng giống bố nó.
+# mei | Mỗi… đều… 每…都… | 每 + lượng từ + danh từ + 都 + V | Không có ngoại lệ: ngày nào cũng, ai cũng.
+! Có 每 thì phần sau dùng 都, đứng ngay trước động từ.
+= 我每天都喝牛奶。 | Ngày nào tôi cũng uống sữa.
+= 每个人都有自己的爱好。 | Ai cũng có sở thích riêng.
+他/每个周末/都/去爬山。 | Cuối tuần nào anh ấy cũng đi leo núi. | 每个周末他都去爬山
+每个孩子/都/喜欢/听故事。 | Đứa trẻ nào cũng thích nghe kể chuyện.
+我们/每年/都/去旅游。 | Năm nào chúng tôi cũng đi du lịch. | 每年我们都去旅游
+爷爷/每天早上/都/去公园/锻炼。 | Sáng nào ông cũng ra công viên tập thể dục. | 每天早上爷爷都去公园锻炼
+每次/见面，/她/都/很热情。 | Lần nào gặp mặt cô ấy cũng rất nhiệt tình.
+这里的/每个人/我/都认识。 | Mọi người ở đây tôi đều quen. | 我这里的每个人都认识
+# yibian | Vừa… vừa… 一边…一边… | 一边 + V1，一边 + V2 | Hai hành động cùng lúc, cùng một người làm.
+! Chủ ngữ đứng trước 一边 thứ nhất.
+= 他一边走，一边听音乐。 | Anh ấy vừa đi vừa nghe nhạc.
+= 别一边吃饭，一边说话。 | Đừng vừa ăn vừa nói chuyện.
+我/一边/吃饭，/一边/看电视。 | Tôi vừa ăn vừa xem tivi. | 我一边看电视一边吃饭
+她/一边/唱歌，/一边/跳舞。 | Cô ấy vừa hát vừa nhảy. | 她一边跳舞一边唱歌
+爸爸/一边/喝茶，/一边/看报纸。 | Bố vừa uống trà vừa đọc báo. | 爸爸一边看报纸一边喝茶
+他们/一边/爬山，/一边/说话。 | Họ vừa leo núi vừa nói chuyện. | 他们一边说话一边爬山
+哥哥/一边/上大学，/一边/工作。 | Anh trai vừa học đại học vừa đi làm. | 哥哥一边工作一边上大学
+妈妈/一边/打电话，/一边/做饭。 | Mẹ vừa gọi điện vừa nấu cơm. | 妈妈一边做饭一边打电话
+# liandong | Câu liên động | S + V1 + O1 + V2 + O2 | Hai hành động liên tiếp của cùng một người: đi đâu để làm gì, bằng cách gì làm gì.
+! Việc làm trước, phương tiện nói trước: 坐地铁去上班.
+= 我去超市买东西。 | Tôi đi siêu thị mua đồ.
+= 他坐公共汽车去学校。 | Anh ấy đi xe buýt đến trường.
+我爸爸/坐地铁/去/上班。 | Bố tôi đi tàu điện ngầm đi làm.
+她/要/去机场/接/朋友。 | Cô ấy phải ra sân bay đón bạn.
+我们/经常/用汉语/写日记。 | Chúng tôi thường viết nhật ký bằng tiếng Trung.
+妈妈/去超市/买了/一些水果。 | Mẹ đi siêu thị mua một ít hoa quả.
+他/骑自行车/去/学校/上课。 | Anh ấy đi xe đạp đến trường học.
+你/能/来我家/帮我/搬东西吗？ | Bạn đến nhà giúp tôi chuyển đồ được không?
+# chule | Ngoài… ra 除了…以外 | 除了 A 以外，都 B / 还 B | 都: trừ A ra, còn lại đều…; 还, 也: ngoài A còn thêm…
+! 都, 还, 也 đứng sau chủ ngữ của vế sau.
+= 除了星期天，我都要上班。 | Trừ chủ nhật ra tôi đều phải đi làm.
+= 除了茶以外，他还喜欢喝咖啡。 | Ngoài trà, anh ấy còn thích uống cà phê.
+除了/他以外，/大家/都来了。 | Ngoài anh ấy ra, mọi người đều đến.
+除了/汉语以外，/我/还会说英语。 | Ngoài tiếng Trung, tôi còn biết tiếng Anh. | 我除了汉语以外还会说英语
+除了/游泳，/他/也喜欢打篮球。 | Ngoài bơi, anh ấy cũng thích bóng rổ. | 他除了游泳也喜欢打篮球
+除了/这个字，/别的/我都认识。 | Ngoài chữ này ra, các chữ khác tôi đều biết.
+除了/工作，/爸爸/还要/照顾奶奶。 | Ngoài công việc, bố còn phải chăm bà. | 爸爸除了工作还要照顾奶奶
+除了/北京以外，/我/还/去过上海。 | Ngoài Bắc Kinh, tôi còn từng đi Thượng Hải. | 我除了北京以外还去过上海
+# xianzai | Trước… rồi… 先…再 / 然后… | 先 + V1，再 / 然后 + V2 | Thứ tự hai việc.
+! 先, 再 đứng sau chủ ngữ, ngay trước động từ.
+= 我先洗澡，再吃饭。 | Tôi tắm trước rồi ăn cơm.
+= 我们先去银行，然后去超市。 | Chúng ta đi ngân hàng trước, sau đó đi siêu thị.
+我们/先/吃饭，/再/看电影吧。 | Chúng ta ăn cơm trước rồi xem phim nhé.
+你/先/写完作业，/再/玩儿。 | Con làm xong bài tập rồi hãy chơi.
+她/先/去了超市，/然后/回家了。 | Cô ấy đi siêu thị trước, sau đó về nhà.
+你们/先/听一遍，/然后/回答问题。 | Các em nghe một lượt trước, sau đó trả lời câu hỏi.
+你/应该/先/洗手，/再/吃水果。 | Con nên rửa tay trước rồi ăn hoa quả.
+飞机/先/到上海，/然后/去北京。 | Máy bay đến Thượng Hải trước, sau đó đi Bắc Kinh.
+# yiye | Một… cũng không 一…也 / 都 + 不 / 没 | S + 一 + lượng từ + (danh từ) + 也 / 都 + 不 / 没 + V | Phủ định hoàn toàn: một chút cũng không, một câu cũng không.
+! Cả cụm 一… đứng trước động từ.
+= 我一个字也不认识。 | Tôi không biết một chữ nào.
+= 他一点儿也不累。 | Anh ấy không mệt chút nào.
+我/现在/一点儿/也/不饿。 | Bây giờ tôi không đói chút nào. | 现在我一点儿也不饿
+他/刚才/一句话/也/没说。 | Vừa nãy anh ấy không nói một câu nào. | 刚才他一句话也没说
+教室里/一个人/都/没有。 | Trong lớp không có một ai.
+这次考试/一点儿/都/不难。 | Bài thi lần này không khó chút nào.
+我/今天/一杯水/也/没喝。 | Hôm nay tôi chưa uống một cốc nước nào. | 今天我一杯水也没喝
+她/一次/也/没/迟到过。 | Cô ấy chưa từng đến muộn một lần nào.
+# zhiyou | Chỉ có… mới… 只有…才… | 只有 A，(chủ ngữ) 才 B | Điều kiện bắt buộc: không có A thì không có B.
+! 只有 đi với 才, đứng sau chủ ngữ của vế sau.
+= 只有你去，我才去。 | Chỉ khi bạn đi tôi mới đi.
+= 只有多练习，才能说好。 | Chỉ có luyện nhiều mới nói tốt được.
+只有/努力学习，/才能/学好汉语。 | Chỉ có chăm học mới học giỏi tiếng Trung.
+只有/你去，/他/才会去。 | Chỉ khi bạn đi anh ấy mới đi.
+只有/休息好，/才能/工作好。 | Chỉ có nghỉ ngơi tốt mới làm việc tốt.
+只有/妈妈/做的菜，/他/才喜欢吃。 | Chỉ món mẹ nấu nó mới thích ăn. | 他只有妈妈做的菜才喜欢吃
+只有/多听多说，/才能/提高/汉语水平。 | Chỉ có nghe nói nhiều mới nâng cao được trình độ tiếng Trung.
+只有/周末，/爸爸/才/有时间休息。 | Chỉ cuối tuần bố mới có thời gian nghỉ. | 爸爸只有周末才有时间休息
+# haishi | Lựa chọn 还是 / 或者 | A 还是 B？ · A 或者 B | 还是 dùng trong câu hỏi chọn một; 或者 dùng trong câu kể.
+! Câu đã có 还是 thì không thêm 吗.
+= 你喝茶还是喝咖啡？ | Bạn uống trà hay uống cà phê?
+= 我想去北京或者上海。 | Tôi muốn đi Bắc Kinh hoặc Thượng Hải.
+你想/坐地铁/还是/坐公共汽车？ | Bạn muốn đi tàu điện ngầm hay xe buýt? | 你想坐公共汽车还是坐地铁
+我们/星期六/或者/星期天/见面吧。 | Chúng ta gặp nhau thứ bảy hoặc chủ nhật nhé. | 我们星期天或者星期六见面吧 ; 星期六或者星期天我们见面吧 ; 星期天或者星期六我们见面吧
+你/喜欢/春天/还是/秋天？ | Bạn thích mùa xuân hay mùa thu? | 你喜欢秋天还是春天
+你是/今天走/还是/明天走？ | Bạn đi hôm nay hay ngày mai? | 你是明天走还是今天走
+打电话/或者/写短信/都/可以。 | Gọi điện hoặc nhắn tin đều được. | 写短信或者打电话都可以
+我们/明天/去爬山/还是/去游泳？ | Ngày mai chúng ta đi leo núi hay đi bơi? | 明天我们去爬山还是去游泳 ; 我们明天去游泳还是去爬山 ; 明天我们去游泳还是去爬山
+# guanyu | Về, đối với 关于 / 对于 | 关于 + chủ đề + 的 + danh từ；对于 + ai / việc gì，… | 关于: nội dung nói về cái gì. 对于: thái độ, cảm nhận đối với cái gì.
+! 关于… làm rõ danh từ thì đứng trước danh từ, có 的: 关于历史的书.
+= 我想看关于中国历史的书。 | Tôi muốn đọc sách về lịch sử Trung Quốc.
+= 对于这个问题，大家都很关心。 | Mọi người đều rất quan tâm đến vấn đề này.
+我/买了/一本/关于中国文化的/书。 | Tôi mua một quyển sách về văn hóa Trung Quốc. | 我买了关于中国文化的一本书
+这是/一个/关于爱情的/故事。 | Đây là một câu chuyện về tình yêu. | 这是关于爱情的一个故事
+关于/这件事，/我/什么都/不知道。 | Về chuyện này tôi không biết gì cả. | 我关于这件事什么都不知道
+老师/讲了/很多/关于动物的/故事。 | Cô giáo kể rất nhiều chuyện về động vật. | 老师讲了关于动物的很多故事
+关于/结婚，/他们/还没/决定。 | Về chuyện kết hôn họ vẫn chưa quyết định. | 他们关于结婚还没决定
+对于/我/来说，/汉字/很难。 | Đối với tôi, chữ Hán rất khó. | 汉字对于我来说很难
+对于/学习，/他/非常/认真。 | Đối với việc học, anh ấy vô cùng nghiêm túc. | 他对于学习非常认真
+# kuaiyao | Sắp… 快要 / 就要…了 | S + 快要 / 就要 + V + 了 | Việc sắp xảy ra.
+! Có thời gian cụ thể thì dùng 就要, không dùng 快要: 明天就要走了.
+= 快要下雨了。 | Sắp mưa rồi.
+= 火车就要开了。 | Tàu sắp chạy rồi.
+天/快要/黑/了。 | Trời sắp tối rồi.
+电影/马上/就要/开始了。 | Phim sắp bắt đầu ngay rồi.
+我们/快要/考试/了。 | Chúng tôi sắp thi rồi.
+春天/就要/来/了。 | Mùa xuân sắp đến rồi.
+会议/马上/就要/结束了。 | Cuộc họp sắp kết thúc rồi.
+姐姐/下个月/就要/结婚了。 | Tháng sau chị tôi kết hôn rồi. | 下个月姐姐就要结婚了
+# fuci | Phó từ đứng trước động từ | S + 从来 / 到底 / 大概 / 重新 / 本来 + V | 从来不 / 没: chưa bao giờ. 到底: rốt cuộc. 大概: khoảng. 重新: làm lại. 本来: vốn dĩ.
+! 从来 luôn đi với 不 hoặc 没, đứng trước chúng.
+= 他从来不迟到。 | Anh ấy không bao giờ đến muộn.
+= 你到底想去哪儿？ | Rốt cuộc bạn muốn đi đâu?
+我爸爸/从来/不/抽烟。 | Bố tôi không bao giờ hút thuốc.
+你/到底/想/买什么？ | Rốt cuộc bạn muốn mua gì? | 到底你想买什么
+从这儿到学校/大概/要/二十分钟。 | Từ đây đến trường mất khoảng hai mươi phút.
+请/你/重新/写一遍。 | Bạn hãy viết lại một lượt.
+我/本来/想/去跑步的。 | Tôi vốn định đi chạy bộ. | 本来我想去跑步的
+他/跟他哥哥/差不多/一样高。 | Anh ấy cao gần bằng anh trai mình.
+# duoshao | Nên nhiều, nên ít 多 / 少 + V | (应该 / 要) + 多 / 少 + V + O | Khuyên làm nhiều hoặc ít việc gì.
+! 多, 少 đứng trước động từ: 多喝水, không nói 喝多水.
+= 你要多喝水。 | Bạn phải uống nhiều nước.
+= 晚上要少吃东西。 | Buổi tối nên ăn ít thôi.
+感冒的时候/应该/多/喝水。 | Khi bị cảm nên uống nhiều nước. 
+孩子们/应该/多/吃水果。 | Trẻ con nên ăn nhiều hoa quả.
+要学好汉语，/就要/多/听多说。 | Muốn giỏi tiếng Trung thì phải nghe nhiều nói nhiều.
+医生/让他/少/喝啤酒。 | Bác sĩ bảo anh ấy uống ít bia thôi.
+爸爸/让我/多/帮助妈妈。 | Bố bảo tôi giúp mẹ nhiều hơn.
+晚上睡觉前/要/少/玩手机。 | Buổi tối trước khi ngủ nên ít chơi điện thoại.
+# anzhao | Theo 按照 | S + 按照 + quy định / yêu cầu / kế hoạch + V | Làm việc dựa theo một yêu cầu, quy định, kế hoạch.
+! Cụm 按照… đứng trước động từ.
+= 请按照老师说的做。 | Hãy làm theo lời thầy nói.
+= 我们按照要求做完了。 | Chúng tôi làm xong theo yêu cầu.
+请/按照/老师的要求/完成作业。 | Hãy hoàn thành bài tập theo yêu cầu của thầy.
+她/每天/按照/医生的要求/吃药。 | Hằng ngày cô ấy uống thuốc theo yêu cầu của bác sĩ. | 每天她按照医生的要求吃药 ; 按照医生的要求她每天吃药
+我们/按照/经理的安排/开始工作。 | Chúng tôi bắt đầu làm việc theo sắp xếp của giám đốc. | 按照经理的安排我们开始工作
+大家/都要/按照/学校的规定/做。 | Mọi người đều phải làm theo quy định của trường. | 按照学校的规定大家都要做
+他们/按照/计划/去了上海。 | Họ đi Thượng Hải theo kế hoạch. | 按照计划他们去了上海
+请/按照/这个顺序/排列/词语。 | Hãy sắp xếp các từ theo thứ tự này.
+# buguan | Bất kể… đều… 不管 / 无论…都… | 不管 / 无论 A (dạng hỏi)，(chủ ngữ) 都 B | Điều kiện nào kết quả cũng không đổi.
+! Vế đầu phải có dạng hỏi: 多…, 什么, 谁, A 不 A.
+= 不管是谁，都要买票。 | Bất kể là ai cũng phải mua vé.
+= 不管多累，他都去跑步。 | Mệt mấy anh ấy cũng đi chạy bộ.
+不管/天气怎么样，/我/都要去。 | Dù thời tiết thế nào tôi cũng đi. | 我不管天气怎么样都要去
+不管/多忙，/他/都给妈妈打电话。 | Bận mấy anh ấy cũng gọi cho mẹ. | 他不管多忙都给妈妈打电话
+不管/你喜欢不喜欢，/都/要学习。 | Dù thích hay không cũng phải học.
+不管/做什么工作，/她/都/很认真。 | Dù làm việc gì cô ấy cũng rất nghiêm túc. | 她不管做什么工作都很认真
+不管/大家/怎么说，/我/都/相信你。 | Dù mọi người nói gì tôi cũng tin bạn. | 我不管大家怎么说都相信你
+无论/遇到/什么问题，/他/都不害怕。 | Dù gặp vấn đề gì anh ấy cũng không sợ. | 他无论遇到什么问题都不害怕
+# budebu | Đành phải 不得不 | S + 不得不 + V | Buộc phải làm, không còn cách khác.
+! 不得不 đứng ngay trước động từ, sau chủ ngữ.
+= 下大雨了，我们不得不回家。 | Mưa to, chúng tôi đành về nhà.
+= 太晚了，我不得不走了。 | Muộn quá rồi, tôi đành phải đi thôi.
+因为没有公共汽车了，/我/不得不/走路回家。 | Vì hết xe buýt, tôi đành đi bộ về.
+他病了，/不得不/在家/休息。 | Anh ấy ốm, đành nghỉ ở nhà.
+票卖完了，/我们/不得不/明天再来。 | Vé bán hết rồi, chúng tôi đành mai quay lại.
+为了/照顾孩子，/她/不得不/离开公司。 | Để chăm con, cô ấy đành rời công ty. | 她为了照顾孩子不得不离开公司
+电梯坏了，/我/不得不/走上/六楼。 | Thang máy hỏng, tôi đành đi bộ lên tầng sáu.
+手机坏了，/他/不得不/再买/一个。 | Điện thoại hỏng, anh ấy đành mua cái khác.
+# jiran | Đã… thì… 既然…就… | 既然 A，(chủ ngữ) 就 B | A là việc đã rồi, đã biết; từ đó đi đến B.
+! Khác 如果: 既然 nói việc đã đúng, không phải giả thiết.
+= 既然你来了，就一起吃饭吧。 | Đã đến rồi thì cùng ăn cơm nhé.
+= 既然你累了，我们就休息吧。 | Bạn đã mệt thì chúng ta nghỉ nhé.
+既然/你/已经决定了，/就/别后悔。 | Bạn đã quyết định rồi thì đừng hối hận. | 你既然已经决定了就别后悔
+既然/下雨了，/我们/就/别出去了。 | Đã mưa rồi thì chúng ta đừng ra ngoài nữa.
+既然/你/不舒服，/就/回家休息吧。 | Bạn đã không khỏe thì về nhà nghỉ đi. | 你既然不舒服就回家休息吧
+既然/大家都同意，/我们/就/这么做吧。 | Mọi người đã đồng ý thì chúng ta làm thế nhé.
+既然/票/这么贵，/我们/就/不去了。 | Vé đã đắt thế thì chúng ta không đi nữa.
+既然/你/喜欢她，/就/告诉她吧。 | Bạn đã thích cô ấy thì nói với cô ấy đi. | 你既然喜欢她就告诉她吧
+# fouze | Nếu không thì… 否则 | A，否则 B | Phải làm A; không làm thì xảy ra B.
+! 否则 đứng đầu vế sau.
+= 快走吧，否则要迟到了。 | Đi nhanh lên, không thì muộn mất.
+= 你要多穿衣服，否则会感冒。 | Bạn phải mặc nhiều áo vào, không thì cảm đấy.
+你/应该/早一点儿睡觉，/否则/明天会很累。 | Bạn nên ngủ sớm, không thì mai sẽ rất mệt.
+多穿/一点儿衣服，/否则/会/生病的。 | Mặc thêm áo vào, không thì ốm đấy.
+我们/快/走吧，/否则/来不及了。 | Chúng ta đi nhanh thôi, không thì không kịp mất.
+你/必须/先报名，/否则/不能参加。 | Bạn phải đăng ký trước, không thì không được tham gia.
+出门时/要/带上地图，/否则/会迷路。 | Ra ngoài phải mang bản đồ, không thì lạc đường.
+一定/要/认真检查，/否则/很容易出错。 | Nhất định phải kiểm tra kỹ, không thì rất dễ sai.
+# lian | Đến cả… cũng… 连…都 / 也… | 连 + thứ bất ngờ + 都 / 也 + V | Nhấn mạnh trường hợp khó tin nhất.
+! Thứ được nhấn đứng ngay sau 连, động từ đứng sau 都 / 也.
+= 他连饭也不吃。 | Đến cơm anh ấy cũng không ăn.
+= 这么简单的字，连小孩子都认识。 | Chữ đơn giản thế này đến trẻ con cũng biết.
+他/连/自己的名字/都不会写。 | Đến tên mình nó cũng không biết viết.
+我忙得/连/饭/都没吃。 | Tôi bận đến cơm cũng chưa ăn.
+这个字/连/老师/也不认识。 | Chữ này đến thầy giáo cũng không biết.
+她/连/一句汉语/也/不会说。 | Đến một câu tiếng Trung cô ấy cũng không biết nói.
+这件事/连/他妻子/都/不知道。 | Chuyện này đến vợ anh ấy cũng không biết.
+他/连/周末/也/要工作。 | Đến cuối tuần anh ấy cũng phải làm việc.
+# jishi | Cho dù… cũng… 即使…也… | 即使 A，(chủ ngữ) 也 B | Giả thiết nhượng bộ: kể cả khi A xảy ra, B vẫn không đổi.
+! 即使 đi với 也, đứng sau chủ ngữ của vế sau.
+= 即使明天下雨，我也去。 | Dù mai có mưa tôi cũng đi.
+= 即使再忙，也要吃饭。 | Dù bận nữa cũng phải ăn cơm.
+即使/下雨，/我们/也要去。 | Kể cả mưa chúng tôi cũng đi. | 我们即使下雨也要去
+即使/很累，/他/也每天学习汉语。 | Dù rất mệt anh ấy vẫn học tiếng Trung mỗi ngày. | 他即使很累也每天学习汉语
+即使/你不说，/我/也/知道。 | Dù bạn không nói tôi cũng biết.
+即使/失败了，/也/不要/放弃。 | Dù thất bại cũng đừng bỏ cuộc.
+即使/没有人帮忙，/她/也/能完成。 | Dù không ai giúp cô ấy cũng hoàn thành được. 
+即使/工作/再忙，/也要/注意身体。 | Công việc có bận đến mấy cũng phải giữ sức khỏe. | 工作即使再忙也要注意身体
+# jinguan | Mặc dù 尽管…还是 / 但是… | 尽管 A，(chủ ngữ) 还是 B | Giống 虽然: A là việc có thật, B vẫn xảy ra.
+! 还是 đứng sau chủ ngữ của vế sau; 但是 đứng trước chủ ngữ.
+= 尽管很累，他还是来了。 | Mặc dù rất mệt anh ấy vẫn đến.
+= 尽管下雨，比赛还是开始了。 | Mặc dù mưa, trận đấu vẫn bắt đầu.
+尽管/外面下着雪，/他/还是/去跑步了。 | Mặc dù bên ngoài tuyết đang rơi, anh ấy vẫn đi chạy. | 他尽管外面下着雪还是去跑步了
+尽管/工作很忙，/她/还是/每天学习。 | Mặc dù công việc bận, cô ấy vẫn học mỗi ngày.
+尽管/这件衣服/很贵，/我/还是/买了。 | Mặc dù cái áo này đắt, tôi vẫn mua. | 这件衣服尽管很贵我还是买了
+尽管/他/很努力，/但是/没有成功。 | Mặc dù rất cố gắng nhưng anh ấy không thành công. | 他尽管很努力但是没有成功
+尽管/题很难，/大家/还是/做完了。 | Mặc dù đề khó, mọi người vẫn làm xong.
+尽管/我/解释了很多次，/他/还是/不明白。 | Mặc dù tôi đã giải thích nhiều lần, anh ấy vẫn không hiểu. | 我尽管解释了很多次他还是不明白
+# laideji | Kịp / không kịp 来得及 / 来不及 | (S) + 来得及 / 来不及 + V | Còn đủ hay không đủ thời gian làm việc gì.
+! Đứng trước động từ. Cuối câu "không kịp nữa rồi" thêm 了.
+= 现在去还来得及。 | Bây giờ đi vẫn kịp.
+= 来不及了，我们快走吧。 | Không kịp mất, chúng ta đi nhanh thôi.
+我们/现在/出发/还/来得及。 | Bây giờ chúng ta xuất phát vẫn kịp. | 现在我们出发还来得及
+我/今天/来不及/吃早饭了。 | Hôm nay tôi không kịp ăn sáng rồi. | 今天我来不及吃早饭了
+别着急，/我们/还/来得及。 | Đừng vội, chúng ta vẫn kịp. | 我们还来得及别着急
+时间太短，/我/来不及/复习。 | Thời gian ngắn quá, tôi không kịp ôn tập.
+他/来不及/说再见，/就/走了。 | Anh ấy chưa kịp chào tạm biệt đã đi rồi.
+火车/快要开了，/现在/买票/来不及了。 | Tàu sắp chạy rồi, giờ mua vé không kịp nữa. | 火车快要开了买票现在来不及了
+# que | Lại, thế mà 却 | A，(chủ ngữ) + 却 + V / tính từ | Vế sau trái với điều người ta nghĩ.
+! 却 đứng SAU chủ ngữ: 他却没来, không nói 却他没来.
+= 他很有钱，却不快乐。 | Anh ấy giàu mà lại không vui.
+= 房子很大，人却很少。 | Nhà to mà người lại ít.
+大家/都在笑，/她/却/哭了。 | Mọi người đều cười, cô ấy lại khóc.
+我/等了很久，/他/却/没来。 | Tôi đợi rất lâu, thế mà anh ấy không đến.
+他/很聪明，/却/不/努力。 | Cậu ấy thông minh mà lại không chăm.
+这个房间/虽然小，/却/很/干净。 | Phòng này tuy nhỏ mà lại rất sạch.
+同事们/都走了，/他/却/还在工作。 | Đồng nghiệp đều về rồi, anh ấy lại vẫn làm việc.
+她/学汉语的/时间不长，/却/说得很好。 | Cô ấy học tiếng Trung chưa lâu mà nói rất tốt.
+# nandao | Chẳng lẽ 难道…吗 | 难道 + câu phủ định / khẳng định + 吗 | Câu hỏi vặn: người nói tin điều ngược lại.
+! 难道 đứng trước hoặc sau chủ ngữ đều được, cuối câu có 吗.
+= 难道你不知道吗？ | Chẳng lẽ bạn không biết?
+= 难道我说错了吗？ | Chẳng lẽ tôi nói sai?
+难道/你/忘了/我的名字/吗？ | Chẳng lẽ bạn quên tên tôi rồi? | 你难道忘了我的名字吗
+难道/你/不想/去北京/吗？ | Chẳng lẽ bạn không muốn đi Bắc Kinh? | 你难道不想去北京吗
+难道/他/真的/不来了/吗？ | Chẳng lẽ anh ấy không đến thật? | 他难道真的不来了吗
+这/难道/不是/你的书/吗？ | Đây chẳng phải sách của bạn sao? | 难道这不是你的书吗
+难道/你们/没/看到通知/吗？ | Chẳng lẽ các bạn không thấy thông báo? | 你们难道没看到通知吗
+难道/这/不是/一个/好办法吗？ | Đây chẳng phải là một cách hay sao? | 这难道不是一个好办法吗
+# suizhe | Cùng với, theo 随着 | 随着 + A + (的) + sự thay đổi，B + 越来越… | B thay đổi dần theo A.
+! Cụm 随着… thường đứng đầu câu.
+= 随着经济的发展，城市变化很大。 | Kinh tế phát triển, thành phố thay đổi nhiều.
+= 随着天气变冷，人们穿得越来越多。 | Trời lạnh dần, người ta mặc ngày càng nhiều áo.
+随着/社会的发展，/人们的生活/越来越/好。 | Xã hội phát triển, đời sống con người ngày càng tốt. | 人们的生活随着社会的发展越来越好
+随着/技术的发展，/手机/越来越/便宜。 | Kỹ thuật phát triển, điện thoại ngày càng rẻ. | 手机随着技术的发展越来越便宜
+随着/天气变冷，/感冒的人/越来越/多。 | Trời lạnh dần, người bị cảm ngày càng nhiều. | 感冒的人随着天气变冷越来越多
+随着/年龄的增加，/他/越来越/冷静。 | Tuổi tăng dần, anh ấy ngày càng điềm tĩnh. | 他随着年龄的增加越来越冷静
+随着/比赛的进行，/大家/越来越/紧张。 | Trận đấu diễn ra, mọi người ngày càng căng thẳng. | 大家随着比赛的进行越来越紧张
+随着/互联网的发展，/买东西/越来越/方便。 | Internet phát triển, mua sắm ngày càng tiện. | 买东西随着互联网的发展越来越方便
+# zhiyao | Chỉ cần… là… 只要…就… | 只要 A，(chủ ngữ) 就 B | Điều kiện đủ: chỉ cần có A thì B xảy ra.
+! 只要 đi với 就; 只有 đi với 才.
+= 只要努力，就会成功。 | Chỉ cần cố gắng là sẽ thành công.
+= 只要天气好，我就去。 | Chỉ cần thời tiết đẹp là tôi đi.
+只要/你来，/我/就很高兴。 | Chỉ cần bạn đến là tôi vui.
+只要/多听多说，/汉语/就会/越来越好。 | Chỉ cần nghe nói nhiều, tiếng Trung sẽ ngày càng tốt.
+只要/有时间，/他/就/去运动。 | Chỉ cần có thời gian là anh ấy đi tập. | 他只要有时间就去运动
+只要/你需要，/我/就/会帮你。 | Chỉ cần bạn cần là tôi sẽ giúp.
+只要/坚持锻炼，/身体/就会/健康。 | Chỉ cần kiên trì tập luyện là người sẽ khỏe.
+只要/吃了药，/你的病/就/会好的。 | Chỉ cần uống thuốc là bệnh của bạn sẽ khỏi.
+# youyu | Do… vì vậy… 由于 / 因此 | 由于 A，B · A，因此 B | Nguyên nhân và kết quả, trang trọng hơn 因为…所以.
+! 由于 đứng đầu câu; 因此 đứng đầu vế sau.
+= 由于下雨，比赛不能举行了。 | Do trời mưa, trận đấu không thể tổ chức.
+= 他很努力，因此成绩很好。 | Anh ấy rất chăm, vì vậy thành tích tốt.
+由于/堵车，/我们/来晚了。 | Do tắc đường, chúng tôi đến muộn. | 我们由于堵车来晚了
+由于/天气的原因，/航班/推迟了。 | Do thời tiết, chuyến bay bị hoãn. | 航班由于天气的原因推迟了
+他/每天锻炼，/因此/身体/很健康。 | Anh ấy tập mỗi ngày, vì vậy người rất khỏe.
+由于/工作压力大，/他/经常/睡不好。 | Do áp lực công việc lớn, anh ấy thường ngủ không ngon. | 他由于工作压力大经常睡不好
+她/对人很友好，/因此/朋友/很多。 | Cô ấy thân thiện, vì vậy có nhiều bạn.
+由于/没有经验，/他/第一次/失败了。 | Do không có kinh nghiệm, lần đầu anh ấy thất bại. | 他由于没有经验第一次失败了 ; 他第一次由于没有经验失败了
+# zuihao | Tốt nhất nên 最好 / đành 只好 | S + 最好 / 只好 + V | 最好: lời khuyên. 只好: không còn cách nào khác (như 不得不).
+! Cả hai đứng sau chủ ngữ, trước động từ.
+= 你最好早一点儿睡觉。 | Bạn tốt nhất nên ngủ sớm.
+= 没有公共汽车了，我只好走路。 | Hết xe buýt rồi, tôi đành đi bộ.
+你/最好/先/问问老师。 | Bạn tốt nhất nên hỏi thầy trước.
+你/最好/不要/告诉他。 | Bạn tốt nhất đừng nói cho anh ấy.
+没带伞，/我/只好/等雨停。 | Không mang ô, tôi đành đợi mưa tạnh.
+你/最好/提前/一个小时/到机场。 | Bạn tốt nhất nên đến sân bay sớm một tiếng. 
+我/忘了带钥匙，/只好/等/妈妈回来。 | Tôi quên mang chìa khóa, đành đợi mẹ về.
+电影票/卖完了，/我们/只好/回家。 | Vé xem phim bán hết rồi, chúng tôi đành về nhà.
+# zhide | Đáng 值得 | A + 值得 + (ai) + V | Việc hoặc vật có giá trị, đáng để làm.
+! Động từ đứng sau 值得: 值得看. Phủ định: 不值得.
+= 这本书值得看。 | Quyển sách này đáng đọc.
+= 这个地方不值得去。 | Chỗ này không đáng đi.
+这个问题/值得/我们/认真讨论。 | Vấn đề này đáng để chúng ta thảo luận nghiêm túc.
+那个城市/很/值得/去看看。 | Thành phố đó rất đáng đến xem.
+他的经验/值得/大家/学习。 | Kinh nghiệm của anh ấy đáng để mọi người học tập.
+这个电影/值得/再看/一遍。 | Phim này đáng xem lại một lượt.
+为这件小事/生气/不/值得。 | Tức giận vì chuyện nhỏ này không đáng. 
+他的话/值得/我们/相信。 | Lời anh ấy đáng để chúng ta tin.

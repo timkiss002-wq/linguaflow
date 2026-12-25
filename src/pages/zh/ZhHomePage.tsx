@@ -1,4 +1,4 @@
-import { ArrowRight, BookOpenCheck, GraduationCap, Lock, RotateCcw, Sparkles, TextCursorInput, Unlock } from 'lucide-react';
+import { ArrowRight, BookOpenCheck, GraduationCap, Languages, Lock, RotateCcw, Sparkles, TextCursorInput, Unlock } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { toast } from 'sonner';
 import { ErrorState } from '@/components/ErrorState';
@@ -11,6 +11,7 @@ import { Bar, ContinueHero, HubHeader, TaskRow } from '@/features/hub/Hub';
 import { useHskBook, useHskSettings, useLearnToday, useLearntWords, useStartHsk, useUnlockMore, useUpdateHskSettings, useZhToday } from '@/features/hsk/api';
 import { NOTEBOOK_PATHS } from '@/features/study/context';
 import { toUserMessage } from '@/lib/errors';
+import { arrangeToday, PER_DAY as ARRANGE_PER_DAY } from '@/lib/hsk/arrange';
 import { gapToday, PER_DAY } from '@/lib/hsk/gap';
 import { BATCH, DEFAULT_HSK_SETTINGS, progress, unlockStep } from '@/lib/hsk/plan';
 import { SEEDED } from '@/lib/hsk/words';
@@ -18,6 +19,7 @@ import { todayKey } from '@/lib/roadmap/plan';
 
 const GOALS = [10, 15, 20, 30, 40];
 const GAP_DAY = '/zh/duc-lo/hom-nay';
+const ARRANGE_DAY = '/zh/ngu-phap/hom-nay';
 
 const TILES: Tile[] = [
   { to: '/zh/lo-trinh', label: 'Lộ trình', note: 'HSK4 · 25 ngày', glyph: '路' },
@@ -72,7 +74,8 @@ export default function ZhHomePage() {
   const reviewDone = t.due === 0;
   const newDone = t.newLeft === 0;
   const gap = gapToday(todayKey());
-  const done = Number(reviewDone) + Number(newDone) + Number(gap.finished);
+  const arrange = arrangeToday(todayKey());
+  const done = Number(reviewDone) + Number(newDone) + Number(gap.finished) + Number(arrange.finished);
   const total = levels.reduce((n, l) => n + l.total, 0);
   const learntAll = levels.reduce((n, l) => n + l.started, 0);
 
@@ -82,7 +85,7 @@ export default function ZhHomePage() {
         <HubHeader chip={<><GraduationCap className="size-4" aria-hidden /> Đã học {mine.length} từ</>} />
         <ContinueHero
           done={done}
-          total={3}
+          total={4}
           next={
             !reviewDone
               ? { title: `Ôn ${t.due} từ đến hạn`, detail: `${Math.ceil(t.due / BATCH)} lượt, mỗi lượt ${reviewBatch} từ`, to: NOTEBOOK_PATHS.zh.review }
@@ -90,7 +93,9 @@ export default function ZhHomePage() {
                 ? { title: `Học ${t.newLeft} từ mới`, detail: `Hôm nay ${t.newDone}/${t.newAllowed} từ mới`, ...learn }
                 : !gap.finished
                   ? { title: `Đục lỗ ${gap.total - gap.done} câu`, detail: 'Kéo từ vào câu, chỉ dùng những từ bạn đã học', to: GAP_DAY }
-                  : undefined
+                  : !arrange.finished
+                    ? { title: `Sắp xếp ${arrange.total - arrange.done} câu`, detail: 'Một điểm ngữ pháp, rồi kéo các mảnh thành câu', to: ARRANGE_DAY }
+                    : undefined
           }
           finishedDetail={t.listDone ? 'Đã học hết danh sách HSK4 – HSK6.' : 'Muốn học thêm thì bấm “Mở khóa thêm” ở phần từ mới bên dưới.'}
         />
@@ -99,7 +104,7 @@ export default function ZhHomePage() {
         <section className="space-y-4 rounded-2xl border bg-card p-4 shadow-soft sm:p-5" aria-labelledby="zh-today">
           <h2 id="zh-today" className="text-lg font-bold">
             Kế hoạch hôm nay
-            <span className="ml-2 rounded-full bg-muted px-2.5 py-0.5 text-sm font-semibold tabular-nums">{done}/3</span>
+            <span className="ml-2 rounded-full bg-muted px-2.5 py-0.5 text-sm font-semibold tabular-nums">{done}/4</span>
           </h2>
 
           <TaskRow testId="zh-review" icon={RotateCcw} tone="amber" area="Ôn tập · làm trước" title="Ôn từ đến hạn" done={reviewDone} next={!reviewDone}>
@@ -170,6 +175,19 @@ export default function ZhHomePage() {
               <Button asChild size="sm" className="mt-3" variant={reviewDone && newDone ? 'default' : 'outline'}>
                 <Link to={GAP_DAY}>
                   {gap.done ? 'Làm tiếp' : `Làm ${gap.total} câu`} <ArrowRight />
+                </Link>
+              </Button>
+            )}
+          </TaskRow>
+
+          <TaskRow testId="zh-arrange-task" icon={Languages} tone="sky" area={`Ngữ pháp · ${arrange.done}/${arrange.total}`} title="Sắp xếp câu" done={arrange.finished} next={reviewDone && newDone && gap.finished && !arrange.finished}>
+            <p className="mt-1 text-sm text-muted-foreground">
+              {arrange.finished ? `Xong hôm nay, mai có ${ARRANGE_PER_DAY} câu tiếp.` : `Học một điểm ngữ pháp rồi kéo thả ${ARRANGE_PER_DAY} câu, như phần viết của đề HSK.`}
+            </p>
+            {!arrange.finished && (
+              <Button asChild size="sm" className="mt-3" variant={reviewDone && newDone && gap.finished ? 'default' : 'outline'}>
+                <Link to={ARRANGE_DAY}>
+                  {arrange.done ? 'Làm tiếp' : `Làm ${arrange.total} câu`} <ArrowRight />
                 </Link>
               </Button>
             )}

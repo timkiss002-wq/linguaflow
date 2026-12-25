@@ -31,14 +31,14 @@ describe('examples use only words already learnt', () => {
     expect(broken).toEqual([]);
   });
 
-  it('every grammar sentence is tagged with the words it needs and its pieces spell it out', () => {
+  it('every grammar sentence and example: HSK 1–3 and the HSK4 list, tagged with the words it needs', () => {
+    const last = id(hsk4.words.length);
     for (const p of grammar.points) {
-      for (const s of p.sentences as { zh: string; parts: string[]; need?: string[]; off?: boolean }[]) {
+      for (const s of [...p.examples, ...p.sentences] as { zh: string; need?: string[] }[]) {
         const r = needOf(lex, s.zh);
         expect(r.off, s.zh).toEqual([]);
-        expect(s.need ?? [], `${s.zh} — run scripts/zh-need.ts`).toEqual(r.need);
-        expect(s.zh.startsWith(s.parts.join('')), s.zh).toBe(true);
-        expect(s.parts.length).toBeGreaterThan(1);
+        expect(s.need ?? [], `${s.zh} — run scripts/build-zh-arrange.ts`).toEqual(r.need);
+        expect(r.need.filter((n) => n > last), s.zh).toEqual([]);
       }
     }
   });

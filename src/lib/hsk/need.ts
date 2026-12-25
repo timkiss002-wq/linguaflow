@@ -1,6 +1,6 @@
 /**
  * Which words of the learner's sheet a Chinese sentence needs. Used to build the `need` field of the grammar
- * sentences (scripts/zh-need.ts) and to check the content in tests; the site never loads the big word list.
+ * sentences (scripts/build-zh-arrange.ts) and to check the content in tests; the site never loads the big word list.
  *
  * HSK 1–3 words count as known. A sentence with a word outside both lists is `off`: it is never shown.
  */
