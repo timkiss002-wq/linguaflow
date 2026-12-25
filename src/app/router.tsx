@@ -67,6 +67,8 @@ const TfngPage = lazy(() => import('@/pages/TfngPage'));
 const ComicChapterPage = lazy(() => import('@/pages/ComicChapterPage'));
 const ZhHomePage = lazy(() => import('@/pages/zh/ZhHomePage'));
 const ZhGrammarPage = lazy(() => import('@/pages/zh/ZhGrammarPage'));
+const ZhGapPage = lazy(() => import('@/pages/zh/ZhGapPage'));
+const ZhGapDayPage = lazy(() => import('@/pages/zh/ZhGapDayPage'));
 const ZhRoadPage = lazy(() => import('@/pages/zh/ZhRoadPage'));
 const HskkPage = lazy(() => import('@/pages/zh/HskkPage'));
 const KoHomePage = lazy(() => import('@/pages/ko/KoHomePage'));
@@ -119,6 +121,8 @@ export const router = createBrowserRouter([
           { path: '/zh/tu-vung', element: page(<VocabularyPage />) },
           { path: '/zh/tu-vung/luyen', element: page(<VocabularyPracticePage />) },
           { path: '/zh/on-tap', element: page(<ReviewPage />) },
+          { path: '/zh/duc-lo', element: page(<ZhGapPage />) },
+          { path: '/zh/duc-lo/hom-nay', element: page(<ZhGapDayPage />) },
           { path: '/zh/hoc/*', element: <Navigate to="/zh/on-tap" replace /> },
           { path: '/zh/lo-trinh', element: page(<ZhRoadPage />) },
           { path: '/zh/ngu-phap', element: page(<ZhGrammarPage />) },

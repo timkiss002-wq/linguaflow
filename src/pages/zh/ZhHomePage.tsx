@@ -1,4 +1,4 @@
-import { ArrowRight, BookOpenCheck, GraduationCap, Lock, RotateCcw, Sparkles, Unlock } from 'lucide-react';
+import { ArrowRight, BookOpenCheck, GraduationCap, Lock, RotateCcw, Sparkles, TextCursorInput, Unlock } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { toast } from 'sonner';
 import { ErrorState } from '@/components/ErrorState';
@@ -11,10 +11,13 @@ import { Bar, ContinueHero, HubHeader, TaskRow } from '@/features/hub/Hub';
 import { useHskBook, useHskSettings, useLearnToday, useLearntWords, useStartHsk, useUnlockMore, useUpdateHskSettings, useZhToday } from '@/features/hsk/api';
 import { NOTEBOOK_PATHS } from '@/features/study/context';
 import { toUserMessage } from '@/lib/errors';
+import { gapToday, PER_DAY } from '@/lib/hsk/gap';
 import { BATCH, DEFAULT_HSK_SETTINGS, progress, unlockStep } from '@/lib/hsk/plan';
 import { SEEDED } from '@/lib/hsk/words';
+import { todayKey } from '@/lib/roadmap/plan';
 
 const GOALS = [10, 15, 20, 30, 40];
+const GAP_DAY = '/zh/duc-lo/hom-nay';
 
 const TILES: Tile[] = [
   { to: '/zh/lo-trinh', label: 'Lộ trình', note: 'HSK4 · 25 ngày', glyph: '路' },
@@ -68,6 +71,8 @@ export default function ZhHomePage() {
   const reviewBatch = Math.min(BATCH, t.due);
   const reviewDone = t.due === 0;
   const newDone = t.newLeft === 0;
+  const gap = gapToday(todayKey());
+  const done = Number(reviewDone) + Number(newDone) + Number(gap.finished);
   const total = levels.reduce((n, l) => n + l.total, 0);
   const learntAll = levels.reduce((n, l) => n + l.started, 0);
 
@@ -76,14 +81,16 @@ export default function ZhHomePage() {
       <div className="min-w-0 space-y-5">
         <HubHeader chip={<><GraduationCap className="size-4" aria-hidden /> Đã học {mine.length} từ</>} />
         <ContinueHero
-          done={Number(reviewDone) + Number(newDone)}
-          total={2}
+          done={done}
+          total={3}
           next={
             !reviewDone
               ? { title: `Ôn ${t.due} từ đến hạn`, detail: `${Math.ceil(t.due / BATCH)} lượt, mỗi lượt ${reviewBatch} từ`, to: NOTEBOOK_PATHS.zh.review }
               : !newDone
                 ? { title: `Học ${t.newLeft} từ mới`, detail: `Hôm nay ${t.newDone}/${t.newAllowed} từ mới`, ...learn }
-                : undefined
+                : !gap.finished
+                  ? { title: `Đục lỗ ${gap.total - gap.done} câu`, detail: 'Kéo từ vào câu, chỉ dùng những từ bạn đã học', to: GAP_DAY }
+                  : undefined
           }
           finishedDetail={t.listDone ? 'Đã học hết danh sách HSK4 – HSK6.' : 'Muốn học thêm thì bấm “Mở khóa thêm” ở phần từ mới bên dưới.'}
         />
@@ -92,7 +99,7 @@ export default function ZhHomePage() {
         <section className="space-y-4 rounded-2xl border bg-card p-4 shadow-soft sm:p-5" aria-labelledby="zh-today">
           <h2 id="zh-today" className="text-lg font-bold">
             Kế hoạch hôm nay
-            <span className="ml-2 rounded-full bg-muted px-2.5 py-0.5 text-sm font-semibold tabular-nums">{Number(reviewDone) + Number(newDone)}/2</span>
+            <span className="ml-2 rounded-full bg-muted px-2.5 py-0.5 text-sm font-semibold tabular-nums">{done}/3</span>
           </h2>
 
           <TaskRow testId="zh-review" icon={RotateCcw} tone="amber" area="Ôn tập · làm trước" title="Ôn từ đến hạn" done={reviewDone} next={!reviewDone}>
@@ -152,6 +159,19 @@ export default function ZhHomePage() {
                   <Unlock /> Mở khóa thêm {unlockStep(s)} từ (của ngày mai)
                 </Button>
               </div>
+            )}
+          </TaskRow>
+
+          <TaskRow testId="zh-gap-task" icon={TextCursorInput} tone="rose" area={`Đục lỗ · ${gap.done}/${gap.total}`} title="Điền từ vào câu" done={gap.finished} next={reviewDone && newDone && !gap.finished}>
+            <p className="mt-1 text-sm text-muted-foreground">
+              {gap.finished ? `Xong hôm nay, mai có ${PER_DAY} câu tiếp.` : `Mỗi ngày ${PER_DAY} câu, chỉ có từ HSK1–3 và những từ HSK4 bạn đã học.`}
+            </p>
+            {!gap.finished && (
+              <Button asChild size="sm" className="mt-3" variant={reviewDone && newDone ? 'default' : 'outline'}>
+                <Link to={GAP_DAY}>
+                  {gap.done ? 'Làm tiếp' : `Làm ${gap.total} câu`} <ArrowRight />
+                </Link>
+              </Button>
             )}
           </TaskRow>
         </section>

@@ -59,7 +59,7 @@ cách đọc từng chữ cho người Việt + ô ghép khối thử.
 Web học chữ Hán riêng, chuyển qua lại với trang tiếng Anh bằng nút **EN / 中文** trên thanh bên trái; cùng màu, cùng menu
 và cùng trang Từ vựng với tiếng Anh.
 
-- **Từ vựng** có hai tab như tiếng Anh, và là đúng các trang đó (`VocabularyPage`, `VocabularyPracticePage`, `ReviewPage`)
+- **Từ vựng** có hai tab như tiếng Anh (thêm tab Đục lỗ, xem dưới), và là đúng các trang đó (`VocabularyPage`, `VocabularyPracticePage`, `ReviewPage`)
   mở với `<StudyLanguageProvider lang="zh">`: **Sổ từ** (`/zh/tu-vung`, Luyện gõ từ ở `/zh/tu-vung/luyen`) và **Ôn tập**
   (`/zh/on-tap`). Từ nằm chung bảng `vocabulary` với tiếng Anh (`language = 'zh'`), mỗi trang chỉ hiện từ của tiếng đó.
   Sửa một trang là sửa cho cả hai; chỗ khác nhau chỉ là chữ trên trang và vài quy tắc cho chữ Hán bên dưới.
@@ -75,6 +75,12 @@ và cùng trang Từ vựng với tiếng Anh.
 - **Chuyển tiến độ cũ**: bản đầu của trang tiếng Trung lưu tiến độ ở `hsk_cards` và `hsk_review_inputs`. Lần đầu mở trang, app
   chép sang Sổ từ (lịch ôn, số lần quên, mức gõ, Check); hai bảng cũ giữ nguyên. Những lần sau chỉ lấy phần làm thêm trên
   trang cũ, nên từ đã xoá khỏi sổ không quay lại (`planMove` trong `src/features/hsk/notebook.ts`, có test).
+- **Đục lỗ** (`/zh/duc-lo`, bài mỗi ngày ở `/zh/duc-lo/hom-nay`): như câu đục lỗ bên tiếng Anh nhưng kéo thả. 600 từ HSK4
+  chia 6 mảng 100 từ theo thứ tự trong sheet; câu của mảng k (cả khung từ) chỉ dùng HSK1–3 và từ của mảng 1…k, ô trống là từ của
+  chính mảng k, và câu chỉ mở khi mọi từ trong câu đã học. Mỗi ngày 3 câu: câu sai quay lại hôm sau, tối đa một câu đúng đến hạn
+  (2, 4, 7, 15, 30 ngày), còn lại là câu mới của từ vừa học. Câu viết ở `content/zh/gap.txt`; sửa xong chạy
+  `npx vite-node scripts/build-zh-gap.ts` (kiểm tra luật trên rồi ghi `gap.json` kèm pinyin). Tiến độ ở `zh-gap:v1`, đồng bộ theo
+  tài khoản. Logic: `src/lib/hsk/gap.ts`; phần kéo thả dùng chung với IELTS (`src/features/vocab-context/wordBox.tsx`).
 - **Ôn luyện HSKK** (`/zh/hskk`): 55 đề nói theo cấp HSK (HSK4: 30, HSK5: 15, HSK6: 10, `content/zh/hskk.json`), không AI,
   không micro. 8 phút: 1 phút xem gợi ý (cách triển khai, ý tưởng, từ trong sheet nên dùng) → gợi ý ẩn → 7 phút gõ bài.
   Hết giờ (hoặc nộp sớm) bài tự lưu vào bảng `hskk_answers`, không chấm điểm. Đề gợi ý hôm nay ưu tiên đề có nhiều từ đã học.

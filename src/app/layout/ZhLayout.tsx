@@ -20,7 +20,7 @@ import { UserMenu } from './UserMenu';
 
 /**
  * The Chinese (/zh) and Korean (/ko) sites, with the same EN / 中文 / 한국어 switch as the English site. Chinese looks like the
- * English site and shares its vocabulary pages (Từ vựng: Sổ từ | Ôn tập). Korean: Hôm nay (Hangul lessons + review) and Bảng chữ.
+ * English site and shares its vocabulary pages (Từ vựng: Sổ từ | Ôn tập | Đục lỗ). Korean: Hôm nay (Hangul lessons + review) and Bảng chữ.
  * Practising is a focus page with only a way out.
  */
 interface SiteConfig {
@@ -46,12 +46,13 @@ const ZH: SiteConfig = {
     {
       to: '/zh/tu-vung',
       label: 'Từ vựng',
-      hint: 'Sổ từ, ôn tập',
+      hint: 'Sổ từ, ôn tập, đục lỗ',
       icon: BookA,
       end: false,
       tabs: [
         { to: '/zh/tu-vung', label: 'Sổ từ' },
         { to: '/zh/on-tap', label: 'Ôn tập' },
+        { to: '/zh/duc-lo', label: 'Đục lỗ' },
       ],
     },
     { to: '/zh/ngu-phap', label: 'Ngữ pháp', hint: 'Ngữ pháp HSK4 và sắp xếp câu', icon: Languages, end: false },
