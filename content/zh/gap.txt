@@ -1,0 +1,690 @@
+// "Đục lỗ" tiếng Trung — nguồn của content/zh/gap.json (npx vite-node scripts/build-zh-gap.ts).
+//
+// # mảng từ-cuối              600 từ HSK4 chia 6 mảng 100 từ, theo thứ tự trong sheet; "# 2 140" = mảng 2, câu chỉ dùng tới từ 140
+// câu có [ô trống] | nghĩa tiếng Việt | từ nhiễu
+//
+// Luật (script và gap.test.ts kiểm tra): câu và khung từ chỉ có HSK1–3 và từ HSK4 đã học tới lúc đó; ô trống là từ của chính mảng ấy;
+// từ nào trong 600 từ cũng được đục ít nhất hai lần; từ nhiễu không điền được vào ô nào trong câu.
+
+# 1 100
+因为路上[堵车]，我们没有[按时]到机场。 | Vì đường tắc nên chúng tôi không đến sân bay đúng giờ. | 出发 打扰 大约
+他向妈妈[保证]，以后一定[按时]起床。 | Nó hứa chắc với mẹ là sau này nhất định dậy đúng giờ. | 保护 表扬 从来
+过马路的时候，爸爸[抱]着弟弟，[保护]他的[安全]。 | Lúc qua đường, bố bế em trai để giữ an toàn cho em. | 戴 表演 毕业
+请[按照]黑板上的例子写，写完再读一[遍]。 | Hãy viết theo ví dụ trên bảng, viết xong thì đọc lại một lượt. | 比如 倍 场
+我们班[百分之]八十的学生都想[报名]参加比赛。 | 80% học sinh lớp mình muốn đăng ký tham gia cuộc thi. | 部分 毕业 大概
+你[表演]得真[棒]，大家都很[吃惊]。 | Bạn biểu diễn giỏi thật, mọi người đều rất ngạc nhiên. | 低 表扬 成为
+奶奶做的[包子]很好吃，我吃得[肚子]都疼了。 | Bánh bao bà làm rất ngon, tôi ăn đến đau cả bụng. | 窗户 刀 材料
+弟弟[肚子]饿了，我给他买了一包[饼干]。 | Em trai đói bụng, tôi mua cho nó một gói bánh quy. | 厨房 窗户 底
+对不起，[打扰]您了，请问中国[大使馆]的[地址]是什么？ | Xin lỗi đã làm phiền, cho hỏi địa chỉ của Đại sứ quán Trung Quốc là gì? | 打扮 打印 地球
+很[抱歉]，我来晚了，路上[到处]都是车。 | Rất xin lỗi, tôi đến muộn, trên đường chỗ nào cũng là xe. | 道歉 到底 大约
+你把她的手机[丢]了，应该向她[道歉]。 | Bạn làm mất điện thoại của cô ấy rồi, phải xin lỗi cô ấy đi. | 抱歉 猜 戴
+这个房间比那个大一[倍]，[窗户]也很大。 | Phòng này rộng gấp đôi phòng kia, cửa sổ cũng rất to. | 遍 底 场
+我[本来]想坐地铁去，但是地铁坏了，[不得不]打车。 | Tôi vốn định đi tàu điện ngầm, nhưng tàu hỏng nên đành bắt taxi. | 从来 到底 不管
+别说自己[笨]，多练习几[遍]就会了。 | Đừng nói mình ngốc, luyện thêm vài lần là biết thôi. | 倍 低 底
+我喜欢运动，[比如]跑步、游泳[等]。 | Tôi thích vận động, ví dụ như chạy bộ, bơi lội, v.v. | 按照 并且 得
+姐姐[毕业]以后，[成为]了一位老师。 | Chị tôi tốt nghiệp xong thì trở thành cô giáo. | 表示 打招呼 诚实
+他很[粗心]，考试的时候写了很多[错误]的[答案]。 | Cậu ấy rất cẩu thả, lúc thi viết nhiều đáp án sai. | 表扬 动作 毕业
+这个字你读得不[标准]，请[重新]读一次。 | Chữ này bạn đọc chưa chuẩn, hãy đọc lại một lần. | 表示 从来 错误
+请先[打印]这张[表格]，然后送到办公室。 | Hãy in bảng này trước, rồi mang tới văn phòng. | 表演 打扮 词语
+经理听完以后，[表示]同意我们的[安排]。 | Nghe xong, giám đốc tỏ ý đồng ý với sắp xếp của chúng tôi. | 表扬 安全 得意
+老师[表扬]了他，他非常[得意]。 | Cô giáo khen nó, nó đắc ý lắm. | 表示 出差 打印
+他会说英语，[并且]说得很[标准]。 | Anh ấy biết nói tiếng Anh, lại còn nói rất chuẩn. | 不管 表格 到处
+我哥哥是[博士]，在[大使馆]工作。 | Anh tôi là tiến sĩ, làm việc ở đại sứ quán. | 大约 毕业 部分
+火车已经开走了，我们[不得不]打车去机场，[乘坐]飞机去北京。 | Tàu đã chạy mất rồi, chúng tôi đành bắt taxi ra sân bay, đi máy bay tới Bắc Kinh. | 不管 不仅 出发
+[不管]天气怎么样，他每天都去跑步，[从来]没有忘记过。 | Dù thời tiết thế nào, ngày nào anh ấy cũng chạy bộ, trước giờ chưa từng quên. | 不过 不仅 本来
+这件衣服很漂亮，[不过]有点儿贵，[打折]的时候再买吧。 | Bộ này rất đẹp, có điều hơi đắt, lúc giảm giá hẵng mua. | 不管 打针 打扮
+她[不仅]会唱歌，还会[表演]很多节目。 | Cô ấy không những biết hát mà còn biết biểu diễn nhiều tiết mục. | 不得不 表示 打扮
+这本书我只看懂了一[部分]，还[得]再看一次。 | Cuốn sách này tôi mới đọc hiểu một phần, còn phải đọc lại lần nữa. | 场 当 低
+妈妈在[厨房]里做饭，爸爸帮她[擦]桌子。 | Mẹ nấu ăn trong bếp, bố giúp mẹ lau bàn. | 厕所 猜 存
+你[猜]我今天在[餐厅]遇到谁了？ | Bạn đoán xem hôm nay tôi gặp ai ở nhà ăn? | 擦 当时 肚子
+去[大使馆]以前，先把需要的[材料]准备好。 | Trước khi đến đại sứ quán, hãy chuẩn bị sẵn giấy tờ cần thiết. | 大夫 错误 肚子
+明天我们去[参观]一个有名的学校，八点[出发]。 | Ngày mai chúng tôi đi tham quan một ngôi trường nổi tiếng, 8 giờ xuất phát. | 出现 出生 打扮
+请问，[厕所]在哪儿？我[肚子]不舒服。 | Xin hỏi nhà vệ sinh ở đâu? Tôi thấy khó chịu trong bụng. | 成为 得意 当时
+他们两个人[差不多]高，[大概]都是一米七。 | Hai người họ cao gần bằng nhau, đều khoảng 1m7. | 超过 到底 重新
+[长城]很长，有很多地方我们还没[参观]过。 | Trường Thành rất dài, còn nhiều chỗ chúng tôi chưa tham quan. | 成为 打针 窗户
+[长江]是中国最长的河，[乘坐]大船去旅游很有意思。 | Trường Giang là con sông dài nhất Trung Quốc, đi du lịch bằng tàu lớn rất thú vị. | 长城 成为 出发
+这是我自己做的[饼干]，你[尝]一下儿。 | Đây là bánh quy tôi tự làm, bạn nếm thử đi. | 擦 抱 词语
+昨天那[场]比赛有很多人来看，[差不多]有两千人。 | Trận đấu hôm qua có nhiều người đến xem, gần hai nghìn người. | 倍 遍 低
+来开会的人[超过]一百个，[不得不]换一个大房间。 | Người đến họp hơn một trăm, đành phải đổi sang phòng lớn. | 不管 出现 成为
+他很努力，终于[成为]了一位很[棒]的医生。 | Anh ấy rất cố gắng, cuối cùng cũng trở thành một bác sĩ rất giỏi. | 打针 低 倒
+如果这次没[成功]，我们就[重新]开始。 | Nếu lần này chưa thành công thì chúng ta bắt đầu lại từ đầu. | 成为 从来 到底
+[诚实]的孩子不怕说自己的[错误]。 | Đứa trẻ trung thực không sợ nói ra lỗi sai của mình. | 差不多 动作 并且
+请[按照]票上的时间上飞机，准备好护照和[登机牌]。 | Hãy lên máy bay theo giờ ghi trên vé, chuẩn bị sẵn hộ chiếu và thẻ lên máy bay. | 地球 比如 餐厅
+经理[出差]了，[大约]下周才能回来。 | Giám đốc đi công tác rồi, khoảng tuần sau mới về được. | 出现 出生 比如
+看到他突然[出现]在门口，大家都很[吃惊]。 | Thấy anh ấy đột nhiên xuất hiện ở cửa, mọi người đều rất ngạc nhiên. | 出发 出生 打扰
+医院里不能[抽烟]，也不能大声说话，别[打扰]病人。 | Trong bệnh viện không được hút thuốc, cũng không được nói to, đừng làm phiền bệnh nhân. | 出生 材料 得意
+我[出生]在一个小城市，[当时]那里还没有地铁。 | Tôi sinh ra ở một thành phố nhỏ, hồi đó ở đấy chưa có tàu điện ngầm. | 出发 按时 大夫
+办公室的[传真]坏了，我只能[打印]出来送过去。 | Máy fax ở văn phòng hỏng rồi, tôi chỉ còn cách in ra rồi mang qua. | 词语 打招呼 存
+外面风很大，请把[窗户]关上，别让书[掉]下去。 | Ngoài trời gió to, hãy đóng cửa sổ lại, đừng để sách rơi xuống. | 长城 猜 当
+这个[词语]是什么意思？我[从来]没见过。 | Từ này nghĩa là gì? Tôi chưa bao giờ thấy. | 到处 厨房 得意
+我每个月都在银行[存]一些钱，[大概]一千元。 | Tháng nào tôi cũng gửi ít tiền vào ngân hàng, khoảng một nghìn tệ. | 擦 到处 底
+出门以前，姐姐总是花很长时间[打扮]，有时候[超过]一个小时。 | Trước khi ra ngoài, chị tôi luôn mất rất lâu để trang điểm, có lúc hơn một tiếng. | 打扰 打针 大使馆
+他从我旁边走过，[当时]我在看手机，没跟他[打招呼]。 | Anh ấy đi qua cạnh tôi, lúc đó tôi đang xem điện thoại nên không chào anh ấy. | 按时 打扮 部分
+弟弟发烧了，[大夫]说要[打针]。 | Em trai bị sốt, bác sĩ nói phải tiêm. | 打折 打招呼 大约
+外面太阳很大，[戴]上帽子再[出发]吧。 | Ngoài trời nắng to, đội mũ rồi hẵng đi. | 擦 出现 存
+我哥哥[当]了三年的[导游]，去过很多国家。 | Anh tôi làm hướng dẫn viên ba năm, đã đi nhiều nước. | 倒 抱 底
+[厨房]里有一把新[刀]，用的时候小心一点儿。 | Trong bếp có con dao mới, lúc dùng cẩn thận một chút. | 底 表格 肚子
+那个城市[到处]都是人，小心别把钱包[丢]了。 | Thành phố đó đâu đâu cũng là người, cẩn thận đừng làm mất ví. | 到底 倒 大约
+你[到底]想不想去？快告诉我，我得[安排]时间。 | Rốt cuộc bạn có muốn đi không? Nói nhanh đi, tôi còn phải sắp xếp thời gian. | 到处 按照 安全
+服务员给我们[倒]茶的时候，杯子突然[掉]在了地上。 | Lúc người phục vụ rót trà cho chúng tôi, cái cốc bỗng rơi xuống đất. | 低 戴 猜
+弟弟考了一百分，[得意]地笑了，爸爸也[表扬]了他。 | Em trai được 100 điểm, cười đắc ý, bố cũng khen nó. | 表示 粗心 打扮
+这张桌子太[低]了，我写字很不舒服，[得]换一张。 | Cái bàn này thấp quá, tôi viết không thoải mái, phải đổi cái khác. | 底 当 倍
+这里的水[从来]都这么干净，能看见河[底]。 | Nước ở đây trước giờ vẫn sạch thế này, nhìn thấy cả đáy sông. | 低 到底 丢
+开会的[地点]换了，在三楼的[餐厅]旁边。 | Địa điểm họp đổi rồi, ở cạnh nhà ăn tầng ba. | 地球 词语 错误
+[地球]是我们大家的家，我们应该[保护]它。 | Trái Đất là nhà của tất cả chúng ta, chúng ta nên bảo vệ nó. | 地点 保证 表格
+请在[表格]上写清楚你的名字和[地址]。 | Hãy ghi rõ tên và địa chỉ của bạn vào bảng. | 表演 地球 动作
+我们做了一个[调查]，发现[百分之]六十的人喜欢喝茶。 | Chúng tôi làm một cuộc điều tra, thấy 60% số người thích uống trà. | 大约 部分 倍
+一个苹果从树上[掉]下来，[差不多]有一斤。 | Một quả táo rơi từ trên cây xuống, nặng gần nửa ký. | 擦 到底 抱
+这个[动作]很难，老师教了我们三[遍]。 | Động tác này rất khó, thầy dạy chúng tôi ba lượt. | 倍 场 长江
+先听[对话]，然后[重新]听一次，再回答问题。 | Nghe đoạn hội thoại trước, sau đó nghe lại một lần, rồi trả lời câu hỏi. | 动作 从来 窗户
+你[到底]有没有看到我的[短信]？ | Rốt cuộc bạn có thấy tin nhắn của tôi không? | 到处 打针 出生
+这个电影讲的是一个[爱情]故事，我看了两[遍]。 | Phim này kể một câu chuyện tình yêu, tôi xem hai lượt rồi. | 倍 按照 底
+晚上一个人回家不[安全]，到了给我写个[短信]。 | Buổi tối về nhà một mình không an toàn, tới nơi thì nhắn tin cho tôi nhé. | 安排 饼干 窗户
+想去[参观]的同学，请在星期五以前[报名]。 | Bạn nào muốn đi tham quan thì đăng ký trước thứ Sáu. | 毕业 表示 抱歉
+弟弟怕[打针]，看到[大夫]就哭。 | Em trai sợ tiêm, cứ thấy bác sĩ là khóc. | 打折 部分 地点
+我[猜]他在[厕所]里[抽烟]。 | Tôi đoán anh ta đang hút thuốc trong nhà vệ sinh. | 擦 传真
+对不起，我太[粗心]了，把[答案]写错了。 | Xin lỗi, tôi cẩu thả quá, viết sai đáp án rồi. | 诚实 动作 地球
+一个[包子]两元，买得多可以[打折]。 | Một cái bánh bao hai tệ, mua nhiều thì được giảm giá. | 打针 材料 地球
+他[不仅]没[道歉]，还说我[笨]。 | Anh ta không những không xin lỗi mà còn nói tôi ngốc. | 不管 打折
+我[本来]打算买那件衣服，但是没[打折]。 | Tôi vốn định mua chiếc áo đó, nhưng nó không giảm giá. | 不过 打针 从来
+[长江]比这条河长很多[倍]。 | Trường Giang dài gấp nhiều lần con sông này. | 地点 遍 场
+我哥哥在[长城]当[导游]，每天走很多路。 | Anh tôi làm hướng dẫn viên ở Trường Thành, ngày nào cũng đi bộ rất nhiều. | 爱情 动作 出生
+请在这里写清楚你[出生]的[地点]和时间。 | Hãy ghi rõ nơi sinh và thời gian sinh của bạn vào đây. | 低 倍 地球
+他是一个[诚实]的人，做错了会[道歉]。 | Anh ấy là người trung thực, làm sai thì sẽ xin lỗi. | 低 打针 出差
+真[抱歉]，我把你的[材料]忘在家里了。 | Thật xin lỗi, tôi để quên tài liệu của bạn ở nhà rồi. | 道歉 地球 动作
+[不管]是谁，[出差]以前都要告诉经理。 | Bất kể là ai, trước khi đi công tác đều phải báo giám đốc. | 不过 不仅 出生
+这个[词语]有两个意思，[不过]第二个不常用。 | Từ này có hai nghĩa, nhưng nghĩa thứ hai ít dùng. | 不管 窗户 不仅
+我买了很多做饭用的东西，[比如]碗、[刀]、筷子[等]。 | Tôi mua nhiều đồ để nấu ăn, ví dụ như bát, dao, đũa, v.v. | 按照 倍
+冬天出门要[戴]帽子，[并且]多穿衣服。 | Mùa đông ra ngoài phải đội mũ, lại còn phải mặc nhiều áo. | 擦 不管 抱
+妈妈[抱]着妹妹，给她[擦]脸。 | Mẹ bế em gái, lau mặt cho em. | 猜 戴 掉
+你[尝]一下儿这个[包子]，里面有羊肉。 | Bạn nếm thử cái bánh bao này đi, bên trong có thịt cừu. | 擦 存 底
+今天路上[堵车]，我走了[大约]一个小时才到公司。 | Hôm nay đường tắc, tôi đi mất khoảng một tiếng mới tới công ty. | 出差 得意 倍
+他在大学里读[博士]，明年就能[毕业]了。 | Anh ấy đang học tiến sĩ ở đại học, sang năm là tốt nghiệp được rồi. | 出现 导游 地点
+经理看完[材料]以后，[表示]没有问题。 | Giám đốc xem xong tài liệu thì tỏ ý không có vấn đề gì. | 表演 地球 出差
+我把钱[存]在银行里，[保证]不会丢。 | Tôi gửi tiền trong ngân hàng, đảm bảo không mất được. | 擦 保护 抱
+那个人突然[倒]在地上，[大夫]马上跑过去。 | Người đó đột nhiên ngã xuống đất, bác sĩ lập tức chạy tới. | 低 材料 擦
+[调查]以后我们发现，最[成功]的人都很努力。 | Sau khi điều tra, chúng tôi phát hiện những người thành công nhất đều rất chăm chỉ. | 打针 低 底
+会议的[地点]已经写在[传真]上了。 | Địa điểm họp đã ghi trong bản fax rồi. | 地球 动作 肚子
+老师教我们用新[词语]写[对话]。 | Thầy dạy chúng tôi dùng từ mới để viết đoạn hội thoại. | 窗户 动作 大夫
+她跳舞的[动作]很漂亮，今天[打扮]得也很好看。 | Động tác múa của cô ấy rất đẹp, hôm nay trang điểm cũng rất xinh. | 打扰 对话 成功
+[地球]上有很多海，海[底]有很多漂亮的鱼。 | Trên Trái Đất có nhiều biển, dưới đáy biển có nhiều loài cá đẹp. | 低 地点 倍
+他每次[出现]，都会跟大家[打招呼]。 | Lần nào xuất hiện anh ấy cũng chào mọi người. | 出生 打针 打折
+他们的[爱情]是从一[场]音乐会开始的。 | Tình yêu của họ bắt đầu từ một buổi hòa nhạc. | 遍 倍 答案
+大[部分]人都拿到[登机牌]了，你怎么还没有？ | Phần lớn mọi người đều lấy được thẻ lên máy bay rồi, sao bạn vẫn chưa có? | 大约 窗户 倍
+昨天的气温很[低]，[大约]零下五度。 | Nhiệt độ hôm qua rất thấp, khoảng âm 5 độ. | 底 得意 倍
+他想[当]老师，打算[毕业]以后去学校工作。 | Anh ấy muốn làm giáo viên, dự định tốt nghiệp xong sẽ đến trường làm việc. | 倒 出生 底
+
+# 2 120
+我家[对面]是[儿童]图书馆，周末人特别多。 | Đối diện nhà tôi là thư viện thiếu nhi, cuối tuần rất đông người. | 方面 方向 对于
+[对于]这个问题，大家都想不出好[方法]。 | Về vấn đề này, mọi người đều không nghĩ ra cách hay. | 对面 方面 法律
+哥哥喜欢安静，[而]我一有[烦恼]就想跟朋友说话。 | Anh trai thích yên tĩnh, còn tôi hễ có chuyện phiền là muốn nói chuyện với bạn bè. | 份 否则 发展
+这里到底[发生]了什么事？请[翻译]一下儿他说的话。 | Ở đây rốt cuộc đã xảy ra chuyện gì? Làm ơn dịch lời anh ấy nói. | 发展 反对 放弃
+这个公司[发展]得很快，在很多[方面]都超过了我们。 | Công ty này phát triển rất nhanh, vượt chúng tôi về nhiều mặt. | 发生 方法 房东
+开车的人都得懂[法律]，[否则]会出大事。 | Người lái xe đều phải hiểu luật, nếu không sẽ xảy ra chuyện lớn. | 翻译 而 丰富
+爸爸[反对]他[放弃]学习去工作。 | Bố phản đối việc anh ấy bỏ học để đi làm. | 发生 翻译 放暑假
+走错[方向]了，图书馆应该在[对面]。 | Đi sai hướng rồi, thư viện chắc phải ở phía đối diện. | 方面 方法 对于
+[房东]每个月一号来拿钱，今天他还给了我一[份]小礼物。 | Chủ nhà mùng một hằng tháng đến lấy tiền, hôm nay còn tặng tôi một món quà nhỏ. | 儿童 倍 场
+[放暑假]以后，我想去海边玩儿，好好[放松]一下儿。 | Nghỉ hè rồi, tôi muốn ra biển chơi, thư giãn một chút cho đã. | 丰富 发展 反对
+这家店的早饭很[丰富]，每[份]才十元。 | Bữa sáng quán này rất phong phú, mỗi suất mới có mười tệ. | 放松 倍 遍
+你得快点儿找到[方法]，[否则]只能[放弃]。 | Bạn phải mau tìm ra cách, nếu không chỉ có thể từ bỏ. | 方面 发生 对于
+他在公司当[翻译]，工作让他没时间[放松]。 | Anh ấy làm phiên dịch ở công ty, công việc khiến anh không có thời gian thư giãn. | 方向 法律 发生
+[放暑假]的时候，动物园里到处都是[儿童]。 | Lúc nghỉ hè, trong sở thú chỗ nào cũng là trẻ em. | 方向 丰富 发展
+姐姐总是担心很多事，[而]妹妹从来没有[烦恼]。 | Chị tôi lúc nào cũng lo đủ chuyện, còn em gái thì chẳng bao giờ có phiền muộn. | 份 法律 否则
+[对于]新来的人，[房东]总是很热情。 | Đối với người mới đến, chủ nhà luôn rất nhiệt tình. | 份 方法 发生
+中国的[法律]在很多[方面]都有了变化。 | Luật pháp Trung Quốc đã có thay đổi về nhiều mặt. | 份 放松 否则
+事情[发生]以后，他向哪个[方向]走了？ | Sau khi sự việc xảy ra, anh ta đi về hướng nào? | 发展 方面 方法
+公司想在国外[发展]，但是很多人[反对]。 | Công ty muốn phát triển ở nước ngoài, nhưng nhiều người phản đối. | 发生 丰富 方面
+图书馆里的书很[丰富]，[对于]学生来说非常有用。 | Sách trong thư viện rất phong phú, rất hữu ích đối với học sinh. | 放松 方法 否则
+
+# 2 140
+你的材料不[符合]要求，请重新[复印]一份。 | Tài liệu của bạn không đạt yêu cầu, hãy phô tô lại một bản. | 负责 付款 感觉
+[父亲]的工作很忙，但是他跟我们的[感情]很好。 | Công việc của bố rất bận, nhưng tình cảm giữa bố và chúng tôi rất tốt. | 感动 感谢 胳膊
+在网上买东西，可以用手机[付款]，[感觉]非常方便。 | Mua đồ trên mạng có thể thanh toán bằng điện thoại, cảm thấy rất tiện. | 复印 感动 感情
+明天的会议，她[负责]准备材料，我去[复印]。 | Cuộc họp ngày mai, cô ấy phụ trách chuẩn bị tài liệu, tôi đi phô tô. | 符合 感动 胳膊
+这件事很[复杂]，没有人能[改变]他的决定。 | Chuyện này rất phức tạp, không ai thay đổi được quyết định của anh ấy. | 丰富 感觉 复印
+他虽然不[富]，但是经常帮助大家，我们都很[感谢]他。 | Tuy anh ấy không giàu nhưng hay giúp đỡ mọi người, chúng tôi đều rất biết ơn anh. | 感动 赶 份
+今天真高兴，来，大家一起[干杯]，[感谢]你们来看我！ | Hôm nay vui quá, nào, mọi người cùng cạn ly, cảm ơn các bạn đến thăm tôi! | 感动 感情 干
+我起晚了，[赶]到车站的时候，车[刚]开走。 | Tôi dậy muộn, lúc chạy tới bến thì xe vừa đi mất. | 敢 干 各
+妹妹不[敢]一个人睡觉，[感觉]房间里有人。 | Em gái không dám ngủ một mình, cảm thấy trong phòng có người. | 赶 感动 干
+[父亲]写的信让我非常[感动]。 | Bức thư bố viết làm tôi vô cùng cảm động. | 感情 胳膊 付款
+衣服[刚]洗完，还没[干]呢。 | Quần áo vừa giặt xong, vẫn chưa khô. | 敢 赶 份
+在[高速公路]上开车不能太慢，[否则]很不安全。 | Lái xe trên đường cao tốc không được quá chậm, nếu không sẽ rất mất an toàn. | 对面 而 法律
+昨天打球的时候我的[胳膊]很疼，现在[感觉]好多了。 | Hôm qua lúc chơi bóng cánh tay tôi rất đau, giờ thấy đỡ nhiều rồi. | 感情 感谢 方向
+来这里学习的有[各]个国家的学生，他们[感情]很好。 | Đến đây học có học sinh từ khắp các nước, tình cảm giữa họ rất tốt. | 份 刚 感动
+这家店[付款]的方法很[复杂]，爷爷不会用。 | Cách thanh toán ở cửa hàng này rất phức tạp, ông không biết dùng. | 感动 刚 富
+妈妈[胳膊]疼，还给我们做饭，我很[感动]。 | Mẹ đau cánh tay mà vẫn nấu cơm cho chúng tôi, tôi rất cảm động. | 符合 复印 付款
+大家都不[敢]说话，怕经理[改变]决定。 | Mọi người đều không dám nói, sợ giám đốc đổi quyết định. | 赶 感谢 干
+大家[干杯]的时候说，希望以后越来越[富]。 | Lúc cạn ly, mọi người nói mong sau này ngày càng giàu. | 敢 胳膊 份
+洗好的衣服都[干]了，你[负责]放进房间吧。 | Quần áo giặt xong khô hết rồi, bạn phụ trách cất vào phòng nhé. | 敢 复印 符合
+[各]位同学，请选择[符合]要求的答案。 | Các em học sinh, hãy chọn đáp án phù hợp với yêu cầu. | 刚 付款 干
+
+# 2 160
+[工资]刚拿到没几天，就被他花[光]了。 | Lương vừa nhận chưa được mấy ngày đã bị anh ấy tiêu sạch. | 干 广告 共同
+从我家到公司有十五[公里]，[估计]得开半个小时。 | Từ nhà tôi tới công ty 15 km, chắc phải lái nửa tiếng. | 工资 故意 鼓励
+他从小学习中国[功夫]，经常在电视上表演，[观众]都很喜欢他。 | Anh ấy học kungfu Trung Quốc từ nhỏ, hay biểu diễn trên TV, khán giả đều rất thích anh. | 公里 国籍 关键
+我们有很多[共同]的爱好，周末常一起去[逛]商店。 | Chúng tôi có nhiều sở thích chung, cuối tuần hay cùng đi dạo cửa hàng. | 光 挂 故意
+星期天来[购物]的[顾客]特别多。 | Chủ nhật khách đến mua sắm rất đông. | 工资 广播 共同
+[估计]这些面包[够]我们吃两天。 | Chắc chỗ bánh mì này đủ cho chúng ta ăn hai ngày. | 故意 光 挂
+老师[鼓励]我们多说汉语，他说[关键]是别怕错。 | Thầy khuyến khích chúng tôi nói tiếng Trung nhiều, thầy bảo mấu chốt là đừng sợ sai. | 故意 管理 观众
+对不起，我不是[故意]把你的衣服[挂]在外面的。 | Xin lỗi, tôi không cố ý treo quần áo của bạn ở ngoài. | 估计 逛 够
+房间里[挂]着一张中国地图，[估计]是房东的。 | Trong phòng treo một tấm bản đồ Trung Quốc, chắc là của chủ nhà. | 光 故意 国籍
+解决这个问题的[关键]是改变[管理]方法。 | Mấu chốt để giải quyết vấn đề này là thay đổi cách quản lý. | 观众 国籍 公里
+[广播]里说，因为下雪，[高速公路]已经关了。 | Trên đài nói vì tuyết rơi nên đường cao tốc đã đóng. | 观众 国籍 关键
+看了[广告]以后，来买这种手机的[顾客]多了一倍。 | Xem quảng cáo xong, khách đến mua loại điện thoại này tăng gấp đôi. | 功夫 国籍 公里
+公司[规定]，上班的时候不能在网上[购物]。 | Công ty quy định giờ làm không được mua sắm trên mạng. | 估计 鼓励 挂
+他在中国出生，不过没有中国[国籍]，这跟中国的[规定]有关系。 | Anh ấy sinh ở Trung Quốc nhưng không có quốc tịch Trung Quốc, việc này liên quan đến quy định của Trung Quốc. | 公里 鼓励 胳膊
+我的[工资]不多，不过[够]一家人用了。 | Lương tôi không nhiều nhưng đủ cho cả nhà dùng. | 光 国籍 共同
+学习[功夫]不容易，父亲总是[鼓励]我。 | Học kungfu không dễ, bố luôn động viên tôi. | 故意 国籍 公里
+电视里的[广告]太多，[观众]都不高兴。 | Quảng cáo trên TV nhiều quá, khán giả đều không vui. | 工资 公里 国籍
+他[故意]走得很慢，十[公里]的路走了四个小时。 | Anh ấy cố ý đi rất chậm, đoạn đường 10 km đi mất bốn tiếng. | 共同 工资 广播
+她们[共同]的爱好是[逛]街。 | Sở thích chung của họ là dạo phố. | 挂 故意 光
+[广播]里正在介绍中国[功夫]，爷爷听得很认真。 | Trên đài đang giới thiệu kungfu Trung Quốc, ông nghe rất chăm chú. | 公里 国籍 关键
+公司里的人[国籍]不同，[管理]他们不容易。 | Người trong công ty khác quốc tịch, quản lý họ không dễ. | 公里 挂 逛
+他去[逛]了一次商店，就把[工资]都花[光]了。 | Đi dạo cửa hàng một lần là anh ấy tiêu sạch lương. | 挂 干
+
+# 2 180
+我们的[航班]晚了两个小时，没[赶]上[国际]会议。 | Chuyến bay của chúng tôi trễ hai tiếng nên không kịp dự hội nghị quốc tế. | 国籍 过程 敢
+运动以后出了很多[汗]，喝杯[果汁]吧。 | Vận động xong ra nhiều mồ hôi, uống cốc nước ép đi. | 过程 海洋 盒子
+在工作的[过程]中，我们应该[互相]帮助。 | Trong quá trình làm việc, chúng ta nên giúp đỡ lẫn nhau. | 好像 国际 好处
+多了解[海洋]对我们有[好处]。 | Tìm hiểu nhiều về đại dương có ích cho chúng ta. | 好像 汗 害羞
+她有点儿[害羞]，说话的时候[好像]不敢看我。 | Cô ấy hơi ngượng, lúc nói chuyện hình như không dám nhìn tôi. | 互相 合格 厚
+今年[寒假]我哪儿也没去，现在有点儿[后悔]。 | Nghỉ đông năm nay tôi chẳng đi đâu, giờ hơi hối hận. | 盒子 合格 海洋
+请告诉我你的[航班]是几点的，还有你的电话[号码]。 | Cho tôi biết chuyến bay của bạn mấy giờ và cả số điện thoại của bạn. | 国籍 汗 护士
+每天走路对身体有[好处]，不过别出太多[汗]。 | Đi bộ mỗi ngày tốt cho sức khỏe, nhưng đừng ra quá nhiều mồ hôi. | 合适 果汁 盒子
+外面[好像]很冷，穿那件[厚]一点儿的大衣吧。 | Ngoài trời hình như rất lạnh, mặc cái áo khoác dày hơn kia đi. | 互相 合格 后悔
+考试没[合格]，他非常[后悔]以前没努力学习。 | Thi không đạt, cậu ấy rất hối hận vì trước kia không chăm học. | 合适 厚 害羞
+这件衣服你穿很[合适]，也不太[厚]，春天可以穿。 | Chiếc áo này bạn mặc rất hợp, cũng không quá dày, mùa xuân mặc được. | 合格 后悔 怀疑
+这个[盒子]上有一个电话[号码]。 | Trên cái hộp này có ghi một số điện thoại. | 护士 航班 汗
+有了[互联网]，我们可以[互相]学习各国的文化。 | Có internet rồi, chúng ta có thể học hỏi văn hóa các nước của nhau. | 好像 护士 号码
+[护士]说，这种药晚上吃最[合适]。 | Y tá nói thuốc này uống buổi tối là hợp nhất. | 合格 盒子 厚
+我[怀疑]他没说真话，他说话的时候出了很多[汗]。 | Tôi nghi anh ta không nói thật, lúc nói anh ta toát nhiều mồ hôi. | 互相 海洋 果汁
+[寒假]里，我在[互联网]上学习了汉语。 | Trong kỳ nghỉ đông, tôi học tiếng Trung trên internet. | 果汁 合格 汗
+[护士]有点儿[害羞]，说话声音很小。 | Cô y tá hơi ngượng, nói rất nhỏ. | 盒子 厚 过程
+一个[合格]的导游要了解[国际]新闻。 | Một hướng dẫn viên đạt chuẩn phải nắm được tin tức quốc tế. | 厚 果汁 好像
+请把[果汁]放到[盒子]里，我们带去公园。 | Hãy để nước ép vào hộp, chúng ta mang ra công viên. | 汗 国际 航班
+人们了解[海洋]的[过程]很长。 | Quá trình con người tìm hiểu đại dương rất dài. | 合格 厚 互相
+我[怀疑]这些[果汁]已经坏了。 | Tôi nghi chỗ nước ép này hỏng rồi. | 后悔 国际 寒假
+
+# 2 200
+这些老照片里都是我们的[回忆]，我要把它们[寄]给弟弟看。 | Trong những tấm ảnh cũ này toàn là ký ức của chúng tôi, tôi muốn gửi chúng cho em trai xem. | 火 技术 加班
+学校的[活动]很多，同学们都[积极]参加。 | Hoạt động của trường rất nhiều, các bạn đều tích cực tham gia. | 积累 活泼 基础
+她女儿非常[活泼]，[即使]是不认识的人，她也会打招呼。 | Con gái cô ấy rất hoạt bát, kể cả người không quen nó cũng chào. | 活动 既然 及时
+冬天，大家坐在[火]旁边，一边喝茶一边[回忆]过去。 | Mùa đông, mọi người ngồi bên bếp lửa, vừa uống trà vừa nhớ lại ngày xưa. | 积累 技术 活泼
+他在比赛中[获得]了第一名，[激动]得哭了。 | Anh ấy giành giải nhất trong cuộc thi, xúc động đến phát khóc. | 积极 继续 活动
+多看书能帮你[积累]词语，打好汉语[基础]。 | Đọc nhiều sách giúp bạn tích lũy từ ngữ, xây nền tảng tiếng Trung vững chắc. | 积极 技术 激动
+谢谢你[及时]告诉我，我马上改变[计划]。 | Cảm ơn bạn kịp thời báo tôi, tôi đổi kế hoạch ngay. | 即使 既然 记者
+[即使]明天下雨，我们也要[继续]比赛。 | Dù mai có mưa, chúng ta vẫn phải tiếp tục thi đấu. | 既然 积累 激动
+[既然]你不舒服，就别去[加班]了。 | Đã không khỏe thì đừng đi tăng ca nữa. | 即使 及时 家具
+那位[记者]的[计划]是去一百个城市，写一百个故事。 | Kế hoạch của nhà báo đó là đi 100 thành phố, viết 100 câu chuyện. | 家具 技术 火
+他做饭的[技术]很好，那是他在饭馆里慢慢[积累]的。 | Tay nghề nấu ăn của anh ấy rất tốt, đó là do anh ấy tích lũy dần ở quán ăn. | 寄 继续 记者
+车没油了，先去[加油站]，然后再[继续]走。 | Xe hết xăng rồi, ghé cây xăng đã rồi đi tiếp. | 及时 家具 基础
+我在网上买的[家具]已经[寄]出来了。 | Đồ nội thất tôi mua trên mạng đã được gửi đi rồi. | 技术 及时 记者
+最近他每天[加班]，[既然]那么累，就应该好好休息。 | Dạo này ngày nào anh ấy cũng tăng ca, đã mệt thế thì nên nghỉ ngơi cho tử tế. | 即使 基础 家具
+新房子里还没有[家具]，我们[计划]下个月买。 | Nhà mới chưa có đồ nội thất, chúng tôi dự định tháng sau mua. | 记者 积极 基础
+在这次[活动]中，她[获得]了很多礼物。 | Trong hoạt động lần này, cô ấy nhận được nhiều quà. | 继续 技术 激动
+房间里有[火]，他[及时]跑了出来。 | Trong phòng có lửa, anh ấy kịp thời chạy ra ngoài. | 既然 基础 寄
+看到[记者]来了，大家都很[激动]。 | Thấy phóng viên tới, mọi người đều rất xúc động. | 积累 及时 技术
+[记者]问了很多问题，大家都[积极]回答。 | Phóng viên hỏi nhiều câu, mọi người đều tích cực trả lời. | 技术 活泼 积累
+他家的狗很[活泼]，常常跑到旁边的[加油站]玩儿。 | Con chó nhà anh ấy rất hiếu động, hay chạy sang cây xăng bên cạnh chơi. | 及时 基础 积累
+做饭的[技术]要慢慢学，先打好[基础]。 | Kỹ thuật nấu ăn phải học từ từ, trước hết hãy xây nền cho vững. | 寄 激动 记者
+
+# 3 220
+为了[减肥]，他[坚持]每天跑步。 | Để giảm cân, anh ấy kiên trì chạy bộ mỗi ngày. | 减少 降落 交通
+这张票是[假]的，[价格]也不对。 | Vé này là giả, giá cũng không đúng. | 交 降低 教授
+夏天到了，西瓜的[价格]比上个月[降低]了不少。 | Hè đến rồi, giá dưa hấu giảm khá nhiều so với tháng trước. | 降落 奖金 骄傲
+医生[建议]他少喝酒，[坚持]运动。 | Bác sĩ khuyên anh ấy uống ít rượu, kiên trì vận động. | 接受 降低 价格
+[将来]我想当一名[教授]，在大学里教书。 | Tương lai tôi muốn làm giáo sư, dạy ở đại học. | 骄傲 饺子 教育
+他工作努力，公司给了他一万元[奖金]，他很[骄傲]。 | Anh ấy làm việc chăm chỉ, công ty cho một vạn tệ tiền thưởng, anh ấy rất tự hào. | 价格 降低 交流
+飞机[降落]以后，请把这张表格[交]给机场的人。 | Sau khi máy bay hạ cánh, hãy nộp tờ khai này cho người của sân bay. | 降低 教育 假
+多跟中国人[交流]，[坚持]练习，汉语一定会更好。 | Giao lưu nhiều với người Trung Quốc, kiên trì luyện tập, tiếng Trung nhất định sẽ tốt hơn. | 交通 降低 奖金
+住在[郊区]很安静，不过[交通]不太方便。 | Sống ở ngoại ô rất yên tĩnh, có điều giao thông không tiện lắm. | 饺子 教授 骄傲
+春节的时候，全家人一起包[饺子]，[接着]看电视节目。 | Tết đến, cả nhà cùng gói sủi cảo, sau đó xem chương trình TV. | 郊区 将来 价格
+孩子的[教育]很重要，[减少]玩儿手机的时间对他们有好处。 | Việc giáo dục trẻ rất quan trọng, giảm thời gian chơi điện thoại có lợi cho chúng. | 教授 降落 减肥
+我们很难[接受]这样的[价格]。 | Chúng tôi khó chấp nhận mức giá như vậy. | 接着 骄傲 降落
+谢谢你的[建议]，我会[接受]的。 | Cảm ơn góp ý của bạn, tôi sẽ tiếp thu. | 降落 假 郊区
+女儿成了[教授]，妈妈为她感到[骄傲]。 | Con gái trở thành giáo sư, mẹ tự hào về con. | 饺子 交流 教育
+飞机会在[郊区]的机场[降落]。 | Máy bay sẽ hạ cánh ở sân bay ngoại ô. | 降低 奖金 教育
+大家都坐地铁，路上的车会[减少]，[交通]也会更好。 | Mọi người đều đi tàu điện ngầm thì xe trên đường sẽ giảm, giao thông cũng sẽ tốt hơn. | 减肥 饺子 降落
+我最近在[减肥]，晚上不能吃[饺子]。 | Dạo này tôi đang giảm cân, buổi tối không được ăn sủi cảo. | 减少 奖金 价格
+[将来]的学校会跟现在不同，[教育]方法也会改变。 | Trường học trong tương lai sẽ khác bây giờ, phương pháp giáo dục cũng sẽ thay đổi. | 接着 骄傲 假
+先[交]钱，[接着]去二楼拿药。 | Nộp tiền trước, sau đó lên tầng hai lấy thuốc. | 假 将来 降低
+公司[降低]了价格，但是我们的[奖金]没有变。 | Công ty đã hạ giá, nhưng tiền thưởng của chúng tôi không đổi. | 降落 接着 假
+跟她[交流]以后，我才知道她说的是[假]话。 | Trao đổi với cô ấy xong, tôi mới biết cô ấy nói dối. | 交 郊区 降低
+
+# 3 240
+今天上午我们有两[节]课，老师[解释]了很多新词语。 | Sáng nay chúng tôi có hai tiết học, cô giải thích nhiều từ mới. | 结果 举 节约
+[尽管]有很多钱，他还是很[节约]。 | Dù có nhiều tiền, anh ấy vẫn rất tiết kiệm. | 竟然 究竟 景色
+考试的[结果]明天才能知道，我现在很[紧张]。 | Mai mới biết kết quả thi, giờ tôi rất căng thẳng. | 节约 经历 精彩
+请你[解释]一下儿，你[究竟]为什么迟到？ | Hãy giải thích xem, rốt cuộc vì sao bạn đến muộn? | 竟然 尽管 进行
+里面正在[进行]考试，[禁止]大声说话。 | Bên trong đang thi, cấm nói to. | 竞争 精彩 举
+爷爷喜欢看[京剧]，觉得每场都很[精彩]。 | Ông thích xem kinh kịch, thấy buổi nào cũng đặc sắc. | 经济 竟然 警察
+这个国家的[经济]发展得很快，[竞争]也越来越大。 | Kinh tế nước này phát triển rất nhanh, cạnh tranh cũng ngày càng lớn. | 经历 镜子 节
+这次旅游的[经历]让我积累了不少[经验]。 | Trải nghiệm của chuyến du lịch này giúp tôi tích lũy không ít kinh nghiệm. | 经济 警察 镜子
+山上的[景色]太漂亮了，我们[竟然]忘了时间。 | Cảnh trên núi đẹp quá, chúng tôi quên cả thời gian. | 究竟 经济 镜子
+[警察]问他，当时[究竟]发生了什么事。 | Cảnh sát hỏi anh ta lúc đó rốt cuộc đã xảy ra chuyện gì. | 竟然 镜子 精彩
+没想到他[竟然]是[警察]。 | Không ngờ anh ấy lại là cảnh sát. | 究竟 经验 尽管
+表演以前，她对着[镜子]练习了很多遍，但是还是很[紧张]。 | Trước khi biểu diễn, cô ấy luyện trước gương nhiều lần nhưng vẫn rất hồi hộp. | 经济 节约 举
+有问题的同学请[举]手，老师会给你们[解释]。 | Bạn nào có câu hỏi thì giơ tay, cô sẽ giải thích cho các bạn. | 节 进行 经历
+[尽管]他没有[经验]，经理还是让他来上班。 | Dù anh ấy không có kinh nghiệm, giám đốc vẫn cho anh vào làm. | 竟然 镜子 节约
+医院[禁止]抽烟，你[竟然]不知道？ | Bệnh viện cấm hút thuốc, thế mà bạn không biết à? | 进行 究竟 尽管
+第一[节]课，老师给我们介绍了中国[京剧]。 | Tiết đầu tiên, thầy giới thiệu cho chúng tôi về kinh kịch Trung Quốc. | 举 镜子 结果
+比赛[进行]得非常[精彩]。 | Trận đấu diễn ra vô cùng hấp dẫn. | 禁止 节约 举
+现在找工作[竞争]很大，[结果]很难说。 | Giờ tìm việc cạnh tranh rất lớn, kết quả khó nói trước. | 镜子 京剧 节
+他把自己的[经历]写成了书，大家都说很[精彩]。 | Anh ấy viết trải nghiệm của mình thành sách, ai cũng khen hay. | 镜子 节约 竟然
+多[节约]水，对[经济]和环境都有好处。 | Tiết kiệm nước nhiều hơn có lợi cho cả kinh tế lẫn môi trường. | 解释 镜子 紧张
+她[举]着手机，让妈妈看那里的[景色]。 | Cô ấy giơ điện thoại lên cho mẹ xem cảnh ở đó. | 节 解释 禁止
+女儿对着[镜子]看了很久，[结果]迟到了。 | Con gái soi gương rất lâu, kết quả là đến muộn. | 经济 竞争 进行
+
+# 3 260
+学校每年都[举办]很多活动，同学们玩儿得很[开心]。 | Trường tổ chức nhiều hoạt động mỗi năm, các bạn chơi rất vui. | 可怜 肯定 距离
+明天的会议在三楼[举行]，经理[肯定]会来。 | Cuộc họp mai tổ chức ở tầng ba, giám đốc chắc chắn sẽ đến. | 拒绝 可惜 距离
+朋友请我参加[聚会]，我怎么能[拒绝]呢？ | Bạn mời tôi dự buổi tụ họp, sao tôi từ chối được? | 距离 举行 科学
+我家跟公司的[距离]很近，[可是]路上常常堵车。 | Khoảng cách từ nhà tôi tới công ty rất gần, nhưng đường hay tắc. | 拒绝 可怜 考虑
+他喜欢[开玩笑]，跟他在一起总是很[开心]。 | Anh ấy thích đùa, ở cùng anh ấy lúc nào cũng vui. | 咳嗽 可怜 看法
+对这件事，每个人都有自己的[看法]，你好好[考虑]一下儿。 | Về việc này mỗi người đều có ý kiến riêng, bạn suy nghĩ kỹ đi. | 空气 拒绝 棵
+北京[烤鸭]很有名，没吃到真[可惜]。 | Vịt quay Bắc Kinh rất nổi tiếng, không được ăn thật đáng tiếc. | 考虑 空气 肯定
+这样减肥不[科学]，你再[考虑]一下儿吧。 | Giảm cân kiểu này không khoa học, bạn nghĩ lại đi. | 客厅 距离 空
+我家门口有一[棵]大树，夏天树下的[空气]特别好。 | Trước cửa nhà tôi có một cây to, mùa hè không khí dưới gốc cây rất trong lành. | 空 客厅 科学
+他[咳嗽]了一个星期，[肯定]是感冒了。 | Anh ấy ho cả tuần, chắc chắn là cảm rồi. | 客厅 空气 距离
+那只小猫很[可怜]，[可是]我家不能养猫。 | Con mèo nhỏ đó rất đáng thương, nhưng nhà tôi không nuôi mèo được. | 科学 空 客厅
+[客厅]里没有人，桌子上只有一个[空]杯子。 | Trong phòng khách không có ai, trên bàn chỉ có một cái cốc không. | 棵 空气 距离
+星期六我们在[客厅]里[举行]了一个小[聚会]。 | Thứ Bảy chúng tôi tổ chức một buổi tụ họp nhỏ trong phòng khách. | 距离 空气 烤鸭
+郊区的[空气]比城市里好，[可惜]离公司太远了。 | Không khí ngoại ô tốt hơn trong thành phố, tiếc là xa công ty quá. | 可怜 距离 咳嗽
+两[棵]树的[距离]是五米。 | Khoảng cách giữa hai cây là năm mét. | 空 看法 科学
+公司想[举办]一个晚会，先听一下儿大家的[看法]。 | Công ty muốn tổ chức một buổi liên hoan, trước hết nghe thử ý kiến của mọi người. | 可怜 距离 空气
+你别[开玩笑]了，我怎么会[拒绝]你呢？ | Đừng đùa nữa, sao tôi lại từ chối bạn được? | 距离 举行 空气
+饭馆里没有[空]桌子了，我们把[烤鸭]带回家吃吧。 | Quán hết bàn trống rồi, mình mang vịt quay về nhà ăn đi. | 棵 科学 距离
+那个孩子真[可怜]，每天晚上都[咳嗽]。 | Đứa bé đó thật tội nghiệp, tối nào cũng ho. | 科学 距离 客厅
+医生说，[咳嗽]的时候吃太多药不[科学]。 | Bác sĩ nói, lúc ho mà uống quá nhiều thuốc là không khoa học. | 空 距离 看法
+
+# 3 280
+已经八点了，[恐怕]你现在去[来不及]了。 | Đã 8 giờ rồi, e rằng bây giờ bạn đi không kịp nữa. | 来得及 来自 冷静
+别着急，[冷静]一点儿，现在去还[来得及]。 | Đừng vội, bình tĩnh chút, giờ đi vẫn kịp. | 来不及 来自 垃圾桶
+这种药很[苦]，喝一点儿[矿泉水]吧。 | Thuốc này rất đắng, uống chút nước khoáng đi. | 困 拉 老虎
+我昨天没睡觉，现在很[困]，[恐怕]不能开车。 | Hôm qua tôi không ngủ, giờ rất buồn ngủ, e là không lái xe được. | 来自 拉 理解
+遇到[困难]的时候，应该[冷静]地想办法。 | Khi gặp khó khăn nên bình tĩnh nghĩ cách. | 困 浪费 礼拜天
+喝完的[矿泉水]瓶请放到[垃圾桶]里。 | Chai nước khoáng uống xong hãy bỏ vào thùng rác. | 老虎 理发 困难
+爸爸[拉]着我的手去看[老虎]。 | Bố dắt tay tôi đi xem hổ. | 辣 懒 来自
+这个菜太[辣]了，快给我一瓶[矿泉水]。 | Món này cay quá, mau đưa tôi chai nước khoáng. | 拉 懒 垃圾桶
+我们班的同学[来自]不同的国家，要互相[理解]。 | Các bạn lớp tôi đến từ nhiều nước khác nhau, phải hiểu cho nhau. | 来得及 浪漫 困
+弟弟很[懒]，[礼拜天]总是睡到中午。 | Em trai rất lười, Chủ nhật toàn ngủ tới trưa. | 辣 来自 垃圾桶
+每天都洗车太[浪费]水了，我不能[理解]。 | Ngày nào cũng rửa xe thì quá phí nước, tôi không hiểu nổi. | 浪漫 理发 来自
+[礼拜天]晚上，他和妻子一起听音乐、喝酒，真[浪漫]。 | Tối Chủ nhật, anh ấy cùng vợ nghe nhạc, uống rượu, thật lãng mạn. | 理发 老虎 来自
+动物园里的[老虎]在睡觉，它好像很[困]。 | Con hổ trong sở thú đang ngủ, hình như nó rất buồn ngủ. | 拉 理发 垃圾桶
+跟老人说话的时候要有[礼貌]，也要[理解]他们。 | Nói chuyện với người già phải lễ phép, cũng phải thấu hiểu họ. | 理发 浪漫 来不及
+你头发太长了，这个[礼拜天]去[理发]吧。 | Tóc bạn dài quá rồi, Chủ nhật này đi cắt tóc đi. | 礼貌 理解 苦
+火车十点开，现在去[理发]还[来得及]。 | Mười giờ tàu mới chạy, giờ đi cắt tóc vẫn kịp. | 来自 理解 浪漫
+他从来没说过工作[苦]，遇到[困难]就自己想办法。 | Anh ấy chưa bao giờ kêu công việc khổ, gặp khó khăn thì tự tìm cách. | 拉 辣 理发
+快[拉]着妹妹走，再晚就[来不及]了。 | Mau kéo em gái đi, muộn nữa là không kịp đâu. | 辣 来得及 来自
+他[来自]南方，不喜欢吃[辣]的。 | Anh ấy đến từ miền Nam, không thích ăn cay. | 拉 来得及 浪漫
+把这么多饭倒进[垃圾桶]，太[浪费]了。 | Đổ bao nhiêu cơm vào thùng rác thế này thì phí quá. | 理发 来自 老虎
+海边的晚上真[浪漫]，丈夫[拉]着我的手走了很久。 | Buổi tối ở bờ biển thật lãng mạn, chồng nắm tay tôi đi rất lâu. | 辣 困难 理解
+你太[懒]了，东西坏了也不知道放进[垃圾桶]。 | Bạn lười quá, đồ hỏng cũng không biết bỏ vào thùng rác. | 辣 来自 礼貌
+他说话很没有[礼貌]，所以遇到[困难]没人帮他。 | Anh ta ăn nói rất vô lễ, nên gặp khó khăn chẳng ai giúp. | 浪漫 理发 来自
+
+# 3 300
+我的[理想]是当一名[律师]。 | Lý tưởng của tôi là làm luật sư. | 力气 流行 零钱
+他[力气]很大，一个人就能搬动桌子，真[厉害]。 | Anh ấy khỏe lắm, một mình đã khiêng nổi cái bàn, giỏi thật. | 流利 凉快 零钱
+他喜欢做很多事，[例如]画画儿、[旅行]、听音乐等。 | Anh ấy thích làm nhiều việc, ví dụ như vẽ, du lịch, nghe nhạc, v.v. | 流利 满 律师
+他们[俩]是同学，经常一起去[旅行]。 | Hai người họ là bạn học, hay đi du lịch cùng nhau. | 连 流行 联系
+他忙得[连]吃饭的时间都没有，别去[麻烦]他了。 | Anh ấy bận đến mức cả thời gian ăn cơm cũng không có, đừng đi làm phiền anh ấy. | 俩 马虎 凉快
+这是我[律师]的号码，有事可以[联系]他。 | Đây là số của luật sư tôi, có việc thì liên hệ ông ấy. | 流利 力气 连
+秋天很[凉快]，是[旅行]的好时候。 | Mùa thu rất mát, là lúc thích hợp để đi du lịch. | 连 马虎 律师
+对不起，我没带[零钱]，[麻烦]您等一下儿。 | Xin lỗi, tôi không mang tiền lẻ, phiền bạn đợi một chút. | 理想 联系 力气
+这本书你先[留]着，[另外]两本我明天来拿。 | Cuốn này bạn cứ giữ lại, hai cuốn kia mai tôi đến lấy. | 例如 连 流利
+她的汉语说得很[流利]，[连]中国人都觉得她很棒。 | Cô ấy nói tiếng Trung rất lưu loát, đến người Trung Quốc cũng thấy cô giỏi. | 流行 俩 例如
+这种衣服现在很[流行]，[连]我奶奶都有一件。 | Kiểu áo này giờ rất thịnh hành, đến bà tôi cũng có một cái. | 流利 俩 满
+他的房间[乱]得很，床上都放[满]了衣服。 | Phòng anh ấy bừa lắm, trên giường để đầy quần áo. | 懒 留 毛
+工作不能太[马虎]，[例如]这个地址就写错了。 | Làm việc không được quá qua loa, ví dụ địa chỉ này đã viết sai. | 流利 俩 旅行
+猫的[毛]很长，掉在衣服上很[麻烦]。 | Lông mèo rất dài, rụng lên quần áo rất phiền. | 满 马虎 流行
+车里坐[满]了人，热得[厉害]。 | Trên xe ngồi kín người, nóng kinh khủng. | 留 乱 凉快
+老师把我[留]下来，问我的[理想]是什么。 | Thầy giữ tôi lại, hỏi lý tưởng của tôi là gì. | 俩 律师 力气
+我们[俩]毕业以后，就没有[联系]了。 | Hai đứa tôi tốt nghiệp xong thì không còn liên lạc. | 连 流利 满
+他做事很[马虎]，桌子上总是很[乱]。 | Anh ấy làm việc qua loa, trên bàn lúc nào cũng bừa bộn. | 凉快 流利 毛
+夏天，山上比城市里[凉快]，[另外]，那里的空气也很好。 | Mùa hè trên núi mát hơn trong thành phố, ngoài ra không khí ở đó cũng rất tốt. | 流行 律师 力气
+搬完家，我一点儿[力气]也没有了，[连]水都不想喝。 | Dọn nhà xong tôi chẳng còn chút sức nào, đến nước cũng không muốn uống. | 俩 律师 流利
+现在用手机付款很[流行]，很多人不带[零钱]。 | Giờ thanh toán bằng điện thoại rất thịnh hành, nhiều người không mang tiền lẻ. | 流利 俩 毛
+她的英语很[流利]，[另外]还会说汉语。 | Tiếng Anh của cô ấy rất lưu loát, ngoài ra còn biết nói tiếng Trung. | 流行 俩 马虎
+小狗的[毛]是白色的，又长又[乱]。 | Lông con chó nhỏ màu trắng, vừa dài vừa rối. | 俩 力气 凉快
+
+# 4 320
+游泳以后，[母亲]给我拿来一条干[毛巾]。 | Bơi xong, mẹ đem cho tôi một chiếc khăn khô. | 密码 目的 年龄
+昨天我做了一个[美丽]的[梦]。 | Hôm qua tôi mơ một giấc mơ đẹp. | 免费 秒 民族
+第一次去那个城市，我[迷路]了，心里很[难受]。 | Lần đầu đến thành phố đó tôi bị lạc, trong lòng rất khó chịu. | 弄 耐心 内容
+你手机的[密码]是多少？我[弄]不开。 | Mật khẩu điện thoại của bạn là bao nhiêu? Tôi mở không được. | 秒 目的 梦
+这个公园是[免费]的，我[偶尔]去那儿跑步。 | Công viên này miễn phí, thỉnh thoảng tôi ra đó chạy bộ. | 民族 密码 耐心
+一分钟有六十[秒]，[难道]你不知道？ | Một phút có 60 giây, lẽ nào bạn không biết? | 内 偶尔 年龄
+中国有五十六个[民族]，衣服的颜色都很[美丽]。 | Trung Quốc có 56 dân tộc, màu sắc trang phục đều rất đẹp. | 秒 免费 内容
+他来中国的[目的]是了解少数[民族]的文化。 | Mục đích anh ấy đến Trung Quốc là tìm hiểu văn hóa các dân tộc thiểu số. | 母亲 内容 年龄
+老师很[耐心]，每次都把课文的[内容]解释得很清楚。 | Cô giáo rất kiên nhẫn, lần nào cũng giải thích nội dung bài khóa rất rõ ràng. | 内 暖和 秒
+[难道]你不想知道这本书的[内容]吗？ | Lẽ nào bạn không muốn biết nội dung cuốn sách này? | 偶尔 年龄 能力
+发烧的时候最[难受]，喝一点儿热水会[暖和]一些。 | Lúc sốt là khó chịu nhất, uống chút nước nóng sẽ ấm hơn. | 耐心 美丽 弄
+一年[内]学会说汉语，他的[能力]真让人吃惊。 | Trong vòng một năm học nói được tiếng Trung, năng lực của anh ấy thật đáng ngạc nhiên. | 偶尔 难道 毛巾
+[母亲]的[年龄]大了，不能坐太久的车。 | Mẹ tuổi đã cao, không ngồi xe quá lâu được. | 能力 梦 目的
+谁把我的衣服[弄]坏了？我[偶尔]才穿一次。 | Ai làm hỏng áo của tôi rồi? Lâu lâu tôi mới mặc một lần. | 梦 难道 内
+房间[内]很[暖和]，不用穿大衣。 | Trong phòng rất ấm, không cần mặc áo khoác. | 免费 秒 梦
+宾馆里的[毛巾]和水都是[免费]的。 | Khăn và nước trong khách sạn đều miễn phí. | 耐心 梦 内
+我常常做一个[梦]，在大山里[迷路]了。 | Tôi hay mơ một giấc mơ là mình bị lạc trong núi lớn. | 免费 秒 耐心
+你有三十[秒]的时间写[密码]。 | Bạn có 30 giây để nhập mật khẩu. | 内 弄 暖和
+这次比赛的[目的]是提高大家的[能力]。 | Mục đích của cuộc thi lần này là nâng cao năng lực của mọi người. | 年龄 梦 毛巾
+教不同[年龄]的孩子，都需要[耐心]。 | Dạy trẻ ở độ tuổi nào cũng cần kiên nhẫn. | 内容 秒 偶尔
+
+# 4 340
+办[签证]的人很多，我们得[排队]。 | Người làm visa rất đông, chúng tôi phải xếp hàng. | 排列 判断 气候
+书都按照颜色[排列]好了，[其中]蓝色的最多。 | Sách đã xếp theo màu, trong đó màu xanh lam là nhiều nhất. | 排队 千万 普遍
+你怎么[判断]他说的是真话？我觉得他在[骗]你。 | Sao bạn phán đoán được anh ta nói thật? Tôi thấy anh ta đang lừa bạn. | 篇 排列 破
+周末我[陪]母亲去看病，[平时]太忙了，没有时间。 | Cuối tuần tôi đưa mẹ đi khám, ngày thường bận quá không có thời gian. | 破 其中 篇
+经理[脾气]不好，经常[批评]我们。 | Giám đốc tính nóng, hay phê bình chúng tôi. | 气候 判断 葡萄
+多吃[葡萄]对[皮肤]好。 | Ăn nhiều nho tốt cho da. | 签证 乒乓球 普通话
+这[篇]课文不难，[平时]多读几遍就记住了。 | Bài khóa này không khó, ngày thường đọc thêm vài lần là nhớ. | 骗 其中 破
+爸爸[平时]喜欢打[乒乓球]。 | Ngày thường bố thích chơi bóng bàn. | 葡萄 皮肤 千万
+裤子[破]了，别穿了，[千万]别让客人看见。 | Quần rách rồi, đừng mặc nữa, nhất định đừng để khách thấy. | 骗 篇 排列
+现在用手机付款很[普遍]，[其中]年轻人最多。 | Giờ thanh toán bằng điện thoại rất phổ biến, trong đó người trẻ nhiều nhất. | 普通话 排队 陪
+学习汉语，第一要会说[普通话]，[其次]要会写汉字。 | Học tiếng Trung, thứ nhất phải biết nói tiếng phổ thông, tiếp đến phải biết viết chữ Hán. | 其中 普遍 气候
+北方的[气候]很干，对[皮肤]不好。 | Khí hậu miền Bắc rất khô, không tốt cho da. | 脾气 签证 乒乓球
+听说你的[签证]办好了？[千万]别忘了带护照。 | Nghe nói visa của bạn làm xong rồi à? Nhất định đừng quên mang hộ chiếu. | 其中 判断 葡萄
+他[脾气]很好，从来不[批评]孩子。 | Anh ấy tính rất tốt, chưa bao giờ mắng con. | 气候 排列 破
+我[陪]爷爷打了一下午[乒乓球]。 | Tôi chơi bóng bàn cùng ông cả buổi chiều. | 破 葡萄 篇
+很多人在[排队]买[葡萄]。 | Nhiều người đang xếp hàng mua nho. | 排列 皮肤 气候
+这[篇]课文介绍了南方的[气候]。 | Bài khóa này giới thiệu khí hậu miền Nam. | 骗 脾气 破
+请[判断]一下儿，这些词语[排列]得对不对。 | Hãy phán đoán xem các từ này sắp xếp đúng không. | 骗 排队 陪
+现在[普通话]在这里很[普遍]，老人也会说。 | Giờ tiếng phổ thông ở đây rất phổ biến, người già cũng biết nói. | 其次 皮肤 破
+第一，他[骗]了我；[其次]，他还不道歉。 | Thứ nhất, anh ta lừa tôi; thứ hai, anh ta còn không xin lỗi. | 篇 其中 破
+盒子[破]了，里面的[葡萄]都掉在了地上。 | Cái hộp bị rách, nho bên trong rơi hết xuống đất. | 骗 气候 陪
+
+# 4 360
+有人[敲]门，是[亲戚]来看我们了。 | Có người gõ cửa, là họ hàng đến thăm chúng tôi. | 桥 取 情况
+过了前面的[桥]，就是最[热闹]的街道。 | Qua cây cầu phía trước là con phố náo nhiệt nhất. | 敲 轻松 缺点
+她把[全部]的[巧克力]都给了弟弟。 | Cô ấy đưa hết sô-cô-la cho em trai. | 任何 情况 却
+这个盒子很[轻]，里面只有几块[巧克力]。 | Cái hộp này rất nhẹ, bên trong chỉ có mấy miếng sô-cô-la. | 穷 热闹 缺点
+这个[任务]很[轻松]，一个小时就能做完。 | Nhiệm vụ này rất nhẹ nhàng, một tiếng là làm xong. | 热闹 桥 确实
+你了解那边的[情况]吗？听说那里[缺少]医生。 | Bạn có biết tình hình bên đó không? Nghe nói ở đó thiếu bác sĩ. | 轻松 却 敲
+他小时候家里很[穷]，[却]从来没有放弃学习。 | Hồi nhỏ nhà anh ấy rất nghèo nhưng anh chưa bao giờ bỏ học. | 轻 取 桥
+这两个词语的[区别]，我[确实]不太清楚。 | Sự khác nhau giữa hai từ này tôi thật sự không rõ lắm. | 任何 扔 热闹
+他去银行[取]钱，[却]忘了带护照。 | Anh ấy ra ngân hàng rút tiền nhưng lại quên mang hộ chiếu. | 敲 任何 轻
+每个人都有[缺点]，[任何]人都可能做错事。 | Ai cũng có khuyết điểm, bất cứ người nào cũng có thể làm sai. | 缺少 确实 轻松
+他[确实]很聪明，[然而]不太努力。 | Cậu ấy đúng là rất thông minh, thế nhưng không chăm lắm. | 任何 全部 取
+春节的时候，街上非常[热闹]，[亲戚]们也都来了。 | Dịp Tết phố xá rất náo nhiệt, họ hàng cũng đều đến. | 穷 任务 区别
+有[任何]新[情况]，请马上告诉我。 | Có tình hình gì mới, hãy báo ngay cho tôi. | 全部 却 穷
+这些旧报纸[全部]都[扔]了吧。 | Đống báo cũ này vứt hết đi. | 任何 敲 轻松
+进来以前请先[敲]门，然后在桌子上[取]材料。 | Trước khi vào hãy gõ cửa, rồi lấy tài liệu ở trên bàn. | 桥 却 轻
+[桥]上的人把东西都[扔]到了河里。 | Người trên cầu vứt hết đồ xuống sông. | 敲 轻 任务
+新手机比旧的[轻]，这是它们最大的[区别]。 | Điện thoại mới nhẹ hơn cái cũ, đó là khác biệt lớn nhất giữa chúng. | 穷 情况 敲
+他虽然[穷]，但是从来不[缺少]朋友。 | Tuy nghèo nhưng anh ấy chưa bao giờ thiếu bạn. | 轻 敲 缺点
+她想[轻松]一下儿，[然而]工作太多了。 | Cô ấy muốn thư giãn một chút, thế nhưng công việc nhiều quá. | 情况 任何 缺点
+这个人的[缺点]是太马虎，不能把重要的[任务]交给他。 | Khuyết điểm của người này là quá qua loa, không thể giao nhiệm vụ quan trọng cho anh ta. | 区别 桥 却
+
+# 4 380
+已经十点了，他[仍然]在写[日记]。 | Đã mười giờ rồi mà anh ấy vẫn đang viết nhật ký. | 稍微 勺子 入口
+我在公园的[入口]等你，然后一起去[散步]。 | Tôi đợi bạn ở cổng vào công viên rồi cùng đi dạo. | 社会 生命 剩
+他们在[森林]里走了很久，那里的湖很[深]。 | Họ đi rất lâu trong rừng, hồ ở đó rất sâu. | 扔 剩 沙发
+妹妹坐在[沙发]上哭，她非常[伤心]。 | Em gái ngồi trên sofa khóc, nó rất đau lòng. | 深 勺子 生意
+这么大的事，你得跟家里人[商量]，[生意]不是那么容易做的。 | Chuyện lớn thế này bạn phải bàn với người nhà, buôn bán đâu dễ làm thế. | 剩 深 入口
+请给我一个大一点儿的[勺子]，这个[稍微]小了一点儿。 | Cho tôi cái thìa to hơn, cái này hơi nhỏ một chút. | 伤心 深 商量
+进入[社会]工作以后，他才知道[生活]不容易。 | Bước vào xã hội đi làm rồi, anh ấy mới biết cuộc sống không dễ dàng. | 日记 勺子 剩
+他想去国外学习，已经[申请]了五次，[仍然]没有成功。 | Anh ấy muốn ra nước ngoài học, đã xin năm lần mà vẫn chưa thành công. | 稍微 生活 入口
+他太忙了，[甚至]没有时间跟孩子一起去[散步]。 | Anh ấy bận quá, thậm chí không có thời gian đi dạo cùng con. | 稍微 省 生意
+[失败]了可以重新开始，但是[生命]只有一次。 | Thất bại rồi có thể bắt đầu lại, nhưng mạng sống chỉ có một lần. | 省 沙发 森林
+他的[生意]去年[失败]了，心里很难过。 | Việc kinh doanh của anh ấy năm ngoái thất bại, trong lòng rất buồn. | 生命 散步 剩
+他家在南方的一个[省]，那里有很多[森林]。 | Nhà anh ấy ở một tỉnh miền Nam, ở đó có nhiều rừng. | 剩 仍然 伤心
+冰箱里只[剩]下两个鸡蛋，我们[商量]一下儿晚上吃什么吧。 | Trong tủ lạnh chỉ còn hai quả trứng, mình bàn xem tối ăn gì đi. | 省 申请 深
+我每天写[日记]，[甚至]生病的时候也写。 | Ngày nào tôi cũng viết nhật ký, thậm chí lúc ốm cũng viết. | 稍微 入口 沙发
+[沙发]放在[入口]旁边不好，请搬到客厅里。 | Để sofa cạnh lối vào không hay, hãy chuyển vào phòng khách. | 社会 深 剩
+在很[深]的海底也有[生命]。 | Ở đáy biển rất sâu cũng có sự sống. | 省 剩 稍微
+她离开了这个[省]，去大城市[生活]。 | Cô ấy rời tỉnh này, đến thành phố lớn sinh sống. | 剩 生命 稍微
+离开学校进入[社会]以后，她[申请]了很多工作。 | Rời trường bước vào xã hội, cô ấy nộp đơn xin nhiều việc. | 生命 散步 剩
+他的猫丢了，他[伤心]得吃不下饭，碗里还[剩]很多。 | Mèo của anh ấy bị lạc, anh đau lòng đến mức ăn không nổi, trong bát còn thừa nhiều. | 深 仍然 日记
+请[稍微]等一下儿，我去拿[勺子]。 | Vui lòng đợi một chút, tôi đi lấy thìa. | 甚至 入口 生命
+
+# 4 400
+比赛又[输]了，大家都很[失望]。 | Trận đấu lại thua, mọi người đều thất vọng. | 使 收 师傅
+[师傅]，请在前面停车，我[实在]太难受了。 | Bác tài ơi, xin dừng xe phía trước, tôi thật sự khó chịu quá. | 实际 首都 使用
+这个问题[十分]重要，我们[首先]要解决它。 | Vấn đề này vô cùng quan trọng, trước hết chúng ta phải giải quyết nó. | 适合 收入 世纪
+大家都说这件事很容易，[实际]做的时候却[十分]困难。 | Ai cũng nói việc này dễ, nhưng khi làm thực tế lại vô cùng khó khăn. | 适应 收拾 世纪
+这里的冬天[实在]太冷，我有点儿[受不了]。 | Mùa đông ở đây quả thật quá lạnh, tôi hơi không chịu nổi. | 受到 收 输
+他的话[使]我非常[失望]。 | Lời của anh ấy khiến tôi rất thất vọng. | 使用 收 首都
+请问，这种手机[是否]可以在国外[使用]？ | Xin hỏi, loại điện thoại này có dùng được ở nước ngoài không? | 十分 收拾 世纪
+二十一[世纪]，很多人[使用]互联网工作。 | Thế kỷ 21, nhiều người dùng internet để làm việc. | 实际 收入 首都
+你[是否]觉得这个工作[适合]你？ | Bạn có thấy công việc này hợp với mình không? | 适应 使 十分
+他很快就[适应]了[首都]的生活。 | Anh ấy nhanh chóng thích nghi với cuộc sống ở thủ đô. | 适合 首先 输
+生日那天，我[收]到了很多礼物，[实在]太高兴了。 | Hôm sinh nhật tôi nhận được rất nhiều quà, thật sự quá vui. | 输 使 适合
+他每个月的[收入]不高，但是[十分]节约。 | Thu nhập mỗi tháng của anh ấy không cao nhưng rất tiết kiệm. | 收拾 是否 首都
+[首先]把房间[收拾]干净，然后再准备晚饭。 | Trước tiên dọn phòng sạch sẽ, rồi hãy chuẩn bị bữa tối. | 使用 收入 受到
+北京是中国的[首都]，[适合]去旅游的地方很多。 | Bắc Kinh là thủ đô Trung Quốc, nơi thích hợp để du lịch rất nhiều. | 适应 师傅 失望
+他[收入]不高，也很少[受到]表扬，但是一直努力工作。 | Thu nhập anh ấy không cao, cũng ít khi được khen, nhưng vẫn luôn cố gắng làm việc. | 收拾 世纪 输
+[售货员]说，这双鞋很[适合]老人穿。 | Cô bán hàng nói đôi giày này rất hợp cho người già đi. | 适应 首都 输
+[售货员]不热情，[使]很多顾客不想再来。 | Nhân viên bán hàng không nhiệt tình, khiến nhiều khách không muốn quay lại. | 使用 实际 世纪
+[师傅]，车里太热了，我[受不了]，能开空调吗？ | Bác tài ơi, trong xe nóng quá tôi không chịu nổi, bật điều hòa được không? | 使 世纪 收
+上个[世纪]，很多人还不[适应]这种生活。 | Thế kỷ trước, nhiều người vẫn chưa quen với kiểu sống này. | 输 收入 首先
+[实际]上，这次比赛我们没有[输]。 | Thực ra trận này chúng ta không thua. | 使用 收 首都
+她的表演[受到]了大家的欢迎，[收]到很多花。 | Tiết mục của cô ấy được mọi người đón nhận, cô nhận được rất nhiều hoa. | 输 是否 适应
+快[收拾]东西吧，去[首都]的火车十点就开。 | Mau thu dọn đồ đi, tàu đi thủ đô mười giờ là chạy. | 收入 世纪 输
+
+# 5 420
+我刚搬来，对这里还不[熟悉]，[所有]的街道都得查地图。 | Tôi vừa chuyển đến, chưa quen chỗ này, con đường nào cũng phải tra bản đồ. | 顺利 随便 数量
+今天的票[数量]不多，请大家按照[顺序]买。 | Vé hôm nay số lượng không nhiều, mời mọi người mua theo thứ tự. | 数字 顺利 孙子
+请按照从小到大的[顺序]写出这些[数字]。 | Hãy viết các con số này theo thứ tự từ nhỏ đến lớn. | 顺便 硕士 态度
+她的[孙子]长得很[帅]，还是[硕士]呢。 | Cháu trai bà ấy rất đẹp trai, lại còn là thạc sĩ nữa. | 酸 死 速度
+你去超市的时候，[顺便]帮我买几个[塑料袋]。 | Lúc đi siêu thị, tiện thể mua giúp tôi mấy cái túi ni lông. | 顺利 随着 速度
+考试很[顺利]，[所有]的题我都会做。 | Kỳ thi rất suôn sẻ, câu nào tôi cũng biết làm. | 死 抬 顺便
+这[台]电脑的[说明]我看不懂。 | Tôi đọc không hiểu hướng dẫn của chiếc máy tính này. | 抬 硕士 态度
+这件事[说明]他的[态度]有问题。 | Việc này cho thấy thái độ của anh ấy có vấn đề. | 熟悉 帅 随着
+天气太热，鱼都[死]了，[孙子]哭得很伤心。 | Trời nóng quá, cá chết hết, thằng cháu khóc rất đau lòng. | 帅 塑料袋 抬
+你骑车的[速度]太快了，即使[熟悉]这条路也得小心。 | Tốc độ đạp xe của bạn nhanh quá, dù quen đường này cũng phải cẩn thận. | 态度 数量 说明
+葡萄有点儿[酸]，桌子上还有别的水果，[随便]吃。 | Nho hơi chua, trên bàn còn hoa quả khác, cứ ăn tự nhiên. | 帅 随着 死
+[随着]年龄的变化，人的[态度]也会改变。 | Cùng với sự thay đổi của tuổi tác, thái độ con người cũng thay đổi. | 随便 塑料袋 硕士
+冰箱太大了，得四个人一起[抬]，别[随便]动它。 | Tủ lạnh to quá, phải bốn người cùng khiêng, đừng tùy tiện động vào. | 台 顺利 帅
+姐姐[硕士]毕业以后，工作找得很[顺利]。 | Chị tôi tốt nghiệp thạc sĩ xong, tìm việc rất thuận lợi. | 熟悉 速度 数字
+教室里有两[台]空调，[数量]够了。 | Trong lớp có hai cái điều hòa, số lượng đủ rồi. | 抬 数字 说明
+葡萄在[塑料袋]里放久了，有点儿[酸]。 | Nho để lâu trong túi ni lông nên hơi chua. | 帅 速度 死
+你去办公室的时候，[顺便]把这些[数字]告诉经理。 | Lúc đến văn phòng, tiện thể bạn báo các con số này cho giám đốc. | 死 孙子 随着
+[随着]科学的发展，火车的[速度]越来越快。 | Cùng với sự phát triển của khoa học, tốc độ tàu hỏa ngày càng nhanh. | 随便 数量 顺便
+那两个[帅]哥把冰箱[抬]上了三楼。 | Hai anh chàng đẹp trai đó khiêng tủ lạnh lên tầng ba. | 台 酸 死
+他家的狗[死]了，[所有]人都很难过。 | Con chó nhà anh ấy chết rồi, ai cũng rất buồn. | 帅 随便 数量
+
+# 5 440
+经理想跟你[谈]一下儿工作的[条件]。 | Giám đốc muốn nói chuyện với bạn về điều kiện làm việc. | 停 躺 糖
+她从五岁开始学[弹钢琴]，现在水平[挺]高的。 | Cô ấy học đàn piano từ 5 tuổi, giờ trình độ khá cao. | 停 讨厌 趟
+妈妈做的[汤]很好喝，里面放了一点儿[糖]。 | Canh mẹ nấu rất ngon, bên trong cho một chút đường. | 趟 躺 填空
+孩子吃太多[糖]对身体不好，我得[提醒]他。 | Trẻ ăn nhiều kẹo không tốt cho sức khỏe, tôi phải nhắc nó. | 提供 提前 趟
+他[躺]在沙发上看书，[挺]舒服的。 | Anh ấy nằm trên sofa đọc sách, khá thoải mái. | 停 趟 谈
+上个月他去了一[趟]北京，[谈]得很顺利。 | Tháng trước anh ấy đi Bắc Kinh một chuyến, nói chuyện công việc rất thuận lợi. | 躺 停 糖
+大家[讨论]以后，[通过]了这个计划。 | Sau khi mọi người thảo luận, kế hoạch này đã được thông qua. | 同情 讨厌 提醒
+她最[讨厌]有人[提]她的年龄。 | Cô ấy ghét nhất là có người nhắc tới tuổi của mình. | 讨论 停 糖
+这个城市的[特点]是桥很多，[挺]有意思的。 | Đặc điểm của thành phố này là nhiều cầu, khá thú vị. | 停 通知 填空
+这家宾馆[提供]早饭，[条件]也不错。 | Khách sạn này có bữa sáng, điều kiện cũng khá. | 提醒 提前 同情
+明天开会的时间[提前]了，请你[通知]大家。 | Giờ họp ngày mai đẩy sớm lên, bạn báo cho mọi người nhé. | 提供 通过 填空
+考试有二十个[填空]题，我[提前]做完了。 | Bài thi có 20 câu điền vào chỗ trống, tôi làm xong sớm. | 提醒 条件 挺
+雨一直没[停]，我[提醒]你带上伞。 | Mưa mãi không tạnh, tôi nhắc bạn mang ô theo. | 挺 提供 躺
+[通过]他的帮助，我找到了工作，[条件]还[挺]好。 | Nhờ anh ấy giúp, tôi tìm được việc, điều kiện còn khá tốt. | 通知 停 同情
+大家都很[同情]那个孩子，给他[提供]了很多帮助。 | Mọi người đều rất thương đứa trẻ đó, giúp đỡ nó rất nhiều. | 提醒 通知 条件
+女儿正在[弹钢琴]，[停]了一下儿，又开始了。 | Con gái đang đàn piano, dừng một lát rồi lại bắt đầu. | 讨厌 提供 同情
+爷爷病了，[躺]在床上只能喝[汤]。 | Ông bị ốm, nằm trên giường chỉ uống được canh. | 停 趟 糖
+我得去一[趟]学校，看考试的[通知]。 | Tôi phải đến trường một chuyến để xem thông báo thi. | 躺 同情 糖
+老师让我们[讨论]这个城市的[特点]。 | Thầy bảo chúng tôi thảo luận về đặc điểm của thành phố này. | 同情 填空 提前
+我最[讨厌]考试的时候有[填空]题。 | Tôi ghét nhất là lúc thi có câu điền vào chỗ trống. | 讨论 提醒 趟
+别再[提]那件事了，我不需要你[同情]。 | Đừng nhắc chuyện đó nữa, tôi không cần bạn thương hại. | 停 躺 填空
+
+# 5 460
+他上班的[同时]还在学习，[往往]到很晚才睡。 | Anh ấy vừa đi làm vừa học, thường rất khuya mới ngủ. | 推迟 无论 完全
+门坏了，怎么也[推]不开，[卫生间]里的人出不来。 | Cửa hỏng, đẩy mãi không mở, người trong nhà vệ sinh không ra được. | 脱 网站 温度
+因为下雨，[网球]比赛[推迟]到下周了。 | Vì mưa nên trận tennis hoãn sang tuần sau. | 脱 网站 误会
+他回到家，[脱]了鞋和[袜子]，躺在沙发上。 | Anh ấy về nhà, cởi giày và tất rồi nằm lên sofa. | 推 网球 西红柿
+你[误会]了，我[完全]不是那个意思。 | Bạn hiểu lầm rồi, tôi hoàn toàn không có ý đó. | 往往 污染 温度
+这个[网站]的[文章]写得很好。 | Bài viết trên trang web này rất hay. | 网球 味道 温度
+一个人在家的时候，[往往]会觉得很[无聊]。 | Lúc ở nhà một mình thường hay thấy buồn chán. | 推迟 网球 无
+开车的时候看手机太[危险]了，[无论]多忙都不能这样。 | Vừa lái xe vừa xem điện thoại quá nguy hiểm, dù bận thế nào cũng không được làm thế. | 完全 同时 污染
+这个汤里放了[西红柿]，[味道]挺酸的。 | Canh này cho cà chua, vị khá chua. | 温度 文章 袜子
+房间里的[温度]太高了，把大衣[脱]了吧。 | Nhiệt độ trong phòng cao quá, cởi áo khoác ra đi. | 推 味道 网站
+这条河被[污染]了，[完全]不能游泳。 | Con sông này bị ô nhiễm, hoàn toàn không bơi được. | 误会 推迟 袜子
+放学以后，教室里空[无]一人，大家都去打[网球]了。 | Tan học, trong lớp không còn một ai, mọi người đi đánh tennis cả rồi. | 推 袜子 网站
+冰箱里有鸡蛋和[西红柿]，[完全]够我们吃。 | Trong tủ lạnh có trứng và cà chua, hoàn toàn đủ cho chúng ta ăn. | 味道 推迟 温度
+这篇[文章]太长了，我觉得有点儿[无聊]。 | Bài này dài quá, tôi thấy hơi chán. | 网球 无论 卫生间
+[卫生间]里有[味道]，请把窗户打开。 | Trong nhà vệ sinh có mùi, hãy mở cửa sổ ra. | 往往 脱 推迟
+[无论]多冷，他都不穿[袜子]。 | Dù lạnh thế nào, anh ấy cũng không đi tất. | 同时 温度 推
+海洋[污染]对鱼来说很[危险]。 | Ô nhiễm đại dương rất nguy hiểm đối với cá. | 推迟 网站 脱
+我们[误会]了，比赛没有[推迟]，还是今天。 | Chúng ta hiểu nhầm rồi, trận đấu không hoãn, vẫn là hôm nay. | 脱 网站 味道
+请在[网站]上写清楚时间，[同时]留下你的号码。 | Hãy ghi rõ thời gian trên trang web, đồng thời để lại số của bạn. | 往往 网球 无
+夏天车里的[温度]很高，把孩子留在车里很[危险]。 | Mùa hè nhiệt độ trong xe rất cao, để trẻ lại trong xe rất nguy hiểm. | 味道 完全 网球
+那个房间空[无]一人，门也[推]不开。 | Căn phòng đó không một bóng người, cửa cũng đẩy không ra. | 脱 往往 网站
+
+# 5 480
+这本[小说]很有意思，[吸引]了很多年轻人。 | Cuốn tiểu thuyết này rất thú vị, thu hút nhiều người trẻ. | 羡慕 小吃 信封
+这家店的[小吃]都有点儿[咸]，吃完要喝很多水。 | Đồ ăn vặt quán này đều hơi mặn, ăn xong phải uống nhiều nước. | 响 小说 信息
+那个[小伙子]出门总是忘记带[现金]。 | Cậu thanh niên đó ra ngoài toàn quên mang tiền mặt. | 消息 心情 效果
+大家都[羡慕]他，工作不[辛苦]，收入还高。 | Mọi người đều ngưỡng mộ anh ấy, công việc không vất vả mà thu nhập lại cao. | 吸引 详细 相反
+姐姐爱看[小说]，妹妹跟她[相反]，只喜欢运动。 | Chị thích đọc tiểu thuyết, em gái thì ngược lại, chỉ thích vận động. | 相同 香 信封
+我们俩的爱好[相同]，都喜欢吃各地的[小吃]。 | Sở thích hai đứa tôi giống nhau, đều thích ăn đồ ăn vặt các nơi. | 相反 小说 响
+花园里的花很[香]，让人[心情]很好。 | Hoa trong vườn rất thơm, khiến người ta có tâm trạng tốt. | 响 消息 咸
+请把公司的[信息]写得[详细]一点儿。 | Hãy viết thông tin công ty chi tiết hơn một chút. | 橡皮 相同 辛苦
+手机[响]了，是妈妈的[消息]。 | Điện thoại kêu, là tin nhắn của mẹ. | 香 信封 橡皮
+这个字写错了，把[橡皮]给我，[信封]上不能写错。 | Chữ này viết sai rồi, đưa tôi cục tẩy, trên phong bì không được viết sai. | 相反 消息 响
+听到这个[消息]，他的[心情]马上好了。 | Nghe tin này, tâm trạng anh ấy tốt lên ngay. | 效果 信封 现金
+心情不好的时候，听一个[笑话]，[效果]特别好。 | Lúc tâm trạng không tốt, nghe một câu chuyện cười thì hiệu quả lắm. | 小吃 现金 香
+[小伙子]，你一个人搬家具，[辛苦]了！ | Chàng trai ơi, một mình khuân đồ, vất vả cho cậu rồi! | 相同 详细 小说
+这个网站[吸引]我的地方是[信息]很多。 | Điều thu hút tôi ở trang web này là có nhiều thông tin. | 羡慕 心情 辛苦
+她把[现金]放在[信封]里给我。 | Cô ấy bỏ tiền mặt vào phong bì đưa cho tôi. | 响 心情 羡慕
+奶奶做的鱼真[香]，就是有点儿[咸]。 | Cá bà làm thơm thật, chỉ là hơi mặn. | 响 详细 相反
+考试的时候，他的手机突然[响]了，[橡皮]也掉在了地上。 | Lúc thi, điện thoại của cậu ấy đột nhiên kêu, cục tẩy cũng rơi xuống đất. | 香 笑话 效果
+大家都[羡慕]他会讲[笑话]。 | Ai cũng ngưỡng mộ anh ấy biết kể chuyện cười. | 吸引 信封 橡皮
+这两种药的[效果]完全[相反]，别弄错了。 | Hiệu quả của hai loại thuốc này hoàn toàn trái ngược, đừng nhầm nhé. | 现金 详细 响
+请[详细]说一下儿，这两篇小说有什么[相同]的地方。 | Hãy nói chi tiết xem hai truyện này có điểm gì giống nhau. | 香 信封 咸
+
+# 5 500
+我对这次考试很有[信心]，[许多]题我都练习过。 | Tôi rất tự tin về kỳ thi này, nhiều câu tôi đã luyện rồi. | 性格 兴奋 眼镜
+明天有[演出]，孩子们[兴奋]得睡不着。 | Mai có buổi diễn, bọn trẻ háo hức không ngủ được. | 严格 性别 修理
+我的[眼镜]坏了，你帮我[修理]一下儿，[行]吗？ | Kính của tôi hỏng rồi, bạn sửa giúp tôi một chút được không? | 呀 牙膏 醒
+小声一点儿[呀]，孩子还没[醒]呢。 | Nhỏ tiếng thôi chứ, con còn chưa dậy đâu. | 行 盐 严重
+跟家人在一起，没有工作的[压力]，我觉得很[幸福]。 | Ở bên gia đình, không có áp lực công việc, tôi thấy rất hạnh phúc. | 性格 严格 学期
+请在这里写姓名、[性别]和年龄，字写小一点儿也[行]。 | Hãy ghi họ tên, giới tính và tuổi vào đây, viết chữ nhỏ một chút cũng được. | 醒 呀 演出
+她[性格]活泼，[许多]人都喜欢跟她交朋友。 | Cô ấy tính cách hoạt bát, nhiều người thích kết bạn với cô. | 性别 严重 信心
+这个[学期]的考试很多，学生们[压力]很大。 | Học kỳ này thi nhiều, học sinh áp lực rất lớn. | 研究 牙膏 演出
+宾馆的洗手间里有[牙膏]和毛巾，[许多]东西都是免费的。 | Nhà vệ sinh khách sạn có kem đánh răng và khăn, nhiều thứ được miễn phí. | 亚洲 严重 醒
+他对[亚洲]的历史很有[研究]，写了[许多]文章。 | Ông ấy nghiên cứu sâu về lịch sử châu Á, viết nhiều bài. | 严格 兴奋 呀
+我们老师很[严格]，迟到一分钟都不[行]。 | Cô giáo chúng tôi rất nghiêm, đến muộn một phút cũng không được. | 严重 醒 盐
+堵车太[严重]了，[演出]都开始了我们还没到。 | Tắc đường nặng quá, buổi diễn bắt đầu rồi mà chúng tôi vẫn chưa tới. | 严格 性别 牙膏
+医生说，吃太多[盐]会让这个病更[严重]。 | Bác sĩ nói ăn nhiều muối sẽ khiến bệnh này nặng hơn. | 牙膏 严格 眼镜
+新[学期]开始了，同学们都很[兴奋]。 | Học kỳ mới bắt đầu, các bạn đều rất háo hức. | 性别 修理 盐
+他早上[醒]了，先戴[眼镜]，再看时间。 | Sáng tỉnh dậy, anh ấy đeo kính trước rồi xem giờ. | 行 牙膏 性别
+我丈夫的[性格]很好，我们的生活很[幸福]。 | Tính chồng tôi rất tốt, cuộc sống của chúng tôi rất hạnh phúc. | 性别 修理 牙膏
+我很有[信心]，一定能把这台电脑[修理]好。 | Tôi rất tự tin, nhất định sửa được cái máy tính này. | 性别 兴奋 盐
+他们[研究]的是[亚洲]最大的湖。 | Thứ họ nghiên cứu là hồ lớn nhất châu Á. | 严格 醒 牙膏
+你对他太[严格]了，他还是个孩子[呀]！ | Bạn nghiêm khắc với nó quá, nó vẫn còn là trẻ con mà! | 严重 行 醒
+菜里没放[盐]，怎么吃[呀]？ | Món này không cho muối, ăn sao được đây? | 行 性别 信心
+这个[学期]我住在学校，[牙膏]、毛巾都得自己买。 | Học kỳ này tôi ở trong trường, kem đánh răng, khăn mặt đều phải tự mua. | 信心 醒 严重
+不管[性别]和年龄，[许多]人都喜欢这个节目。 | Bất kể giới tính và tuổi tác, nhiều người đều thích chương trình này. | 严重 醒 演出
+
+# 6 520
+那位[演员]的演出给我留下了很深的[印象]。 | Buổi diễn của diễn viên đó để lại cho tôi ấn tượng rất sâu. | 意见 叶子 钥匙
+今天[阳光]真好，树上的[叶子]都绿了。 | Hôm nay nắng đẹp quá, lá trên cây xanh hết rồi. | 也许 页 意见
+他[养成]了写日记的习惯，每天写一[页]。 | Anh ấy đã tạo thói quen viết nhật ký, mỗi ngày viết một trang. | 引起 赢 叶子
+她笑的[样子]很可爱，给我的[印象]很深。 | Dáng vẻ khi cười của cô ấy rất đáng yêu, để lại cho tôi ấn tượng rất sâu. | 阳光 艺术 意见
+他们结婚的时候[邀请]了很多人，[一切]都很顺利。 | Lúc cưới họ mời nhiều người, mọi thứ đều suôn sẻ. | 引起 应聘 以为
+[要是]找不到[钥匙]，我们就进不去了。 | Nếu không tìm thấy chìa khóa thì chúng ta không vào được. | 因此 印象 赢
+我的[钥匙]不见了，[也许]忘在办公室了。 | Chìa khóa của tôi mất rồi, có lẽ để quên ở văn phòng. | 要是 艺术 赢
+他[以]第一名的成绩考进了大学，给老师的[印象]很好。 | Anh ấy đỗ đại học với thành tích đứng đầu, để lại ấn tượng tốt cho thầy cô. | 以为 赢 叶子
+我[以为]他是经理，没想到他是来[应聘]的。 | Tôi tưởng anh ấy là giám đốc, không ngờ là người đến ứng tuyển. | 因此 也许 引起
+她从小就喜欢[艺术]，将来想当[演员]。 | Cô ấy thích nghệ thuật từ nhỏ, sau này muốn làm diễn viên. | 页 印象 应聘
+大家的[意见]不同，[因此]会议没有结果。 | Ý kiến mọi người khác nhau, vì vậy cuộc họp không có kết quả. | 要是 以为 钥匙
+他的话[引起]了大家的讨论，[因此]会开到很晚。 | Lời của anh ấy khiến mọi người bàn luận, vì vậy họp tới rất khuya. | 邀请 要是 养成
+这场比赛我们[赢]了，[也许]能得第一名。 | Trận này chúng ta thắng rồi, có lẽ giành được hạng nhất. | 以 应聘 一切
+[要是]她来[应聘]，请告诉我。 | Nếu cô ấy đến ứng tuyển thì báo tôi. | 因此 演员 以为
+没有水，也没有[阳光]，花的[叶子]都掉了。 | Không có nước, cũng không có nắng, lá hoa rụng hết. | 样子 艺术 以
+每天看十[页]书，慢慢就会[养成]习惯。 | Mỗi ngày đọc mười trang sách, dần dần sẽ thành thói quen. | 引起 叶子 赢
+他不同意我的[意见]，还[引起]了很多麻烦。 | Anh ta không đồng ý với ý kiến của tôi, còn gây ra nhiều phiền phức. | 养成 演员 邀请
+我[以为]你会[赢]，没想到你输了。 | Tôi tưởng bạn sẽ thắng, không ngờ bạn thua. | 因此 养成 以
+他想[邀请]你去看[艺术]表演。 | Anh ấy muốn mời bạn đi xem biểu diễn nghệ thuật. | 应聘 样子 引起
+看他高兴的[样子]，[一切]都没问题了。 | Nhìn dáng vẻ vui mừng của anh ấy, mọi thứ ổn cả rồi. | 意见 以 因此
+我们[以]三比一[赢]了那场比赛。 | Chúng tôi thắng trận đó với tỷ số ba–một. | 要是 养成 应聘
+
+# 6 540
+我[永远]不会忘记你们的[友谊]。 | Tôi sẽ không bao giờ quên tình bạn của các bạn. | 由于 邮局 语法
+她很[勇敢]，这是她最大的[优点]。 | Cô ấy rất dũng cảm, đó là ưu điểm lớn nhất của cô. | 邮局 预习 由
+他每次考试都是第一，[尤其]数学特别[优秀]。 | Lần thi nào cậu ấy cũng đứng đầu, nhất là toán thì đặc biệt xuất sắc. | 优点 友好 羽毛球
+他说话很[幽默]，跟他在一起非常[愉快]。 | Anh ấy nói chuyện rất hài hước, ở cùng anh rất vui vẻ. | 语法 优点 由
+我喜欢运动，[尤其]喜欢打[羽毛球]。 | Tôi thích vận động, nhất là thích đánh cầu lông. | 语言 愉快 与
+明天的会议[由]经理负责，地点在[邮局]对面。 | Cuộc họp mai do giám đốc phụ trách, địa điểm ở đối diện bưu điện. | 与 友谊 尤其
+[由于]没有提前[预习]，我上课听不懂。 | Do không chuẩn bị bài trước nên tôi lên lớp nghe không hiểu. | 于是 语法 友好
+那里的人很[友好]，[语言]不同也能成为朋友。 | Người ở đó rất thân thiện, khác ngôn ngữ cũng có thể thành bạn. | 优点 预习 与
+老师讲[语法]讲得很[有趣]，大家都爱听。 | Thầy giảng ngữ pháp rất thú vị, ai cũng thích nghe. | 邮局 永远 由于
+我们打了一下午[羽毛球]，天黑了，[于是]就回家了。 | Chúng tôi đánh cầu lông cả buổi chiều, trời tối, thế là về nhà. | 由于 尤其 语言
+跟[幽默]的人一起工作很[愉快]。 | Làm việc với người hài hước rất vui vẻ. | 语言 永远 预习
+中国[与]很多国家都有[友好]的关系。 | Trung Quốc có quan hệ hữu hảo với nhiều nước. | 由 语法 于是
+学习汉语[语法]的时候，先[预习]一下儿比较好。 | Khi học ngữ pháp tiếng Trung, chuẩn bị bài trước một chút thì tốt hơn. | 友谊 由于 邮局
+[原来]他会说五种[语言]，真厉害。 | Hóa ra anh ấy biết nói năm thứ tiếng, giỏi thật. | 永远 羽毛球 优点
+他有许多[优点]，[尤其]是对人很[友好]。 | Anh ấy có nhiều ưu điểm, nhất là rất thân thiện với mọi người. | 优秀 由于 语法
+我家[原来]在[邮局]旁边，去年搬走了。 | Nhà tôi vốn ở cạnh bưu điện, năm ngoái chuyển đi rồi. | 永远 语法 尤其
+我们的[友谊]很深，[永远]不会改变。 | Tình bạn của chúng tôi rất sâu đậm, mãi mãi không thay đổi. | 语法 有趣 由
+那本小说非常[有趣]，[于是]我又看了一遍。 | Cuốn tiểu thuyết đó vô cùng thú vị, thế là tôi xem lại một lượt nữa. | 由于 友谊 与
+[由于]他非常[勇敢]，大家都很喜欢他。 | Do anh ấy rất dũng cảm nên mọi người đều quý. | 于是 邮局 预习
+这次活动[由]最[优秀]的学生负责。 | Hoạt động lần này do học sinh xuất sắc nhất phụ trách. | 与 优点 于是
+这次失败[与]天气有关系，[由于]下雨，我们没准备好。 | Thất bại lần này có liên quan đến thời tiết, do trời mưa nên chúng tôi chưa chuẩn bị xong. | 于是 由 永远
+
+# 6 560
+请你[原谅]我，我不是故意把衣服弄[脏]的。 | Xin bạn tha thứ cho tôi, tôi không cố ý làm bẩn áo. | 照 增加 杂志
+你[真正]生气的[原因]是什么？ | Nguyên nhân thật sự khiến bạn giận là gì? | 原谅 占线 咱们
+对不起，我下午有[约会]，[咱们]明天再谈吧。 | Xin lỗi, chiều tôi có hẹn, chúng ta mai nói tiếp nhé. | 原因 占线 脏
+我在图书馆[阅读]了很多[杂志]。 | Tôi đọc nhiều tạp chí ở thư viện. | 责任 约会 正确
+天上一点儿[云]都没有，[正好]可以去爬山。 | Trời không một gợn mây, vừa hay đi leo núi được. | 照 正确 占线
+公司不[允许]我们上班的时候看[杂志]。 | Công ty không cho phép chúng tôi xem tạp chí trong giờ làm. | 约会 暂时 原因
+我们[暂时]住在宾馆，房子还没[整理]好。 | Chúng tôi tạm ở khách sạn, nhà vẫn chưa dọn xong. | 增加 允许 云
+这是我的[责任]，请经理[原谅]。 | Đây là trách nhiệm của tôi, xin giám đốc tha thứ. | 云 脏 占线
+公司的工作[增加]了，需要[招聘]新人。 | Việc của công ty tăng lên, cần tuyển người mới. | 约会 占线 真正
+他的电话一直[占线]，[咱们]去他家找他吧。 | Điện thoại anh ấy bận suốt, chúng ta đến nhà tìm anh ấy đi. | 照 阅读 原因
+阳光[照]进房间，我看到桌子很[脏]。 | Nắng chiếu vào phòng, tôi thấy bàn rất bẩn. | 增加 整理 允许
+[真正]的朋友会告诉你哪里做得不[正确]。 | Người bạn thật sự sẽ nói cho bạn biết bạn làm chỗ nào chưa đúng. | 正好 原谅 杂志
+第一次没做好很[正常]，我们[原谅]你。 | Lần đầu làm chưa tốt là chuyện bình thường, chúng tôi tha thứ cho bạn. | 正好 占线 责任
+她的答案[正确]，不过没写[原因]。 | Đáp án của cô ấy đúng, nhưng không viết lý do. | 约会 占线 云
+他[正好]有[约会]，今天不能来。 | Vừa hay anh ấy có hẹn nên hôm nay không đến được. | 正确 占线 整理
+天上的[云]很厚，太阳[照]不进来。 | Mây trên trời rất dày, mặt trời không chiếu vào được. | 脏 占线 增加
+公司[暂时]不[招聘]新人。 | Công ty tạm thời không tuyển người mới. | 正确 占线 脏
+每天[增加]一点儿[阅读]的时间，汉语会越来越好。 | Mỗi ngày tăng thêm chút thời gian đọc, tiếng Trung sẽ ngày càng tốt. | 允许 占线 责任
+妈妈不[允许]我不[整理]房间就出去玩儿。 | Mẹ không cho tôi ra ngoài chơi khi chưa dọn phòng. | 增加 照 占线
+医院的电话[占线]很[正常]，看病的人太多了。 | Điện thoại bệnh viện bận là chuyện bình thường, người khám đông quá. | 正好 允许 云
+照顾父亲和母亲是我们的[责任]，也是很[正常]的事。 | Chăm sóc bố mẹ là trách nhiệm của chúng ta, cũng là chuyện rất bình thường. | 原因 云 正好
+
+# 6 580
+他拿到了学校的[证明]，[正式]开始工作了。 | Anh ấy lấy được giấy chứng nhận của trường, chính thức bắt đầu đi làm. | 植物 周围 职业
+我们班[至少]有三分[之]一的同学会打乒乓球。 | Lớp tôi ít nhất có một phần ba số bạn biết chơi bóng bàn. | 只好 指 职业
+爸爸很[支持]我学习艺术，他觉得这个[职业]很好。 | Bố rất ủng hộ tôi học nghệ thuật, bố thấy nghề này rất tốt. | 证明 周围 指
+这本书很[值得]看，里面有很多科学[知识]。 | Cuốn này rất đáng đọc, bên trong có nhiều kiến thức khoa học. | 直接 质量 祝贺
+别走那条路了，[直接]从桥上过去，[至少]能早到十分钟。 | Đừng đi đường kia, cứ đi thẳng qua cầu, ít nhất sớm được mười phút. | 正式 值得 重视
+这种[植物]喜欢阳光，[周围]不能太冷。 | Loài cây này ưa nắng, xung quanh không được quá lạnh. | 职业 重点 主意
+没有车了，我们[只好]走路，学校[周围]很黑。 | Hết xe rồi, chúng tôi đành đi bộ, xung quanh trường rất tối. | 只要 质量 指
+[只要]大家[支持]我，我就有信心。 | Chỉ cần mọi người ủng hộ, tôi sẽ có lòng tin. | 只好 质量 植物
+他[指]着书上的[重点]，让我们多看几遍。 | Thầy chỉ vào phần trọng tâm trong sách, bảo chúng tôi xem nhiều lần. | 只要 重 祝贺
+这个行李箱[质量]好，不过有点儿[重]。 | Cái vali này chất lượng tốt, nhưng hơi nặng. | 重点 职业 指
+现在大家越来越[重视]环境，[周围]的树也多了。 | Giờ mọi người ngày càng coi trọng môi trường, cây cối xung quanh cũng nhiều lên. | 重点 值得 知识
+你的[主意]真好，我完全[支持]。 | Ý tưởng của bạn hay thật, tôi hoàn toàn ủng hộ. | 质量 祝贺 重点
+[祝贺]你[正式]成为我们的律师！ | Chúc mừng bạn chính thức trở thành luật sư của chúng tôi! | 只好 重 主意
+这[证明]他说的是真的，[至少]没有骗我们。 | Điều này chứng minh anh ấy nói thật, ít ra không lừa chúng ta. | 只好 祝贺 重视
+这些家具的[质量]不好，我们[只好]换新的。 | Chất lượng đồ đạc này không tốt, chúng tôi đành đổi cái mới. | 证明 植物 职业
+[只要]有时间，我就去公园看[植物]。 | Chỉ cần có thời gian là tôi ra công viên ngắm cây cỏ. | 只好 质量 指
+考试[之]前，老师告诉了我们[重点]。 | Trước kỳ thi, thầy cho chúng tôi biết phần trọng tâm. | 指 重 植物
+行李箱太[重]了，你[直接]放在车上吧。 | Vali nặng quá, bạn để thẳng lên xe đi. | 重视 值得 指
+我们应该[重视]每一种[职业]。 | Chúng ta nên coi trọng mọi nghề nghiệp. | 重 重点 只好
+这个[主意]不错，[值得]考虑。 | Ý này không tệ, đáng để cân nhắc. | 指 只要 之
+[祝贺]你获得了第一名，你的[知识]真丰富！ | Chúc mừng bạn giành giải nhất, kiến thức của bạn thật phong phú! | 重 只好 指
+他用手[指]了一下儿门口，让我[直接]进去。 | Anh ấy chỉ tay ra cửa, bảo tôi vào thẳng. | 之 值得 重视
+
+# 6 600
+他是一位[著名]的[作家]，写过很多小说。 | Ông ấy là nhà văn nổi tiếng, viết nhiều tiểu thuyết. | 作用 准时 座位
+这个[座位]是[专门]给老人准备的。 | Chỗ ngồi này dành riêng cho người già. | 作用 准确 赚
+我的[专业]是艺术，老师说我画的动物很[自然]。 | Chuyên ngành của tôi là nghệ thuật, thầy bảo con vật tôi vẽ rất tự nhiên. | 专门 准时 作用
+到了路口向左[转]，再走五分钟[左右]就到了。 | Đến ngã tư rẽ trái, đi khoảng 5 phút nữa là tới. | 赚 座位 最好
+他[赚]的钱不多，只能[租]房子住。 | Anh ấy kiếm không nhiều tiền, chỉ có thể thuê nhà ở. | 座 总结 自信
+请[仔细]检查，这些数字必须[准确]。 | Hãy kiểm tra cẩn thận, những con số này phải chính xác. | 座位 著名 作者
+会议九点开始，请[准时]来，[最好]早到十分钟。 | Họp bắt đầu lúc 9 giờ, xin đến đúng giờ, tốt nhất là sớm mười phút. | 准确 左右 尊重
+说汉语的时候要[自信]，别怕说错，[最好]每天都练习。 | Khi nói tiếng Trung phải tự tin, đừng sợ sai, tốt nhất ngày nào cũng luyện. | 著名 准时 作用
+[作者]在这一页[总结]了三个重点。 | Ở trang này, tác giả tổng kết ba trọng điểm. | 作用 尊重 座位
+他很[尊重]我，每次都[仔细]听我说话。 | Anh ấy rất tôn trọng tôi, lần nào cũng chăm chú nghe tôi nói. | 著名 准确 租
+老师的鼓励起了很大的[作用]，他现在[自信]多了。 | Lời động viên của cô có tác dụng lớn, giờ cậu ấy tự tin hơn nhiều. | 作者 座位 租
+那[座]山很[著名]，每年有一百万人去爬。 | Ngọn núi đó rất nổi tiếng, mỗi năm có một triệu người leo. | 座位 作用 仔细
+[作家]坐在窗户旁边的[座位]上写小说，一写就是三个小时[左右]。 | Nhà văn ngồi ở chỗ cạnh cửa sổ viết tiểu thuyết, viết một mạch khoảng ba tiếng. | 作用 准确 自信
+他[专门]去[租]了一辆车，带父亲去旅行。 | Anh ấy đặc biệt đi thuê một chiếc xe để đưa bố đi du lịch. | 准确 转 尊重
+到北京以后，你得[转]车，火车一般都很[准时]。 | Đến Bắc Kinh bạn phải chuyển tàu, tàu hỏa thường rất đúng giờ. | 赚 准确 座
+学这个[专业]，以后能[赚]很多钱。 | Học chuyên ngành này, sau này kiếm được nhiều tiền. | 座 作者 总结
+我们要[尊重]这本书的[作者]。 | Chúng ta phải tôn trọng tác giả của cuốn sách này. | 赚 座位 自信
+请[准确]地[总结]一下儿这篇文章的内容。 | Hãy tổng kết chính xác nội dung bài này. | 著名 租 作者
+那[座]城市的[自然]环境很好。 | Môi trường tự nhiên của thành phố đó rất tốt. | 座位 作用 赚
+这种药的[作用]很大，[仔细]看一下儿说明再吃。 | Tác dụng của thuốc này rất mạnh, xem kỹ hướng dẫn rồi hãy uống. | 作者 座 租
