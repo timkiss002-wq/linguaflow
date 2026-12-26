@@ -158,6 +158,8 @@ export function TypingPractice({ queue: initialQueue, onRestart }: { queue: Voca
   const reveal = mode === 'copy' || phase !== 'answer';
   // Chinese is learnt from the characters: the pinyin only comes after answering
   const reading = language === 'zh' && phase === 'answer' ? null : word!.reading;
+  // Copying Chinese: recognise the word from its characters; the meaning only comes after a wrong answer
+  const copyMeaning = language === 'zh' && !missed ? null : word!.meaning_vi;
 
   return (
     <div className="mx-auto max-w-xl space-y-4">
@@ -181,8 +183,8 @@ export function TypingPractice({ queue: initialQueue, onRestart }: { queue: Voca
             <p className={cn('font-semibold', language === 'zh' ? 'text-5xl' : 'text-3xl')} lang={lang}>
               {word!.term}
             </p>
-            <p className="mt-1 text-muted-foreground">
-              {reading} {word!.meaning_vi && `${reading || language === 'en' ? '· ' : ''}${word!.meaning_vi}`}
+            <p className="mt-1 min-h-6 text-muted-foreground">
+              {reading} {copyMeaning && `${reading || language === 'en' ? '· ' : ''}${copyMeaning}`}
             </p>
           </div>
         )}
