@@ -2,6 +2,7 @@ import { compareChinese } from '@/lib/compare/chinese';
 import { compareEnglish } from '@/lib/compare/english';
 import type { CompareResult } from '@/lib/compare';
 import { findCloze, type Cloze } from '@/lib/vocab/cloze';
+import type { Choice, ChoiceBank } from '@/lib/hsk/choice';
 import type { VocabWord } from './api';
 
 export type TypingMode = 'copy' | 'listen' | 'meaning' | 'cloze';
@@ -39,14 +40,18 @@ export function buildQueue(words: VocabWord[], opts: { ids?: string[]; lang?: 'e
 export interface Exercise {
   mode: TypingMode;
   cloze: Cloze | null;
+  /** Chinese "In context": a passage to read, with four words to choose from instead of typing */
+  choice?: Choice;
 }
 
 /** Harder exercise as the level rises; falls back when a word lacks a meaning or a usable sentence. */
-export function exerciseFor(w: VocabWord): Exercise {
+export function exerciseFor(w: VocabWord, choices?: ChoiceBank): Exercise {
   const lang = w.language as 'en' | 'zh';
   const cloze = findCloze([w.context_sentence, ...(w.examples ?? [])], w.term, lang);
   const wanted: TypingMode[] = ['copy', 'listen', 'meaning', 'cloze', 'cloze'];
   let mode = wanted[Math.min(w.typing_level, 4)]!;
+  const choice = lang === 'zh' ? choices?.get(w.term) : undefined;
+  if (mode === 'cloze' && choice) return { mode, cloze: null, choice };
   if (mode === 'cloze' && !cloze) mode = 'meaning';
   if (mode === 'meaning' && !w.meaning_vi) mode = 'listen';
   return { mode, cloze: mode === 'cloze' ? cloze : null };

@@ -6,6 +6,7 @@ import { EmptyState } from '@/components/EmptyState';
 import { ErrorState } from '@/components/ErrorState';
 import { Button } from '@/components/ui/button';
 import { Skeleton } from '@/components/ui/skeleton';
+import { useChoices } from '@/features/hsk/api';
 import { useVocabulary } from '@/features/vocabulary/api';
 import { buildQueue } from '@/features/vocabulary/typing';
 import { TypingPractice } from '@/features/vocabulary/TypingPractice';
@@ -16,6 +17,8 @@ export default function VocabularyPracticePage() {
   const [round, setRound] = useState(0);
   const { lang } = useStudyLanguage();
   const paths = useNotebookPaths();
+  // when it cannot be loaded, the sentence step is typed as before
+  const choices = useChoices(lang === 'zh');
   const ids = params.get('ids')?.split(',').filter(Boolean);
 
   const back = (
@@ -27,7 +30,7 @@ export default function VocabularyPracticePage() {
   );
 
   if (vocab.isError) return (<>{back}<ErrorState error={vocab.error} onRetry={() => vocab.refetch()} /></>);
-  if (vocab.isPending) return (<>{back}<Skeleton className="mx-auto h-96 max-w-xl" /></>);
+  if (vocab.isPending || choices.isLoading) return (<>{back}<Skeleton className="mx-auto h-96 max-w-xl" /></>);
 
   // Explicit ids only on the first round; "Practise more" continues with the normal queue.
   const queue = buildQueue(vocab.data, { ids: round === 0 ? ids : undefined, lang });
@@ -49,7 +52,7 @@ export default function VocabularyPracticePage() {
           }
         />
       ) : (
-        <TypingPractice key={round} queue={queue} onRestart={() => setRound((r) => r + 1)} />
+        <TypingPractice key={round} queue={queue} choices={choices.data} onRestart={() => setRound((r) => r + 1)} />
       )}
     </>
   );

@@ -13,6 +13,8 @@ import { cn } from '@/lib/utils';
 import { useNotebookPaths } from '@/features/study/context';
 import { useRecordTyping, type VocabWord } from './api';
 import { useWordFamilyIndex } from '@/features/wordforms/api';
+import type { ChoiceBank } from '@/lib/hsk/choice';
+import { ChoiceCard } from './ChoiceCard';
 import { PosBadge } from './PosBadge';
 import { TypingDots } from './TypingDots';
 import { checkTyping, exerciseFor, hintFor, MODE_INFO } from './typing';
@@ -30,7 +32,7 @@ interface Result {
  * One pass over the queue. The first answer for each word is what counts (and is saved);
  * after a mistake the learner must type the word correctly once before moving on.
  */
-export function TypingPractice({ queue: initialQueue, onRestart }: { queue: VocabWord[]; onRestart: () => void }) {
+export function TypingPractice({ queue: initialQueue, choices, onRestart }: { queue: VocabWord[]; choices?: ChoiceBank; onRestart: () => void }) {
   const [queue] = useState(initialQueue);
   const [index, setIndex] = useState(0);
   const [typed, setTyped] = useState('');
@@ -50,7 +52,7 @@ export function TypingPractice({ queue: initialQueue, onRestart }: { queue: Voca
   const word = queue[index];
   const language = (word?.language ?? 'en') as 'en' | 'zh';
   const speech = useSpeech(language);
-  const exercise = useMemo(() => (word ? exerciseFor(word) : null), [word]);
+  const exercise = useMemo(() => (word ? exerciseFor(word, choices) : null), [word, choices]);
   const finished = index >= queue.length;
 
   const speak = () => word && speech.play(`t:${word.id}`, word.term, 0.9);
@@ -70,6 +72,18 @@ export function TypingPractice({ queue: initialQueue, onRestart }: { queue: Voca
     setMissed(false);
   };
 
+  /** First answer for this word: save it and move the typing level. */
+  const save = (answer: string, correct: boolean) => {
+    if (!word || !exercise) return;
+    record.mutate(
+      { id: word.id, mode: exercise.mode, typed: answer, correct },
+      {
+        onSuccess: (updated) => setResults((r) => [...r, { id: word.id, term: word.term, correct, levelBefore: word.typing_level, levelAfter: updated.typing_level }]),
+        onError: (e) => toast.error(`Not saved: ${toUserMessage(e)}`),
+      },
+    );
+  };
+
   const submit = () => {
     if (composing.current) return;
     interacted.current = true;
@@ -87,15 +101,7 @@ export function TypingPractice({ queue: initialQueue, onRestart }: { queue: Voca
       return;
     }
 
-    // First answer for this word: save it and move the typing level.
-    record.mutate(
-      { id: word.id, mode: exercise.mode, typed, correct: result.isCorrect },
-      {
-        onSuccess: (updated) =>
-          setResults((r) => [...r, { id: word.id, term: word.term, correct: result.isCorrect, levelBefore: word.typing_level, levelAfter: updated.typing_level }]),
-        onError: (e) => toast.error(`Not saved: ${toUserMessage(e)}`),
-      },
-    );
+    save(typed, result.isCorrect);
     setFeedback(result);
     if (result.isCorrect) setPhase('done');
     else {
@@ -153,7 +159,7 @@ export function TypingPractice({ queue: initialQueue, onRestart }: { queue: Voca
     );
   }
 
-  const mode = exercise!.mode;
+  const { mode, choice } = exercise!;
   const lang = language === 'zh' ? 'zh' : 'en';
   const reveal = mode === 'copy' || phase !== 'answer';
   // Chinese is learnt from the characters: the pinyin only comes after answering
@@ -175,7 +181,19 @@ export function TypingPractice({ queue: initialQueue, onRestart }: { queue: Voca
       {speech.error && <SpeechErrorNotice error={speech.error} language={language} />}
 
       <Card className="space-y-5 p-6">
-        <p className="text-sm text-muted-foreground">{MODE_INFO[mode].help}</p>
+        <p className="text-sm text-muted-foreground">{choice ? 'Đọc đoạn văn rồi chọn từ đúng (phím 1–4).' : MODE_INFO[mode].help}</p>
+        {choice && (
+          <ChoiceCard
+            key={word!.id}
+            word={word!.term}
+            choice={choice}
+            onAnswer={(picked) => {
+              interacted.current = true;
+              save(picked, picked === word!.term);
+            }}
+            onNext={next}
+          />
+        )}
 
         {/* Prompt */}
         {mode === 'copy' && (
@@ -224,7 +242,7 @@ export function TypingPractice({ queue: initialQueue, onRestart }: { queue: Voca
           </div>
         )}
 
-        {(mode === 'meaning' || mode === 'cloze' || mode === 'listen') && phase === 'answer' && (
+        {!choice && (mode === 'meaning' || mode === 'cloze' || mode === 'listen') && phase === 'answer' && (
           <div className="text-center">
             {showHint ? (
               <p className={cn('text-lg text-muted-foreground', language === 'en' && 'font-mono tracking-widest')} lang={mode === 'listen' && lang === 'zh' ? 'vi' : lang}>
@@ -239,73 +257,75 @@ export function TypingPractice({ queue: initialQueue, onRestart }: { queue: Voca
         )}
 
         {/* Answer */}
-        <form
-          onSubmit={(e) => {
-            e.preventDefault();
-            submit();
-          }}
-          className="space-y-3"
-        >
-          <input
-            ref={inputRef}
-            value={typed}
-            onChange={(e) => setTyped(e.target.value)}
-            onCompositionStart={() => (composing.current = true)}
-            onCompositionEnd={() => setTimeout(() => (composing.current = false), 0)}
-            onKeyDown={(e) => {
-              // Pinyin IME: Enter confirms characters, it must not submit the answer.
-              if (e.key === 'Enter' && (e.nativeEvent.isComposing || e.keyCode === 229)) e.preventDefault();
+        {!choice && (
+          <form
+            onSubmit={(e) => {
+              e.preventDefault();
+              submit();
             }}
-            readOnly={phase === 'done'}
-            lang={lang}
-            autoComplete="off"
-            autoCorrect="off"
-            autoCapitalize="off"
-            spellCheck={false}
-            aria-label={phase === 'retype' ? 'Type the correct word' : 'Your answer'}
-            placeholder={phase === 'retype' ? 'Type it correctly to continue…' : 'Type here and press Enter'}
-            className={cn(
-              'h-12 w-full rounded-md border bg-background px-4 text-center text-xl shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
-              phase === 'done' && 'border-success bg-success/5',
-              phase === 'retype' && 'border-destructive',
-            )}
-          />
+            className="space-y-3"
+          >
+            <input
+              ref={inputRef}
+              value={typed}
+              onChange={(e) => setTyped(e.target.value)}
+              onCompositionStart={() => (composing.current = true)}
+              onCompositionEnd={() => setTimeout(() => (composing.current = false), 0)}
+              onKeyDown={(e) => {
+                // Pinyin IME: Enter confirms characters, it must not submit the answer.
+                if (e.key === 'Enter' && (e.nativeEvent.isComposing || e.keyCode === 229)) e.preventDefault();
+              }}
+              readOnly={phase === 'done'}
+              lang={lang}
+              autoComplete="off"
+              autoCorrect="off"
+              autoCapitalize="off"
+              spellCheck={false}
+              aria-label={phase === 'retype' ? 'Type the correct word' : 'Your answer'}
+              placeholder={phase === 'retype' ? 'Type it correctly to continue…' : 'Type here and press Enter'}
+              className={cn(
+                'h-12 w-full rounded-md border bg-background px-4 text-center text-xl shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
+                phase === 'done' && 'border-success bg-success/5',
+                phase === 'retype' && 'border-destructive',
+              )}
+            />
 
-          {phase !== 'answer' && feedback && (
-            <div className={cn('rounded-md p-3 text-sm', phase === 'done' && !missed ? 'bg-success/10' : 'bg-muted/60')} aria-live="polite">
-              {phase === 'done' && !missed ? (
-                <p className="font-medium text-success">Correct!</p>
-              ) : phase === 'done' ? (
-                <p className="font-medium text-success">Got it now — this word will come back soon.</p>
+            {phase !== 'answer' && feedback && (
+              <div className={cn('rounded-md p-3 text-sm', phase === 'done' && !missed ? 'bg-success/10' : 'bg-muted/60')} aria-live="polite">
+                {phase === 'done' && !missed ? (
+                  <p className="font-medium text-success">Correct!</p>
+                ) : phase === 'done' ? (
+                  <p className="font-medium text-success">Got it now — this word will come back soon.</p>
+                ) : (
+                  <>
+                    <p className="mb-1 font-medium text-destructive">Not quite — the answer is:</p>
+                    <DiffView result={feedback} language={language} reveal />
+                  </>
+                )}
+                {reveal && mode !== 'copy' && (
+                  <p className="mt-2 text-muted-foreground">
+                    <span lang={lang} className="font-medium text-foreground">
+                      {word!.term}
+                    </span>{' '}
+                    {word!.reading} {word!.meaning_vi && `· ${word!.meaning_vi}`}
+                  </p>
+                )}
+              </div>
+            )}
+
+            <Button type="submit" className="w-full" disabled={phase !== 'done' && !typed.trim()}>
+              {phase === 'done' ? (
+                <>
+                  Next <ArrowRight />
+                </>
               ) : (
                 <>
-                  <p className="mb-1 font-medium text-destructive">Not quite — the answer is:</p>
-                  <DiffView result={feedback} language={language} reveal />
+                  <Keyboard /> Check
                 </>
               )}
-              {reveal && mode !== 'copy' && (
-                <p className="mt-2 text-muted-foreground">
-                  <span lang={lang} className="font-medium text-foreground">
-                    {word!.term}
-                  </span>{' '}
-                  {word!.reading} {word!.meaning_vi && `· ${word!.meaning_vi}`}
-                </p>
-              )}
-            </div>
-          )}
-
-          <Button type="submit" className="w-full" disabled={phase !== 'done' && !typed.trim()}>
-            {phase === 'done' ? (
-              <>
-                Next <ArrowRight />
-              </>
-            ) : (
-              <>
-                <Keyboard /> Check
-              </>
-            )}
-          </Button>
-        </form>
+            </Button>
+          </form>
+        )}
       </Card>
     </div>
   );

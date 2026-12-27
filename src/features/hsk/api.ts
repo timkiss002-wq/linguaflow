@@ -10,6 +10,7 @@ import { DEFAULT_SETTINGS } from '@/features/profile/schemas';
 import { NOTEBOOK_PATHS } from '@/features/study/context';
 import { DEFAULT_HSK_SETTINGS, unlockMore, type HskSettings } from '@/lib/hsk/plan';
 import { toUserMessage } from '@/lib/errors';
+import { loadChoices } from '@/lib/hsk/choice';
 import { loadGap } from '@/lib/hsk/gap';
 import { loadBook, seededIds } from '@/lib/hsk/words';
 import type { SrsMode } from '@/lib/srs/sm2';
@@ -28,6 +29,11 @@ export function useHskBook(enabled = true) {
 /** The gap-fill sentences of "Đục lỗ". */
 export function useGapItems() {
   return useQuery({ queryKey: ['zh-gap'], queryFn: loadGap, staleTime: Infinity, gcTime: Infinity });
+}
+
+/** The passages of the "In context" step of the typing practice. */
+export function useChoices(enabled = true) {
+  return useQuery({ queryKey: ['zh-choice'], queryFn: loadChoices, staleTime: Infinity, gcTime: Infinity, enabled });
 }
 
 /** The words of the list the learner has learnt, read from the notebook (Sổ từ tiếng Trung). */
