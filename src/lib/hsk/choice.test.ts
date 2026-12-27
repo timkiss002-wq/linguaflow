@@ -1,13 +1,11 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import choiceJson from '../../../content/zh/choice.json';
-import gapJson from '../../../content/zh/gap.json';
 import general from '../../../content/hsk-words.json';
 import hsk4 from '../../../content/zh/hsk4.json';
 import hsk5 from '../../../content/zh/hsk5.json';
 import hsk6 from '../../../content/zh/hsk6.json';
-import { choicesFromGap, loadChoices, optionsOf, type Choice } from './choice';
-import type { GapItem } from './gap';
+import { loadChoices, optionsOf, type Choice } from './choice';
 import { makeLexicon, needOf } from './need';
 
 const passages = Object.entries(choiceJson.items as Record<string, Choice>);
@@ -37,17 +35,12 @@ describe('the passages', () => {
 });
 
 describe('the bank', () => {
-  it('has a question with four choices for each of the 600 words, the passage first', async () => {
+  it('has a question with four choices for each of the 600 words', async () => {
     const bank = await loadChoices();
     for (const w of hsk4.words) {
       const c = bank.get(w.hz);
       expect(c?.zh, w.hz).toContain(`[${w.hz}]`);
       expect(new Set(optionsOf(w.hz, c!)).size, w.hz).toBe(4);
     }
-    expect(bank.get('打扰')!.why).toBeTruthy();
-  });
-
-  it('leaves one gap of a "Đục lỗ" sentence open', () => {
-    for (const [w, c] of choicesFromGap(gapJson.items as GapItem[])) expect(c.zh.match(/\[[^\]]+\]/g)).toEqual([`[${w}]`]);
   });
 });

@@ -86,7 +86,7 @@ export function ChoiceCard({ word, choice, onAnswer, onNext }: { word: string; c
             {right ? 'Đúng rồi!' : 'Chưa đúng, đáp án là '}
             {!right && <span lang="zh">{word}</span>}
           </p>
-          {choice.why && <p>{choice.why}</p>}
+          <p>{choice.why}</p>
           <p className="text-muted-foreground">{choice.py}</p>
           <p className="text-muted-foreground">{choice.vi}</p>
         </div>
