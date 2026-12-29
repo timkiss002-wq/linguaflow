@@ -15,19 +15,20 @@ const WORDS = [
   word('z2', 'zh', '大概', 'dà gài', 'khoảng', null),
   word('z3', 'zh', '大约', 'dà yuē', 'khoảng', null),
   word('z4', 'zh', '按时', 'àn shí', 'đúng giờ', null),
-  word('z5', 'zh', '保护', 'bǎo hù', 'bảo vệ', null),
+  word('z5', 'zh', '保护', 'bǎo hù', 'bảo vệ', '我们要保护熊猫。'),
   word('e1', 'en', 'novel', '/ˈnɒvəl/', 'mới lạ', null),
   word('e2', 'en', 'mitigate', '/ˈmɪtɪɡeɪt/', 'giảm nhẹ', null),
   word('e3', 'en', 'scarce', '/skeəs/', 'khan hiếm', null),
   word('e4', 'en', 'vivid', '/ˈvɪvɪd/', 'sống động', null),
 ];
 const saved = vi.hoisted(() => vi.fn());
+const READS = vi.hoisted(() => new Map([['安全', { zh: '一个人走不太[安全]，你坐出租车吧。', py: '', vi: 'Đi một mình không an toàn lắm.', ask: '说话的人希望他：', right: '别走路', wrong: ['别坐车', '别回家'], why: 'Bảo đi taxi.' }]]));
 
 vi.mock('@/features/auth/useAuth', () => ({ useAuth: () => ({ user: { id: 'u1' }, session: null, loading: false }), useUser: () => ({ id: 'u1' }) }));
 vi.mock('@/features/vocabulary/api', async (orig) => ({ ...(await orig<object>()), useVocabulary: () => ({ data: WORDS, isPending: false, isError: false }) }));
 vi.mock('@/features/review/api', () => ({ useNewReviewedToday: () => ({ data: new Set(), isError: false }), useRecordReview: () => ({ mutate: saved }) }));
 vi.mock('@/features/profile/api', async (orig) => ({ ...(await orig<object>()), useProfile: () => ({ data: undefined }) }));
-vi.mock('@/features/hsk/api', async (orig) => ({ ...(await orig<object>()), useHskSettings: () => ({ data: { daily_new: 20, bonus_day: null, bonus: 0 } }), useHskBook: () => ({ data: undefined }) }));
+vi.mock('@/features/hsk/api', async (orig) => ({ ...(await orig<object>()), useHskSettings: () => ({ data: { daily_new: 20, bonus_day: null, bonus: 0 } }), useHskBook: () => ({ data: undefined }), useChoices: () => ({ data: READS, isLoading: false }) }));
 vi.mock('@/features/wordforms/api', () => ({ useWordFamilies: () => ({ data: [], isPending: false }), useWordFamilyIndex: () => undefined }));
 vi.mock('@/features/dictation/api', () => ({ useStudySession: () => ({ activeSeconds: 0 }) }));
 vi.mock('@/features/audio/useSpeech', () => ({ useSpeech: () => ({ play: vi.fn(), error: null }) }));
@@ -50,7 +51,7 @@ it('is the same page for both languages, each with its own words, goal and steps
   expect(screen.getByRole('heading', { name: 'Ôn tập từ vựng tiếng Trung' })).toBeInTheDocument();
   expect(screen.getByText('Mục tiêu: học 20 từ mới mỗi ngày')).toBeInTheDocument();
   expect(screen.getByRole('button', { name: /Bắt đầu ôn 5 từ/ })).toBeInTheDocument();
-  expect(screen.getByText('Điền chữ vào câu')).toBeInTheDocument();
+  expect(screen.getByText('Đọc hiểu')).toBeInTheDocument();
   expect(screen.getByRole('button', { name: /Thêm 15 từ HSK tiếp theo/ })).toBeInTheDocument();
   zh.unmount();
   open('en');
@@ -60,7 +61,7 @@ it('is the same page for both languages, each with its own words, goal and steps
   expect(screen.getByText('Điền dạng từ')).toBeInTheDocument();
 });
 
-it('Chinese: pinyin only after the answer; meaning, then the gap, then typing the word; a word with the same meaning is no mistake', async () => {
+it('Chinese: pinyin only after the answer; meaning, then reading, then typing the word; a word with the same meaning is no mistake', async () => {
   const user = userEvent.setup();
   open('zh');
   await user.click(screen.getByRole('button', { name: /Bắt đầu ôn 5 từ/ }));
@@ -77,10 +78,17 @@ it('Chinese: pinyin only after the answer; meaning, then the gap, then typing th
     await user.click(screen.getByRole('button', { name: /Tiếp/ }));
   }
 
-  // 2. only 安全 has a sentence
+  // 2. 安全 has a reading question; 保护 has none, so it is typed into its sentence; the others have neither
   expect(box()).toHaveAttribute('data-step', 'gap');
-  expect(box()).toHaveTextContent('(an toàn)');
-  await user.type(screen.getByLabelText('Câu trả lời'), '安全{Enter}');
+  expect(box()).toHaveTextContent('说话的人希望他：');
+  expect(box()).not.toHaveTextContent('an toàn');
+  expect(screen.queryByLabelText('Câu trả lời')).not.toBeInTheDocument();
+  await user.click(within(box()).getByRole('button', { name: /别走路/ }));
+  expect(within(box()).getByRole('status')).toHaveTextContent('Đúng!');
+  expect(screen.getAllByRole('button', { name: /Tiếp/ })).toHaveLength(1);
+  await user.keyboard('{Enter}'); // one press goes on by one card
+  expect(box()).toHaveTextContent('(bảo vệ)');
+  await user.type(screen.getByLabelText('Câu trả lời'), '保护{Enter}');
   expect(within(box()).getByRole('status')).toHaveTextContent('Đúng!');
   await user.click(screen.getByRole('button', { name: /Tiếp/ }));
 
@@ -116,6 +124,8 @@ it('Chinese: Enter that picks characters on the pinyin keyboard does not send th
     await user.click(screen.getByRole('button', { name: new RegExp(`^\\d${w.meaning_vi}$`) }));
     await user.click(screen.getByRole('button', { name: /Tiếp/ }));
   }
+  await user.click(screen.getByRole('button', { name: /别走路/ }));
+  await user.click(screen.getByRole('button', { name: /Tiếp/ }));
   const input = screen.getByLabelText('Câu trả lời');
   await user.type(input, 'an');
   const enter = new KeyboardEvent('keydown', { key: 'Enter', bubbles: true, cancelable: true, isComposing: true });

@@ -8,7 +8,9 @@ import { Progress } from '@/components/ui/progress';
 import { SpeechErrorNotice } from '@/features/audio/SpeechErrorNotice';
 import { useSpeech } from '@/features/audio/useSpeech';
 import { useStudySession } from '@/features/dictation/api';
+import { useChoices } from '@/features/hsk/api';
 import { ZhGloss } from '@/features/hsk/ZhGloss';
+import { ChoiceCard } from '@/features/vocabulary/ChoiceCard';
 import { PosBadge } from '@/features/vocabulary/PosBadge';
 import type { VocabWord } from '@/features/vocabulary/api';
 import { useWordFamilies, useWordFamilyIndex } from '@/features/wordforms/api';
@@ -38,18 +40,20 @@ interface Answered {
 
 /**
  * Review by using each word: three rounds over a batch of up to 10 cards —
- * choose the meaning, fill the gap with the right word form, translate back to the word.
+ * choose the meaning, fill the gap with the right word form (Chinese: answer a reading question), translate back to the word.
  * When a batch is done, each card is scheduled from its mistakes (no self-grading).
  * A Chinese word is learnt from its characters, so its pinyin and sound only come after the answer.
  */
 export function PracticeSession(props: { language: 'en' | 'zh'; queue: VocabWord[]; all: VocabWord[]; mode: SrsMode; onDone: () => void }) {
   const families = useWordFamilies();
   const index = useWordFamilyIndex();
-  // Built once, when the word families are in (or failed to load): options must not reshuffle mid-session.
+  const reads = useChoices(props.language === 'zh');
+  const waiting = families.isPending || reads.isLoading;
+  // Built once, when the word families and the reading questions are in (or failed to load): options must not reshuffle mid-session.
   const [cards, setCards] = useState<PracticeCard[] | null>(null);
   useEffect(() => {
-    if (!cards && !families.isPending) setCards(buildCards(props.queue, props.all, index));
-  }, [cards, families.isPending, index, props.queue, props.all]);
+    if (!cards && !waiting) setCards(buildCards(props.queue, props.all, index, undefined, reads.data));
+  }, [cards, waiting, index, reads.data, props.queue, props.all]);
   if (!cards) return <Skeleton className="mx-auto h-96 max-w-2xl" />;
   return <Session {...props} cards={cards} />;
 }
@@ -82,7 +86,7 @@ function Session({ language, cards, mode, onDone }: { language: 'en' | 'zh'; car
 
   useEffect(() => {
     if (round?.step === 'mcq' && card && language === 'en') void speech.play(`p:${card.word.id}`, card.word.term, 0.9);
-    if (round?.step === 'gap' || round?.step === 'translate') setTimeout(() => input.current?.focus(), 30);
+    if ((round?.step === 'gap' && !card?.read) || round?.step === 'translate') setTimeout(() => input.current?.focus(), 30);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [stepIdx, pos, batch]);
 
@@ -90,7 +94,7 @@ function Session({ language, cards, mode, onDone }: { language: 'en' | 'zh'; car
     if (!card || answered) return;
     setAnswered(a);
     setMarks((m) => ({ ...m, [card.word.id]: [...(m[card.word.id] ?? []), a.mark] }));
-    if (round?.step !== 'mcq' || language === 'zh') void speech.play(`p2:${card.word.id}`, round?.step === 'gap' ? card.gap!.answer : card.word.term, 0.9);
+    if (round?.step !== 'mcq' || language === 'zh') void speech.play(`p2:${card.word.id}`, round?.step === 'gap' && card.gap && !card.read ? card.gap.answer : card.word.term, 0.9);
   };
 
   const finishBatch = () => {
@@ -135,6 +139,7 @@ function Session({ language, cards, mode, onDone }: { language: 'en' | 'zh'; car
   if (finished || !round || !card) return <Done results={results} seconds={activeSeconds} onDone={onDone} />;
 
   const w = card.word;
+  const read = round.step === 'gap' ? card.read : undefined;
   const submitTyped = () => {
     const t = typed.trim();
     if (!t) return;
@@ -201,7 +206,14 @@ function Session({ language, cards, mode, onDone }: { language: 'en' | 'zh'; car
           </>
         )}
 
-        {round.step === 'gap' && card.gap && (
+        {read && (
+          <>
+            <p className="text-center text-xs font-semibold uppercase tracking-wide text-muted-foreground">Đọc và chọn đáp án đúng</p>
+            <ChoiceCard key={w.id} word={w} choice={read} onAnswer={(_, right) => answer({ mark: right ? 'right' : 'wrong', note: null })} onNext={next} />
+          </>
+        )}
+
+        {round.step === 'gap' && !read && card.gap && (
           <Prompt label={card.gap.family ? 'Điền dạng đúng của từ trong ngoặc' : 'Điền từ còn thiếu'}>
             <p className="text-xl leading-relaxed sm:text-2xl" lang={lang}>
               {card.gap.before}
@@ -230,7 +242,7 @@ function Session({ language, cards, mode, onDone }: { language: 'en' | 'zh'; car
           </Prompt>
         )}
 
-        {(round.step === 'gap' || round.step === 'translate') && !answered && (
+        {(round.step === 'gap' || round.step === 'translate') && !read && !answered && (
           <form
             className="flex gap-2"
             onSubmit={(e) => {
@@ -272,8 +284,8 @@ function Session({ language, cards, mode, onDone }: { language: 'en' | 'zh'; car
           </div>
         )}
 
-        {answered && round.step !== 'flip' && <Feedback answered={answered} card={card} step={round.step} typed={typed} lang={lang} />}
-        {answered && (
+        {answered && !read && round.step !== 'flip' && <Feedback answered={answered} card={card} step={round.step} typed={typed} lang={lang} />}
+        {answered && !read && (
           <div className="flex justify-end">
             <Button onClick={next} autoFocus>
               Tiếp <span className="text-xs opacity-75">(Enter)</span> <ArrowRight />

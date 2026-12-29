@@ -31,7 +31,7 @@ export function useGapItems() {
   return useQuery({ queryKey: ['zh-gap'], queryFn: loadGap, staleTime: Infinity, gcTime: Infinity });
 }
 
-/** The passages of the "In context" step of the typing practice. */
+/** The reading questions of step 2 of "Ôn tập" and "In context" of the typing practice. */
 export function useChoices(enabled = true) {
   return useQuery({ queryKey: ['zh-choice'], queryFn: loadChoices, staleTime: Infinity, gcTime: Infinity, enabled });
 }

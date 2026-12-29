@@ -8,6 +8,7 @@ const levels = [4, 5, 6].map((l) => read(`zh/hsk${l}.json`));
 const general = read('hsk-words.json').words as [string, string, number | null, number | null][];
 export const lex = makeLexicon(general, levels.flatMap((f) => f.words));
 export const hsk4 = levels[0].words as { id: string; hz: string }[];
+export const hsk5 = levels[1].words as { id: string; hz: string }[];
 export const placeOf = new Map(hsk4.map((w, i) => [w.hz, i + 1]));
 export const placeOfId = new Map(hsk4.map((w, i) => [w.id, i + 1]));
 
