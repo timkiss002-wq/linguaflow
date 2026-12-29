@@ -1,5 +1,5 @@
 {
- "$comment": "Ghi từ content/zh/choice.txt bằng scripts/build-zh-choice.ts, đừng sửa tay.",
+ "$comment": "Ghi từ content/zh/choice.txt và choice5.txt bằng scripts/build-zh-choice.ts, đừng sửa tay.",
  "items": {
   "爱情": {
    "zh": "爷爷奶奶结婚五十年了。奶奶生病的时候，爷爷每天在医院照顾她。我想，这就是[爱情]。",
@@ -7200,6 +7200,3606 @@
     "没有买票"
    ],
    "why": "Số 8 là chỗ của mình, ông ấy số 9 ở bên cạnh."
+  },
+  "哎": {
+   "zh": "[哎]，你怎么还在这儿？会议十分钟以前就开始了，经理正在找你呢！",
+   "py": "āi, nǐ zěn me hái zài zhèr? huì yì shí fēn zhōng yǐ qián jiù kāi shǐ le, jīng lǐ zhèng zài zhǎo nǐ ne!",
+   "vi": "Ơ, sao bạn còn ở đây? Cuộc họp bắt đầu từ mười phút trước rồi, giám đốc đang tìm bạn đấy!",
+   "ask": "说话的人想让他：",
+   "right": "快去开会",
+   "wrong": [
+    "去找经理的办公室",
+    "在这儿等十分钟"
+   ],
+   "why": "Họp đã bắt đầu, giám đốc đang tìm → phải đến ngay."
+  },
+  "唉": {
+   "zh": "[唉]，准备了半年，结果还是差两分没通过，我真不知道该怎么告诉爸爸妈妈。",
+   "py": "ài, zhǔn bèi le bàn nián, jié guǒ hái shi chà liǎng fēn méi tōng guò, wǒ zhēn bù zhī dào gāi zěn me gào sù bà ba mā ma.",
+   "vi": "Haiz, chuẩn bị nửa năm mà vẫn thiếu hai điểm không đỗ, tôi thật không biết nói với bố mẹ thế nào.",
+   "ask": "说话的人现在的心情怎么样？",
+   "right": "很失望",
+   "wrong": [
+    "非常兴奋",
+    "十分轻松"
+   ],
+   "why": "Tiếng thở dài và thi trượt → thất vọng."
+  },
+  "爱护": {
+   "zh": "这些植物是同学们一起种的，请大家[爱护]它们，不要随便拿走叶子和花。",
+   "py": "zhè xiē zhí wù shì tóng xué men yì qǐ zhǒng de, qǐng dà jiā ài hù tā men, bú yào suí biàn ná zǒu yè zi hé huā.",
+   "vi": "Chỗ cây này do các bạn học sinh cùng trồng, mọi người hãy giữ gìn, đừng tuỳ tiện lấy lá và hoa.",
+   "ask": "这段话最可能写在哪儿？",
+   "right": "学校的花园里",
+   "wrong": [
+    "植物店的门口",
+    "森林的地图上"
+   ],
+   "why": "Cây do học sinh trồng, nhắc mọi người giữ gìn → vườn trường."
+  },
+  "爱惜": {
+   "zh": "奶奶特别[爱惜]东西，一双鞋穿了十年还像新的一样，她说东西坏了可以修理，不用马上扔。",
+   "py": "nǎi nai tè bié ài xī dōng xi, yì shuāng xié chuān le shí nián hái xiàng xīn de yí yàng, tā shuō dōng xi huài le kě yǐ xiū lǐ, bú yòng mǎ shàng rēng.",
+   "vi": "Bà rất quý đồ, một đôi giày đi mười năm vẫn như mới, bà nói đồ hỏng có thể sửa, không cần vứt ngay.",
+   "ask": "奶奶认为东西坏了应该：",
+   "right": "先想办法修理",
+   "wrong": [
+    "马上买新的",
+    "送给亲戚"
+   ],
+   "why": "Bà nói hỏng thì sửa, đừng vội vứt."
+  },
+  "爱心": {
+   "zh": "她是一个很有[爱心]的律师，经常免费帮助那些没有钱的人，大家都很尊重她。",
+   "py": "tā shì yí gè hěn yǒu ài xīn de lǜ shī, jīng cháng miǎn fèi bāng zhù nà xiē méi yǒu qián de rén, dà jiā dōu hěn zūn zhòng tā.",
+   "vi": "Cô ấy là luật sư rất có lòng, thường giúp miễn phí người không có tiền, ai cũng kính trọng.",
+   "ask": "关于这位律师，可以知道：",
+   "right": "帮穷人不收钱",
+   "wrong": [
+    "自己没有钱",
+    "只帮助朋友"
+   ],
+   "why": "免费帮助没有钱的人 → giúp người nghèo không lấy tiền."
+  },
+  "安装": {
+   "zh": "空调已经送到了，不过[安装]的师傅明天上午才能来，今天晚上我们只好再热一晚上了。",
+   "py": "kōng tiáo yǐ jīng sòng dào le, bú guò ān zhuāng de shī fu míng tiān shàng wǔ cái néng lái, jīn tiān wǎn shang wǒ men zhǐ hǎo zài rè yì wǎn shang le.",
+   "vi": "Điều hoà đã giao tới rồi, nhưng sáng mai thợ lắp mới đến được, tối nay chúng ta đành chịu nóng thêm một đêm.",
+   "ask": "他们今天为什么不能用空调？",
+   "right": "师傅还没来",
+   "wrong": [
+    "空调送错地方了",
+    "晚上不允许开空调"
+   ],
+   "why": "Máy có rồi nhưng mai thợ mới đến lắp."
+  },
+  "岸": {
+   "zh": "船离[岸]越来越远，家人站在那儿一直看着她，她哭了，不知道什么时候才能再见到他们。",
+   "py": "chuán lí àn yuè lái yuè yuǎn, jiā rén zhàn zài nàr yì zhí kàn zhe tā, tā kū le, bù zhī dào shén me shí hou cái néng zài jiàn dào tā men.",
+   "vi": "Thuyền ngày càng xa bờ, người nhà đứng đó nhìn theo mãi, cô khóc, không biết bao giờ mới gặp lại họ.",
+   "ask": "她为什么哭？",
+   "right": "要离开家人了",
+   "wrong": [
+    "害怕坐船",
+    "家人批评了她"
+   ],
+   "why": "Thuyền rời bờ, chưa biết ngày gặp lại → buồn vì xa nhà."
+  },
+  "暗": {
+   "zh": "这个房间的灯太[暗]了，看书对眼睛不好，你把桌子搬到窗户旁边吧，那儿有阳光。",
+   "py": "zhè ge fáng jiān de dēng tài àn le, kàn shū duì yǎn jing bù hǎo, nǐ bǎ zhuō zi bān dào chuāng hù páng biān ba, nàr yǒu yáng guāng.",
+   "vi": "Đèn phòng này tối quá, đọc sách hại mắt, bạn chuyển bàn ra cạnh cửa sổ đi, ở đó có nắng.",
+   "ask": "说话的人建议他：",
+   "right": "换个地方看书",
+   "wrong": [
+    "把窗户关上",
+    "买一张新桌子"
+   ],
+   "why": "Chuyển bàn ra chỗ sáng để đọc."
+  },
+  "熬夜": {
+   "zh": "为了看比赛，他这几天每天都[熬夜]，结果昨天开会的时候竟然睡着了，经理很不高兴。",
+   "py": "wèi le kàn bǐ sài, tā zhè jǐ tiān měi tiān dōu áo yè, jié guǒ zuó tiān kāi huì de shí hou jìng rán shuì zháo le, jīng lǐ hěn bù gāo xìng.",
+   "vi": "Để xem thi đấu, mấy hôm nay ngày nào anh ấy cũng thức khuya, kết quả hôm qua ngủ gật lúc họp, giám đốc rất không vui.",
+   "ask": "经理为什么不高兴？",
+   "right": "他开会的时候睡觉",
+   "wrong": [
+    "他没去看比赛",
+    "他总是批评同事"
+   ],
+   "why": "Thức khuya xem thi đấu nên ngủ gật trong giờ họp."
+  },
+  "把握": {
+   "zh": "这次机会非常好，很多人想要都没有。你一定要好好[把握]，不要等机会没了才后悔。",
+   "py": "zhè cì jī huì fēi cháng hǎo, hěn duō rén xiǎng yào dōu méi yǒu. nǐ yí dìng yào hǎo hǎo bǎ wò, bú yào děng jī huì méi le cái hòu huǐ.",
+   "vi": "Cơ hội lần này rất hiếm, nhiều người muốn mà không có. Bạn nhất định phải nắm lấy, đừng đợi mất rồi mới hối hận.",
+   "ask": "说话的人的意思是：",
+   "right": "别浪费这个机会",
+   "wrong": [
+    "机会以后还会有",
+    "他已经后悔了"
+   ],
+   "why": "Cơ hội hiếm, phải nắm lấy → đừng bỏ phí."
+  },
+  "摆": {
+   "zh": "客人快到了，你把水果和饼干[摆]在桌子上，再放几个干净的杯子，我去厨房看看汤好了没有。",
+   "py": "kè rén kuài dào le, nǐ bǎ shuǐ guǒ hé bǐng gān bǎi zài zhuō zi shàng, zài fàng jǐ gè gān jìng de bēi zi, wǒ qù chú fáng kàn kàn tāng hǎo le méi yǒu.",
+   "vi": "Khách sắp đến rồi, bạn bày hoa quả và bánh quy lên bàn, đặt thêm mấy cái cốc sạch, tôi vào bếp xem canh được chưa.",
+   "ask": "他们正在做什么？",
+   "right": "准备请客人吃饭",
+   "wrong": [
+    "在饭馆点菜",
+    "打扫教室"
+   ],
+   "why": "Bày đồ ăn, nấu canh trước khi khách đến."
+  },
+  "办理": {
+   "zh": "先生，[办理]签证需要护照、照片和工作证明，您还少一张照片，请准备好以后再来。",
+   "py": "xiān sheng, bàn lǐ qiān zhèng xū yào hù zhào, zhào piàn hé gōng zuò zhèng míng, nín hái shǎo yì zhāng zhào piàn, qǐng zhǔn bèi hǎo yǐ hòu zài lái.",
+   "vi": "Thưa anh, làm visa cần hộ chiếu, ảnh và giấy xác nhận công tác, anh còn thiếu một tấm ảnh, chuẩn bị đủ rồi mời anh quay lại.",
+   "ask": "这位先生今天为什么没办成签证？",
+   "right": "材料不全",
+   "wrong": [
+    "来得太晚了",
+    "护照丢了"
+   ],
+   "why": "Thiếu một tấm ảnh → giấy tờ chưa đủ."
+  },
+  "傍晚": {
+   "zh": "夏天的[傍晚]，太阳快要下山了，没有白天那么热，很多人吃完饭就到河边散步。",
+   "py": "xià tiān de bàng wǎn, tài yang kuài yào xià shān le, méi yǒu bái tiān nà me rè, hěn duō rén chī wán fàn jiù dào hé biān sàn bù.",
+   "vi": "Chiều tối mùa hè, mặt trời sắp lặn, không nóng như ban ngày, nhiều người ăn xong là ra bờ sông đi dạo.",
+   "ask": "人们为什么这个时候去河边？",
+   "right": "比较凉快",
+   "wrong": [
+    "可以游泳",
+    "人比较少"
+   ],
+   "why": "Mặt trời sắp lặn, đỡ nóng hơn ban ngày."
+  },
+  "包裹": {
+   "zh": "邮局的人打来电话，说有我一个从国外寄来的[包裹]，让我带着护照去取，我猜是姐姐寄的生日礼物。",
+   "py": "yóu jú de rén dǎ lái diàn huà, shuō yǒu wǒ yí gè cóng guó wài jì lái de bāo guǒ, ràng wǒ dài zhe hù zhào qù qǔ, wǒ cāi shì jiě jie jì de shēng rì lǐ wù.",
+   "vi": "Bưu điện gọi điện nói có một bưu kiện từ nước ngoài gửi cho tôi, bảo tôi mang hộ chiếu đến lấy, tôi đoán là quà sinh nhật chị gửi.",
+   "ask": "说话的人要去邮局做什么？",
+   "right": "拿东西",
+   "wrong": [
+    "寄礼物",
+    "办护照"
+   ],
+   "why": "Có bưu kiện gửi đến → đi lấy."
+  },
+  "包含": {
+   "zh": "这个数学题看着简单，其实[包含]了很多知识，如果只记住答案，换一个数字你就不会做了。",
+   "py": "zhè ge shù xué tí kàn zhe jiǎn dān, qí shí bāo hán le hěn duō zhī shi, rú guǒ zhǐ jì zhù dá àn, huàn yí gè shù zì nǐ jiù bú huì zuò le.",
+   "vi": "Bài toán này trông đơn giản nhưng thật ra bao hàm nhiều kiến thức, nếu chỉ nhớ đáp án thì đổi một con số là bạn không làm được.",
+   "ask": "说话的人认为学数学要：",
+   "right": "真正弄懂",
+   "wrong": [
+    "记住所有答案",
+    "多换几个老师"
+   ],
+   "why": "Chỉ nhớ đáp án thì đổi số là bí → phải hiểu thật."
+  },
+  "包括": {
+   "zh": "旅行一共三千元，[包括]机票、酒店和早饭，不过午饭和晚饭要自己花钱。",
+   "py": "lǚ xíng yí gòng sān qiān yuán, bāo kuò jī piào, jiǔ diàn hé zǎo fàn, bú guò wǔ fàn hé wǎn fàn yào zì jǐ huā qián.",
+   "vi": "Chuyến du lịch tổng cộng 3000 tệ, bao gồm vé máy bay, khách sạn và bữa sáng, nhưng bữa trưa và tối phải tự trả.",
+   "ask": "参加这次旅行的人还要花什么钱？",
+   "right": "晚饭的钱",
+   "wrong": [
+    "机票的钱",
+    "酒店的钱"
+   ],
+   "why": "Vé, khách sạn, bữa sáng đã tính trong 3000 tệ."
+  },
+  "薄": {
+   "zh": "北方的冬天你可能不太了解，这么[薄]的大衣是不行的，至少要再买一件厚的，否则一出门就会感冒。",
+   "py": "běi fāng de dōng tiān nǐ kě néng bú tài liǎo jiě, zhè me báo de dà yī shì bù xíng de, zhì shǎo yào zài mǎi yí jiàn hòu de, fǒu zé yì chū mén jiù huì gǎn mào.",
+   "vi": "Mùa đông miền Bắc có thể bạn chưa biết rõ, áo khoác mỏng thế này không được đâu, ít nhất phải mua thêm cái dày, không thì ra cửa là cảm.",
+   "ask": "说话的人担心他：",
+   "right": "穿得太少",
+   "wrong": [
+    "钱不够",
+    "不喜欢北方"
+   ],
+   "why": "Áo mỏng mà đi miền Bắc mùa đông."
+  },
+  "宝贝": {
+   "zh": "小猫是我们全家的[宝贝]，爷爷给它买好吃的，妈妈每天给它洗脸，连最怕动物的爸爸也喜欢抱着它。",
+   "py": "xiǎo māo shì wǒ men quán jiā de bǎo bèi, yé ye gěi tā mǎi hǎo chī de, mā ma měi tiān gěi tā xǐ liǎn, lián zuì pà dòng wù de bà ba yě xǐ huan bào zhe tā.",
+   "vi": "Con mèo nhỏ là cục cưng của cả nhà, ông mua đồ ngon cho nó, mẹ ngày nào cũng rửa mặt cho nó, đến bố vốn sợ động vật nhất cũng thích bế nó.",
+   "ask": "关于爸爸，可以知道：",
+   "right": "本来害怕动物",
+   "wrong": [
+    "每天给猫洗脸",
+    "不让家里养猫"
+   ],
+   "why": "连最怕动物的爸爸 → vốn sợ động vật."
+  },
+  "宝贵": {
+   "zh": "年轻时的时间是最[宝贵]的，钱没有了可以再赚，时间过去了，就再也回不来了。",
+   "py": "nián qīng shí de shí jiān shì zuì bǎo guì de, qián méi yǒu le kě yǐ zài zhuàn, shí jiān guò qù le, jiù zài yě huí bù lái le.",
+   "vi": "Thời gian lúc trẻ là quý giá nhất, tiền hết có thể kiếm lại, thời gian qua rồi thì không bao giờ trở lại.",
+   "ask": "这段话告诉年轻人要：",
+   "right": "不浪费时间",
+   "wrong": [
+    "多赚钱",
+    "早一点儿结婚"
+   ],
+   "why": "Thời gian qua là mất → đừng phí."
+  },
+  "保持": {
+   "zh": "他今年六十五岁了，还能跑十公里。他说，[保持]健康的方法很简单：少吃一点儿，多动一点儿。",
+   "py": "tā jīn nián liù shí wǔ suì le, hái néng pǎo shí gōng lǐ. tā shuō, bǎo chí jiàn kāng de fāng fǎ hěn jiǎn dān: shǎo chī yì diǎnr, duō dòng yì diǎnr.",
+   "vi": "Ông năm nay 65 tuổi vẫn chạy được 10 km. Ông nói cách giữ sức khoẻ rất đơn giản: ăn ít một chút, vận động nhiều một chút.",
+   "ask": "他认为怎样才能身体好？",
+   "right": "多运动",
+   "wrong": [
+    "多吃水果",
+    "早睡早起"
+   ],
+   "why": "多动一点儿 = vận động nhiều."
+  },
+  "保留": {
+   "zh": "这张桌子是爷爷留给我们的，搬家的时候，别的旧家具都卖了，只有它我们[保留]了下来。",
+   "py": "zhè zhāng zhuō zi shì yé ye liú gěi wǒ men de, bān jiā de shí hou, bié de jiù jiā jù dōu mài le, zhǐ yǒu tā wǒ men bǎo liú le xià lai.",
+   "vi": "Cái bàn này là ông để lại cho chúng tôi, lúc chuyển nhà, đồ cũ khác đều bán hết, chỉ giữ lại nó.",
+   "ask": "他们为什么没有卖这张桌子？",
+   "right": "是爷爷用过的",
+   "wrong": [
+    "太旧了，卖不出去",
+    "刚买不久"
+   ],
+   "why": "Ông để lại nên giữ làm kỷ niệm."
+  },
+  "保险": {
+   "zh": "他开车时不小心弄坏了别的车，还好他买过[保险]，修理的钱都由保险公司来出，他自己一分钱也没花。",
+   "py": "tā kāi chē shí bù xiǎo xīn nòng huài le bié de chē, hái hǎo tā mǎi guò bǎo xiǎn, xiū lǐ de qián dōu yóu bǎo xiǎn gōng sī lái chū, tā zì jǐ yì fēn qián yě méi huā.",
+   "vi": "Lúc lái xe anh ấy lỡ va hỏng xe khác, may mà đã mua bảo hiểm, tiền sửa do công ty bảo hiểm trả hết, anh không mất xu nào.",
+   "ask": "修理车的钱是谁出的？",
+   "right": "保险公司",
+   "wrong": [
+    "他自己",
+    "别的车的司机"
+   ],
+   "why": "由保险公司来出 → công ty bảo hiểm trả."
+  },
+  "报到": {
+   "zh": "新学生请注意：九月一号上午八点到十一点在体育馆[报到]，请带好通知书和两张照片。",
+   "py": "xīn xué sheng qǐng zhù yì: jiǔ yuè yī hào shàng wǔ bā diǎn dào shí yī diǎn zài tǐ yù guǎn bào dào, qǐng dài hǎo tōng zhī shū hé liǎng zhāng zhào piàn.",
+   "vi": "Học sinh mới chú ý: 8 đến 11 giờ sáng ngày 1 tháng 9 làm thủ tục nhập học tại nhà thi đấu, xin mang theo giấy báo và hai tấm ảnh.",
+   "ask": "根据这段话，新学生那天：",
+   "right": "不能下午去",
+   "wrong": [
+    "不用带照片",
+    "要去教室"
+   ],
+   "why": "Chỉ làm từ 8 đến 11 giờ sáng → chiều không được."
+  },
+  "报道": {
+   "zh": "昨天的电视新闻[报道]了我们学校的张师傅，他二十年来一直免费给学生修理自行车，大家都很感动。",
+   "py": "zuó tiān de diàn shì xīn wén bào dào le wǒ men xué xiào de zhāng shī fu, tā èr shí nián lái yì zhí miǎn fèi gěi xué sheng xiū lǐ zì xíng chē, dà jiā dōu hěn gǎn dòng.",
+   "vi": "Bản tin tivi hôm qua đưa tin về bác Trương ở trường tôi, 20 năm nay bác luôn sửa xe đạp miễn phí cho học sinh, ai cũng cảm động.",
+   "ask": "张师傅为什么上了新闻？",
+   "right": "一直帮助学生",
+   "wrong": [
+    "赢了自行车比赛",
+    "要离开学校了"
+   ],
+   "why": "Sửa xe miễn phí 20 năm cho học sinh."
+  },
+  "报告": {
+   "zh": "经理让我下周一以前把上半年的工作情况写成一份[报告]，可是材料还没整理好，恐怕周末又要加班了。",
+   "py": "jīng lǐ ràng wǒ xià zhōu yī yǐ qián bǎ shàng bàn nián de gōng zuò qíng kuàng xiě chéng yí fèn bào gào, kě shì cái liào hái méi zhěng lǐ hǎo, kǒng pà zhōu mò yòu yào jiā bān le.",
+   "vi": "Giám đốc bảo tôi trước thứ hai tuần sau viết tình hình công việc nửa đầu năm thành một báo cáo, nhưng tài liệu còn chưa sắp xếp, xem ra cuối tuần lại phải tăng ca.",
+   "ask": "说话的人周末可能要：",
+   "right": "写报告",
+   "wrong": [
+    "去旅行",
+    "见经理"
+   ],
+   "why": "Hạn là thứ hai mà chưa xong tài liệu → cuối tuần phải viết."
+  },
+  "报社": {
+   "zh": "她大学学的是新闻专业，毕业以后进了一家[报社]工作，常常晚上还在写文章，因为报纸第二天早上就要卖。",
+   "py": "tā dà xué xué de shì xīn wén zhuān yè, bì yè yǐ hòu jìn le yì jiā bào shè gōng zuò, cháng cháng wǎn shang hái zài xiě wén zhāng, yīn wèi bào zhǐ dì èr tiān zǎo shang jiù yào mài.",
+   "vi": "Cô ấy học đại học chuyên ngành báo chí, tốt nghiệp vào làm ở một toà soạn, tối hay còn viết bài vì sáng hôm sau báo đã bán.",
+   "ask": "她最可能是一位：",
+   "right": "记者",
+   "wrong": [
+    "售货员",
+    "演员"
+   ],
+   "why": "Viết bài cho báo → phóng viên."
+  },
+  "抱怨": {
+   "zh": "他总是[抱怨]工作太累、工资太低，但是朋友给他介绍新工作，他又说不想离开现在的公司。",
+   "py": "tā zǒng shì bào yuàn gōng zuò tài lèi, gōng zī tài dī, dàn shì péng you gěi tā jiè shào xīn gōng zuò, tā yòu shuō bù xiǎng lí kāi xiàn zài de gōng sī.",
+   "vi": "Anh ấy cứ than công việc mệt, lương thấp, nhưng bạn giới thiệu việc mới thì anh lại nói không muốn rời công ty hiện tại.",
+   "ask": "关于他，可以知道：",
+   "right": "没打算换工作",
+   "wrong": [
+    "对工作很满意",
+    "已经离开公司了"
+   ],
+   "why": "不想离开现在的公司 → không định đổi việc."
+  },
+  "背": {
+   "zh": "这篇课文太长了，我读了一个晚上，还是[背]不下来，明天老师要一个一个地检查，怎么办呢？",
+   "py": "zhè piān kè wén tài cháng le, wǒ dú le yí gè wǎn shang, hái shi bèi bú xià lai, míng tiān lǎo shī yào yí gè yi gè de jiǎn chá, zěn me bàn ne?",
+   "vi": "Bài khoá này dài quá, tôi đọc cả tối vẫn chưa học thuộc được, mai cô kiểm tra từng người, làm sao đây?",
+   "ask": "说话的人担心什么？",
+   "right": "明天说不出课文",
+   "wrong": [
+    "没有写作业",
+    "听不懂老师的话"
+   ],
+   "why": "Chưa thuộc bài mà mai bị kiểm tra."
+  },
+  "悲观": {
+   "zh": "医生让他别太[悲观]，说这种病只要按时吃药，注意休息，大部分病人半年就能好。",
+   "py": "yī shēng ràng tā bié tài bēi guān, shuō zhè zhǒng bìng zhǐ yào àn shí chī yào, zhù yì xiū xi, dà bù fen bìng rén bàn nián jiù néng hǎo.",
+   "vi": "Bác sĩ bảo anh ấy đừng bi quan quá, nói bệnh này chỉ cần uống thuốc đúng giờ, chú ý nghỉ ngơi, phần lớn bệnh nhân nửa năm là khỏi.",
+   "ask": "医生认为他的病：",
+   "right": "不太严重",
+   "wrong": [
+    "没有办法了",
+    "只需要休息"
+   ],
+   "why": "Nửa năm là khỏi, nhưng phải uống thuốc chứ không chỉ nghỉ."
+  },
+  "背景": {
+   "zh": "要真正看懂这本小说，你得先了解它的历史[背景]。书里写的是一百年前的事，那时候的生活和现在完全不同。",
+   "py": "yào zhēn zhèng kàn dǒng zhè běn xiǎo shuō, nǐ děi xiān liǎo jiě tā de lì shǐ bèi jǐng. shū lǐ xiě de shì yì bǎi nián qián de shì, nà shí hou de shēng huó hé xiàn zài wán quán bù tóng.",
+   "vi": "Muốn thật sự hiểu cuốn tiểu thuyết này, bạn phải tìm hiểu bối cảnh lịch sử của nó trước. Sách viết chuyện trăm năm trước, cuộc sống lúc đó hoàn toàn khác bây giờ.",
+   "ask": "说话的人建议他先：",
+   "right": "学一点儿历史",
+   "wrong": [
+    "写一本小说",
+    "看别的书"
+   ],
+   "why": "Phải hiểu bối cảnh lịch sử trước."
+  },
+  "被子": {
+   "zh": "今天阳光真好，我把[被子]拿到外面放了一会儿，晚上睡觉的时候又暖和又舒服。",
+   "py": "jīn tiān yáng guāng zhēn hǎo, wǒ bǎ bèi zi ná dào wài miàn fàng le yī huìr, wǎn shang shuì jiào de shí hou yòu nuǎn huo yòu shū fu.",
+   "vi": "Hôm nay nắng đẹp quá, tôi mang chăn ra ngoài để một lúc, tối ngủ vừa ấm vừa dễ chịu.",
+   "ask": "说话的人为什么把被子拿出去？",
+   "right": "外面有太阳",
+   "wrong": [
+    "被子洗坏了",
+    "房间里没地方放"
+   ],
+   "why": "Nắng đẹp nên đem chăn ra phơi."
+  },
+  "本科": {
+   "zh": "他[本科]学的是经济，但是更喜欢法律，所以毕业后又考上了法律专业的硕士。",
+   "py": "tā běn kē xué de shì jīng jì, dàn shì gèng xǐ huan fǎ lǜ, suǒ yǐ bì yè hòu yòu kǎo shàng le fǎ lǜ zhuān yè de shuò shì.",
+   "vi": "Đại học anh ấy học kinh tế nhưng hứng thú với luật hơn, nên tốt nghiệp xong lại thi đỗ thạc sĩ ngành luật.",
+   "ask": "他读硕士的时候学的是：",
+   "right": "法律",
+   "wrong": [
+    "经济",
+    "历史"
+   ],
+   "why": "Đại học là kinh tế, thạc sĩ là luật."
+  },
+  "本领": {
+   "zh": "那位师傅真有[本领]，再旧的自行车到了他手里，半个小时就跟新的一样，所以附近的人都来找他。",
+   "py": "nà wèi shī fu zhēn yǒu běn lǐng, zài jiù de zì xíng chē dào le tā shǒu lǐ, bàn gè xiǎo shí jiù gēn xīn de yí yàng, suǒ yǐ fù jìn de rén dōu lái zhǎo tā.",
+   "vi": "Bác thợ đó tài thật, xe đạp cũ mấy vào tay bác, nửa tiếng là như mới, nên người quanh đây đều tìm bác.",
+   "ask": "附近的人为什么都找他？",
+   "right": "技术好",
+   "wrong": [
+    "价格低",
+    "态度热情"
+   ],
+   "why": "Xe cũ thành như mới → tay nghề giỏi."
+  },
+  "本质": {
+   "zh": "广告上说这种药能让人一个星期瘦十公斤，但是从[本质]上看，它就是普通的糖，对减肥没有任何作用。",
+   "py": "guǎng gào shàng shuō zhè zhǒng yào néng ràng rén yí gè xīng qī shòu shí gōng jīn, dàn shì cóng běn zhì shàng kàn, tā jiù shì pǔ tōng de táng, duì jiǎn féi méi yǒu rèn hé zuò yòng.",
+   "vi": "Quảng cáo nói thuốc này giúp người ta gầy 10 cân một tuần, nhưng về bản chất nó chỉ là đường thường, chẳng có tác dụng gì với giảm cân.",
+   "ask": "说话的人想告诉我们：",
+   "right": "广告不能全信",
+   "wrong": [
+    "糖能减肥",
+    "药要按时吃"
+   ],
+   "why": "Quảng cáo nói quá, thật ra chỉ là đường."
+  },
+  "比例": {
+   "zh": "我们公司男女的[比例]是三比一，一共有四十个人，所以每次表演节目，女同事总是最辛苦。",
+   "py": "wǒ men gōng sī nán nǚ de bǐ lì shì sān bǐ yī, yí gòng yǒu sì shí gè rén, suǒ yǐ měi cì biǎo yǎn jié mù, nǚ tóng shì zǒng shì zuì xīn kǔ.",
+   "vi": "Công ty tôi tỉ lệ nam nữ là ba trên một, tổng cộng 40 người, nên lần nào biểu diễn văn nghệ, đồng nghiệp nữ cũng vất vả nhất.",
+   "ask": "这家公司有多少位女同事？",
+   "right": "十位",
+   "wrong": [
+    "三十位",
+    "四十位"
+   ],
+   "why": "3 : 1 trong 40 người → 30 nam, 10 nữ."
+  },
+  "彼此": {
+   "zh": "他们结婚三十年了，非常了解[彼此]，有时候一个人还没说话，妻子或者丈夫就知道他想要什么了。",
+   "py": "tā men jié hūn sān shí nián le, fēi cháng liǎo jiě bǐ cǐ, yǒu shí hou yí gè rén hái méi shuō huà, qī zi huò zhě zhàng fu jiù zhī dào tā xiǎng yào shén me le.",
+   "vi": "Họ cưới nhau 30 năm, rất hiểu nhau, có khi người này chưa nói, người kia đã biết muốn gì.",
+   "ask": "关于他们俩，可以知道：",
+   "right": "感情很深",
+   "wrong": [
+    "很少说话",
+    "常常误会"
+   ],
+   "why": "Hiểu nhau tới mức chưa nói đã biết."
+  },
+  "必然": {
+   "zh": "他每天只睡四个小时，饭也不按时吃，生病是[必然]的，一点儿都不奇怪。",
+   "py": "tā měi tiān zhǐ shuì sì gè xiǎo shí, fàn yě bú àn shí chī, shēng bìng shì bì rán de, yì diǎnr dōu bù qí guài.",
+   "vi": "Anh ấy mỗi ngày chỉ ngủ bốn tiếng, ăn cũng không đúng bữa, ốm là chuyện tất nhiên, chẳng có gì lạ.",
+   "ask": "他生病的原因是：",
+   "right": "生活习惯不好",
+   "wrong": [
+    "吃了坏的东西",
+    "天气太冷"
+   ],
+   "why": "Thiếu ngủ, bỏ bữa → thói quen xấu."
+  },
+  "必要": {
+   "zh": "第一次去朋友家，没有[必要]送太贵的礼物，带一些水果就可以了，否则他会不敢接受。",
+   "py": "dì yī cì qù péng you jiā, méi yǒu bì yào sòng tài guì de lǐ wù, dài yì xiē shuǐ guǒ jiù kě yǐ le, fǒu zé tā huì bù gǎn jiē shòu.",
+   "vi": "Lần đầu đến nhà bạn không cần tặng quà quá đắt, mang ít hoa quả là được, nếu không bạn ấy ngại không dám nhận.",
+   "ask": "说话的人认为去朋友家应该：",
+   "right": "带普通的礼物",
+   "wrong": [
+    "什么都不带",
+    "送贵的东西"
+   ],
+   "why": "Mang ít hoa quả là đủ."
+  },
+  "避免": {
+   "zh": "为了[避免]堵车，他每天六点半就出门，虽然起得早，但是二十分钟就能到公司。",
+   "py": "wèi le bì miǎn dǔ chē, tā měi tiān liù diǎn bàn jiù chū mén, suī rán qǐ de zǎo, dàn shì èr shí fēn zhōng jiù néng dào gōng sī.",
+   "vi": "Để tránh tắc đường, ngày nào anh ấy cũng ra khỏi nhà lúc sáu rưỡi, tuy dậy sớm nhưng 20 phút là tới công ty.",
+   "ask": "他为什么这么早出门？",
+   "right": "那时候路上车少",
+   "wrong": [
+    "公司七点上班",
+    "想在路上锻炼"
+   ],
+   "why": "Đi sớm để khỏi gặp tắc đường."
+  },
+  "编辑": {
+   "zh": "小说写完了，不过[编辑]看了以后说，第二部分太长，让她减少五千字，下个月再交。",
+   "py": "xiǎo shuō xiě wán le, bú guò biān jí kàn le yǐ hòu shuō, dì èr bù fen tài cháng, ràng tā jiǎn shǎo wǔ qiān zì, xià gè yuè zài jiāo.",
+   "vi": "Truyện viết xong rồi, nhưng biên tập viên đọc xong bảo phần hai dài quá, bảo cô bớt 5000 chữ, tháng sau nộp lại.",
+   "ask": "她现在需要做什么？",
+   "right": "改小说",
+   "wrong": [
+    "再写一本",
+    "找别的编辑"
+   ],
+   "why": "Phần hai quá dài, phải cắt 5000 chữ."
+  },
+  "鞭炮": {
+   "zh": "以前春节到处都能听到[鞭炮]的声音，现在为了保护环境，很多城市都不允许放了，街上安静多了。",
+   "py": "yǐ qián Chūn jié dào chù dōu néng tīng dào biān pào de shēng yīn, xiàn zài wèi le bǎo hù huán jìng, hěn duō chéng shì dōu bù yǔn xǔ fàng le, jiē shàng ān jìng duō le.",
+   "vi": "Trước đây Tết đâu cũng nghe tiếng pháo, giờ để bảo vệ môi trường, nhiều thành phố không cho đốt nữa, phố yên tĩnh hơn nhiều.",
+   "ask": "现在的春节为什么比以前安静？",
+   "right": "不让放鞭炮了",
+   "wrong": [
+    "街上没有人了",
+    "大家都去旅行了"
+   ],
+   "why": "Nhiều thành phố cấm đốt pháo."
+  },
+  "便": {
+   "zh": "他听说母亲住院了，放下电话[便]跑出了办公室，连大衣都忘了穿。",
+   "py": "tā tīng shuō mǔ qīn zhù yuàn le, fàng xià diàn huà biàn pǎo chū le bàn gōng shì, lián dà yī dōu wàng le chuān.",
+   "vi": "Anh ấy nghe tin mẹ nhập viện, đặt điện thoại xuống liền chạy ra khỏi văn phòng, đến áo khoác cũng quên mặc.",
+   "ask": "他当时：",
+   "right": "非常着急",
+   "wrong": [
+    "觉得很热",
+    "不想工作"
+   ],
+   "why": "Vội tới mức quên cả áo."
+  },
+  "辩论": {
+   "zh": "昨天的[辩论]很精彩，一边认为孩子应该早一点儿用手机，一边非常反对，两边都不愿意输。",
+   "py": "zuó tiān de biàn lùn hěn jīng cǎi, yì biān rèn wéi hái zi yīng gāi zǎo yì diǎnr yòng shǒu jī, yì biān fēi cháng fǎn duì, liǎng bian dōu bú yuàn yì shū.",
+   "vi": "Buổi tranh biện hôm qua rất hay, một bên cho rằng trẻ nên dùng điện thoại sớm, bên kia kiên quyết phản đối, hai bên đều không muốn thua.",
+   "ask": "昨天两边讨论的是：",
+   "right": "孩子该不该用手机",
+   "wrong": [
+    "手机的价格",
+    "怎么教育老人"
+   ],
+   "why": "Một bên đồng ý, một bên phản đối chuyện trẻ dùng điện thoại."
+  },
+  "标点": {
+   "zh": "这篇文章的内容不错，就是有几个地方[标点]用错了，这儿应该用问号，你用了句号，改一下儿吧。",
+   "py": "zhè piān wén zhāng de nèi róng bú cuò, jiù shì yǒu jǐ gè dì fāng biāo diǎn yòng cuò le, zhèr yīng gāi yòng wèn hào, nǐ yòng le jù hào, gǎi yí xiàr ba.",
+   "vi": "Nội dung bài viết này khá, chỉ là mấy chỗ dùng sai dấu câu, chỗ này phải dùng dấu hỏi mà em dùng dấu chấm, sửa lại đi.",
+   "ask": "关于这篇文章，可以知道：",
+   "right": "写得还可以",
+   "wrong": [
+    "内容要重写",
+    "词语用错了很多"
+   ],
+   "why": "Nội dung khá, chỉ sai dấu câu."
+  },
+  "标志": {
+   "zh": "看到前面那个红色的[标志]了吗？意思是这里不能停车，我们再向前走走，找找停车场吧。",
+   "py": "kàn dào qián miàn nà ge hóng sè de biāo zhì le ma? yì si shì zhè lǐ bù néng tíng chē, wǒ men zài xiàng qián zǒu zǒu, zhǎo zhǎo tíng chē chǎng ba.",
+   "vi": "Thấy cái biển đỏ phía trước không? Nghĩa là ở đây không được đỗ xe, mình đi tiếp tìm bãi đỗ nhé.",
+   "ask": "他们现在想做什么？",
+   "right": "找地方停车",
+   "wrong": [
+    "下车买东西",
+    "给车加油"
+   ],
+   "why": "Biển cấm đỗ nên phải tìm bãi đỗ khác."
+  },
+  "表达": {
+   "zh": "他不太会用语言[表达]感情，从来没对妻子说过“我爱你”，但是每天早上都会为她做好早饭。",
+   "py": "tā bú tài huì yòng yǔ yán biǎo dá gǎn qíng, cóng lái méi duì qī zi shuō guò\"wǒ ài nǐ\", dàn shì měi tiān zǎo shang dōu huì wèi tā zuò hǎo zǎo fàn.",
+   "vi": "Anh ấy không giỏi diễn đạt tình cảm bằng lời, chưa từng nói \"anh yêu em\" với vợ, nhưng sáng nào cũng nấu bữa sáng cho cô.",
+   "ask": "关于他，可以知道：",
+   "right": "很爱妻子",
+   "wrong": [
+    "不会做饭",
+    "常常说“我爱你”"
+   ],
+   "why": "Không nói ra nhưng thể hiện bằng việc làm."
+  },
+  "表面": {
+   "zh": "他[表面]上很冷静，说话也很慢，其实心里紧张极了，手上都是汗。",
+   "py": "tā biǎo miàn shàng hěn lěng jìng, shuō huà yě hěn màn, qí shí xīn li jǐn zhāng jí le, shǒu shàng dōu shì hàn.",
+   "vi": "Bề ngoài anh ấy rất bình tĩnh, nói cũng chậm rãi, thật ra trong lòng căng thẳng vô cùng, tay đầy mồ hôi.",
+   "ask": "他的手上为什么有汗？",
+   "right": "太紧张",
+   "wrong": [
+    "天气太热",
+    "刚做完运动"
+   ],
+   "why": "Chỉ bình tĩnh bên ngoài."
+  },
+  "表明": {
+   "zh": "调查[表明]，每天笑三次以上的人更少生病，所以医生建议大家多跟幽默的朋友在一起。",
+   "py": "diào chá biǎo míng, měi tiān xiào sān cì yǐ shàng de rén gèng shǎo shēng bìng, suǒ yǐ yī shēng jiàn yì dà jiā duō gēn yōu mò de péng you zài yì qǐ.",
+   "vi": "Khảo sát cho thấy người cười trên ba lần mỗi ngày ít ốm hơn, nên bác sĩ khuyên mọi người ở bên bạn bè hài hước nhiều hơn.",
+   "ask": "根据这段话，经常笑：",
+   "right": "对身体好",
+   "wrong": [
+    "会让人很累",
+    "不太礼貌"
+   ],
+   "why": "Hay cười → ít ốm."
+  },
+  "表情": {
+   "zh": "老师一看他的[表情]，就知道他又没写作业：脸红红的，眼睛一直看着地上。",
+   "py": "lǎo shī yí kàn tā de biǎo qíng, jiù zhī dào tā yòu méi xiě zuò yè: liǎn hóng hóng de, yǎn jing yì zhí kàn zhe dì shang.",
+   "vi": "Cô vừa nhìn nét mặt cậu ấy là biết lại chưa làm bài: mặt đỏ bừng, mắt cứ nhìn xuống đất.",
+   "ask": "他为什么不敢看老师？",
+   "right": "没完成作业",
+   "wrong": [
+    "眼睛不舒服",
+    "东西掉在地上了"
+   ],
+   "why": "Chưa làm bài nên ngại."
+  },
+  "表现": {
+   "zh": "他来公司才三个月，但是[表现]很优秀，经理打算下个月给他加工资。",
+   "py": "tā lái gōng sī cái sān gè yuè, dàn shì biǎo xiàn hěn yōu xiù, jīng lǐ dǎ suàn xià gè yuè gěi tā jiā gōng zī.",
+   "vi": "Anh ấy vào công ty mới ba tháng nhưng thể hiện rất xuất sắc, giám đốc định tháng sau tăng lương cho anh.",
+   "ask": "下个月他可能：",
+   "right": "赚得更多",
+   "wrong": [
+    "离开公司",
+    "当上经理"
+   ],
+   "why": "Sắp được tăng lương."
+  },
+  "冰淇淋": {
+   "zh": "弟弟吃了三个[冰淇淋]，晚上肚子疼得厉害，妈妈只好带他去医院打针。",
+   "py": "dì di chī le sān gè bīng qí lín, wǎn shang dù zi téng de lì hài, mā ma zhǐ hǎo dài tā qù yī yuàn dǎ zhēn.",
+   "vi": "Em trai ăn ba cây kem, tối đau bụng dữ dội, mẹ đành đưa em đi bệnh viện tiêm.",
+   "ask": "弟弟为什么去医院？",
+   "right": "凉的东西吃多了",
+   "wrong": [
+    "晚饭没有吃饱",
+    "不小心感冒了"
+   ],
+   "why": "Ba cây kem → ăn quá nhiều đồ lạnh."
+  },
+  "病毒": {
+   "zh": "我的电脑突然变得很慢，网站也打不开了，同事检查以后说有[病毒]，都是因为我上了不安全的网站。",
+   "py": "wǒ de diàn nǎo tū rán biàn de hěn màn, wǎng zhàn yě dǎ bù kāi le, tóng shì jiǎn chá yǐ hòu shuō yǒu bìng dú, dōu shì yīn wèi wǒ shàng le bù ān quán de wǎng zhàn.",
+   "vi": "Máy tính tôi tự nhiên chậm hẳn, đồng nghiệp kiểm tra xong bảo có virus, đều do tôi vào trang web không an toàn.",
+   "ask": "电脑为什么变慢了？",
+   "right": "上了不安全的网站",
+   "wrong": [
+    "用的时间太长",
+    "同事弄坏了"
+   ],
+   "why": "Vào trang web không an toàn nên nhiễm virus."
+  },
+  "玻璃": {
+   "zh": "小心！地上有[玻璃]，刚才杯子掉下来打破了，你先别过来，等我收拾干净。",
+   "py": "xiǎo xīn! dì shang yǒu bō li, gāng cái bēi zi diào xià lai dǎ pò le, nǐ xiān bié guò lái, děng wǒ shōu shí gān jìng.",
+   "vi": "Cẩn thận! Dưới đất có thuỷ tinh, vừa rồi cái cốc rơi vỡ, bạn đừng lại đây, đợi tôi dọn sạch.",
+   "ask": "说话的人为什么不让他过去？",
+   "right": "怕他弄破脚",
+   "wrong": [
+    "客厅正在修理",
+    "怕他看见礼物"
+   ],
+   "why": "Mảnh cốc vỡ dưới đất."
+  },
+  "播放": {
+   "zh": "这个电视节目每天晚上八点[播放]，但是孩子们那时候要写作业，所以我常常让他们周末上网看。",
+   "py": "zhè ge diàn shì jié mù měi tiān wǎn shang bā diǎn bō fàng, dàn shì hái zi men nà shí hou yào xiě zuò yè, suǒ yǐ wǒ cháng cháng ràng tā men zhōu mò shàng wǎng kàn.",
+   "vi": "Chương trình tivi này phát lúc tám giờ tối hằng ngày, nhưng lúc đó bọn trẻ phải làm bài, nên tôi thường cho chúng xem trên mạng vào cuối tuần.",
+   "ask": "孩子们一般什么时候看这个节目？",
+   "right": "周末",
+   "wrong": [
+    "每天晚上八点",
+    "写完作业以后"
+   ],
+   "why": "Tối phải làm bài nên cuối tuần mới xem trên mạng."
+  },
+  "脖子": {
+   "zh": "我从早到晚都坐在电脑前面，现在[脖子]又酸又疼，连头都不能转了，得去让大夫看看。",
+   "py": "wǒ cóng zǎo dào wǎn dōu zuò zài diàn nǎo qián miàn, xiàn zài bó zi yòu suān yòu téng, lián tóu dōu bù néng zhuǎn le, děi qù ràng dài fu kàn kàn.",
+   "vi": "Tôi ngồi trước máy tính cả ngày, giờ cổ vừa mỏi vừa đau, đầu cũng không quay được, phải đi bác sĩ xem.",
+   "ask": "说话的人为什么不舒服？",
+   "right": "坐得太久",
+   "wrong": [
+    "睡得太少",
+    "运动太多"
+   ],
+   "why": "Ngồi máy tính cả ngày nên mỏi cổ."
+  },
+  "博物馆": {
+   "zh": "[博物馆]星期一休息，其他时间都免费参观，不过要提前一天在网站上申请，否则进不去。",
+   "py": "bó wù guǎn xīng qī yī xiū xi, qí tā shí jiān dōu miǎn fèi cān guān, bú guò yào tí qián yì tiān zài wǎng zhàn shàng shēn qǐng, fǒu zé jìn bú qù.",
+   "vi": "Bảo tàng nghỉ thứ hai, thời gian khác đều tham quan miễn phí, nhưng phải đăng ký trước một ngày trên mạng, không thì không vào được.",
+   "ask": "想去参观的人应该：",
+   "right": "先上网申请",
+   "wrong": [
+    "星期一去",
+    "提前买票"
+   ],
+   "why": "Miễn phí nên không mua vé, nhưng phải đăng ký trước."
+  },
+  "补充": {
+   "zh": "经理的话说完以后，小张又[补充]了一句：“那天会很冷，请大家多穿一点儿。”",
+   "py": "jīng lǐ de huà shuō wán yǐ hòu, xiǎo zhāng yòu bǔ chōng le yí jù: \"nà tiān huì hěn lěng, qǐng dà jiā duō chuān yì diǎnr.\"",
+   "vi": "Giám đốc nói xong, Tiểu Trương bổ sung thêm một câu: \"Hôm đó sẽ rất lạnh, mọi người mặc ấm vào nhé.\"",
+   "ask": "小张想提醒大家：",
+   "right": "注意天气",
+   "wrong": [
+    "别迟到",
+    "准备材料"
+   ],
+   "why": "Hôm đó lạnh, mặc thêm áo."
+  },
+  "不安": {
+   "zh": "已经十一点了，女儿还没回家，手机也关机了，母亲心里非常[不安]，一直站在窗户前向外看。",
+   "py": "yǐ jīng shí yī diǎn le, nǚ ér hái méi huí jiā, shǒu jī yě guān jī le, mǔ qīn xīn li fēi cháng bù ān, yì zhí zhàn zài chuāng hù qián xiàng wài kàn.",
+   "vi": "Đã 11 giờ mà con gái chưa về, điện thoại cũng tắt, người mẹ trong lòng rất bất an, cứ đứng bên cửa sổ nhìn ra.",
+   "ask": "母亲站在窗户前，是因为：",
+   "right": "担心女儿",
+   "wrong": [
+    "外面景色很好",
+    "房间里太热"
+   ],
+   "why": "Con chưa về, không liên lạc được."
+  },
+  "不断": {
+   "zh": "科学技术在[不断]发展，十年前学的知识，今天可能已经没有用了，所以毕业以后也要继续学习。",
+   "py": "kē xué jì shù zài bú duàn fā zhǎn, shí nián qián xué de zhī shi, jīn tiān kě néng yǐ jīng méi yǒu yòng le, suǒ yǐ bì yè yǐ hòu yě yào jì xù xué xí.",
+   "vi": "Khoa học kỹ thuật không ngừng phát triển, kiến thức học mười năm trước hôm nay có thể vô dụng, nên tốt nghiệp rồi vẫn phải học tiếp.",
+   "ask": "这段话主要想说：",
+   "right": "人应该一直学习",
+   "wrong": [
+    "旧知识都是错的",
+    "大学不用学技术"
+   ],
+   "why": "Kiến thức cũ đi nhanh → học suốt đời."
+  },
+  "不见得": {
+   "zh": "贵的东西[不见得]就好，我那双八百块的鞋穿了半年就破了，妹妹一百块的那双到现在还像新的一样。",
+   "py": "guì de dōng xi bù jiàn de jiù hǎo, wǒ nà shuāng bā bǎi kuài de xié chuān le bàn nián jiù pò le, mèi mei yì bǎi kuài de nà shuāng dào xiàn zài hái xiàng xīn de yí yàng.",
+   "vi": "Đồ đắt chưa chắc đã tốt, đôi giày 800 tệ của tôi đi nửa năm đã rách, đôi 100 tệ của em gái đến giờ vẫn như mới.",
+   "ask": "说话的人认为：",
+   "right": "价格高，质量不一定好",
+   "wrong": [
+    "便宜的东西都不好",
+    "不应该买鞋"
+   ],
+   "why": "不见得 = 不一定."
+  },
+  "不耐烦": {
+   "zh": "一样的问题我问了三遍，那个售货员[不耐烦]地说：“不是告诉你了吗？”我听了很不舒服，什么都没买就走了。",
+   "py": "yí yàng de wèn tí wǒ wèn le sān biàn, nà ge shòu huò yuán bú nài fán de shuō: \"bú shì gào sù nǐ le ma? \"wǒ tīng le hěn bù shū fu, shén me dōu méi mǎi jiù zǒu le.",
+   "vi": "Cùng một câu tôi hỏi ba lần, cô bán hàng bực bội nói: \"Chẳng phải nói rồi sao?\" Tôi nghe rất khó chịu, không mua gì, bỏ đi luôn.",
+   "ask": "说话的人为什么没买东西？",
+   "right": "售货员态度不好",
+   "wrong": [
+    "东西太贵了",
+    "钱带得不够"
+   ],
+   "why": "Cô bán hàng tỏ ra khó chịu."
+  },
+  "不然": {
+   "zh": "你把钥匙放在包里吧，[不然]一会儿又找不到了，上次我们在门外等了两个小时，你忘了吗？",
+   "py": "nǐ bǎ yào shi fàng zài bāo lǐ ba, bù rán yī huìr yòu zhǎo bú dào le, shàng cì wǒ men zài mén wài děng le liǎng gè xiǎo shí, nǐ wàng le ma?",
+   "vi": "Bạn cất chìa khoá vào túi đi, không thì lát nữa lại không tìm thấy, lần trước mình đợi ngoài cửa hai tiếng, bạn quên rồi à?",
+   "ask": "关于他，可以知道：",
+   "right": "以前丢过钥匙",
+   "wrong": [
+    "包里什么都有",
+    "从来不带钥匙"
+   ],
+   "why": "Lần trước mất chìa phải đợi ngoài cửa."
+  },
+  "不如": {
+   "zh": "坐公共汽车去[不如]骑自行车去，现在路上堵车非常严重，骑车二十分钟就到了，坐车可能要一个小时。",
+   "py": "zuò gōng gòng qì chē qù bù rú qí zì xíng chē qù, xiàn zài lù shang dǔ chē fēi cháng yán zhòng, qí chē èr shí fēn zhōng jiù dào le, zuò chē kě néng yào yí gè xiǎo shí.",
+   "vi": "Đi xe buýt không bằng đạp xe, giờ đường tắc lắm, đạp xe 20 phút là tới, đi xe có thể mất một tiếng.",
+   "ask": "说话的人觉得骑自行车：",
+   "right": "更快",
+   "wrong": [
+    "更安全",
+    "太累了"
+   ],
+   "why": "20 phút so với một tiếng."
+  },
+  "不要紧": {
+   "zh": "“对不起，我把你的书弄脏了。”“[不要紧]，那本书我早就看完了，你不用买新的。”",
+   "py": "\"duì bù qǐ, wǒ bǎ nǐ de shū nòng zāng le.\"\"bú yào jǐn, nà běn shū wǒ zǎo jiù kàn wán le, nǐ bú yòng mǎi xīn de.\"",
+   "vi": "\"Xin lỗi, tôi làm bẩn sách của bạn rồi.\" \"Không sao, cuốn đó tôi đọc xong lâu rồi, bạn không cần mua cuốn mới.\"",
+   "ask": "说“不要紧”的人：",
+   "right": "没有生气",
+   "wrong": [
+    "想要一本新书",
+    "还没看完书"
+   ],
+   "why": "不要紧 = 没关系."
+  },
+  "不足": {
+   "zh": "他很聪明，但是经验[不足]，遇到复杂的情况不知道怎么办，经理让他先跟着张师傅学一年。",
+   "py": "tā hěn cōng ming, dàn shì jīng yàn bù zú, yù dào fù zá de qíng kuàng bù zhī dào zěn me bàn, jīng lǐ ràng tā xiān gēn zhe zhāng shī fu xué yì nián.",
+   "vi": "Anh ấy rất thông minh nhưng thiếu kinh nghiệm, gặp tình huống phức tạp không biết làm sao, giám đốc bảo theo bác Trương học một năm trước.",
+   "ask": "经理为什么让他跟着张师傅？",
+   "right": "他经验太少",
+   "wrong": [
+    "他不够聪明",
+    "张师傅太忙"
+   ],
+   "why": "经验不足 = thiếu kinh nghiệm."
+  },
+  "布": {
+   "zh": "奶奶用旧衣服上的[布]给我做了一个小书包，虽然样子很普通，但是我一直用到小学毕业。",
+   "py": "nǎi nai yòng jiù yī fu shàng de bù gěi wǒ zuò le yí gè xiǎo shū bāo, suī rán yàng zi hěn pǔ tōng, dàn shì wǒ yì zhí yòng dào xiǎo xué bì yè.",
+   "vi": "Bà dùng vải từ quần áo cũ may cho tôi cái cặp nhỏ, tuy trông rất bình thường nhưng tôi dùng đến tận khi tốt nghiệp tiểu học.",
+   "ask": "关于那个书包，可以知道：",
+   "right": "是奶奶做的",
+   "wrong": [
+    "是新买的",
+    "只用了一年"
+   ],
+   "why": "Bà may từ vải áo cũ."
+  },
+  "步骤": {
+   "zh": "做这个菜一共有四个[步骤]，每一个都不能少，顺序也不能乱，否则味道就不对了。",
+   "py": "zuò zhè ge cài yí gòng yǒu sì gè bù zhòu, měi yí gè dōu bù néng shǎo, shùn xù yě bù néng luàn, fǒu zé wèi dào jiù bú duì le.",
+   "vi": "Làm món này có bốn bước, không bỏ bước nào được, thứ tự cũng không được lộn, không thì sai vị.",
+   "ask": "做这个菜的时候要：",
+   "right": "按照顺序做",
+   "wrong": [
+    "多放一点儿盐",
+    "找四个人帮忙"
+   ],
+   "why": "Bốn bước theo đúng thứ tự."
+  },
+  "部门": {
+   "zh": "“您好，我想问一下工资的事。”“对不起，这不是我们[部门]负责的，请您去三楼。”",
+   "py": "\"nín hǎo, wǒ xiǎng wèn yí xià gōng zī de shì.\"\"duì bù qǐ, zhè bú shì wǒ men bù mén fù zé de, qǐng nín qù sān lóu.\"",
+   "vi": "\"Chào anh, tôi muốn hỏi chuyện lương.\" \"Xin lỗi, việc này không do bộ phận tôi phụ trách, mời anh lên tầng ba.\"",
+   "ask": "他去三楼做什么？",
+   "right": "问工资",
+   "wrong": [
+    "找工作",
+    "交表格"
+   ],
+   "why": "Bộ phận lo lương ở tầng ba."
+  },
+  "财产": {
+   "zh": "老人死后没有留下什么[财产]，只有一封信，信里写着：“你们健康、诚实，就是我最大的幸福。”",
+   "py": "lǎo rén sǐ hòu méi yǒu liú xià shén me cái chǎn, zhǐ yǒu yì fēng xìn, xìn lǐ xiě zhe: \"nǐ men jiàn kāng, chéng shí, jiù shì wǒ zuì dà de xìng fú.\"",
+   "vi": "Ông cụ mất không để lại tài sản gì, chỉ có một bức thư viết: \"Các con khoẻ mạnh, trung thực là hạnh phúc lớn nhất của ta.\"",
+   "ask": "关于老人，可以知道：",
+   "right": "没有很多钱",
+   "wrong": [
+    "写过小说",
+    "身体一直很好"
+   ],
+   "why": "没有留下什么财产."
+  },
+  "采访": {
+   "zh": "记者想[采访]那位著名的演员，可是他说自己太累了，让记者下个星期再来。",
+   "py": "jì zhě xiǎng cǎi fǎng nà wèi zhù míng de yǎn yuán, kě shì tā shuō zì jǐ tài lèi le, ràng jì zhě xià gè xīng qī zài lái.",
+   "vi": "Phóng viên muốn phỏng vấn diễn viên nổi tiếng đó, nhưng ông nói mình mệt quá, bảo phóng viên tuần sau quay lại.",
+   "ask": "记者今天：",
+   "right": "没问成问题",
+   "wrong": [
+    "见到了导游",
+    "写完了新闻"
+   ],
+   "why": "Ông hẹn tuần sau mới trả lời."
+  },
+  "采取": {
+   "zh": "这条河的污染越来越严重了，如果再不[采取]办法，十年以后我们可能就没有干净的水喝了。",
+   "py": "zhè tiáo hé de wū rǎn yuè lái yuè yán zhòng le, rú guǒ zài bù cǎi qǔ bàn fǎ, shí nián yǐ hòu wǒ men kě néng jiù méi yǒu gān jìng de shuǐ hē le.",
+   "vi": "Con sông này ngày càng ô nhiễm nặng, nếu còn không có biện pháp thì mười năm nữa có thể ta không còn nước sạch để uống.",
+   "ask": "说话的人希望：",
+   "right": "马上解决污染",
+   "wrong": [
+    "大家少喝水",
+    "十年以后再说"
+   ],
+   "why": "再不…就… → phải làm ngay."
+  },
+  "彩虹": {
+   "zh": "大雨刚停，天上就出现了一条[彩虹]，孩子们兴奋地跑出去看，可惜几分钟以后就不见了。",
+   "py": "dà yǔ gāng tíng, tiān shàng jiù chū xiàn le yì tiáo cǎi hóng, hái zi men xīng fèn de pǎo chū qù kàn, kě xī jǐ fēn zhōng yǐ hòu jiù bú jiàn le.",
+   "vi": "Mưa to vừa tạnh, trên trời hiện cầu vồng, bọn trẻ phấn khích chạy ra xem, tiếc là vài phút sau biến mất.",
+   "ask": "根据这段话，彩虹：",
+   "right": "时间很短",
+   "wrong": [
+    "是晚上出现的",
+    "只有大人看见了"
+   ],
+   "why": "几分钟以后就不见了."
+  },
+  "踩": {
+   "zh": "对不起，车上人太多了，我没站好，不小心[踩]了您的脚，疼不疼？",
+   "py": "duì bù qǐ, chē shàng rén tài duō le, wǒ méi zhàn hǎo, bù xiǎo xīn cǎi le nín de jiǎo, téng bu téng?",
+   "vi": "Xin lỗi, trên xe đông quá, tôi đứng không vững, lỡ giẫm vào chân anh, có đau không?",
+   "ask": "说话的人为什么道歉？",
+   "right": "弄疼了别的人",
+   "wrong": [
+    "坐错了座位",
+    "上车太晚了"
+   ],
+   "why": "Giẫm vào chân người khác."
+  },
+  "参考": {
+   "zh": "你第一次写报告，不知道怎么写很正常，可以[参考]一下儿我去年写的那份，但是内容得自己写。",
+   "py": "nǐ dì yī cì xiě bào gào, bù zhī dào zěn me xiě hěn zhèng cháng, kě yǐ cān kǎo yí xiàr wǒ qù nián xiě de nà fèn, dàn shì nèi róng de zì jǐ xiě.",
+   "vi": "Bạn viết báo cáo lần đầu, không biết viết thế nào là bình thường, có thể tham khảo bản tôi viết năm ngoái, nhưng nội dung phải tự viết.",
+   "ask": "说话的人愿意：",
+   "right": "给他看自己的报告",
+   "wrong": [
+    "帮他写报告",
+    "陪他去开会"
+   ],
+   "why": "Cho xem để tham khảo, còn nội dung tự viết."
+  },
+  "参与": {
+   "zh": "保护环境需要每个人都[参与]，少开一天车，少用一个塑料袋，都是在帮助地球。",
+   "py": "bǎo hù huán jìng xū yào měi gè rén dōu cān yù, shǎo kāi yì tiān chē, shǎo yòng yí gè sù liào dài, dōu shì zài bāng zhù dì qiú.",
+   "vi": "Bảo vệ môi trường cần ai cũng tham gia, bớt lái xe một ngày, bớt dùng một túi ni lông đều là giúp trái đất.",
+   "ask": "根据这段话，保护环境：",
+   "right": "小事也有用",
+   "wrong": [
+    "只是国家的事",
+    "要花很多钱"
+   ],
+   "why": "Bớt một ngày lái xe, bớt một cái túi đều giúp được."
+  },
+  "惭愧": {
+   "zh": "孩子把零钱全部给了那位可怜的老人，我只是看了一眼就走过去了，心里觉得很[惭愧]。",
+   "py": "hái zi bǎ líng qián quán bù gěi le nà wèi kě lián de lǎo rén, wǒ zhǐ shì kàn le yì yǎn jiù zǒu guò qù le, xīn li jué de hěn cán kuì.",
+   "vi": "Đứa trẻ đưa hết tiền lẻ cho ông cụ đáng thương đó, còn tôi chỉ nhìn một cái rồi đi qua, trong lòng thấy hổ thẹn.",
+   "ask": "说话的人觉得自己：",
+   "right": "不如那个孩子",
+   "wrong": [
+    "做得很对",
+    "没有零钱"
+   ],
+   "why": "Đứa trẻ giúp còn mình bỏ đi → thấy xấu hổ."
+  },
+  "操场": {
+   "zh": "下课以后，同学们都跑到[操场]上去，有的打篮球，有的跑步，只有小张还坐在教室里写作业。",
+   "py": "xià kè yǐ hòu, tóng xué men dōu pǎo dào cāo chǎng shàng qù, yǒu de dǎ lán qiú, yǒu de pǎo bù, zhǐ yǒu xiǎo zhāng hái zuò zài jiào shì lǐ xiě zuò yè.",
+   "vi": "Tan học, các bạn chạy hết ra sân vận động, người chơi bóng rổ, người chạy bộ, chỉ có Tiểu Trương còn ngồi trong lớp làm bài.",
+   "ask": "下课以后，小张：",
+   "right": "还在学习",
+   "wrong": [
+    "去打篮球了",
+    "回家了"
+   ],
+   "why": "Một mình cậu ấy ở lại lớp làm bài."
+  },
+  "操心": {
+   "zh": "儿子已经三十岁了，母亲还是为他[操心]：怕他吃不好，怕他睡得晚，还怕他找不到女朋友。",
+   "py": "ér zi yǐ jīng sān shí suì le, mǔ qīn hái shi wèi tā cāo xīn: pà tā chī bù hǎo, pà tā shuì de wǎn, hái pà tā zhǎo bú dào nǚ péng you.",
+   "vi": "Con trai đã 30 tuổi mà mẹ vẫn lo cho anh: sợ ăn không ngon, sợ ngủ muộn, còn sợ không tìm được bạn gái.",
+   "ask": "根据这段话，儿子：",
+   "right": "还没有结婚",
+   "wrong": [
+    "身体不好",
+    "不喜欢母亲"
+   ],
+   "why": "Mẹ còn lo anh không có bạn gái."
+  },
+  "册": {
+   "zh": "这本小说一共有三[册]，我只借到了前两册，第三册被别的同学借走了，下个星期才能还回来。",
+   "py": "zhè běn xiǎo shuō yí gòng yǒu sān cè, wǒ zhǐ jiè dào le qián liǎng cè, dì sān cè bèi bié de tóng xué jiè zǒu le, xià gè xīng qī cái néng hái huí lai.",
+   "vi": "Bộ tiểu thuyết này có ba quyển, tôi chỉ mượn được hai quyển đầu, quyển ba bị bạn khác mượn mất, tuần sau mới trả.",
+   "ask": "说话的人现在：",
+   "right": "看不到小说的结果",
+   "wrong": [
+    "三本书都看完了",
+    "不想看这本小说"
+   ],
+   "why": "Thiếu quyển cuối → chưa biết kết truyện."
+  },
+  "测验": {
+   "zh": "老师说明天的[测验]很简单，只考这个星期学过的生词，不会的同学今天晚上再看一遍就行。",
+   "py": "lǎo shī shuō míng tiān de cè yàn hěn jiǎn dān, zhǐ kǎo zhè gè xīng qī xué guò de shēng cí, bú huì de tóng xué jīn tiān wǎn shang zài kàn yí biàn jiù xíng.",
+   "vi": "Cô nói bài kiểm tra ngày mai rất dễ, chỉ kiểm tra từ mới học tuần này, bạn nào chưa thuộc tối nay xem lại một lượt là được.",
+   "ask": "明天要考什么？",
+   "right": "新学的词语",
+   "wrong": [
+    "语法",
+    "阅读"
+   ],
+   "why": "Chỉ kiểm tra từ mới của tuần này."
+  },
+  "曾经": {
+   "zh": "这个公园[曾经]是一个很大的医院，五年前医院搬到了郊区，这里才种上了花和树。",
+   "py": "zhè ge gōng yuán céng jīng shì yí gè hěn dà de yī yuàn, wǔ nián qián yī yuàn bān dào le jiāo qū, zhè lǐ cái zhǒng shàng le huā hé shù.",
+   "vi": "Công viên này từng là một bệnh viện lớn, năm năm trước bệnh viện chuyển ra ngoại ô, ở đây mới trồng hoa và cây.",
+   "ask": "这个公园以前是：",
+   "right": "看病的地方",
+   "wrong": [
+    "别的公园",
+    "郊区的森林"
+   ],
+   "why": "曾经是医院 → nơi khám bệnh."
+  },
+  "叉子": {
+   "zh": "外国朋友第一次来我家吃饭，不会用筷子，我就给他找了一把[叉子]，他吃得又快又开心。",
+   "py": "wài guó péng you dì yī cì lái wǒ jiā chī fàn, bú huì yòng kuài zi, wǒ jiù gěi tā zhǎo le yì bǎ chā zi, tā chī de yòu kuài yòu kāi xīn.",
+   "vi": "Bạn nước ngoài lần đầu đến nhà tôi ăn cơm, không biết dùng đũa, tôi bèn tìm cho anh ấy cái dĩa, anh ăn vừa nhanh vừa vui.",
+   "ask": "关于那位朋友，可以知道：",
+   "right": "不习惯用筷子",
+   "wrong": [
+    "不喜欢中国菜",
+    "带来了叉子"
+   ],
+   "why": "Không biết dùng đũa."
+  },
+  "差距": {
+   "zh": "虽然我和他一起开始学打网球，但是他每天练三个小时，我一个星期才练一次，[差距]越来越大。",
+   "py": "suī rán wǒ hé tā yì qǐ kāi shǐ xué dǎ wǎng qiú, dàn shì tā měi tiān liàn sān gè xiǎo shí, wǒ yí gè xīng qī cái liàn yí cì, chā jù yuè lái yuè dà.",
+   "vi": "Tuy tôi và cậu ấy bắt đầu học quần vợt cùng lúc nhưng cậu ấy ngày tập ba tiếng, tôi tuần mới tập một lần, khoảng cách ngày càng lớn.",
+   "ask": "根据这段话，现在：",
+   "right": "他打得更好",
+   "wrong": [
+    "他们水平一样",
+    "他不想学了"
+   ],
+   "why": "Tập nhiều hơn nên giỏi hơn hẳn."
+  },
+  "插": {
+   "zh": "妈妈把我送她的花[插]在矿泉水瓶里，放在客厅最漂亮的地方，见到客人就说是女儿买的。",
+   "py": "mā ma bǎ wǒ sòng tā de huā chā zài kuàng quán shuǐ píng lǐ, fàng zài kè tīng zuì piào liang de dì fāng, jiàn dào kè rén jiù shuō shì nǚ ér mǎi de.",
+   "vi": "Mẹ cắm hoa tôi tặng vào chai nước khoáng, đặt ở chỗ đẹp nhất phòng khách, gặp khách là khoe con gái mua.",
+   "ask": "妈妈收到花以后：",
+   "right": "很高兴",
+   "wrong": [
+    "觉得太浪费",
+    "送给了客人"
+   ],
+   "why": "Đặt chỗ đẹp nhất, gặp ai cũng khoe."
+  },
+  "拆": {
+   "zh": "这个包裹你先别[拆]，上面写的是哥哥的名字，等他晚上回来自己打开吧。",
+   "py": "zhè ge bāo guǒ nǐ xiān bié chāi, shàng miàn xiě de shì gē ge de míng zi, děng tā wǎn shang huí lai zì jǐ dǎ kāi ba.",
+   "vi": "Bưu kiện này bạn khoan mở, trên đó ghi tên anh trai, đợi tối anh về tự mở.",
+   "ask": "包裹是寄给谁的？",
+   "right": "哥哥",
+   "wrong": [
+    "说话的人",
+    "还不知道"
+   ],
+   "why": "Trên bưu kiện ghi tên anh trai."
+  },
+  "产品": {
+   "zh": "我们公司的新[产品]质量很好，可是知道的人太少，所以经理决定从下个月开始在网上做广告。",
+   "py": "wǒ men gōng sī de xīn chǎn pǐn zhì liàng hěn hǎo, kě shì zhī dào de rén tài shǎo, suǒ yǐ jīng lǐ jué dìng cóng xià gè yuè kāi shǐ zài wǎng shàng zuò guǎng gào.",
+   "vi": "Sản phẩm mới của công ty tôi chất lượng rất tốt nhưng ít người biết, nên giám đốc quyết định từ tháng sau quảng cáo trên mạng.",
+   "ask": "公司为什么要做广告？",
+   "right": "想让更多人知道",
+   "wrong": [
+    "产品质量不好",
+    "价格要降低"
+   ],
+   "why": "知道的人太少 → cần quảng cáo."
+  },
+  "产生": {
+   "zh": "他小时候看过一个关于海洋的节目，从那以后就对大海[产生]了兴趣，现在他研究的就是海洋动物。",
+   "py": "tā xiǎo shí hou kàn guò yí gè guān yú hǎi yáng de jié mù, cóng nà yǐ hòu jiù duì dà hǎi chǎn shēng le xìng qù, xiàn zài tā yán jiū de jiù shì hǎi yáng dòng wù.",
+   "vi": "Hồi nhỏ anh ấy xem một chương trình về đại dương, từ đó nảy sinh hứng thú với biển, giờ anh nghiên cứu động vật biển.",
+   "ask": "他为什么研究海洋动物？",
+   "right": "从小就喜欢大海",
+   "wrong": [
+    "父亲让他学的",
+    "这个工作赚钱多"
+   ],
+   "why": "Hứng thú từ chương trình xem hồi nhỏ."
+  },
+  "长途": {
+   "zh": "坐了十八个小时的[长途]汽车，他一到家什么都没吃，脱了鞋就睡，一直睡到第二天中午。",
+   "py": "zuò le shí bā gè xiǎo shí de cháng tú qì chē, tā yí dào jiā shén me dōu méi chī, tuō le xié jiù shuì, yì zhí shuì dào dì èr tiān zhōng wǔ.",
+   "vi": "Ngồi xe đường dài 18 tiếng, vừa về đến nhà anh ấy chẳng ăn gì, cởi giày là ngủ, ngủ đến tận trưa hôm sau.",
+   "ask": "他回家以后为什么马上睡觉？",
+   "right": "路上太累了",
+   "wrong": [
+    "身体不舒服",
+    "第二天要上班"
+   ],
+   "why": "Đi xe 18 tiếng nên kiệt sức."
+  },
+  "常识": {
+   "zh": "刚吃饱饭不能马上跑步，这是[常识]，你怎么连这个都不知道？现在肚子疼了吧？",
+   "py": "gāng chī bǎo fàn bù néng mǎ shàng pǎo bù, zhè shì cháng shí, nǐ zěn me lián zhè ge dōu bù zhī dào? xiàn zài dù zi téng le ba?",
+   "vi": "Vừa ăn no không được chạy ngay, đó là kiến thức cơ bản, sao đến điều này bạn cũng không biết? Giờ đau bụng rồi chứ gì?",
+   "ask": "他为什么肚子疼？",
+   "right": "吃完饭就跑步",
+   "wrong": [
+    "饭菜不新鲜",
+    "早上没吃饭"
+   ],
+   "why": "Ăn xong chạy ngay nên đau bụng."
+  },
+  "抄": {
+   "zh": "昨天的作业他是[抄]同学的，连同学的名字都写上去了，老师一看就笑了，让他重新做一遍。",
+   "py": "zuó tiān de zuò yè tā shì chāo tóng xué de, lián tóng xué de míng zi dōu xiě shàng qù le, lǎo shī yí kàn jiù xiào le, ràng tā chóng xīn zuò yí biàn.",
+   "vi": "Bài tập hôm qua cậu ấy chép của bạn, chép luôn cả tên bạn, cô nhìn thấy là bật cười, bắt làm lại.",
+   "ask": "老师怎么知道作业不是他自己写的？",
+   "right": "上面有同学的名字",
+   "wrong": [
+    "同学告诉老师了",
+    "他全都做对了"
+   ],
+   "why": "Chép luôn cả tên bạn."
+  },
+  "超级": {
+   "zh": "今天的天气[超级]好，不冷也不热，咱们别在家睡觉了，带上吃的去公园玩儿吧！",
+   "py": "jīn tiān de tiān qì chāo jí hǎo, bù lěng yě bú rè, zán men bié zài jiā shuì jiào le, dài shàng chī de qù gōng yuán wánr ba!",
+   "vi": "Hôm nay thời tiết siêu đẹp, không lạnh không nóng, mình đừng ngủ ở nhà nữa, mang đồ ăn ra công viên chơi đi!",
+   "ask": "说话的人想：",
+   "right": "出去玩儿",
+   "wrong": [
+    "在家休息",
+    "去超市"
+   ],
+   "why": "Thời tiết đẹp → rủ ra công viên."
+  },
+  "朝": {
+   "zh": "我想要一个窗户[朝]南的房间，冬天能照到太阳，暖和一些，贵一点儿也没关系。",
+   "py": "wǒ xiǎng yào yí gè chuāng hù cháo nán de fáng jiān, dōng tiān néng zhào dào tài yang, nuǎn huo yì xiē, guì yì diǎnr yě méi guān xi.",
+   "vi": "Tôi muốn một phòng cửa sổ hướng nam, mùa đông có nắng chiếu, ấm hơn chút, đắt hơn cũng không sao.",
+   "ask": "他选房间的时候最关心什么？",
+   "right": "有没有阳光",
+   "wrong": [
+    "价格高不高",
+    "房间大不大"
+   ],
+   "why": "Muốn có nắng, đắt cũng được."
+  },
+  "潮湿": {
+   "zh": "南方的春天经常下雨，空气很[潮湿]，洗好的衣服挂三天都不干，我真有点儿受不了。",
+   "py": "nán fāng de chūn tiān jīng cháng xià yǔ, kōng qì hěn cháo shī, xǐ hǎo de yī fu guà sān tiān dōu bù gān, wǒ zhēn yǒu diǎnr shòu bù liǎo.",
+   "vi": "Mùa xuân miền Nam hay mưa, không khí ẩm ướt, quần áo giặt xong treo ba ngày không khô, tôi thật hơi không chịu nổi.",
+   "ask": "说话的人觉得南方的春天：",
+   "right": "让人不舒服",
+   "wrong": [
+    "非常美丽",
+    "太干了"
+   ],
+   "why": "Ẩm ướt, đồ mãi không khô → khó chịu."
+  },
+  "吵": {
+   "zh": "外面太[吵]了，你把窗户关上吧，弟弟明天要考试，让他安静地复习一会儿。",
+   "py": "wài miàn tài chǎo le, nǐ bǎ chuāng hù guān shàng ba, dì di míng tiān yào kǎo shì, ràng tā ān jìng de fù xí yī huìr.",
+   "vi": "Bên ngoài ồn quá, bạn đóng cửa sổ lại đi, mai em trai thi, để em yên tĩnh ôn bài một lát.",
+   "ask": "说话的人让他关窗户，是因为：",
+   "right": "外面声音太大",
+   "wrong": [
+    "外面风太大",
+    "房间里太冷"
+   ],
+   "why": "吵 = ồn."
+  },
+  "吵架": {
+   "zh": "他们俩昨天为了谁洗碗的事[吵架]了，今天早上一句话都没说，但是丈夫还是给妻子做了早饭。",
+   "py": "tā men liǎ zuó tiān wèi le shéi xǐ wǎn de shì chǎo jià le, jīn tiān zǎo shang yí jù huà dōu méi shuō, dàn shì zhàng fu hái shi gěi qī zi zuò le zǎo fàn.",
+   "vi": "Hôm qua hai vợ chồng cãi nhau vì chuyện ai rửa bát, sáng nay chẳng nói câu nào, nhưng chồng vẫn nấu bữa sáng cho vợ.",
+   "ask": "他们昨天为什么生气？",
+   "right": "都不想洗碗",
+   "wrong": [
+    "早饭不好吃",
+    "丈夫回来太晚"
+   ],
+   "why": "Cãi nhau chuyện ai rửa bát."
+  },
+  "炒": {
+   "zh": "西红柿[炒]鸡蛋是我学会的第一个中国菜，又简单又好吃，十分钟就能做好。",
+   "py": "xī hóng shì chǎo jī dàn shì wǒ xué huì de dì yī gè Zhōng guó cài, yòu jiǎn dān yòu hǎo chī, shí fēn zhōng jiù néng zuò hǎo.",
+   "vi": "Trứng xào cà chua là món Trung đầu tiên tôi học được, vừa đơn giản vừa ngon, mười phút là xong.",
+   "ask": "说话的人觉得这个菜：",
+   "right": "很容易做",
+   "wrong": [
+    "要做很长时间",
+    "只有中国人会做"
+   ],
+   "why": "又简单, mười phút là xong."
+  },
+  "车库": {
+   "zh": "我把车停在[车库]里了，你从左边的电梯下去就能看见，钥匙在桌子上，别忘了拿。",
+   "py": "wǒ bǎ chē tíng zài chē kù lǐ le, nǐ cóng zuǒ bian de diàn tī xià qù jiù néng kàn jiàn, yào shi zài zhuō zi shàng, bié wàng le ná.",
+   "vi": "Tôi đỗ xe trong nhà xe rồi, bạn đi thang máy bên trái xuống là thấy, chìa khoá trên bàn, đừng quên cầm.",
+   "ask": "他应该先做什么？",
+   "right": "拿钥匙",
+   "wrong": [
+    "坐电梯",
+    "打扫车库"
+   ],
+   "why": "Chìa khoá ở trên bàn, lấy rồi mới xuống."
+  },
+  "车厢": {
+   "zh": "我们的座位在八号[车厢]，这儿是三号，还要向前走很远，把行李箱给我，我来拿。",
+   "py": "wǒ men de zuò wèi zài bā hào chē xiāng, zhèr shì sān hào, hái yào xiàng qián zǒu hěn yuǎn, bǎ xíng li xiāng gěi wǒ, wǒ lái ná.",
+   "vi": "Chỗ của chúng ta ở toa số 8, đây là toa số 3, còn phải đi khá xa về phía trước, đưa va li cho anh, để anh xách.",
+   "ask": "他们现在在哪儿？",
+   "right": "火车上",
+   "wrong": [
+    "机场",
+    "出租车上"
+   ],
+   "why": "Toa số 3, số 8 → trên tàu hoả."
+  },
+  "彻底": {
+   "zh": "这件事一定要调查[彻底]，不能只听他一个人说，每个参加的人都要问清楚。",
+   "py": "zhè jiàn shì yí dìng yào diào chá chè dǐ, bù néng zhǐ tīng tā yí gè rén shuō, měi gè cān jiā de rén dōu yào wèn qīng chu.",
+   "vi": "Việc này nhất định phải điều tra triệt để, không thể chỉ nghe một mình anh ta, ai tham gia cũng phải hỏi cho rõ.",
+   "ask": "说话的人的意思是：",
+   "right": "多问一些人",
+   "wrong": [
+    "不用再调查了",
+    "他说的都对"
+   ],
+   "why": "Không chỉ nghe một người → hỏi hết mọi người."
+  },
+  "沉默": {
+   "zh": "听到这个消息，刚才还很热闹的教室突然安静了，大家都[沉默]着，不知道该说什么。",
+   "py": "tīng dào zhè ge xiāo xi, gāng cái hái hěn rè nào de jiào shì tū rán ān jìng le, dà jiā dōu chén mò zhe, bù zhī dào gāi shuō shén me.",
+   "vi": "Nghe tin này, lớp học vừa nãy còn náo nhiệt bỗng im phăng phắc, mọi người đều im lặng, không biết nên nói gì.",
+   "ask": "这个消息可能：",
+   "right": "不是好消息",
+   "wrong": [
+    "让人很高兴",
+    "大家早就知道了"
+   ],
+   "why": "Đang vui bỗng im lặng, không biết nói gì → tin buồn."
+  },
+  "趁": {
+   "zh": "[趁]现在雨停了，咱们快点儿走吧，看这天气，一会儿可能还要下。",
+   "py": "chèn xiàn zài yǔ tíng le, zán men kuài diǎnr zǒu ba, kàn zhè tiān qì, yī huìr kě néng hái yào xià.",
+   "vi": "Nhân lúc giờ mưa tạnh, mình đi nhanh thôi, nhìn trời thế này lát nữa có khi lại mưa.",
+   "ask": "说话的人觉得等一会儿：",
+   "right": "还会下雨",
+   "wrong": [
+    "天气会变好",
+    "没有车了"
+   ],
+   "why": "Tranh thủ lúc tạnh vì lát nữa có thể mưa tiếp."
+  },
+  "称": {
+   "zh": "他什么都知道，不管是历史、地图还是动物，问他都能回答，所以同学们[称]他为“小教授”。",
+   "py": "tā shén me dōu zhī dào, bù guǎn shì lì shǐ, dì tú hái shi dòng wù, wèn tā dōu néng huí dá, suǒ yǐ tóng xué men chēng tā wèi\"xiǎo jiào shòu\".",
+   "vi": "Cậu ấy cái gì cũng biết, dù là lịch sử, bản đồ hay động vật, hỏi là trả lời được, nên các bạn gọi cậu là \"giáo sư nhí\".",
+   "ask": "同学们为什么这样叫他？",
+   "right": "他知识丰富",
+   "wrong": [
+    "他父亲是教授",
+    "他年龄最大"
+   ],
+   "why": "Hỏi gì cũng biết → hiểu biết rộng."
+  },
+  "称呼": {
+   "zh": "第一次见女朋友的父亲，他紧张得不知道怎么[称呼]，竟然叫了他“哥哥”，大家都笑了。",
+   "py": "dì yī cì jiàn nǚ péng you de fù qīn, tā jǐn zhāng de bù zhī dào zěn me chēng hu, jìng rán jiào le tā\"gē ge\", dà jiā dōu xiào le.",
+   "vi": "Lần đầu gặp bố bạn gái, anh ấy căng thẳng không biết xưng hô thế nào, lại gọi một tiếng \"anh\", mọi người đều cười.",
+   "ask": "大家为什么笑？",
+   "right": "他叫错了",
+   "wrong": [
+    "他讲了笑话",
+    "他来晚了"
+   ],
+   "why": "Gọi bố bạn gái là \"anh\" → gọi nhầm."
+  },
+  "称赞": {
+   "zh": "那位外国客人不停地[称赞]奶奶做的饺子，一个人吃了三十多个，还问能不能学着做。",
+   "py": "nà wèi wài guó kè rén bù tíng de chēng zàn nǎi nai zuò de jiǎo zi, yí gè rén chī le sān shí duō gè, hái wèn néng bu néng xué zhe zuò.",
+   "vi": "Vị khách nước ngoài đó khen mãi món sủi cảo bà làm, một mình ăn hơn 30 cái, còn hỏi có học làm được không.",
+   "ask": "那位客人觉得饺子：",
+   "right": "特别好吃",
+   "wrong": [
+    "太咸了",
+    "做得太少"
+   ],
+   "why": "Ăn hơn ba mươi cái và xin học làm."
+  },
+  "成分": {
+   "zh": "买饼干的时候要看看上面写的[成分]，我女儿一吃牛奶就不舒服，有牛奶的千万不能买。",
+   "py": "mǎi bǐng gān de shí hou yào kàn kàn shàng miàn xiě de chéng fèn, wǒ nǚ ér yì chī niú nǎi jiù bù shū fu, yǒu niú nǎi de qiān wàn bù néng mǎi.",
+   "vi": "Lúc mua bánh quy phải xem thành phần ghi trên đó, con gái tôi hễ ăn sữa là khó chịu, có sữa thì tuyệt đối không được mua.",
+   "ask": "他女儿不能吃什么？",
+   "right": "有牛奶的东西",
+   "wrong": [
+    "饼干",
+    "太甜的东西"
+   ],
+   "why": "Không phải mọi loại bánh quy, chỉ loại có sữa."
+  },
+  "成果": {
+   "zh": "经过八年的研究，这位教授终于有了[成果]，他发现的新方法可以让水果多放两个星期不坏。",
+   "py": "jīng guò bā nián de yán jiū, zhè wèi jiào shòu zhōng yú yǒu le chéng guǒ, tā fā xiàn de xīn fāng fǎ kě yǐ ràng shuǐ guǒ duō fàng liǎng gè xīng qī bú huài.",
+   "vi": "Qua tám năm nghiên cứu, vị giáo sư này cuối cùng có thành quả, phương pháp mới ông tìm ra giúp hoa quả để thêm hai tuần không hỏng.",
+   "ask": "新方法有什么好处？",
+   "right": "水果能放更长时间",
+   "wrong": [
+    "水果会更甜",
+    "水果价格会降低"
+   ],
+   "why": "多放两个星期不坏 → giữ được lâu hơn."
+  },
+  "成就": {
+   "zh": "她在音乐方面的[成就]很大，但是她说，如果没有妈妈一直陪着她练习，就没有今天的她。",
+   "py": "tā zài yīn yuè fāng miàn de chéng jiù hěn dà, dàn shì tā shuō, rú guǒ méi yǒu mā ma yì zhí péi zhe tā liàn xí, jiù méi yǒu jīn tiān de tā.",
+   "vi": "Thành tựu âm nhạc của cô rất lớn, nhưng cô nói nếu không có mẹ luôn ở bên cùng luyện tập thì không có cô hôm nay.",
+   "ask": "她认为自己成功是因为：",
+   "right": "妈妈的支持",
+   "wrong": [
+    "自己很聪明",
+    "老师很严格"
+   ],
+   "why": "Mẹ luôn ở bên cùng cô luyện tập."
+  },
+  "成立": {
+   "zh": "我们公司是1998年[成立]的，刚开始只有五个人，在一个小房间里上班，谁也没想到会发展得这么大。",
+   "py": "wǒ men gōng sī shì1998 nián chéng lì de, gāng kāi shǐ zhǐ yǒu wǔ gè rén, zài yí gè xiǎo fáng jiān lǐ shàng bān, shéi yě méi xiǎng dào huì fā zhǎn de zhè me dà.",
+   "vi": "Công ty tôi thành lập năm 1998, lúc đầu chỉ có năm người, làm việc trong một căn phòng nhỏ, chẳng ai ngờ phát triển lớn thế này.",
+   "ask": "关于这家公司，可以知道：",
+   "right": "以前很小",
+   "wrong": [
+    "只有五个人",
+    "刚开了一年"
+   ],
+   "why": "Từ năm người trong phòng nhỏ mà lớn mạnh."
+  },
+  "成人": {
+   "zh": "这个电影是给[成人]看的，内容有点儿复杂，小孩子看不懂，还会害怕，你带女儿看别的吧。",
+   "py": "zhè ge diàn yǐng shì gěi chéng rén kàn de, nèi róng yǒu diǎnr fù zá, xiǎo hái zi kàn bù dǒng, hái huì hài pà, nǐ dài nǚ ér kàn bié de ba.",
+   "vi": "Phim này dành cho người lớn, nội dung hơi phức tạp, trẻ con xem không hiểu lại còn sợ, bạn đưa con gái xem phim khác đi.",
+   "ask": "说话的人认为这个电影：",
+   "right": "不适合儿童",
+   "wrong": [
+    "非常无聊",
+    "女孩子会喜欢"
+   ],
+   "why": "Trẻ con không hiểu và sẽ sợ."
+  },
+  "成熟": {
+   "zh": "弟弟虽然才十五岁，但是想法很[成熟]，遇到事情不着急，还常常帮父亲和母亲解决问题。",
+   "py": "dì di suī rán cái shí wǔ suì, dàn shì xiǎng fǎ hěn chéng shú, yù dào shì qing bù zháo jí, hái cháng cháng bāng fù qīn hé mǔ qīn jiě jué wèn tí.",
+   "vi": "Em trai tuy mới 15 tuổi nhưng suy nghĩ rất chín chắn, gặp chuyện không cuống, còn hay giúp bố mẹ giải quyết vấn đề.",
+   "ask": "弟弟是一个什么样的人？",
+   "right": "遇到事情很冷静",
+   "wrong": [
+    "容易生气",
+    "年龄很大"
+   ],
+   "why": "Gặp chuyện không cuống."
+  },
+  "成语": {
+   "zh": "每个[成语]的里面几乎都有一个历史故事，先听故事再记，比一遍一遍地写有意思多了。",
+   "py": "měi gè chéng yǔ de lǐ miàn jī hū dōu yǒu yí gè lì shǐ gù shì, xiān tīng gù shì zài jì, bǐ yí biàn yi biàn dì xiě yǒu yì si duō le.",
+   "vi": "Đằng sau mỗi thành ngữ hầu như đều có một câu chuyện lịch sử, nghe chuyện trước rồi nhớ thì thú vị hơn viết đi viết lại nhiều.",
+   "ask": "说话的人认为学成语最好：",
+   "right": "听故事",
+   "wrong": [
+    "多写几遍",
+    "看历史电影"
+   ],
+   "why": "Nghe chuyện trước rồi mới nhớ."
+  },
+  "成长": {
+   "zh": "孩子在[成长]过程中一定会出错，家长不要太着急批评，应该让他们自己去找原因。",
+   "py": "hái zi zài chéng zhǎng guò chéng zhōng yí dìng huì chū cuò, jiā zhǎng bú yào tài zháo jí pī píng, yīng gāi ràng tā men zì jǐ qù zhǎo yuán yīn.",
+   "vi": "Trong quá trình trưởng thành trẻ nhất định sẽ mắc lỗi, phụ huynh đừng vội phê bình, nên để trẻ tự tìm nguyên nhân.",
+   "ask": "孩子出错的时候，家长应该：",
+   "right": "让他们自己想一想",
+   "wrong": [
+    "马上批评",
+    "帮他们道歉"
+   ],
+   "why": "Để trẻ tự tìm nguyên nhân."
+  },
+  "诚恳": {
+   "zh": "他的态度非常[诚恳]，说了三次对不起，还自己花钱把坏了的窗户换好了，邻居也就不生气了。",
+   "py": "tā de tài dù fēi cháng chéng kěn, shuō le sān cì duì bù qǐ, hái zì jǐ huā qián bǎ huài le de chuāng hù huàn hǎo le, lín jū yě jiù bù shēng qì le.",
+   "vi": "Thái độ anh ấy rất thành khẩn, xin lỗi ba lần, còn tự bỏ tiền thay cái cửa sổ hỏng, hàng xóm cũng hết giận.",
+   "ask": "邻居为什么不生气了？",
+   "right": "他认真地道歉了",
+   "wrong": [
+    "窗户没有坏",
+    "他们是亲戚"
+   ],
+   "why": "Xin lỗi thành thật và sửa lại."
+  },
+  "承担": {
+   "zh": "经理对大家说：“你们按照计划去做，出了问题由我来[承担]责任。”听了这话，大家都放心多了。",
+   "py": "jīng lǐ duì dà jiā shuō: \"nǐ men àn zhào jì huà qù zuò, chū le wèn tí yóu wǒ lái chéng dān zé rèn.\"tīng le zhè huà, dà jiā dōu fàng xīn duō le.",
+   "vi": "Giám đốc nói với mọi người: \"Các bạn cứ làm theo kế hoạch, có vấn đề tôi chịu trách nhiệm.\" Nghe thế ai cũng yên tâm hơn nhiều.",
+   "ask": "如果出了问题，谁来负责？",
+   "right": "经理",
+   "wrong": [
+    "大家一起",
+    "做错的人"
+   ],
+   "why": "由我来承担责任 → giám đốc chịu."
+  },
+  "承认": {
+   "zh": "他[承认]蛋糕是自己吃的，不过他说，那是因为没人告诉他，今天是妹妹的生日。",
+   "py": "tā chéng rèn dàn gāo shì zì jǐ chī de, bú guò tā shuō, nà shì yīn wèi méi rén gào sù tā, jīn tiān shì mèi mei de shēng rì.",
+   "vi": "Cậu ấy thừa nhận bánh là mình ăn, nhưng nói đó là vì không ai bảo hôm nay là sinh nhật em gái.",
+   "ask": "他为什么吃了蛋糕？",
+   "right": "不知道是给妹妹的",
+   "wrong": [
+    "太饿了",
+    "妹妹让他吃的"
+   ],
+   "why": "Không biết hôm nay sinh nhật em."
+  },
+  "承受": {
+   "zh": "工作的压力太大了，他觉得自己快[承受]不了了，所以向公司申请休息两个月，去海边住一段时间。",
+   "py": "gōng zuò de yā lì tài dà le, tā jué de zì jǐ kuài chéng shòu bù liǎo liǎo, suǒ yǐ xiàng gōng sī shēn qǐng xiū xi liǎng gè yuè, qù hǎi biān zhù yí duàn shí jiān.",
+   "vi": "Áp lực công việc quá lớn, anh ấy thấy mình sắp chịu không nổi, nên xin công ty nghỉ hai tháng, ra biển ở một thời gian.",
+   "ask": "他为什么不上班？",
+   "right": "压力太大",
+   "wrong": [
+    "收入太低",
+    "要去国外学习"
+   ],
+   "why": "Chịu không nổi áp lực nên xin nghỉ."
+  },
+  "程度": {
+   "zh": "以他现在的汉语[程度]，听新闻还有些困难，但是跟中国人买东西、问路，完全没有问题。",
+   "py": "yǐ tā xiàn zài de Hàn yǔ chéng dù, tīng xīn wén hái yǒu xiē kùn nán, dàn shì gēn Zhōng guó rén mǎi dōng xi, wèn lù, wán quán méi yǒu wèn tí.",
+   "vi": "Với trình độ tiếng Trung hiện giờ, nghe tin tức anh ấy còn hơi khó, nhưng mua đồ, hỏi đường với người Trung thì hoàn toàn không vấn đề.",
+   "ask": "他现在：",
+   "right": "能进行简单的交流",
+   "wrong": [
+    "能听懂所有新闻",
+    "一句汉语都不会说"
+   ],
+   "why": "Mua đồ, hỏi đường được → giao tiếp đơn giản."
+  },
+  "程序": {
+   "zh": "在国外租房子的[程序]比较麻烦，要先交材料，再等房东同意，至少要一个星期，所以得早一点儿准备。",
+   "py": "zài guó wài zū fáng zi de chéng xù bǐ jiào má fan, yào xiān jiāo cái liào, zài děng fáng dōng tóng yì, zhì shǎo yào yí gè xīng qī, suǒ yǐ de zǎo yì diǎnr zhǔn bèi.",
+   "vi": "Thủ tục thuê nhà ở nước ngoài khá phiền, phải nộp giấy tờ trước, rồi đợi chủ nhà đồng ý, ít nhất một tuần, nên phải chuẩn bị sớm.",
+   "ask": "在国外租房子：",
+   "right": "需要不少时间",
+   "wrong": [
+    "当天就能住进去",
+    "不用准备材料"
+   ],
+   "why": "Ít nhất một tuần."
+  },
+  "吃亏": {
+   "zh": "奶奶常说：“[吃亏]不是坏事。你多做一点儿，大家都看得见，以后也愿意帮你。”",
+   "py": "nǎi nai cháng shuō: \"chī kuī bú shì huài shì. nǐ duō zuò yì diǎnr, dà jiā dōu kàn dé jiàn, yǐ hòu yě yuàn yì bāng nǐ.\"",
+   "vi": "Bà hay nói: \"Chịu thiệt không phải chuyện xấu. Cháu làm nhiều hơn một chút, mọi người đều thấy, sau này cũng sẵn lòng giúp cháu.\"",
+   "ask": "奶奶希望他：",
+   "right": "多帮助人",
+   "wrong": [
+    "少做一点儿事",
+    "别让人看见"
+   ],
+   "why": "Làm nhiều hơn một chút thì sau này người ta cũng giúp mình."
+  },
+  "池塘": {
+   "zh": "爷爷家门前有一个小[池塘]，夏天里面有很多小鱼，我和弟弟常常在那儿玩儿一个下午。",
+   "py": "yé ye jiā mén qián yǒu yí gè xiǎo chí táng, xià tiān lǐ miàn yǒu hěn duō xiǎo yú, wǒ hé dì di cháng cháng zài nàr wánr yí gè xià wǔ.",
+   "vi": "Trước nhà ông có một cái ao nhỏ, mùa hè có nhiều cá con, tôi và em trai hay chơi ở đó cả buổi chiều.",
+   "ask": "他们夏天喜欢：",
+   "right": "在水边玩儿",
+   "wrong": [
+    "去河里游泳",
+    "在家里睡觉"
+   ],
+   "why": "Chơi bên ao cá."
+  },
+  "迟早": {
+   "zh": "他天天熬夜，又不锻炼，我早就说过身体[迟早]会出问题，他就是不听，现在住院了吧？",
+   "py": "tā tiān tiān áo yè, yòu bú duàn liàn, wǒ zǎo jiù shuō guò shēn tǐ chí zǎo huì chū wèn tí, tā jiù shì bù tīng, xiàn zài zhù yuàn le ba?",
+   "vi": "Ngày nào anh ấy cũng thức khuya, lại không tập thể dục, tôi nói từ lâu sớm muộn sức khoẻ cũng có vấn đề mà anh không nghe, giờ nằm viện rồi đấy.",
+   "ask": "说话的人觉得他生病：",
+   "right": "不奇怪",
+   "wrong": [
+    "非常突然",
+    "是医生的错误"
+   ],
+   "why": "Đã đoán trước từ lâu."
+  },
+  "持续": {
+   "zh": "这场大雪[持续]了三天，晚上也没停，飞机和火车都停了，很多人只能在车站里过春节。",
+   "py": "zhè chǎng dà xuě chí xù le sān tiān, wǎn shang yě méi tíng, fēi jī hé huǒ chē dōu tíng le, hěn duō rén zhǐ néng zài chē zhàn lǐ guò Chūn jié.",
+   "vi": "Trận tuyết lớn này kéo dài ba ngày ba đêm, máy bay tàu hoả đều ngừng, nhiều người đành ăn Tết ở nhà ga.",
+   "ask": "很多人为什么没回家过春节？",
+   "right": "没有火车和飞机",
+   "wrong": [
+    "工作太忙",
+    "没买到票"
+   ],
+   "why": "Tuyết ba ngày nên tàu xe ngừng chạy."
+  },
+  "尺子": {
+   "zh": "买沙发以前，你先用[尺子]看看客厅有多长，上次那张桌子买回来放不进去，多麻烦啊！",
+   "py": "mǎi shā fā yǐ qián, nǐ xiān yòng chǐ zi kàn kàn kè tīng yǒu duō cháng, shàng cì nà zhāng zhuō zi mǎi huí lai fàng bú jìn qù, duō má fan a!",
+   "vi": "Trước khi mua sofa, bạn lấy thước xem phòng khách dài bao nhiêu đã, lần trước cái bàn mua về không để vừa, phiền biết mấy!",
+   "ask": "上次买的桌子怎么了？",
+   "right": "太大了",
+   "wrong": [
+    "太旧了",
+    "质量不好"
+   ],
+   "why": "Không để vừa vào phòng → quá to."
+  },
+  "翅膀": {
+   "zh": "弟弟在公园里发现了一只小鸟，它的[翅膀]坏了，不能飞，他就把它带回家，照顾了一个多月。",
+   "py": "dì di zài gōng yuán lǐ fā xiàn le yì zhǐ xiǎo niǎo, tā de chì bǎng huài le, bù néng fēi, tā jiù bǎ tā dài huí jiā, zhào gu le yí gè duō yuè.",
+   "vi": "Em trai thấy một chú chim nhỏ trong công viên, cánh nó hỏng, không bay được, em bèn mang về nhà chăm hơn một tháng.",
+   "ask": "弟弟为什么带小鸟回家？",
+   "right": "它不能飞了",
+   "wrong": [
+    "它长得很漂亮",
+    "它是邻居的"
+   ],
+   "why": "Cánh hỏng nên cần chăm sóc."
+  },
+  "冲": {
+   "zh": "听说邻居家里起火了，他想都没想就[冲]进房间，把睡着的孩子抱了出来，自己的头发都没了一半。",
+   "py": "tīng shuō lín jū jiā lǐ qǐ huǒ le, tā xiǎng dōu méi xiǎng jiù chōng jìn fáng jiān, bǎ shuì zháo de hái zi bào le chū lái, zì jǐ de tóu fa dōu méi le yí bàn.",
+   "vi": "Nghe nói nhà hàng xóm cháy, anh ấy không nghĩ ngợi gì xông vào phòng, bế đứa trẻ đang ngủ ra, tóc mình cháy mất một nửa.",
+   "ask": "关于他，可以知道：",
+   "right": "很勇敢",
+   "wrong": [
+    "跟邻居吵架了",
+    "一直在睡觉"
+   ],
+   "why": "Lao vào đám cháy cứu trẻ."
+  },
+  "充分": {
+   "zh": "他说自己迟到是因为堵车，可是他家离公司走路只要五分钟，他的解释很不[充分]。",
+   "py": "tā shuō zì jǐ chí dào shì yīn wèi dǔ chē, kě shì tā jiā lí gōng sī zǒu lù zhǐ yào wǔ fēn zhōng, tā de jiě shì hěn bù chōng fèn.",
+   "vi": "Anh ấy nói đến muộn vì tắc đường, nhưng nhà anh cách công ty đi bộ có năm phút, lý do này chẳng thuyết phục chút nào.",
+   "ask": "说话的人：",
+   "right": "不相信他的话",
+   "wrong": [
+    "觉得他很辛苦",
+    "也遇到了堵车"
+   ],
+   "why": "Nhà cách năm phút đi bộ thì tắc đường gì."
+  },
+  "充满": {
+   "zh": "孩子的房间里[充满]了快乐的声音，爸爸在给他们讲故事，讲到有趣的地方，自己也笑得停不下来。",
+   "py": "hái zi de fáng jiān lǐ chōng mǎn le kuài lè de shēng yīn, bà ba zài gěi tā men jiǎng gù shì, jiǎng dào yǒu qù de dì fāng, zì jǐ yě xiào de tíng bú xià lai.",
+   "vi": "Phòng của bọn trẻ đầy tiếng cười, bố đang kể chuyện cho chúng, đến đoạn thú vị thì chính bố cũng cười không ngớt.",
+   "ask": "孩子们为什么笑？",
+   "right": "故事很有意思",
+   "wrong": [
+    "爸爸讲错了",
+    "他们在看电视"
+   ],
+   "why": "Bố kể chuyện vui."
+  },
+  "重复": {
+   "zh": "您说得太快了，我没听清楚地址，能不能再[重复]一遍？我用笔写下来，省得又忘了。",
+   "py": "nín shuō de tài kuài le, wǒ méi tīng qīng chu dì zhǐ, néng bu néng zài chóng fù yí biàn? wǒ yòng bǐ xiě xià lai, shěng de yòu wàng le.",
+   "vi": "Anh nói nhanh quá, tôi chưa nghe rõ địa chỉ, nhắc lại lần nữa được không? Tôi lấy bút ghi lại, kẻo lại quên.",
+   "ask": "说话的人希望他：",
+   "right": "再说一次地址",
+   "wrong": [
+    "把地址写下来",
+    "说得声音小一点儿"
+   ],
+   "why": "重复一遍 = nói lại một lần; người ghi là mình."
+  },
+  "宠物": {
+   "zh": "很多老人喜欢养[宠物]，孩子们工作忙，不能常回家，有一只小猫或者小狗陪着，就不那么无聊了。",
+   "py": "hěn duō lǎo rén xǐ huan yǎng chǒng wù, hái zi men gōng zuò máng, bù néng cháng huí jiā, yǒu yì zhǐ xiǎo māo huò zhě xiǎo gǒu péi zhe, jiù bú nà me wú liáo le.",
+   "vi": "Nhiều người già thích nuôi thú cưng, con cái bận làm, không về nhà thường xuyên được, có mèo hay chó con bên cạnh thì đỡ buồn.",
+   "ask": "老人为什么喜欢养小动物？",
+   "right": "有它们陪着",
+   "wrong": [
+    "能赚一些钱",
+    "孩子们让他们养"
+   ],
+   "why": "Con cái ít về, có con vật bầu bạn."
+  },
+  "抽屉": {
+   "zh": "我找了一个上午的眼镜，沙发、床上都没有，打开[抽屉]一看，原来跟手表放在一起了。",
+   "py": "wǒ zhǎo le yí gè shàng wǔ de yǎn jìng, shā fā, chuáng shàng dōu méi yǒu, dǎ kāi chōu ti yí kàn, yuán lái gēn shǒu biǎo fàng zài yì qǐ le.",
+   "vi": "Tôi tìm kính cả buổi sáng, sofa, trên giường đều không có, mở ngăn kéo ra xem, hoá ra để cùng đồng hồ.",
+   "ask": "说话的人现在：",
+   "right": "找到眼镜了",
+   "wrong": [
+    "还在找手表",
+    "想买新眼镜"
+   ],
+   "why": "Kính ở trong ngăn kéo."
+  },
+  "抽象": {
+   "zh": "这张画儿太[抽象]了，我看了半天也没看懂，朋友却说画的是春天，还说非常漂亮。",
+   "py": "zhè zhāng huàr tài chōu xiàng le, wǒ kàn le bàn tiān yě méi kàn dǒng, péng you què shuō huà de shì chūn tiān, hái shuō fēi cháng piào liang.",
+   "vi": "Bức tranh này trừu tượng quá, tôi xem mãi không hiểu, bạn tôi lại bảo vẽ mùa xuân, còn nói rất đẹp.",
+   "ask": "关于这张画儿，说话的人：",
+   "right": "看不明白",
+   "wrong": [
+    "觉得很漂亮",
+    "知道画的是春天"
+   ],
+   "why": "Người thấy đẹp là bạn, còn mình không hiểu."
+  },
+  "丑": {
+   "zh": "小时候我觉得自己长得很[丑]，不爱照相，现在再看以前的照片，其实挺可爱的。",
+   "py": "xiǎo shí hou wǒ jué de zì jǐ zhǎng de hěn chǒu, bú ài zhào xiàng, xiàn zài zài kàn yǐ qián de zhào piàn, qí shí tǐng kě ài de.",
+   "vi": "Hồi nhỏ tôi thấy mình xấu, không thích chụp ảnh, giờ xem lại ảnh cũ thì thật ra khá đáng yêu.",
+   "ask": "他小时候为什么不喜欢照相？",
+   "right": "觉得自己不好看",
+   "wrong": [
+    "没有照相机",
+    "家里人不同意"
+   ],
+   "why": "丑 = không đẹp."
+  },
+  "臭": {
+   "zh": "你的袜子多少天没洗了？太[臭]了！客人马上就来，快拿到卫生间去洗，再把窗户打开。",
+   "py": "nǐ de wà zi duō shǎo tiān méi xǐ le? tài chòu le! kè rén mǎ shàng jiù lái, kuài ná dào wèi shēng jiān qù xǐ, zài bǎ chuāng hù dǎ kāi.",
+   "vi": "Tất của anh bao nhiêu ngày chưa giặt rồi? Thối quá! Khách sắp đến, mau mang vào nhà vệ sinh giặt, rồi mở cửa sổ ra.",
+   "ask": "说话的人为什么让他开窗户？",
+   "right": "房间里味道不好",
+   "wrong": [
+    "房间里太热",
+    "想看看客人来了没有"
+   ],
+   "why": "Tất thối nên phải mở cửa cho thoáng."
+  },
+  "出版": {
+   "zh": "她写的第一本小说找了十几家公司，没有一家愿意[出版]，没想到现在每家书店都在卖。",
+   "py": "tā xiě de dì yī běn xiǎo shuō zhǎo le shí jǐ jiā gōng sī, méi yǒu yì jiā yuàn yì chū bǎn, méi xiǎng dào xiàn zài měi jiā shū diàn dōu zài mài.",
+   "vi": "Cuốn tiểu thuyết đầu tay của cô gõ cửa hơn chục công ty, không nơi nào chịu xuất bản, không ngờ giờ hiệu sách nào cũng bán.",
+   "ask": "关于她的第一本小说，可以知道：",
+   "right": "开始时没人看好",
+   "wrong": [
+    "马上就成功了",
+    "现在还没有卖"
+   ],
+   "why": "Hơn chục nơi từ chối."
+  },
+  "出口": {
+   "zh": "地铁站有四个[出口]，我在北边那个等你，一出来就能看见一家书店，我穿着红色的大衣。",
+   "py": "dì tiě zhàn yǒu sì gè chū kǒu, wǒ zài běi biān nà gè děng nǐ, yì chū lái jiù néng kàn jiàn yì jiā shū diàn, wǒ chuān zhuó hóng sè de dà yī.",
+   "vi": "Ga tàu điện ngầm có bốn lối ra, tôi đợi bạn ở lối phía bắc, ra là thấy ngay một hiệu sách, tôi mặc áo khoác đỏ.",
+   "ask": "他们要在哪儿见面？",
+   "right": "地铁站外边",
+   "wrong": [
+    "书店里",
+    "公园北边"
+   ],
+   "why": "Đợi ở lối ra phía bắc."
+  },
+  "出色": {
+   "zh": "这次晚会大家表演得都很[出色]，尤其是小张的京剧，一点儿也不比专业演员差。",
+   "py": "zhè cì wǎn huì dà jiā biǎo yǎn de dōu hěn chū sè, yóu qí shì xiǎo zhāng de jīng jù, yì diǎnr yě bù bǐ zhuān yè yǎn yuán chà.",
+   "vi": "Buổi liên hoan này mọi người biểu diễn đều xuất sắc, nhất là tiết mục kinh kịch của Tiểu Trương, chẳng kém gì diễn viên chuyên nghiệp.",
+   "ask": "小张的京剧：",
+   "right": "唱得非常好",
+   "wrong": [
+    "唱得比较差",
+    "没有人喜欢"
+   ],
+   "why": "Không thua diễn viên chuyên nghiệp."
+  },
+  "出示": {
+   "zh": "先生，进去以前请[出示]您的票。什么？票丢了？那请您到那边的办公室说明一下儿情况。",
+   "py": "xiān sheng, jìn qù yǐ qián qǐng chū shì nín de piào. shén me? piào diū le? nà qǐng nín dào nà bian de bàn gōng shì shuō míng yí xiàr qíng kuàng.",
+   "vi": "Thưa ông, trước khi vào xin xuất trình vé. Sao ạ? Mất vé? Vậy mời ông qua văn phòng bên kia trình bày tình hình.",
+   "ask": "这位先生为什么进不去？",
+   "right": "找不到票了",
+   "wrong": [
+    "来得太早",
+    "没穿正式的衣服"
+   ],
+   "why": "Phải đưa vé mà vé mất."
+  },
+  "出席": {
+   "zh": "很多国家的科学家都[出席]了这次会议，大家用三天时间讨论了怎么保护海洋。",
+   "py": "hěn duō guó jiā de kē xué jiā dōu chū xí le zhè cì huì yì, dà jiā yòng sān tiān shí jiān tǎo lùn le zěn me bǎo hù hǎi yáng.",
+   "vi": "Các nhà khoa học nhiều nước đều dự hội nghị này, mọi người dành ba ngày thảo luận cách bảo vệ đại dương.",
+   "ask": "这次会议讨论的是：",
+   "right": "环境问题",
+   "wrong": [
+    "经济问题",
+    "教育问题"
+   ],
+   "why": "Bảo vệ đại dương → môi trường."
+  },
+  "初级": {
+   "zh": "我只学过三个月汉语，应该上[初级]班，可是走错了教室，听了一节课，一个字都没听懂。",
+   "py": "wǒ zhǐ xué guò sān gè yuè Hàn yǔ, yīng gāi shàng chū jí bān, kě shì zǒu cuò le jiào shì, tīng le yì jié kè, yí gè zì dōu méi tīng dǒng.",
+   "vi": "Tôi mới học tiếng Trung ba tháng, đáng ra phải học lớp sơ cấp, nhưng vào nhầm phòng, nghe một tiết mà không hiểu chữ nào.",
+   "ask": "他为什么听不懂？",
+   "right": "去错教室了",
+   "wrong": [
+    "老师说得太快",
+    "学的时间太短"
+   ],
+   "why": "Vào nhầm lớp trình độ cao hơn."
+  },
+  "除非": {
+   "zh": "明天的活动不会推迟，[除非]下大雪。请大家按时到，早饭由公司提供。",
+   "py": "míng tiān de huó dòng bú huì tuī chí, chú fēi xià dà xuě. qǐng dà jiā àn shí dào, zǎo fàn yóu gōng sī tí gōng.",
+   "vi": "Hoạt động ngày mai sẽ không hoãn, trừ phi tuyết lớn. Mời mọi người đến đúng giờ, bữa sáng do công ty lo.",
+   "ask": "什么情况下活动会推迟？",
+   "right": "下大雪",
+   "wrong": [
+    "有人迟到",
+    "公司没准备早饭"
+   ],
+   "why": "除非 = chỉ khi tuyết lớn mới hoãn."
+  },
+  "除夕": {
+   "zh": "[除夕]那天晚上，不管多远，家人都要回家一起吃饭，孩子们最高兴，因为可以很晚才睡觉。",
+   "py": "chú xī nà tiān wǎn shang, bù guǎn duō yuǎn, jiā rén dōu yào huí jiā yì qǐ chī fàn, hái zi men zuì gāo xìng, yīn wèi kě yǐ hěn wǎn cái shuì jiào.",
+   "vi": "Đêm giao thừa, dù xa mấy cả nhà cũng phải về ăn cơm cùng nhau, bọn trẻ vui nhất vì được ngủ rất muộn.",
+   "ask": "孩子们为什么高兴？",
+   "right": "不用早睡",
+   "wrong": [
+    "不用上学",
+    "能去旅行"
+   ],
+   "why": "Đêm đó được thức khuya."
+  },
+  "处理": {
+   "zh": "这件事很复杂，你先别急着做决定，等我问清楚情况，咱们再商量怎么[处理]。",
+   "py": "zhè jiàn shì hěn fù zá, nǐ xiān bié jí zhe zuò jué dìng, děng wǒ wèn qīng chu qíng kuàng, zán men zài shāng liáng zěn me chǔ lǐ.",
+   "vi": "Việc này phức tạp, bạn khoan vội quyết định, đợi tôi hỏi rõ tình hình rồi mình bàn cách xử lý.",
+   "ask": "说话的人打算先：",
+   "right": "了解情况",
+   "wrong": [
+    "做决定",
+    "跟他道歉"
+   ],
+   "why": "Hỏi rõ tình hình trước rồi mới bàn."
+  },
+  "传播": {
+   "zh": "有了互联网，消息[传播]得特别快，但是不一定都是真的，我们看到以后要自己判断。",
+   "py": "yǒu le hù lián wǎng, xiāo xi chuán bō de tè bié kuài, dàn shì bù yí dìng dū shì zhēn de, wǒ men kàn dào yǐ hòu yào zì jǐ pàn duàn.",
+   "vi": "Có internet, tin tức lan truyền rất nhanh nhưng chưa chắc đều thật, ta đọc rồi phải tự phán đoán.",
+   "ask": "说话的人认为，网上的消息：",
+   "right": "不能都相信",
+   "wrong": [
+    "全是假的",
+    "来得太慢"
+   ],
+   "why": "Nhanh nhưng chưa chắc thật."
+  },
+  "传染": {
+   "zh": "医生说这种感冒会[传染]，所以妈妈让我自己住一个房间，吃饭的碗也跟大家的分开洗。",
+   "py": "yī shēng shuō zhè zhǒng gǎn mào huì chuán rǎn, suǒ yǐ mā ma ràng wǒ zì jǐ zhù yí gè fáng jiān, chī fàn de wǎn yě gēn dà jiā de fēn kāi xǐ.",
+   "vi": "Bác sĩ nói loại cảm này lây, nên mẹ bảo tôi ở riêng một phòng, bát ăn cơm cũng rửa riêng với mọi người.",
+   "ask": "妈妈为什么这样做？",
+   "right": "怕家人也生病",
+   "wrong": [
+    "想让他安静地学习",
+    "他的碗太脏了"
+   ],
+   "why": "Cảm lây nên phải cách ra."
+  },
+  "传说": {
+   "zh": "[传说]很久以前，天上有十个太阳，热得植物都死了，人们没有东西吃，生活非常困难。",
+   "py": "chuán shuō hěn jiǔ yǐ qián, tiān shàng yǒu shí gè tài yang, rè de zhí wù dōu sǐ le, rén men méi yǒu dōng xi chī, shēng huó fēi cháng kùn nán.",
+   "vi": "Truyền thuyết kể ngày xưa trên trời có mười mặt trời, nóng đến nỗi cây cối chết hết, người ta không có gì ăn, cuộc sống vô cùng khó khăn.",
+   "ask": "那时候人们为什么生活困难？",
+   "right": "天气太热",
+   "wrong": [
+    "人太多了",
+    "一直下雨"
+   ],
+   "why": "Mười mặt trời làm cây chết, không có đồ ăn."
+  },
+  "传统": {
+   "zh": "春节包饺子是北方的[传统]，我虽然在南方长大，但是妻子是北方人，所以我也学会了。",
+   "py": "Chūn jié bāo jiǎo zi shì běi fāng de chuán tǒng, wǒ suī rán zài nán fāng zhǎng dà, dàn shì qī zi shì běi fāng rén, suǒ yǐ wǒ yě xué huì le.",
+   "vi": "Gói sủi cảo dịp Tết là truyền thống miền Bắc, tôi tuy lớn lên ở miền Nam nhưng vợ là người Bắc, nên tôi cũng học được.",
+   "ask": "关于说话的人，可以知道：",
+   "right": "会包饺子",
+   "wrong": [
+    "是北方人",
+    "不喜欢吃饺子"
+   ],
+   "why": "Lấy vợ người Bắc nên học được cách gói."
+  },
+  "窗帘": {
+   "zh": "早上六点太阳就照进来了，我睡不好，周末想去买一个厚一点儿的[窗帘]。",
+   "py": "zǎo shang liù diǎn tài yang jiù zhào jìn lái le, wǒ shuì bù hǎo, zhōu mò xiǎng qù mǎi yí gè hòu yì diǎnr de chuāng lián.",
+   "vi": "Sáu giờ sáng nắng đã chiếu vào, tôi ngủ không ngon, cuối tuần muốn đi mua rèm cửa dày hơn.",
+   "ask": "他为什么想买厚窗帘？",
+   "right": "早上阳光太早",
+   "wrong": [
+    "晚上外面太吵",
+    "旧的不好看"
+   ],
+   "why": "Nắng chiếu sớm làm mất ngủ."
+  },
+  "闯": {
+   "zh": "他怕上班迟到，开车[闯]了红灯，马上就被警察叫住了，结果比平时还晚到了一个小时。",
+   "py": "tā pà shàng bān chí dào, kāi chē chuǎng le hóng dēng, mǎ shàng jiù bèi jǐng chá jiào zhù le, jié guǒ bǐ píng shí hái wǎn dào le yí gè xiǎo shí.",
+   "vi": "Anh ấy sợ đi làm muộn, lái xe vượt đèn đỏ, lập tức bị cảnh sát gọi lại, kết quả còn đến muộn hơn mọi khi một tiếng.",
+   "ask": "他为什么晚到了一个小时？",
+   "right": "没等红灯",
+   "wrong": [
+    "车坏了",
+    "起床晚了"
+   ],
+   "why": "Vượt đèn đỏ bị cảnh sát giữ lại."
+  },
+  "创造": {
+   "zh": "这位导游特别会[创造]快乐，坐车时间那么长，他又唱歌又讲笑话，谁也没觉得无聊。",
+   "py": "zhè wèi dǎo yóu tè bié huì chuàng zào kuài lè, zuò chē shí jiān nà me cháng, tā yòu chàng gē yòu jiǎng xiào huà, shéi yě méi jué de wú liáo.",
+   "vi": "Anh hướng dẫn viên này rất biết tạo niềm vui, ngồi xe lâu thế mà anh vừa hát vừa kể chuyện cười, chẳng ai thấy chán.",
+   "ask": "坐车的时候，大家：",
+   "right": "很开心",
+   "wrong": [
+    "都睡着了",
+    "觉得太累"
+   ],
+   "why": "Hát, kể chuyện cười nên không ai chán."
+  },
+  "吹": {
+   "zh": "外面的风真大，把我的帽子都[吹]到河里去了，我只好再买一个。",
+   "py": "wài miàn de fēng zhēn dà, bǎ wǒ de mào zi dōu chuī dào hé lǐ qù le, wǒ zhǐ hǎo zài mǎi yí gè.",
+   "vi": "Gió ngoài kia to thật, thổi cả mũ tôi xuống sông, tôi đành mua cái khác.",
+   "ask": "他为什么要买帽子？",
+   "right": "原来的掉到水里了",
+   "wrong": [
+    "原来的太小",
+    "今天太冷"
+   ],
+   "why": "Gió thổi mũ xuống sông."
+  },
+  "词汇": {
+   "zh": "阅读文章时遇到不认识的[词汇]，不要马上查字典，先看看前后的句子，猜一猜它的意思。",
+   "py": "yuè dú wén zhāng shí yù dào bú rèn shi de cí huì, bú yào mǎ shàng chá zì diǎn, xiān kàn kàn qián hòu de jù zi, cāi yi cāi tā de yì si.",
+   "vi": "Lúc đọc bài gặp từ vựng không biết, đừng tra từ điển ngay, xem câu trước câu sau, đoán thử nghĩa của nó.",
+   "ask": "遇到不认识的词，应该先：",
+   "right": "猜意思",
+   "wrong": [
+    "问老师",
+    "查字典"
+   ],
+   "why": "Đoán theo câu trước sau, đừng tra ngay."
+  },
+  "辞职": {
+   "zh": "他上个月[辞职]了，不是因为工资低，而是想用一年的时间，骑自行车去看看不同的城市。",
+   "py": "tā shàng gè yuè cí zhí le, bú shì yīn wèi gōng zī dī, ér shì xiǎng yòng yì nián de shí jiān, qí zì xíng chē qù kàn kàn bù tóng de chéng shì.",
+   "vi": "Tháng trước anh ấy nghỉ việc, không phải vì lương thấp mà muốn dùng một năm đạp xe đi xem các thành phố khác nhau.",
+   "ask": "他为什么不工作了？",
+   "right": "想去旅行",
+   "wrong": [
+    "工资不高",
+    "找到了更好的工作"
+   ],
+   "why": "不是因为工资低，而是想… → muốn đi du lịch."
+  },
+  "此外": {
+   "zh": "这个手机照相很清楚，价格也合适，[此外]，它的电用两天都没问题，我觉得可以买。",
+   "py": "zhè ge shǒu jī zhào xiàng hěn qīng chu, jià gé yě hé shì, cǐ wài, tā de diàn yòng liǎng tiān dōu méi wèn tí, wǒ jué de kě yǐ mǎi.",
+   "vi": "Điện thoại này chụp ảnh rõ, giá cũng hợp lý, ngoài ra pin dùng hai ngày không vấn đề, tôi thấy nên mua.",
+   "ask": "说话的人觉得这个手机：",
+   "right": "值得买",
+   "wrong": [
+    "太贵了",
+    "照相不清楚"
+   ],
+   "why": "Ba điểm tốt → nên mua."
+  },
+  "次要": {
+   "zh": "找朋友，长得漂亮不漂亮是[次要]的，最重要的是性格好，能互相理解。",
+   "py": "zhǎo péng you, zhǎng de piào liang bù piào liang shì cì yào de, zuì zhòng yào de shì xìng gé hǎo, néng hù xiāng lǐ jiě.",
+   "vi": "Tìm bạn đời, xinh hay không là thứ yếu, quan trọng nhất là tính tốt, hiểu được nhau.",
+   "ask": "说话的人找朋友最看重：",
+   "right": "性格",
+   "wrong": [
+    "样子",
+    "收入"
+   ],
+   "why": "Vẻ ngoài chỉ là thứ yếu."
+  },
+  "刺激": {
+   "zh": "酒喝多了会[刺激]皮肤，让它又红又干，所以大夫建议她这个月只喝水，不要喝酒和咖啡。",
+   "py": "jiǔ hē duō le huì cì jī pí fū, ràng tā yòu hóng yòu gān, suǒ yǐ dài fu jiàn yì tā zhè ge yuè zhǐ hē shuǐ, bú yào hē jiǔ hé kā fēi.",
+   "vi": "Uống nhiều rượu sẽ kích thích da, khiến da vừa đỏ vừa khô, nên bác sĩ khuyên tháng này cô chỉ uống nước, đừng uống rượu và cà phê.",
+   "ask": "大夫为什么不让她喝酒？",
+   "right": "对皮肤不好",
+   "wrong": [
+    "会影响睡觉",
+    "酒的价格太高"
+   ],
+   "why": "Rượu làm da đỏ và khô."
+  },
+  "匆忙": {
+   "zh": "今天早上起晚了，走得太[匆忙]，到了公司才发现，我穿了两只颜色不一样的鞋。",
+   "py": "jīn tiān zǎo shang qǐ wǎn le, zǒu de tài cōng máng, dào le gōng sī cái fā xiàn, wǒ chuān le liǎng zhǐ yán sè bù yí yàng de xié.",
+   "vi": "Sáng nay dậy muộn, đi vội quá, đến công ty mới phát hiện tôi đi hai chiếc giày khác màu.",
+   "ask": "他为什么穿错了鞋？",
+   "right": "走得太急",
+   "wrong": [
+    "房间里太暗",
+    "鞋都一样"
+   ],
+   "why": "Dậy muộn nên vội vàng."
+  },
+  "从此": {
+   "zh": "小时候爸爸带我去看了一次京剧，[从此]我就喜欢上了它，现在每个月都要去看一场。",
+   "py": "xiǎo shí hou bà ba dài wǒ qù kàn le yí cì jīng jù, cóng cǐ wǒ jiù xǐ huan shàng le tā, xiàn zài měi gè yuè dōu yào qù kàn yì chǎng.",
+   "vi": "Hồi nhỏ bố đưa tôi đi xem kinh kịch một lần, từ đó tôi mê luôn, giờ tháng nào cũng đi xem một buổi.",
+   "ask": "他是什么时候喜欢上京剧的？",
+   "right": "小时候",
+   "wrong": [
+    "上个月",
+    "工作以后"
+   ],
+   "why": "Từ lần xem hồi nhỏ."
+  },
+  "从而": {
+   "zh": "公司让大家在家上班，[从而]减少了路上堵车的时间，不少人说自己的工作效果更好了。",
+   "py": "gōng sī ràng dà jiā zài jiā shàng bān, cóng ér jiǎn shǎo le lù shang dǔ chē de shí jiān, bù shǎo rén shuō zì jǐ de gōng zuò xiào guǒ gèng hǎo le.",
+   "vi": "Công ty cho mọi người làm việc ở nhà, nhờ đó giảm thời gian tắc đường, nhiều người nói làm việc hiệu quả hơn.",
+   "ask": "在家上班有什么好处？",
+   "right": "不用担心堵车",
+   "wrong": [
+    "工资更高",
+    "可以不工作"
+   ],
+   "why": "从而 dẫn tới kết quả: đỡ mất thời gian tắc đường."
+  },
+  "从前": {
+   "zh": "[从前]这条街上只有两家小店，现在有电影院、咖啡店，还有很大的超市，晚上比白天还热闹。",
+   "py": "cóng qián zhè tiáo jiē shàng zhǐ yǒu liǎng jiā xiǎo diàn, xiàn zài yǒu diàn yǐng yuàn, kā fēi diàn, hái yǒu hěn dà de chāo shì, wǎn shang bǐ bái tiān hái rè nào.",
+   "vi": "Trước kia phố này chỉ có hai tiệm nhỏ, giờ có rạp phim, quán cà phê, siêu thị lớn, tối còn náo nhiệt hơn ban ngày.",
+   "ask": "和以前比，这条街：",
+   "right": "变化很大",
+   "wrong": [
+    "人更少了",
+    "没有什么不同"
+   ],
+   "why": "Từ hai tiệm nhỏ thành khu phố đông vui."
+  },
+  "从事": {
+   "zh": "她[从事]教育工作二十多年了，学生从七岁的孩子到七十岁的老人都有，她说自己从来没后悔过。",
+   "py": "tā cóng shì jiào yù gōng zuò èr shí duō nián le, xué sheng cóng qī suì de hái zi dào qī shí suì de lǎo rén dōu yǒu, tā shuō zì jǐ cóng lái méi hòu huǐ guò.",
+   "vi": "Cô làm nghề giáo dục hơn 20 năm, học sinh từ trẻ bảy tuổi đến cụ bảy mươi đều có, cô nói chưa bao giờ hối hận.",
+   "ask": "关于她，可以知道：",
+   "right": "很喜欢当老师",
+   "wrong": [
+    "只教老人",
+    "刚开始工作"
+   ],
+   "why": "Hơn hai mươi năm không hối hận."
+  },
+  "粗糙": {
+   "zh": "这个杯子是我自己做的，虽然看着有点儿[粗糙]，但是世界上只有一个，我想把它送给你。",
+   "py": "zhè ge bēi zi shì wǒ zì jǐ zuò de, suī rán kàn zhe yǒu diǎnr cū cāo, dàn shì shì jiè shàng zhǐ yǒu yí gè, wǒ xiǎng bǎ tā sòng gěi nǐ.",
+   "vi": "Cái cốc này tôi tự làm, tuy trông hơi thô nhưng trên đời chỉ có một, tôi muốn tặng bạn.",
+   "ask": "关于这个杯子，可以知道：",
+   "right": "是自己做的",
+   "wrong": [
+    "是在商店买的",
+    "卖得很贵"
+   ],
+   "why": "Tự tay làm nên không được nhẵn đẹp."
+  },
+  "促进": {
+   "zh": "新的高速公路[促进]了这里的经济发展，来旅游的人多了，很多年轻人也不用去大城市找工作了。",
+   "py": "xīn de gāo sù gōng lù cù jìn le zhè lǐ de jīng jì fā zhǎn, lái lǚ yóu de rén duō le, hěn duō nián qīng rén yě bú yòng qù dà chéng shì zhǎo gōng zuò le.",
+   "vi": "Đường cao tốc mới thúc đẩy kinh tế nơi này phát triển, khách du lịch đông hơn, nhiều người trẻ không cần lên thành phố lớn tìm việc nữa.",
+   "ask": "有了高速公路以后，年轻人：",
+   "right": "在这里就能工作",
+   "wrong": [
+    "都去了大城市",
+    "喜欢开车"
+   ],
+   "why": "Kinh tế phát triển nên có việc tại chỗ."
+  },
+  "促使": {
+   "zh": "是什么[促使]他放弃了大公司的工作？他说，是女儿的一句话：“爸爸，我都快不记得你的样子了。”",
+   "py": "shì shén me cù shǐ tā fàng qì le dà gōng sī de gōng zuò? tā shuō, shì nǚ ér de yí jù huà: \"bà ba, wǒ dōu kuài bú jì de nǐ de yàng zi le.\"",
+   "vi": "Điều gì khiến anh ấy bỏ công việc ở công ty lớn? Anh nói đó là một câu của con gái: \"Bố ơi, con sắp quên mặt bố rồi.\"",
+   "ask": "他以前可能：",
+   "right": "很少在家",
+   "wrong": [
+    "工资很低",
+    "不喜欢女儿"
+   ],
+   "why": "Con sắp quên mặt → bố ít ở nhà."
+  },
+  "醋": {
+   "zh": "饺子没有[醋]就不好吃，你去楼下的超市买一瓶吧，顺便再买一些水果。",
+   "py": "jiǎo zi méi yǒu cù jiù bù hǎo chī, nǐ qù lóu xià de chāo shì mǎi yì píng ba, shùn biàn zài mǎi yì xiē shuǐ guǒ.",
+   "vi": "Sủi cảo không có giấm thì không ngon, bạn xuống siêu thị dưới nhà mua một chai đi, tiện mua thêm ít hoa quả.",
+   "ask": "他们一会儿要吃什么？",
+   "right": "饺子",
+   "wrong": [
+    "面条",
+    "水果蛋糕"
+   ],
+   "why": "Mua giấm để ăn sủi cảo."
+  },
+  "催": {
+   "zh": "房东已经[催]了三次了，让我们快点儿把这个月的钱给他，可是我的工资下星期才能到。",
+   "py": "fáng dōng yǐ jīng cuī le sān cì le, ràng wǒ men kuài diǎnr bǎ zhè ge yuè de qián gěi tā, kě shì wǒ de gōng zī xià xīng qī cái néng dào.",
+   "vi": "Chủ nhà giục ba lần rồi, bảo chúng tôi mau đưa tiền tháng này, nhưng tuần sau lương tôi mới về.",
+   "ask": "说话的人为什么还没给房东钱？",
+   "right": "还没有拿到工资",
+   "wrong": [
+    "忘了这件事",
+    "房子有问题"
+   ],
+   "why": "Tuần sau mới có lương."
+  },
+  "存在": {
+   "zh": "这份计划还[存在]一些问题，比如时间太短，人也不够，我们最好再讨论一次。",
+   "py": "zhè fèn jì huà hái cún zài yì xiē wèn tí, bǐ rú shí jiān tài duǎn, rén yě bú gòu, wǒ men zuì hǎo zài tǎo lùn yí cì.",
+   "vi": "Bản kế hoạch này còn một số vấn đề, ví dụ thời gian gấp quá, người cũng không đủ, tốt nhất ta bàn lại lần nữa.",
+   "ask": "说话的人觉得这份计划：",
+   "right": "需要改一改",
+   "wrong": [
+    "非常好",
+    "不用再讨论"
+   ],
+   "why": "Còn vấn đề → bàn lại."
+  },
+  "措施": {
+   "zh": "为了减少污染，市里采取了很多[措施]，比如让大家免费坐地铁，一些街道也不让开车了。",
+   "py": "wèi le jiǎn shǎo wū rǎn, shì lǐ cǎi qǔ le hěn duō cuò shī, bǐ rú ràng dà jiā miǎn fèi zuò dì tiě, yì xiē jiē dào yě bú ràng kāi chē le.",
+   "vi": "Để giảm ô nhiễm, thành phố áp dụng nhiều biện pháp, ví dụ cho mọi người đi tàu điện ngầm miễn phí, vài con phố cũng cấm ô tô.",
+   "ask": "市里为什么让大家免费坐地铁？",
+   "right": "想保护环境",
+   "wrong": [
+    "地铁里人太少",
+    "地铁票太贵"
+   ],
+   "why": "Để giảm ô nhiễm."
+  },
+  "答应": {
+   "zh": "爸爸[答应]过我，如果我数学考九十分以上，就带我去看大海。昨天成绩出来了，九十五！",
+   "py": "bà ba dā ying guò wǒ, rú guǒ wǒ shù xué kǎo jiǔ shí fēn yǐ shàng, jiù dài wǒ qù kàn dà hǎi. zuó tiān chéng jì chū lái le, jiǔ shí wǔ!",
+   "vi": "Bố đã hứa với tôi, nếu toán được trên 90 điểm sẽ đưa tôi đi biển. Hôm qua có điểm rồi, 95!",
+   "ask": "他现在可能：",
+   "right": "很高兴",
+   "wrong": [
+    "非常失望",
+    "在海边"
+   ],
+   "why": "Đạt 95 → sắp được đi biển."
+  },
+  "达到": {
+   "zh": "他的汉语水平已经[达到]六级了，可是在中国买菜时，还是听不懂老奶奶们说的话。",
+   "py": "tā de Hàn yǔ shuǐ píng yǐ jīng dá dào liù jí le, kě shì zài Zhōng guó mǎi cài shí, hái shi tīng bù dǒng lǎo nǎi nai men shuō de huà.",
+   "vi": "Trình độ tiếng Trung của anh ấy đã đạt cấp 6, nhưng lúc đi chợ ở Trung Quốc vẫn không hiểu các bà cụ nói gì.",
+   "ask": "老奶奶们可能：",
+   "right": "说的不是普通话",
+   "wrong": [
+    "不想卖菜",
+    "也在学汉语"
+   ],
+   "why": "Cấp 6 mà không hiểu → các bà nói tiếng địa phương."
+  },
+  "打工": {
+   "zh": "这个假期我想去饭馆[打工]，不是因为缺少钱，是想多认识一些人，练习说汉语。",
+   "py": "zhè ge jià qī wǒ xiǎng qù fàn guǎn dǎ gōng, bú shì yīn wèi quē shǎo qián, shì xiǎng duō rèn shi yì xiē rén, liàn xí shuō Hàn yǔ.",
+   "vi": "Kỳ nghỉ này tôi muốn đi làm thêm ở quán ăn, không phải vì thiếu tiền mà muốn quen thêm nhiều người, luyện nói tiếng Trung.",
+   "ask": "他为什么想去饭馆工作？",
+   "right": "想提高汉语",
+   "wrong": [
+    "没有钱了",
+    "想学做菜"
+   ],
+   "why": "Để luyện nói tiếng Trung, không phải vì tiền."
+  },
+  "打交道": {
+   "zh": "做售货员每天要跟很多不同的人[打交道]，所以光了解产品还不够，还得有耐心，会说话。",
+   "py": "zuò shòu huò yuán měi tiān yào gēn hěn duō bù tóng de rén dǎ jiāo dào, suǒ yǐ guāng liǎo jiě chǎn pǐn hái bú gòu, hái děi yǒu nài xīn, huì shuō huà.",
+   "vi": "Làm nhân viên bán hàng mỗi ngày phải tiếp xúc với rất nhiều người khác nhau, nên chỉ hiểu sản phẩm chưa đủ, còn phải kiên nhẫn, biết ăn nói.",
+   "ask": "说话的人认为售货员：",
+   "right": "要有耐心",
+   "wrong": [
+    "只要懂产品就行",
+    "不用多说话"
+   ],
+   "why": "Phải kiên nhẫn và biết nói chuyện."
+  },
+  "打喷嚏": {
+   "zh": "我一走进花园就[打喷嚏]，医生说是因为花，让我春天出门的时候最好戴上帽子和眼镜。",
+   "py": "wǒ yì zǒu jìn huā yuán jiù dǎ pēn tì, yī shēng shuō shì yīn wèi huā, ràng wǒ chūn tiān chū mén de shí hou zuì hǎo dài shàng mào zi hé yǎn jìng.",
+   "vi": "Tôi hễ bước vào vườn hoa là hắt hơi, bác sĩ nói là do hoa, khuyên tôi mùa xuân ra ngoài tốt nhất đội mũ và đeo kính.",
+   "ask": "他为什么不舒服？",
+   "right": "离花太近",
+   "wrong": [
+    "衣服穿少了",
+    "昨天感冒了"
+   ],
+   "why": "Hắt hơi do phấn hoa."
+  },
+  "打听": {
+   "zh": "您好，跟您[打听]一下儿，这附近有邮局吗？我走了三条街都没找到，是不是走错方向了？",
+   "py": "nín hǎo, gēn nín dǎ ting yí xiàr, zhè fù jìn yǒu yóu jú ma? wǒ zǒu le sān tiáo jiē dōu méi zhǎo dào, shì bu shì zǒu cuò fāng xiàng le?",
+   "vi": "Chào anh, cho hỏi thăm chút, gần đây có bưu điện không? Tôi đi ba con phố vẫn không thấy, có phải đi sai hướng không?",
+   "ask": "说话的人正在：",
+   "right": "找邮局",
+   "wrong": [
+    "寄东西",
+    "等朋友"
+   ],
+   "why": "Hỏi đường tới bưu điện."
+  },
+  "大方": {
+   "zh": "她很[大方]，有好吃的都会分给大家，谁忘了带钱，她马上就借给他，从来不催着还。",
+   "py": "tā hěn dà fāng, yǒu hǎo chī de dōu huì fēn gěi dà jiā, shéi wàng le dài qián, tā mǎ shàng jiù jiè gěi tā, cóng lái bù cuī zhe hái.",
+   "vi": "Cô ấy rất hào phóng, có đồ ngon đều chia cho mọi người, ai quên mang tiền cô cho mượn ngay, chưa bao giờ giục trả.",
+   "ask": "她是一个什么样的人？",
+   "right": "愿意帮助人",
+   "wrong": [
+    "特别爱花钱",
+    "常常忘带钱"
+   ],
+   "why": "Chia đồ ăn, cho mượn tiền không giục."
+  },
+  "大厦": {
+   "zh": "我们公司就在那座二十层的[大厦]里，一楼是银行，你坐电梯到十五层，出来就能看见我。",
+   "py": "wǒ men gōng sī jiù zài nà zuò èr shí céng de dà shà lǐ, yī lóu shì yín háng, nǐ zuò diàn tī dào shí wǔ céng, chū lái jiù néng kàn jiàn wǒ.",
+   "vi": "Công ty tôi ở trong toà nhà hai mươi tầng kia, tầng một là ngân hàng, bạn đi thang máy lên tầng 15, ra là thấy tôi.",
+   "ask": "他要去几层找说话的人？",
+   "right": "十五层",
+   "wrong": [
+    "二十层",
+    "一层"
+   ],
+   "why": "Toà nhà 20 tầng, tầng 1 là ngân hàng, công ty ở tầng 15."
+  },
+  "大象": {
+   "zh": "儿子第一次在动物园看见[大象]，吃惊地说：“妈妈，它的鼻子怎么这么长？是不是说了假话？”",
+   "py": "ér zi dì yī cì zài dòng wù yuán kàn jiàn dà xiàng, chī jīng de shuō: \"mā ma, tā de bí zi zěn me zhè me cháng? shì bu shì shuō le jiǎ huà? \"",
+   "vi": "Con trai lần đầu thấy voi ở vườn thú, ngạc nhiên nói: \"Mẹ ơi, sao mũi nó dài thế? Có phải nó nói dối không?\"",
+   "ask": "儿子为什么觉得奇怪？",
+   "right": "大象的鼻子很长",
+   "wrong": [
+    "大象会说话",
+    "大象太重了"
+   ],
+   "why": "Mũi voi dài, cậu bé nghĩ tới chuyện nói dối."
+  },
+  "大型": {
+   "zh": "这是我们学校第一次举办这么[大型]的比赛，有三千多人参加，光准备就用了两个月。",
+   "py": "zhè shì wǒ men xué xiào dì yī cì jǔ bàn zhè me dà xíng de bǐ sài, yǒu sān qiān duō rén cān jiā, guāng zhǔn bèi jiù yòng le liǎng gè yuè.",
+   "vi": "Đây là lần đầu trường tôi tổ chức cuộc thi quy mô lớn thế này, hơn 3000 người tham gia, riêng chuẩn bị đã mất hai tháng.",
+   "ask": "关于这次比赛，可以知道：",
+   "right": "参加的人非常多",
+   "wrong": [
+    "要比两个月",
+    "每年都举办"
+   ],
+   "why": "Hai tháng là thời gian chuẩn bị, không phải thi."
+  },
+  "呆": {
+   "zh": "外面下着大雨，我只能一个人[呆]在宾馆里看电视，旅游计划全都改变了。",
+   "py": "wài miàn xià zhe dà yǔ, wǒ zhǐ néng yí gè rén dāi zài bīn guǎn lǐ kàn diàn shì, lǚ yóu jì huà quán dōu gǎi biàn le.",
+   "vi": "Ngoài trời mưa to, tôi đành ở lì một mình trong khách sạn xem tivi, kế hoạch du lịch thay đổi hết.",
+   "ask": "他为什么没出去玩儿？",
+   "right": "天气不好",
+   "wrong": [
+    "身体不舒服",
+    "宾馆太远了"
+   ],
+   "why": "Mưa to nên phải ở khách sạn."
+  },
+  "代表": {
+   "zh": "张律师今天不能来，我[代表]他参加会议，有什么问题您可以先告诉我，我会全部记下来。",
+   "py": "zhāng lǜ shī jīn tiān bù néng lái, wǒ dài biǎo tā cān jiā huì yì, yǒu shén me wèn tí nín kě yǐ xiān gào sù wǒ, wǒ huì quán bù jì xià lai.",
+   "vi": "Luật sư Trương hôm nay không đến được, tôi thay mặt ông dự họp, có vấn đề gì ông cứ nói với tôi trước, tôi sẽ ghi lại hết.",
+   "ask": "说话的人为什么来开会？",
+   "right": "张律师有事来不了",
+   "wrong": [
+    "他是张律师的顾客",
+    "想认识张律师"
+   ],
+   "why": "Đến thay luật sư Trương."
+  },
+  "代替": {
+   "zh": "很多人担心，以后电脑会[代替]老师。可是我觉得，它能教知识，却不能真正关心学生。",
+   "py": "hěn duō rén dān xīn, yǐ hòu diàn nǎo huì dài tì lǎo shī. kě shì wǒ jué de, tā néng jiāo zhī shi, què bù néng zhēn zhèng guān xīn xué sheng.",
+   "vi": "Nhiều người lo sau này máy tính sẽ thay thế giáo viên. Nhưng tôi thấy nó dạy được kiến thức chứ không thể thật sự quan tâm học sinh.",
+   "ask": "说话的人的看法是：",
+   "right": "老师仍然很重要",
+   "wrong": [
+    "学校不需要老师了",
+    "电脑什么都不会"
+   ],
+   "why": "Máy tính không quan tâm được học sinh."
+  },
+  "贷款": {
+   "zh": "他们想买房子，可是钱不够，只好向银行[贷款]，以后每个月要还五千块，得还二十年。",
+   "py": "tā men xiǎng mǎi fáng zi, kě shì qián bú gòu, zhǐ hǎo xiàng yín háng dài kuǎn, yǐ hòu měi gè yuè yào hái wǔ qiān kuài, děi hái èr shí nián.",
+   "vi": "Họ muốn mua nhà nhưng không đủ tiền, đành vay ngân hàng, sau này mỗi tháng trả 5000 tệ, phải trả 20 năm.",
+   "ask": "关于他们，可以知道：",
+   "right": "跟银行借了钱",
+   "wrong": [
+    "在银行工作",
+    "已经还完钱了"
+   ],
+   "why": "贷款 = vay tiền ngân hàng."
+  },
+  "待遇": {
+   "zh": "这家公司给的[待遇]真不错：工资高，中午有免费的饭，每年还能带家人出国旅游一次。",
+   "py": "zhè jiā gōng sī gěi de dài yù zhēn bú cuò: gōng zī gāo, zhōng wǔ yǒu miǎn fèi de fàn, měi nián hái néng dài jiā rén chū guó lǚ yóu yí cì.",
+   "vi": "Đãi ngộ công ty này tốt thật: lương cao, trưa có cơm miễn phí, mỗi năm còn được đưa gia đình đi du lịch nước ngoài một lần.",
+   "ask": "在这家公司工作：",
+   "right": "好处很多",
+   "wrong": [
+    "每年都要出差",
+    "中午要自己买饭"
+   ],
+   "why": "Lương cao, cơm miễn phí, du lịch."
+  },
+  "担任": {
+   "zh": "从今年开始，由张教授[担任]我们学校的校长，他说自己最想做的事是让学生睡够八个小时。",
+   "py": "cóng jīn nián kāi shǐ, yóu zhāng jiào shòu dān rèn wǒ men xué xiào de xiào zhǎng, tā shuō zì jǐ zuì xiǎng zuò de shì shì ràng xué sheng shuì gòu bā gè xiǎo shí.",
+   "vi": "Từ năm nay giáo sư Trương làm hiệu trưởng trường tôi, ông nói điều muốn làm nhất là để học sinh ngủ đủ tám tiếng.",
+   "ask": "新校长最关心学生的：",
+   "right": "健康",
+   "wrong": [
+    "成绩",
+    "收入"
+   ],
+   "why": "Muốn học sinh ngủ đủ tám tiếng."
+  },
+  "单纯": {
+   "zh": "她只有六岁，想法很[单纯]：她觉得只要把糖分给正在吵架的爸爸妈妈，他们就不会生气了。",
+   "py": "tā zhǐ yǒu liù suì, xiǎng fǎ hěn dān chún: tā jué de zhǐ yào bǎ táng fēn gěi zhèng zài chǎo jià de bà ba mā ma, tā men jiù bú huì shēng qì le.",
+   "vi": "Cô bé mới sáu tuổi, suy nghĩ rất đơn thuần: bé nghĩ chỉ cần chia kẹo cho bố mẹ đang cãi nhau là họ hết giận.",
+   "ask": "小女孩儿想：",
+   "right": "让爸爸妈妈高兴",
+   "wrong": [
+    "自己吃糖",
+    "去买巧克力"
+   ],
+   "why": "Chia kẹo để bố mẹ hết giận."
+  },
+  "单调": {
+   "zh": "每天吃饭、上班、睡觉，他觉得这样的生活太[单调]了，于是报名学了画画儿和游泳。",
+   "py": "měi tiān chī fàn, shàng bān, shuì jiào, tā jué de zhè yàng de shēng huó tài dān diào le, yú shì bào míng xué le huà huàr hé yóu yǒng.",
+   "vi": "Ngày nào cũng ăn, đi làm, ngủ, anh ấy thấy cuộc sống thế này đơn điệu quá, bèn đăng ký học vẽ và bơi.",
+   "ask": "他为什么去学画画儿？",
+   "right": "想让生活更有趣",
+   "wrong": [
+    "想换工作",
+    "医生建议他去"
+   ],
+   "why": "Thấy cuộc sống tẻ nhạt."
+  },
+  "单独": {
+   "zh": "这件事我不想让大家都知道，能不能找个时间，我跟您[单独]谈一谈？",
+   "py": "zhè jiàn shì wǒ bù xiǎng ràng dà jiā dōu zhī dào, néng bu néng zhǎo gè shí jiān, wǒ gēn nín dān dú tán yi tán?",
+   "vi": "Việc này tôi không muốn mọi người đều biết, có thể tìm lúc nào đó tôi nói chuyện riêng với ông được không?",
+   "ask": "说话的人希望：",
+   "right": "只有他们两个人谈",
+   "wrong": [
+    "大家一起讨论",
+    "在会议上说"
+   ],
+   "why": "单独 = riêng hai người."
+  },
+  "单位": {
+   "zh": "他跟我不在一个[单位]工作，我在报社，他在银行，不过两个地方离得很近，中午常常一起吃饭。",
+   "py": "tā gēn wǒ bú zài yí gè dān wèi gōng zuò, wǒ zài bào shè, tā zài yín háng, bú guò liǎng gè dì fāng lí de hěn jìn, zhōng wǔ cháng cháng yì qǐ chī fàn.",
+   "vi": "Anh ấy với tôi không làm cùng cơ quan, tôi ở toà soạn, anh ở ngân hàng, nhưng hai nơi rất gần, trưa hay ăn cùng nhau.",
+   "ask": "他们俩：",
+   "right": "工作的地方不同",
+   "wrong": [
+    "是一家公司的同事",
+    "都是记者"
+   ],
+   "why": "Một người ở toà soạn, một người ở ngân hàng."
+  },
+  "单元": {
+   "zh": "这本书一共有十二个[单元]，我们一个星期学一个，大概三个月就能学完。",
+   "py": "zhè běn shū yí gòng yǒu shí èr gè dān yuán, wǒ men yí gè xīng qī xué yí gè, dà gài sān gè yuè jiù néng xué wán.",
+   "vi": "Sách này có tất cả mười hai bài, mỗi tuần học một bài, khoảng ba tháng là học xong.",
+   "ask": "学完这本书需要多长时间？",
+   "right": "三个月左右",
+   "wrong": [
+    "十二个月",
+    "一个星期"
+   ],
+   "why": "12 bài, mỗi tuần một bài."
+  },
+  "耽误": {
+   "zh": "真对不起，因为我来晚了，[耽误]了大家这么长时间，中午我请大家吃饭吧。",
+   "py": "zhēn duì bù qǐ, yīn wèi wǒ lái wǎn le, dān wu le dà jiā zhè me cháng shí jiān, zhōng wǔ wǒ qǐng dà jiā chī fàn ba.",
+   "vi": "Thật xin lỗi, vì tôi đến muộn mà làm mất thời gian của mọi người lâu thế, trưa nay tôi mời mọi người ăn cơm nhé.",
+   "ask": "他为什么要请大家吃饭？",
+   "right": "让大家等了很久",
+   "wrong": [
+    "今天过生日",
+    "找到新工作了"
+   ],
+   "why": "Đến muộn nên mời cơm để xin lỗi."
+  },
+  "胆小鬼": {
+   "zh": "哥哥常说我是[胆小鬼]，可是昨天家里停电了，他却抱着我不敢动，还问我怕不怕。",
+   "py": "gē ge cháng shuō wǒ shì dǎn xiǎo guǐ, kě shì zuó tiān jiā lǐ tíng diàn le, tā què bào zhe wǒ bù gǎn dòng, hái wèn wǒ pà bu pà.",
+   "vi": "Anh trai hay bảo tôi là đồ nhát gan, thế mà hôm qua nhà mất điện, anh lại ôm lấy tôi không dám nhúc nhích, còn hỏi tôi có sợ không.",
+   "ask": "停电的时候，谁最害怕？",
+   "right": "哥哥",
+   "wrong": [
+    "说话的人",
+    "爸爸"
+   ],
+   "why": "Anh trai ôm em không dám động đậy."
+  },
+  "淡": {
+   "zh": "这个菜的味道有点儿[淡]，要不要再放一点儿盐？不过奶奶说吃得太咸对身体不好。",
+   "py": "zhè ge cài de wèi dào yǒu diǎnr dàn, yào bu yào zài fàng yì diǎnr yán? bú guò nǎi nai shuō chī de tài xián duì shēn tǐ bù hǎo.",
+   "vi": "Món này hơi nhạt, có cần cho thêm chút muối không? Nhưng bà nói ăn mặn quá không tốt cho sức khoẻ.",
+   "ask": "说话的人觉得这个菜：",
+   "right": "不够咸",
+   "wrong": [
+    "太咸了",
+    "不新鲜"
+   ],
+   "why": "淡 = nhạt, trái với 咸."
+  },
+  "当地": {
+   "zh": "去旅游的时候，我不喜欢去大饭店，更愿意尝尝[当地]人常吃的东西，便宜又有特点。",
+   "py": "qù lǚ yóu de shí hou, wǒ bù xǐ huan qù dà fàn diàn, gèng yuàn yì cháng cháng dāng dì rén cháng chī de dōng xi, pián yi yòu yǒu tè diǎn.",
+   "vi": "Lúc đi du lịch tôi không thích vào nhà hàng lớn, thích nếm món người địa phương hay ăn hơn, vừa rẻ vừa đặc sắc.",
+   "ask": "旅游时，说话的人喜欢吃：",
+   "right": "住在那儿的人吃的",
+   "wrong": [
+    "大饭店里的菜",
+    "从家里带的饭"
+   ],
+   "why": "当地人 = người sống ở đó."
+  },
+  "当心": {
+   "zh": "[当心]！这个汤刚做好，非常热，你先放在桌子上，等五分钟再喝。",
+   "py": "dāng xīn! zhè gè tāng gāng zuò hǎo, fēi cháng rè, nǐ xiān fàng zài zhuō zi shàng, děng wǔ fēn zhōng zài hē.",
+   "vi": "Cẩn thận! Canh này vừa nấu xong, nóng lắm, bạn để lên bàn đã, đợi năm phút hãy uống.",
+   "ask": "说话的人为什么让他等一会儿？",
+   "right": "汤太热了",
+   "wrong": [
+    "汤还没做好",
+    "别的菜还没来"
+   ],
+   "why": "Canh vừa nấu xong còn rất nóng."
+  },
+  "挡": {
+   "zh": "前面那个人太高了，把我[挡]得什么都看不见，咱们能不能换一下儿座位？",
+   "py": "qián miàn nà ge rén tài gāo le, bǎ wǒ dǎng de shén me dōu kàn bú jiàn, zán men néng bu néng huàn yí xiàr zuò wèi?",
+   "vi": "Người phía trước cao quá, chắn tôi chẳng thấy gì, mình đổi chỗ được không?",
+   "ask": "他们最可能在哪儿？",
+   "right": "电影院",
+   "wrong": [
+    "餐厅",
+    "出租车上"
+   ],
+   "why": "Người trước che mất màn hình."
+  },
+  "导演": {
+   "zh": "这位[导演]对演员的要求非常严格，有一次，光是一句“再见”就让他们说了四十多遍。",
+   "py": "zhè wèi dǎo yǎn duì yǎn yuán de yāo qiú fēi cháng yán gé, yǒu yí cì, guāng shì yí jù\"zài jiàn\"jiù ràng tā men shuō le sì shí duō biàn.",
+   "vi": "Đạo diễn này yêu cầu diễn viên rất khắt khe, có lần chỉ một câu \"tạm biệt\" mà bắt họ nói hơn bốn mươi lần.",
+   "ask": "关于这位导演，可以知道：",
+   "right": "工作很认真",
+   "wrong": [
+    "不喜欢说话",
+    "对演员很随便"
+   ],
+   "why": "Một câu bắt làm hơn 40 lần."
+  },
+  "导致": {
+   "zh": "医生说，长时间看手机会[导致]眼睛疼、脖子酸，所以看半个小时就应该休息一会儿。",
+   "py": "yī shēng shuō, cháng shí jiān kàn shǒu jī huì dǎo zhì yǎn jing téng, bó zi suān, suǒ yǐ kàn bàn gè xiǎo shí jiù yīng gāi xiū xi yī huìr.",
+   "vi": "Bác sĩ nói xem điện thoại lâu sẽ gây đau mắt, mỏi cổ, nên xem nửa tiếng phải nghỉ một lát.",
+   "ask": "医生建议：",
+   "right": "别一直看手机",
+   "wrong": [
+    "不要用手机",
+    "多买几个手机"
+   ],
+   "why": "Nửa tiếng nghỉ một lần, không phải cấm dùng."
+  },
+  "岛屿": {
+   "zh": "那个美丽的[岛屿]上只住着二十几个人，没有汽车，也没有超市，买东西要坐两个小时的船。",
+   "py": "nà ge měi lì de dǎo yǔ shàng zhǐ zhù zhe èr shí jǐ gè rén, méi yǒu qì chē, yě méi yǒu chāo shì, mǎi dōng xi yào zuò liǎng gè xiǎo shí de chuán.",
+   "vi": "Trên hòn đảo xinh đẹp đó chỉ có hơn hai mươi người ở, không ô tô, cũng không siêu thị, mua đồ phải đi thuyền hai tiếng.",
+   "ask": "住在那儿的人：",
+   "right": "买东西不方便",
+   "wrong": [
+    "都有汽车",
+    "常常逛超市"
+   ],
+   "why": "Mua đồ phải đi thuyền hai tiếng."
+  },
+  "倒霉": {
+   "zh": "今天真[倒霉]，出门就下雨，坐车又丢了钱包，到了公司才知道今天是星期天。",
+   "py": "jīn tiān zhēn dǎo méi, chū mén jiù xià yǔ, zuò chē yòu diū le qián bāo, dào le gōng sī cái zhī dào jīn tiān shì xīng qī tiān.",
+   "vi": "Hôm nay xui thật, ra cửa thì mưa, đi xe lại mất ví, đến công ty mới biết hôm nay là chủ nhật.",
+   "ask": "他今天：",
+   "right": "不用上班",
+   "wrong": [
+    "找到了钱包",
+    "没有出门"
+   ],
+   "why": "Chủ nhật mà vẫn đến công ty."
+  },
+  "到达": {
+   "zh": "我们的火车明天早上六点[到达]北京，那时候地铁已经开了，你不用来接我们。",
+   "py": "wǒ men de huǒ chē míng tiān zǎo shang liù diǎn dào dá Běi jīng, nà shí hou dì tiě yǐ jīng kāi le, nǐ bú yòng lái jiē wǒ men.",
+   "vi": "Tàu của chúng tôi sáu giờ sáng mai tới Bắc Kinh, lúc đó tàu điện ngầm chạy rồi, bạn không cần ra đón.",
+   "ask": "他们到北京以后打算怎么走？",
+   "right": "坐地铁",
+   "wrong": [
+    "坐朋友的车",
+    "走路"
+   ],
+   "why": "Tàu điện ngầm đã chạy nên khỏi đón."
+  },
+  "道德": {
+   "zh": "在路上看到老人需要帮助却不管，这不是法律问题，而是[道德]问题。",
+   "py": "zài lù shang kàn dào lǎo rén xū yào bāng zhù què bù guǎn, zhè bú shì fǎ lǜ wèn tí, ér shì dào dé wèn tí.",
+   "vi": "Trên đường thấy người già cần giúp mà mặc kệ, đó không phải vấn đề pháp luật mà là vấn đề đạo đức.",
+   "ask": "说话的人认为，看到老人有困难：",
+   "right": "应该去帮忙",
+   "wrong": [
+    "可以不管",
+    "要马上找律师"
+   ],
+   "why": "Không phạm luật nhưng không đúng đạo đức."
+  },
+  "道理": {
+   "zh": "这个故事讲的[道理]很简单：你怎么对别的人，别的人就会怎么对你。",
+   "py": "zhè ge gù shì jiǎng de dào li hěn jiǎn dān: nǐ zěn me duì bié de rén, bié de rén jiù huì zěn me duì nǐ.",
+   "vi": "Bài học câu chuyện này rất đơn giản: bạn đối với người khác thế nào, người khác sẽ đối với bạn thế ấy.",
+   "ask": "这个故事想告诉我们：",
+   "right": "要对大家好",
+   "wrong": [
+    "不要相信朋友",
+    "故事越短越好"
+   ],
+   "why": "Đối xử tốt thì được đối xử tốt."
+  },
+  "登记": {
+   "zh": "您好，住宾馆要先[登记]，请把护照给我，再写一下儿您的姓名和电话号码。",
+   "py": "nín hǎo, zhù bīn guǎn yào xiān dēng jì, qǐng bǎ hù zhào gěi wǒ, zài xiě yí xiàr nín de xìng míng hé diàn huà hào mǎ.",
+   "vi": "Chào ông, ở khách sạn phải đăng ký trước, xin đưa tôi hộ chiếu rồi ghi họ tên và số điện thoại.",
+   "ask": "说话的人最可能是：",
+   "right": "宾馆的服务员",
+   "wrong": [
+    "警察",
+    "导游"
+   ],
+   "why": "Làm thủ tục cho khách ở khách sạn."
+  },
+  "等待": {
+   "zh": "医院外面，全家人都在紧张地[等待]，两个小时以后，护士笑着走出来说：“是个女孩儿！”",
+   "py": "yī yuàn wài miàn, quán jiā rén dōu zài jǐn zhāng de děng dài, liǎng gè xiǎo shí yǐ hòu, hù shì xiào zhe zǒu chū lái shuō: \"shì gè nǚ háir! \"",
+   "vi": "Ngoài bệnh viện, cả nhà căng thẳng chờ đợi, hai tiếng sau, y tá cười bước ra nói: \"Là một bé gái!\"",
+   "ask": "这家人在等什么？",
+   "right": "孩子出生",
+   "wrong": [
+    "护士下班",
+    "医生检查身体"
+   ],
+   "why": "Y tá báo là bé gái → em bé chào đời."
+  },
+  "等于": {
+   "zh": "不要以为知道就[等于]会做，游泳的方法你都能背下来，可是不下水，你还是学不会。",
+   "py": "bú yào yǐ wéi zhī dào jiù děng yú huì zuò, yóu yǒng de fāng fǎ nǐ dōu néng bèi xià lai, kě shì bú xià shuǐ, nǐ hái shi xué bú huì.",
+   "vi": "Đừng tưởng biết là làm được, cách bơi bạn có thể học thuộc hết, nhưng không xuống nước thì vẫn không biết bơi.",
+   "ask": "这段话主要告诉我们：",
+   "right": "练习很重要",
+   "wrong": [
+    "游泳很危险",
+    "要多背书"
+   ],
+   "why": "Biết lý thuyết chưa phải là biết làm."
+  },
+  "滴": {
+   "zh": "地球上的水越来越少，每一[滴]都很宝贵，洗手洗脸的时候，请记得把水关上。",
+   "py": "dì qiú shàng de shuǐ yuè lái yuè shǎo, měi yì dī dōu hěn bǎo guì, xǐ shǒu xǐ liǎn de shí hou, qǐng jì de bǎ shuǐ guān shàng.",
+   "vi": "Nước trên trái đất ngày càng ít, mỗi giọt đều quý, lúc rửa tay rửa mặt hãy nhớ khoá nước.",
+   "ask": "这段话希望大家：",
+   "right": "节约用水",
+   "wrong": [
+    "少洗手",
+    "多喝水"
+   ],
+   "why": "Mỗi giọt nước đều quý."
+  },
+  "的确": {
+   "zh": "你说得对，这件衣服[的确]不适合我，颜色太暗了，还有点儿短，我再去看看别的吧。",
+   "py": "nǐ shuō de duì, zhè jiàn yī fu dí què bú shì hé wǒ, yán sè tài àn le, hái yǒu diǎnr duǎn, wǒ zài qù kàn kàn bié de ba.",
+   "vi": "Bạn nói đúng, cái áo này quả thật không hợp với tôi, màu tối quá, lại hơi ngắn, tôi đi xem cái khác vậy.",
+   "ask": "说话的人觉得这件衣服：",
+   "right": "不好看",
+   "wrong": [
+    "太长了",
+    "价格合适"
+   ],
+   "why": "Màu tối và hơi ngắn → không hợp."
+  },
+  "敌人": {
+   "zh": "人最大的[敌人]常常是自己，因为很多时候不是事情太难，而是我们自己先放弃了。",
+   "py": "rén zuì dà de dí rén cháng cháng shì zì jǐ, yīn wèi hěn duō shí hou bú shì shì qing tài nán, ér shì wǒ men zì jǐ xiān fàng qì le.",
+   "vi": "Kẻ thù lớn nhất của con người thường là chính mình, vì nhiều khi không phải việc quá khó mà do ta tự bỏ cuộc trước.",
+   "ask": "说话的人认为很多人失败是因为：",
+   "right": "没有坚持",
+   "wrong": [
+    "事情太难",
+    "没有朋友帮助"
+   ],
+   "why": "Tự mình bỏ cuộc trước."
+  },
+  "地道": {
+   "zh": "这家饭馆的烤鸭特别[地道]，连从北京来的客人都说，跟自己家那边的味道一样。",
+   "py": "zhè jiā fàn guǎn de kǎo yā tè bié dì dào, lián cóng Běi jīng lái de kè rén dōu shuō, gēn zì jǐ jiā nà bian de wèi dào yí yàng.",
+   "vi": "Vịt quay quán này rất chuẩn vị, đến khách từ Bắc Kinh tới cũng nói giống hệt mùi vị ở quê họ.",
+   "ask": "北京来的客人觉得这儿的烤鸭：",
+   "right": "很不错",
+   "wrong": [
+    "跟北京的完全不同",
+    "太咸了"
+   ],
+   "why": "Khách Bắc Kinh khen giống vị quê nhà."
+  },
+  "地理": {
+   "zh": "我[地理]学得很差，小时候考试，竟然把长江写成了中国最高的山，老师笑了半天。",
+   "py": "wǒ dì lǐ xué de hěn chà, xiǎo shí hou kǎo shì, jìng rán bǎ Cháng jiāng xiě chéng le Zhōng guó zuì gāo de shān, lǎo shī xiào le bàn tiān.",
+   "vi": "Tôi học địa lý rất kém, hồi nhỏ thi lại viết Trường Giang là ngọn núi cao nhất Trung Quốc, cô giáo cười mãi.",
+   "ask": "老师为什么笑？",
+   "right": "答案错得很有趣",
+   "wrong": [
+    "他写的字太小了",
+    "他考了第一名"
+   ],
+   "why": "Trường Giang là sông mà viết thành núi."
+  },
+  "地区": {
+   "zh": "广播里说，南方大部分[地区]明天有大雨，北方还是晴天，所以咱们去北京旅游的计划不用改。",
+   "py": "guǎng bō lǐ shuō, nán fāng dà bù fen dì qū míng tiān yǒu dà yǔ, běi fāng hái shi qíng tiān, suǒ yǐ zán men qù Běi jīng lǚ yóu de jì huà bú yòng gǎi.",
+   "vi": "Đài nói phần lớn khu vực miền Nam mai mưa to, miền Bắc vẫn nắng, nên kế hoạch đi Bắc Kinh của mình khỏi đổi.",
+   "ask": "他们打算去哪儿旅游？",
+   "right": "北方",
+   "wrong": [
+    "南方",
+    "海边"
+   ],
+   "why": "Bắc Kinh ở miền Bắc, trời nắng."
+  },
+  "地毯": {
+   "zh": "小猫又在客厅的[地毯]上睡着了，那是全家最暖和的地方，谁都不愿意叫醒它。",
+   "py": "xiǎo māo yòu zài kè tīng de dì tǎn shàng shuì zháo le, nà shì quán jiā zuì nuǎn huo de dì fāng, shéi dōu bú yuàn yì jiào xǐng tā.",
+   "vi": "Mèo con lại ngủ trên thảm phòng khách, đó là chỗ ấm nhất nhà, không ai nỡ đánh thức nó.",
+   "ask": "小猫为什么喜欢睡在那儿？",
+   "right": "很舒服",
+   "wrong": [
+    "离厨房近",
+    "没有别的地方"
+   ],
+   "why": "Tấm thảm là chỗ ấm nhất nhà."
+  },
+  "地位": {
+   "zh": "以前女人在社会上的[地位]很低，不能上学，也不能工作，现在很多大公司的经理都是女的。",
+   "py": "yǐ qián nǚ rén zài shè huì shàng de dì wèi hěn dī, bù néng shàng xué, yě bù néng gōng zuò, xiàn zài hěn duō dà gōng sī de jīng lǐ dōu shì nǚ de.",
+   "vi": "Trước đây địa vị phụ nữ trong xã hội rất thấp, không được đi học, không được đi làm, giờ giám đốc nhiều công ty lớn là nữ.",
+   "ask": "根据这段话，以前的女人：",
+   "right": "没有机会上学",
+   "wrong": [
+    "可以当经理",
+    "工资很高"
+   ],
+   "why": "Ngày trước không được đi học, đi làm."
+  },
+  "地震": {
+   "zh": "[地震]的时候千万不要坐电梯，如果来不及跑出去，就先到桌子下面，保护好自己的头。",
+   "py": "dì zhèn de shí hou qiān wàn bú yào zuò diàn tī, rú guǒ lái bù jí pǎo chū qù, jiù xiān dào zhuō zi xià miàn, bǎo hù hǎo zì jǐ de tóu.",
+   "vi": "Lúc động đất tuyệt đối đừng đi thang máy, nếu không kịp chạy ra ngoài thì chui xuống gầm bàn trước, bảo vệ đầu mình.",
+   "ask": "如果来不及出去，应该：",
+   "right": "去桌子下面",
+   "wrong": [
+    "快坐电梯下楼",
+    "站在窗户旁边"
+   ],
+   "why": "Chui xuống gầm bàn, che đầu."
+  },
+  "递": {
+   "zh": "麻烦你把盐[递]给我，谢谢。这个汤特别香，就是有点儿淡。",
+   "py": "má fan nǐ bǎ yán dì gěi wǒ, xiè xie. zhè ge tāng tè bié xiāng, jiù shì yǒu diǎnr dàn.",
+   "vi": "Phiền bạn đưa giúp tôi lọ muối, cảm ơn. Canh này thơm lắm, chỉ là hơi nhạt.",
+   "ask": "说话的人要盐做什么？",
+   "right": "放在汤里",
+   "wrong": [
+    "送给朋友",
+    "做菜用"
+   ],
+   "why": "Canh nhạt nên cho thêm muối."
+  },
+  "点心": {
+   "zh": "奶奶每天下午三点要喝茶，吃两块[点心]，还常常把最甜的那块留给我。",
+   "py": "nǎi nai měi tiān xià wǔ sān diǎn yào hē chá, chī liǎng kuài diǎn xin, hái cháng cháng bǎ zuì tián de nà kuài liú gěi wǒ.",
+   "vi": "Bà mỗi chiều ba giờ đều uống trà, ăn hai miếng bánh ngọt, còn hay để miếng ngọt nhất cho tôi.",
+   "ask": "根据这段话，奶奶：",
+   "right": "很爱他",
+   "wrong": [
+    "不喜欢甜的",
+    "从来不喝茶"
+   ],
+   "why": "Để dành miếng ngon nhất cho cháu."
+  },
+  "电池": {
+   "zh": "我的手机用了四年，[电池]坏了，打十分钟电话就关机，师傅说换一块新的要两百块。",
+   "py": "wǒ de shǒu jī yòng le sì nián, diàn chí huài le, dǎ shí fēn zhōng diàn huà jiù guān jī, shī fu shuō huàn yí kuài xīn de yào liǎng bǎi kuài.",
+   "vi": "Điện thoại tôi dùng bốn năm, pin hỏng rồi, gọi mười phút là tắt máy, bác thợ nói thay cục mới mất 200 tệ.",
+   "ask": "他的手机怎么了？",
+   "right": "很快就没电了",
+   "wrong": [
+    "掉到水里了",
+    "号码换了"
+   ],
+   "why": "Pin hỏng nên gọi mười phút là tắt."
+  },
+  "电台": {
+   "zh": "爷爷每天早上六点准时打开[电台]，听完新闻听音乐，他说比看电视有意思，眼睛也不累。",
+   "py": "yé ye měi tiān zǎo shang liù diǎn zhǔn shí dǎ kāi diàn tái, tīng wán xīn wén tīng yīn yuè, tā shuō bǐ kàn diàn shì yǒu yì si, yǎn jing yě bú lèi.",
+   "vi": "Ông mỗi sáng sáu giờ đúng mở đài, nghe tin tức xong nghe nhạc, ông nói thú vị hơn xem tivi, mắt cũng không mỏi.",
+   "ask": "爷爷为什么不看电视？",
+   "right": "觉得没有广播好",
+   "wrong": [
+    "电视坏了",
+    "家里没有电视"
+   ],
+   "why": "Nghe đài hay hơn và không mỏi mắt."
+  },
+  "钓": {
+   "zh": "爸爸周末最喜欢去河边[钓]鱼，常常坐了一天一条都没有，但是他还是说很开心。",
+   "py": "bà ba zhōu mò zuì xǐ huan qù hé biān diào yú, cháng cháng zuò le yì tiān yì tiáo dōu méi yǒu, dàn shì tā hái shi shuō hěn kāi xīn.",
+   "vi": "Bố cuối tuần thích nhất ra bờ sông câu cá, thường ngồi cả ngày chẳng được con nào mà vẫn bảo rất vui.",
+   "ask": "爸爸去河边是为了：",
+   "right": "放松心情",
+   "wrong": [
+    "赚钱",
+    "买新鲜的鱼"
+   ],
+   "why": "Không được cá vẫn vui → đi để thư giãn."
+  },
+  "顶": {
+   "zh": "外面太阳那么大，你戴上这[顶]帽子吧，别看它旧，挡太阳最好了。",
+   "py": "wài miàn tài yang nà me dà, nǐ dài shàng zhè dǐng mào zi ba, bié kàn tā jiù, dǎng tài yang zuì hǎo le.",
+   "vi": "Ngoài trời nắng to thế, bạn đội cái mũ này đi, đừng thấy nó cũ mà chê, che nắng tốt nhất đấy.",
+   "ask": "关于这个帽子，可以知道：",
+   "right": "很有用",
+   "wrong": [
+    "是新买的",
+    "太小了"
+   ],
+   "why": "Cũ nhưng che nắng rất tốt."
+  },
+  "动画片": {
+   "zh": "儿子一看[动画片]就忘了吃饭，所以妈妈规定，吃完饭、写完作业才能打开电视。",
+   "py": "ér zi yí kàn dòng huà piàn jiù wàng le chī fàn, suǒ yǐ mā ma guī dìng, chī wán fàn, xiě wán zuò yè cái néng dǎ kāi diàn shì.",
+   "vi": "Con trai hễ xem phim hoạt hình là quên ăn, nên mẹ quy định ăn xong, làm bài xong mới được bật tivi.",
+   "ask": "儿子什么时候可以看电视？",
+   "right": "写完作业以后",
+   "wrong": [
+    "吃饭的时候",
+    "早上起床以后"
+   ],
+   "why": "Ăn xong và làm bài xong mới được xem."
+  },
+  "冻": {
+   "zh": "你怎么在雪地里站了这么久？手都[冻]红了，快进来喝一碗热汤吧。",
+   "py": "nǐ zěn me zài xuě de lǐ zhàn le zhè me jiǔ? shǒu dōu dòng hóng le, kuài jìn lái hē yì wǎn rè tāng ba.",
+   "vi": "Sao bạn đứng ngoài tuyết lâu thế? Tay cóng đỏ hết rồi, mau vào uống bát canh nóng đi.",
+   "ask": "他的手为什么红了？",
+   "right": "太冷了",
+   "wrong": [
+    "碰到热汤了",
+    "不小心弄破了"
+   ],
+   "why": "Đứng lâu ngoài tuyết nên tay cóng đỏ."
+  },
+  "洞": {
+   "zh": "我的裤子破了一个[洞]，本来想扔了，妹妹却说现在最流行这样的，让我送给她。",
+   "py": "wǒ de kù zi pò le yí gè dòng, běn lái xiǎng rēng le, mèi mei què shuō xiàn zài zuì liú xíng zhè yàng de, ràng wǒ sòng gěi tā.",
+   "vi": "Quần tôi rách một lỗ, vốn định vứt, em gái lại bảo giờ kiểu này thịnh hành nhất, bảo tôi cho em.",
+   "ask": "妹妹为什么想要这条裤子？",
+   "right": "觉得样子好看",
+   "wrong": [
+    "没有裤子穿",
+    "想帮他洗干净"
+   ],
+   "why": "Kiểu quần rách đang là mốt."
+  },
+  "豆腐": {
+   "zh": "她不吃肉，所以妈妈常常给她做[豆腐]，今天炒，明天做汤，一个星期都不重复。",
+   "py": "tā bù chī ròu, suǒ yǐ mā ma cháng cháng gěi tā zuò dòu fu, jīn tiān chǎo, míng tiān zuò tāng, yí gè xīng qī dōu bú chóng fù.",
+   "vi": "Cô ấy không ăn thịt nên mẹ hay làm đậu phụ cho cô, hôm nay xào, mai nấu canh, cả tuần không trùng món.",
+   "ask": "妈妈为什么常做豆腐？",
+   "right": "女儿不吃肉",
+   "wrong": [
+    "豆腐比较便宜",
+    "不会做别的菜"
+   ],
+   "why": "Con gái không ăn thịt."
+  },
+  "逗": {
+   "zh": "弟弟哭了半天，妈妈怎么说都没有用，爸爸拿着帽子学小狗叫，一下儿就把他[逗]笑了。",
+   "py": "dì di kū le bàn tiān, mā ma zěn me shuō dōu méi yǒu yòng, bà ba ná zhe mào zi xué xiǎo gǒu jiào, yí xiàr jiù bǎ tā dòu xiào le.",
+   "vi": "Em trai khóc mãi, mẹ nói gì cũng vô ích, bố cầm mũ giả làm chó con sủa, một cái là chọc em cười ngay.",
+   "ask": "弟弟为什么不哭了？",
+   "right": "爸爸让他很开心",
+   "wrong": [
+    "妈妈给他买了小狗",
+    "他哭累了"
+   ],
+   "why": "Bố giả tiếng chó làm em cười."
+  },
+  "独立": {
+   "zh": "女儿上大学以后变得很[独立]，自己打工赚钱，自己租房子，有问题也先自己想办法。",
+   "py": "nǚ ér shàng dà xué yǐ hòu biàn de hěn dú lì, zì jǐ dǎ gōng zhuàn qián, zì jǐ zū fáng zi, yǒu wèn tí yě xiān zì jǐ xiǎng bàn fǎ.",
+   "vi": "Con gái vào đại học trở nên rất tự lập, tự làm thêm kiếm tiền, tự thuê nhà, có vấn đề cũng tự tìm cách trước.",
+   "ask": "女儿现在：",
+   "right": "什么事都自己做",
+   "wrong": [
+    "每天给家里打电话",
+    "跟父亲住在一起"
+   ],
+   "why": "独立 = tự lo mọi việc."
+  },
+  "独特": {
+   "zh": "这家咖啡店的样子很[独特]，是用一辆旧公共汽车改的，很多人专门来这儿照相。",
+   "py": "zhè jiā kā fēi diàn de yàng zi hěn dú tè, shì yòng yí liàng jiù gōng gòng qì chē gǎi de, hěn duō rén zhuān mén lái zhèr zhào xiàng.",
+   "vi": "Quán cà phê này trông rất độc đáo, được cải tạo từ một chiếc xe buýt cũ, nhiều người chuyên đến đây chụp ảnh.",
+   "ask": "很多人来这儿，是因为：",
+   "right": "这家店很特别",
+   "wrong": [
+    "咖啡最便宜",
+    "离车站很近"
+   ],
+   "why": "Quán làm từ xe buýt cũ."
+  },
+  "度过": {
+   "zh": "我的小学时间是在奶奶家[度过]的，那时候没有手机，也没有电脑，可是每天都很快乐。",
+   "py": "wǒ de xiǎo xué shí jiān shì zài nǎi nai jiā dù guò de, nà shí hou méi yǒu shǒu jī, yě méi yǒu diàn nǎo, kě shì měi tiān dōu hěn kuài lè.",
+   "vi": "Thời tiểu học của tôi trôi qua ở nhà bà, hồi đó không có điện thoại, cũng không có máy tính, nhưng ngày nào cũng vui.",
+   "ask": "说话的人小时候：",
+   "right": "住在奶奶家",
+   "wrong": [
+    "不想上学",
+    "常常玩儿电脑"
+   ],
+   "why": "Cả thời tiểu học sống ở nhà bà."
+  },
+  "断": {
+   "zh": "昨天刮大风，把那棵老树都刮[断]了，倒在路中间，谁的车都过不去。",
+   "py": "zuó tiān guā dà fēng, bǎ nà kē lǎo shù dōu guā duàn le, dǎo zài lù zhōng jiān, shéi de chē dōu guò bú qù.",
+   "vi": "Hôm qua gió to, làm gãy cả cái cây già kia, đổ ra giữa đường, xe ai cũng không qua được.",
+   "ask": "车为什么过不去？",
+   "right": "路上有树",
+   "wrong": [
+    "雪下得太大",
+    "前面有地铁"
+   ],
+   "why": "Cây gãy đổ giữa đường."
+  },
+  "堆": {
+   "zh": "她把洗好的衣服[堆]在床上，一直没时间整理，晚上睡觉时只好先放到椅子上。",
+   "py": "tā bǎ xǐ hǎo de yī fu duī zài chuáng shàng, yì zhí méi shí jiān zhěng lǐ, wǎn shang shuì jiào shí zhǐ hǎo xiān fàng dào yǐ zi shàng.",
+   "vi": "Cô chất quần áo giặt xong lên giường, mãi không có thời gian xếp, tối đi ngủ đành để tạm lên ghế.",
+   "ask": "这些衣服：",
+   "right": "还没收拾",
+   "wrong": [
+    "还没洗",
+    "都要扔了"
+   ],
+   "why": "Đã giặt nhưng chưa có thời gian xếp."
+  },
+  "对比": {
+   "zh": "[对比]一下儿这两张照片，你就知道这十年城市的变化有多大了：小路变成了高速公路，池塘变成了大厦。",
+   "py": "duì bǐ yí xiàr zhè liǎng zhāng zhào piàn, nǐ jiù zhī dào zhè shí nián chéng shì de biàn huà yǒu duō dà le: xiǎo lù biàn chéng le gāo sù gōng lù, chí táng biàn chéng le dà shà.",
+   "vi": "So sánh hai tấm ảnh này là bạn biết mười năm nay thành phố thay đổi lớn thế nào: đường nhỏ thành cao tốc, ao thành toà nhà.",
+   "ask": "两张照片上的地方：",
+   "right": "是一样的",
+   "wrong": [
+    "在两个国家",
+    "都没有变化"
+   ],
+   "why": "Cùng một nơi, cách nhau mười năm."
+  },
+  "对待": {
+   "zh": "这位大夫[对待]每个病人都像对待自己的家人一样，不管多忙，都会耐心地回答他们的问题。",
+   "py": "zhè wèi dài fu duì dài měi gè bìng rén dōu xiàng duì dài zì jǐ de jiā rén yí yàng, bù guǎn duō máng, dōu huì nài xīn de huí dá tā men de wèn tí.",
+   "vi": "Vị bác sĩ này đối xử với bệnh nhân nào cũng như người nhà mình, dù bận mấy cũng kiên nhẫn trả lời câu hỏi của họ.",
+   "ask": "病人们可能觉得这位大夫：",
+   "right": "非常好",
+   "wrong": [
+    "太忙了",
+    "不爱说话"
+   ],
+   "why": "Coi bệnh nhân như người nhà."
+  },
+  "对方": {
+   "zh": "吵架的时候不要光说自己的看法，也应该听听[对方]是怎么想的，这样问题才能解决。",
+   "py": "chǎo jià de shí hou bú yào guāng shuō zì jǐ de kàn fǎ, yě yīng gāi tīng tīng duì fāng shì zěn me xiǎng de, zhè yàng wèn tí cái néng jiě jué.",
+   "vi": "Lúc cãi nhau đừng chỉ nói ý mình, cũng nên nghe đối phương nghĩ thế nào, như vậy vấn đề mới giải quyết được.",
+   "ask": "说话的人认为吵架时应该：",
+   "right": "听听他人的想法",
+   "wrong": [
+    "一句话都不说",
+    "马上离开"
+   ],
+   "why": "Nghe đối phương nghĩ gì."
+  },
+  "对手": {
+   "zh": "这次比赛的[对手]很厉害，去年得了第一，不过我们也准备了半年，谁赢谁输还不一定呢。",
+   "py": "zhè cì bǐ sài de duì shǒu hěn lì hài, qù nián dé le dì yī, bú guò wǒ men yě zhǔn bèi le bàn nián, shéi yíng shéi shū hái bù yí dìng ne.",
+   "vi": "Đối thủ lần này rất mạnh, năm ngoái giành giải nhất, nhưng chúng tôi cũng chuẩn bị nửa năm rồi, ai thắng ai thua chưa biết được.",
+   "ask": "说话的人觉得这次比赛：",
+   "right": "自己也有机会赢",
+   "wrong": [
+    "一定会输",
+    "没有意思"
+   ],
+   "why": "Chưa biết ai thắng → vẫn có cơ hội."
+  },
+  "对象": {
+   "zh": "这次调查的[对象]是刚毕业的大学生，结果发现，大部分人做的工作跟自己的专业没有关系。",
+   "py": "zhè cì diào chá de duì xiàng shì gāng bì yè de dà xué shēng, jié guǒ fā xiàn, dà bù fen rén zuò de gōng zuò gēn zì jǐ de zhuān yè méi yǒu guān xi.",
+   "vi": "Đối tượng khảo sát lần này là sinh viên vừa tốt nghiệp, kết quả cho thấy phần lớn làm công việc không liên quan đến chuyên ngành.",
+   "ask": "这次调查问了哪些人？",
+   "right": "刚工作的年轻人",
+   "wrong": [
+    "大学老师",
+    "公司经理"
+   ],
+   "why": "Sinh viên vừa tốt nghiệp, đã đi làm."
+  },
+  "兑换": {
+   "zh": "出国以前，别忘了去银行[兑换]一些当地的钱，因为有的小店不能用银行卡。",
+   "py": "chū guó yǐ qián, bié wàng le qù yín háng duì huàn yì xiē dāng dì de qián, yīn wèi yǒu de xiǎo diàn bù néng yòng yín háng kǎ.",
+   "vi": "Trước khi ra nước ngoài đừng quên đến ngân hàng đổi ít tiền địa phương, vì có tiệm nhỏ không dùng được thẻ.",
+   "ask": "为什么要换一些现金？",
+   "right": "有的地方不能用卡",
+   "wrong": [
+    "银行卡丢了",
+    "现金更便宜"
+   ],
+   "why": "Tiệm nhỏ không nhận thẻ."
+  },
+  "吨": {
+   "zh": "那只大象有五[吨]重，每天要吃一百多公斤草，光是给它准备吃的，就需要两个人。",
+   "py": "nà zhī dà xiàng yǒu wǔ dūn zhòng, měi tiān yào chī yì bǎi duō gōng jīn cǎo, guāng shì gěi tā zhǔn bèi chī de, jiù xū yào liǎng gè rén.",
+   "vi": "Con voi đó nặng năm tấn, mỗi ngày ăn hơn 100 kg cỏ, riêng chuẩn bị đồ ăn cho nó đã cần hai người.",
+   "ask": "关于这只大象，可以知道：",
+   "right": "吃得很多",
+   "wrong": [
+    "出生不久",
+    "不喜欢吃草"
+   ],
+   "why": "Hơn 100 kg cỏ một ngày."
+  },
+  "蹲": {
+   "zh": "跟孩子说话的时候，最好[蹲]下来，看着他的眼睛，这样他会觉得你在认真听。",
+   "py": "gēn hái zi shuō huà de shí hou, zuì hǎo dūn xià lai, kàn zhe tā de yǎn jing, zhè yàng tā huì jué de nǐ zài rèn zhēn tīng.",
+   "vi": "Lúc nói chuyện với trẻ, tốt nhất ngồi xổm xuống, nhìn vào mắt trẻ, như vậy trẻ thấy bạn đang lắng nghe.",
+   "ask": "为什么要蹲下来跟孩子说话？",
+   "right": "让他觉得被尊重",
+   "wrong": [
+    "孩子的声音太小",
+    "站着太累"
+   ],
+   "why": "Để trẻ thấy mình được lắng nghe."
+  },
+  "顿": {
+   "zh": "医生说早饭是一天里最重要的一[顿]饭，不吃的话，不但上午没有力气，还更容易变胖。",
+   "py": "yī shēng shuō zǎo fàn shì yì tiān lǐ zuì zhòng yào de yí dùn fàn, bù chī de huà, bú dàn shàng wǔ méi yǒu lì qi, hái gèng róng yì biàn pàng.",
+   "vi": "Bác sĩ nói bữa sáng là bữa quan trọng nhất trong ngày, không ăn thì không những sáng không có sức mà còn dễ béo hơn.",
+   "ask": "根据这段话，不吃早饭：",
+   "right": "会影响健康",
+   "wrong": [
+    "能减肥",
+    "可以多睡一会儿"
+   ],
+   "why": "Không có sức và dễ béo → hại sức khoẻ."
+  },
+  "多亏": {
+   "zh": "[多亏]你提醒我带伞，不然今天我就得在雨里走半个小时了，谢谢你！",
+   "py": "duō kuī nǐ tí xǐng wǒ dài sǎn, bù rán jīn tiān wǒ jiù de zài yǔ lǐ zǒu bàn gè xiǎo shí le, xiè xie nǐ!",
+   "vi": "May mà bạn nhắc tôi mang ô, không thì hôm nay tôi phải đi trong mưa nửa tiếng rồi, cảm ơn bạn!",
+   "ask": "关于今天，可以知道：",
+   "right": "下雨了",
+   "wrong": [
+    "他忘了带伞",
+    "他很晚才回家"
+   ],
+   "why": "Nhờ mang ô nên không bị ướt."
+  },
+  "多余": {
+   "zh": "我觉得这个房间里的沙发是[多余]的，谁都不坐，上面只放衣服，不如送给需要的人。",
+   "py": "wǒ jué de zhè ge fáng jiān lǐ de shā fā shì duō yú de, shéi dōu bú zuò, shàng miàn zhǐ fàng yī fu, bù rú sòng gěi xū yào de rén.",
+   "vi": "Tôi thấy cái sofa trong phòng này là thừa, chẳng ai ngồi, trên đó chỉ để quần áo, chi bằng tặng người cần.",
+   "ask": "说话的人想：",
+   "right": "把沙发送人",
+   "wrong": [
+    "买一个新沙发",
+    "坐在沙发上"
+   ],
+   "why": "Thừa, không ai dùng → đem cho."
+  },
+  "朵": {
+   "zh": "女儿放学回来，手里拿着一[朵]小红花，说老师表扬她今天帮同学打扫了教室。",
+   "py": "nǚ ér fàng xué huí lai, shǒu lǐ ná zhe yì duǒ xiǎo hóng huā, shuō lǎo shī biǎo yáng tā jīn tiān bāng tóng xué dǎ sǎo le jiào shì.",
+   "vi": "Con gái đi học về, tay cầm một bông hoa đỏ nhỏ, nói cô khen hôm nay con giúp bạn dọn lớp.",
+   "ask": "女儿的小红花是谁给的？",
+   "right": "老师",
+   "wrong": [
+    "同学",
+    "妈妈"
+   ],
+   "why": "Cô giáo thưởng vì giúp bạn dọn lớp."
+  },
+  "躲藏": {
+   "zh": "家里一来客人，小猫就[躲藏]在床下面，叫它也不出来，等客人走了，它才慢慢走到客厅。",
+   "py": "jiā lǐ yì lái kè rén, xiǎo māo jiù duǒ cáng zài chuáng xià miàn, jiào tā yě bù chū lái, děng kè rén zǒu le, tā cái màn màn zǒu dào kè tīng.",
+   "vi": "Hễ nhà có khách là mèo con trốn dưới gầm giường, gọi cũng không ra, đợi khách về nó mới từ từ ra phòng khách.",
+   "ask": "关于小猫，可以知道：",
+   "right": "怕见不认识的人",
+   "wrong": [
+    "喜欢客人",
+    "常常跑出门"
+   ],
+   "why": "Khách về mới dám ra."
+  },
+  "恶劣": {
+   "zh": "这儿的气候非常[恶劣]，一年有八个月在下雪，几乎没有植物，可是还有科学家在这里工作。",
+   "py": "zhèr de qì hòu fēi cháng è liè, yì nián yǒu bā gè yuè zài xià xuě, jī hū méi yǒu zhí wù, kě shì hái yǒu kē xué jiā zài zhè lǐ gōng zuò.",
+   "vi": "Khí hậu ở đây vô cùng khắc nghiệt, một năm tám tháng có tuyết, gần như không có thực vật, nhưng vẫn có nhà khoa học làm việc ở đây.",
+   "ask": "根据这段话，这个地方：",
+   "right": "非常冷",
+   "wrong": [
+    "没有人",
+    "有很多花"
+   ],
+   "why": "Tuyết tám tháng một năm."
+  },
+  "耳环": {
+   "zh": "她只戴了一只[耳环]就来上班了，同事问她是不是新的流行，她才发现早上太匆忙了。",
+   "py": "tā zhǐ dài le yì zhǐ ěr huán jiù lái shàng bān le, tóng shì wèn tā shì bu shì xīn de liú xíng, tā cái fā xiàn zǎo shang tài cōng máng le.",
+   "vi": "Cô chỉ đeo một chiếc khuyên tai đã đi làm, đồng nghiệp hỏi có phải mốt mới không, cô mới nhận ra sáng nay vội quá.",
+   "ask": "她为什么只戴了一只？",
+   "right": "早上太着急",
+   "wrong": [
+    "觉得这样好看",
+    "丢了一只"
+   ],
+   "why": "Vội quá nên đeo thiếu."
+  },
+  "发表": {
+   "zh": "他二十岁时就在杂志上[发表]了第一篇小说，那时候他还在饭馆打工，每天晚上写到很晚。",
+   "py": "tā èr shí suì shí jiù zài zá zhì shàng fā biǎo le dì yì piān xiǎo shuō, nà shí hou tā hái zài fàn guǎn dǎ gōng, měi tiān wǎn shang xiě dào hěn wǎn.",
+   "vi": "Năm hai mươi tuổi anh ấy đã đăng truyện ngắn đầu tiên trên tạp chí, lúc đó anh còn làm thêm ở quán ăn, tối nào cũng viết đến khuya.",
+   "ask": "他写第一篇小说的时候：",
+   "right": "在饭馆工作",
+   "wrong": [
+    "已经是编辑了",
+    "已经三十岁了"
+   ],
+   "why": "Vừa làm thêm vừa viết."
+  },
+  "发愁": {
+   "zh": "快要毕业了，工作还没找到，房子也快到时间了，他每天都在为这些事[发愁]。",
+   "py": "kuài yào bì yè le, gōng zuò hái méi zhǎo dào, fáng zi yě kuài dào shí jiān le, tā měi tiān dōu zài wèi zhè xiē shì fā chóu.",
+   "vi": "Sắp tốt nghiệp mà việc chưa tìm được, nhà thuê cũng sắp hết hạn, ngày nào anh ấy cũng rầu vì mấy chuyện này.",
+   "ask": "他现在的心情怎么样？",
+   "right": "很烦恼",
+   "wrong": [
+    "很得意",
+    "很轻松"
+   ],
+   "why": "发愁 = lo buồn."
+  },
+  "发达": {
+   "zh": "这个城市的交通很[发达]，坐地铁几乎哪儿都能去，所以很多人都不买车。",
+   "py": "zhè ge chéng shì de jiāo tōng hěn fā dá, zuò dì tiě jī hū nǎr dōu néng qù, suǒ yǐ hěn duō rén dōu bù mǎi chē.",
+   "vi": "Giao thông thành phố này rất phát triển, đi tàu điện ngầm gần như tới đâu cũng được, nên nhiều người không mua ô tô.",
+   "ask": "很多人为什么不买车？",
+   "right": "坐地铁很方便",
+   "wrong": [
+    "车太贵了",
+    "不会开车"
+   ],
+   "why": "Tàu điện ngầm đi được khắp nơi."
+  },
+  "发抖": {
+   "zh": "第一次上台唱歌的时候，我紧张得腿一直[发抖]，还好观众离得远，看不出来。",
+   "py": "dì yī cì shàng tái chàng gē de shí hou, wǒ jǐn zhāng de tuǐ yì zhí fā dǒu, hái hǎo guān zhòng lí de yuǎn, kàn bù chū lái.",
+   "vi": "Lần đầu lên sân khấu hát, tôi căng thẳng đến run cả chân, may mà khán giả ở xa, không nhận ra.",
+   "ask": "观众为什么没发现他紧张？",
+   "right": "离得太远",
+   "wrong": [
+    "他唱得很好",
+    "他一直在笑"
+   ],
+   "why": "Khán giả ngồi xa."
+  },
+  "发挥": {
+   "zh": "他平时成绩很好，但是考试那天感冒了，没[发挥]好，只考了六十多分，老师让他别太难过。",
+   "py": "tā píng shí chéng jì hěn hǎo, dàn shì kǎo shì nà tiān gǎn mào le, méi fā huī hǎo, zhǐ kǎo le liù shí duō fēn, lǎo shī ràng tā bié tài nán guò.",
+   "vi": "Bình thường cậu ấy học rất tốt, nhưng hôm thi bị cảm, không phát huy được, chỉ được hơn 60 điểm, cô bảo cậu đừng buồn quá.",
+   "ask": "他为什么没考好？",
+   "right": "身体不舒服",
+   "wrong": [
+    "没有复习",
+    "不喜欢老师"
+   ],
+   "why": "Hôm thi bị cảm."
+  },
+  "发明": {
+   "zh": "没有人知道是谁[发明]了筷子，不过人们用它吃饭，已经有三千多年的历史了。",
+   "py": "méi yǒu rén zhī dào shì shéi fā míng le kuài zi, bú guò rén men yòng tā chī fàn, yǐ jīng yǒu sān qiān duō nián de lì shǐ le.",
+   "vi": "Không ai biết ai phát minh ra đũa, nhưng người ta dùng nó ăn cơm đã hơn ba nghìn năm.",
+   "ask": "关于筷子，可以知道：",
+   "right": "历史很长",
+   "wrong": [
+    "是最近才有的",
+    "是一位科学家做的"
+   ],
+   "why": "Hơn ba nghìn năm lịch sử."
+  },
+  "发票": {
+   "zh": "先生，这是您的[发票]，请放好，如果鞋有质量问题，一个月以内可以拿着它来换。",
+   "py": "xiān sheng, zhè shì nín de fā piào, qǐng fàng hǎo, rú guǒ xié yǒu zhì liàng wèn tí, yí gè yuè yǐ nèi kě yǐ ná zhe tā lái huàn.",
+   "vi": "Thưa ông, đây là hoá đơn của ông, xin cất kỹ, nếu giày có vấn đề chất lượng, trong vòng một tháng có thể mang nó đến đổi.",
+   "ask": "换鞋的时候需要带：",
+   "right": "发票",
+   "wrong": [
+    "护照",
+    "照片"
+   ],
+   "why": "Mang hoá đơn trong vòng một tháng."
+  },
+  "发言": {
+   "zh": "会上每个人只有三分钟[发言]时间，可是他一个人就说了半个小时，大家都听得快睡着了。",
+   "py": "huì shàng měi gè rén zhǐ yǒu sān fēn zhōng fā yán shí jiān, kě shì tā yí gè rén jiù shuō le bàn gè xiǎo shí, dà jiā dōu tīng de kuài shuì zháo le.",
+   "vi": "Trong cuộc họp mỗi người chỉ được phát biểu ba phút, vậy mà một mình anh ta nói nửa tiếng, mọi người nghe đến buồn ngủ.",
+   "ask": "大家觉得他：",
+   "right": "说得太长",
+   "wrong": [
+    "说得很精彩",
+    "声音太小"
+   ],
+   "why": "Quy định ba phút mà nói nửa tiếng."
+  },
+  "罚款": {
+   "zh": "在这里停车是要[罚款]的，你看，那边就有标志。咱们还是多走一会儿，停到停车场去吧。",
+   "py": "zài zhè lǐ tíng chē shì yào fá kuǎn de, nǐ kàn, nà bian jiù yǒu biāo zhì. zán men hái shi duō zǒu yī huìr, tíng dào tíng chē chǎng qù ba.",
+   "vi": "Đỗ xe ở đây bị phạt tiền đấy, bạn xem, bên kia có biển. Mình chịu khó đi thêm một lát, đỗ vào bãi thôi.",
+   "ask": "说话的人的意思是：",
+   "right": "这儿不能停车",
+   "wrong": [
+    "停车场太远了",
+    "这儿停车免费"
+   ],
+   "why": "Đỗ ở đây bị phạt."
+  },
+  "法院": {
+   "zh": "邻居们因为房子的问题去了[法院]，等了一年才有结果，其实当时坐下来谈谈就好了。",
+   "py": "lín jū men yīn wèi fáng zi de wèn tí qù le fǎ yuàn, děng le yì nián cái yǒu jié guǒ, qí shí dāng shí zuò xia lái tán tán jiù hǎo le.",
+   "vi": "Hàng xóm vì chuyện nhà cửa phải ra toà, đợi một năm mới có kết quả, thật ra lúc đó ngồi xuống nói chuyện là xong.",
+   "ask": "说话的人认为应该：",
+   "right": "好好商量",
+   "wrong": [
+    "马上去法院",
+    "再等一年"
+   ],
+   "why": "Ngồi xuống nói chuyện là được."
+  },
+  "翻": {
+   "zh": "你把书[翻]到第三十页，看看那张图片，左边那个穿红衣服的小女孩儿就是作者。",
+   "py": "nǐ bǎ shū fān dào dì sān shí yè, kàn kàn nà zhāng tú piàn, zuǒ bian nà ge chuān hóng yī fu de xiǎo nǚ háir jiù shì zuò zhě.",
+   "vi": "Bạn lật sách đến trang 30, xem bức ảnh đó, cô bé mặc áo đỏ bên trái chính là tác giả.",
+   "ask": "照片上的小女孩儿：",
+   "right": "写了这本书",
+   "wrong": [
+    "没穿红衣服",
+    "在右边"
+   ],
+   "why": "Cô bé chính là tác giả."
+  },
+  "繁荣": {
+   "zh": "两百年前，这里是一个非常[繁荣]的城市，每天都有几百条船来做生意，现在只剩下几座旧房子了。",
+   "py": "liǎng bǎi nián qián, zhè lǐ shì yí gè fēi cháng fán róng de chéng shì, měi tiān dōu yǒu jǐ bǎi tiáo chuán lái zuò shēng yì, xiàn zài zhǐ shèng xià jǐ zuò jiù fáng zi le.",
+   "vi": "Hai trăm năm trước đây là một thành phố rất phồn vinh, ngày nào cũng có mấy trăm con thuyền đến buôn bán, giờ chỉ còn mấy ngôi nhà cũ.",
+   "ask": "这个地方现在：",
+   "right": "没有以前热闹",
+   "wrong": [
+    "有很多船",
+    "是一个大城市"
+   ],
+   "why": "Nay chỉ còn vài ngôi nhà cũ."
+  },
+  "反而": {
+   "zh": "我以为他听了会生气，没想到他[反而]笑了，还说我是第一个敢跟他说真话的人。",
+   "py": "wǒ yǐ wéi tā tīng le huì shēng qì, méi xiǎng dào tā fǎn ér xiào le, hái shuō wǒ shì dì yī gè gǎn gēn tā shuō zhēn huà de rén.",
+   "vi": "Tôi tưởng anh ấy nghe xong sẽ giận, không ngờ anh lại cười, còn nói tôi là người đầu tiên dám nói thật với anh.",
+   "ask": "他听了以后：",
+   "right": "没有生气",
+   "wrong": [
+    "很伤心",
+    "马上走了"
+   ],
+   "why": "反而笑了 → không giận mà cười."
+  },
+  "反复": {
+   "zh": "这句话的意思他[反复]想了很久，还是不明白，只好第二天去问老师。",
+   "py": "zhè jù huà de yì si tā fǎn fù xiǎng le hěn jiǔ, hái shi bù míng bai, zhǐ hǎo dì èr tiān qù wèn lǎo shī.",
+   "vi": "Ý câu này anh ấy nghĩ đi nghĩ lại rất lâu vẫn không hiểu, đành hôm sau đi hỏi thầy.",
+   "ask": "这句话：",
+   "right": "很难懂",
+   "wrong": [
+    "写错了",
+    "是老师说的"
+   ],
+   "why": "Nghĩ mãi không hiểu."
+  },
+  "反应": {
+   "zh": "我叫了他三次，他一点儿[反应]都没有，走过去一看，原来他坐着睡着了。",
+   "py": "wǒ jiào le tā sān cì, tā yì diǎnr fǎn yìng dōu méi yǒu, zǒu guò qù yí kàn, yuán lái tā zuò zhe shuì zháo le.",
+   "vi": "Tôi gọi anh ấy ba lần mà không có phản ứng gì, đi lại xem, hoá ra anh ngồi ngủ.",
+   "ask": "他为什么没回答？",
+   "right": "在睡觉",
+   "wrong": [
+    "不想说话",
+    "没在房间里"
+   ],
+   "why": "Ngồi ngủ nên không nghe thấy."
+  },
+  "反映": {
+   "zh": "这本小说[反映]了五十年前普通人的生活，那时候一家八个人住一个房间，一年只能买一件新衣服。",
+   "py": "zhè běn xiǎo shuō fǎn yìng le wǔ shí nián qián pǔ tōng rén de shēng huó, nà shí hou yì jiā bā gè rén zhù yí gè fáng jiān, yì nián zhǐ néng mǎi yí jiàn xīn yī fu.",
+   "vi": "Cuốn tiểu thuyết này phản ánh cuộc sống người bình thường 50 năm trước, hồi đó nhà tám người ở một phòng, một năm chỉ mua được một bộ áo mới.",
+   "ask": "根据这段话，五十年前很多人：",
+   "right": "生活比较困难",
+   "wrong": [
+    "住得很舒服",
+    "常常买新衣服"
+   ],
+   "why": "Tám người một phòng, mỗi năm một bộ áo mới."
+  },
+  "反正": {
+   "zh": "不用着急，[反正]电影八点才开始，咱们先去吃点心，吃完再走过去也来得及。",
+   "py": "bú yòng zháo jí, fǎn zhèng diàn yǐng bā diǎn cái kāi shǐ, zán men xiān qù chī diǎn xin, chī wán zài zǒu guò qù yě lái de jí.",
+   "vi": "Không cần vội, dù sao tám giờ phim mới chiếu, mình đi ăn điểm tâm trước, ăn xong đi bộ qua vẫn kịp.",
+   "ask": "说话的人想先做什么？",
+   "right": "吃东西",
+   "wrong": [
+    "看电影",
+    "回家休息"
+   ],
+   "why": "Còn thời gian nên đi ăn trước."
+  },
+  "范围": {
+   "zh": "这次考试的[范围]是第一课到第十课，十课以后的还没学，不会考，大家放心复习吧。",
+   "py": "zhè cì kǎo shì de fàn wéi shì dì yī kè dào dì shí kè, shí kè yǐ hòu de hái méi xué, bú huì kǎo, dà jiā fàng xīn fù xí ba.",
+   "vi": "Phạm vi thi lần này là từ bài 1 đến bài 10, phần sau chưa học, không thi, mọi người yên tâm ôn.",
+   "ask": "复习的时候，学生们：",
+   "right": "看前十课就行",
+   "wrong": [
+    "要看全部的课",
+    "不用看第一课"
+   ],
+   "why": "Chỉ thi bài 1 đến bài 10."
+  },
+  "方": {
+   "zh": "租房子的时候，双[方]都要把话说清楚：每个月多少钱，东西坏了谁来修理，这样以后才不会吵架。",
+   "py": "zū fáng zi de shí hou, shuāng fāng dōu yào bǎ huà shuō qīng chu: měi gè yuè duō shǎo qián, dōng xi huài le shéi lái xiū lǐ, zhè yàng yǐ hòu cái bú huì chǎo jià.",
+   "vi": "Lúc thuê nhà, hai bên đều phải nói rõ: mỗi tháng bao nhiêu tiền, đồ hỏng ai sửa, như vậy sau này mới không cãi nhau.",
+   "ask": "为什么要先说清楚？",
+   "right": "避免以后吵架",
+   "wrong": [
+    "房子太贵了",
+    "房东不喜欢说话"
+   ],
+   "why": "Nói rõ trước để sau khỏi cãi."
+  },
+  "方案": {
+   "zh": "关于怎么减少污染，大家提出了三个[方案]，经理觉得第二个最好，因为花钱少，效果也快。",
+   "py": "guān yú zěn me jiǎn shǎo wū rǎn, dà jiā tí chū le sān gè fāng àn, jīng lǐ jué de dì èr gè zuì hǎo, yīn wèi huā qián shǎo, xiào guǒ yě kuài.",
+   "vi": "Về cách giảm ô nhiễm, mọi người đưa ra ba phương án, giám đốc thấy cái thứ hai tốt nhất vì tốn ít tiền, hiệu quả cũng nhanh.",
+   "ask": "经理为什么选第二个？",
+   "right": "不需要太多钱",
+   "wrong": [
+    "是他自己提的",
+    "时间最长"
+   ],
+   "why": "Tốn ít tiền mà nhanh có hiệu quả."
+  },
+  "方式": {
+   "zh": "每个人放松的[方式]都不一样，有人喜欢听音乐，有人喜欢运动，而我呢，就喜欢睡觉。",
+   "py": "měi gè rén fàng sōng de fāng shì dōu bù yí yàng, yǒu rén xǐ huan tīng yīn yuè, yǒu rén xǐ huan yùn dòng, ér wǒ ne, jiù xǐ huan shuì jiào.",
+   "vi": "Cách thư giãn mỗi người mỗi khác, có người thích nghe nhạc, có người thích vận động, còn tôi thì thích ngủ.",
+   "ask": "说话的人怎么放松？",
+   "right": "睡觉",
+   "wrong": [
+    "听音乐",
+    "做运动"
+   ],
+   "why": "Hai cách kia là của người khác."
+  },
+  "妨碍": {
+   "zh": "请不要把自行车停在门口，这样会[妨碍]大家进出，那边有专门停自行车的地方。",
+   "py": "qǐng bú yào bǎ zì xíng chē tíng zài mén kǒu, zhè yàng huì fáng ài dà jiā jìn chū, nà bian yǒu zhuān mén tíng zì xíng chē de dì fāng.",
+   "vi": "Xin đừng để xe đạp ở cửa, như vậy cản trở mọi người ra vào, bên kia có chỗ chuyên để xe đạp.",
+   "ask": "说话的人希望他：",
+   "right": "把车停到那边去",
+   "wrong": [
+    "别骑自行车",
+    "把门打开"
+   ],
+   "why": "Để ở cửa vướng lối đi."
+  },
+  "仿佛": {
+   "zh": "每次听到这个音乐，我就[仿佛]又回到了二十年前，看见年轻的母亲在厨房里一边做饭一边唱歌。",
+   "py": "měi cì tīng dào zhè ge yīn yuè, wǒ jiù fǎng fú yòu huí dào le èr shí nián qián, kàn jiàn nián qīng de mǔ qīn zài chú fáng lǐ yì biān zuò fàn yì biān chàng gē.",
+   "vi": "Mỗi lần nghe bản nhạc này, tôi dường như lại trở về hai mươi năm trước, thấy mẹ còn trẻ vừa nấu cơm vừa hát trong bếp.",
+   "ask": "这个音乐让他想起了：",
+   "right": "母亲",
+   "wrong": [
+    "工作",
+    "女朋友"
+   ],
+   "why": "Nhớ hình ảnh mẹ hai mươi năm trước."
+  },
+  "非": {
+   "zh": "通知上写着“[非]工作时间不办理签证”，现在已经六点，他们下班了，我们只好明天再来。",
+   "py": "tōng zhī shàng xiě zhe\"fēi gōng zuò shí jiān bú bàn lǐ qiān zhèng\", xiàn zài yǐ jīng liù diǎn, tā men xià bān le, wǒ men zhǐ hǎo míng tiān zài lái.",
+   "vi": "Thông báo ghi \"Ngoài giờ làm việc không làm visa\", giờ đã sáu giờ, họ tan làm rồi, chúng ta đành mai quay lại.",
+   "ask": "他们今天为什么没办成签证？",
+   "right": "来得太晚了",
+   "wrong": [
+    "材料不够",
+    "走错地方了"
+   ],
+   "why": "Đã hết giờ làm việc."
+  },
+  "肥皂": {
+   "zh": "吃饭以前，先用[肥皂]洗洗手，光用水洗，不能把病毒全部洗干净，虽然看不见，但是它还在。",
+   "py": "chī fàn yǐ qián, xiān yòng féi zào xǐ xǐ shǒu, guāng yòng shuǐ xǐ, bù néng bǎ bìng dú quán bù xǐ gān jìng, suī rán kàn bú jiàn, dàn shì tā hái zài.",
+   "vi": "Trước khi ăn, dùng xà phòng rửa tay cho sạch, chỉ rửa bằng nước thì không sạch hết virus, không thấy không có nghĩa là không có.",
+   "ask": "这段话告诉我们：",
+   "right": "应该怎么洗手",
+   "wrong": [
+    "怎么做饭",
+    "手上没有病毒"
+   ],
+   "why": "Phải dùng xà phòng, chỉ nước là chưa đủ."
+  },
+  "废话": {
+   "zh": "他说了半个小时，全是[废话]，没有一句跟工作有关系，我都快睡着了。",
+   "py": "tā shuō le bàn gè xiǎo shí, quán shì fèi huà, méi yǒu yí jù gēn gōng zuò yǒu guān xi, wǒ dōu kuài shuì zháo le.",
+   "vi": "Anh ta nói nửa tiếng toàn lời thừa, không câu nào liên quan đến công việc, tôi sắp ngủ gật luôn.",
+   "ask": "说话的人觉得他说的话：",
+   "right": "没什么用",
+   "wrong": [
+    "非常重要",
+    "很幽默"
+   ],
+   "why": "废话 = lời thừa, vô ích."
+  },
+  "分别": {
+   "zh": "毕业那天，同学们抱在一起哭了，因为[分别]以后，大家要去不同的城市，不知道什么时候才能再见。",
+   "py": "bì yè nà tiān, tóng xué men bào zài yì qǐ kū le, yīn wèi fēn bié yǐ hòu, dà jiā yào qù bù tóng de chéng shì, bù zhī dào shén me shí hou cái néng zài jiàn.",
+   "vi": "Hôm tốt nghiệp, các bạn ôm nhau khóc, vì chia tay rồi mỗi người đến một thành phố khác, không biết bao giờ gặp lại.",
+   "ask": "同学们为什么哭？",
+   "right": "不想离开彼此",
+   "wrong": [
+    "考试没考好",
+    "找不到工作"
+   ],
+   "why": "Sắp mỗi người một nơi."
+  },
+  "分布": {
+   "zh": "熊猫主要[分布]在中国西南的山里，那儿气候潮湿，有很多它们爱吃的植物。",
+   "py": "xióng māo zhǔ yào fēn bù zài Zhōng guó xī nán de shān lǐ, nàr qì hòu cháo shī, yǒu hěn duō tā men ài chī de zhí wù.",
+   "vi": "Gấu trúc chủ yếu phân bố ở vùng núi tây nam Trung Quốc, ở đó khí hậu ẩm, có nhiều loại cây chúng thích ăn.",
+   "ask": "熊猫为什么住在那儿？",
+   "right": "有它们爱吃的东西",
+   "wrong": [
+    "那儿没有别的动物",
+    "那儿的天气很干"
+   ],
+   "why": "Có nhiều cây chúng thích ăn; khí hậu ẩm chứ không khô."
+  },
+  "分配": {
+   "zh": "经理把工作[分配]好了：小张写报告，我负责打印，新来的同事准备水和点心，下午三点以前都要完成。",
+   "py": "jīng lǐ bǎ gōng zuò fēn pèi hǎo le: xiǎo zhāng xiě bào gào, wǒ fù zé dǎ yìn, xīn lái de tóng shì zhǔn bèi shuǐ hé diǎn xin, xià wǔ sān diǎn yǐ qián dōu yào wán chéng.",
+   "vi": "Giám đốc phân công xong rồi: Tiểu Trương viết báo cáo, tôi phụ trách in, đồng nghiệp mới chuẩn bị nước và bánh, ba giờ chiều phải xong hết.",
+   "ask": "说话的人要做什么？",
+   "right": "打印材料",
+   "wrong": [
+    "写报告",
+    "买点心"
+   ],
+   "why": "Mỗi người một việc, \"tôi phụ trách in\"."
+  },
+  "分手": {
+   "zh": "他跟女朋友[分手]了，这几天不吃不喝，也不说话，咱们周末带他去爬山，让他换换心情吧。",
+   "py": "tā gēn nǚ péng you fēn shǒu le, zhè jǐ tiān bù chī bù hē, yě bù shuō huà, zán men zhōu mò dài tā qù pá shān, ràng tā huàn huàn xīn qíng ba.",
+   "vi": "Anh ấy chia tay bạn gái, mấy hôm nay không ăn không uống, cũng không nói chuyện, cuối tuần mình đưa anh ấy đi leo núi cho đổi tâm trạng đi.",
+   "ask": "他为什么心情不好？",
+   "right": "女朋友离开他了",
+   "wrong": [
+    "工作太多了",
+    "爬山太累了"
+   ],
+   "why": "分手 = chia tay."
+  },
+  "分析": {
+   "zh": "医生仔细[分析]了他的情况，认为头疼不是因为感冒，而是压力太大，睡得太少。",
+   "py": "yī shēng zǐ xì fēn xī le tā de qíng kuàng, rèn wéi tóu téng bú shì yīn wèi gǎn mào, ér shì yā lì tài dà, shuì de tài shǎo.",
+   "vi": "Bác sĩ phân tích kỹ tình trạng của anh, cho rằng đau đầu không phải do cảm mà do áp lực lớn, ngủ quá ít.",
+   "ask": "他应该怎么做？",
+   "right": "多休息",
+   "wrong": [
+    "多吃感冒药",
+    "多穿衣服"
+   ],
+   "why": "Nguyên nhân là áp lực và thiếu ngủ."
+  },
+  "纷纷": {
+   "zh": "听说有免费的冰淇淋，孩子们[纷纷]跑过来排队，不到半个小时，三百个就全没了。",
+   "py": "tīng shuō yǒu miǎn fèi de bīng qí lín, hái zi men fēn fēn pǎo guò lái pái duì, bú dào bàn gè xiǎo shí, sān bǎi gè jiù quán méi le.",
+   "vi": "Nghe nói có kem miễn phí, bọn trẻ lũ lượt chạy tới xếp hàng, chưa đến nửa tiếng 300 cây hết sạch.",
+   "ask": "冰淇淋为什么很快就没了？",
+   "right": "来的孩子很多",
+   "wrong": [
+    "天气太热了",
+    "只有三十个"
+   ],
+   "why": "Trẻ con kéo đến rất đông."
+  },
+  "奋斗": {
+   "zh": "他刚来这个城市时在饭馆洗碗，经过十五年的[奋斗]，现在自己有了六家饭馆。",
+   "py": "tā gāng lái zhè ge chéng shì shí zài fàn guǎn xǐ wǎn, jīng guò shí wǔ nián de fèn dòu, xiàn zài zì jǐ yǒu le liù jiā fàn guǎn.",
+   "vi": "Lúc mới đến thành phố này anh ấy rửa bát ở quán ăn, sau mười lăm năm phấn đấu, giờ tự mình có sáu quán.",
+   "ask": "关于他，可以知道：",
+   "right": "很努力",
+   "wrong": [
+    "一直在洗碗",
+    "刚来这个城市"
+   ],
+   "why": "Từ rửa bát đến có sáu quán."
+  },
+  "风格": {
+   "zh": "这两本小说虽然是一个作者写的，但是[风格]完全不同：一本幽默，一本却让人越看越伤心。",
+   "py": "zhè liǎng běn xiǎo shuō suī rán shì yí gè zuò zhě xiě de, dàn shì fēng gé wán quán bù tóng: yì běn yōu mò, yì běn què ràng rén yuè kàn yuè shāng xīn.",
+   "vi": "Hai cuốn tiểu thuyết này tuy cùng một tác giả nhưng phong cách khác hẳn: một cuốn hài hước, một cuốn càng đọc càng buồn.",
+   "ask": "这两本小说：",
+   "right": "给人的感觉不一样",
+   "wrong": [
+    "都很幽默",
+    "作者不是一个人"
+   ],
+   "why": "Một cuốn vui, một cuốn buồn."
+  },
+  "风景": {
+   "zh": "坐火车虽然比飞机慢，但是能看见窗户外面的[风景]，有山有水，一点儿也不觉得无聊。",
+   "py": "zuò huǒ chē suī rán bǐ fēi jī màn, dàn shì néng kàn jiàn chuāng hù wài miàn de fēng jǐng, yǒu shān yǒu shuǐ, yì diǎnr yě bù jué de wú liáo.",
+   "vi": "Đi tàu tuy chậm hơn máy bay nhưng ngắm được phong cảnh ngoài cửa sổ, có núi có nước, chẳng thấy chán chút nào.",
+   "ask": "说话的人为什么喜欢坐火车？",
+   "right": "路上很好看",
+   "wrong": [
+    "比飞机快",
+    "票很便宜"
+   ],
+   "why": "Ngắm được núi sông bên đường."
+  },
+  "风俗": {
+   "zh": "去别的国家旅游以前，最好先了解当地的[风俗]，有些事在我们这儿很正常，在那儿却很没礼貌。",
+   "py": "qù bié de guó jiā lǚ yóu yǐ qián, zuì hǎo xiān liǎo jiě dāng dì de fēng sú, yǒu xiē shì zài wǒ men zhèr hěn zhèng cháng, zài nàr què hěn méi lǐ mào.",
+   "vi": "Trước khi đi du lịch nước khác, tốt nhất tìm hiểu phong tục nơi đó, có việc ở ta rất bình thường mà ở đó lại rất bất lịch sự.",
+   "ask": "了解当地的风俗有什么好处？",
+   "right": "避免做错事",
+   "wrong": [
+    "能少花钱",
+    "不用学外语"
+   ],
+   "why": "Để khỏi lỡ làm điều bất lịch sự."
+  },
+  "风险": {
+   "zh": "你把钱全部拿去开公司，[风险]太大了，如果失败了，连吃饭的钱都没有，还是先跟家人商量一下儿吧。",
+   "py": "nǐ bǎ qián quán bù ná qù kāi gōng sī, fēng xiǎn tài dà le, rú guǒ shī bài le, lián chī fàn de qián dōu méi yǒu, hái shi xiān gēn jiā rén shāng liáng yí xiàr ba.",
+   "vi": "Bạn đem hết tiền mở công ty, rủi ro quá lớn, nếu thất bại thì đến tiền ăn cũng không có, hãy bàn với gia đình trước đã.",
+   "ask": "说话的人担心什么？",
+   "right": "他的钱都没了",
+   "wrong": [
+    "家人不支持他",
+    "公司太小"
+   ],
+   "why": "Thất bại là mất sạch tiền."
+  },
+  "疯狂": {
+   "zh": "他说要骑自行车去北京，两千多公里，大家都觉得他[疯狂]，没想到他真的骑到了。",
+   "py": "tā shuō yào qí zì xíng chē qù Běi jīng, liǎng qiān duō gōng lǐ, dà jiā dōu jué de tā fēng kuáng, méi xiǎng dào tā zhēn de qí dào le.",
+   "vi": "Anh ấy nói sẽ đạp xe đến Bắc Kinh, hơn hai nghìn cây số, ai cũng thấy điên rồ, không ngờ anh đạp tới thật.",
+   "ask": "结果怎么样？",
+   "right": "他成功了",
+   "wrong": [
+    "他放弃了",
+    "他坐火车去了"
+   ],
+   "why": "Anh ấy đạp tới nơi thật."
+  },
+  "讽刺": {
+   "zh": "他十点才到，经理说：“你来得真早啊！”大家都听出这是[讽刺]，他的脸马上红了。",
+   "py": "tā shí diǎn cái dào, jīng lǐ shuō: \"nǐ lái de zhēn zǎo a! \"dà jiā dōu tīng chū zhè shì fěng cì, tā de liǎn mǎ shàng hóng le.",
+   "vi": "Mười giờ anh ấy mới đến, giám đốc nói: \"Cậu đến sớm thật đấy!\" Ai cũng nghe ra đó là châm biếm, mặt anh đỏ bừng ngay.",
+   "ask": "经理的意思是：",
+   "right": "他来得太晚了",
+   "wrong": [
+    "他来得很早",
+    "他可以回家了"
+   ],
+   "why": "Nói ngược để chê đến muộn."
+  },
+  "否定": {
+   "zh": "你不能因为他一次没做好，就[否定]他全部的努力，谁都有失败的时候。",
+   "py": "nǐ bù néng yīn wèi tā yí cì méi zuò hǎo, jiù fǒu dìng tā quán bù de nǔ lì, shéi dōu yǒu shī bài de shí hou.",
+   "vi": "Bạn không thể vì anh ấy một lần làm không tốt mà phủ nhận hết nỗ lực của anh, ai cũng có lúc thất bại.",
+   "ask": "说话的人觉得：",
+   "right": "应该再给他一次机会",
+   "wrong": [
+    "他从来不努力",
+    "失败的人没有优点"
+   ],
+   "why": "Một lần thất bại không nói lên tất cả."
+  },
+  "否认": {
+   "zh": "有人说他们俩要结婚了，可是她[否认]了这个消息，说两个人只是普通朋友。",
+   "py": "yǒu rén shuō tā men liǎ yào jié hūn le, kě shì tā fǒu rèn le zhè ge xiāo xi, shuō liǎng gè rén zhǐ shì pǔ tōng péng you.",
+   "vi": "Có người nói hai người họ sắp cưới, nhưng cô ấy phủ nhận tin này, nói hai người chỉ là bạn bình thường.",
+   "ask": "关于他们俩，她说：",
+   "right": "只是朋友",
+   "wrong": [
+    "下个月结婚",
+    "已经分手了"
+   ],
+   "why": "否认 = nói không phải."
+  },
+  "扶": {
+   "zh": "奶奶的腿不好，上楼的时候我[扶]着她，她笑着说：“小时候我抱着你上楼，现在换你帮我了。”",
+   "py": "nǎi nai de tuǐ bù hǎo, shàng lóu de shí hou wǒ fú zhe tā, tā xiào zhe shuō: \"xiǎo shí hou wǒ bào zhe nǐ shàng lóu, xiàn zài huàn nǐ bāng wǒ le.\"",
+   "vi": "Chân bà không khoẻ, lúc lên lầu tôi đỡ bà, bà cười nói: \"Hồi nhỏ bà bế cháu lên lầu, giờ đến lượt cháu giúp bà.\"",
+   "ask": "上楼的时候，说话的人：",
+   "right": "在帮奶奶",
+   "wrong": [
+    "让奶奶抱着",
+    "走得很快"
+   ],
+   "why": "Đỡ bà lên cầu thang."
+  },
+  "服装": {
+   "zh": "这家店专门卖儿童[服装]，质量好，颜色也漂亮，就是孩子长得快，买大一点儿的比较合适。",
+   "py": "zhè jiā diàn zhuān mén mài ér tóng fú zhuāng, zhì liàng hǎo, yán sè yě piào liang, jiù shì hái zi zhǎng de kuài, mǎi dà yì diǎnr de bǐ jiào hé shì.",
+   "vi": "Tiệm này chuyên bán quần áo trẻ em, chất lượng tốt, màu cũng đẹp, chỉ là trẻ lớn nhanh, mua rộng một chút thì hợp hơn.",
+   "ask": "说话的人建议给孩子买：",
+   "right": "大一点儿的衣服",
+   "wrong": [
+    "便宜的衣服",
+    "白色的衣服"
+   ],
+   "why": "Trẻ lớn nhanh nên mua rộng."
+  },
+  "幅": {
+   "zh": "客厅里挂着一[幅]画儿，画的是奶奶年轻时住的地方，那是爷爷画了三个月送给她的礼物。",
+   "py": "kè tīng lǐ guà zhe yì fú huàr, huà de shì nǎi nai nián qīng shí zhù de dì fāng, nà shì yé ye huà le sān gè yuè sòng gěi tā de lǐ wù.",
+   "vi": "Phòng khách treo một bức tranh vẽ nơi bà sống hồi trẻ, đó là món quà ông vẽ ba tháng để tặng bà.",
+   "ask": "那幅画儿是谁画的？",
+   "right": "爷爷",
+   "wrong": [
+    "奶奶",
+    "一位著名的画家"
+   ],
+   "why": "Ông vẽ ba tháng tặng bà."
+  },
+  "辅导": {
+   "zh": "我的数学不好，姐姐每天晚上给我[辅导]一个小时，半年以后，我从五十分考到了八十五分。",
+   "py": "wǒ de shù xué bù hǎo, jiě jie měi tiān wǎn shang gěi wǒ fǔ dǎo yí gè xiǎo shí, bàn nián yǐ hòu, wǒ cóng wǔ shí fēn kǎo dào le bā shí wǔ fēn.",
+   "vi": "Tôi kém toán, chị mỗi tối kèm tôi một tiếng, nửa năm sau, tôi từ 50 điểm lên 85 điểm.",
+   "ask": "他的成绩为什么提高了？",
+   "right": "姐姐帮他学习",
+   "wrong": [
+    "换了数学老师",
+    "考试变简单了"
+   ],
+   "why": "Chị kèm học mỗi tối."
+  },
+  "妇女": {
+   "zh": "三月八号是[妇女]节，公司让女同事们休息半天，还给每个人送了一朵花。",
+   "py": "sān yuè bā hào shì fù nǚ jié, gōng sī ràng nǚ tóng shì men xiū xi bàn tiān, hái gěi měi gè rén sòng le yì duǒ huā.",
+   "vi": "Ngày 8 tháng 3 là ngày Phụ nữ, công ty cho đồng nghiệp nữ nghỉ nửa ngày, còn tặng mỗi người một bông hoa.",
+   "ask": "那天，公司的女同事：",
+   "right": "只要上半天班",
+   "wrong": [
+    "要上一天班",
+    "要给大家送花"
+   ],
+   "why": "Được nghỉ nửa ngày và được tặng hoa."
+  },
+  "复制": {
+   "zh": "我把照片[复制]了一份给你，以后你的电脑坏了也不用担心，我这儿还有呢。",
+   "py": "wǒ bǎ zhào piàn fù zhì le yí fèn gěi nǐ, yǐ hòu nǐ de diàn nǎo huài le yě bú yòng dān xīn, wǒ zhèr hái yǒu ne.",
+   "vi": "Tôi sao chép một bản ảnh cho bạn rồi, sau này máy bạn hỏng cũng không phải lo, chỗ tôi vẫn còn.",
+   "ask": "关于这些照片，可以知道：",
+   "right": "他们俩都有",
+   "wrong": [
+    "已经丢了",
+    "只有一份"
+   ],
+   "why": "Chép thêm một bản → cả hai đều có."
+  },
+  "改革": {
+   "zh": "学校对考试进行了[改革]：以前只看考试成绩，现在平时上课积极不积极、作业做得认真不认真，也都会影响分数。",
+   "py": "xué xiào duì kǎo shì jìn xíng le gǎi gé: yǐ qián zhǐ kàn kǎo shì chéng jì, xiàn zài píng shí shàng kè jī jí bù jī jí, zuò yè zuò de rèn zhēn bú rèn zhēn, yě dōu huì yǐng xiǎng fēn shù.",
+   "vi": "Trường cải cách thi cử: trước chỉ xem điểm thi, giờ ngày thường lên lớp có tích cực không, bài tập làm có nghiêm túc không cũng ảnh hưởng đến điểm.",
+   "ask": "改革以后，学生们应该：",
+   "right": "平时也要努力",
+   "wrong": [
+    "只准备考试",
+    "不用做作业"
+   ],
+   "why": "Ngày thường cũng tính điểm."
+  },
+  "改进": {
+   "zh": "老师，您上次说我的方法不够好，我[改进]了一下儿，现在只用一半的时间就能做完了。",
+   "py": "lǎo shī, nín shàng cì shuō wǒ de fāng fǎ bú gòu hǎo, wǒ gǎi jìn le yí xiàr, xiàn zài zhǐ yòng yí bàn de shí jiān jiù néng zuò wán le.",
+   "vi": "Thưa thầy, lần trước thầy nói cách của em chưa đủ tốt, em đã cải tiến, giờ chỉ cần nửa thời gian là làm xong.",
+   "ask": "新的方法：",
+   "right": "更快",
+   "wrong": [
+    "更难",
+    "没有变化"
+   ],
+   "why": "Chỉ mất nửa thời gian."
+  },
+  "改善": {
+   "zh": "经过这几年的努力，山里的交通条件有了很大[改善]，孩子们再也不用走两个小时去上学了。",
+   "py": "jīng guò zhè jǐ nián de nǔ lì, shān lǐ de jiāo tōng tiáo jiàn yǒu le hěn dà gǎi shàn, hái zi men zài yě bú yòng zǒu liǎng gè xiǎo shí qù shàng xué le.",
+   "vi": "Qua mấy năm cố gắng, điều kiện giao thông trên núi cải thiện nhiều, bọn trẻ không còn phải đi bộ hai tiếng đến trường.",
+   "ask": "现在山里的孩子：",
+   "right": "上学更方便了",
+   "wrong": [
+    "都不上学了",
+    "每天走两个小时"
+   ],
+   "why": "Giao thông tốt hơn."
+  },
+  "改正": {
+   "zh": "这几个字写错了，请你[改正]以后再交给我，下次写完要自己检查一遍。",
+   "py": "zhè jǐ gè zì xiě cuò le, qǐng nǐ gǎi zhèng yǐ hòu zài jiāo gěi wǒ, xià cì xiě wán yào zì jǐ jiǎn chá yí biàn.",
+   "vi": "Mấy chữ này viết sai rồi, em sửa lại rồi nộp cho cô, lần sau viết xong phải tự kiểm tra một lượt.",
+   "ask": "说话的人最可能是：",
+   "right": "老师",
+   "wrong": [
+    "学生",
+    "医生"
+   ],
+   "why": "Bảo sửa lỗi rồi nộp lại → giáo viên."
+  },
+  "盖": {
+   "zh": "昨天夜里下了大雪，早上出门一看，车上都[盖]着厚厚的雪，我找了半天才找到自己的那辆。",
+   "py": "zuó tiān yè li xià le dà xuě, zǎo shang chū mén yí kàn, chē shàng dōu gài zhe hòu hòu de xuě, wǒ zhǎo le bàn tiān cái zhǎo dào zì jǐ de nà liàng.",
+   "vi": "Đêm qua tuyết lớn, sáng ra cửa nhìn, xe nào cũng phủ tuyết dày, tôi tìm mãi mới thấy xe mình.",
+   "ask": "他为什么找了很久？",
+   "right": "车上都是雪",
+   "wrong": [
+    "车被借走了",
+    "忘了车的颜色"
+   ],
+   "why": "Xe nào cũng phủ tuyết nên khó nhận ra."
+  },
+  "概括": {
+   "zh": "这篇文章很长，你能不能用一句话[概括]它的主要内容？别超过二十个字。",
+   "py": "zhè piān wén zhāng hěn cháng, nǐ néng bu néng yòng yí jù huà gài kuò tā de zhǔ yào nèi róng? bié chāo guò èr shí gè zì.",
+   "vi": "Bài này rất dài, bạn có thể khái quát nội dung chính bằng một câu không? Đừng quá hai mươi chữ.",
+   "ask": "说话的人希望他：",
+   "right": "说得简单一些",
+   "wrong": [
+    "再写一篇文章",
+    "把文章背下来"
+   ],
+   "why": "Một câu, dưới hai mươi chữ."
+  },
+  "概念": {
+   "zh": "五岁的儿子还没有时间的[概念]，我说下个星期去动物园，他每天早上都问我：“是今天吗？”",
+   "py": "wǔ suì de ér zi hái méi yǒu shí jiān de gài niàn, wǒ shuō xià gè xīng qī qù dòng wù yuán, tā měi tiān zǎo shang dōu wèn wǒ: \"shì jīn tiān ma? \"",
+   "vi": "Con trai năm tuổi chưa có khái niệm thời gian, tôi nói tuần sau đi vườn thú, sáng nào nó cũng hỏi: \"Là hôm nay hả bố?\"",
+   "ask": "儿子为什么每天都问？",
+   "right": "不明白是哪天",
+   "wrong": [
+    "不想去动物园",
+    "忘了爸爸的话"
+   ],
+   "why": "Chưa hiểu \"tuần sau\" là khi nào."
+  },
+  "干脆": {
+   "zh": "外面雨这么大，出租车又打不到，咱们[干脆]别去饭馆了，在家炒两个菜吧。",
+   "py": "wài miàn yǔ zhè me dà, chū zū chē yòu dǎ bú dào, zán men gān cuì bié qù fàn guǎn le, zài jiā chǎo liǎng gè cài ba.",
+   "vi": "Ngoài trời mưa to thế, lại không bắt được taxi, mình dứt khoát đừng ra quán nữa, ở nhà xào hai món đi.",
+   "ask": "他们今天可能在哪儿吃饭？",
+   "right": "家里",
+   "wrong": [
+    "饭馆",
+    "出租车上"
+   ],
+   "why": "Thôi không ra quán nữa."
+  },
+  "干燥": {
+   "zh": "北方的冬天太[干燥]了，我的脸又红又疼，大夫让我每天多喝水，还要在房间里放一杯水。",
+   "py": "běi fāng de dōng tiān tài gān zào le, wǒ de liǎn yòu hóng yòu téng, dài fu ràng wǒ měi tiān duō hē shuǐ, hái yào zài fáng jiān lǐ fàng yì bēi shuǐ.",
+   "vi": "Mùa đông miền Bắc khô quá, mặt tôi vừa đỏ vừa rát, bác sĩ bảo tôi mỗi ngày uống nhiều nước, còn phải đặt một cốc nước trong phòng.",
+   "ask": "他的脸为什么疼？",
+   "right": "空气太干",
+   "wrong": [
+    "太阳太大",
+    "喝水太多"
+   ],
+   "why": "干燥 = khô."
   }
  }
 }

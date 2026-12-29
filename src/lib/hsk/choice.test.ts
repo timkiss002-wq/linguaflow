@@ -9,8 +9,10 @@ import { loadChoices, optionsOf, type Choice } from './choice';
 import { makeLexicon, needOf } from './need';
 
 const questions = Object.entries(choiceJson.items as Record<string, Choice>);
-const placeOfId = new Map(hsk4.words.map((w, i) => [w.id, i + 1]));
-const groupEnd = (place: number) => (place <= 100 ? 100 : Math.ceil(place / 20) * 20);
+const order = [...hsk4.words, ...hsk5.words];
+const placeOfId = new Map(order.map((w, i) => [w.id, i + 1]));
+/** HSK4: the first 100 words, then 20 at a time; HSK5 (after the 600): 10 at a time */
+const groupEnd = (place: number) => (place <= 100 ? 100 : place <= 600 ? Math.ceil(place / 20) * 20 : Math.ceil(place / 10) * 10);
 
 describe('the reading questions', () => {
   const lex = makeLexicon(general.words as unknown as [string, string, number | null, number | null][], [...hsk4.words, ...hsk5.words, ...hsk6.words]);
@@ -18,7 +20,7 @@ describe('the reading questions', () => {
   it('use only words learnt by the time the word is learnt, in the passage, the question and the answers', () => {
     const broken: string[] = [];
     questions.forEach(([hz, c], i) => {
-      expect(hz).toBe(hsk4.words[i]!.hz);
+      expect(hz).toBe(order[i]!.hz);
       for (const text of [...c.zh.split(`[${hz}]`), c.ask, c.right, ...c.wrong]) {
         const { need, off } = needOf(lex, text);
         if (off.length || need.some((id) => (placeOfId.get(id) ?? 9999) > groupEnd(i + 1))) broken.push(`${hz}: ${[...off, ...need].join(' ')}`);
@@ -29,12 +31,12 @@ describe('the reading questions', () => {
   });
 
   it('are what content/zh/choice.txt says (run scripts/build-zh-choice.ts after changing it)', () => {
-    const lines = readFileSync('content/zh/choice.txt', 'utf8').split('\n').filter((l) => l.trim() && !l.startsWith('//'));
+    const lines = ['choice.txt', 'choice5.txt'].flatMap((f) => readFileSync(`content/zh/${f}`, 'utf8').split('\n')).filter((l) => l.trim() && !l.startsWith('//'));
     expect(questions.map(([, c]) => [c.zh, c.vi, c.ask, c.right, ...c.wrong, c.why].join(' | '))).toEqual(lines);
   });
 
-  it('there is one for each of the 600 words, with three answers', async () => {
+  it('there is one for each HSK4 word and the first 300 of HSK5, with three answers', async () => {
     const bank = await loadChoices();
-    for (const w of hsk4.words) expect(new Set(optionsOf(bank.get(w.hz)!)).size, w.hz).toBe(3);
+    for (const w of order.slice(0, 900)) expect(new Set(optionsOf(bank.get(w.hz)!)).size, w.hz).toBe(3);
   });
 });
