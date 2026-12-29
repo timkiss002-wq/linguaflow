@@ -1,18 +1,20 @@
 import { shuffle } from './session';
 
 /**
- * The "In context" step of the Chinese typing practice: read a short passage as in the HSK reading test and choose the word
- * that fits. Each of the 600 HSK4 words has a passage (content/zh/choice.txt), whose wrong choices only the whole passage
- * rules out. Passages and choices keep to the words learnt by the time the word is learnt.
+ * Reading questions in the style of the HSK 4 paper: a short passage, a ★ question and three answers. Used by "In context" of
+ * the Chinese typing practice and by step 2 of "Ôn tập". Each of the 600 HSK4 words has one (content/zh/choice.txt); the right
+ * answer says it in other words, and nothing in it is beyond the words learnt by the time the word is learnt.
  */
 export interface Choice {
-  /** the passage; the word in brackets is the gap */
+  /** the passage; the word being learnt is in brackets */
   zh: string;
   py: string;
   vi: string;
-  /** the wrong choices */
-  more: string[];
-  /** the clue in the passage, in Vietnamese */
+  /** the ★ question */
+  ask: string;
+  right: string;
+  wrong: string[];
+  /** what in the passage gives the answer, in Vietnamese */
   why: string;
 }
 export type ChoiceBank = Map<string, Choice>;
@@ -28,5 +30,5 @@ export function loadChoices(): Promise<ChoiceBank> {
   return bank;
 }
 
-/** The four choices, in an order that changes from one practice to the next. */
-export const optionsOf = (word: string, c: Choice, seed = Math.floor(Math.random() * 1e9)) => shuffle([word, ...c.more], seed);
+/** The answers A, B, C, in an order that changes from one practice to the next. */
+export const optionsOf = (c: Choice, seed = Math.floor(Math.random() * 1e9)) => shuffle([c.right, ...c.wrong], seed);

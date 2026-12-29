@@ -1,4 +1,4 @@
-import { fireEvent, render, screen } from '@testing-library/react';
+import { fireEvent, render, screen, within } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
 import { describe, expect, it, vi } from 'vitest';
 import type { VocabWord } from './api';
@@ -48,7 +48,7 @@ describe('Copy step', () => {
 });
 
 describe('In context, Chinese', () => {
-  const c = { zh: '姐姐在复习，别[打扰]她。', py: 'jiě jie zài fù xí', vi: 'Chị đang ôn bài, đừng làm phiền chị.', more: ['帮助', '相信', '担心'], why: 'Chị cần tập trung.' };
+  const c = { zh: '姐姐在复习，你去外面玩儿吧，别[打扰]她。', py: 'jiě jie zài fù xí', vi: 'Chị đang ôn bài, đừng làm phiền chị.', ask: '说话的人让他出去，是因为：', right: '姐姐要学习', wrong: ['姐姐生病了', '外面很好玩儿'], why: 'Chị cần tập trung.' };
   const open = () => {
     mutate.mockClear();
     render(
@@ -58,29 +58,31 @@ describe('In context, Chinese', () => {
     );
   };
 
-  it('offers four words and gives nothing away before the answer', () => {
+  it('asks a question with three answers and translates nothing before the answer', () => {
     open();
     expect(screen.queryByRole('textbox')).toBeNull();
-    for (const o of ['打扰', ...c.more]) expect(screen.getByRole('button', { name: new RegExp(o) })).toBeInTheDocument();
+    expect(screen.getByText(c.ask)).toBeInTheDocument();
+    for (const o of [c.right, ...c.wrong]) expect(screen.getByRole('button', { name: new RegExp(o) })).toBeInTheDocument();
     expect(screen.queryByText(/làm phiền/)).toBeNull();
     expect(screen.queryByText(c.why)).toBeNull();
   });
 
-  it('saves a wrong choice once, then shows the answer, the clue and the translation', () => {
+  it('saves a wrong answer once, then shows the right one, the reason and the translation', () => {
     open();
-    fireEvent.click(screen.getByRole('button', { name: /相信/ }));
-    fireEvent.click(screen.getByRole('button', { name: /打扰/ }));
+    fireEvent.click(screen.getByRole('button', { name: /姐姐生病了/ }));
+    fireEvent.click(screen.getByRole('button', { name: /姐姐要学习/ }));
     expect(mutate).toHaveBeenCalledTimes(1);
-    expect(mutate.mock.calls[0]![0]).toEqual({ id: '1', mode: 'cloze', typed: '相信', correct: false });
+    expect(mutate.mock.calls[0]![0]).toEqual({ id: '1', mode: 'cloze', typed: '姐姐生病了', correct: false });
+    expect(screen.getByText(/đáp án là [ABC]/)).toBeInTheDocument();
     expect(screen.getByText(c.why)).toBeInTheDocument();
     expect(screen.getByText(c.vi)).toBeInTheDocument();
   });
 
-  it('can be answered with the keys 1–4', () => {
+  it.each(['letter', 'number'])('can be answered with a %s key', (kind) => {
     open();
-    const at = screen.getAllByRole('button').findIndex((b) => b.textContent?.includes('打扰'));
-    fireEvent.keyDown(window, { key: String(at + 1) });
-    expect(mutate.mock.calls[0]![0]).toMatchObject({ typed: '打扰', correct: true });
-    expect(screen.getByRole('button', { name: /Next/ })).toHaveFocus();
+    const at = within(screen.getByRole('group')).getAllByRole('button').findIndex((b) => b.textContent?.includes(c.right));
+    fireEvent.keyDown(window, { key: kind === 'letter' ? 'abc'[at] : String(at + 1) });
+    expect(mutate.mock.calls[0]![0]).toMatchObject({ typed: c.right, correct: true });
+    expect(screen.getByRole('button', { name: /Tiếp/ })).toHaveFocus();
   });
 });

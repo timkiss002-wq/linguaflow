@@ -49,7 +49,7 @@ export default function ZhHomePage() {
         <Card className="space-y-4 p-6">
           <ul className="list-disc space-y-1.5 pl-5 text-sm">
             <li>Mỗi ngày {DEFAULT_HSK_SETTINGS.daily_new} từ mới theo đúng thứ tự trong sheet của bạn, học {BATCH} từ một lượt. Từ nào học cũng nằm trong Sổ từ.</li>
-            <li>3 bước: nhìn chữ Hán chọn nghĩa · điền chữ Hán vào câu · nhìn nghĩa gõ lại chữ Hán. Pinyin chỉ hiện sau khi trả lời.</li>
+            <li>3 bước: nhìn chữ Hán chọn nghĩa · đọc đoạn văn chọn đáp án A/B/C · nhìn nghĩa gõ lại chữ Hán. Pinyin chỉ hiện sau khi trả lời.</li>
             <li>
               {SEEDED} từ HSK4 đầu tiên (爱情 → {book.data.byId.get(`h4-${String(SEEDED).padStart(4, '0')}`)?.hz}) coi như đã học: vào ôn luôn, mỗi ngày 20 từ trong {Math.ceil(SEEDED / 20)} ngày. Từ mới bắt đầu từ từ thứ {SEEDED + 1}.
             </li>

@@ -181,15 +181,15 @@ export function TypingPractice({ queue: initialQueue, choices, onRestart }: { qu
       {speech.error && <SpeechErrorNotice error={speech.error} language={language} />}
 
       <Card className="space-y-5 p-6">
-        <p className="text-sm text-muted-foreground">{choice ? 'Đọc đoạn văn rồi chọn từ đúng (phím 1–4).' : MODE_INFO[mode].help}</p>
+        <p className="text-sm text-muted-foreground">{choice ? 'Đọc đoạn văn rồi chọn đáp án đúng (phím A–C hoặc 1–3).' : MODE_INFO[mode].help}</p>
         {choice && (
           <ChoiceCard
             key={word!.id}
-            word={word!.term}
+            word={word!}
             choice={choice}
-            onAnswer={(picked) => {
+            onAnswer={(picked, right) => {
               interacted.current = true;
-              save(picked, picked === word!.term);
+              save(picked, right);
             }}
             onNext={next}
           />

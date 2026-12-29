@@ -2,13 +2,15 @@ import type { VocabWord } from '@/features/vocabulary/api';
 import { compareChinese } from '@/lib/compare/chinese';
 import { compareEnglish } from '@/lib/compare/english';
 import type { Rating } from '@/lib/srs/sm2';
+import type { Choice, ChoiceBank } from '@/lib/hsk/choice';
 import { findCloze } from '@/lib/vocab/cloze';
 import { familyFor, gradeForm, lemmas, shuffle, splitExample, type Family, type FamilyIndex } from '@/lib/wordforms';
 
 /**
  * "Use the word" review: every card is practised three ways, in rounds —
  *   1. choose the Vietnamese meaning (recognise),
- *   2. fill a gap with the right form of its word family — a Chinese word: with the word itself (use it in a sentence),
+ *   2. fill a gap with the right form of its word family — a Chinese word: read a passage that uses it and answer a question
+ *      (words without one: type the word into a sentence),
  *   3. translate the meaning back into the word (recall).
  * The mistakes made decide the spaced-repetition rating, so the learner never has to grade themselves.
  */
@@ -16,8 +18,8 @@ import { familyFor, gradeForm, lemmas, shuffle, splitExample, type Family, type 
 export type Step = 'mcq' | 'gap' | 'translate';
 export const STEPS: Step[] = ['mcq', 'gap', 'translate'];
 export const STEP_LABEL: Record<Step, string> = { mcq: 'Chọn nghĩa', gap: 'Điền dạng từ', translate: 'Dịch sang từ' };
-/** Chinese words have one form: the gap asks for the word itself. */
-export const stepLabel = (s: Step, language: 'en' | 'zh') => (s === 'gap' && language === 'zh' ? 'Điền chữ vào câu' : STEP_LABEL[s]);
+/** Chinese words have one form: this round is a reading question instead. */
+export const stepLabel = (s: Step, language: 'en' | 'zh') => (s === 'gap' && language === 'zh' ? 'Đọc hiểu' : STEP_LABEL[s]);
 
 export interface Mcq {
   options: string[];
@@ -40,12 +42,14 @@ export interface PracticeCard {
   word: VocabWord;
   mcq: Mcq | null;
   gap: Gap | null;
+  /** Chinese: the reading question that takes the place of the gap */
+  read?: Choice;
   /** Chinese: other words of the notebook with the very same meaning (大概, 大约 = khoảng). Typing one of them is no mistake. */
   same: string[];
 }
 
 /** The card can be practised this way (no meaning → no MCQ / translation; no sentence → no gap). */
-export const hasStep = (c: PracticeCard, s: Step) => (s === 'mcq' ? Boolean(c.mcq) : s === 'gap' ? Boolean(c.gap) : Boolean(c.word.meaning_vi?.trim()));
+export const hasStep = (c: PracticeCard, s: Step) => (s === 'mcq' ? Boolean(c.mcq) : s === 'gap' ? Boolean(c.gap || c.read) : Boolean(c.word.meaning_vi?.trim()));
 
 const clean = (s: string | null | undefined) => (s ?? '').trim();
 
@@ -89,13 +93,13 @@ export function makeGap(word: VocabWord, index: FamilyIndex | undefined, seed: n
   return { before: cloze.before, after: cloze.after, answer: cloze.answer, base: word.language === 'en' ? `${cloze.answer[0]}…` : clean(word.meaning_vi) || '…', why: null, family: null };
 }
 
-export function buildCards(words: VocabWord[], all: VocabWord[], index: FamilyIndex | undefined, seed = Date.now() % 100000): PracticeCard[] {
+export function buildCards(words: VocabWord[], all: VocabWord[], index: FamilyIndex | undefined, seed = Date.now() % 100000, reads?: ChoiceBank): PracticeCard[] {
   const familyMeanings = index?.families.flatMap((f) => f.members.map((m) => ({ meaning: m.meaning_vi ?? '', pos: m.pos }))) ?? [];
   return words.map((w, i) => {
     const pool = [...all.filter((x) => x.id !== w.id && x.language === w.language).map((x) => ({ meaning: x.meaning_vi ?? '', pos: x.part_of_speech })), ...(w.language === 'en' ? familyMeanings : [])];
     const meaning = clean(w.meaning_vi).toLowerCase();
     const same = w.language === 'zh' && meaning ? all.filter((x) => x.language === 'zh' && x.id !== w.id && clean(x.meaning_vi).toLowerCase() === meaning).map((x) => x.term.trim()) : [];
-    return { word: w, mcq: makeMcq(w, pool, seed + i * 7), gap: makeGap(w, index, seed + i), same };
+    return { word: w, mcq: makeMcq(w, pool, seed + i * 7), gap: makeGap(w, index, seed + i), read: w.language === 'zh' ? reads?.get(w.term) : undefined, same };
   });
 }
 

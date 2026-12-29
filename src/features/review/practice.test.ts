@@ -96,7 +96,7 @@ describe('Chinese words', () => {
   it('blank the word itself out of its example, with the meaning beside the gap', () => {
     expect(makeGap(dagai, index, 0)).toMatchObject({ before: '他', answer: '大概', after: '三十岁。', base: 'khoảng', family: null });
     expect(makeGap(zh('安全', 'an toàn'), index, 0)).toBeNull();
-    expect([stepLabel('gap', 'zh'), stepLabel('gap', 'en')]).toEqual(['Điền chữ vào câu', 'Điền dạng từ']);
+    expect([stepLabel('gap', 'zh'), stepLabel('gap', 'en')]).toEqual(['Đọc hiểu', 'Điền dạng từ']);
   });
 
   it('are marked by their characters, and the same-sound slip is explained', () => {

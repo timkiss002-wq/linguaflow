@@ -1,4 +1,4 @@
-import { ArrowRight, Bell, CalendarClock, CheckCircle2, Layers, ListChecks, Plus, Shapes, Sparkles, SpellCheck2, Zap } from 'lucide-react';
+import { ArrowRight, Bell, BookOpenText, CalendarClock, CheckCircle2, Layers, ListChecks, Plus, Shapes, Sparkles, SpellCheck2, Zap } from 'lucide-react';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useNotebookPaths, useStudyLanguage } from '@/features/study/context';
@@ -38,12 +38,12 @@ const TEXT = {
   },
   zh: {
     title: 'Ôn tập từ vựng tiếng Trung',
-    how: ' nó — chọn nghĩa, điền chữ vào câu, rồi dịch lại.',
+    how: ' nó — chọn nghĩa, đọc hiểu, rồi dịch lại.',
     list: 'từ HSK',
     more: ' từ HSK tiếp theo',
     steps: [
       { icon: ListChecks, t: 'Chọn nghĩa', d: 'Nhìn chữ Hán, chọn nghĩa tiếng Việt đúng' },
-      { icon: Shapes, t: 'Điền chữ vào câu', d: 'Gõ chữ Hán còn thiếu trong câu' },
+      { icon: BookOpenText, t: 'Đọc hiểu', d: 'Đọc đoạn văn, chọn đáp án A, B hoặc C' },
       { icon: SpellCheck2, t: 'Dịch sang từ', d: 'Nhìn nghĩa, tự gõ lại chữ Hán' },
     ],
   },

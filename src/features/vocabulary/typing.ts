@@ -40,7 +40,7 @@ export function buildQueue(words: VocabWord[], opts: { ids?: string[]; lang?: 'e
 export interface Exercise {
   mode: TypingMode;
   cloze: Cloze | null;
-  /** Chinese "In context": a passage to read, with four words to choose from instead of typing */
+  /** Chinese "In context": a passage to read and a question to answer instead of typing */
   choice?: Choice;
 }
 
