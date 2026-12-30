@@ -1,10 +1,10 @@
 import { readProgress, readQuiz, PASS } from '@/lib/grammar/drills';
-import { CHAPTERS_FROM, DAYS, FRESH_START, GRAMMAR_SEQUENCE, previousTopic, todayKey, wordsOf, type Day, type Task } from './plan';
+import { DAYS, FRESH_START, GRAMMAR_SEQUENCE, LIGHT_FROM, previousTopic, todayKey, wordsOf, type Day, type Task } from './plan';
 import { PRACTICE_KEY, practicePassed } from '@/lib/practice/results';
 import { sentencesOf } from './sentences';
-import { nothingToReview } from '@/lib/grammar-review';
 import { dueIds, peekSet, readStore } from '@/lib/gapfill';
 import { inExam } from '@/lib/exam/schedule';
+import { lessonDone } from '@/lib/grammar-ways';
 
 /**
  * What is done on the path. Ticks and retest results are kept in this browser (like the grammar and Passage 3
@@ -91,6 +91,8 @@ export type NotebookLookup = (term: string) => WordState;
 
 export interface Context {
   notebook?: NotebookLookup;
+  /** cards of the notebook due now; undefined while loading */
+  dueReviews?: number;
   /** Passage 3 sets finished, with their date */
   p3Days: Set<string>;
 }
@@ -122,10 +124,11 @@ export function currentTopic(): string | undefined {
 }
 
 /**
- * The tasks of a day as shown and counted. Before FRESH_START (the cut-down path) only what was done is kept:
- * everything left unfinished there was cleared, it is not owed any more.
+ * The tasks of a day as shown and counted. Before LIGHT_FROM (the lighter plan) only what was done is kept:
+ * everything left unfinished there was cleared, it is not owed any more. The words of a day stay, so that they can still
+ * be added to the notebook.
  */
-export const tasksOf = (day: Day, ctx: Context): Task[] => (day.date < FRESH_START ? day.tasks.filter((t) => t.kind !== 'rest' && isDone(t, ctx)) : day.tasks);
+export const tasksOf = (day: Day, ctx: Context): Task[] => (day.date < LIGHT_FROM ? day.tasks.filter((t) => t.kind === 'vocab-new' || (t.kind !== 'rest' && isDone(t, ctx))) : day.tasks);
 
 export function isDone(task: Task, ctx: Context): boolean {
   const s = read();
@@ -163,7 +166,11 @@ export function isDone(task: Task, ctx: Context): boolean {
     case 'retest':
       return Boolean(s.done[task.id]) || s.placements.some((p) => p.date >= task.id.slice(0, 10));
     case 'grammar-weak':
-      return practicePassed(task.id) || (task.id.slice(0, 10) <= todayKey() && nothingToReview(task.id.slice(0, 10)));
+      return practicePassed(task.id);
+    case 'vocab-review':
+      return Boolean(s.done[task.id]) || (task.id.slice(0, 10) === todayKey() && ctx.dueReviews === 0);
+    case 'grammar-ways':
+      return lessonDone(task.id.slice(0, 10), todayKey());
     case 'gapfill': {
       if (practicePassed(task.id)) return true;
       // a weekend review with nothing due (and not started) is done by itself, once its day has come
@@ -219,7 +226,7 @@ function openState(ctx: Context, today: string) {
 }
 
 /** The lessons of a day: what has to be finished before the next day opens. */
-export const lessonsOf = (day: Day) => (day.date < FRESH_START ? [] : day.tasks).filter((t) => !isHabit(t));
+export const lessonsOf = (day: Day) => (day.date < LIGHT_FROM ? [] : day.tasks).filter((t) => !isHabit(t));
 
 /** The first day after today that is not finished yet (the one to study ahead), if it is open. */
 export function nextOpenDay(ctx: Context, today = todayKey()): Day | undefined {
@@ -231,6 +238,7 @@ export function nextOpenDay(ctx: Context, today = todayKey()): Day | undefined {
 export function lockReason(task: Task, day: Day, ctx: Context, today = todayKey()): string | undefined {
   const locked = dayLock(day, ctx, today);
   if (locked) return locked;
+  if (task.kind === 'grammar-ways' && day.date !== today) return day.date > today ? 'Bài ngữ pháp mở đúng ngày, vì nó dựa vào điểm bạn còn sai.' : 'Đã qua ngày này. Điểm còn sai nằm trong bài hôm nay.';
   if (task.kind === 'grammar-learn' || task.kind === 'grammar-drill' || task.kind === 'grammar-own') {
     if (blocks(previousTopic(task.topic!))) return 'Cần qua chủ điểm trước (nhận diện và dịch câu, mỗi phần ≥ 50%).';
     if (task.kind === 'grammar-drill' && !topicState(task.topic!).quizOk) return 'Làm phần nhận diện trước (≥ 50%).';
@@ -250,7 +258,7 @@ export interface DayStatus {
 }
 
 export function dayStatus(day: Day, ctx: Context, today = todayKey()): DayStatus {
-  const tasks = tasksOf(day, ctx).filter((t) => t.kind !== 'rest');
+  const tasks = tasksOf(day, ctx).filter((t) => t.kind !== 'rest' && (day.date >= LIGHT_FROM || isDone(t, ctx)));
   const done = tasks.filter((t) => isDone(t, ctx)).length;
   const total = tasks.length;
   const state: DayStatus['state'] =
@@ -259,14 +267,14 @@ export function dayStatus(day: Day, ctx: Context, today = todayKey()): DayStatus
 }
 
 /** Habits that don't pile up when a day is missed: today's review replaces yesterday's. */
-const DAILY_HABITS: Task['kind'][] = ['rest', 'vocab-review', 'reading-p3', 'setup', 'week-mistakes'];
-/** The weekend gap-fill review is a habit too: what is not reviewed stays due and comes back by itself. */
-const isHabit = (t: Task) => DAILY_HABITS.includes(t.kind) || (t.kind === 'gapfill' && Boolean(t.gap?.review));
+const DAILY_HABITS: Task['kind'][] = ['rest', 'vocab-review', 'reading-p3', 'setup', 'week-mistakes', 'grammar-ways', 'reading-part', 'writing-step'];
+/** Gap-fill sentences are chosen from what is due, so a missed day is not owed: they come back by themselves. */
+const isHabit = (t: Task) => DAILY_HABITS.includes(t.kind) || t.kind === 'gapfill';
 
 /** Unfinished tasks of past days, oldest first: the path is linear, so these come before today's. */
 export function backlog(ctx: Context, today = todayKey()): { day: Day; task: Task }[] {
-  // the path was redesigned on 12/12: what was left unfinished before that day is not owed any more
-  return DAYS.filter((d) => d.date >= CHAPTERS_FROM && d.date < today).flatMap((day) => day.tasks.filter((t) => !isHabit(t) && !isDone(t, ctx)).map((task) => ({ day, task })));
+  // the plan was made lighter on 30/12: what was left unfinished before that day is not owed any more
+  return DAYS.filter((d) => d.date >= LIGHT_FROM && d.date < today).flatMap((day) => day.tasks.filter((t) => !isHabit(t) && !isDone(t, ctx)).map((task) => ({ day, task })));
 }
 
 /** Link that opens a task (a grammar drill opens straight on the translation step). */

@@ -1,0 +1,1548 @@
+{
+ "scenes": [
+  {
+   "id": "cafe-old-friend",
+   "place": "cafe",
+   "title": "Người mình nể",
+   "who": "Linh",
+   "voice": "female",
+   "intro": "Lâu rồi mới gặp Linh. Cô ấy đã gọi sẵn cho bạn một ly latte.",
+   "turns": [
+    {
+     "point": "relative/who-which",
+     "say": "Hey, long time no see! I got you a latte. So, who was that guy you were talking to outside?",
+     "sayVi": "Lâu quá không gặp! Mình gọi latte cho cậu rồi này. Mà anh chàng cậu vừa nói chuyện ngoài kia là ai thế?",
+     "before": "Oh, thanks, you're a lifesaver! That's Chris, a friend ",
+     "right": "who's studying software engineering",
+     "wrong": "which is studying software engineering",
+     "after": ". To be honest, he's someone I really look up to.",
+     "vi": "Cảm ơn nhé, đúng lúc quá! Đó là Chris, một người bạn đang học kỹ thuật phần mềm. Thật ra, cậu ấy là người mình rất nể.",
+     "recast": "Ah, a friend who's studying software engineering. Cool!",
+     "phrases": [
+      [
+       "look up to",
+       "ngưỡng mộ, nể"
+      ],
+      [
+       "to be honest",
+       "thật lòng mà nói"
+      ],
+      [
+       "you're a lifesaver",
+       "cậu cứu mình rồi"
+      ]
+     ]
+    },
+    {
+     "point": "contrast-cause/although-despite",
+     "say": "Really? What's so special about him?",
+     "sayVi": "Thật à? Cậu ấy có gì đặc biệt thế?",
+     "before": "Well, ",
+     "right": "despite having a busy schedule",
+     "wrong": "despite he has a busy schedule",
+     "after": ", he always makes time for charity work. Last month he even gave up his weekends to teach kids in a small village.",
+     "vi": "Ừm, dù lịch rất bận, cậu ấy luôn dành thời gian làm từ thiện. Tháng trước cậu ấy còn bỏ cả cuối tuần để dạy trẻ con ở một ngôi làng nhỏ.",
+     "recast": "Wow, despite having such a busy schedule? That's amazing.",
+     "phrases": [
+      [
+       "make time for",
+       "dành thời gian cho"
+      ],
+      [
+       "give up",
+       "từ bỏ, hy sinh"
+      ],
+      [
+       "charity work",
+       "việc từ thiện"
+      ]
+     ]
+    },
+    {
+     "point": "relative/no-repeat",
+     "say": "That's so kind of him. Is that why you admire him?",
+     "sayVi": "Cậu ấy tốt thật. Vì thế mà cậu nể cậu ấy à?",
+     "before": "Yeah. What I like most is that he never shows off. Most of ",
+     "right": "the things he does are",
+     "wrong": "the things he does them are",
+     "after": " really small, but they make a big difference.",
+     "vi": "Ừ. Điều mình thích nhất là cậu ấy không bao giờ khoe khoang. Phần lớn những việc cậu ấy làm rất nhỏ, nhưng tạo ra khác biệt lớn.",
+     "recast": "Right, the things he does are small, but they matter.",
+     "phrases": [
+      [
+       "what I like most is",
+       "điều mình thích nhất là"
+      ],
+      [
+       "show off",
+       "khoe khoang"
+      ],
+      [
+       "make a big difference",
+       "tạo khác biệt lớn"
+      ]
+     ]
+    },
+    {
+     "point": "present-perfect/since-for",
+     "say": "How long have you two known each other?",
+     "sayVi": "Hai cậu quen nhau bao lâu rồi?",
+     "before": "",
+     "right": "We've known each other for about three years",
+     "wrong": "We know each other since about three years",
+     "after": ". We met in our first year, and we clicked right away because we're both into music.",
+     "vi": "Bọn mình quen nhau khoảng ba năm rồi. Bọn mình gặp nhau hồi năm nhất và hợp nhau ngay vì cả hai đều mê nhạc.",
+     "recast": "Oh nice, you've known each other for three years already!",
+     "phrases": [
+      [
+       "click right away",
+       "hợp nhau ngay"
+      ],
+      [
+       "be into",
+       "thích, mê"
+      ]
+     ]
+    },
+    {
+     "point": "verb-patterns/prep-ing",
+     "say": "Aww, that's sweet. Has he changed you in any way?",
+     "sayVi": "Dễ thương ghê. Cậu ấy có làm cậu thay đổi gì không?",
+     "before": "Definitely. I used to spend all my free time on my phone, you know. Now, ",
+     "right": "instead of scrolling all night",
+     "wrong": "instead of scroll all night",
+     "after": ", I try to give a hand whenever someone needs it.",
+     "vi": "Chắc chắn rồi. Trước đây rảnh là mình chỉ ôm điện thoại, cậu biết đấy. Giờ thay vì lướt mạng cả đêm, mình cố giúp một tay khi ai đó cần.",
+     "recast": "Good for you! Helping people instead of scrolling all night.",
+     "phrases": [
+      [
+       "used to",
+       "trước đây từng"
+      ],
+      [
+       "give a hand",
+       "giúp một tay"
+      ],
+      [
+       "instead of",
+       "thay vì"
+      ]
+     ]
+    },
+    {
+     "point": "nouns-articles/plural",
+     "say": "I'd love to meet him! Is he free this weekend?",
+     "sayVi": "Mình muốn gặp cậu ấy quá! Cuối tuần này cậu ấy rảnh không?",
+     "before": "I think so. He's organising a small event at the library, and he still needs ",
+     "right": "two or three more volunteers",
+     "wrong": "two or three more volunteer",
+     "after": ". Why don't we go together and catch up afterwards?",
+     "vi": "Mình nghĩ là có. Cậu ấy đang tổ chức một sự kiện nhỏ ở thư viện và vẫn cần thêm hai ba tình nguyện viên. Hay mình cùng đi rồi tán gẫu sau đó?",
+     "recast": "Two or three more volunteers? Count me in!",
+     "phrases": [
+      [
+       "why don't we",
+       "hay là mình"
+      ],
+      [
+       "catch up",
+       "gặp gỡ, kể chuyện cho nhau"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "What I like most is that + câu",
+     "use": "nhấn mạnh điều mình thích nhất",
+     "said": "What I like most is that he never shows off.",
+     "more": "What I like most is that the city never sleeps."
+    },
+    {
+     "form": "someone I (really) + động từ",
+     "use": "tả người bằng mệnh đề quan hệ, bỏ được who",
+     "said": "he's someone I really look up to.",
+     "more": "She's someone I can always count on."
+    },
+    {
+     "form": "used to + V … Now, …",
+     "use": "kể trước đây khác, giờ đã thay đổi",
+     "said": "I used to spend all my free time on my phone, you know.",
+     "more": "I used to hate cooking. Now, I cook every weekend."
+    },
+    {
+     "form": "Why don't we + V?",
+     "use": "rủ rê một cách tự nhiên",
+     "said": "Why don't we go together and catch up afterwards?",
+     "more": "Why don't we try that new sushi place?"
+    }
+   ],
+   "end": "Sounds like a plan! Drink your latte before it gets cold.",
+   "endVi": "Chốt nhé! Uống latte đi kẻo nguội."
+  },
+  {
+   "id": "market-dinner",
+   "place": "supermarket",
+   "title": "Mua đồ nấu bữa tối",
+   "who": "Nam",
+   "voice": "male",
+   "intro": "Tối nay bạn và Nam nấu ăn đãi cả nhóm. Hai người vừa lấy xe đẩy.",
+   "turns": [
+    {
+     "point": "future/going-to",
+     "say": "Okay, we've got one hour. What's the plan for tonight?",
+     "sayVi": "Rồi, mình có một tiếng. Tối nay kế hoạch là gì đây?",
+     "before": "So, ",
+     "right": "I'm going to make spaghetti",
+     "wrong": "I going to make spaghetti",
+     "after": ", because it's quick and everyone's into it. You can take care of the salad, if that's okay with you.",
+     "vi": "Thế này, mình định làm mì Ý, vì nhanh mà ai cũng thích. Cậu lo món salad nhé, nếu cậu thấy ổn.",
+     "recast": "Great, so you're going to make spaghetti. I'm hungry already!",
+     "phrases": [
+      [
+       "take care of",
+       "lo, chăm sóc"
+      ],
+      [
+       "if that's okay with you",
+       "nếu cậu thấy ổn"
+      ]
+     ]
+    },
+    {
+     "point": "nouns-articles/uncount",
+     "say": "No problem. Do we need anything else for the pasta?",
+     "sayVi": "Được thôi. Món mì cần thêm gì nữa không?",
+     "before": "Yeah, we've run out of cheese, and ",
+     "right": "we don't have much oil left",
+     "wrong": "we don't have many oils left",
+     "after": ". Oh, and can you pick up some garlic on the way?",
+     "vi": "Có, nhà hết phô mai rồi, và dầu ăn cũng không còn nhiều. À, tiện đường cậu lấy ít tỏi nhé?",
+     "recast": "Not much oil left? Okay, I'll get a bottle.",
+     "phrases": [
+      [
+       "run out of",
+       "hết"
+      ],
+      [
+       "pick up",
+       "lấy, mua"
+      ],
+      [
+       "on the way",
+       "tiện đường"
+      ]
+     ]
+    },
+    {
+     "point": "comparison/er-more",
+     "say": "Look, there are two kinds of cheese here. Which one should we get?",
+     "sayVi": "Này, có hai loại phô mai. Mình lấy loại nào?",
+     "before": "Let's go for this one. ",
+     "right": "It's a bit cheaper than the other one",
+     "wrong": "It's a bit more cheap than the other one",
+     "after": ", and honestly, I can't tell the difference.",
+     "vi": "Lấy loại này đi. Nó rẻ hơn loại kia một chút, mà nói thật, mình chẳng phân biệt được.",
+     "recast": "Yep, it's cheaper than the other one. Good choice!",
+     "phrases": [
+      [
+       "go for",
+       "chọn"
+      ],
+      [
+       "tell the difference",
+       "phân biệt được"
+      ]
+     ]
+    },
+    {
+     "point": "passive/be-v3",
+     "say": "What about the tomatoes? These look really fresh.",
+     "sayVi": "Còn cà chua thì sao? Mấy quả này trông tươi quá.",
+     "before": "They do! And look, ",
+     "right": "they're grown right here in Da Lat",
+     "wrong": "they grown right here in Da Lat",
+     "after": ". I'd rather buy local food than something that travelled halfway around the world.",
+     "vi": "Ừ tươi thật! Nhìn này, chúng được trồng ngay ở Đà Lạt. Mình thà mua đồ trong nước còn hơn thứ đi nửa vòng trái đất.",
+     "recast": "Oh, they're grown in Da Lat? Then let's take a kilo.",
+     "phrases": [
+      [
+       "I'd rather … than …",
+       "mình thà … còn hơn …"
+      ],
+      [
+       "local food",
+       "đồ ăn địa phương"
+      ]
+     ]
+    },
+    {
+     "point": "modals/must-have-to",
+     "say": "Should we get some drinks too? I can carry them.",
+     "sayVi": "Mình mua thêm đồ uống không? Mình xách được.",
+     "before": "That's sweet of you, but ",
+     "right": "we don't have to buy any drinks",
+     "wrong": "we mustn't buy any drinks",
+     "after": ". Mai said she'd bring some, so let's not go over our budget.",
+     "vi": "Cậu tốt quá, nhưng mình không cần mua đồ uống đâu. Mai bảo sẽ mang đến, nên đừng tiêu quá ngân sách.",
+     "recast": "Perfect, so we don't have to buy any. Less to carry!",
+     "phrases": [
+      [
+       "that's sweet of you",
+       "cậu tốt quá"
+      ],
+      [
+       "go over our budget",
+       "vượt ngân sách"
+      ]
+     ]
+    },
+    {
+     "point": "nouns-articles/article",
+     "say": "Fine by me. Anything for dessert?",
+     "sayVi": "Mình sao cũng được. Có món tráng miệng không?",
+     "before": "How about ice cream? Actually, wait. My cousin is ",
+     "right": "a pastry chef, and he works at",
+     "wrong": "pastry chef, and he works at",
+     "after": " a bakery near my place. He might give us a cake if I ask nicely!",
+     "vi": "Kem nhé? À khoan. Anh họ mình là thợ làm bánh, làm ở tiệm bánh gần nhà mình. Mình xin khéo thì có khi anh ấy cho cái bánh!",
+     "recast": "Your cousin is a pastry chef? Why didn't you tell me earlier!",
+     "phrases": [
+      [
+       "how about",
+       "… thì sao"
+      ],
+      [
+       "ask nicely",
+       "xin khéo"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "I'd rather + V + than …",
+     "use": "nói mình thích cái này hơn cái kia",
+     "said": "I'd rather buy local food than something that travelled halfway around the world.",
+     "more": "I'd rather watch films at home than go to a noisy cinema."
+    },
+    {
+     "form": "Let's not + V",
+     "use": "đề nghị đừng làm gì",
+     "said": "let's not go over our budget.",
+     "more": "Let's not talk about exams tonight."
+    },
+    {
+     "form": "How about + danh từ / V-ing?",
+     "use": "gợi ý một ý tưởng",
+     "said": "How about ice cream?",
+     "more": "How about taking the train instead?"
+    },
+    {
+     "form": "…, if that's okay with you",
+     "use": "nhờ vả cho lịch sự",
+     "said": "You can take care of the salad, if that's okay with you.",
+     "more": "I'd like to sit by the window, if that's okay with you."
+    }
+   ],
+   "end": "Best idea ever. Let's pay before the queue gets longer.",
+   "endVi": "Ý hay nhất hôm nay. Mình ra trả tiền trước khi hàng dài thêm."
+  },
+  {
+   "id": "park-trip",
+   "place": "park",
+   "title": "Kể chuyến đi chơi",
+   "who": "Linh",
+   "voice": "female",
+   "intro": "Bạn và Linh ngồi ghế đá trong công viên, buổi chiều trời mát.",
+   "turns": [
+    {
+     "point": "past-simple/ed-irregular",
+     "say": "You look so relaxed! How was your trip?",
+     "sayVi": "Trông cậu thư thái ghê! Chuyến đi thế nào?",
+     "before": "It was just what I needed. ",
+     "right": "We took the night train to Da Nang",
+     "wrong": "We taked the night train to Da Nang",
+     "after": " right after our exams, just to get away from it all.",
+     "vi": "Đúng thứ mình cần luôn. Bọn mình đi tàu đêm vào Đà Nẵng ngay sau khi thi xong, chỉ để thoát khỏi mọi thứ.",
+     "recast": "You took the night train? That sounds fun!",
+     "phrases": [
+      [
+       "just what I needed",
+       "đúng thứ mình cần"
+      ],
+      [
+       "get away from it all",
+       "tạm thoát khỏi mọi thứ"
+      ]
+     ]
+    },
+    {
+     "point": "past-simple/was-were",
+     "say": "Lucky you! Was the weather good?",
+     "sayVi": "Sướng thế! Thời tiết đẹp không?",
+     "before": "Most of the time, yeah. ",
+     "right": "The first two days were a bit rainy",
+     "wrong": "The first two days was a bit rainy",
+     "after": ", but we didn't mind. We just hung out at a café and talked for hours.",
+     "vi": "Phần lớn là đẹp. Hai ngày đầu hơi mưa, nhưng bọn mình không để tâm. Bọn mình ngồi cafe nói chuyện hàng tiếng.",
+     "recast": "The first two days were rainy? Well, cafés are nice too.",
+     "phrases": [
+      [
+       "hang out",
+       "đi chơi, tụ tập"
+      ],
+      [
+       "for hours",
+       "hàng tiếng liền"
+      ],
+      [
+       "we didn't mind",
+       "bọn mình không bận tâm"
+      ]
+     ]
+    },
+    {
+     "point": "comparison/est-most",
+     "say": "So what was the highlight?",
+     "sayVi": "Vậy điều đáng nhớ nhất là gì?",
+     "before": "Watching the sunrise on the beach, for sure. It was ",
+     "right": "one of the most beautiful things",
+     "wrong": "one of the most beautiful thing",
+     "after": " I've ever seen. I couldn't take my eyes off it.",
+     "vi": "Chắc chắn là ngắm bình minh trên biển. Đó là một trong những điều đẹp nhất mình từng thấy. Mình không rời mắt nổi.",
+     "recast": "One of the most beautiful things ever? Now I'm jealous.",
+     "phrases": [
+      [
+       "for sure",
+       "chắc chắn"
+      ],
+      [
+       "I couldn't take my eyes off it",
+       "mình không rời mắt nổi"
+      ]
+     ]
+    },
+    {
+     "point": "present-perfect/experience",
+     "say": "I'm so jealous. I should travel more.",
+     "sayVi": "Ghen tị quá. Mình phải đi nhiều hơn mới được.",
+     "before": "You really should! ",
+     "right": "Have you ever been to Hoi An",
+     "wrong": "Did you ever been to Hoi An",
+     "after": "? It's only half an hour away, and the old town is stunning at night.",
+     "vi": "Nên lắm! Cậu đã bao giờ đến Hội An chưa? Chỉ cách nửa tiếng thôi, và phố cổ ban đêm đẹp mê.",
+     "recast": "Have I ever been to Hoi An? No, never! Is it nice?",
+     "phrases": [
+      [
+       "half an hour away",
+       "cách nửa tiếng"
+      ],
+      [
+       "stunning",
+       "đẹp mê hồn"
+      ]
+     ]
+    },
+    {
+     "point": "contrast-cause/because-of",
+     "say": "I've only seen pictures. Isn't it always crowded, though?",
+     "sayVi": "Mình chỉ xem ảnh thôi. Nhưng chỗ đó lúc nào cũng đông mà?",
+     "before": "It can be. We nearly left early ",
+     "right": "because of the crowds",
+     "wrong": "because the crowds",
+     "after": ", but then we found a quiet street by the river. It turned out to be the best part of the day.",
+     "vi": "Cũng có lúc. Bọn mình suýt về sớm vì đông, nhưng rồi tìm được một con phố yên tĩnh cạnh sông. Hóa ra đó lại là lúc vui nhất trong ngày.",
+     "recast": "You nearly left because of the crowds? I'm glad you stayed!",
+     "phrases": [
+      [
+       "nearly",
+       "suýt"
+      ],
+      [
+       "turn out to be",
+       "hóa ra là"
+      ]
+     ]
+    },
+    {
+     "point": "conditionals/type-2",
+     "say": "Would you go back?",
+     "sayVi": "Cậu có muốn quay lại không?",
+     "before": "In a heartbeat! ",
+     "right": "If I had more money, I'd go",
+     "wrong": "If I have more money, I'd go",
+     "after": " every summer. But what matters most is who you're with, not where you go.",
+     "vi": "Quay lại ngay luôn! Nếu có nhiều tiền hơn, hè nào mình cũng đi. Nhưng quan trọng nhất là đi với ai, không phải đi đâu.",
+     "recast": "If you had more money, you'd live there, wouldn't you?",
+     "phrases": [
+      [
+       "in a heartbeat",
+       "ngay lập tức, không cần nghĩ"
+      ],
+      [
+       "what matters most is",
+       "điều quan trọng nhất là"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "one of the most + tính từ + danh từ số nhiều + I've ever …",
+     "use": "kể trải nghiệm đáng nhớ, rất hợp Part 2",
+     "said": "It was one of the most beautiful things I've ever seen.",
+     "more": "It was one of the most memorable trips I've ever had."
+    },
+    {
+     "form": "It turned out to be …",
+     "use": "kể điều bất ngờ, khác với mình nghĩ",
+     "said": "It turned out to be the best part of the day.",
+     "more": "It turned out to be a really good film."
+    },
+    {
+     "form": "What matters most is …",
+     "use": "nêu điều quan trọng nhất",
+     "said": "what matters most is who you're with, not where you go.",
+     "more": "What matters most is how you feel about your job."
+    },
+    {
+     "form": "If I had …, I'd …",
+     "use": "tưởng tượng một điều không có thật",
+     "said": "If I had more money, I'd go every summer.",
+     "more": "If I had more free time, I'd learn to play the guitar."
+    }
+   ],
+   "end": "Then take me with you next time!",
+   "endVi": "Vậy lần sau rủ mình đi cùng nhé!"
+  },
+  {
+   "id": "cafe-exams",
+   "place": "cafe",
+   "title": "Than thở mùa thi",
+   "who": "Mai",
+   "voice": "female",
+   "intro": "Quán cafe mùa thi. Mai gấp laptop lại và thở dài.",
+   "turns": [
+    {
+     "point": "present-simple/habit",
+     "say": "Ugh, I'm so tired. How do you stay calm during exam season?",
+     "sayVi": "Ôi mệt quá. Sao mùa thi mà cậu vẫn bình tĩnh thế?",
+     "before": "Honestly, I don't always! But ",
+     "right": "I usually go for a walk",
+     "wrong": "I'm usually go for a walk",
+     "after": " when I feel stressed out. It helps me clear my head.",
+     "vi": "Thật ra đâu phải lúc nào cũng thế! Nhưng mình thường đi dạo khi thấy căng thẳng. Nó giúp đầu óc mình nhẹ hơn.",
+     "recast": "You usually go for a walk? Maybe I should try that.",
+     "phrases": [
+      [
+       "stressed out",
+       "căng thẳng"
+      ],
+      [
+       "clear my head",
+       "cho đầu óc nhẹ nhõm"
+      ]
+     ]
+    },
+    {
+     "point": "verb-patterns/v-ing",
+     "say": "I just can't focus. I keep checking my phone.",
+     "sayVi": "Mình không tập trung được. Cứ mở điện thoại suốt.",
+     "before": "Same here! I used to be glued to mine. These days I ",
+     "right": "avoid keeping it on my desk",
+     "wrong": "avoid to keep it on my desk",
+     "after": ", and it really makes a difference.",
+     "vi": "Mình cũng thế! Trước đây mình dán mắt vào điện thoại. Dạo này mình tránh để nó trên bàn, và khác hẳn luôn.",
+     "recast": "Avoid keeping it on the desk. Okay, it's going in my bag.",
+     "phrases": [
+      [
+       "same here",
+       "mình cũng vậy"
+      ],
+      [
+       "be glued to",
+       "dán mắt vào"
+      ],
+      [
+       "these days",
+       "dạo này"
+      ]
+     ]
+    },
+    {
+     "point": "linking/however",
+     "say": "Do you study here a lot?",
+     "sayVi": "Cậu có hay học ở đây không?",
+     "before": "Quite often, yeah. The coffee's great and I love the atmosphere. ",
+     "right": "However, it gets a bit noisy",
+     "wrong": "Although, it gets a bit noisy",
+     "after": " in the evening, so I'd rather come in the morning.",
+     "vi": "Khá thường xuyên. Cà phê ngon và mình thích không khí ở đây. Tuy nhiên, buổi tối hơi ồn, nên mình thích đến buổi sáng hơn.",
+     "recast": "True. However, I'm never awake in the morning!",
+     "phrases": [
+      [
+       "quite often",
+       "khá thường xuyên"
+      ],
+      [
+       "atmosphere",
+       "không khí, bầu không khí"
+      ],
+      [
+       "a bit",
+       "hơi, một chút"
+      ]
+     ]
+    },
+    {
+     "point": "conditionals-3/should-have",
+     "say": "How did your last test go, by the way?",
+     "sayVi": "Mà bài kiểm tra vừa rồi của cậu thế nào?",
+     "before": "Not as well as I'd hoped. I stayed up all night, which was a bad idea. ",
+     "right": "I should have started earlier",
+     "wrong": "I should started earlier",
+     "after": ", but you live and learn, right?",
+     "vi": "Không tốt như mình mong. Mình thức trắng đêm, đúng là dại. Đáng lẽ mình nên bắt đầu sớm hơn, nhưng sai thì học thôi nhỉ?",
+     "recast": "You should have started earlier? Me too, every single time!",
+     "phrases": [
+      [
+       "stay up all night",
+       "thức trắng đêm"
+      ],
+      [
+       "you live and learn",
+       "sai rồi mới khôn ra"
+      ]
+     ]
+    },
+    {
+     "point": "conditionals/type-1",
+     "say": "Tell me about it! I'm worried about Friday.",
+     "sayVi": "Còn phải nói! Mình lo cho thứ Sáu quá.",
+     "before": "Don't be so hard on yourself. ",
+     "right": "If we work together, we'll get through",
+     "wrong": "If we will work together, we'll get through",
+     "after": " it. I can go over the difficult parts with you tonight.",
+     "vi": "Đừng khắt khe với mình quá. Nếu mình học cùng nhau, mình sẽ vượt qua được. Tối nay mình có thể ôn lại mấy phần khó với cậu.",
+     "recast": "If we work together, we'll be fine. I like that!",
+     "phrases": [
+      [
+       "be hard on yourself",
+       "khắt khe với bản thân"
+      ],
+      [
+       "get through",
+       "vượt qua"
+      ],
+      [
+       "go over",
+       "ôn lại, xem lại"
+      ]
+     ]
+    },
+    {
+     "point": "modals/base-verb",
+     "say": "You're the best! What can I do in return?",
+     "sayVi": "Cậu là nhất! Mình trả ơn thế nào đây?",
+     "before": "Don't mention it! But since you asked, ",
+     "right": "you can explain that last chapter",
+     "wrong": "you can to explain that last chapter",
+     "after": " to me. I still can't get my head around it.",
+     "vi": "Có gì đâu! Nhưng cậu đã hỏi thì giảng cho mình chương cuối nhé. Mình vẫn chưa hiểu nổi nó.",
+     "recast": "I can explain the last chapter? Easy, I love that one!",
+     "phrases": [
+      [
+       "don't mention it",
+       "có gì đâu"
+      ],
+      [
+       "get my head around",
+       "hiểu nổi"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "It helps me + V",
+     "use": "nói lợi ích của một việc",
+     "said": "It helps me clear my head.",
+     "more": "Music helps me relax after a long day."
+    },
+    {
+     "form": "Not as well as I'd hoped",
+     "use": "trả lời khi kết quả không như ý",
+     "said": "Not as well as I'd hoped.",
+     "more": "How was the interview? Not as well as I'd hoped."
+    },
+    {
+     "form": "I should have + V3",
+     "use": "nói điều đáng lẽ nên làm",
+     "said": "I should have started earlier, but you live and learn, right?",
+     "more": "I should have booked the tickets in advance."
+    },
+    {
+     "form": "If we …, we'll …",
+     "use": "động viên, nói điều có thể xảy ra",
+     "said": "If we work together, we'll get through it.",
+     "more": "If we leave now, we'll catch the last bus."
+    }
+   ],
+   "end": "Deal! And the next coffee is on me.",
+   "endVi": "Chốt! Ly cà phê sau mình mời."
+  },
+  {
+   "id": "market-staff",
+   "place": "supermarket",
+   "title": "Hỏi nhân viên siêu thị",
+   "who": "David",
+   "voice": "male",
+   "intro": "Bạn đang tìm quà cho mẹ nhưng không thấy kệ nào. Một nhân viên bước tới.",
+   "turns": [
+    {
+     "point": "present-simple/do-question",
+     "say": "Hi there! You look a bit lost. Can I help you?",
+     "sayVi": "Chào bạn! Bạn có vẻ đang tìm gì đó. Mình giúp được gì không?",
+     "before": "Oh, yes please. I'm looking for a gift for my mum. ",
+     "right": "Do you have any nice teas",
+     "wrong": "Are you have any nice teas",
+     "after": "? She's really into that kind of thing.",
+     "vi": "À, nhờ bạn với. Mình đang tìm quà cho mẹ. Bên mình có loại trà nào ngon không? Mẹ mình rất mê mấy thứ đó.",
+     "recast": "Do we have any nice teas? Of course, follow me!",
+     "phrases": [
+      [
+       "look for",
+       "tìm"
+      ],
+      [
+       "that kind of thing",
+       "mấy thứ kiểu đó"
+      ]
+     ]
+    },
+    {
+     "point": "relative/verb-agree",
+     "say": "Sure, they're over here. Is she picky about tea?",
+     "sayVi": "Có chứ, ở bên này. Mẹ bạn có kén trà không?",
+     "before": "Not too picky, but she's one of those ",
+     "right": "people who drink tea",
+     "wrong": "people who drinks tea",
+     "after": " all day long. So I'd like something a little special this time.",
+     "vi": "Không quá kén, nhưng mẹ là kiểu người uống trà cả ngày. Nên lần này mình muốn thứ gì đó đặc biệt một chút.",
+     "recast": "Ah, one of those people who drink tea all day. Just like me!",
+     "phrases": [
+      [
+       "picky",
+       "kén chọn"
+      ],
+      [
+       "all day long",
+       "suốt cả ngày"
+      ],
+      [
+       "I'd like",
+       "mình muốn"
+      ]
+     ]
+    },
+    {
+     "point": "word-order/adj-noun",
+     "say": "How about this green tea? It's very popular.",
+     "sayVi": "Loại trà xanh này thì sao? Nó bán chạy lắm.",
+     "before": "It smells wonderful! And it comes in ",
+     "right": "such a pretty wooden box",
+     "wrong": "such a box wooden pretty",
+     "after": ". She could keep her jewellery in it afterwards.",
+     "vi": "Thơm quá! Lại còn đựng trong một chiếc hộp gỗ xinh thế này. Sau này mẹ có thể dùng nó đựng trang sức.",
+     "recast": "Yes, it's a pretty wooden box, isn't it? People love it.",
+     "phrases": [
+      [
+       "it comes in",
+       "nó được đựng trong"
+      ],
+      [
+       "afterwards",
+       "sau đó"
+      ]
+     ]
+    },
+    {
+     "point": "passive/active-passive",
+     "say": "Good eye! It's actually our last one this week.",
+     "sayVi": "Tinh mắt đấy! Thật ra đây là hộp cuối trong tuần này.",
+     "before": "Really? I guess I came just in time. By the way, ",
+     "right": "has the price gone up recently",
+     "wrong": "has the price been gone up recently",
+     "after": "? I thought it was a bit cheaper last month.",
+     "vi": "Thật à? Vậy là mình đến vừa kịp. Nhân tiện, giá mới tăng gần đây à? Mình nhớ tháng trước rẻ hơn một chút.",
+     "recast": "Yes, the price has gone up a little, I'm afraid.",
+     "phrases": [
+      [
+       "just in time",
+       "vừa kịp lúc"
+      ],
+      [
+       "by the way",
+       "nhân tiện"
+      ]
+     ]
+    },
+    {
+     "point": "modals/may-might",
+     "say": "I'm afraid so, but members get ten percent off.",
+     "sayVi": "Tiếc là vậy, nhưng thành viên được giảm mười phần trăm.",
+     "before": "That sounds good. ",
+     "right": "I might sign up, then",
+     "wrong": "I maybe sign up, then",
+     "after": ". Does it take long? I'm in a bit of a hurry.",
+     "vi": "Nghe hay đấy. Vậy có lẽ mình sẽ đăng ký. Có lâu không? Mình hơi vội.",
+     "recast": "You might sign up? It only takes a minute!",
+     "phrases": [
+      [
+       "sign up",
+       "đăng ký"
+      ],
+      [
+       "in a hurry",
+       "đang vội"
+      ]
+     ]
+    },
+    {
+     "point": "past-simple/did",
+     "say": "Not at all, just your name and phone number. Did you bring a bag?",
+     "sayVi": "Không lâu đâu, chỉ cần tên và số điện thoại. Bạn có mang túi không?",
+     "before": "Oh no, ",
+     "right": "I didn't bring one",
+     "wrong": "I didn't brought one",
+     "after": ". It completely slipped my mind. Could I get a paper bag, please?",
+     "vi": "Ôi, mình không mang. Mình quên béng mất. Cho mình xin một túi giấy được không?",
+     "recast": "You didn't bring one? No worries, here you go.",
+     "phrases": [
+      [
+       "slip my mind",
+       "quên béng mất"
+      ],
+      [
+       "could I get",
+       "cho mình xin"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "one of those people who + động từ số nhiều",
+     "use": "tả kiểu người",
+     "said": "she's one of those people who drink tea all day long.",
+     "more": "He's one of those people who never get angry."
+    },
+    {
+     "form": "such a + tính từ + danh từ",
+     "use": "nhấn mạnh, khen",
+     "said": "it comes in such a pretty wooden box.",
+     "more": "It was such a relaxing weekend."
+    },
+    {
+     "form": "Could I get …, please?",
+     "use": "xin hoặc gọi món lịch sự",
+     "said": "Could I get a paper bag, please?",
+     "more": "Could I get an iced latte, please?"
+    },
+    {
+     "form": "I thought + quá khứ đơn",
+     "use": "nói điều mình tưởng",
+     "said": "I thought it was a bit cheaper last month.",
+     "more": "I thought the museum closed at five."
+    }
+   ],
+   "end": "Here you go. I hope your mum loves it!",
+   "endVi": "Của bạn đây. Mong là mẹ bạn sẽ thích!"
+  },
+  {
+   "id": "park-films",
+   "place": "park",
+   "title": "Tán gẫu về phim",
+   "who": "Nam",
+   "voice": "male",
+   "intro": "Bạn và Nam đi dạo trong công viên sau buổi chiếu phim.",
+   "turns": [
+    {
+     "point": "comparison/as-as",
+     "say": "So, be honest. What did you think of the film?",
+     "sayVi": "Nào, nói thật đi. Cậu thấy phim thế nào?",
+     "before": "I had a great time, but ",
+     "right": "it wasn't as good as the first one",
+     "wrong": "it wasn't as good than the first one",
+     "after": ". The first film really left an impression on me.",
+     "vi": "Mình xem rất vui, nhưng nó không hay bằng phần đầu. Phần đầu để lại ấn tượng mạnh với mình.",
+     "recast": "Yeah, not as good as the first one. I agree.",
+     "phrases": [
+      [
+       "have a great time",
+       "rất vui"
+      ],
+      [
+       "leave an impression on",
+       "để lại ấn tượng với"
+      ]
+     ]
+    },
+    {
+     "point": "contrast-cause/while-whereas",
+     "say": "I loved the music, though. Did your sister like it?",
+     "sayVi": "Nhưng mình mê phần nhạc. Em gái cậu có thích không?",
+     "before": "Not really! We have completely different tastes. ",
+     "right": "I'm into science fiction, while she prefers",
+     "wrong": "I'm into science fiction, while but she prefers",
+     "after": " romantic comedies, so we always argue about what to watch.",
+     "vi": "Không hẳn! Hai đứa mình gu khác hẳn nhau. Mình mê khoa học viễn tưởng, còn nó thích phim hài lãng mạn, nên bọn mình luôn cãi nhau xem phim gì.",
+     "recast": "Ha, you like science fiction while she prefers comedies. Classic!",
+     "phrases": [
+      [
+       "have different tastes",
+       "gu khác nhau"
+      ],
+      [
+       "argue about",
+       "cãi nhau về"
+      ]
+     ]
+    },
+    {
+     "point": "relative/who-which",
+     "say": "Ha, same in my family. What's your all-time favourite?",
+     "sayVi": "Ha, nhà mình cũng thế. Phim cậu thích nhất mọi thời đại là gì?",
+     "before": "That's a tough one. If I had to pick, I'd say Coco. It's a film ",
+     "right": "which always makes me cry",
+     "wrong": "who always makes me cry",
+     "after": ", no matter how many times I watch it.",
+     "vi": "Khó ghê. Nếu phải chọn thì mình chọn Coco. Đó là phim lúc nào cũng làm mình khóc, dù xem bao nhiêu lần.",
+     "recast": "A film which always makes you cry? Aww!",
+     "phrases": [
+      [
+       "that's a tough one",
+       "câu này khó đây"
+      ],
+      [
+       "if I had to pick",
+       "nếu phải chọn"
+      ],
+      [
+       "no matter how many times",
+       "dù bao nhiêu lần"
+      ]
+     ]
+    },
+    {
+     "point": "word-order/adverb",
+     "say": "I didn't know you were so emotional! Do you go to the cinema a lot?",
+     "sayVi": "Không ngờ cậu dễ xúc động thế! Cậu có hay ra rạp không?",
+     "before": "Not as much as I'd like to. ",
+     "right": "I usually watch films at home",
+     "wrong": "I watch usually films at home",
+     "after": ", since it's more convenient. But nothing beats the big screen, you know.",
+     "vi": "Không nhiều như mình muốn. Mình thường xem ở nhà vì tiện hơn. Nhưng chẳng gì bằng màn hình lớn, cậu biết mà.",
+     "recast": "I usually watch them at home too. It's cheaper!",
+     "phrases": [
+      [
+       "not as much as I'd like to",
+       "không nhiều như mình muốn"
+      ],
+      [
+       "nothing beats",
+       "chẳng gì bằng"
+      ]
+     ]
+    },
+    {
+     "point": "linking/add-example",
+     "say": "True. Do you think films can teach us anything?",
+     "sayVi": "Đúng. Cậu có nghĩ phim dạy ta được điều gì không?",
+     "before": "Absolutely. They open our eyes to other cultures. ",
+     "right": "For example, I learned",
+     "wrong": "Such as, I learned",
+     "after": " a lot about Mexico from Coco, and I'd never even thought about it before.",
+     "vi": "Chắc chắn rồi. Phim mở mang cho ta về các nền văn hóa khác. Ví dụ, mình biết thêm nhiều về Mexico nhờ Coco, trước đó mình còn chưa từng nghĩ đến.",
+     "recast": "For example, Mexico! I learned a lot from that film too.",
+     "phrases": [
+      [
+       "absolutely",
+       "hoàn toàn đồng ý"
+      ],
+      [
+       "open our eyes to",
+       "giúp ta mở mang về"
+      ]
+     ]
+    },
+    {
+     "point": "agreement/everyone",
+     "say": "Good point. Should we do a film night next week?",
+     "sayVi": "Có lý. Tuần sau mình làm một buổi tối xem phim nhé?",
+     "before": "Count me in! Let's do it at my place. ",
+     "right": "Everyone brings a snack",
+     "wrong": "Everyone bring a snack",
+     "after": ", and we take turns choosing the film. What do you say?",
+     "vi": "Tính mình vào nhé! Làm ở nhà mình đi. Mỗi người mang một món ăn vặt, rồi thay phiên nhau chọn phim. Cậu thấy sao?",
+     "recast": "Everyone brings a snack? I'm bringing popcorn!",
+     "phrases": [
+      [
+       "count me in",
+       "tính mình vào"
+      ],
+      [
+       "take turns",
+       "thay phiên nhau"
+      ],
+      [
+       "what do you say",
+       "cậu thấy sao"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "not as + tính từ + as …",
+     "use": "so sánh không bằng",
+     "said": "it wasn't as good as the first one.",
+     "more": "Online classes are not as interesting as real ones."
+    },
+    {
+     "form": "A, while B",
+     "use": "đặt hai điều trái nhau cạnh nhau",
+     "said": "I'm into science fiction, while she prefers romantic comedies",
+     "more": "My brother loves the city, while I prefer the countryside."
+    },
+    {
+     "form": "If I had to pick, I'd say …",
+     "use": "trả lời câu hỏi \"thích nhất\"",
+     "said": "If I had to pick, I'd say Coco.",
+     "more": "If I had to pick, I'd say autumn."
+    },
+    {
+     "form": "Nothing beats + danh từ",
+     "use": "nói cái gì là nhất",
+     "said": "nothing beats the big screen, you know.",
+     "more": "Nothing beats a bowl of pho on a cold morning."
+    }
+   ],
+   "end": "I'm in! But no romantic comedies, please.",
+   "endVi": "Mình tham gia! Nhưng làm ơn đừng phim hài lãng mạn."
+  },
+  {
+   "id": "cafe-plans",
+   "place": "cafe",
+   "title": "Chuyện tương lai",
+   "who": "Linh",
+   "voice": "female",
+   "intro": "Linh vừa có việc làm thêm mới và muốn nghe kế hoạch của bạn.",
+   "turns": [
+    {
+     "point": "verb-patterns/to-v",
+     "say": "Guess what? I got the job! What about you, any plans after graduation?",
+     "sayVi": "Đoán xem? Mình được nhận rồi! Còn cậu, tốt nghiệp xong có dự định gì không?",
+     "before": "Congratulations, I'm so happy for you! As for me, ",
+     "right": "I've decided to apply",
+     "wrong": "I've decided applying",
+     "after": " for a scholarship. It's been on my mind for ages.",
+     "vi": "Chúc mừng nhé, mừng cho cậu quá! Còn mình, mình quyết định nộp học bổng. Mình nghĩ về nó lâu lắm rồi.",
+     "recast": "You've decided to apply? That's huge!",
+     "phrases": [
+      [
+       "as for me",
+       "còn về phần mình"
+      ],
+      [
+       "be on my mind",
+       "cứ nghĩ mãi"
+      ],
+      [
+       "for ages",
+       "lâu lắm rồi"
+      ]
+     ]
+    },
+    {
+     "point": "future/will",
+     "say": "Wow, that's a big step! Are you nervous?",
+     "sayVi": "Ôi, một bước lớn đấy! Cậu có hồi hộp không?",
+     "before": "A little bit, to be honest. But I believe ",
+     "right": "it will be worth it",
+     "wrong": "it will is worth it",
+     "after": " in the long run. I don't want to look back and regret not trying.",
+     "vi": "Hơi hơi, thật lòng là vậy. Nhưng mình tin về lâu dài sẽ xứng đáng. Mình không muốn sau này nhìn lại rồi tiếc vì không thử.",
+     "recast": "It will be worth it, I'm sure!",
+     "phrases": [
+      [
+       "worth it",
+       "xứng đáng"
+      ],
+      [
+       "in the long run",
+       "về lâu dài"
+      ],
+      [
+       "look back",
+       "nhìn lại"
+      ]
+     ]
+    },
+    {
+     "point": "agreement/head-noun",
+     "say": "I love that attitude. Isn't it hard to get one?",
+     "sayVi": "Mình thích tinh thần đó. Nhưng xin học bổng khó lắm phải không?",
+     "before": "It's quite competitive, yeah. ",
+     "right": "The number of applicants goes up",
+     "wrong": "The number of applicants go up",
+     "after": " every year. Still, I'd rather give it a shot than do nothing.",
+     "vi": "Khá cạnh tranh. Số người nộp tăng lên mỗi năm. Dù vậy, mình thà thử một lần còn hơn không làm gì.",
+     "recast": "The number goes up every year? You'll stand out, though.",
+     "phrases": [
+      [
+       "go up",
+       "tăng lên"
+      ],
+      [
+       "give it a shot",
+       "thử một lần"
+      ],
+      [
+       "still",
+       "dù vậy"
+      ]
+     ]
+    },
+    {
+     "point": "conditionals/unless",
+     "say": "So what's the hardest part?",
+     "sayVi": "Vậy phần khó nhất là gì?",
+     "before": "The language test, for sure. ",
+     "right": "Unless I practise every day, I won't get",
+     "wrong": "Unless I don't practise every day, I won't get",
+     "after": " the score I need. I'm working on my speaking at the moment.",
+     "vi": "Chắc chắn là bài thi ngoại ngữ. Nếu không luyện mỗi ngày, mình sẽ không đạt điểm cần. Hiện mình đang luyện nói.",
+     "recast": "Unless you practise every day? Then let's practise right now!",
+     "phrases": [
+      [
+       "work on",
+       "cố gắng cải thiện"
+      ],
+      [
+       "at the moment",
+       "hiện tại"
+      ]
+     ]
+    },
+    {
+     "point": "linking/so-therefore",
+     "say": "Your English sounds great to me!",
+     "sayVi": "Mình thấy tiếng Anh của cậu hay mà!",
+     "before": "Thanks, that means a lot! I still get nervous, ",
+     "right": "so I talk to myself",
+     "wrong": "because I talk to myself",
+     "after": " in the mirror every night. My brother thinks I've lost my mind!",
+     "vi": "Cảm ơn, nghe vậy mình vui lắm! Mình vẫn hay run, nên tối nào cũng tự nói chuyện trước gương. Anh trai mình tưởng mình mất trí rồi!",
+     "recast": "So you talk to yourself in the mirror? I love it!",
+     "phrases": [
+      [
+       "that means a lot",
+       "điều đó rất có ý nghĩa với mình"
+      ],
+      [
+       "lose my mind",
+       "mất trí"
+      ]
+     ]
+    },
+    {
+     "point": "future/when-if",
+     "say": "Ha! Promise me you won't forget your friends when you're abroad.",
+     "sayVi": "Ha! Hứa với mình là đi nước ngoài rồi đừng quên bạn bè nhé.",
+     "before": "No way! ",
+     "right": "When I get there, I'll call",
+     "wrong": "When I will get there, I'll call",
+     "after": " you every week. And you have to come and visit, no excuses!",
+     "vi": "Không đời nào! Khi đến nơi, tuần nào mình cũng gọi cho cậu. Và cậu phải sang thăm mình đấy, không viện cớ!",
+     "recast": "When you get there, call me first, okay?",
+     "phrases": [
+      [
+       "no way",
+       "không đời nào"
+      ],
+      [
+       "no excuses",
+       "không viện cớ"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "As for me, …",
+     "use": "chuyển sang nói về mình",
+     "said": "As for me, I've decided to apply for a scholarship.",
+     "more": "As for me, I prefer working in a team."
+    },
+    {
+     "form": "I'd rather + V + than …",
+     "use": "thà làm cái này còn hơn",
+     "said": "I'd rather give it a shot than do nothing.",
+     "more": "I'd rather walk than wait for the bus."
+    },
+    {
+     "form": "Unless I …, I won't …",
+     "use": "nói điều kiện bắt buộc",
+     "said": "Unless I practise every day, I won't get the score I need.",
+     "more": "Unless I write things down, I won't remember them."
+    },
+    {
+     "form": "regret (not) + V-ing",
+     "use": "nói về sự hối tiếc",
+     "said": "I don't want to look back and regret not trying.",
+     "more": "I don't regret buying this laptop at all."
+    }
+   ],
+   "end": "Deal! I'll start saving money today.",
+   "endVi": "Chốt! Mình bắt đầu tiết kiệm từ hôm nay."
+  },
+  {
+   "id": "market-surprise",
+   "place": "supermarket",
+   "title": "Chuẩn bị tiệc bất ngờ",
+   "who": "Mai",
+   "voice": "female",
+   "intro": "Bạn và Mai đi mua đồ làm sinh nhật bất ngờ cho Nam.",
+   "turns": [
+    {
+     "point": "agreement/third-s",
+     "say": "Okay, party time! What does Nam like?",
+     "sayVi": "Rồi, tiệc tùng thôi! Nam thích gì nhỉ?",
+     "before": "Let me think. ",
+     "right": "He loves chocolate cake, and he",
+     "wrong": "He love chocolate cake, and he",
+     "after": " can't stand anything with coconut. Let's play it safe and go for chocolate.",
+     "vi": "Để mình nghĩ. Cậu ấy mê bánh sô-cô-la và không chịu được món gì có dừa. Mình chọn sô-cô-la cho chắc.",
+     "recast": "He loves chocolate? Then it's an easy choice!",
+     "phrases": [
+      [
+       "can't stand",
+       "không chịu được"
+      ],
+      [
+       "play it safe",
+       "chọn cho chắc ăn"
+      ]
+     ]
+    },
+    {
+     "point": "nouns-articles/plural",
+     "say": "Chocolate it is! What about decorations?",
+     "sayVi": "Vậy sô-cô-la nhé! Còn đồ trang trí?",
+     "before": "I was thinking of keeping it simple. Maybe ",
+     "right": "a few balloons and some candles",
+     "wrong": "a few balloon and some candles",
+     "after": ". We don't want to go overboard, right?",
+     "vi": "Mình định làm đơn giản thôi. Có lẽ vài quả bóng bay và ít nến. Đừng làm quá, đúng không?",
+     "recast": "A few balloons and some candles. Simple and cute!",
+     "phrases": [
+      [
+       "keep it simple",
+       "làm đơn giản"
+      ],
+      [
+       "go overboard",
+       "làm quá lên"
+      ]
+     ]
+    },
+    {
+     "point": "present-perfect/vs-past",
+     "say": "Sounds good. Does anyone else know about it?",
+     "sayVi": "Hay đấy. Có ai khác biết chưa?",
+     "before": "Just his roommate. ",
+     "right": "I called him last night",
+     "wrong": "I've called him last night",
+     "after": ", and he promised to keep it a secret. He's going to let us in at six.",
+     "vi": "Chỉ có bạn cùng phòng của cậu ấy. Tối qua mình gọi rồi, cậu ấy hứa giữ bí mật. Sáu giờ cậu ấy sẽ mở cửa cho mình.",
+     "recast": "You called him last night? Good thinking!",
+     "phrases": [
+      [
+       "keep it a secret",
+       "giữ bí mật"
+      ],
+      [
+       "let us in",
+       "cho mình vào nhà"
+      ]
+     ]
+    },
+    {
+     "point": "word-order/place-time",
+     "say": "Nice! And how do we get Nam out of the house?",
+     "sayVi": "Tuyệt! Vậy làm sao để Nam ra khỏi nhà?",
+     "before": "Don't worry, I've got it covered. He ",
+     "right": "plays football at the park every Friday",
+     "wrong": "plays every Friday football at the park",
+     "after": ", so he won't be back until seven. That gives us an hour.",
+     "vi": "Đừng lo, mình lo hết rồi. Thứ Sáu nào cậu ấy cũng đá bóng ở công viên, nên bảy giờ mới về. Mình có một tiếng.",
+     "recast": "Right, he plays football at the park every Friday. Smart!",
+     "phrases": [
+      [
+       "I've got it covered",
+       "mình lo hết rồi"
+      ],
+      [
+       "not … until",
+       "mãi đến … mới"
+      ]
+     ]
+    },
+    {
+     "point": "passive/modal-passive",
+     "say": "You've really thought this through. What about the cake?",
+     "sayVi": "Cậu tính kỹ thật. Còn bánh thì sao?",
+     "before": "We can pick it up on the way, but ",
+     "right": "it should be kept in the fridge",
+     "wrong": "it should kept in the fridge",
+     "after": " until the last minute. Otherwise it'll melt in this heat.",
+     "vi": "Mình lấy trên đường đi, nhưng nên để nó trong tủ lạnh đến phút cuối. Không thì trời nóng thế này nó chảy mất.",
+     "recast": "It should be kept in the fridge. Got it!",
+     "phrases": [
+      [
+       "until the last minute",
+       "đến phút cuối"
+      ],
+      [
+       "otherwise",
+       "nếu không thì"
+      ]
+     ]
+    },
+    {
+     "point": "conditionals-3/type-3",
+     "say": "You're so organised! Remember my birthday last year?",
+     "sayVi": "Cậu chu đáo thật! Nhớ sinh nhật mình năm ngoái không?",
+     "before": "Oh no, don't remind me! ",
+     "right": "If I'd checked the date, I wouldn't have",
+     "wrong": "If I checked the date, I wouldn't have",
+     "after": " turned up a day late. I felt so bad about it.",
+     "vi": "Ôi, đừng nhắc nữa! Nếu mình xem lại ngày thì đã không đến muộn một ngày. Mình áy náy mãi.",
+     "recast": "If you'd checked the date, we wouldn't have this funny story!",
+     "phrases": [
+      [
+       "don't remind me",
+       "đừng nhắc nữa"
+      ],
+      [
+       "turn up",
+       "đến, xuất hiện"
+      ],
+      [
+       "feel bad about",
+       "áy náy về"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "I was thinking of + V-ing",
+     "use": "đưa ý kiến nhẹ nhàng",
+     "said": "I was thinking of keeping it simple.",
+     "more": "I was thinking of taking a short trip."
+    },
+    {
+     "form": "…, so he won't be back until + giờ",
+     "use": "mãi đến lúc nào mới",
+     "said": "so he won't be back until seven.",
+     "more": "The shop won't open until nine."
+    },
+    {
+     "form": "Otherwise, …",
+     "use": "nếu không thì sẽ sao",
+     "said": "Otherwise it'll melt in this heat.",
+     "more": "I set two alarms. Otherwise I'd miss the bus."
+    },
+    {
+     "form": "If I'd + V3, I wouldn't have + V3",
+     "use": "nói tiếc một chuyện đã qua",
+     "said": "If I'd checked the date, I wouldn't have turned up a day late.",
+     "more": "If I'd left earlier, I wouldn't have missed the train."
+    }
+   ],
+   "end": "Ha, it's fine! Come on, let's get those balloons.",
+   "endVi": "Ha, không sao! Đi nào, lấy bóng bay thôi."
+  },
+  {
+   "id": "park-city",
+   "place": "park",
+   "title": "Sống ở thành phố",
+   "who": "David",
+   "voice": "male",
+   "intro": "David là bạn nước ngoài mới sang Hà Nội. Hai người đi dạo quanh hồ.",
+   "turns": [
+    {
+     "point": "present-perfect/since-for",
+     "say": "This lake is beautiful! Have you always lived here?",
+     "sayVi": "Hồ này đẹp quá! Bạn sống ở đây từ nhỏ à?",
+     "before": "Pretty much, yeah. ",
+     "right": "I've lived in Hanoi since I was a kid",
+     "wrong": "I live in Hanoi since I was a kid",
+     "after": ", so I know these streets like the back of my hand.",
+     "vi": "Gần như vậy. Mình sống ở Hà Nội từ khi còn nhỏ, nên mình thuộc mấy con phố này như lòng bàn tay.",
+     "recast": "You've lived here since you were a kid? You must know every café!",
+     "phrases": [
+      [
+       "pretty much",
+       "gần như vậy"
+      ],
+      [
+       "know … like the back of my hand",
+       "thuộc như lòng bàn tay"
+      ]
+     ]
+    },
+    {
+     "point": "contrast-cause/although-despite",
+     "say": "Then you're the perfect guide! What do you like most about it?",
+     "sayVi": "Vậy bạn là hướng dẫn viên hoàn hảo rồi! Bạn thích gì nhất ở đây?",
+     "before": "The food, hands down. ",
+     "right": "Although it gets crowded, there's",
+     "wrong": "Although it gets crowded, but there's",
+     "after": " always something new to try. You'll never get bored here.",
+     "vi": "Đồ ăn, khỏi bàn. Dù hay đông đúc, lúc nào cũng có món mới để thử. Bạn sẽ không bao giờ chán ở đây.",
+     "recast": "Although it's crowded, I love it too. The food is amazing!",
+     "phrases": [
+      [
+       "hands down",
+       "khỏi bàn cãi"
+      ],
+      [
+       "get bored",
+       "thấy chán"
+      ]
+     ]
+    },
+    {
+     "point": "relative/no-repeat",
+     "say": "I believe you! That noodle soup yesterday was incredible.",
+     "sayVi": "Tin bạn luôn! Món phở hôm qua ngon không tưởng.",
+     "before": "I knew you'd like it! ",
+     "right": "The place I took you to is",
+     "wrong": "The place I took you to it is",
+     "after": " run by an old couple. They've been there for more than thirty years.",
+     "vi": "Mình biết là bạn sẽ thích mà! Chỗ mình dẫn bạn đến do một cặp vợ chồng già bán. Họ ở đó hơn ba mươi năm rồi.",
+     "recast": "The place you took me to? Let's go again tomorrow!",
+     "phrases": [
+      [
+       "I knew you'd like it",
+       "biết ngay là bạn sẽ thích"
+      ],
+      [
+       "be run by",
+       "do … điều hành"
+      ]
+     ]
+    },
+    {
+     "point": "present-simple/do-neg",
+     "say": "Do your neighbours know each other well?",
+     "sayVi": "Hàng xóm của bạn có thân nhau không?",
+     "before": "Not as much as before, I'm afraid. People are always busy, so ",
+     "right": "we don't see each other much",
+     "wrong": "we not see each other much",
+     "after": ". But we still say hello and look out for one another.",
+     "vi": "Tiếc là không như trước. Ai cũng bận nên bọn mình không gặp nhau nhiều. Nhưng vẫn chào hỏi và để ý giúp đỡ nhau.",
+     "recast": "You don't see each other much? It's the same in my city.",
+     "phrases": [
+      [
+       "I'm afraid",
+       "tiếc là"
+      ],
+      [
+       "look out for one another",
+       "để ý, giúp đỡ nhau"
+      ]
+     ]
+    },
+    {
+     "point": "conditionals-3/mixed-choice",
+     "say": "It's the same back home. Would you ever move away?",
+     "sayVi": "Ở quê mình cũng vậy. Bạn có bao giờ chuyển đi không?",
+     "before": "It's hard to say. ",
+     "right": "If I moved away now, I'd miss",
+     "wrong": "If I had moved away now, I'd miss",
+     "after": " my family too much. Maybe one day, who knows?",
+     "vi": "Khó nói lắm. Nếu bây giờ chuyển đi, mình sẽ nhớ gia đình lắm. Biết đâu một ngày nào đó?",
+     "recast": "If you moved away now, you'd miss the food too!",
+     "phrases": [
+      [
+       "it's hard to say",
+       "khó nói lắm"
+      ],
+      [
+       "who knows",
+       "biết đâu đấy"
+      ]
+     ]
+    },
+    {
+     "point": "agreement/head-noun",
+     "say": "Fair enough. So what would you change about the city?",
+     "sayVi": "Cũng phải. Vậy bạn muốn thay đổi gì ở thành phố này?",
+     "before": "The traffic, without a doubt. ",
+     "right": "The number of motorbikes is",
+     "wrong": "The number of motorbikes are",
+     "after": " just crazy at rush hour. I wish more people would take the bus.",
+     "vi": "Giao thông, không nghi ngờ gì. Số xe máy giờ cao điểm thật điên rồ. Ước gì nhiều người đi xe buýt hơn.",
+     "recast": "The number of motorbikes is crazy! I was scared to cross the road.",
+     "phrases": [
+      [
+       "without a doubt",
+       "không nghi ngờ gì"
+      ],
+      [
+       "rush hour",
+       "giờ cao điểm"
+      ],
+      [
+       "I wish",
+       "ước gì"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "I've + V3 … since …",
+     "use": "nói một việc kéo dài đến nay",
+     "said": "I've lived in Hanoi since I was a kid",
+     "more": "I've studied English since primary school."
+    },
+    {
+     "form": "Although …, there's always …",
+     "use": "nêu mặt trái rồi khen",
+     "said": "Although it gets crowded, there's always something new to try.",
+     "more": "Although it's small, there's always a nice atmosphere."
+    },
+    {
+     "form": "not as much as before",
+     "use": "so với trước đây",
+     "said": "Not as much as before, I'm afraid.",
+     "more": "I still play football, but not as much as before."
+    },
+    {
+     "form": "I wish + would / quá khứ",
+     "use": "nói điều mình mong khác đi",
+     "said": "I wish more people would take the bus.",
+     "more": "I wish I had more time to read."
+    }
+   ],
+   "end": "Then teach me how to cross the road first!",
+   "endVi": "Vậy dạy mình cách qua đường trước đã!"
+  }
+ ]
+}

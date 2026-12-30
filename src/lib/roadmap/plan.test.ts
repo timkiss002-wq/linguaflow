@@ -4,7 +4,7 @@ import { GUIDED_PROMPTS, GUIDED_TYPES } from '@/lib/writing/guided';
 import { SKILLS } from '@/lib/ielts/skills';
 import writingTasks from '../../../content/writing-tasks.json';
 import { GRAMMAR_CHAPTERS } from '@/lib/path';
-import { ALL_WORDS, CHAPTERS_FROM, DAYS, FRESH_START, GRAMMAR_SEQUENCE, NEW_WORDS, NEW_WORDS_PER_DAY, START, TARGET, WEEKS, addDays, daysBetween, wordsOf } from './plan';
+import { ALL_WORDS, CHAPTERS_FROM, DAYS, FRESH_START, GRAMMAR_SEQUENCE, LIGHT_FROM, LIGHT_WORDS_PER_DAY, NEW_WORDS, NEW_WORDS_PER_DAY, START, TARGET, WEEKS, addDays, daysBetween, wordsOf } from './plan';
 
 describe('learning path', () => {
   it('covers every day from 14/11/2026 to 15/04/2027, in order', () => {
@@ -44,12 +44,13 @@ describe('learning path', () => {
     const first = DAYS.flatMap((d) => d.tasks).find((t) => t.kind === 'vocab-new')!;
     expect(wordsOf(first)).toHaveLength(15);
     const fresh = DAYS.filter((d) => d.date >= FRESH_START).flatMap((d) => d.tasks).filter((t) => t.kind === 'vocab-new');
-    fresh.slice(0, -1).forEach((t) => expect(wordsOf(t), t.id).toHaveLength(NEW_WORDS_PER_DAY));
+    fresh.slice(0, -1).forEach((t) => expect(wordsOf(t), t.id).toHaveLength(t.id < LIGHT_FROM ? NEW_WORDS_PER_DAY : LIGHT_WORDS_PER_DAY));
+    expect(lastNew.date < '2027-02-04').toBe(true); // before Tết
   });
 
-  it('from 05/12: Mon–Fri only grammar, new words, word form and (from 07/12) the gap-fill sentences; weekends only review', () => {
+  it('05/12 → 29/12: Mon–Fri only grammar, new words, word form and (from 07/12) the gap-fill sentences; weekends only review', () => {
     const kept = new Set(['translate-dialogue', 'grammar-learn', 'grammar-drill', 'grammar-mcq', 'vocab-new', 'wordform-week', 'gapfill', 'reading-short', 'rest']);
-    for (const d of DAYS.filter((x) => x.date >= FRESH_START && !x.light && !(x.date >= '2026-12-06' && x.date <= '2026-12-19'))) {
+    for (const d of DAYS.filter((x) => x.date >= FRESH_START && x.date < LIGHT_FROM && !x.light && !(x.date >= '2026-12-06' && x.date <= '2026-12-19'))) {
       if (d.weekday === 0 || d.weekday === 6) {
         expect(d.tasks.map((t) => t.kind), d.date).toEqual(d.date < TARGET && d.date >= '2026-12-07' ? ['week-mistakes', 'gapfill'] : ['week-mistakes']);
         if (d.date < TARGET && d.date >= '2026-12-07') expect(d.tasks[1]!.gap?.review, d.date).toBe(true);
@@ -64,6 +65,19 @@ describe('learning path', () => {
     expect(DAYS.find((d) => d.date === '2026-12-07')!.tasks.find((t) => t.kind === 'gapfill')?.gap?.review).toBe(false);
     expect(DAYS.find((d) => d.date === '2026-12-12')!.tasks.find((t) => t.kind === 'gapfill')?.gap?.review).toBe(false);
     expect(DAYS.find((d) => d.date === '2026-12-19')!.tasks.map((t) => t.kind)).toEqual(['rest']);
+  });
+
+  it('from 30/12: card review and a short grammar lesson every day, at most one more task, 50 minutes at most', () => {
+    const extra: Record<number, string | undefined> = { 2: 'gapfill', 3: 'wordform-week', 5: 'reading-part', 6: 'writing-step' };
+    for (const d of DAYS.filter((x) => x.date >= LIGHT_FROM && x.date < TARGET && !x.light)) {
+      const kinds = d.tasks.map((t) => t.kind as string);
+      expect(kinds, d.date).toEqual(expect.arrayContaining(['vocab-review', 'grammar-ways']));
+      const more = kinds.filter((k) => !['vocab-review', 'vocab-new', 'grammar-ways'].includes(k));
+      expect(more.length, d.date).toBeLessThanOrEqual(1);
+      if (more.length) expect(more[0], d.date).toBe(extra[d.weekday]);
+      expect(d.tasks.reduce((m, t) => m + t.minutes, 0), d.date).toBeLessThanOrEqual(55);
+    }
+    expect(DAYS.at(-1)!.tasks.map((t) => t.kind)).toEqual(['rest']);
   });
 
   it('keeps Tết light: no new words and no grammar from 04/02 to 14/02/2027', () => {

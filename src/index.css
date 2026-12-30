@@ -247,3 +247,33 @@
     @apply font-sans;
   }
 }
+
+/* The pictures of the conversations (features/scenes): a mouth that talks, a small nod, a blink, drifting clouds. */
+@keyframes scene-talk {
+  from {
+    transform: scaleY(0.35);
+  }
+  to {
+    transform: scaleY(1.1);
+  }
+}
+@keyframes scene-nod {
+  50% {
+    transform: translateY(2.5px) rotate(1.2deg);
+  }
+}
+@keyframes scene-blink {
+  0%,
+  94%,
+  100% {
+    transform: scaleY(1);
+  }
+  97% {
+    transform: scaleY(0.1);
+  }
+}
+@keyframes scene-drift {
+  to {
+    transform: translateX(34px);
+  }
+}

@@ -1,8 +1,10 @@
 import { BarChart3 } from 'lucide-react';
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { EmptyState } from '@/components/EmptyState';
 import { ErrorState } from '@/components/ErrorState';
 import { PageHeader } from '@/components/PageHeader';
+import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Skeleton } from '@/components/ui/skeleton';
 import { ERROR_LABELS } from '@/features/dictation/errorLabels';
@@ -10,6 +12,8 @@ import { formatStudyTime, useDailyActivity, useLearningStats, type StatsLanguage
 import { AccuracyChart, HBarList, StudyTimeChart } from '@/features/stats/charts';
 import { LanguageSwitch } from '@/features/stats/LanguageSwitch';
 import { useStatsLanguage } from '@/features/stats/useStatsLanguage';
+import { useNotebookPaths } from '@/features/study/context';
+import { useInsightData } from '@/features/insights/api';
 import { WeakSpots } from '@/features/wordforms/WeakSpots';
 import type { ErrorKind } from '@/lib/compare';
 import { cn } from '@/lib/utils';
@@ -22,6 +26,8 @@ export default function StatisticsPage() {
   const stats = useLearningStats(lang, days);
   const activity = useDailyActivity(lang, days);
   const s = stats.data;
+  const paths = useNotebookPaths();
+  const forgotten = (useInsightData(60).data?.leeches ?? []).filter((w) => w.language === lang).slice(0, 12);
 
   const errors = s
     ? (Object.entries(s.errors) as [ErrorKind, number][])
@@ -164,6 +170,25 @@ export default function StatisticsPage() {
             </Card>
           </div>
 
+          {forgotten.length > 0 && (
+            <Card>
+              <CardHeader className="pb-2">
+                <CardTitle className="text-base">Từ hay quên · 60 ngày qua</CardTitle>
+              </CardHeader>
+              <CardContent className="space-y-3">
+                <ul className="flex flex-wrap gap-2">
+                  {forgotten.map((w) => (
+                    <li key={w.id} className="rounded-lg border bg-muted/40 px-3 py-1.5 text-sm" title={w.meaning_vi ?? undefined}>
+                      <span lang={lang}>{w.term}</span> <span className="text-xs text-muted-foreground">×{w.lapses}</span>
+                    </li>
+                  ))}
+                </ul>
+                <Button asChild size="sm" variant="outline">
+                  <Link to={`${paths.practice}?ids=${forgotten.map((w) => w.id).join(',')}`}>Luyện gõ các từ này</Link>
+                </Button>
+              </CardContent>
+            </Card>
+          )}
           {lang !== 'zh' && (
             <div>
               <h2 className="mb-2 text-base font-semibold">Word forms (English)</h2>

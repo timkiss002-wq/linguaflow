@@ -1,5 +1,6 @@
 import { useMemo, useSyncExternalStore } from 'react';
 import { useVocabulary } from '@/features/vocabulary/api';
+import { isNewCard } from '@/features/review/queue';
 import { useP3Store } from '@/features/passage3/useP3Store';
 import { getProgress } from '@/lib/ielts/passage3';
 import { normaliseTerm, roadmapVersion, subscribeRoadmap, type Context, type WordState } from '@/lib/roadmap/progress';
@@ -15,9 +16,12 @@ export function useRoadmapContext(): Context & { loading: boolean } {
       if (w.language !== 'en') continue;
       words.set(normaliseTerm(w.term), { inNotebook: true, practised: w.review_correct || w.repetitions > 0 });
     }
+    const now = Date.now();
+    const dueReviews = vocab.data?.filter((w) => w.language === 'en' && !isNewCard(w) && new Date(w.due_at).getTime() <= now).length;
     const p3Days = new Set(Object.values(getProgress().done).map((d) => d.at));
     return {
       notebook: vocab.data ? (term: string) => words.get(normaliseTerm(term)) ?? { inNotebook: false, practised: false } : undefined,
+      dueReviews,
       p3Days,
       loading: vocab.isPending,
     };

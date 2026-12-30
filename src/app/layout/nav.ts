@@ -28,22 +28,21 @@ export interface Section {
 }
 
 export const SECTIONS: Section[] = [
-  { id: 'home', label: 'Hôm nay', hint: 'Việc cần làm hôm nay trong lộ trình', to: '/dashboard', icon: Sun, match: ['/dashboard', '/onboarding', '/trac-nghiem', '/tfng', '/dich-hoi-thoai', '/dich-truyen', '/on-ngu-phap', '/on-tap-loi', '/on-tap-tuan', '/tu-noi', '/lap-luan', '/dat-cau-hoi', '/bai-doc'] },
+  { id: 'home', label: 'Hôm nay', hint: 'Việc cần làm hôm nay trong lộ trình', to: '/dashboard', icon: Sun, match: ['/dashboard', '/onboarding', '/bai-doc'] },
   { id: 'path', label: 'Lộ trình', hint: 'Lộ trình ngữ pháp và từ vựng tới IELTS 7.0', to: '/lo-trinh', icon: Map, match: ['/lo-trinh', '/chang'] },
   {
     // All exam practice in one place: IELTS Reading · Writing, grammar, free writing and its mistakes.
     id: 'practice',
     label: 'Luyện thi',
-    hint: 'Writing & Speaking · Ngữ pháp · Reading · Truyện tranh',
+    hint: 'Ngữ pháp · Writing & Speaking · Reading',
     to: '/cau-ngu-phap',
     icon: GraduationCap,
-    match: ['/on-writing', '/ielts', '/writing', '/cau-ngu-phap', '/cau-duc-lo', '/grammar', '/truyen', '/bai-tap', '/tieng-anh-cntt'],
+    match: ['/on-writing', '/ielts', '/cau-ngu-phap', '/cau-duc-lo', '/grammar', '/ngu-phap', '/hoi-thoai', '/bai-tap', '/tieng-anh-cntt'],
     tabs: [
       { to: '/cau-ngu-phap', label: 'Writing & Speaking', also: ['/cau-duc-lo'] },
       { to: '/on-writing', label: 'Ôn Writing' },
-      { to: '/grammar', label: 'Ngữ pháp & dịch câu' },
+      { to: '/grammar', label: 'Ngữ pháp', also: ['/ngu-phap', '/hoi-thoai'] },
       { to: '/ielts/reading', label: 'Reading', also: ['/ielts/passage3'] },
-      { to: '/truyen', label: 'Truyện tranh' },
       { to: '/bai-tap', label: 'Bài tập tổng hợp' },
       { to: '/tieng-anh-cntt', label: 'Tiếng Anh CNTT' },
     ],
@@ -65,18 +64,14 @@ export const SECTIONS: Section[] = [
   {
     id: 'progress',
     label: 'Tiến độ',
-    hint: 'Thống kê, trình độ, điểm yếu',
+    hint: 'Thống kê và từ hay quên',
     to: '/statistics',
     icon: LineChart,
-    match: ['/statistics', '/insights'],
-    tabs: [
-      { to: '/statistics', label: 'Thống kê' },
-      { to: '/insights', label: 'Điểm mạnh & yếu' },
-    ],
+    match: ['/statistics'],
   },
 ];
 
-/** The tab (page) of an area that a path belongs to: the longest matching prefix, so /writing/guided/x → Writing, not Viết tự do. */
+/** The tab (page) of an area that a path belongs to: the longest matching prefix, so /ielts/passage3/x → Reading. */
 export function tabFor(section: Section | undefined, pathname: string): SectionTab | undefined {
   const hits = (section?.tabs ?? []).flatMap((t) => [t.to, ...(t.also ?? [])].filter((p) => pathname === p || pathname.startsWith(`${p}/`)).map((p) => ({ t, len: p.length })));
   return hits.sort((a, b) => b.len - a.len)[0]?.t;
@@ -87,7 +82,7 @@ export function sectionFor(pathname: string): Section | undefined {
 }
 
 /** Pages where the learner is doing one task: no menu, nothing else competing for attention. */
-const FOCUS_ROUTES = ['/lo-trinh/kiem-tra', '/writing/new/:taskId', '/writing/guided/frame/:typeId', '/writing/guided/:promptId', '/ielts/:testId', '/vocabulary/practice', '/word-form-on-lai', '/writing-notebook/practice', '/grammar/:topicId', '/chang/:chapterId', '/ielts/passage3/:setId', '/ielts/passage3/edit/:key', '/truyen/:bookId/:chapterId', '/trac-nghiem/:date', '/tfng/:date', '/dich-hoi-thoai/:date', '/dich-truyen/:date', '/cau-duc-lo/:date', '/on-writing/:taskId'];
+const FOCUS_ROUTES = ['/lo-trinh/kiem-tra', '/ielts/:testId', '/vocabulary/practice', '/word-form-on-lai', '/writing-notebook/practice', '/grammar/:topicId', '/chang/:chapterId', '/ielts/passage3/:setId', '/ielts/passage3/edit/:key', '/cau-duc-lo/:date', '/ngu-phap/:date', '/hoi-thoai/:sceneId', '/on-writing/:taskId'];
 /** List pages whose path would otherwise look like a focus route (e.g. /ielts/reading vs /ielts/:testId). */
 const LIST_ROUTES = ['/ielts/reading', '/ielts/passage3'];
 export const isFocusRoute = (pathname: string) => !LIST_ROUTES.includes(pathname) && FOCUS_ROUTES.some((p) => matchPath(p, pathname));

@@ -277,7 +277,7 @@ function GoalBanner({ skill, attempts }: { skill: Skill; attempts: IeltsAttempt[
         </div>
       </div>
       <Button asChild variant="outline" className="shrink-0 bg-background">
-        <Link to="/insights">Xem điểm mạnh & yếu</Link>
+        <Link to="/statistics">Xem thống kê</Link>
       </Button>
     </div>
   );

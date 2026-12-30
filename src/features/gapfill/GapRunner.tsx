@@ -205,6 +205,7 @@ function Sentence({
   /** first-try result of each blank (what the colours of the answer show) */
   const [first, setFirst] = useState<boolean[] | null>(null);
   const [showLesson, setShowLesson] = useState(false);
+  const [hint, setHint] = useState(false);
   const inputs = useRef<(HTMLInputElement | null)[]>([]);
   const next = useRef<HTMLButtonElement | null>(null);
   const allOk = ok?.every(Boolean) ?? false;
@@ -320,6 +321,7 @@ function Sentence({
                       inputs.current[at] = el;
                     }}
                     value={typed}
+                    placeholder={hint ? w[0] : undefined}
                     readOnly={ok?.[i] === true}
                     aria-label={`Ô trống ${i + 1}${words[i]!.length > 1 ? `, từ ${k + 1}` : ''}`}
                     aria-invalid={good === false}
@@ -377,6 +379,19 @@ function Sentence({
           </Button>
         ) : (
           <div className="flex flex-wrap justify-end gap-2">
+            {!ok && (
+              <Button
+                type="button"
+                variant="ghost"
+                disabled={hint}
+                onClick={() => {
+                  setHint(true);
+                  focusSlot(Math.max(0, slots.findIndex((x) => !values[x.i]![x.k]!.trim())));
+                }}
+              >
+                Gợi ý chữ đầu
+              </Button>
+            )}
             {!ok && (
               <Button type="button" variant="ghost" onClick={() => check(true)}>
                 Chưa biết — xem đáp án

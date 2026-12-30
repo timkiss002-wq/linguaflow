@@ -1,0 +1,2 @@
+Lines of the conversations, spoken by the voice model Kokoro-82M (Apache 2.0, https://github.com/hexgrad/kokoro) through
+kokoro-onnx (MIT). They are computer voices, not recordings of people. Made by scripts/build-voices.py.

@@ -1,10 +1,11 @@
 import { Check, Clock, Play } from 'lucide-react';
-import type { ReactNode } from 'react';
+import { useState, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { PageHeader } from '@/components/PageHeader';
 import { Badge } from '@/components/ui/badge';
 import { useDone } from '@/features/exam1912/done';
 import { COMMON_MISTAKES, EXAM_TASKS, EXAM_TYPES, TASK1_ESSAYS, TASK2_ESSAYS, WARM_UP, examPrompt, examType, type ExamTask, type ReviewEssay } from '@/lib/exam1912';
+import { useSubmission, useSubmissions } from '@/features/writing/api';
 import { templateParts } from '@/lib/writing/guided';
 import { cn } from '@/lib/utils';
 
@@ -73,16 +74,58 @@ export default function WritingReviewPage() {
               ))}
             </ol>
           </details>
+          <SavedEssays />
           <p className="max-w-3xl text-xs text-muted-foreground">
             Bốn đề Task 2 lấy từ{' '}
             <a href="https://zim.vn/de-thi-ielts-writing-2026" target="_blank" rel="noreferrer" className="underline">
               bộ đề 2026 do ZIM tổng hợp
             </a>{' '}
-            (không phải đề IELTS công bố). Ba đề Task 1 là đề luyện của LinguaFlow, có sẵn hình. Bài tự viết được lưu vào mục Writing.
+            (không phải đề IELTS công bố). Ba đề Task 1 là đề luyện của LinguaFlow, có sẵn hình. Bài tự viết được lưu ở “Bài đã viết” trên trang này.
           </p>
         </div>
       </div>
     </>
+  );
+}
+
+/** Every essay saved so far, the ones from the old free-writing page included. */
+function SavedEssays() {
+  const list = (useSubmissions().data ?? []).filter((s) => s.language === 'en');
+  if (!list.length) return null;
+  return (
+    <details className="rounded-xl border bg-card p-4">
+      <summary className="cursor-pointer font-semibold">Bài đã viết ({list.length})</summary>
+      <ul className="mt-2 divide-y">
+        {list.map((s) => (
+          <li key={s.id} className="py-3">
+            <SavedEssay id={s.id} title={s.title} date={s.created_at} />
+          </li>
+        ))}
+      </ul>
+    </details>
+  );
+}
+
+/** The text itself is only loaded when it is opened. */
+function SavedEssay({ id, title, date }: { id: string; title: string; date: string }) {
+  const [open, setOpen] = useState(false);
+  return (
+    <details onToggle={(e) => setOpen(e.currentTarget.open)}>
+      <summary className="cursor-pointer text-sm">
+        <b>{title}</b> <span className="text-muted-foreground">· {new Date(date).toLocaleDateString('vi-VN')}</span>
+      </summary>
+      {open && <EssayText id={id} />}
+    </details>
+  );
+}
+
+function EssayText({ id }: { id: string }) {
+  const { data, isError } = useSubmission(id);
+  if (isError) return <p className="mt-2 text-sm text-destructive">Không tải được bài này. Đóng rồi mở lại để thử lần nữa.</p>;
+  return (
+    <p className="mt-2 max-w-3xl whitespace-pre-line text-sm leading-relaxed" lang="en">
+      {data ? data.body : 'Đang tải…'}
+    </p>
   );
 }
 

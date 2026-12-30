@@ -3,7 +3,7 @@ import { useParams } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
 import { PracticeShell } from '@/features/practice/PracticeShell';
 import { WriteRunner } from '@/features/practice/WriteRunner';
-import { todayKey } from '@/lib/roadmap/plan';
+import { LIGHT_FAMILIES, LIGHT_FROM, todayKey } from '@/lib/roadmap/plan';
 import { gapItems, writingWeek } from '@/lib/roadmap/writing';
 import { recordFirstTry } from '@/lib/wordform-srs';
 
@@ -22,7 +22,7 @@ export default function WordFormWeekPage() {
           ngoặc. Sai một chữ cái vẫn tính là sai — đó chính là điều cần luyện. Câu nào sai sẽ được lặp lại cho đến khi bạn điền đúng; câu sai ngay lần đầu còn quay lại sau theo lịch ôn ngắt quãng (mục “Ôn lại word form” ở trang Hôm nay).
         </>
       }
-      empty="Word form tuần có vào thứ Bảy (giai đoạn 1) hoặc thứ Năm (giai đoạn 2) của các tuần có Writing tuần."
+      empty="Dạng từ có vào thứ Tư của các tuần có Writing tuần."
     >
       {({ day, save }) => <Body week={day.week} date={date} started={started} onStart={() => setStarted(true)} save={save} />}
     </PracticeShell>
@@ -31,13 +31,19 @@ export default function WordFormWeekPage() {
 
 function Body({ week, date, started, onStart, save }: { week: number; date: string; started: boolean; onStart: () => void; save: (score: number, total: number, answers?: unknown, passed?: boolean) => void }) {
   const w = writingWeek(week);
-  const items = useMemo(() => (w ? gapItems(w) : []), [w]);
+  const [all, setAll] = useState(date < LIGHT_FROM);
+  // the lighter plan practises the first families of the week; the others are there for whoever wants more
+  const forms = useMemo(() => (w ? (all ? w.forms : w.forms.slice(0, LIGHT_FAMILIES)) : []), [w, all]);
+  const items = useMemo(() => {
+    const heads = new Set(forms.map((f) => f.head));
+    return w ? gapItems(w).filter((i) => heads.has(i.label ?? '')) : [];
+  }, [w, forms]);
   if (!w) return <p className="text-sm text-muted-foreground">Tuần này chưa có word form.</p>;
   if (started) return <WriteRunner key={date} items={items} mode="gap" heading={`Word form · ${w.title}`} onFinish={save} storageKey={`${date}:wordform-week`} repeatAllWrong onFirstTry={(item, _t, _r, ok) => recordFirstTry(week, item.key, ok, todayKey())} />;
   return (
     <div className="space-y-4">
       <p className="text-sm font-medium">
-        Chủ đề tuần {w.week}: {w.title} · {w.forms.length} họ từ · {items.length} câu
+        Chủ đề tuần {w.week}: {w.title} · {forms.length} họ từ · {items.length} câu
       </p>
       <div className="overflow-x-auto rounded-xl border bg-card">
         <table className="w-full text-sm" data-testid="families">
@@ -48,7 +54,7 @@ function Body({ week, date, started, onStart, save }: { week: number; date: stri
             </tr>
           </thead>
           <tbody className="divide-y">
-            {w.forms.map((f) => (
+            {forms.map((f) => (
               <tr key={f.head} className="align-top">
                 <td className="px-3 py-2 font-semibold" lang="en">
                   {f.head}
@@ -67,7 +73,14 @@ function Body({ week, date, started, onStart, save }: { week: number; date: stri
           </tbody>
         </table>
       </div>
-      <Button onClick={onStart}>Bắt đầu điền {items.length} câu</Button>
+      <div className="flex flex-wrap gap-2">
+        <Button onClick={onStart}>Bắt đầu điền {items.length} câu</Button>
+        {!all && w.forms.length > forms.length && (
+          <Button variant="ghost" onClick={() => setAll(true)}>
+            Học cả {w.forms.length} họ từ
+          </Button>
+        )}
+      </div>
     </div>
   );
 }

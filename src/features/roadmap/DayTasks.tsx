@@ -38,6 +38,7 @@ import { Button } from '@/components/ui/button';
 import { PosBadge } from '@/features/vocabulary/PosBadge';
 import { useDeleteWords, useImportWords, useRestoreWords, useVocabulary } from '@/features/vocabulary/api';
 import { topicById } from '@/lib/grammar/drills';
+import { wayById, wayOf } from '@/lib/grammar-ways';
 import { practiceOf } from '@/lib/practice/results';
 import { activeWordsOf, wordsOf, type Day, type Task, type TaskKind } from '@/lib/roadmap/plan';
 import { partLabel, partSpans } from '@/lib/roadmap/parts';
@@ -72,6 +73,8 @@ const ICON: Record<TaskKind, LucideIcon> = {
   argue: Scale,
   'week-mistakes': History,
   gapfill: LayoutList,
+  'grammar-ways': Languages,
+  'writing-step': PenLine,
   'reading-skill': BookOpen,
   'reading-part': BookOpen,
   'writing-frame': PenLine,
@@ -114,6 +117,8 @@ export const AREA: Record<TaskKind, string> = {
   argue: 'Writing · lập luận',
   'week-mistakes': 'Cuối tuần · ôn lỗi sai',
   gapfill: 'Writing & Speaking · câu đục lỗ',
+  'grammar-ways': 'Ngữ pháp',
+  'writing-step': 'Writing',
   'reading-skill': 'Reading',
   'reading-part': 'Reading',
   'writing-frame': 'Writing',
@@ -141,7 +146,7 @@ function toneOf(kind: TaskKind): Tone {
 }
 
 /** Tasks that only the exercise itself can tick (grammar ≥ 50 %, retest saved…). */
-const AUTO_ONLY: TaskKind[] = ['grammar-learn', 'grammar-drill', 'vocab-active', 'vocab-translate', 'grammar-fix', 'grammar-svo', 'wordform-week', 'writing-week', 'placement', 'retest', 'rest', 'grammar-mcq', 'reading-tfng', 'translate-dialogue', 'translate-story', 'grammar-weak', 'linking', 'questions', 'argue', 'week-mistakes', 'gapfill', 'reading-short'];
+const AUTO_ONLY: TaskKind[] = ['grammar-learn', 'grammar-drill', 'vocab-active', 'vocab-translate', 'grammar-fix', 'grammar-svo', 'wordform-week', 'writing-week', 'placement', 'retest', 'rest', 'grammar-mcq', 'reading-tfng', 'translate-dialogue', 'translate-story', 'grammar-weak', 'linking', 'questions', 'argue', 'week-mistakes', 'gapfill', 'grammar-ways', 'reading-short'];
 
 const PRACTICE_KINDS: TaskKind[] = ['vocab-translate', 'grammar-fix', 'grammar-svo', 'wordform-week', 'writing-week', 'grammar-mcq', 'reading-tfng', 'translate-dialogue', 'translate-story', 'grammar-weak', 'linking', 'questions', 'argue', 'gapfill', 'reading-short'];
 
@@ -193,6 +198,7 @@ export function TaskCard({ task, day, ctx, compact, showDate, emphasis, part }: 
           </p>
           <p className={cn('font-semibold leading-snug', done && !rest && 'text-muted-foreground')}>
             {task.title}
+            {task.kind === 'grammar-ways' && <span className="font-normal text-muted-foreground"> — {wayById(wayOf(day.date)).name}</span>}
             {topic && <span className="font-normal text-muted-foreground"> — {topic.title_vi}</span>}
           </p>
           {!compact && !(lock && !done) && <p className="mt-1 text-sm text-muted-foreground">{task.detail}</p>}

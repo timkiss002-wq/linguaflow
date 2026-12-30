@@ -1,6 +1,6 @@
 import { TOPICS, type QuizItem } from '@/lib/grammar/drills';
 import { GRAMMAR_TOPICS, type Mcq } from '@/lib/practice-daily';
-import { GRAMMAR_SEQUENCE, NEW_WORDS, TARGET, addDays, daysBetween, type PlanWord } from '@/lib/roadmap/plan';
+import { GRAMMAR_SEQUENCE, LIGHT_FROM, NEW_WORDS, TARGET, addDays, daysBetween, type PlanWord } from '@/lib/roadmap/plan';
 
 /**
  * The path to the target band as two chains of chapters, grammar and vocabulary, redesigned on 12/12/2026.
@@ -28,10 +28,10 @@ export interface PathChapter {
 }
 
 /** Evenly spread: chapter n of `total` is due n/total of the way from the start to `end`. */
-const dueDate = (n: number, total: number, end: string) => addDays(PATH_START, Math.round((daysBetween(PATH_START, end) * n) / total));
+const dueDate = (n: number, total: number, end: string, from = PATH_START) => addDays(from, Math.round((daysBetween(from, end) * n) / total));
 
-/** New words run out in mid January at 30 a day, so the vocabulary chapters are due by the end of that month. */
-const VOCAB_END = '2027-01-31';
+/** New words run out in early February at 15 a day. */
+const VOCAB_END = '2027-02-05';
 const GRAMMAR_END = addDays(MOCK_START, -1);
 
 export const GRAMMAR_CHAPTERS: PathChapter[] = GRAMMAR_SEQUENCE.map((topic, i) => ({
@@ -39,7 +39,8 @@ export const GRAMMAR_CHAPTERS: PathChapter[] = GRAMMAR_SEQUENCE.map((topic, i) =
   track: 'grammar',
   n: i + 1,
   title: TOPICS.find((t) => t.id === topic)?.title_vi ?? topic,
-  due: dueDate(i + 1, GRAMMAR_SEQUENCE.length, GRAMMAR_END),
+  // no chapter was passed before the lighter plan, so the dates count from there
+  due: dueDate(i + 1, GRAMMAR_SEQUENCE.length, GRAMMAR_END, LIGHT_FROM),
   topic,
 }));
 

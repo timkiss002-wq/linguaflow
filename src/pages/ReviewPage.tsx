@@ -17,6 +17,8 @@ import { PracticeSession } from '@/features/review/PracticeSession';
 import { buildReviewQueue, forecast } from '@/features/review/queue';
 import { ReviewSession, type Direction } from '@/features/review/ReviewSession';
 import { useVocabulary, type VocabWord } from '@/features/vocabulary/api';
+import { useWritingSentences } from '@/features/writingnotebook/api';
+import { buildRound } from '@/features/writingnotebook/logic';
 import { toUserMessage } from '@/lib/errors';
 import type { SrsMode } from '@/lib/srs/sm2';
 import { cn } from '@/lib/utils';
@@ -230,9 +232,32 @@ export default function ReviewPage() {
               </Card>
             </div>
           )}
+          {language === 'en' && <WritingCard />}
         </div>
       )}
     </>
+  );
+}
+
+/** Three phrases of the Writing notebook with every review, so the notebook is not a separate thing to remember. */
+function WritingCard() {
+  const list = useWritingSentences();
+  const next = buildRound(list.data ?? []);
+  if (!next.length) return null;
+  return (
+    <Card className="flex flex-wrap items-center justify-between gap-3 p-5">
+      <div className="min-w-0">
+        <h2 className="font-semibold">Kèm {next.length} cụm Writing</h2>
+        <p className="text-sm text-muted-foreground" lang="en">
+          {next.map((w) => w.phrase_en).join(' · ')}
+        </p>
+      </div>
+      <Button variant="outline" asChild>
+        <Link to="/writing-notebook/practice">
+          Luyện {next.length} cụm <ArrowRight />
+        </Link>
+      </Button>
+    </Card>
   );
 }
 

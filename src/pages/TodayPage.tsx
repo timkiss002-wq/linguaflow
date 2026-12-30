@@ -134,5 +134,5 @@ const GROUPS = [
 ] as const;
 
 const VOCAB_KINDS: TaskKind[] = ['vocab-new', 'vocab-review', 'vocab-active', 'vocab-translate', 'wordform-week', 'reading-short'];
-const GRAMMAR_KINDS: TaskKind[] = ['grammar-mcq', 'translate-dialogue', 'gapfill', 'grammar-weak'];
+const GRAMMAR_KINDS: TaskKind[] = ['grammar-mcq', 'translate-dialogue', 'gapfill', 'grammar-weak', 'grammar-ways'];
 const groupOf = (kind: TaskKind) => (VOCAB_KINDS.includes(kind) ? 'vocab' : GRAMMAR_KINDS.includes(kind) ? 'grammar' : 'other');

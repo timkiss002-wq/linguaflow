@@ -22,9 +22,9 @@ export type Phase = 0 | 1 | 2 | 3;
 
 export const PHASES: { id: Phase; name: string; short: string; from: string; to: string; goal: string }[] = [
   { id: 0, name: 'Khởi động', short: 'Khởi động', from: '2026-11-14', to: '2026-11-15', goal: 'Kiểm tra trình độ, làm quen lộ trình và sổ từ.' },
-  { id: 1, name: 'Giai đoạn 1 · Nền tảng', short: 'Nền tảng', from: '2026-11-16', to: '2027-01-10', goal: '16 chủ điểm ngữ pháp theo đúng thứ tự lỗi gốc → lỗi phức tạp, 30 từ mới mỗi ngày (từ 05/12), cuối tuần chỉ ôn lỗi sai. Mục tiêu: viết câu đúng, hết lỗi số nhiều, chia động từ, trật tự từ.' },
-  { id: 2, name: 'Giai đoạn 2 · Luyện tập', short: 'Luyện tập', from: '2027-01-11', to: '2027-03-07', goal: 'Thứ Hai – thứ Sáu: 30 từ mới, trắc nghiệm ngữ pháp + word form, dịch hội thoại, Writing luyện dịch; word form tuần vào thứ Tư. Cuối tuần ôn lỗi sai.' },
-  { id: 3, name: 'Giai đoạn 3 · Thi thử', short: 'Thi thử', from: '2027-03-08', to: '2027-04-15', goal: 'Giữ nhịp thứ Hai – thứ Sáu: trắc nghiệm ngữ pháp + word form, dịch hội thoại, Writing luyện dịch. Cuối tuần ôn lỗi sai.' },
+  { id: 1, name: 'Giai đoạn 1 · Nền tảng', short: 'Nền tảng', from: '2026-11-16', to: '2027-01-10', goal: '16 chủ điểm ngữ pháp theo đúng thứ tự lỗi gốc → lỗi phức tạp, 15 từ mới mỗi ngày (từ 30/12), điểm ngữ pháp sai được lặp lại. Mục tiêu: viết câu đúng, hết lỗi số nhiều, chia động từ, trật tự từ.' },
+  { id: 2, name: 'Giai đoạn 2 · Luyện tập', short: 'Luyện tập', from: '2027-01-11', to: '2027-03-07', goal: 'Mỗi ngày ôn thẻ từ và một bài ngữ pháp ngắn; thêm câu đục lỗ (T3), dạng từ (T4), Reading (T6), Ôn Writing (T7).' },
+  { id: 3, name: 'Giai đoạn 3 · Thi thử', short: 'Thi thử', from: '2027-03-08', to: '2027-04-15', goal: 'Giữ nhịp mỗi ngày: ôn thẻ từ, bài ngữ pháp ngắn, thêm một việc Reading, Writing hoặc dạng từ.' },
 ];
 
 /** Baseline from the placement test, for the comparison after each retest. */
@@ -57,6 +57,8 @@ export type TaskKind =
   | 'argue'
   | 'week-mistakes'
   | 'gapfill'
+  | 'grammar-ways'
+  | 'writing-step'
   | 'reading-skill'
   | 'reading-part'
   | 'writing-frame'
@@ -307,6 +309,16 @@ export const EXTRA_WORDS = { date: '2026-12-07', n: 30 };
 export const GAP_FROM = '2026-12-07';
 /** From this day grammar lessons are chapters passed by a test (lib/path), and earlier unfinished days are not owed. */
 export const CHAPTERS_FROM = '2026-12-12';
+/**
+ * The lighter plan of 30/12/2026, made from what was really used: card review and a few new words every day, a short grammar
+ * lesson (lib/grammar-ways) and at most one more task. What was left unfinished before this day is not owed any more.
+ */
+export const LIGHT_FROM = '2026-12-30';
+export const LIGHT_WORDS_PER_DAY = 15;
+/** gap-fill sentences of a day in the lighter plan */
+export const LIGHT_GAPS = 5;
+/** word families of the week's set practised in the lighter plan (the others stay as extra) */
+export const LIGHT_FAMILIES = 4;
 
 /** Short gap-fill sentences with the Advanced words (units 1–5), a few a day once those words start to be learned. */
 const SHORT_ITEMS = shortJson.items;
@@ -329,11 +341,11 @@ function build(): Day[] {
     const add = (kind: TaskKind, t: Omit<Task, 'id' | 'kind'>) => day.tasks.push({ id: `${date}:${kind}`, kind, ...t });
 
     const vocabNew = () => {
-      const k = date >= FRESH_START ? NEW_WORDS_PER_DAY : vocabPerDay(week.phase);
+      const k = date >= LIGHT_FROM ? LIGHT_WORDS_PER_DAY : date >= FRESH_START ? NEW_WORDS_PER_DAY : vocabPerDay(week.phase);
       if (!k || cursor >= NEW_WORDS.length) return;
       const to = Math.min(NEW_WORDS.length, cursor + k);
       const topics = [...new Set(NEW_WORDS.slice(cursor, to).map((w) => w.topic))].join(', ');
-      add('vocab-new', { title: `${to - cursor} từ thụ động · ${topics}`, detail: 'Chỉ cần nhận ra khi đọc: nhìn từ tiếng Anh nói được nghĩa trong 2–3 giây, ghi thêm 1–2 từ đồng nghĩa, nhìn đuôi từ biết là N / V / adj / adv. Thêm vào Sổ từ và ôn một lần là xong.', minutes: to - cursor > 20 ? 25 : 15, href: '/vocabulary', words: [cursor, to] });
+      add('vocab-new', { title: `${to - cursor} từ thụ động · ${topics}`, detail: 'Chỉ cần nhận ra khi đọc: nhìn từ tiếng Anh nói được nghĩa trong 2–3 giây, ghi thêm 1–2 từ đồng nghĩa, nhìn đuôi từ biết là N / V / adj / adv. Thêm vào Sổ từ và ôn một lần là xong.', minutes: date >= LIGHT_FROM ? 5 : to - cursor > 20 ? 25 : 15, href: '/vocabulary', words: [cursor, to] });
       cursor = to;
       // 07/12/2026: 30 Reading band 8+ nouns added on top of the day's words (the next 30 in NEW_WORDS)
       if (date === EXTRA_WORDS.date) {
@@ -441,6 +453,43 @@ function build(): Day[] {
         gated: true,
       });
     };
+    /** From 30/12/2026: about 35 minutes, 45 on the days with a second task. */
+    const lightDay = () => {
+      if (date >= TARGET) {
+        add('rest', { title: 'Ngày về đích', detail: 'Hôm nay không có bài.', minutes: 0 });
+        return;
+      }
+      const weekend = weekday === 0 || weekday === 6;
+      add('vocab-review', { title: 'Ôn thẻ từ đến hạn', detail: 'Ôn các từ đến hạn trong Sổ từ. Hết thẻ đến hạn thì việc này tự xong.', minutes: 20, href: '/review' });
+      if (!weekend) vocabNew();
+      add('grammar-ways', {
+        title: weekend ? 'Ngữ pháp · lặp lại điểm còn sai' : 'Ngữ pháp mỗi ngày',
+        detail: weekend
+          ? 'Chỉ có bài khi còn điểm ngữ pháp làm sai. Không còn điểm nào thì việc này tự xong.'
+          : 'Điểm còn sai được lặp lại trước, rồi mới đến điểm mới. Mỗi ngày một cách học: thẻ câu, bắt lỗi, hội thoại.',
+        minutes: weekend || [2, 3, 5].includes(weekday) ? 5 : 8,
+        href: `/ngu-phap/${date}`,
+      });
+      if (weekday === 2)
+        add('gapfill', {
+          title: `Câu đục lỗ Writing & Speaking · ${LIGHT_GAPS} câu`,
+          detail: 'Dịch Việt → Anh bằng cách điền vào khung câu. Bí thì bấm “Gợi ý chữ đầu”.',
+          minutes: 15,
+          href: `/cau-duc-lo/${date}`,
+          gap: { review: false },
+          gated: true,
+        });
+      if (weekday === 3 && WRITING_WEEK_NUMBERS.has(week.n))
+        add('wordform-week', {
+          title: `Dạng từ · ${writingTitle(week.n)}`,
+          detail: `Xem ${LIGHT_FAMILIES} họ từ, rồi điền đúng dạng từ vào câu. Câu sai làm lại đến khi đúng.`,
+          minutes: 15,
+          href: `/word-form/${date}`,
+          gated: true,
+        });
+      if (weekday === 5) add('reading-part', { title: 'Reading · một bài', detail: 'Chọn một passage chưa làm, xem giải thích các câu sai rồi đánh dấu đã xong.', minutes: 20, href: '/ielts/reading?format=part&status=todo' });
+      if (weekday === 6) add('writing-step', { title: 'Ôn Writing · một bước', detail: 'Làm tiếp một bước ở trang Ôn Writing (15–55 phút tùy bước), rồi đánh dấu đã xong.', minutes: 30, href: '/on-writing' });
+    };
     /** The daily work kept from 05/12/2026; from 07/12 Writing and Speaking are the gap-fill sentences. */
     const simpleDay = () => {
       if (date === EXAM_DAY) {
@@ -451,6 +500,10 @@ function build(): Day[] {
       if (light) {
         day.note = 'Ngày nhẹ (Tết)';
         add('rest', { title: 'Nghỉ Tết', detail: 'Hôm nay không có bài. Nghỉ ngơi là một phần của lộ trình.', minutes: 0 });
+        return;
+      }
+      if (date >= LIGHT_FROM) {
+        lightDay();
         return;
       }
       // Saturday and Sunday: no new lessons, only the review of the week's mistakes (and what is owed, shown first).

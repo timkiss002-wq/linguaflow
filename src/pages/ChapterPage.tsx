@@ -6,6 +6,8 @@ import { Button } from '@/components/ui/button';
 import { McqRunner } from '@/features/daily/McqRunner';
 import { TRACKS } from '@/features/path/PathPanel';
 import { TEST_PASS, chapterById, saveTest, testItems, trackState, type PathChapter } from '@/lib/path';
+import { POINTS } from '@/lib/grammar-ways';
+import { todayKey } from '@/lib/roadmap/plan';
 import { useSpeech } from '@/features/audio/useSpeech';
 
 /** /chang/:chapterId — one chapter of a track: what to study, then the test that opens the next chapter. */
@@ -85,10 +87,17 @@ function Chapter({ chapter }: { chapter: PathChapter }) {
           {chapter.topic ? (
             <section className="rounded-xl border bg-card p-4">
               <h2 className="font-semibold">1. Học bài</h2>
-              <p className="mt-1 text-sm text-muted-foreground">Lý thuyết, công thức, lỗi hay gặp, câu nhận diện và 8 câu dịch.</p>
+              <p className="mt-1 text-sm text-muted-foreground">Ba điểm của chương được học dần trong bài ngữ pháp mỗi ngày:</p>
+              <ul className="mt-2 list-disc space-y-1 pl-5 text-sm">
+                {POINTS.filter((p) => p.topic === chapter.topic).map((p) => (
+                  <li key={p.id}>
+                    <b>{p.name}.</b> {p.rule}
+                  </li>
+                ))}
+              </ul>
               <Button asChild variant="outline" className="mt-3">
-                <Link to={`/grammar/${chapter.topic}`}>
-                  <BookOpen aria-hidden /> Mở bài học
+                <Link to={`/ngu-phap/${todayKey()}`}>
+                  <BookOpen aria-hidden /> Học bài hôm nay
                 </Link>
               </Button>
             </section>
@@ -113,7 +122,7 @@ function WordList({ chapter }: { chapter: PathChapter }) {
   return (
     <section className="rounded-xl border bg-card p-4">
       <h2 className="font-semibold">1. Học {chapter.words!.length} từ</h2>
-      <p className="mt-1 text-sm text-muted-foreground">Vẫn học 30 từ mỗi ngày như trong kế hoạch. Bấm vào từ để nghe.</p>
+      <p className="mt-1 text-sm text-muted-foreground">Học 15 từ mỗi ngày như trong kế hoạch. Bấm vào từ để nghe.</p>
       <details className="mt-3">
         <summary className="cursor-pointer text-sm font-medium text-primary">Xem danh sách từ của chương</summary>
         <ul className="mt-2 grid gap-x-4 sm:grid-cols-2">

@@ -386,7 +386,7 @@ function Diagnosis({ findings }: { findings: Finding[] }) {
             )}
             <span>{f.text}</span>
             {f.tag && TAGS[f.tag] && inRouter && (
-              <Link to={`/on-ngu-phap/${f.tag}`} className="text-xs font-medium text-primary underline-offset-2 hover:underline">
+              <Link to="/grammar" className="text-xs font-medium text-primary underline-offset-2 hover:underline">
                 Ôn lại →
               </Link>
             )}
