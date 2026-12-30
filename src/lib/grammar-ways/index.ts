@@ -70,6 +70,8 @@ export interface Scene {
   voice: 'female' | 'male';
   intro: string;
   turns: Turn[];
+  /** sentence patterns worth keeping, each with the sentence of the talk and one for another topic */
+  patterns: { form: string; use: string; said: string; more: string }[];
   end: string;
   endVi: string;
 }
@@ -236,6 +238,16 @@ export function wayStats(s: WaysStore): WayStat[] {
 
 /** Tuesday, Wednesday and Friday have a second task. */
 const sizeOf = (date: string) => ([2, 3, 5].includes(toDate(date).getDay()) ? PER_SHORT_DAY : PER_DAY);
+
+/** The conversations finished so far, the latest first, each once. */
+export function heardScenes(s: WaysStore): { scene: Scene; date: string }[] {
+  const out = new Map<string, { scene: Scene; date: string }>();
+  for (const [date, d] of sorted(s).reverse()) {
+    const scene = sceneById(d.scene);
+    if (scene && !out.has(scene.id) && isFinished(d)) out.set(scene.id, { scene, date });
+  }
+  return [...out.values()];
+}
 
 /** The conversation heard least often; among those, the one with the most points that are still wrong or due. */
 function chooseScene(s: WaysStore, wrong: string[], due: string[]): Scene {

@@ -6,6 +6,7 @@
 //   R người kia nhắc lại câu đúng một cách tự nhiên khi bạn chọn chỗ sai
 //   K cụm từ nên nhớ = nghĩa ; …
 // E câu kết của người kia | nghĩa
+// S cấu trúc hay | khi nào dùng | câu trong đoạn hội thoại | ví dụ khác cho bài nói
 # cafe-old-friend | cafe | Người mình nể | Linh | female | Lâu rồi mới gặp Linh. Cô ấy đã gọi sẵn cho bạn một ly latte.
 T relative/who-which
 P Hey, long time no see! I got you a latte. So, who was that guy you were talking to outside?
@@ -50,6 +51,10 @@ MV Mình nghĩ là có. Cậu ấy đang tổ chức một sự kiện nhỏ ở
 R Two or three more volunteers? Count me in!
 K why don't we = hay là mình ; catch up = gặp gỡ, kể chuyện cho nhau
 E Sounds like a plan! Drink your latte before it gets cold. | Chốt nhé! Uống latte đi kẻo nguội.
+S What I like most is that + câu | nhấn mạnh điều mình thích nhất | What I like most is that he never shows off. | What I like most is that the city never sleeps.
+S someone I (really) + động từ | tả người bằng mệnh đề quan hệ, bỏ được who | he's someone I really look up to. | She's someone I can always count on.
+S used to + V … Now, … | kể trước đây khác, giờ đã thay đổi | I used to spend all my free time on my phone, you know. | I used to hate cooking. Now, I cook every weekend.
+S Why don't we + V? | rủ rê một cách tự nhiên | Why don't we go together and catch up afterwards? | Why don't we try that new sushi place?
 # market-dinner | supermarket | Mua đồ nấu bữa tối | Nam | male | Tối nay bạn và Nam nấu ăn đãi cả nhóm. Hai người vừa lấy xe đẩy.
 T future/going-to
 P Okay, we've got one hour. What's the plan for tonight?
@@ -94,6 +99,10 @@ MV Kem nhé? À khoan. Anh họ mình là thợ làm bánh, làm ở tiệm bán
 R Your cousin is a pastry chef? Why didn't you tell me earlier!
 K how about = … thì sao ; ask nicely = xin khéo
 E Best idea ever. Let's pay before the queue gets longer. | Ý hay nhất hôm nay. Mình ra trả tiền trước khi hàng dài thêm.
+S I'd rather + V + than … | nói mình thích cái này hơn cái kia | I'd rather buy local food than something that travelled halfway around the world. | I'd rather watch films at home than go to a noisy cinema.
+S Let's not + V | đề nghị đừng làm gì | let's not go over our budget. | Let's not talk about exams tonight.
+S How about + danh từ / V-ing? | gợi ý một ý tưởng | How about ice cream? | How about taking the train instead?
+S …, if that's okay with you | nhờ vả cho lịch sự | You can take care of the salad, if that's okay with you. | I'd like to sit by the window, if that's okay with you.
 # park-trip | park | Kể chuyến đi chơi | Linh | female | Bạn và Linh ngồi ghế đá trong công viên, buổi chiều trời mát.
 T past-simple/ed-irregular
 P You look so relaxed! How was your trip?
@@ -138,6 +147,10 @@ MV Quay lại ngay luôn! Nếu có nhiều tiền hơn, hè nào mình cũng đ
 R If you had more money, you'd live there, wouldn't you?
 K in a heartbeat = ngay lập tức, không cần nghĩ ; what matters most is = điều quan trọng nhất là
 E Then take me with you next time! | Vậy lần sau rủ mình đi cùng nhé!
+S one of the most + tính từ + danh từ số nhiều + I've ever … | kể trải nghiệm đáng nhớ, rất hợp Part 2 | It was one of the most beautiful things I've ever seen. | It was one of the most memorable trips I've ever had.
+S It turned out to be … | kể điều bất ngờ, khác với mình nghĩ | It turned out to be the best part of the day. | It turned out to be a really good film.
+S What matters most is … | nêu điều quan trọng nhất | what matters most is who you're with, not where you go. | What matters most is how you feel about your job.
+S If I had …, I'd … | tưởng tượng một điều không có thật | If I had more money, I'd go every summer. | If I had more free time, I'd learn to play the guitar.
 # cafe-exams | cafe | Than thở mùa thi | Mai | female | Quán cafe mùa thi. Mai gấp laptop lại và thở dài.
 T present-simple/habit
 P Ugh, I'm so tired. How do you stay calm during exam season?
@@ -182,6 +195,10 @@ MV Có gì đâu! Nhưng cậu đã hỏi thì giảng cho mình chương cuối
 R I can explain the last chapter? Easy, I love that one!
 K don't mention it = có gì đâu ; get my head around = hiểu nổi
 E Deal! And the next coffee is on me. | Chốt! Ly cà phê sau mình mời.
+S It helps me + V | nói lợi ích của một việc | It helps me clear my head. | Music helps me relax after a long day.
+S Not as well as I'd hoped | trả lời khi kết quả không như ý | Not as well as I'd hoped. | How was the interview? Not as well as I'd hoped.
+S I should have + V3 | nói điều đáng lẽ nên làm | I should have started earlier, but you live and learn, right? | I should have booked the tickets in advance.
+S If we …, we'll … | động viên, nói điều có thể xảy ra | If we work together, we'll get through it. | If we leave now, we'll catch the last bus.
 # market-staff | supermarket | Hỏi nhân viên siêu thị | David | male | Bạn đang tìm quà cho mẹ nhưng không thấy kệ nào. Một nhân viên bước tới.
 T present-simple/do-question
 P Hi there! You look a bit lost. Can I help you?
@@ -226,6 +243,10 @@ MV Ôi, mình không mang. Mình quên béng mất. Cho mình xin một túi gi�
 R You didn't bring one? No worries, here you go.
 K slip my mind = quên béng mất ; could I get = cho mình xin
 E Here you go. I hope your mum loves it! | Của bạn đây. Mong là mẹ bạn sẽ thích!
+S one of those people who + động từ số nhiều | tả kiểu người | she's one of those people who drink tea all day long. | He's one of those people who never get angry.
+S such a + tính từ + danh từ | nhấn mạnh, khen | it comes in such a pretty wooden box. | It was such a relaxing weekend.
+S Could I get …, please? | xin hoặc gọi món lịch sự | Could I get a paper bag, please? | Could I get an iced latte, please?
+S I thought + quá khứ đơn | nói điều mình tưởng | I thought it was a bit cheaper last month. | I thought the museum closed at five.
 # park-films | park | Tán gẫu về phim | Nam | male | Bạn và Nam đi dạo trong công viên sau buổi chiếu phim.
 T comparison/as-as
 P So, be honest. What did you think of the film?
@@ -270,6 +291,10 @@ MV Tính mình vào nhé! Làm ở nhà mình đi. Mỗi người mang một mó
 R Everyone brings a snack? I'm bringing popcorn!
 K count me in = tính mình vào ; take turns = thay phiên nhau ; what do you say = cậu thấy sao
 E I'm in! But no romantic comedies, please. | Mình tham gia! Nhưng làm ơn đừng phim hài lãng mạn.
+S not as + tính từ + as … | so sánh không bằng | it wasn't as good as the first one. | Online classes are not as interesting as real ones.
+S A, while B | đặt hai điều trái nhau cạnh nhau | I'm into science fiction, while she prefers romantic comedies | My brother loves the city, while I prefer the countryside.
+S If I had to pick, I'd say … | trả lời câu hỏi "thích nhất" | If I had to pick, I'd say Coco. | If I had to pick, I'd say autumn.
+S Nothing beats + danh từ | nói cái gì là nhất | nothing beats the big screen, you know. | Nothing beats a bowl of pho on a cold morning.
 # cafe-plans | cafe | Chuyện tương lai | Linh | female | Linh vừa có việc làm thêm mới và muốn nghe kế hoạch của bạn.
 T verb-patterns/to-v
 P Guess what? I got the job! What about you, any plans after graduation?
@@ -314,6 +339,10 @@ MV Không đời nào! Khi đến nơi, tuần nào mình cũng gọi cho cậu.
 R When you get there, call me first, okay?
 K no way = không đời nào ; no excuses = không viện cớ
 E Deal! I'll start saving money today. | Chốt! Mình bắt đầu tiết kiệm từ hôm nay.
+S As for me, … | chuyển sang nói về mình | As for me, I've decided to apply for a scholarship. | As for me, I prefer working in a team.
+S I'd rather + V + than … | thà làm cái này còn hơn | I'd rather give it a shot than do nothing. | I'd rather walk than wait for the bus.
+S Unless I …, I won't … | nói điều kiện bắt buộc | Unless I practise every day, I won't get the score I need. | Unless I write things down, I won't remember them.
+S regret (not) + V-ing | nói về sự hối tiếc | I don't want to look back and regret not trying. | I don't regret buying this laptop at all.
 # market-surprise | supermarket | Chuẩn bị tiệc bất ngờ | Mai | female | Bạn và Mai đi mua đồ làm sinh nhật bất ngờ cho Nam.
 T agreement/third-s
 P Okay, party time! What does Nam like?
@@ -358,6 +387,10 @@ MV Ôi, đừng nhắc nữa! Nếu mình xem lại ngày thì đã không đế
 R If you'd checked the date, we wouldn't have this funny story!
 K don't remind me = đừng nhắc nữa ; turn up = đến, xuất hiện ; feel bad about = áy náy về
 E Ha, it's fine! Come on, let's get those balloons. | Ha, không sao! Đi nào, lấy bóng bay thôi.
+S I was thinking of + V-ing | đưa ý kiến nhẹ nhàng | I was thinking of keeping it simple. | I was thinking of taking a short trip.
+S …, so he won't be back until + giờ | mãi đến lúc nào mới | so he won't be back until seven. | The shop won't open until nine.
+S Otherwise, … | nếu không thì sẽ sao | Otherwise it'll melt in this heat. | I set two alarms. Otherwise I'd miss the bus.
+S If I'd + V3, I wouldn't have + V3 | nói tiếc một chuyện đã qua | If I'd checked the date, I wouldn't have turned up a day late. | If I'd left earlier, I wouldn't have missed the train.
 # park-city | park | Sống ở thành phố | David | male | David là bạn nước ngoài mới sang Hà Nội. Hai người đi dạo quanh hồ.
 T present-perfect/since-for
 P This lake is beautiful! Have you always lived here?
@@ -402,3 +435,7 @@ MV Giao thông, không nghi ngờ gì. Số xe máy giờ cao điểm thật đi
 R The number of motorbikes is crazy! I was scared to cross the road.
 K without a doubt = không nghi ngờ gì ; rush hour = giờ cao điểm ; I wish = ước gì
 E Then teach me how to cross the road first! | Vậy dạy mình cách qua đường trước đã!
+S I've + V3 … since … | nói một việc kéo dài đến nay | I've lived in Hanoi since I was a kid | I've studied English since primary school.
+S Although …, there's always … | nêu mặt trái rồi khen | Although it gets crowded, there's always something new to try. | Although it's small, there's always a nice atmosphere.
+S not as much as before | so với trước đây | Not as much as before, I'm afraid. | I still play football, but not as much as before.
+S I wish + would / quá khứ | nói điều mình mong khác đi | I wish more people would take the bus. | I wish I had more time to read.

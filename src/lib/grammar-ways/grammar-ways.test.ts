@@ -42,6 +42,7 @@ describe('conversations', () => {
     for (const x of SCENES) {
       expect(x.turns.length, x.id).toBeGreaterThanOrEqual(6);
       expect(new Set(x.turns.map((t) => t.point)).size, x.id).toBe(x.turns.length);
+      expect(x.patterns.length, x.id).toBeGreaterThanOrEqual(4);
       for (const t of x.turns) {
         expect(answerOf(t).split(' ').length, answerOf(t)).toBeGreaterThanOrEqual(15);
         expect(normalise(t.right), t.right).not.toBe(normalise(t.wrong));

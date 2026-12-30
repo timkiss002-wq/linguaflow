@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button';
 import { answerOf, type Scene, type Turn } from '@/lib/grammar-ways';
 import { cn } from '@/lib/utils';
 import { ScenePicture } from './ScenePicture';
+import { SceneSummary } from './SceneSummary';
 import { useConversation } from './useConversation';
 
 /** choose: pick the words of your answer · repeat: hear it and say it aloud */
@@ -209,8 +210,8 @@ function Mine({ turn, vi, now }: { turn: Turn; vi: boolean; now?: boolean }) {
   );
 }
 
-/** After the talk: the phrases to keep, and the whole answer of each turn to hear again. No numbers. */
-export function SceneEnd({ scene, again }: { scene: Scene; again: number }) {
+/** After the talk: the whole of it to hear again, then what to keep from it. No numbers. */
+export function SceneEnd({ scene, slips, title, kept = true }: { scene: Scene; slips: string[]; title?: string; kept?: boolean }) {
   const sound = useConversation(scene.place, scene.voice);
   const run = useRef(0);
   const [playing, setPlaying] = useState(false);
@@ -231,29 +232,28 @@ export function SceneEnd({ scene, again }: { scene: Scene; again: number }) {
     sound.hush();
     setPlaying(false);
   };
-  useEffect(() => () => void run.current++, []);
+  useEffect(() => {
+    // the talk ends far down the page; its summary starts at the top
+    try {
+      window.scrollTo(0, 0);
+    } catch {
+      /* not in tests */
+    }
+    return () => void run.current++;
+  }, []);
   return (
-    <div className="space-y-4">
+    <div className="space-y-7">
       <div className="grid gap-5 sm:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] sm:items-center">
         <ScenePicture place={scene.place} who={scene.who} speaker={sound.speaker} className="rounded-xl border" />
         <div className="space-y-3">
-          <p className="text-lg font-semibold">Bạn vừa trò chuyện xong với {scene.who}</p>
-          <p className="text-sm text-muted-foreground">{again ? 'Vài cách nói sẽ quay lại trong những bài sau để bạn quen hơn.' : 'Nghe lại cả đoạn một lần cho nhớ nhé.'}</p>
+          <p className="text-lg font-semibold">{title ?? `Bạn vừa trò chuyện xong với ${scene.who}`}</p>
+          <p className="text-sm text-muted-foreground">{slips.length && kept ? 'Vài cách nói sẽ quay lại trong những bài sau để bạn quen hơn.' : 'Nghe lại cả đoạn một lần cho nhớ nhé.'}</p>
           <Button variant="outline" onClick={() => (playing ? stop() : void playAll())}>
             {playing ? <VolumeX /> : <Play />} {playing ? 'Dừng' : 'Nghe lại cả đoạn'}
           </Button>
         </div>
       </div>
-      <div>
-        <h2 className="mb-2 font-semibold">Cụm từ mang theo khi nói</h2>
-        <ul className="grid gap-x-6 gap-y-1.5 text-sm sm:grid-cols-2">
-          {scene.turns.flatMap((t) => t.phrases).map(([en, m]) => (
-            <li key={en}>
-              <b lang="en">{en}</b> <span className="text-muted-foreground">· {m}</span>
-            </li>
-          ))}
-        </ul>
-      </div>
+      <SceneSummary scene={scene} slips={slips} onPlay={(text) => (stop(), void sound.say('me', text))} />
     </div>
   );
 }

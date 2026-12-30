@@ -96,7 +96,7 @@ function Result({ day, date }: { day: DayRecord; date: string }) {
   if (scene)
     return (
       <section className="space-y-5 rounded-2xl border bg-card p-6 shadow-soft" data-testid="grammar-day-result">
-        <SceneEnd scene={scene} again={wrong.length} />
+        <SceneEnd scene={scene} slips={items.filter((i) => day.first[i.key] === false).map((i) => i.point.id)} />
         <Button asChild>
           <Link to="/dashboard">Về Hôm nay</Link>
         </Button>

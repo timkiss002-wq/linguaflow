@@ -151,6 +151,32 @@
      ]
     }
    ],
+   "patterns": [
+    {
+     "form": "What I like most is that + câu",
+     "use": "nhấn mạnh điều mình thích nhất",
+     "said": "What I like most is that he never shows off.",
+     "more": "What I like most is that the city never sleeps."
+    },
+    {
+     "form": "someone I (really) + động từ",
+     "use": "tả người bằng mệnh đề quan hệ, bỏ được who",
+     "said": "he's someone I really look up to.",
+     "more": "She's someone I can always count on."
+    },
+    {
+     "form": "used to + V … Now, …",
+     "use": "kể trước đây khác, giờ đã thay đổi",
+     "said": "I used to spend all my free time on my phone, you know.",
+     "more": "I used to hate cooking. Now, I cook every weekend."
+    },
+    {
+     "form": "Why don't we + V?",
+     "use": "rủ rê một cách tự nhiên",
+     "said": "Why don't we go together and catch up afterwards?",
+     "more": "Why don't we try that new sushi place?"
+    }
+   ],
    "end": "Sounds like a plan! Drink your latte before it gets cold.",
    "endVi": "Chốt nhé! Uống latte đi kẻo nguội."
   },
@@ -293,6 +319,32 @@
      ]
     }
    ],
+   "patterns": [
+    {
+     "form": "I'd rather + V + than …",
+     "use": "nói mình thích cái này hơn cái kia",
+     "said": "I'd rather buy local food than something that travelled halfway around the world.",
+     "more": "I'd rather watch films at home than go to a noisy cinema."
+    },
+    {
+     "form": "Let's not + V",
+     "use": "đề nghị đừng làm gì",
+     "said": "let's not go over our budget.",
+     "more": "Let's not talk about exams tonight."
+    },
+    {
+     "form": "How about + danh từ / V-ing?",
+     "use": "gợi ý một ý tưởng",
+     "said": "How about ice cream?",
+     "more": "How about taking the train instead?"
+    },
+    {
+     "form": "…, if that's okay with you",
+     "use": "nhờ vả cho lịch sự",
+     "said": "You can take care of the salad, if that's okay with you.",
+     "more": "I'd like to sit by the window, if that's okay with you."
+    }
+   ],
    "end": "Best idea ever. Let's pay before the queue gets longer.",
    "endVi": "Ý hay nhất hôm nay. Mình ra trả tiền trước khi hàng dài thêm."
   },
@@ -433,6 +485,32 @@
        "điều quan trọng nhất là"
       ]
      ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "one of the most + tính từ + danh từ số nhiều + I've ever …",
+     "use": "kể trải nghiệm đáng nhớ, rất hợp Part 2",
+     "said": "It was one of the most beautiful things I've ever seen.",
+     "more": "It was one of the most memorable trips I've ever had."
+    },
+    {
+     "form": "It turned out to be …",
+     "use": "kể điều bất ngờ, khác với mình nghĩ",
+     "said": "It turned out to be the best part of the day.",
+     "more": "It turned out to be a really good film."
+    },
+    {
+     "form": "What matters most is …",
+     "use": "nêu điều quan trọng nhất",
+     "said": "what matters most is who you're with, not where you go.",
+     "more": "What matters most is how you feel about your job."
+    },
+    {
+     "form": "If I had …, I'd …",
+     "use": "tưởng tượng một điều không có thật",
+     "said": "If I had more money, I'd go every summer.",
+     "more": "If I had more free time, I'd learn to play the guitar."
     }
    ],
    "end": "Then take me with you next time!",
@@ -585,6 +663,32 @@
      ]
     }
    ],
+   "patterns": [
+    {
+     "form": "It helps me + V",
+     "use": "nói lợi ích của một việc",
+     "said": "It helps me clear my head.",
+     "more": "Music helps me relax after a long day."
+    },
+    {
+     "form": "Not as well as I'd hoped",
+     "use": "trả lời khi kết quả không như ý",
+     "said": "Not as well as I'd hoped.",
+     "more": "How was the interview? Not as well as I'd hoped."
+    },
+    {
+     "form": "I should have + V3",
+     "use": "nói điều đáng lẽ nên làm",
+     "said": "I should have started earlier, but you live and learn, right?",
+     "more": "I should have booked the tickets in advance."
+    },
+    {
+     "form": "If we …, we'll …",
+     "use": "động viên, nói điều có thể xảy ra",
+     "said": "If we work together, we'll get through it.",
+     "more": "If we leave now, we'll catch the last bus."
+    }
+   ],
    "end": "Deal! And the next coffee is on me.",
    "endVi": "Chốt! Ly cà phê sau mình mời."
   },
@@ -725,6 +829,32 @@
        "cho mình xin"
       ]
      ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "one of those people who + động từ số nhiều",
+     "use": "tả kiểu người",
+     "said": "she's one of those people who drink tea all day long.",
+     "more": "He's one of those people who never get angry."
+    },
+    {
+     "form": "such a + tính từ + danh từ",
+     "use": "nhấn mạnh, khen",
+     "said": "it comes in such a pretty wooden box.",
+     "more": "It was such a relaxing weekend."
+    },
+    {
+     "form": "Could I get …, please?",
+     "use": "xin hoặc gọi món lịch sự",
+     "said": "Could I get a paper bag, please?",
+     "more": "Could I get an iced latte, please?"
+    },
+    {
+     "form": "I thought + quá khứ đơn",
+     "use": "nói điều mình tưởng",
+     "said": "I thought it was a bit cheaper last month.",
+     "more": "I thought the museum closed at five."
     }
    ],
    "end": "Here you go. I hope your mum loves it!",
@@ -871,6 +1001,32 @@
        "cậu thấy sao"
       ]
      ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "not as + tính từ + as …",
+     "use": "so sánh không bằng",
+     "said": "it wasn't as good as the first one.",
+     "more": "Online classes are not as interesting as real ones."
+    },
+    {
+     "form": "A, while B",
+     "use": "đặt hai điều trái nhau cạnh nhau",
+     "said": "I'm into science fiction, while she prefers romantic comedies",
+     "more": "My brother loves the city, while I prefer the countryside."
+    },
+    {
+     "form": "If I had to pick, I'd say …",
+     "use": "trả lời câu hỏi \"thích nhất\"",
+     "said": "If I had to pick, I'd say Coco.",
+     "more": "If I had to pick, I'd say autumn."
+    },
+    {
+     "form": "Nothing beats + danh từ",
+     "use": "nói cái gì là nhất",
+     "said": "nothing beats the big screen, you know.",
+     "more": "Nothing beats a bowl of pho on a cold morning."
     }
    ],
    "end": "I'm in! But no romantic comedies, please.",
@@ -1023,6 +1179,32 @@
      ]
     }
    ],
+   "patterns": [
+    {
+     "form": "As for me, …",
+     "use": "chuyển sang nói về mình",
+     "said": "As for me, I've decided to apply for a scholarship.",
+     "more": "As for me, I prefer working in a team."
+    },
+    {
+     "form": "I'd rather + V + than …",
+     "use": "thà làm cái này còn hơn",
+     "said": "I'd rather give it a shot than do nothing.",
+     "more": "I'd rather walk than wait for the bus."
+    },
+    {
+     "form": "Unless I …, I won't …",
+     "use": "nói điều kiện bắt buộc",
+     "said": "Unless I practise every day, I won't get the score I need.",
+     "more": "Unless I write things down, I won't remember them."
+    },
+    {
+     "form": "regret (not) + V-ing",
+     "use": "nói về sự hối tiếc",
+     "said": "I don't want to look back and regret not trying.",
+     "more": "I don't regret buying this laptop at all."
+    }
+   ],
    "end": "Deal! I'll start saving money today.",
    "endVi": "Chốt! Mình bắt đầu tiết kiệm từ hôm nay."
   },
@@ -1165,6 +1347,32 @@
      ]
     }
    ],
+   "patterns": [
+    {
+     "form": "I was thinking of + V-ing",
+     "use": "đưa ý kiến nhẹ nhàng",
+     "said": "I was thinking of keeping it simple.",
+     "more": "I was thinking of taking a short trip."
+    },
+    {
+     "form": "…, so he won't be back until + giờ",
+     "use": "mãi đến lúc nào mới",
+     "said": "so he won't be back until seven.",
+     "more": "The shop won't open until nine."
+    },
+    {
+     "form": "Otherwise, …",
+     "use": "nếu không thì sẽ sao",
+     "said": "Otherwise it'll melt in this heat.",
+     "more": "I set two alarms. Otherwise I'd miss the bus."
+    },
+    {
+     "form": "If I'd + V3, I wouldn't have + V3",
+     "use": "nói tiếc một chuyện đã qua",
+     "said": "If I'd checked the date, I wouldn't have turned up a day late.",
+     "more": "If I'd left earlier, I wouldn't have missed the train."
+    }
+   ],
    "end": "Ha, it's fine! Come on, let's get those balloons.",
    "endVi": "Ha, không sao! Đi nào, lấy bóng bay thôi."
   },
@@ -1305,6 +1513,32 @@
        "ước gì"
       ]
      ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "I've + V3 … since …",
+     "use": "nói một việc kéo dài đến nay",
+     "said": "I've lived in Hanoi since I was a kid",
+     "more": "I've studied English since primary school."
+    },
+    {
+     "form": "Although …, there's always …",
+     "use": "nêu mặt trái rồi khen",
+     "said": "Although it gets crowded, there's always something new to try.",
+     "more": "Although it's small, there's always a nice atmosphere."
+    },
+    {
+     "form": "not as much as before",
+     "use": "so với trước đây",
+     "said": "Not as much as before, I'm afraid.",
+     "more": "I still play football, but not as much as before."
+    },
+    {
+     "form": "I wish + would / quá khứ",
+     "use": "nói điều mình mong khác đi",
+     "said": "I wish more people would take the bus.",
+     "more": "I wish I had more time to read."
     }
    ],
    "end": "Then teach me how to cross the road first!",

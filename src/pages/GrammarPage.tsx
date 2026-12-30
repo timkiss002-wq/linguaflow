@@ -5,7 +5,7 @@ import { PageHeader } from '@/components/PageHeader';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { TOPICS } from '@/lib/grammar/drills';
-import { POINTS, SCENES, isWrong, lessonDone, pointStates, readWays, wayById, wayOf, wayStats, wrongPoints, type PointState } from '@/lib/grammar-ways';
+import { POINTS, SCENES, heardScenes, isWrong, lessonDone, pointStates, readWays, wayById, wayOf, wayStats, wrongPoints, type PointState } from '@/lib/grammar-ways';
 import { formatDay, todayKey } from '@/lib/roadmap/plan';
 
 const pct = (right: number, total: number) => (total ? `${Math.round((right / total) * 100)}%` : '—');
@@ -17,6 +17,7 @@ export default function GrammarPage() {
   const wrong = wrongPoints(store);
   const ways = wayStats(store);
   const today = todayKey();
+  const heard = heardScenes(store);
   const done = lessonDone(today, today);
   const chapters = [...new Set(POINTS.map((p) => p.topic))].map((topic) => POINTS.filter((p) => p.topic === topic));
 
@@ -91,6 +92,26 @@ export default function GrammarPage() {
             <p className="mt-3 text-xs text-muted-foreground">“Còn nhớ lần sau” là tỷ lệ đúng khi điểm đó quay lại vào ngày khác. Nên xem cột này sau khoảng 3 tuần; ít ngày quá thì chưa nói lên điều gì.</p>
           </section>
         </div>
+
+        {heard.length > 0 && (
+          <section aria-labelledby="talks">
+            <h2 id="talks" className="mb-3 text-lg font-semibold">
+              Tổng hợp các buổi trò chuyện
+            </h2>
+            <ul className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+              {heard.map(({ scene, date }) => (
+                <li key={scene.id}>
+                  <Link to={`/hoi-thoai/${scene.id}?xem=tong-hop`} className="block rounded-xl border bg-card p-4 hover:border-primary/40 hover:bg-accent/50">
+                    <span className="font-medium">{scene.title}</span>
+                    <span className="block text-sm text-muted-foreground">
+                      với {scene.who} · {formatDay(date)}
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         <section aria-labelledby="all-points">
           <h2 id="all-points" className="mb-3 text-lg font-semibold">

@@ -1,7 +1,7 @@
 import { act, fireEvent, render, screen } from '@testing-library/react';
 import { MemoryRouter, Route, Routes } from 'react-router-dom';
 import { afterEach, beforeEach, expect, it, vi } from 'vitest';
-import { itemsOf, readWays, sceneById, sentenceOf, wrongPoints } from '@/lib/grammar-ways';
+import { heardScenes, itemsOf, pointById, readWays, sceneById, sentenceOf, wrongPoints } from '@/lib/grammar-ways';
 vi.mock('@/features/profile/api', () => ({ useProfile: () => ({ data: undefined }) }));
 import GrammarDayPage from './GrammarDayPage';
 
@@ -77,6 +77,13 @@ it('conversation: no score is shown, a slip is said back the right way, and its 
   click(`Tạm biệt ${scene.who}`);
   const end = screen.getByTestId('grammar-day-result');
   expect(end).toHaveTextContent(scene.turns[0]!.phrases[0]![0]);
+  // the summary: the grammar that was used, the slip first, and the sentence patterns
+  expect(end).toHaveTextContent('Ngữ pháp vừa dùng');
+  expect(end.querySelector('li')).toHaveTextContent(pointById(scene.turns[0]!.point)!.name);
+  expect(end.querySelector('li')).toHaveTextContent('Nên xem lại');
+  expect(screen.getAllByText('Nên xem lại')).toHaveLength(1);
+  for (const p of scene.patterns) expect(end).toHaveTextContent(p.form);
+  expect(heardScenes(readWays()).map((h) => h.scene.id)).toEqual([scene.id]);
   expect(end.textContent).not.toMatch(/\d+\/\d+|sai/i);
   expect(wrongPoints(readWays()).map((w) => w.point.id)).toEqual([scene.turns[0]!.point]);
 });

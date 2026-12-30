@@ -21,7 +21,7 @@ readFileSync(new URL('scenes.txt', dir), 'utf8')
     if (tag === '#') {
       const [id, place, title, who, voice, intro] = text.split(' | ');
       if (!intro) fail(n, 'tình huống thiếu thông tin');
-      scenes.push({ id, place, title, who, voice, intro, turns: [], end: '', endVi: '' });
+      scenes.push({ id, place, title, who, voice, intro, turns: [], patterns: [], end: '', endVi: '' });
     } else if (tag === 'T') {
       if (!points.has(text)) fail(n, `không có điểm ngữ pháp ${text}`);
       scene.turns.push({ point: text });
@@ -31,7 +31,12 @@ readFileSync(new URL('scenes.txt', dir), 'utf8')
       Object.assign(turn, { before: m[1], right: m[2], wrong: m[3], after: m[4] });
     } else if (tag === 'K') turn.phrases = text.split(' ; ').map((k) => k.split(' = '));
     else if (tag === 'E') [scene.end, scene.endVi] = text.split(' | ');
-    else if (FIELD[tag]) turn[FIELD[tag]] = text;
+    else if (tag === 'S') {
+      const [form, use, said, more] = text.split(' | ');
+      if (!more) fail(n, 'cấu trúc cần: cấu trúc | khi nào dùng | câu trong đoạn | ví dụ khác');
+      if (!scene.turns.some((t) => `${t.before}${t.right}${t.after}`.includes(said.replace(/\.$/, '')))) fail(n, `câu này không có trong đoạn hội thoại: ${said}`);
+      scene.patterns.push({ form, use, said, more });
+    } else if (FIELD[tag]) turn[FIELD[tag]] = text;
     else fail(n, 'không hiểu dòng này');
   });
 for (const s of scenes)
