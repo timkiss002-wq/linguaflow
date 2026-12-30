@@ -1,6 +1,7 @@
 import { existsSync, readdirSync } from 'node:fs';
 import { expect, it } from 'vitest';
 import { SCENES, answerOf } from '@/lib/grammar-ways';
+import { TUNES } from '@/features/scenes/useConversation';
 import { clipName } from './clips';
 
 const DIR = 'public/sounds/talks';
@@ -14,4 +15,8 @@ it('has a recording for every line of every conversation, and none left over', (
   }
   expect([...names].filter((n) => !existsSync(`${DIR}/${n}.mp3`))).toEqual([]);
   expect(readdirSync(DIR).filter((f) => f.endsWith('.mp3') && !names.has(f.slice(0, -4)))).toEqual([]);
+});
+
+it('has a file for every piano piece of the café', () => {
+  for (let n = 1; n <= TUNES; n++) expect(existsSync(`public/sounds/places/cafe-piano-${n}.mp3`)).toBe(true);
 });

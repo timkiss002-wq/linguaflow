@@ -10,9 +10,24 @@ import { assignVoices } from '@/lib/speech/voices';
 /** What plays behind the talk, and how loud: by itself, and while somebody speaks. */
 const LAYERS = {
   noise: { key: 'scene:ambient', loud: 0.35, quiet: 0.12 },
-  music: { key: 'scene:music', loud: 0.3, quiet: 0.1 },
+  music: { key: 'scene:music', loud: 0.6, quiet: 0.22 },
 };
 type Layer = keyof typeof LAYERS;
+
+/** The piano pieces of the café (scripts/build-cafe-piano.py). They follow each other, starting with another one each time. */
+export const TUNES = 4;
+const TUNE_KEY = 'scene:tune';
+function nextTune(): string {
+  let n = 0;
+  try {
+    n = (Number(localStorage.getItem(TUNE_KEY)) || 0) % TUNES;
+    localStorage.setItem(TUNE_KEY, String(n + 1));
+  } catch {
+    n = Math.floor(Math.random() * TUNES);
+  }
+  return `cafe-piano-${n + 1}`;
+}
+const fileUrl = (file: string) => `/sounds/places/${file}.mp3`;
 
 const isOn = (layer: Layer) => {
   try {
@@ -96,14 +111,25 @@ export function useConversation(scene: Scene) {
   /** Called from a click or a key press, so that the browser lets the sound start. */
   const enter = useCallback(() => {
     if (typeof Audio === 'undefined') return;
-    const files: Partial<Record<Layer, string>> = { noise: place, ...(hasMusic ? { music: 'cafe-piano' } : {}) };
-    for (const [k, file] of Object.entries(files) as [Layer, string][]) {
-      const el = (layers.current[k] ??= new Audio(`/sounds/places/${file}.mp3`));
-      el.loop = true;
+    for (const k of (hasMusic ? ['noise', 'music'] : ['noise']) as Layer[]) {
+      const el = (layers.current[k] ??= new Audio(fileUrl(k === 'music' ? nextTune() : place)));
+      el.loop = k === 'noise';
+      if (k === 'music')
+        el.onended = () => {
+          el.src = fileUrl(nextTune());
+          void el.play()?.catch(() => undefined);
+        };
       if (on[k]) void el.play()?.catch(() => undefined);
     }
     level('loud');
   }, [place, hasMusic, on, level]);
+  /** Another piano piece now. */
+  const skipTune = () => {
+    const el = layers.current.music;
+    if (!el) return;
+    el.src = fileUrl(nextTune());
+    if (on.music) void el.play()?.catch(() => undefined);
+  };
   const toggle = (k: Layer) => {
     const next = !on[k];
     setOn({ ...on, [k]: next });
@@ -126,5 +152,5 @@ export function useConversation(scene: Scene) {
     },
     [],
   );
-  return { say, hush, enter, speaker, silent, on, toggle, hasMusic };
+  return { say, hush, enter, speaker, silent, on, toggle, hasMusic, skipTune };
 }

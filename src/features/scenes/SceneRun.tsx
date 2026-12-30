@@ -1,4 +1,4 @@
-import { ArrowRight, Languages, Music, Play, Turtle, Volume2, VolumeX } from 'lucide-react';
+import { ArrowRight, Languages, Music, Play, SkipForward, Turtle, Volume2, VolumeX } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { swapOf } from '@/features/grammar-ways/Parts';
 import { Button } from '@/components/ui/button';
@@ -96,6 +96,11 @@ export function SceneRun({ scene, date, done, onFirst, onDone }: { scene: Scene;
             {sound.hasMusic && (
               <Button size="sm" variant="ghost" onClick={() => sound.toggle('music')} aria-pressed={sound.on.music} className={cn(!sound.on.music && 'text-muted-foreground line-through')}>
                 <Music /> Piano
+              </Button>
+            )}
+            {sound.hasMusic && sound.on.music && (
+              <Button size="sm" variant="ghost" onClick={sound.skipTune}>
+                <SkipForward /> Đổi bản
               </Button>
             )}
             <Button size="sm" variant="ghost" onClick={() => sound.toggle('noise')} aria-pressed={sound.on.noise}>
