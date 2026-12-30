@@ -12,6 +12,7 @@ export const SYNCED_KEYS = [
   'wordform-srs:v1',
   'wordfamily:v1',
   'gapfill:v1',
+  'grammar-ways:v1',
   'zh-gap:v1',
   'zh-arrange:v1',
   'lf.daily.v1',

@@ -1,8 +1,8 @@
 import { savePractice } from '@/lib/practice/results';
 import { describe, expect, it } from 'vitest';
-import { ACTIVE_PER_DAY, ACTIVE_TOPICS, DAYS, GRAMMAR_SEQUENCE, activeWordsOf } from './plan';
-import { backlog, dayLock, isDone, lessonsOf, nextOpenDay, setManualDone, tasksOf, type Context } from './progress';
-import { checkSentences, saveSentences, usesPhrase } from './sentences';
+import { ACTIVE_PER_DAY, ACTIVE_TOPICS, DAYS, LIGHT_FROM, activeWordsOf } from './plan';
+import { backlog, dayLock, dayStatus, isDone, lessonsOf, nextOpenDay, tasksOf, type Context } from './progress';
+import { checkSentences, usesPhrase } from './sentences';
 
 describe('active vocabulary on the path', () => {
   const tasks = DAYS.flatMap((d) => d.tasks.filter((t) => t.kind === 'vocab-active').map((t) => ({ d, t })));
@@ -51,40 +51,30 @@ describe('usesPhrase', () => {
 
 describe('linear unlock instead of a calendar lock', () => {
   const ctx: Context = { notebook: () => ({ inNotebook: true, practised: true }), p3Days: new Set() };
-  const today = '2026-12-22';
+  const today = '2027-01-05';
   const day = (date: string) => DAYS.find((d) => d.date === date)!;
+  const none: Context = { notebook: () => ({ inNotebook: false, practised: false }), p3Days: new Set() };
 
-  it('opens today, keeps tomorrow closed until today is learned, then opens it', () => {
-    const all = Object.fromEntries(GRAMMAR_SEQUENCE.map((t) => [t, { best: 8, total: 8 }]));
-    localStorage.setItem('grammar:progress', JSON.stringify(all));
-    localStorage.setItem('grammar:quiz', JSON.stringify(all));
-    expect(dayLock(day(today), ctx, today)).toBeUndefined();
-    expect(dayLock(day('2026-12-23'), ctx, today)).toBeDefined();
-    const dates = DAYS.filter((d) => d.date >= '2026-12-05' && d.date <= today).map((d) => d.date);
-    for (const t of dates.flatMap((d) => lessonsOf(day(d)))) {
-      if (t.kind === 'vocab-active') saveSentences(today, { text: '', manual: [], savedAt: '', passed: true });
-      else if (['grammar-mcq', 'translate-dialogue', 'wordform-week', 'gapfill'].includes(t.kind)) savePractice(t.id, 10, 10);
-      else if (!isDone(t, ctx)) setManualDone(t.id, true);
-    }
+  it('keeps tomorrow closed until the words of today are learned, then opens it', () => {
+    expect(dayLock(day(today), none, today)).toBeUndefined();
+    expect(dayLock(day('2027-01-06'), none, today)).toBeDefined();
+    const before = DAYS.filter((d) => d.date >= LIGHT_FROM && d.date <= today);
+    for (const t of before.flatMap(lessonsOf)) if (t.kind === 'wordform-week') savePractice(t.id, 10, 10);
     expect(lessonsOf(day(today)).every((t) => isDone(t, ctx))).toBe(true);
-    expect(dayLock(day('2026-12-23'), ctx, today)).toBeUndefined();
-    expect(nextOpenDay(ctx, today)?.date).toBe('2026-12-23');
-    expect(dayLock(day('2026-12-24'), ctx, today)).toBeDefined();
+    expect(dayLock(day('2027-01-06'), ctx, today)).toBeUndefined();
+    expect(nextOpenDay(ctx, today)?.date).toBe('2027-01-06');
+    expect(dayLock(day('2027-01-07'), ctx, today)).toBeDefined();
   });
 
   it('never opens a future day while something of a past day is owed', () => {
-    expect(dayLock(day('2026-12-25'), ctx, '2026-12-24')).toBeDefined();
-    expect(nextOpenDay(ctx, '2026-12-24')).toBeUndefined();
+    expect(dayLock(day('2027-01-08'), none, '2027-01-07')).toBeDefined();
+    expect(nextOpenDay(none, '2027-01-07')).toBeUndefined();
   });
 
   it('opens nothing ahead on Saturday and Sunday', () => {
-    expect(dayLock(day('2026-12-28'), ctx, '2026-12-26')).toMatch(/Cuối tuần/);
-    expect(dayLock(day('2026-12-28'), ctx, '2026-12-27')).toMatch(/Cuối tuần/);
-    expect(lessonsOf(day('2026-12-26'))).toHaveLength(0);
-    expect(day('2026-12-26').tasks.map((t) => t.kind)).toEqual(['week-mistakes', 'gapfill']);
-    // before the test on 19/12: weekends are ordinary study days
-    expect(lessonsOf(day('2026-12-12')).map((t) => t.kind)).toEqual(expect.arrayContaining(['vocab-new', 'grammar-mcq', 'gapfill']));
-    expect(day('2026-12-12').tasks.find((t) => t.kind === 'gapfill')?.gap?.review).toBe(false);
+    expect(dayLock(day('2027-01-04'), ctx, '2027-01-02')).toMatch(/Cuối tuần/);
+    expect(dayLock(day('2027-01-04'), ctx, '2027-01-03')).toMatch(/Cuối tuần/);
+    expect(lessonsOf(day('2027-01-02'))).toHaveLength(0);
   });
 
   it('opens every day before the test on 19/12 early, even on a weekend and with today unfinished', () => {
@@ -92,13 +82,13 @@ describe('linear unlock instead of a calendar lock', () => {
     expect(dayLock(day('2026-12-06'), empty, '2026-12-05')).toBeUndefined();
     expect(dayLock(day('2026-12-15'), empty, '2026-12-07')).toBeUndefined();
     expect(dayLock(day('2026-12-18'), empty, '2026-12-05')).toBeUndefined();
-    expect(dayLock(day('2026-12-21'), empty, '2026-12-07')).toBeDefined();
   });
 
-  it('forgives what was left unfinished before 05/12', () => {
-    const empty: Context = { notebook: () => ({ inNotebook: false, practised: false }), p3Days: new Set() };
-    expect(backlog(empty, '2026-12-05')).toHaveLength(0);
-    expect(tasksOf(day('2026-11-20'), empty).every((t) => isDone(t, empty))).toBe(true);
-    expect(backlog(empty, '2026-12-06').every(({ day: d }) => d.date >= '2026-12-05')).toBe(true);
+  it('owes nothing from before the lighter plan of 30/12, and keeps the words of those days', () => {
+    expect(backlog(none, LIGHT_FROM)).toHaveLength(0);
+    expect(tasksOf(day('2026-12-22'), none).map((t) => t.kind)).toEqual(['vocab-new']);
+    expect(dayStatus(day('2026-12-22'), none, today).state).toBe('empty');
+    // a missed grammar lesson, gap-fill, Reading or Writing step is not owed either: only words and word forms are
+    expect(new Set(backlog(none, '2027-01-20').map(({ task }) => task.kind))).toEqual(new Set(['vocab-new', 'wordform-week']));
   });
 });

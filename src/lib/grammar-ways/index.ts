@@ -1,0 +1,263 @@
+import data from '../../../content/daily/grammar-ways.json';
+import { nextCard, normalise, type Card } from '@/lib/gapfill';
+import { checkTranslation, topicById } from '@/lib/grammar/drills';
+import { LIGHT_FROM, daysBetween, toDate } from '@/lib/roadmap/plan';
+
+/**
+ * The daily grammar lesson (30/12/2026). Every chapter is cut into three small points; each point can be practised in
+ * three ways — sentence cards, find the mistake, chat — and the way changes every day. A point with a mistake comes back
+ * the next day, so in another way, until it is answered without a mistake; then after 2, 4, 7, 15 and 30 days.
+ */
+
+export type WayId = 'cards' | 'errors' | 'chat';
+export const WAYS: { id: WayId; name: string; how: string }[] = [
+  { id: 'cards', name: 'Thẻ câu', how: 'Chọn từ đúng, điền từ, rồi gõ cả câu.' },
+  { id: 'errors', name: 'Bắt lỗi', how: 'Tìm chỗ sai trong câu và sửa lại.' },
+  { id: 'chat', name: 'Hội thoại', how: 'Trả lời tin nhắn bằng câu đúng ngữ pháp.' },
+];
+export const wayById = (id: WayId) => WAYS.find((w) => w.id === id)!;
+/** The way of a day: the three take turns, one a day. */
+export const wayOf = (date: string): WayId => WAYS[(((daysBetween(LIGHT_FROM, date) % 3) + 3) % 3)]!.id;
+
+export interface CardSentence {
+  vi: string;
+  before: string;
+  answer: string;
+  after: string;
+  wrong: string;
+  also?: string[];
+}
+export interface ErrorSentence {
+  before: string;
+  wrong: string;
+  right: string[];
+  after: string;
+}
+export interface ChatLine {
+  say: string;
+  right: string;
+  wrong: string;
+}
+export interface Point {
+  id: string;
+  name: string;
+  rule: string;
+  topic: string;
+  /** name of the chapter it belongs to */
+  chapter: string;
+  cards: CardSentence[];
+  errors: ErrorSentence[];
+  chat: ChatLine[];
+}
+
+export const POINTS: Point[] = (data as { topics: { topic: string; points: Omit<Point, 'topic' | 'chapter'>[] }[] }).topics.flatMap((t) =>
+  t.points.map((p) => ({ ...p, topic: t.topic, chapter: topicById(t.topic)?.title_vi ?? t.topic })),
+);
+const BY_ID = new Map(POINTS.map((p) => [p.id, p]));
+export const pointById = (id: string) => BY_ID.get(id);
+
+export type Item = { key: string; point: Point } & ({ way: 'cards'; card: CardSentence } | { way: 'errors'; error: ErrorSentence } | { way: 'chat'; line: ChatLine });
+
+/** Points in one lesson; on a day that also has a gap-fill, word-form or reading task the lesson is shorter. */
+export const PER_DAY = 3;
+export const PER_SHORT_DAY = 2;
+const NEW_MAX = 2;
+/** with this many points still wrong, the day opens nothing new */
+export const TOO_MANY_WRONG = 3;
+const CARDS_PER_POINT = 2;
+
+/* ---------- what is kept ---------- */
+
+export interface DayRecord {
+  way: WayId;
+  points: string[];
+  /** points seen for the first time on this day */
+  fresh: string[];
+  /** first-try result of each sentence */
+  first: Record<string, boolean>;
+  /** how often each point had come up before, so the card sentences take turns */
+  visits: Record<string, number>;
+  /** later copy wins when two devices are joined (lib/sync/merge) */
+  at: string;
+}
+export interface WaysStore {
+  days: Record<string, DayRecord>;
+}
+
+const KEY = 'grammar-ways:v1';
+export function readWays(): WaysStore {
+  try {
+    const s = JSON.parse(localStorage.getItem(KEY) ?? '{}') as Partial<WaysStore>;
+    return { days: s.days ?? {} };
+  } catch {
+    return { days: {} };
+  }
+}
+function write(s: WaysStore) {
+  try {
+    localStorage.setItem(KEY, JSON.stringify(s));
+  } catch {
+    /* private mode */
+  }
+}
+
+export function itemsOf(d: Pick<DayRecord, 'way' | 'points' | 'visits'>): Item[] {
+  return d.points.flatMap((id): Item[] => {
+    const point = BY_ID.get(id);
+    if (!point) return [];
+    if (d.way === 'errors') return point.errors.map((error, i) => ({ key: `${id}|e${i}`, point, way: 'errors', error }));
+    if (d.way === 'chat') return point.chat.map((line, i) => ({ key: `${id}|d${i}`, point, way: 'chat', line }));
+    return Array.from({ length: Math.min(CARDS_PER_POINT, point.cards.length) }, (_, k) => {
+      const i = ((d.visits[id] ?? 0) * CARDS_PER_POINT + k) % point.cards.length;
+      return { key: `${id}|c${i}`, point, way: 'cards' as const, card: point.cards[i]! };
+    });
+  });
+}
+
+/* ---------- progress of the points, worked out from the days ---------- */
+
+export interface PointState {
+  /** box 0 = still wrong */
+  card: Card;
+  visits: number;
+  /** sentences wrong on the first try, all days together */
+  mistakes: number;
+  lastWay: WayId;
+}
+
+/** The results of a point on a day, once all its sentences were answered. */
+function resultOf(d: DayRecord, id: string) {
+  const got = itemsOf({ ...d, points: [id] }).map((i) => d.first[i.key]);
+  return got.length && got.every((x) => x !== undefined) ? { right: got.filter(Boolean).length, total: got.length } : undefined;
+}
+
+const sorted = (s: WaysStore) => Object.entries(s.days).sort(([a], [b]) => a.localeCompare(b));
+
+export function pointStates(s: WaysStore): Map<string, PointState> {
+  const out = new Map<string, PointState>();
+  for (const [date, d] of sorted(s))
+    for (const id of d.points) {
+      const r = resultOf(d, id);
+      if (!r) continue;
+      const old = out.get(id);
+      out.set(id, { card: nextCard(old?.card, r.right === r.total, date), visits: (old?.visits ?? 0) + 1, mistakes: (old?.mistakes ?? 0) + r.total - r.right, lastWay: d.way });
+    }
+  return out;
+}
+
+export const isWrong = (p: PointState | undefined) => p?.card.box === 0;
+/** Points whose last lesson had a mistake, the most mistakes first. */
+export const wrongPoints = (s: WaysStore) =>
+  [...pointStates(s)]
+    .filter(([id, p]) => isWrong(p) && BY_ID.has(id))
+    .sort((a, b) => b[1].mistakes - a[1].mistakes)
+    .map(([id, state]) => ({ point: BY_ID.get(id)!, state }));
+
+export interface WayStat {
+  id: WayId;
+  days: number;
+  right: number;
+  total: number;
+  /** the same points when they came back on a later day, counted for the way they were learnt in the time before */
+  laterRight: number;
+  laterTotal: number;
+}
+export function wayStats(s: WaysStore): WayStat[] {
+  const stats = new Map<WayId, WayStat>(WAYS.map((w) => [w.id, { id: w.id, days: 0, right: 0, total: 0, laterRight: 0, laterTotal: 0 }]));
+  const before = new Map<string, WayId>();
+  for (const [, d] of sorted(s)) {
+    const st = stats.get(d.way)!;
+    let any = false;
+    for (const id of d.points) {
+      const r = resultOf(d, id);
+      if (!r) continue;
+      any = true;
+      st.right += r.right;
+      st.total += r.total;
+      const prev = before.get(id);
+      if (prev) {
+        stats.get(prev)!.laterRight += r.right;
+        stats.get(prev)!.laterTotal += r.total;
+      }
+      before.set(id, d.way);
+    }
+    if (any) st.days++;
+  }
+  return [...stats.values()];
+}
+
+/* ---------- the lesson of a day ---------- */
+
+const isWeekend = (date: string) => [0, 6].includes(toDate(date).getDay());
+/** Tuesday, Wednesday and Friday have a second task. */
+const sizeOf = (date: string) => ([2, 3, 5].includes(toDate(date).getDay()) ? PER_SHORT_DAY : PER_DAY);
+
+/** Pure choice of a day's points: what is still wrong first, then what is due, then new ones. Weekends: only what is wrong. */
+export function choose(s: WaysStore, date: string): { points: string[]; fresh: string[] } {
+  const states = pointStates(s);
+  const due = [...states]
+    .filter(([id, p]) => BY_ID.has(id) && p.card.due <= date)
+    .sort((a, b) => a[1].card.box - b[1].card.box || a[1].card.due.localeCompare(b[1].card.due))
+    .map(([id]) => id);
+  const wrong = due.filter((id) => isWrong(states.get(id)));
+  if (isWeekend(date)) return { points: wrong.slice(0, PER_DAY), fresh: [] };
+  const size = sizeOf(date);
+  if (wrong.length >= TOO_MANY_WRONG) return { points: wrong.slice(0, PER_DAY), fresh: [] };
+  const unseen = POINTS.filter((p) => !states.has(p.id)).map((p) => p.id);
+  // one place is kept for a new point while there are any
+  const review = due.slice(0, unseen.length ? size - 1 : size);
+  const fresh = unseen.slice(0, Math.min(NEW_MAX, size - review.length));
+  return { points: [...review, ...fresh], fresh };
+}
+
+/** The lesson of a day, fixed the first time it is opened. */
+export function openDay(date: string): DayRecord {
+  const s = readWays();
+  const have = s.days[date];
+  if (have) return have;
+  const { points, fresh } = choose(s, date);
+  const states = pointStates(s);
+  const day: DayRecord = { way: wayOf(date), points, fresh, first: {}, visits: Object.fromEntries(points.map((id) => [id, states.get(id)?.visits ?? 0])), at: new Date().toISOString() };
+  if (points.length) write({ days: { ...s.days, [date]: day } });
+  return day;
+}
+
+export function recordFirst(date: string, key: string, right: boolean): DayRecord | undefined {
+  const s = readWays();
+  const d = s.days[date];
+  if (!d) return undefined;
+  if (key in d.first) return d;
+  const day = { ...d, first: { ...d.first, [key]: right }, at: new Date().toISOString() };
+  write({ days: { ...s.days, [date]: day } });
+  return day;
+}
+
+export const isFinished = (d: DayRecord) => itemsOf(d).every((i) => i.key in d.first);
+
+/** A lesson is done when every sentence was answered; a day with nothing to practise is done by itself. */
+export function lessonDone(date: string, today: string): boolean {
+  if (date > today) return false;
+  const s = readWays();
+  const d = s.days[date];
+  if (d) return isFinished(d);
+  return date === today && choose(s, date).points.length === 0;
+}
+
+/* ---------- checking ---------- */
+
+export const sentenceOf = (c: CardSentence) => `${c.before}${c.answer}${c.after}`;
+export const sameText = (a: string, b: string) => normalise(a) === normalise(b);
+
+export type TypedVerdict = 'right' | 'close' | 'wrong';
+/**
+ * The whole sentence typed from the Vietnamese. The lesson is about one grammar point: when that part is right but another
+ * word is different or misspelled the answer is 'close', which is not counted as a mistake.
+ */
+export function checkTyped(c: CardSentence, typed: string): TypedVerdict {
+  const r = checkTranslation({ vi: c.vi, scene: '', hint: '', en: [sentenceOf(c), ...(c.also ?? [])] }, typed);
+  if (r.verdict === 'correct') return 'right';
+  const has = (part: string) => ` ${normalise(typed)} `.includes(` ${normalise(part)} `);
+  // the known mistake typed out ("am go") is a mistake even when the right word is inside it
+  const mistake = has(c.wrong) && !` ${normalise(c.answer)} `.includes(` ${normalise(c.wrong)} `);
+  return has(c.answer) && !mistake && r.diff.accuracy >= 60 ? 'close' : 'wrong';
+}

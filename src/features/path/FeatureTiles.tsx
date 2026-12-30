@@ -13,7 +13,7 @@ export interface Tile {
 }
 
 const TILES: Tile[] = [
-  { to: '/grammar', label: 'Ngữ pháp', note: 'Bài học và dịch câu', glyph: 'S+V' },
+  { to: '/grammar', label: 'Ngữ pháp', note: '3 cách thay phiên', glyph: 'S+V' },
   { to: '/vocabulary', label: 'Từ vựng', note: 'Sổ từ của bạn', glyph: 'Aa' },
   { to: '/review', label: 'Ôn tập', note: 'Thẻ đến hạn', glyph: '✓', warm: true },
   { to: '/ielts/reading', label: 'Reading', note: 'Đề IELTS', glyph: 'T/F' },

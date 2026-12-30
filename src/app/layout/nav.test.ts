@@ -15,6 +15,10 @@ it('has five areas without Listening, dictation or Chinese, and a page belongs t
   expect(tabFor(sectionFor('/cau-ngu-phap'), '/cau-ngu-phap')?.label).toBe('Writing & Speaking');
   expect(tabs).not.toContain('/writing/guided');
   expect(tabs).not.toContain('/writing');
+  // taken out on 30/12/2026
+  expect(tabs).not.toContain('/truyen');
+  expect(tabs).not.toContain('/insights');
+  expect(tabFor(sectionFor('/ngu-phap/2026-12-30'), '/ngu-phap/2026-12-30')?.label).toBe('Ngữ pháp');
   expect(tabs).not.toContain('/speaking');
   expect(tabs).not.toContain('/cum-tu');
   expect(tabs).not.toContain('/on-thi');

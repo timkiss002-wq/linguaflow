@@ -1,78 +1,137 @@
-import { Blocks, CheckCircle2 } from 'lucide-react';
+import { ArrowRight, CheckCircle2, Repeat } from 'lucide-react';
 import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { PageHeader } from '@/components/PageHeader';
-import { GrammarDiagram } from '@/features/grammar/GrammarDiagram';
-import { TOPICS, readProgress } from '@/lib/grammar/drills';
-import { cn } from '@/lib/utils';
+import { Badge } from '@/components/ui/badge';
+import { Button } from '@/components/ui/button';
+import { TOPICS } from '@/lib/grammar/drills';
+import { POINTS, isWrong, lessonDone, pointStates, readWays, wayById, wayOf, wayStats, wrongPoints, type PointState } from '@/lib/grammar-ways';
+import { formatDay, todayKey } from '@/lib/roadmap/plan';
 
-/** Grammar topics, each a short lesson + 8 sentences to translate from Vietnamese into English. */
+const pct = (right: number, total: number) => (total ? `${Math.round((right / total) * 100)}%` : '—');
+
+/** /grammar — what is still wrong, how each way of learning is doing, and every point of the 16 chapters. */
 export default function GrammarPage() {
-  const progress = useMemo(readProgress, []);
-  const done = TOPICS.filter((t) => progress[t.id]).length;
-  const bands = [...new Set(TOPICS.map((t) => t.band))].sort();
+  const store = useMemo(readWays, []);
+  const states = useMemo(() => pointStates(store), [store]);
+  const wrong = wrongPoints(store);
+  const ways = wayStats(store);
+  const today = todayKey();
+  const done = lessonDone(today, today);
+  const chapters = [...new Set(POINTS.map((p) => p.topic))].map((topic) => POINTS.filter((p) => p.topic === topic));
+
   return (
     <>
       <PageHeader
-        title="Ngữ pháp & dịch câu"
-        description="Mỗi chủ điểm: xem hình minh hoạ và công thức, rồi dịch 8 câu tiếng Việt sang tiếng Anh. Câu dịch được chấm từng từ và so với nhiều đáp án đúng. Dành cho band 4.5 → 5.5, nền để viết Task 1 và Task 2."
+        title="Ngữ pháp"
+        description="Mỗi ngày một bài ngắn, ba cách học thay phiên nhau. Điểm nào còn sai thì lặp lại ngày hôm sau bằng cách khác, đến khi bạn đúng hết."
         actions={
-          <p className="text-sm text-muted-foreground tabular-nums">
-            Đã luyện <b className="text-foreground">{done}</b>/{TOPICS.length} chủ điểm
-          </p>
+          <Button asChild variant={done ? 'outline' : 'default'}>
+            <Link to={`/ngu-phap/${today}`}>
+              {done ? 'Xem bài hôm nay' : `Học hôm nay · ${wayById(wayOf(today)).name}`} <ArrowRight />
+            </Link>
+          </Button>
         }
       />
 
-      <Link
-        to="/cau-svo"
-        className="mb-8 flex items-center gap-3 rounded-xl border bg-card p-4 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-      >
-        <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-primary text-primary-foreground">
-          <Blocks className="size-5" aria-hidden />
-        </span>
-        <span className="text-sm">
-          <span className="block font-semibold">Cấu trúc câu S-V-O</span>
-          <span className="text-muted-foreground">Chủ ngữ, động từ, tân ngữ, bổ ngữ, trạng ngữ — 6 mẫu câu, phân tích và xếp câu theo 24 bộ từ dễ đến khó.</span>
-        </span>
-      </Link>
+      <div className="space-y-8">
+        <div className="grid gap-4 lg:grid-cols-2">
+          <section className="rounded-2xl border bg-card p-5 shadow-soft" aria-labelledby="still-wrong" data-testid="still-wrong">
+            <h2 id="still-wrong" className="flex items-center gap-2 font-semibold">
+              <Repeat className="size-4 text-primary" aria-hidden /> Còn sai · {wrong.length} điểm
+            </h2>
+            {wrong.length ? (
+              <ul className="mt-3 divide-y">
+                {wrong.map(({ point, state }) => (
+                  <li key={point.id} className="py-2.5">
+                    <p className="flex flex-wrap items-baseline justify-between gap-x-3">
+                      <span className="font-medium">{point.name}</span>
+                      <span className="text-sm text-destructive">sai {state.mistakes} câu</span>
+                    </p>
+                    <p className="text-sm text-muted-foreground">{point.rule}</p>
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <p className="mt-3 text-sm text-muted-foreground">{states.size ? 'Không còn điểm nào sai. Các điểm đã học vẫn quay lại sau vài ngày để ôn.' : 'Chưa có gì. Học bài đầu tiên rồi điểm còn sai sẽ hiện ở đây.'}</p>
+            )}
+          </section>
 
-      {bands.map((band) => (
-        <section key={band} className="mb-8" aria-labelledby={`band-${band}`}>
-          <h2 id={`band-${band}`} className="mb-3 flex items-baseline gap-2 text-lg font-semibold">
-            Band {band}
-            <span className="text-sm font-normal text-muted-foreground">{band === '4.5' ? 'nền tảng — nên làm trước' : band === '5.0' ? 'câu phức hơn' : 'cần cho Writing 5.5–6.5'}</span>
+          <section className="rounded-2xl border bg-card p-5 shadow-soft" aria-labelledby="ways">
+            <h2 id="ways" className="font-semibold">
+              Cách nào hợp với bạn hơn
+            </h2>
+            <table className="mt-3 w-full text-sm">
+              <thead className="text-left text-muted-foreground">
+                <tr>
+                  <th className="pb-2 font-medium">Cách học</th>
+                  <th className="pb-2 text-right font-medium">Số ngày</th>
+                  <th className="pb-2 text-right font-medium">Đúng lần đầu</th>
+                  <th className="pb-2 text-right font-medium">Còn nhớ lần sau</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y tabular-nums">
+                {ways.map((w) => (
+                  <tr key={w.id}>
+                    <td className="py-2 font-medium">{wayById(w.id).name}</td>
+                    <td className="py-2 text-right">{w.days}</td>
+                    <td className="py-2 text-right">{pct(w.right, w.total)}</td>
+                    <td className="py-2 text-right">{pct(w.laterRight, w.laterTotal)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+            <p className="mt-3 text-xs text-muted-foreground">“Còn nhớ lần sau” là tỷ lệ đúng khi điểm đó quay lại vào ngày khác. Nên xem cột này sau khoảng 3 tuần; ít ngày quá thì chưa nói lên điều gì.</p>
+          </section>
+        </div>
+
+        <section aria-labelledby="all-points">
+          <h2 id="all-points" className="mb-3 text-lg font-semibold">
+            48 điểm ngữ pháp <span className="text-sm font-normal text-muted-foreground">· đã học {states.size}</span>
           </h2>
-          <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-            {TOPICS.filter((t) => t.band === band).map((t) => {
-              const p = progress[t.id];
-              const full = p && p.best === p.total;
-              return (
-                <Link
-                  key={t.id}
-                  to={`/grammar/${t.id}`}
-                  className="group flex flex-col overflow-hidden rounded-xl border bg-card shadow-sm transition hover:-translate-y-0.5 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-                  data-topic={t.id}
-                >
-                  <div className="relative border-b bg-muted/40 px-6 pb-2 pt-4">
-                    <GrammarDiagram kind={t.diagram} className="mx-auto max-h-28" />
-                    {p && (
-                      <span className={cn('absolute right-2 top-2 flex items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold', full ? 'bg-success text-success-foreground' : 'bg-background text-foreground ring-1 ring-border')}>
-                        {full && <CheckCircle2 className="size-3" aria-hidden />} {p.best}/{p.total}
-                      </span>
-                    )}
-                  </div>
-                  <div className="flex flex-1 flex-col gap-1 p-3">
-                    <p className="font-semibold group-hover:text-primary">{t.title_vi}</p>
-                    <p className="text-xs text-muted-foreground">{t.title_en}</p>
-                    <p className="text-sm text-muted-foreground">{t.summary_vi}</p>
-                    <p className="mt-auto pt-2 text-xs font-medium text-primary">{p ? 'Luyện lại →' : `Học & dịch ${t.items.length} câu →`}</p>
-                  </div>
-                </Link>
-              );
-            })}
+          <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
+            {chapters.map((points, i) => (
+              <div key={points[0]!.topic} className="rounded-xl border bg-card p-4">
+                <p className="text-sm font-semibold">
+                  {i + 1}. {points[0]!.chapter}
+                </p>
+                <ul className="mt-2 space-y-1.5 text-sm">
+                  {points.map((p) => (
+                    <li key={p.id} className="flex items-center justify-between gap-2">
+                      <span>{p.name}</span>
+                      <Status state={states.get(p.id)} />
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
           </div>
         </section>
-      ))}
+
+        <details className="rounded-xl border bg-card p-4">
+          <summary className="cursor-pointer font-medium">Tra cứu công thức</summary>
+          <p className="mt-2 text-sm text-muted-foreground">Bài lý thuyết cũ kèm hình và câu dịch, chỉ để xem lại khi cần. Không nằm trong kế hoạch hằng ngày.</p>
+          <ul className="mt-3 grid gap-x-6 gap-y-1.5 text-sm sm:grid-cols-2 xl:grid-cols-3">
+            {TOPICS.map((t) => (
+              <li key={t.id}>
+                <Link to={`/grammar/${t.id}`} className="text-primary hover:underline">
+                  {t.title_vi}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </details>
+      </div>
     </>
+  );
+}
+
+function Status({ state }: { state?: PointState }) {
+  if (!state) return <span className="shrink-0 text-xs text-muted-foreground">chưa học</span>;
+  if (isWrong(state)) return <Badge variant="destructive">còn sai</Badge>;
+  return (
+    <span className="flex shrink-0 items-center gap-1 text-xs text-success" title={`Ôn lại ${formatDay(state.card.due)}`}>
+      <CheckCircle2 className="size-3.5" aria-hidden /> đúng
+    </span>
   );
 }

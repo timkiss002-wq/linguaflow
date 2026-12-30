@@ -106,7 +106,7 @@ export function dueIds(s: Store, date: string, exclude = new Set<string>()): str
 }
 
 /** Pure choice of a day's sentences (so it can be tested); returns the set and the store updated with it. */
-export function choose(prev: Store, date: string, review: boolean): { set: DaySet; store: Store } {
+export function choose(prev: Store, date: string, review: boolean, size = TARGET): { set: DaySet; store: Store } {
   const s: Store = { cards: prev.cards, sets: { ...prev.sets }, opened: [...prev.opened] };
   const given = givenIds(s);
   const due = dueIds(s, date);
@@ -115,7 +115,7 @@ export function choose(prev: Store, date: string, review: boolean): { set: DaySe
     s.sets[date] = set;
     return { set, store: s };
   }
-  const reviews = due.slice(0, MAX_DUE);
+  const reviews = due.slice(0, Math.min(MAX_DUE, Math.ceil(size / 2)));
 
   // the structure being learned: the last opened; open the next one on a new day once all its sentences were given
   let opened: string | undefined;
@@ -129,20 +129,20 @@ export function choose(prev: Store, date: string, review: boolean): { set: DaySe
       s.opened.push({ id: next.id, date });
     }
   }
-  const wantNew = Math.max(MIN_NEW, Math.min(MAX_NEW, TARGET - reviews.length));
+  const wantNew = Math.max(Math.min(MIN_NEW, Math.floor(size / 2)), Math.min(MAX_NEW, size - reviews.length));
   const fresh = unused(current)
     .slice(0, wantNew)
     .map((it) => it.id);
 
   // not enough for the day (a structure finished, or the whole bank given): more practice on the weakest seen sentences
   const ids = [...fresh, ...reviews];
-  if (ids.length < TARGET) {
+  if (ids.length < size) {
     const taken = new Set(ids);
     const extra = Object.entries(s.cards)
       .filter(([id]) => !taken.has(id) && BY_ID.has(id))
       .sort((a, b) => a[1].box - b[1].box || a[1].last.localeCompare(b[1].last))
       .map(([id]) => id);
-    ids.push(...extra.slice(0, TARGET - ids.length));
+    ids.push(...extra.slice(0, size - ids.length));
   }
   const set: DaySet = { ids, fresh, opened, review: false };
   s.sets[date] = set;
@@ -150,11 +150,11 @@ export function choose(prev: Store, date: string, review: boolean): { set: DaySe
 }
 
 /** The sentences of a day, fixed the first time the day is opened. */
-export function setFor(date: string, review: boolean): DaySet {
+export function setFor(date: string, review: boolean, size = TARGET): DaySet {
   const s = readStore();
   const have = s.sets[date];
   if (have) return have;
-  const { set, store } = choose(s, date, review);
+  const { set, store } = choose(s, date, review, size);
   writeStore(store);
   return set;
 }

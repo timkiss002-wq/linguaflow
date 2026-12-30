@@ -221,7 +221,7 @@ function Result({ result }: { result: PlacementResult }) {
           <Link to="/dashboard">Về trang Hôm nay</Link>
         </Button>
         <Button asChild variant="outline">
-          <Link to="/writing/new/en-w-ielts-edu">Viết tự do</Link>
+          <Link to="/on-writing">Ôn Writing</Link>
         </Button>
       </div>
     </div>

@@ -1,0 +1,500 @@
+// Ngữ pháp mỗi ngày: 16 chương × 3 điểm, mỗi điểm có câu cho 3 cách học. Sửa ở đây rồi chạy: node scripts/build-grammar-ways.mjs
+// C tiếng Việt | câu tiếng Anh, phần cần học trong [ ] | lựa chọn sai      (thêm "|| câu khác" nếu có cách dịch khác cũng đúng)
+// E câu có đúng một lỗi, lỗi viết [sai>đúng] (nhiều cách sửa đúng: [sai>đúng 1/đúng 2])
+// D Linh nói | câu trả lời đúng | câu trả lời sai
+# nouns-articles
+## plural | Danh từ số nhiều | Sau many, two, three, a few… danh từ đếm được phải ở số nhiều: thêm -s/-es, hoặc đổi hẳn như child → children, person → people.
+C Nhiều sinh viên đi làm thêm. | Many [students] have part-time jobs. | student
+C Tôi có ba người anh trai. | I have three [brothers]. | brother
+C Có hai đứa trẻ trong công viên. | There are two [children] in the park. | childs
+E She bought two [ticket>tickets] yesterday.
+E Many [person>people] work from home now.
+E We visited a few [city>cities] last summer.
+D How many people are in your class? | About forty students. | About forty student.
+D That's a big class! Do you have many friends there? | Yes, I have five close friends. | Yes, I have five close friend.
+D Do they live near you? | Two of them live near me, with their children. | Two of them live near me, with their childs.
+## uncount | Danh từ không đếm được | information, advice, homework, furniture, money, traffic… không thêm -s, không đi với a/an, và dùng much thay cho many.
+C Tôi cần một ít thông tin về khóa học. | I need some [information] about the course. | informations
+C Hôm nay chúng tôi không có nhiều bài tập. | We don't have [much] homework today. | many
+C Cô ấy cho tôi một vài lời khuyên. | She gave me some [advice]. | advices
+E They bought some new [furnitures>furniture] for the house.
+E There is too [many>much] traffic in the morning.
+E I found some useful [informations>information] online.
+D Did you finish the project? | Not yet. I need more information. | Not yet. I need more informations.
+D Can your teacher help? | Yes, she gave me some good advice. | Yes, she gave me some good advices.
+D Is there a lot to do? | Yes, there is too much work this week. | Yes, there is too many work this week.
+## article | a / an và the | Nghề nghiệp và vật đếm được số ít cần a/an. Dùng an trước âm nguyên âm: an engineer, an hour; nhưng a university. Vật đã nhắc đến hoặc chỉ có một thì dùng the.
+C Anh ấy là một kỹ sư. | He is [an engineer]. | engineer
+C Cô ấy muốn mua một cái ô. | She wants to buy [an umbrella]. | a umbrella
+C Mặt trời mọc ở hướng đông. | [The sun] rises in the east. | A sun
+E My sister is [teacher>a teacher] at a primary school.
+E He waited for [a>an] hour.
+E She studies at [an>a] university in Hanoi.
+D What does your brother do? | He is an accountant. | He is accountant.
+D Where does he work? | He works in an office near my house. | He works in a office near my house.
+D How does he get to work? | He has a car. The car is quite old. | He has car. The car is quite old.
+# agreement
+## third-s | Chủ ngữ số ít thêm -s | Ở hiện tại đơn, he / she / it hoặc danh từ số ít đi với động từ có -s/-es: he works, she watches, it has.
+C Anh trai tôi làm việc ở bệnh viện. | My brother [works] in a hospital. | work
+C Cô ấy có một con mèo. | She [has] a cat. | have
+C Bố tôi xem tin tức mỗi tối. | My father [watches] the news every evening. | watch
+E My mother [cook>cooks] dinner every day.
+E The bus [leave>leaves] at seven o'clock.
+E Technology [help>helps] students learn faster.
+D What does your sister do? | She works for a bank. | She work for a bank.
+D Does she like her job? | Yes, but it takes a lot of time. | Yes, but it take a lot of time.
+D Who looks after her son? | My mother looks after him. | My mother look after him.
+## everyone | everyone, each, every | everyone, everybody, each, every, nobody đi với động từ số ít: Everyone likes music. Each student has a book.
+C Mọi người trong gia đình tôi đều thích bóng đá. | Everyone in my family [likes] football. | like
+C Mỗi học sinh có một quyển sách. | Each student [has] a book. | have
+C Không ai biết câu trả lời. | Nobody [knows] the answer. | know
+E Everybody [want>wants] a good job.
+E Every child [need>needs] a good education.
+E Everyone [are>is] ready for the test.
+D Is the team ready? | Yes, everyone is here. | Yes, everyone are here.
+D Do they all have a laptop? | Yes, each person has one. | Yes, each person have one.
+D Great! Who knows the password? | Nobody knows it. | Nobody know it.
+## head-noun | Tìm đúng chủ ngữ chính | Động từ hợp với danh từ chính, không hợp với danh từ sau of: The price of houses is high. The number of… is, nhưng A number of… are.
+C Giá nhà rất cao. | The price of houses [is] very high. | are
+C Số lượng khách du lịch đang tăng. | The number of tourists [is] increasing. | are
+C Một số sinh viên đang đợi bên ngoài. | A number of students [are] waiting outside. | is
+E The quality of these products [are>is] very good.
+E The number of cars [have>has] increased.
+E One of my friends [live>lives] in Japan.
+D Why did you move out of the city? | The cost of living is too high there. | The cost of living are too high there.
+D Is it also too crowded? | Yes, the number of people is growing fast. | Yes, the number of people are growing fast.
+D Do your friends still live there? | One of them does. | One of them do.
+# present-simple
+## habit | Thói quen và sự thật | Việc lặp lại hoặc luôn đúng thì dùng hiện tại đơn, không dùng be + động từ: I get up at six. (Không nói: I am get up.)
+C Tôi thường đi ngủ lúc 11 giờ. | I usually [go] to bed at eleven. | am go
+C Nước sôi ở 100 độ. | Water [boils] at 100 degrees. | is boil
+C Họ chơi tennis vào cuối tuần. | They [play] tennis at the weekend. | are play || They play tennis at weekends. || They play tennis on weekends. || They play tennis on the weekend.
+E I [am agree>agree] with this opinion.
+E She [is live>lives] in a small town.
+E We [are usually eat>usually eat] at home.
+D What time do you get up? | I usually get up at six. | I am usually get up at six.
+D Wow, so early! Why? | I go for a run every morning. | I am go for a run every morning.
+D Do you eat breakfast after that? | Yes, I always have eggs. | Yes, I am always have eggs.
+## do-neg | Phủ định với don't / doesn't | don't / doesn't + động từ nguyên mẫu. Sau doesn't động từ không còn -s: She doesn't like it.
+C Cô ấy không thích cà phê. | She [doesn't like] coffee. | doesn't likes
+C Họ không sống ở đây. | They [don't live] here. | not live
+C Điện thoại của tôi không hoạt động. | My phone [doesn't work]. | don't work
+E He [don't>doesn't] eat meat.
+E My parents [not use>don't use] social media.
+E This shop doesn't [sells>sell] books.
+D Does your brother play games? | No, he doesn't play games. | No, he doesn't plays games.
+D What about sports? | He doesn't have time for sports. | He don't have time for sports.
+D And your parents? | They don't play sports. | They not play sports.
+## do-question | Câu hỏi với do / does | Do / Does + chủ ngữ + động từ nguyên mẫu. Có từ hỏi thì đặt lên đầu: Where does she work?
+C Cô ấy làm việc ở đâu? | Where [does she work]? | she works
+C Bạn có thích nhạc không? | [Do you like] music? | Are you like
+C Cửa hàng mở cửa lúc mấy giờ? | What time [does the shop open]? | the shop opens
+E Where [do>does] your father work?
+E Does he [speaks>speak] English?
+E What time [you get up>do you get up]?
+D I have a new job! | Do you like it? | Are you like it?
+D Yes! It's near the river. | How do you get there? | How you get there?
+D By bus. My boss drives. | Where does he live? | Where does he lives?
+# past-simple
+## ed-irregular | Động từ quá khứ | Việc đã xong trong quá khứ dùng V-ed hoặc dạng bất quy tắc: visit → visited, go → went, buy → bought, see → saw.
+C Hôm qua tôi đi siêu thị. | I [went] to the supermarket yesterday. | go
+C Cô ấy mua một chiếc xe mới năm ngoái. | She [bought] a new car last year. | buyed
+C Họ thăm bà vào Chủ nhật tuần trước. | They [visited] their grandmother last Sunday. | visit
+E We [see>saw] a good film last night.
+E He [leaved>left] the office at six yesterday.
+E I [meet>met] my best friend in 2015.
+D What did you do last weekend? | I went to Da Nang. | I go to Da Nang.
+D Nice! How did you travel? | We took the train. | We taked the train.
+D Did you like the food? | Yes, we ate a lot of seafood. | Yes, we eat a lot of seafood.
+## did | didn't và did | didn't / did + động từ nguyên mẫu, không chia quá khứ lần nữa: I didn't go. Did you see it?
+C Tôi không đi học hôm qua. | I [didn't go] to school yesterday. | didn't went
+C Bạn có xem phim đó không? | [Did you see] that film? | Did you saw || Did you watch that film?
+C Anh ấy không gọi cho tôi. | He [didn't call] me. | didn't called
+E She didn't [came>come] to the party.
+E Did they [finished>finish] the project last week?
+E We [don't>didn't] have a car in 2010.
+D Did you go to the meeting yesterday? | No, I didn't go. | No, I didn't went.
+D Why not? | I didn't have time. | I didn't had time.
+D My boss asked about you. | What did he say? | What did he said?
+## was-were | was / were | I, he, she, it + was; you, we, they + were. Không dùng did với was/were: He wasn't at home. (Không nói: He didn't was.)
+C Hôm qua trời lạnh. | It [was] cold yesterday. | were
+C Họ rất mệt sau chuyến đi. | They [were] very tired after the trip. | was
+C Cô ấy không ở nhà tối qua. | She [wasn't] at home last night. | didn't
+E We [was>were] late for class this morning.
+E The hotel rooms [was>were] very small.
+E He [didn't was>wasn't] happy with the result.
+D How was your trip? | It was great. | It were great.
+D Were your friends with you? | Yes, they were. | Yes, they was.
+D Was the hotel expensive? | No, it wasn't. | No, it didn't.
+# present-perfect
+## since-for | since và for | have / has + V3 cho việc bắt đầu trong quá khứ và còn tiếp tục. since + mốc thời gian (since 2020), for + khoảng thời gian (for five years).
+C Tôi sống ở đây được năm năm rồi. | I [have lived] here for five years. | live || I have been living here for five years.
+C Cô ấy làm việc ở đó từ năm 2020. | She has worked there [since] 2020. | for || She has been working there since 2020.
+C Họ quen nhau được mười năm rồi. | They [have known] each other for ten years. | know
+E I [am>have been] a student since 2023.
+E He has studied English [since>for] three years.
+E We [live>have lived] in this house since 2015.
+D Do you live in Hanoi? | Yes, I have lived here since 2022. | Yes, I live here since 2022.
+D Do you know Minh? | Yes, I have known him for two years. | Yes, I have known him since two years.
+D Is he still at the bank? | Yes, he has worked there for a long time. | Yes, he works there for a long time.
+## experience | Trải nghiệm: ever, never | Kể đã từng hay chưa từng, không nói rõ lúc nào thì dùng have / has + V3: I have never been to Japan.
+C Tôi chưa bao giờ đến Nhật Bản. | I [have never been] to Japan. | never go
+C Bạn đã bao giờ ăn sushi chưa? | [Have you ever eaten] sushi? | Did you ever eaten || Have you ever tried sushi?
+C Cô ấy đã đọc quyển sách này hai lần. | She [has read] this book twice. | have read
+E I have never [saw>seen] snow.
+E [Do>Have] you ever been to Singapore?
+E He [have>has] visited ten countries.
+D Have you ever been abroad? | Yes, I have been to Thailand. | Yes, I have be to Thailand.
+D Have you tried Thai food at home? | No, I have never cooked it. | No, I have never cook it.
+D And your sister? | She has been to Thailand twice. | She have been to Thailand twice.
+## vs-past | Hiện tại hoàn thành hay quá khứ đơn | Có mốc đã qua (yesterday, last year, in 2019) thì dùng quá khứ đơn, không dùng have + V3.
+C Tôi đã tốt nghiệp năm 2019. | I [graduated] in 2019. | have graduated
+C Cô ấy đã gọi cho tôi hôm qua. | She [called] me yesterday. | has called || She phoned me yesterday.
+C Tôi đã làm mất chìa khóa và bây giờ không vào nhà được. | I [have lost] my keys and I can't get in now. | lose
+E They [have moved>moved] to London last year.
+E I [have seen>saw] him two days ago.
+E Prices [have increased>increased] in 2010.
+D Have you finished your report? | Yes, I finished it last night. | Yes, I have finished it last night.
+D Did the teacher read it? | Not yet. I haven't sent it. | Not yet. I don't sent it.
+D When did you start it? | I started it last week. | I have started it last week.
+# future
+## will | will + động từ nguyên mẫu | Dự đoán, lời hứa, quyết định ngay lúc nói: will + V nguyên mẫu, không có to, không thêm -s.
+C Ngày mai trời sẽ mưa. | It [will rain] tomorrow. | will rains
+C Tôi sẽ giúp bạn. | I [will help] you. | will to help
+C Giá sẽ không giảm. | Prices [won't fall]. | don't will fall || Prices won't go down. || Prices won't decrease.
+E Robots will [doing>do] many jobs in the future.
+E She will [is>be] a good doctor.
+E I [will to call>will call] you tonight.
+D My bag is so heavy! | I will carry it for you. | I will to carry it for you.
+D Thanks! Is it going to rain? | I think it will rain soon. | I think it will rains soon.
+D Oh no. Will the bus be late? | Maybe. It won't be here before six. | Maybe. It won't is here before six.
+## going-to | be going to | Kế hoạch đã định hoặc dấu hiệu rõ ràng: am / is / are + going to + V. Không bỏ am / is / are.
+C Tôi định học tiếng Trung năm tới. | I [am going to study] Chinese next year. | going to study || I am going to learn Chinese next year.
+C Họ định bán nhà. | They [are going to sell] their house. | are going sell || They are going to sell the house.
+C Nhìn những đám mây kìa! Trời sắp mưa. | Look at the clouds! It [is going to rain]. | goes to rain
+E We [going to>are going to] move next month.
+E She is going to [buys>buy] a new phone.
+E I am going [visit>to visit] my aunt on Sunday.
+D What are your plans for summer? | I am going to find a job. | I going to find a job.
+D What kind of job? | I am going to work in a café. | I am going to working in a café.
+D And your sister? | She is going to stay at home. | She going to stay at home.
+## when-if | Sau when, if, before, after | Nói về tương lai nhưng sau when, if, before, after, until dùng hiện tại đơn, không dùng will.
+C Tôi sẽ gọi bạn khi tôi về đến nhà. | I will call you when I [get] home. | will get
+C Nếu trời mưa, chúng tôi sẽ ở nhà. | If it [rains], we will stay at home. | will rain || We will stay at home if it rains.
+C Hãy đợi ở đây cho đến khi tôi quay lại. | Wait here until I [come] back. | will come || Wait here until I return.
+E I will tell her when she [will arrive>arrives].
+E We will eat before we [will leave>leave].
+E If you [will study>study] hard, you will pass.
+D When will you call me? | I'll call you when I finish work. | I'll call you when I will finish work.
+D What if you finish late? | If it is too late, I'll send a message. | If it will be too late, I'll send a message.
+D OK. Can you check the tickets? | Yes, I'll check them before I go to bed. | Yes, I'll check them before I will go to bed.
+# passive
+## be-v3 | be + V3 | Vật được làm: am / is / are / was / were + V3. Không bỏ be: The car is made in Japan.
+C Cà phê được trồng ở Việt Nam. | Coffee [is grown] in Vietnam. | grown
+C Những chai này được làm từ nhựa. | These bottles [are made] of plastic. | are make || These bottles are made from plastic.
+C Cây cầu được xây năm 1998. | The bridge [was built] in 1998. | built
+E English [spoken>is spoken] in many countries.
+E The letters were [send>sent] yesterday.
+E The school [is built>was built] in 1990.
+D That's a nice bag! Where is it from? | It was made in Italy. | It made in Italy.
+D Is it leather? | Yes, it is made of real leather. | Yes, it is make of real leather.
+D Do they sell them here? | No, they are only sold online. | No, they only sold online.
+## active-passive | Chủ động hay bị động | Chủ ngữ tự làm thì chủ động, chủ ngữ bị tác động thì bị động. happen, increase, disappear không có dạng bị động.
+C Tai nạn xảy ra lúc nửa đêm. | The accident [happened] at midnight. | was happened
+C Tiếng Anh được dạy ở trường tôi. | English [is taught] at my school. | teaches
+C Dân số đã tăng nhanh. | The population [increased] quickly. | was increased || The population increased rapidly. || The population has increased quickly.
+E The number of visitors [was increased>increased] last year.
+E The windows [cleaned>were cleaned] yesterday.
+E Many trees [cut down>are cut down] every year.
+D What happened to your phone? | It was stolen on the bus. | It stole on the bus.
+D That's terrible! When was that? | It happened last night. | It was happened last night.
+D Did you tell the police? | Yes, my phone was found this morning. | Yes, my phone found this morning.
+## modal-passive | can / should / must + be + V3 | Bị động với động từ khuyết thiếu: can / should / must / will + be + V3.
+C Rác nên được tái chế. | Rubbish [should be recycled]. | should recycled || Waste should be recycled. || Garbage should be recycled.
+C Vấn đề này có thể được giải quyết. | This problem [can be solved]. | can solved
+C Bài tập phải được nộp vào thứ Sáu. | The homework [must be submitted] on Friday. | must submitted || The homework must be handed in on Friday.
+E Plastic bags should [banned>be banned].
+E The work will [is finished>be finished] tomorrow.
+E More hospitals must be [build>built].
+D The river is so dirty! | It should be cleaned soon. | It should cleaned soon.
+D Is that possible? | Yes, it can be done. | Yes, it can done.
+D Who will pay for it? | The money will be given by the city. | The money will given by the city.
+# verb-patterns
+## to-v | Động từ + to V | want, decide, plan, hope, need, choose, agree, would like + to V.
+C Tôi quyết định học ở nước ngoài. | I decided [to study] abroad. | studying
+C Cô ấy muốn mở một cửa hàng. | She wants [to open] a shop. | open
+C Họ định đi du lịch vào tháng tới. | They plan [to travel] next month. | travelling
+E I hope [seeing>to see] you soon.
+E Many people choose [live>to live] in the city.
+E He needs [practise>to practise] speaking.
+D What do you want to do this weekend? | I want to visit the museum. | I want visit the museum.
+D Good idea! Do you need a ticket? | Yes, I need to book one online. | Yes, I need book one online.
+D Can your brother come? | He decided to stay at home. | He decided staying at home.
+## v-ing | Động từ + V-ing | enjoy, avoid, finish, suggest, consider, mind, keep, spend time + V-ing.
+C Tôi thích đọc sách vào buổi tối. | I enjoy [reading] in the evening. | to read || I enjoy reading books in the evening.
+C Cô ấy đã làm xong báo cáo. | She finished [writing] the report. | to write
+C Anh ấy tránh ăn thịt. | He avoids [eating] meat. | to eat
+E She suggested [to take>taking] the bus.
+E Teenagers spend a lot of time [to play>playing] games.
+E Do you mind [open>opening] the window?
+D What do you enjoy doing? | I enjoy cooking. | I enjoy to cook.
+D Me too! How much time do you spend on it? | I spend an hour cooking every day. | I spend an hour to cook every day.
+D What should I cook tonight? | I suggest making soup. | I suggest to make soup.
+## prep-ing | Giới từ + V-ing | Sau giới từ (of, in, at, for, by, without, about) động từ luôn ở dạng V-ing: good at swimming, instead of driving.
+C Cô ấy giỏi nấu ăn. | She is good at [cooking]. | cook
+C Anh ấy rời đi mà không nói lời tạm biệt. | He left without [saying] goodbye. | say
+C Bạn có thể học bằng cách xem phim. | You can learn by [watching] films. | watch || You can learn by watching movies.
+E I am interested in [learn>learning] Chinese.
+E Thank you for [help>helping] me.
+E People should walk instead of [drive>driving].
+D You speak English well! How did you learn? | I learned by watching films. | I learned by watch films.
+D Are you good at writing too? | No, I'm afraid of making mistakes. | No, I'm afraid of make mistakes.
+D Don't worry! Want to practise together? | Yes! Thank you for helping me. | Yes! Thank you for help me.
+# word-order
+## adj-noun | Tính từ đứng trước danh từ | Tiếng Anh nói a big house, không nói a house big. Tính từ không thêm -s: two big houses.
+C Đó là một ý tưởng hay. | That is a [good idea]. | idea good
+C Họ sống trong một ngôi nhà lớn. | They live in a [big house]. | house big || They live in a large house.
+C Cô ấy có hai con mèo đen. | She has two [black cats]. | blacks cats
+E I need a [job good>good job].
+E We stayed in a [hotel cheap>cheap hotel].
+E He told us some [interestings>interesting] stories.
+D What did you buy? | I bought a red dress. | I bought a dress red.
+D Nice! Where from? | From a small shop near here. | From a shop small near here.
+D Was it expensive? | No, they have cheap clothes. | No, they have cheaps clothes.
+## adverb | Vị trí của trạng từ | always, usually, often, never đứng trước động từ thường, sau be. very much, well đứng sau tân ngữ: I like it very much.
+C Tôi luôn uống trà vào buổi sáng. | I [always drink] tea in the morning. | drink always
+C Anh ấy không bao giờ trễ. | He [is never] late. | never is
+C Cô ấy nói tiếng Anh rất tốt. | She speaks [English very well]. | very well English
+E I like [very much coffee>coffee very much].
+E She [goes often>often goes] to the gym.
+E They [usually are>are usually] at home on Sundays.
+D Do you like tennis? | Yes, I like it very much. | Yes, I like very much it.
+D How often do you play? | I usually play on Saturdays. | I play usually on Saturdays.
+D Are you busy this Saturday? | No, I am never busy on Saturdays. | No, I never am busy on Saturdays.
+## place-time | Nơi chốn trước, thời gian sau | Chủ ngữ + động từ + tân ngữ + nơi chốn + thời gian: I met her at school yesterday.
+C Tôi đã gặp cô ấy ở trường hôm qua. | I met her [at school yesterday]. | yesterday at school
+C Chúng tôi ăn tối ở nhà mỗi ngày. | We have dinner [at home every day]. | every day at home || We eat dinner at home every day.
+C Chính phủ nên đầu tư nhiều tiền hơn vào giáo dục. | The government should [invest more money] in education. | more invest money
+E He goes [every day to work>to work every day].
+E She studied [last year in London>in London last year].
+E The government should [more invest>invest more] in public transport.
+D Where were you last night? | I was at the cinema last night. | I was last night at the cinema.
+D Who with? | I met Lan there at seven. | I met there Lan at seven.
+D Fun! Do you go often? | We go to the cinema every month. | We go every month to the cinema.
+# comparison
+## er-more | So sánh hơn | Tính từ ngắn + -er, tính từ dài dùng more, rồi than: cheaper than, more expensive than. Không dùng cả hai: more cheaper.
+C Xe đạp rẻ hơn ô tô. | Bicycles are [cheaper than] cars. | more cheap than || Bikes are cheaper than cars.
+C Quyển sách này thú vị hơn bộ phim. | This book is [more interesting than] the film. | interestinger than || This book is more interesting than the movie.
+C Kết quả của tôi tốt hơn năm ngoái. | My results are [better than] last year. | more good than || My results are better than last year's.
+E Today is [more hot>hotter] than yesterday.
+E Trains are more comfortable [that>than] buses.
+E Living here is [more cheaper>cheaper] than in the city.
+D Which city do you prefer, Hue or Hanoi? | Hue. It is quieter than Hanoi. | Hue. It is more quiet that Hanoi.
+D Is it cheap? | Yes, it is cheaper than Hanoi. | Yes, it is more cheaper than Hanoi.
+D And the food? | I think it is better. | I think it is more good.
+## est-most | So sánh nhất | the + tính từ ngắn + -est, hoặc the most + tính từ dài. Sau one of the… dùng danh từ số nhiều: one of the biggest cities.
+C Đây là tòa nhà cao nhất thành phố. | This is [the tallest] building in the city. | the most tall
+C Cô ấy là học sinh giỏi nhất lớp. | She is [the best] student in the class. | the goodest || She is the best student in class.
+C Ô nhiễm là một trong những vấn đề lớn nhất. | Pollution is one of the biggest [problems]. | problem
+E This is the [expensivest>most expensive] phone in the shop.
+E He is [youngest>the youngest] person in the team.
+E It is one of the most famous [museum>museums] in the world.
+D What's the best place to visit in Vietnam? | Ha Long Bay is one of the most beautiful places. | Ha Long Bay is one of the most beautiful place.
+D When should I go? | October is the best month. | October is best month.
+D Is it expensive? | Summer is the most expensive season. | Summer is the expensivest season.
+## as-as | as … as | Bằng nhau: as + tính từ gốc + as. Không bằng: not as … as. Giữa hai chữ as không dùng dạng so sánh hơn.
+C Anh ấy cao bằng bố. | He is [as tall as] his father. | as taller as || He is as tall as his dad.
+C Bài thi này không khó như bài trước. | This test is [not as difficult as] the last one. | not as difficult than || This test is not as hard as the last one.
+C Học trực tuyến hiệu quả như học ở trường. | Online learning is [as effective as] learning at school. | as effective like
+E My room is as [bigger>big] as yours.
+E She is not as busy [than>as] her sister.
+E Train tickets are as [more expensive>expensive] as plane tickets.
+D Is your new phone good? | Yes, it is as fast as a computer. | Yes, it is as faster as a computer.
+D Was it expensive? | Not as expensive as yours. | Not as expensive than yours.
+D Is it heavy? | It is as light as my old one. | It is as light like my old one.
+# contrast-cause
+## although-despite | although / despite | although + mệnh đề (có chủ ngữ và động từ). despite / in spite of + danh từ hoặc V-ing. Không dùng although cùng but.
+C Mặc dù trời mưa, chúng tôi vẫn đi ra ngoài. | [Although] it rained, we went out. | Despite || Although it was raining, we went out. || We went out although it rained.
+C Mặc dù mưa to, trận đấu vẫn tiếp tục. | [Despite] the heavy rain, the match continued. | Although || In spite of the heavy rain, the match continued.
+C Mặc dù mệt, cô ấy vẫn làm xong bài tập. | Although she was tired, [she finished] her homework. | but she finished || She finished her homework although she was tired.
+E [Despite>Although] he is rich, he is not happy.
+E Although the exam was hard, [but I passed>I passed].
+E [Although>Despite/In spite of] the high price, many people bought it.
+D Did you enjoy the concert? | Yes, although it was very loud. | Yes, despite it was very loud.
+D Was it crowded? | Yes, but we got good seats despite the crowd. | Yes, but we got good seats although the crowd.
+D Did you get home late? | Although it was late, we took a bus. | Although it was late, but we took a bus.
+## because-of | because / because of | because + mệnh đề. because of / due to + danh từ: because of the rain. Đã có because thì không dùng so nữa.
+C Tôi ở nhà vì tôi bị ốm. | I stayed at home [because] I was sick. | because of || I stayed at home because I was ill. || I stayed home because I was sick.
+C Chuyến bay bị hủy vì thời tiết xấu. | The flight was cancelled [because of] the bad weather. | because || The flight was cancelled due to the bad weather. || The flight was cancelled because of bad weather.
+C Vì vé rất đắt, chúng tôi không đi. | Because the tickets were expensive, [we didn't go]. | so we didn't go || We didn't go because the tickets were expensive.
+E He was late [because>because of/due to] the traffic.
+E She left early [because of>because] she had a meeting.
+E Because it was cold, [so we stayed>we stayed] inside.
+D Why were you late? | Because of the traffic. | Because the traffic.
+D Again? Why don't you take the train? | Because it is too expensive. | Because of it is too expensive.
+D And the bus? | I don't take it because of the noise. | I don't take it because the noise.
+## while-whereas | while / whereas để so sánh đối lập | while / whereas nối hai mệnh đề trái ngược trong cùng một câu, không dùng thêm but: Some people like cities, while others prefer the countryside.
+C Một số người thích đi xe buýt, trong khi những người khác thích lái xe. | Some people like taking the bus, [while others] prefer driving. | while but others || Some people like taking the bus, whereas others prefer driving.
+C Anh trai tôi cao, trong khi tôi thấp. | My brother is tall, [while I am] short. | while I || My brother is tall, whereas I am short.
+C Mùa hè nóng, trong khi mùa đông lạnh. | Summer is hot, [whereas winter is] cold. | whereas winter || Summer is hot, while winter is cold.
+E Some people work at home, [while but others>while others] go to the office.
+E Tea is cheap, whereas coffee [expensive>is expensive].
+E While my sister loves cooking, [but I hate>I hate] it.
+D Are you and your sister alike? | No, she is quiet, while I am noisy. | No, she is quiet, while I noisy.
+D Do you like the same food? | While she loves fish, I prefer meat. | While she loves fish, but I prefer meat.
+D And music? | I like pop, whereas she likes rock. | I like pop, whereas but she likes rock.
+# linking
+## however | however và but | but nối hai ý trong một câu. However thường đứng đầu câu mới, sau nó có dấu phẩy: It is cheap. However, it is slow.
+C Xe buýt rẻ, nhưng nó chậm. | The bus is cheap, [but] it is slow. | however || Buses are cheap, but they are slow.
+C Căn hộ nhỏ. Tuy nhiên, nó rất sạch. | The flat is small. [However,] it is very clean. | Although || The apartment is small. However, it is very clean.
+C Tôi thích công việc này, nhưng lương thấp. | I like this job, [but] the pay is low. | however || I like this job, but the salary is low.
+E He is young, [however>but] he is very good at his job.
+E Online classes are useful. [Although,>However,] some students feel lonely.
+E The food was good, [but however>but] the service was slow.
+D How is your new flat? | It is small, but I love it. | It is small, however I love it.
+D Is it near your school? | Yes. However, the rent is high. | Yes. But however, the rent is high.
+D Will you stay there? | I want to, but I need more money. | I want to, however I need more money.
+## so-therefore | so và therefore | so nối kết quả trong cùng một câu. Therefore mở đầu câu mới, có dấu phẩy sau. Đã có because thì bỏ so.
+C Trời lạnh, nên tôi mặc áo khoác. | It was cold, [so] I wore a coat. | because || It was cold, so I put on a coat.
+C Nhiều người lái xe. Vì vậy, không khí bị ô nhiễm. | Many people drive. [Therefore,] the air is polluted. | Because || Many people drive cars. Therefore, the air is polluted.
+C Tôi bị ốm nên tôi không đi học. | I was sick, [so I didn't go] to school. | because I didn't go || I was ill, so I didn't go to school.
+E Because the shop was closed, [so I went>I went] home.
+E The price went up. [So that,>Therefore,] fewer people bought it.
+E It was late, [therefore>so] we took a taxi.
+D Why did you leave the party early? | I was tired, so I went home. | I was tired, because I went home.
+D Did you miss the bus? | Yes, so I walked. | Yes, so that I walked.
+D Are you OK today? | I slept well, so I feel better. | Because I slept well, so I feel better.
+## add-example | Thêm ý và ví dụ | In addition, Moreover + dấu phẩy để thêm ý. For example + dấu phẩy + cả câu; such as + danh từ: fruit such as apples.
+C Tôi ăn nhiều trái cây, chẳng hạn như táo. | I eat a lot of fruit, [such as] apples. | for example like || I eat a lot of fruit such as apples.
+C Tập thể dục giúp bạn khỏe mạnh. Ngoài ra, nó giảm căng thẳng. | Exercise keeps you healthy. [In addition,] it reduces stress. | In addition to || Exercise keeps you healthy. Moreover, it reduces stress.
+C Công nghệ rất hữu ích. Ví dụ, chúng ta có thể học trực tuyến. | Technology is useful. [For example,] we can study online. | Such as || Technology is very useful. For example, we can study online. || Technology is useful. For example, we can learn online.
+E Cities have many problems, [such as there is>such as] traffic.
+E The hotel is cheap. [In addition to,>In addition,/Moreover,] it is clean.
+E He speaks many languages, [such>such as] French and Thai.
+D Why do you like living here? | It is quiet. In addition, it is cheap. | It is quiet. In addition to, it is cheap.
+D What can you do there? | There are many activities, such as fishing. | There are many activities, such fishing.
+D Is it good for children? | Yes. For example, there are two parks. | Yes. Such as, there are two parks.
+# relative
+## who-which | who, which, where | who cho người, which cho vật, where cho nơi chốn (theo sau là chủ ngữ + động từ).
+C Người phụ nữ sống cạnh nhà tôi là bác sĩ. | The woman [who lives] next door is a doctor. | which lives || The woman that lives next door is a doctor.
+C Đây là quyển sách đã thay đổi cuộc đời tôi. | This is the book [which] changed my life. | who || This is the book that changed my life.
+C Đó là trường nơi tôi đã học. | That is the school [where] I studied. | which
+E I have a friend [which>who/that] speaks Korean.
+E The phone [who>which/that] I bought is broken.
+E The town [which>where] I grew up is very quiet.
+D Who is that? | She is the teacher who helped me. | She is the teacher which helped me.
+D Where did you meet her? | At the school where I studied English. | At the school which I studied English.
+D Did she write that book? | Yes, it is the book which I showed you. | Yes, it is the book who I showed you.
+## no-repeat | Không lặp lại chủ ngữ / tân ngữ | who / which đã thay cho người hoặc vật, nên không thêm he, she, it, them nữa: The film which I saw was good.
+C Bộ phim tôi xem tối qua rất hay. | The film which I [saw last night] was great. | saw it last night || The film I saw last night was great. || The film that I saw last night was great. || The film which I watched last night was great.
+C Người đàn ông gọi điện là sếp của tôi. | The man who [called] is my boss. | he called || The man that called is my boss.
+C Những món quà cô ấy mua rất đắt. | The gifts which she [bought] were expensive. | bought them || The gifts she bought were expensive. || The gifts that she bought were expensive.
+E The bag which I bought [it was>was] cheap.
+E People who [they exercise>exercise] every day are healthier.
+E The girl who sits next to me [she is>is] from Japan.
+D Which photo do you like? | The one which you took in Hue. | The one which you took it in Hue.
+D Who took this one? | A man who was standing near us. | A man who he was standing near us.
+D It's beautiful. Can I have it? | Sure, the photos that I print are free. | Sure, the photos that I print they are free.
+## verb-agree | Động từ sau who / which | Sau who / which, động từ chia theo danh từ đứng trước: a man who works, people who work. Câu chính vẫn cần động từ riêng.
+C Những người ăn nhiều rau thì khỏe mạnh. | People who [eat] a lot of vegetables are healthy. | eats
+C Tôi có một người bạn sống ở Úc. | I have a friend who [lives] in Australia. | live
+C Học sinh học chăm thường đạt điểm cao. | Students who study hard [often get] good marks. | they often get || Students who study hard often get high marks.
+E She has a brother who [work>works] in a bank.
+E Companies which [pollutes>pollute] the river must pay.
+E The man who lives upstairs [very friendly>is very friendly].
+D Do you know anyone who speaks Thai? | Yes, I have a friend who speaks it well. | Yes, I have a friend who speak it well.
+D Can she help me? | She helps people who need a translator. | She helps people who needs a translator.
+D Is she a teacher? | No, the company which employs her is Thai. | No, the company which employ her is Thai.
+# conditionals
+## type-1 | Loại 1: có thể xảy ra | If + hiện tại đơn, will + V nguyên mẫu. Không dùng will ở vế if.
+C Nếu bạn học chăm, bạn sẽ đỗ. | If you study hard, you [will pass]. | pass will || You will pass if you study hard.
+C Nếu trời đẹp, chúng tôi sẽ đi biển. | If the weather [is] nice, we will go to the beach. | will be || We will go to the beach if the weather is nice.
+C Nếu anh ấy không đến, tôi sẽ gọi cho anh ấy. | If he [doesn't come], I will call him. | won't come || I will call him if he doesn't come.
+E If I [will have>have] time, I will help you.
+E If she misses the bus, she [is>will be] late for class today.
+E If the government [will build>builds] more roads, traffic will improve.
+D Are you coming tomorrow? | If I finish my homework, I will come. | If I will finish my homework, I will come.
+D What if it rains? | If it rains, I will take a taxi. | If it rains, I take will a taxi.
+D And if you can't come? | If I can't come, I will text you. | If I won't can come, I will text you.
+## type-2 | Loại 2: không có thật ở hiện tại | If + quá khứ đơn, would + V nguyên mẫu. Dùng were cho mọi chủ ngữ: If I were you, I would…
+C Nếu tôi là bạn, tôi sẽ nhận công việc đó. | If I [were] you, I would take the job. | am || If I were you, I would take that job.
+C Nếu tôi có nhiều tiền, tôi sẽ mua một ngôi nhà. | If I had a lot of money, I [would buy] a house. | will buy || I would buy a house if I had a lot of money.
+C Nếu cô ấy sống gần đây, chúng tôi sẽ gặp nhau mỗi ngày. | If she [lived] near here, we would meet every day. | lives || We would meet every day if she lived near here.
+E If I [am>were] you, I would see a doctor.
+E If he had a car, he [will drive>would drive] to work.
+E If people [use>used] less plastic, the sea would be cleaner.
+D What would you do with a million dollars? | If I had a million dollars, I would travel. | If I have a million dollars, I would travel.
+D Where would you go? | I would go to Canada. | I would to go to Canada.
+D Should I quit my job? | If I were you, I would wait. | If I am you, I would wait.
+## unless | unless | unless = if … not, nên không dùng thêm not ở vế unless: Unless you hurry, you will be late.
+C Trừ khi bạn nhanh lên, bạn sẽ bị trễ. | Unless you [hurry], you will be late. | don't hurry || You will be late unless you hurry. || Unless you hurry up, you will be late.
+C Tôi sẽ không đi trừ khi bạn đi cùng tôi. | I won't go [unless you come] with me. | unless you don't come || I won't go unless you go with me.
+C Trừ khi trời mưa, chúng tôi sẽ chơi bóng đá. | Unless it [rains], we will play football. | doesn't rain || We will play football unless it rains.
+E Unless you [don't study>study], you will fail.
+E We will be late unless we [won't leave>leave] now.
+E Unless the company [will change>changes], it will lose customers.
+D Will you go to the party? | Not unless you go too. | Not unless you don't go too.
+D I have to work late. | Unless you leave now, you will miss it. | Unless you don't leave now, you will miss it.
+D OK, I'll ask my boss. | He will say yes unless he is busy. | He will say yes unless he will be busy.
+# conditionals-3
+## type-3 | Loại 3: trái với quá khứ | If + had + V3, would have + V3: If I had known, I would have come.
+C Nếu tôi đã học chăm hơn, tôi đã đỗ. | If I [had studied] harder, I would have passed. | studied || I would have passed if I had studied harder.
+C Nếu chúng tôi đã rời đi sớm hơn, chúng tôi đã bắt được tàu. | If we had left earlier, we [would have caught] the train. | would caught || We would have caught the train if we had left earlier.
+C Nếu tôi đã biết, tôi đã nói với bạn. | If I [had known], I would have told you. | have known || I would have told you if I had known.
+E If she [has>had] called me, I would have helped her.
+E If I had seen him, I would have [speak>spoken] to him.
+E If they [would have trained>had trained] more, they would have won.
+D You missed the show! | If I had known, I would have come. | If I knew, I would have come.
+D I sent you a message. | If I had seen it, I would have answered. | If I had saw it, I would have answered.
+D The ticket was free too! | Then I would have loved it. | Then I would loved it.
+## mixed-choice | Loại 2 hay loại 3 | Giả định về hiện tại (now, today) dùng loại 2. Giả định về quá khứ (yesterday, last year) dùng loại 3.
+C Nếu tôi có thời gian bây giờ, tôi sẽ giúp bạn. | If I [had] time now, I would help you. | had had || I would help you if I had time now.
+C Nếu tôi đã có thời gian hôm qua, tôi đã giúp bạn. | If I [had had] time yesterday, I would have helped you. | had || I would have helped you if I had had time yesterday.
+C Nếu hôm qua trời không mưa, chúng tôi đã đi ra ngoài. | If it [hadn't rained] yesterday, we would have gone out. | didn't rain || We would have gone out if it hadn't rained yesterday.
+E If I [had been>were] rich now, I would buy a boat.
+E If you [asked>had asked] me last week, I would have said yes.
+E If we had taken a taxi yesterday, we [would arrive>would have arrived] on time.
+D You look tired. Didn't you sleep? | No. If I had gone to bed early, I would have slept. | No. If I went to bed early, I would have slept.
+D Do you want coffee? | If I had time, I would drink some now. | If I had had time, I would drink some now.
+D Why did you walk here? | If I had had money yesterday, I would have bought a ticket. | If I had money yesterday, I would have bought a ticket.
+## should-have | should have + V3 | Nói một việc đáng lẽ nên làm mà không làm: should have + V3. Việc không nên làm mà đã làm: shouldn't have + V3.
+C Đáng lẽ tôi nên học chăm hơn. | I [should have studied] harder. | should studied
+C Đáng lẽ bạn không nên nói dối. | You [shouldn't have lied]. | shouldn't lied || You shouldn't have told a lie.
+C Đáng lẽ họ nên gọi cho chúng tôi. | They [should have called] us. | should have call
+E You should [told>have told] me yesterday.
+E We should have [book>booked] the hotel earlier.
+E He shouldn't [has eaten>have eaten] so much last night.
+D I failed the test. | You should have asked for help. | You should asked for help.
+D I know. I played games all night. | You shouldn't have stayed up late. | You shouldn't have stay up late.
+D What about you? Did you pass? | Yes, but I should have checked my answers. | Yes, but I should had checked my answers.
+# modals
+## base-verb | Sau can / should / must là động từ nguyên mẫu | can, could, should, must, may, might + V nguyên mẫu, không có to, không thêm -s: She can swim.
+C Cô ấy có thể nói ba thứ tiếng. | She [can speak] three languages. | can speaks
+C Chúng ta nên bảo vệ môi trường. | We [should protect] the environment. | should to protect
+C Bạn phải mặc đồng phục. | You [must wear] a uniform. | must wearing || You have to wear a uniform.
+E Students should [to read>read] every day.
+E He can [plays>play] the guitar.
+E The government must [creating>create] more jobs.
+D I have a headache. | You should drink some water. | You should to drink some water.
+D I drank a lot already. | Then you must rest. | Then you must resting.
+D Can your sister drive me home? | Yes, she can drive. | Yes, she can drives.
+## must-have-to | mustn't và don't have to | mustn't = cấm làm. don't have to = không cần làm, nhưng làm cũng được.
+C Bạn không được hút thuốc ở đây. | You [mustn't] smoke here. | don't have to || You must not smoke here.
+C Ngày mai là Chủ nhật nên tôi không cần dậy sớm. | Tomorrow is Sunday, so I [don't have to] get up early. | mustn't || Tomorrow is Sunday, so I don't need to get up early.
+C Cô ấy phải làm việc vào thứ Bảy. | She [has to] work on Saturday. | have to || She has to work on Saturdays. || She must work on Saturday.
+E It is free, so you [mustn't>don't have to/don't need to] pay.
+E He [have to>has to] take the bus every day.
+E You [don't must>mustn't/must not] use your phone in the exam.
+D Can I park here? | No, you mustn't park here. | No, you don't have to park here.
+D Do I need a ticket for the museum? | No, it's free. You don't have to buy one. | No, it's free. You mustn't buy one.
+D Does your brother have to pay? | Yes, he has to pay half. | Yes, he have to pay half.
+## may-might | may / might / could: có thể | Không chắc chắn thì dùng may / might / could + V nguyên mẫu. maybe là trạng từ, đứng đầu câu: Maybe he is ill.
+C Ngày mai trời có thể mưa. | It [might rain] tomorrow. | maybe rain || It may rain tomorrow. || It could rain tomorrow.
+C Điều này có thể gây ra nhiều vấn đề. | This [may cause] many problems. | may causes || This might cause many problems. || This could cause many problems. || This can cause many problems.
+C Có lẽ anh ấy đang bận. | [Maybe] he is busy. | May be he || Perhaps he is busy.
+E She [maybe come>may come/might come/could come] later.
+E This plan might [helps>help] poor families.
+E [May be>Maybe/Perhaps] they are at home.
+D Is Nam coming tonight? | I'm not sure. He might be late. | I'm not sure. He might late.
+D Should we wait for him? | Maybe we should call him first. | May be we should call him first.
+D What if he doesn't answer? | He may be on the bus. | He maybe on the bus.
