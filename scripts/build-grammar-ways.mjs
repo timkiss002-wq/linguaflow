@@ -16,7 +16,7 @@ readFileSync(new URL('grammar-ways.txt', dir), 'utf8')
     if (line.startsWith('## ')) {
       const [id, name, rule] = line.slice(3).split(' | ');
       if (!rule) fail(n, 'điểm ngữ pháp cần: mã | tên | quy tắc');
-      point = { id: `${topics.at(-1).topic}/${id}`, name, rule, cards: [], errors: [], chat: [] };
+      point = { id: `${topics.at(-1).topic}/${id}`, name, rule, cards: [], errors: [] };
       topics.at(-1).points.push(point);
     } else if (line.startsWith('# ')) topics.push({ topic: line.slice(2), points: [] });
     else if (line.startsWith('C ')) {
@@ -29,10 +29,6 @@ readFileSync(new URL('grammar-ways.txt', dir), 'utf8')
       const m = /^(.*?)\[([^>\]]+)>([^\]]+)\](.*)$/.exec(line.slice(2));
       if (!m) fail(n, 'câu bắt lỗi cần [sai>đúng]');
       point.errors.push({ before: m[1], wrong: m[2], right: m[3].split('/'), after: m[4] });
-    } else if (line.startsWith('D ')) {
-      const [say, right, wrong] = line.slice(2).split(' | ');
-      if (!wrong) fail(n, 'hội thoại cần: câu Linh nói | đúng | sai');
-      point.chat.push({ say, right, wrong });
     } else fail(n, 'không hiểu dòng này');
   });
 writeFileSync(new URL('grammar-ways.json', dir), `${JSON.stringify({ topics }, null, 1)}\n`);

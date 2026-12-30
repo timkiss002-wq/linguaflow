@@ -1,7 +1,8 @@
 import { act, fireEvent, render, screen } from '@testing-library/react';
 import { MemoryRouter, Route, Routes } from 'react-router-dom';
 import { afterEach, beforeEach, expect, it, vi } from 'vitest';
-import { itemsOf, readWays, sentenceOf, wrongPoints } from '@/lib/grammar-ways';
+import { itemsOf, readWays, sceneById, sentenceOf, wrongPoints } from '@/lib/grammar-ways';
+vi.mock('@/features/profile/api', () => ({ useProfile: () => ({ data: undefined }) }));
 import GrammarDayPage from './GrammarDayPage';
 
 beforeEach(() => vi.useFakeTimers({ toFake: ['Date'] }));
@@ -61,13 +62,21 @@ it('find the mistake: the right word and its correction count; not knowing shows
   expect(screen.getByTestId('grammar-day-result')).toHaveTextContent(`${items.length - 1}/${items.length}`);
 });
 
-it('chat: a wrong answer is answered again and counts once', () => {
+it('conversation: no score is shown, a slip is said back the right way, and its point comes back later', async () => {
   const items = open('2027-01-01').flatMap((i) => (i.way === 'chat' ? [i] : []));
-  const answer = (t: string) => fireEvent.click(screen.getAllByRole('button').find((b) => b.textContent!.slice(1) === t)!);
-  answer(items[0]!.line.wrong);
-  items.forEach((i, n) => {
-    answer(i.line.right);
-    if (items[n + 1]?.point.id !== i.point.id) click(/Đoạn chat tiếp|Xem kết quả/);
-  });
-  expect(screen.getByTestId('grammar-day-result')).toHaveTextContent(`${items.length - 1}/${items.length}`);
+  const scene = sceneById(readWays().days['2027-01-01']!.scene)!;
+  expect(items).toHaveLength(scene.turns.length);
+  click('Bắt đầu trò chuyện');
+  for (const [n, t] of scene.turns.entries()) {
+    const pick = n === 0 ? t.wrong : t.right;
+    await act(async () => void fireEvent.click(screen.getAllByRole('button').find((b) => b.textContent!.slice(1) === pick)!));
+    if (n === 0) expect(screen.getByText(t.recast)).toBeInTheDocument();
+    await act(async () => click('Mình nói theo rồi'));
+  }
+  expect(screen.getByText(scene.end)).toBeInTheDocument();
+  click(`Tạm biệt ${scene.who}`);
+  const end = screen.getByTestId('grammar-day-result');
+  expect(end).toHaveTextContent(scene.turns[0]!.phrases[0]![0]);
+  expect(end.textContent).not.toMatch(/\d+\/\d+|sai/i);
+  expect(wrongPoints(readWays()).map((w) => w.point.id)).toEqual([scene.turns[0]!.point]);
 });

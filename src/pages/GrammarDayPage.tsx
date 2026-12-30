@@ -5,10 +5,11 @@ import { EmptyState } from '@/components/EmptyState';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { CardsRun } from '@/features/grammar-ways/CardsRun';
-import { ChatRun } from '@/features/grammar-ways/ChatRun';
 import { ErrorsRun } from '@/features/grammar-ways/ErrorsRun';
-import { isFinished, isWrong, itemsOf, openDay, pointById, pointStates, readWays, recordFirst, wayById, wayOf, type DayRecord, type Item } from '@/lib/grammar-ways';
+import { SceneEnd, SceneRun } from '@/features/scenes/SceneRun';
+import { isFinished, isWrong, itemsOf, openDay, pointById, pointStates, readWays, recordFirst, sceneById, wayById, wayOf, type DayRecord, type Item } from '@/lib/grammar-ways';
 import { addDays, todayKey } from '@/lib/roadmap/plan';
+import { cn } from '@/lib/utils';
 import { refreshRoadmap } from '@/lib/roadmap/progress';
 
 /** /ngu-phap/:date — the day's grammar lesson: the points still wrong, then new ones, in the way of the day. */
@@ -23,6 +24,7 @@ export default function GrammarDayPage() {
 function Lesson({ date }: { date: string }) {
   const [day, setDay] = useState<DayRecord>(() => openDay(date));
   const way = wayById(day.way);
+  const scene = sceneById(day.scene);
   // the sentences left when the page was opened: leaving half way loses nothing
   const items = useMemo(() => itemsOf(day).filter((i) => !(i.key in day.first)), []); // eslint-disable-line react-hooks/exhaustive-deps
   const [over, setOver] = useState(() => isFinished(day));
@@ -34,11 +36,20 @@ function Lesson({ date }: { date: string }) {
   const of = <W extends Item['way']>(w: W) => items.filter((i): i is Extract<Item, { way: W }> => i.way === w);
 
   return (
-    <div className="mx-auto max-w-3xl space-y-5">
+    <div className={cn('mx-auto space-y-5', scene ? 'max-w-5xl' : 'max-w-3xl')}>
       <Link to="/dashboard" className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground hover:underline">
         <ArrowLeft className="size-3.5" aria-hidden /> Hôm nay
       </Link>
-      {day.points.length === 0 ? (
+      {scene ? (
+        <>
+          <h1 className="text-2xl font-bold tracking-tight">Hội thoại hôm nay</h1>
+          {over ? (
+            <Result day={day} date={date} />
+          ) : (
+            <SceneRun scene={scene} date={date} done={scene.turns.length - items.length} onFirst={(i, right) => onFirst(`${scene.id}|t${i}`, right)} onDone={onDone} />
+          )}
+        </>
+      ) : day.points.length === 0 ? (
         <EmptyState
           icon={CheckCircle2}
           title="Không còn điểm nào sai"
@@ -66,10 +77,8 @@ function Lesson({ date }: { date: string }) {
             <Result day={day} date={date} />
           ) : day.way === 'cards' ? (
             <CardsRun items={of('cards')} date={date} onFirst={onFirst} onDone={onDone} />
-          ) : day.way === 'errors' ? (
-            <ErrorsRun items={of('errors')} onFirst={onFirst} onDone={onDone} />
           ) : (
-            <ChatRun items={of('chat')} date={date} onFirst={onFirst} onDone={onDone} />
+            <ErrorsRun items={of('errors')} onFirst={onFirst} onDone={onDone} />
           )}
         </>
       )}
@@ -83,6 +92,16 @@ function Result({ day, date }: { day: DayRecord; date: string }) {
   const states = pointStates(readWays());
   const wrong = day.points.filter((id) => isWrong(states.get(id)));
   const tomorrow = wayById(wayOf(addDays(date, 1)));
+  const scene = sceneById(day.scene);
+  if (scene)
+    return (
+      <section className="space-y-5 rounded-2xl border bg-card p-6 shadow-soft" data-testid="grammar-day-result">
+        <SceneEnd scene={scene} again={wrong.length} />
+        <Button asChild>
+          <Link to="/dashboard">Về Hôm nay</Link>
+        </Button>
+      </section>
+    );
   return (
     <section className="space-y-4 rounded-2xl border bg-card p-6 shadow-soft" data-testid="grammar-day-result">
       <p className="flex items-center gap-2 text-lg font-semibold">

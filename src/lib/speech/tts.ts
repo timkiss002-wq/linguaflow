@@ -32,6 +32,7 @@ export interface SpeakOptions {
   voiceName?: string | null;
   rate?: number; // 0.5 – 1.25 in the app
   volume?: number; // 0 – 1
+  pitch?: number; // tells speakers apart when they share a voice
 }
 
 export class SpeechError extends Error {
@@ -68,6 +69,7 @@ export async function speak(text: string, opts: SpeakOptions): Promise<'ended' |
     u.lang = voice.lang;
     u.rate = opts.rate ?? 1;
     u.volume = opts.volume ?? 1;
+    u.pitch = opts.pitch ?? 1;
     u.onend = () => resolve('ended');
     u.onerror = (e) => {
       if (e.error === 'interrupted' || e.error === 'canceled') resolve('cancelled');

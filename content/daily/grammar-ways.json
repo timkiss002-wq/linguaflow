@@ -55,23 +55,6 @@
        ],
        "after": " last summer."
       }
-     ],
-     "chat": [
-      {
-       "say": "How many people are in your class?",
-       "right": "About forty students.",
-       "wrong": "About forty student."
-      },
-      {
-       "say": "That's a big class! Do you have many friends there?",
-       "right": "Yes, I have five close friends.",
-       "wrong": "Yes, I have five close friend."
-      },
-      {
-       "say": "Do they live near you?",
-       "right": "Two of them live near me, with their children.",
-       "wrong": "Two of them live near me, with their childs."
-      }
      ]
     },
     {
@@ -126,23 +109,6 @@
        ],
        "after": " online."
       }
-     ],
-     "chat": [
-      {
-       "say": "Did you finish the project?",
-       "right": "Not yet. I need more information.",
-       "wrong": "Not yet. I need more informations."
-      },
-      {
-       "say": "Can your teacher help?",
-       "right": "Yes, she gave me some good advice.",
-       "wrong": "Yes, she gave me some good advices."
-      },
-      {
-       "say": "Is there a lot to do?",
-       "right": "Yes, there is too much work this week.",
-       "wrong": "Yes, there is too many work this week."
-      }
      ]
     },
     {
@@ -196,23 +162,6 @@
         "a"
        ],
        "after": " university in Hanoi."
-      }
-     ],
-     "chat": [
-      {
-       "say": "What does your brother do?",
-       "right": "He is an accountant.",
-       "wrong": "He is accountant."
-      },
-      {
-       "say": "Where does he work?",
-       "right": "He works in an office near my house.",
-       "wrong": "He works in a office near my house."
-      },
-      {
-       "say": "How does he get to work?",
-       "right": "He has a car. The car is quite old.",
-       "wrong": "He has car. The car is quite old."
       }
      ]
     }
@@ -273,23 +222,6 @@
        ],
        "after": " students learn faster."
       }
-     ],
-     "chat": [
-      {
-       "say": "What does your sister do?",
-       "right": "She works for a bank.",
-       "wrong": "She work for a bank."
-      },
-      {
-       "say": "Does she like her job?",
-       "right": "Yes, but it takes a lot of time.",
-       "wrong": "Yes, but it take a lot of time."
-      },
-      {
-       "say": "Who looks after her son?",
-       "right": "My mother looks after him.",
-       "wrong": "My mother look after him."
-      }
      ]
     },
     {
@@ -344,23 +276,6 @@
        ],
        "after": " ready for the test."
       }
-     ],
-     "chat": [
-      {
-       "say": "Is the team ready?",
-       "right": "Yes, everyone is here.",
-       "wrong": "Yes, everyone are here."
-      },
-      {
-       "say": "Do they all have a laptop?",
-       "right": "Yes, each person has one.",
-       "wrong": "Yes, each person have one."
-      },
-      {
-       "say": "Great! Who knows the password?",
-       "right": "Nobody knows it.",
-       "wrong": "Nobody know it."
-      }
      ]
     },
     {
@@ -414,23 +329,6 @@
         "lives"
        ],
        "after": " in Japan."
-      }
-     ],
-     "chat": [
-      {
-       "say": "Why did you move out of the city?",
-       "right": "The cost of living is too high there.",
-       "wrong": "The cost of living are too high there."
-      },
-      {
-       "say": "Is it also too crowded?",
-       "right": "Yes, the number of people is growing fast.",
-       "wrong": "Yes, the number of people are growing fast."
-      },
-      {
-       "say": "Do your friends still live there?",
-       "right": "One of them does.",
-       "wrong": "One of them do."
       }
      ]
     }
@@ -496,23 +394,6 @@
        ],
        "after": " at home."
       }
-     ],
-     "chat": [
-      {
-       "say": "What time do you get up?",
-       "right": "I usually get up at six.",
-       "wrong": "I am usually get up at six."
-      },
-      {
-       "say": "Wow, so early! Why?",
-       "right": "I go for a run every morning.",
-       "wrong": "I am go for a run every morning."
-      },
-      {
-       "say": "Do you eat breakfast after that?",
-       "right": "Yes, I always have eggs.",
-       "wrong": "Yes, I am always have eggs."
-      }
      ]
     },
     {
@@ -567,23 +448,6 @@
        ],
        "after": " books."
       }
-     ],
-     "chat": [
-      {
-       "say": "Does your brother play games?",
-       "right": "No, he doesn't play games.",
-       "wrong": "No, he doesn't plays games."
-      },
-      {
-       "say": "What about sports?",
-       "right": "He doesn't have time for sports.",
-       "wrong": "He don't have time for sports."
-      },
-      {
-       "say": "And your parents?",
-       "right": "They don't play sports.",
-       "wrong": "They not play sports."
-      }
      ]
     },
     {
@@ -637,23 +501,6 @@
         "do you get up"
        ],
        "after": "?"
-      }
-     ],
-     "chat": [
-      {
-       "say": "I have a new job!",
-       "right": "Do you like it?",
-       "wrong": "Are you like it?"
-      },
-      {
-       "say": "Yes! It's near the river.",
-       "right": "How do you get there?",
-       "wrong": "How you get there?"
-      },
-      {
-       "say": "By bus. My boss drives.",
-       "right": "Where does he live?",
-       "wrong": "Where does he lives?"
       }
      ]
     }
@@ -714,23 +561,6 @@
        ],
        "after": " my best friend in 2015."
       }
-     ],
-     "chat": [
-      {
-       "say": "What did you do last weekend?",
-       "right": "I went to Da Nang.",
-       "wrong": "I go to Da Nang."
-      },
-      {
-       "say": "Nice! How did you travel?",
-       "right": "We took the train.",
-       "wrong": "We taked the train."
-      },
-      {
-       "say": "Did you like the food?",
-       "right": "Yes, we ate a lot of seafood.",
-       "wrong": "Yes, we eat a lot of seafood."
-      }
      ]
     },
     {
@@ -788,23 +618,6 @@
        ],
        "after": " have a car in 2010."
       }
-     ],
-     "chat": [
-      {
-       "say": "Did you go to the meeting yesterday?",
-       "right": "No, I didn't go.",
-       "wrong": "No, I didn't went."
-      },
-      {
-       "say": "Why not?",
-       "right": "I didn't have time.",
-       "wrong": "I didn't had time."
-      },
-      {
-       "say": "My boss asked about you.",
-       "right": "What did he say?",
-       "wrong": "What did he said?"
-      }
      ]
     },
     {
@@ -858,23 +671,6 @@
         "wasn't"
        ],
        "after": " happy with the result."
-      }
-     ],
-     "chat": [
-      {
-       "say": "How was your trip?",
-       "right": "It was great.",
-       "wrong": "It were great."
-      },
-      {
-       "say": "Were your friends with you?",
-       "right": "Yes, they were.",
-       "wrong": "Yes, they was."
-      },
-      {
-       "say": "Was the hotel expensive?",
-       "right": "No, it wasn't.",
-       "wrong": "No, it didn't."
       }
      ]
     }
@@ -941,23 +737,6 @@
        ],
        "after": " in this house since 2015."
       }
-     ],
-     "chat": [
-      {
-       "say": "Do you live in Hanoi?",
-       "right": "Yes, I have lived here since 2022.",
-       "wrong": "Yes, I live here since 2022."
-      },
-      {
-       "say": "Do you know Minh?",
-       "right": "Yes, I have known him for two years.",
-       "wrong": "Yes, I have known him since two years."
-      },
-      {
-       "say": "Is he still at the bank?",
-       "right": "Yes, he has worked there for a long time.",
-       "wrong": "Yes, he works there for a long time."
-      }
      ]
     },
     {
@@ -1015,23 +794,6 @@
        ],
        "after": " visited ten countries."
       }
-     ],
-     "chat": [
-      {
-       "say": "Have you ever been abroad?",
-       "right": "Yes, I have been to Thailand.",
-       "wrong": "Yes, I have be to Thailand."
-      },
-      {
-       "say": "Have you tried Thai food at home?",
-       "right": "No, I have never cooked it.",
-       "wrong": "No, I have never cook it."
-      },
-      {
-       "say": "And your sister?",
-       "right": "She has been to Thailand twice.",
-       "wrong": "She have been to Thailand twice."
-      }
      ]
     },
     {
@@ -1088,23 +850,6 @@
         "increased"
        ],
        "after": " in 2010."
-      }
-     ],
-     "chat": [
-      {
-       "say": "Have you finished your report?",
-       "right": "Yes, I finished it last night.",
-       "wrong": "Yes, I have finished it last night."
-      },
-      {
-       "say": "Did the teacher read it?",
-       "right": "Not yet. I haven't sent it.",
-       "wrong": "Not yet. I don't sent it."
-      },
-      {
-       "say": "When did you start it?",
-       "right": "I started it last week.",
-       "wrong": "I have started it last week."
       }
      ]
     }
@@ -1169,23 +914,6 @@
        ],
        "after": " you tonight."
       }
-     ],
-     "chat": [
-      {
-       "say": "My bag is so heavy!",
-       "right": "I will carry it for you.",
-       "wrong": "I will to carry it for you."
-      },
-      {
-       "say": "Thanks! Is it going to rain?",
-       "right": "I think it will rain soon.",
-       "wrong": "I think it will rains soon."
-      },
-      {
-       "say": "Oh no. Will the bus be late?",
-       "right": "Maybe. It won't be here before six.",
-       "wrong": "Maybe. It won't is here before six."
-      }
      ]
     },
     {
@@ -1246,23 +974,6 @@
        ],
        "after": " my aunt on Sunday."
       }
-     ],
-     "chat": [
-      {
-       "say": "What are your plans for summer?",
-       "right": "I am going to find a job.",
-       "wrong": "I going to find a job."
-      },
-      {
-       "say": "What kind of job?",
-       "right": "I am going to work in a café.",
-       "wrong": "I am going to working in a café."
-      },
-      {
-       "say": "And your sister?",
-       "right": "She is going to stay at home.",
-       "wrong": "She going to stay at home."
-      }
      ]
     },
     {
@@ -1322,23 +1033,6 @@
         "study"
        ],
        "after": " hard, you will pass."
-      }
-     ],
-     "chat": [
-      {
-       "say": "When will you call me?",
-       "right": "I'll call you when I finish work.",
-       "wrong": "I'll call you when I will finish work."
-      },
-      {
-       "say": "What if you finish late?",
-       "right": "If it is too late, I'll send a message.",
-       "wrong": "If it will be too late, I'll send a message."
-      },
-      {
-       "say": "OK. Can you check the tickets?",
-       "right": "Yes, I'll check them before I go to bed.",
-       "wrong": "Yes, I'll check them before I will go to bed."
       }
      ]
     }
@@ -1402,23 +1096,6 @@
        ],
        "after": " in 1990."
       }
-     ],
-     "chat": [
-      {
-       "say": "That's a nice bag! Where is it from?",
-       "right": "It was made in Italy.",
-       "wrong": "It made in Italy."
-      },
-      {
-       "say": "Is it leather?",
-       "right": "Yes, it is made of real leather.",
-       "wrong": "Yes, it is make of real leather."
-      },
-      {
-       "say": "Do they sell them here?",
-       "right": "No, they are only sold online.",
-       "wrong": "No, they only sold online."
-      }
      ]
     },
     {
@@ -1476,23 +1153,6 @@
         "are cut down"
        ],
        "after": " every year."
-      }
-     ],
-     "chat": [
-      {
-       "say": "What happened to your phone?",
-       "right": "It was stolen on the bus.",
-       "wrong": "It stole on the bus."
-      },
-      {
-       "say": "That's terrible! When was that?",
-       "right": "It happened last night.",
-       "wrong": "It was happened last night."
-      },
-      {
-       "say": "Did you tell the police?",
-       "right": "Yes, my phone was found this morning.",
-       "wrong": "Yes, my phone found this morning."
       }
      ]
     },
@@ -1555,23 +1215,6 @@
        ],
        "after": "."
       }
-     ],
-     "chat": [
-      {
-       "say": "The river is so dirty!",
-       "right": "It should be cleaned soon.",
-       "wrong": "It should cleaned soon."
-      },
-      {
-       "say": "Is that possible?",
-       "right": "Yes, it can be done.",
-       "wrong": "Yes, it can done."
-      },
-      {
-       "say": "Who will pay for it?",
-       "right": "The money will be given by the city.",
-       "wrong": "The money will given by the city."
-      }
      ]
     }
    ]
@@ -1631,23 +1274,6 @@
        ],
        "after": " speaking."
       }
-     ],
-     "chat": [
-      {
-       "say": "What do you want to do this weekend?",
-       "right": "I want to visit the museum.",
-       "wrong": "I want visit the museum."
-      },
-      {
-       "say": "Good idea! Do you need a ticket?",
-       "right": "Yes, I need to book one online.",
-       "wrong": "Yes, I need book one online."
-      },
-      {
-       "say": "Can your brother come?",
-       "right": "He decided to stay at home.",
-       "wrong": "He decided staying at home."
-      }
      ]
     },
     {
@@ -1705,23 +1331,6 @@
        ],
        "after": " the window?"
       }
-     ],
-     "chat": [
-      {
-       "say": "What do you enjoy doing?",
-       "right": "I enjoy cooking.",
-       "wrong": "I enjoy to cook."
-      },
-      {
-       "say": "Me too! How much time do you spend on it?",
-       "right": "I spend an hour cooking every day.",
-       "wrong": "I spend an hour to cook every day."
-      },
-      {
-       "say": "What should I cook tonight?",
-       "right": "I suggest making soup.",
-       "wrong": "I suggest to make soup."
-      }
      ]
     },
     {
@@ -1778,23 +1387,6 @@
         "driving"
        ],
        "after": "."
-      }
-     ],
-     "chat": [
-      {
-       "say": "You speak English well! How did you learn?",
-       "right": "I learned by watching films.",
-       "wrong": "I learned by watch films."
-      },
-      {
-       "say": "Are you good at writing too?",
-       "right": "No, I'm afraid of making mistakes.",
-       "wrong": "No, I'm afraid of make mistakes."
-      },
-      {
-       "say": "Don't worry! Want to practise together?",
-       "right": "Yes! Thank you for helping me.",
-       "wrong": "Yes! Thank you for help me."
       }
      ]
     }
@@ -1858,23 +1450,6 @@
        ],
        "after": " stories."
       }
-     ],
-     "chat": [
-      {
-       "say": "What did you buy?",
-       "right": "I bought a red dress.",
-       "wrong": "I bought a dress red."
-      },
-      {
-       "say": "Nice! Where from?",
-       "right": "From a small shop near here.",
-       "wrong": "From a shop small near here."
-      },
-      {
-       "say": "Was it expensive?",
-       "right": "No, they have cheap clothes.",
-       "wrong": "No, they have cheaps clothes."
-      }
      ]
     },
     {
@@ -1928,23 +1503,6 @@
         "are usually"
        ],
        "after": " at home on Sundays."
-      }
-     ],
-     "chat": [
-      {
-       "say": "Do you like tennis?",
-       "right": "Yes, I like it very much.",
-       "wrong": "Yes, I like very much it."
-      },
-      {
-       "say": "How often do you play?",
-       "right": "I usually play on Saturdays.",
-       "wrong": "I play usually on Saturdays."
-      },
-      {
-       "say": "Are you busy this Saturday?",
-       "right": "No, I am never busy on Saturdays.",
-       "wrong": "No, I never am busy on Saturdays."
       }
      ]
     },
@@ -2002,23 +1560,6 @@
         "invest more"
        ],
        "after": " in public transport."
-      }
-     ],
-     "chat": [
-      {
-       "say": "Where were you last night?",
-       "right": "I was at the cinema last night.",
-       "wrong": "I was last night at the cinema."
-      },
-      {
-       "say": "Who with?",
-       "right": "I met Lan there at seven.",
-       "wrong": "I met there Lan at seven."
-      },
-      {
-       "say": "Fun! Do you go often?",
-       "right": "We go to the cinema every month.",
-       "wrong": "We go every month to the cinema."
       }
      ]
     }
@@ -2088,23 +1629,6 @@
        ],
        "after": " than in the city."
       }
-     ],
-     "chat": [
-      {
-       "say": "Which city do you prefer, Hue or Hanoi?",
-       "right": "Hue. It is quieter than Hanoi.",
-       "wrong": "Hue. It is more quiet that Hanoi."
-      },
-      {
-       "say": "Is it cheap?",
-       "right": "Yes, it is cheaper than Hanoi.",
-       "wrong": "Yes, it is more cheaper than Hanoi."
-      },
-      {
-       "say": "And the food?",
-       "right": "I think it is better.",
-       "wrong": "I think it is more good."
-      }
      ]
     },
     {
@@ -2161,23 +1685,6 @@
         "museums"
        ],
        "after": " in the world."
-      }
-     ],
-     "chat": [
-      {
-       "say": "What's the best place to visit in Vietnam?",
-       "right": "Ha Long Bay is one of the most beautiful places.",
-       "wrong": "Ha Long Bay is one of the most beautiful place."
-      },
-      {
-       "say": "When should I go?",
-       "right": "October is the best month.",
-       "wrong": "October is best month."
-      },
-      {
-       "say": "Is it expensive?",
-       "right": "Summer is the most expensive season.",
-       "wrong": "Summer is the expensivest season."
       }
      ]
     },
@@ -2238,23 +1745,6 @@
         "expensive"
        ],
        "after": " as plane tickets."
-      }
-     ],
-     "chat": [
-      {
-       "say": "Is your new phone good?",
-       "right": "Yes, it is as fast as a computer.",
-       "wrong": "Yes, it is as faster as a computer."
-      },
-      {
-       "say": "Was it expensive?",
-       "right": "Not as expensive as yours.",
-       "wrong": "Not as expensive than yours."
-      },
-      {
-       "say": "Is it heavy?",
-       "right": "It is as light as my old one.",
-       "wrong": "It is as light like my old one."
       }
      ]
     }
@@ -2326,23 +1816,6 @@
        ],
        "after": " the high price, many people bought it."
       }
-     ],
-     "chat": [
-      {
-       "say": "Did you enjoy the concert?",
-       "right": "Yes, although it was very loud.",
-       "wrong": "Yes, despite it was very loud."
-      },
-      {
-       "say": "Was it crowded?",
-       "right": "Yes, but we got good seats despite the crowd.",
-       "wrong": "Yes, but we got good seats although the crowd."
-      },
-      {
-       "say": "Did you get home late?",
-       "right": "Although it was late, we took a bus.",
-       "wrong": "Although it was late, but we took a bus."
-      }
      ]
     },
     {
@@ -2409,23 +1882,6 @@
        ],
        "after": " inside."
       }
-     ],
-     "chat": [
-      {
-       "say": "Why were you late?",
-       "right": "Because of the traffic.",
-       "wrong": "Because the traffic."
-      },
-      {
-       "say": "Again? Why don't you take the train?",
-       "right": "Because it is too expensive.",
-       "wrong": "Because of it is too expensive."
-      },
-      {
-       "say": "And the bus?",
-       "right": "I don't take it because of the noise.",
-       "wrong": "I don't take it because the noise."
-      }
      ]
     },
     {
@@ -2488,23 +1944,6 @@
         "I hate"
        ],
        "after": " it."
-      }
-     ],
-     "chat": [
-      {
-       "say": "Are you and your sister alike?",
-       "right": "No, she is quiet, while I am noisy.",
-       "wrong": "No, she is quiet, while I noisy."
-      },
-      {
-       "say": "Do you like the same food?",
-       "right": "While she loves fish, I prefer meat.",
-       "wrong": "While she loves fish, but I prefer meat."
-      },
-      {
-       "say": "And music?",
-       "right": "I like pop, whereas she likes rock.",
-       "wrong": "I like pop, whereas but she likes rock."
       }
      ]
     }
@@ -2574,23 +2013,6 @@
        ],
        "after": " the service was slow."
       }
-     ],
-     "chat": [
-      {
-       "say": "How is your new flat?",
-       "right": "It is small, but I love it.",
-       "wrong": "It is small, however I love it."
-      },
-      {
-       "say": "Is it near your school?",
-       "right": "Yes. However, the rent is high.",
-       "wrong": "Yes. But however, the rent is high."
-      },
-      {
-       "say": "Will you stay there?",
-       "right": "I want to, but I need more money.",
-       "wrong": "I want to, however I need more money."
-      }
      ]
     },
     {
@@ -2653,23 +2075,6 @@
         "so"
        ],
        "after": " we took a taxi."
-      }
-     ],
-     "chat": [
-      {
-       "say": "Why did you leave the party early?",
-       "right": "I was tired, so I went home.",
-       "wrong": "I was tired, because I went home."
-      },
-      {
-       "say": "Did you miss the bus?",
-       "right": "Yes, so I walked.",
-       "wrong": "Yes, so that I walked."
-      },
-      {
-       "say": "Are you OK today?",
-       "right": "I slept well, so I feel better.",
-       "wrong": "Because I slept well, so I feel better."
       }
      ]
     },
@@ -2735,23 +2140,6 @@
         "such as"
        ],
        "after": " French and Thai."
-      }
-     ],
-     "chat": [
-      {
-       "say": "Why do you like living here?",
-       "right": "It is quiet. In addition, it is cheap.",
-       "wrong": "It is quiet. In addition to, it is cheap."
-      },
-      {
-       "say": "What can you do there?",
-       "right": "There are many activities, such as fishing.",
-       "wrong": "There are many activities, such fishing."
-      },
-      {
-       "say": "Is it good for children?",
-       "right": "Yes. For example, there are two parks.",
-       "wrong": "Yes. Such as, there are two parks."
       }
      ]
     }
@@ -2820,23 +2208,6 @@
        ],
        "after": " I grew up is very quiet."
       }
-     ],
-     "chat": [
-      {
-       "say": "Who is that?",
-       "right": "She is the teacher who helped me.",
-       "wrong": "She is the teacher which helped me."
-      },
-      {
-       "say": "Where did you meet her?",
-       "right": "At the school where I studied English.",
-       "wrong": "At the school which I studied English."
-      },
-      {
-       "say": "Did she write that book?",
-       "right": "Yes, it is the book which I showed you.",
-       "wrong": "Yes, it is the book who I showed you."
-      }
      ]
     },
     {
@@ -2903,23 +2274,6 @@
        ],
        "after": " from Japan."
       }
-     ],
-     "chat": [
-      {
-       "say": "Which photo do you like?",
-       "right": "The one which you took in Hue.",
-       "wrong": "The one which you took it in Hue."
-      },
-      {
-       "say": "Who took this one?",
-       "right": "A man who was standing near us.",
-       "wrong": "A man who he was standing near us."
-      },
-      {
-       "say": "It's beautiful. Can I have it?",
-       "right": "Sure, the photos that I print are free.",
-       "wrong": "Sure, the photos that I print they are free."
-      }
      ]
     },
     {
@@ -2976,23 +2330,6 @@
         "is very friendly"
        ],
        "after": "."
-      }
-     ],
-     "chat": [
-      {
-       "say": "Do you know anyone who speaks Thai?",
-       "right": "Yes, I have a friend who speaks it well.",
-       "wrong": "Yes, I have a friend who speak it well."
-      },
-      {
-       "say": "Can she help me?",
-       "right": "She helps people who need a translator.",
-       "wrong": "She helps people who needs a translator."
-      },
-      {
-       "say": "Is she a teacher?",
-       "right": "No, the company which employs her is Thai.",
-       "wrong": "No, the company which employ her is Thai."
       }
      ]
     }
@@ -3062,23 +2399,6 @@
        ],
        "after": " more roads, traffic will improve."
       }
-     ],
-     "chat": [
-      {
-       "say": "Are you coming tomorrow?",
-       "right": "If I finish my homework, I will come.",
-       "wrong": "If I will finish my homework, I will come."
-      },
-      {
-       "say": "What if it rains?",
-       "right": "If it rains, I will take a taxi.",
-       "wrong": "If it rains, I take will a taxi."
-      },
-      {
-       "say": "And if you can't come?",
-       "right": "If I can't come, I will text you.",
-       "wrong": "If I won't can come, I will text you."
-      }
      ]
     },
     {
@@ -3141,23 +2461,6 @@
         "used"
        ],
        "after": " less plastic, the sea would be cleaner."
-      }
-     ],
-     "chat": [
-      {
-       "say": "What would you do with a million dollars?",
-       "right": "If I had a million dollars, I would travel.",
-       "wrong": "If I have a million dollars, I would travel."
-      },
-      {
-       "say": "Where would you go?",
-       "right": "I would go to Canada.",
-       "wrong": "I would to go to Canada."
-      },
-      {
-       "say": "Should I quit my job?",
-       "right": "If I were you, I would wait.",
-       "wrong": "If I am you, I would wait."
       }
      ]
     },
@@ -3222,23 +2525,6 @@
         "changes"
        ],
        "after": ", it will lose customers."
-      }
-     ],
-     "chat": [
-      {
-       "say": "Will you go to the party?",
-       "right": "Not unless you go too.",
-       "wrong": "Not unless you don't go too."
-      },
-      {
-       "say": "I have to work late.",
-       "right": "Unless you leave now, you will miss it.",
-       "wrong": "Unless you don't leave now, you will miss it."
-      },
-      {
-       "say": "OK, I'll ask my boss.",
-       "right": "He will say yes unless he is busy.",
-       "wrong": "He will say yes unless he will be busy."
       }
      ]
     }
@@ -3308,23 +2594,6 @@
        ],
        "after": " more, they would have won."
       }
-     ],
-     "chat": [
-      {
-       "say": "You missed the show!",
-       "right": "If I had known, I would have come.",
-       "wrong": "If I knew, I would have come."
-      },
-      {
-       "say": "I sent you a message.",
-       "right": "If I had seen it, I would have answered.",
-       "wrong": "If I had saw it, I would have answered."
-      },
-      {
-       "say": "The ticket was free too!",
-       "right": "Then I would have loved it.",
-       "wrong": "Then I would loved it."
-      }
      ]
     },
     {
@@ -3388,23 +2657,6 @@
        ],
        "after": " on time."
       }
-     ],
-     "chat": [
-      {
-       "say": "You look tired. Didn't you sleep?",
-       "right": "No. If I had gone to bed early, I would have slept.",
-       "wrong": "No. If I went to bed early, I would have slept."
-      },
-      {
-       "say": "Do you want coffee?",
-       "right": "If I had time, I would drink some now.",
-       "wrong": "If I had had time, I would drink some now."
-      },
-      {
-       "say": "Why did you walk here?",
-       "right": "If I had had money yesterday, I would have bought a ticket.",
-       "wrong": "If I had money yesterday, I would have bought a ticket."
-      }
      ]
     },
     {
@@ -3461,23 +2713,6 @@
         "have eaten"
        ],
        "after": " so much last night."
-      }
-     ],
-     "chat": [
-      {
-       "say": "I failed the test.",
-       "right": "You should have asked for help.",
-       "wrong": "You should asked for help."
-      },
-      {
-       "say": "I know. I played games all night.",
-       "right": "You shouldn't have stayed up late.",
-       "wrong": "You shouldn't have stay up late."
-      },
-      {
-       "say": "What about you? Did you pass?",
-       "right": "Yes, but I should have checked my answers.",
-       "wrong": "Yes, but I should had checked my answers."
       }
      ]
     }
@@ -3540,23 +2775,6 @@
         "create"
        ],
        "after": " more jobs."
-      }
-     ],
-     "chat": [
-      {
-       "say": "I have a headache.",
-       "right": "You should drink some water.",
-       "wrong": "You should to drink some water."
-      },
-      {
-       "say": "I drank a lot already.",
-       "right": "Then you must rest.",
-       "wrong": "Then you must resting."
-      },
-      {
-       "say": "Can your sister drive me home?",
-       "right": "Yes, she can drive.",
-       "wrong": "Yes, she can drives."
       }
      ]
     },
@@ -3623,23 +2841,6 @@
         "must not"
        ],
        "after": " use your phone in the exam."
-      }
-     ],
-     "chat": [
-      {
-       "say": "Can I park here?",
-       "right": "No, you mustn't park here.",
-       "wrong": "No, you don't have to park here."
-      },
-      {
-       "say": "Do I need a ticket for the museum?",
-       "right": "No, it's free. You don't have to buy one.",
-       "wrong": "No, it's free. You mustn't buy one."
-      },
-      {
-       "say": "Does your brother have to pay?",
-       "right": "Yes, he has to pay half.",
-       "wrong": "Yes, he have to pay half."
       }
      ]
     },
@@ -3709,23 +2910,6 @@
         "Perhaps"
        ],
        "after": " they are at home."
-      }
-     ],
-     "chat": [
-      {
-       "say": "Is Nam coming tonight?",
-       "right": "I'm not sure. He might be late.",
-       "wrong": "I'm not sure. He might late."
-      },
-      {
-       "say": "Should we wait for him?",
-       "right": "Maybe we should call him first.",
-       "wrong": "May be we should call him first."
-      },
-      {
-       "say": "What if he doesn't answer?",
-       "right": "He may be on the bus.",
-       "wrong": "He maybe on the bus."
       }
      ]
     }

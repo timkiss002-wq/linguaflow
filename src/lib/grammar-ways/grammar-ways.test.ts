@@ -2,7 +2,7 @@
 import { afterEach, describe, expect, it } from 'vitest';
 import { normalise } from '@/lib/gapfill';
 import { GRAMMAR_SEQUENCE, addDays } from '@/lib/roadmap/plan';
-import { POINTS, WAYS, checkTyped, choose, isFinished, itemsOf, lessonDone, openDay, pointStates, readWays, recordFirst, sentenceOf, wayOf, wayStats, wrongPoints } from '.';
+import { POINTS, SCENES, WAYS, answerOf, checkTyped, choose, isFinished, itemsOf, lessonDone, openDay, pointStates, readWays, recordFirst, sentenceOf, wayOf, wayStats, wrongPoints } from '.';
 
 afterEach(() => localStorage.clear());
 
@@ -14,14 +14,13 @@ function study(date: string, wrong: string[] = []) {
 }
 
 describe('content', () => {
-  it('has three points for each of the 16 chapters, in the order of the path, each with sentences for all three ways', () => {
+  it('has three points for each of the 16 chapters, in the order of the path, each with sentences and at least one conversation', () => {
     expect([...new Set(POINTS.map((p) => p.topic))]).toEqual(GRAMMAR_SEQUENCE);
     expect(POINTS).toHaveLength(48);
     expect(new Set(POINTS.map((p) => p.id)).size).toBe(48);
     for (const p of POINTS) {
       expect(p.cards, p.id).toHaveLength(3);
       expect(p.errors, p.id).toHaveLength(3);
-      expect(p.chat, p.id).toHaveLength(3);
     }
   });
   it('never offers a wrong answer that is the same as the right one', () => {
@@ -33,14 +32,42 @@ describe('content', () => {
         for (const a of c.also ?? []) expect(checkTyped(c, a), a).toBe('right');
       }
       for (const e of p.errors) for (const r of e.right) expect(normalise(r) === normalise(e.wrong) && r.replace(/\W/g, '') === e.wrong.replace(/\W/g, ''), e.wrong).toBe(false);
-      for (const l of p.chat) expect(normalise(l.right), l.right).not.toBe(normalise(l.wrong));
     }
+  });
+});
+
+describe('conversations', () => {
+  it('goes over every point, with long answers, a natural reply to a slip, and phrases to keep', () => {
+    expect(new Set(SCENES.flatMap((x) => x.turns.map((t) => t.point)))).toEqual(new Set(POINTS.map((p) => p.id)));
+    for (const x of SCENES) {
+      expect(x.turns.length, x.id).toBeGreaterThanOrEqual(6);
+      expect(new Set(x.turns.map((t) => t.point)).size, x.id).toBe(x.turns.length);
+      for (const t of x.turns) {
+        expect(answerOf(t).split(' ').length, answerOf(t)).toBeGreaterThanOrEqual(15);
+        expect(normalise(t.right), t.right).not.toBe(normalise(t.wrong));
+        expect(t.phrases.every((p) => p.length === 2 && p[0] && p[1]), t.right).toBe(true);
+      }
+    }
+  });
+
+  it('takes the one with the points still wrong, teaches nothing new by itself, and does not repeat before all were heard', () => {
+    study('2026-12-31', ['nouns-articles/uncount']);
+    expect(choose(readWays(), '2027-01-01').scene).toBe('market-dinner');
+    const d = study('2027-01-01');
+    expect(d.scene).toBe('market-dinner');
+    expect(wrongPoints(readWays())).toEqual([]);
+    expect(pointStates(readWays()).has('passive/be-v3')).toBe(false);
+    const heard = [];
+    for (let date = '2027-01-01'; heard.length < SCENES.length; date = addDays(date, 1)) if (wayOf(date) === 'chat') heard.push(study(date).scene);
+    expect(new Set(heard).size).toBe(SCENES.length);
   });
 });
 
 describe('days', () => {
   it('changes the way every day, all three in turn', () => {
-    expect(['2026-12-30', '2026-12-31', '2027-01-01', '2027-01-02'].map(wayOf)).toEqual(['cards', 'errors', 'chat', 'cards']);
+    expect(['2026-12-30', '2026-12-31', '2027-01-01', '2027-01-04', '2027-01-05', '2027-01-06', '2027-01-07'].map(wayOf)).toEqual(['cards', 'errors', 'chat', 'cards', 'errors', 'chat', 'cards']);
+    // the weekend only repeats what is wrong, so it has no conversation
+    for (let d = '2027-01-02'; d < '2027-04-01'; d = addDays(d, 7)) expect([wayOf(d), wayOf(addDays(d, 1))]).toEqual(['cards', 'errors']);
   });
 
   it('starts with plurals and brings a wrong point back the next day in another way, until it is right', () => {
@@ -58,7 +85,7 @@ describe('days', () => {
     study('2026-12-30', POINTS.map((p) => p.id));
     study('2026-12-31', POINTS.map((p) => p.id));
     expect(wrongPoints(readWays()).length).toBeGreaterThanOrEqual(3);
-    expect(choose(readWays(), '2027-01-01').fresh).toEqual([]);
+    expect(choose(readWays(), '2027-01-04').fresh).toEqual([]);
     expect(choose(readWays(), '2027-01-02').points.length).toBeGreaterThan(0);
     localStorage.clear();
     study('2026-12-31');

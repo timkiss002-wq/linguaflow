@@ -1,0 +1,404 @@
+// Hội thoại theo tình huống (ngày Hội thoại của bài ngữ pháp). Sửa ở đây rồi chạy: node scripts/build-scenes.mjs
+// # mã | nơi (cafe, supermarket, park) | tên tình huống | người nói chuyện | giọng (female, male) | mở đầu
+// T điểm ngữ pháp (mã trong grammar-ways.txt), rồi:
+//   P câu của người kia        PV nghĩa
+//   M câu của bạn, chỗ cần chọn viết [đúng>sai]        MV ý tiếng Việt
+//   R người kia nhắc lại câu đúng một cách tự nhiên khi bạn chọn chỗ sai
+//   K cụm từ nên nhớ = nghĩa ; …
+// E câu kết của người kia | nghĩa
+# cafe-old-friend | cafe | Người mình nể | Linh | female | Lâu rồi mới gặp Linh. Cô ấy đã gọi sẵn cho bạn một ly latte.
+T relative/who-which
+P Hey, long time no see! I got you a latte. So, who was that guy you were talking to outside?
+PV Lâu quá không gặp! Mình gọi latte cho cậu rồi này. Mà anh chàng cậu vừa nói chuyện ngoài kia là ai thế?
+M Oh, thanks, you're a lifesaver! That's Chris, a friend [who's studying software engineering>which is studying software engineering]. To be honest, he's someone I really look up to.
+MV Cảm ơn nhé, đúng lúc quá! Đó là Chris, một người bạn đang học kỹ thuật phần mềm. Thật ra, cậu ấy là người mình rất nể.
+R Ah, a friend who's studying software engineering. Cool!
+K look up to = ngưỡng mộ, nể ; to be honest = thật lòng mà nói ; you're a lifesaver = cậu cứu mình rồi
+T contrast-cause/although-despite
+P Really? What's so special about him?
+PV Thật à? Cậu ấy có gì đặc biệt thế?
+M Well, [despite having a busy schedule>despite he has a busy schedule], he always makes time for charity work. Last month he even gave up his weekends to teach kids in a small village.
+MV Ừm, dù lịch rất bận, cậu ấy luôn dành thời gian làm từ thiện. Tháng trước cậu ấy còn bỏ cả cuối tuần để dạy trẻ con ở một ngôi làng nhỏ.
+R Wow, despite having such a busy schedule? That's amazing.
+K make time for = dành thời gian cho ; give up = từ bỏ, hy sinh ; charity work = việc từ thiện
+T relative/no-repeat
+P That's so kind of him. Is that why you admire him?
+PV Cậu ấy tốt thật. Vì thế mà cậu nể cậu ấy à?
+M Yeah. What I like most is that he never shows off. Most of [the things he does are>the things he does them are] really small, but they make a big difference.
+MV Ừ. Điều mình thích nhất là cậu ấy không bao giờ khoe khoang. Phần lớn những việc cậu ấy làm rất nhỏ, nhưng tạo ra khác biệt lớn.
+R Right, the things he does are small, but they matter.
+K what I like most is = điều mình thích nhất là ; show off = khoe khoang ; make a big difference = tạo khác biệt lớn
+T present-perfect/since-for
+P How long have you two known each other?
+PV Hai cậu quen nhau bao lâu rồi?
+M [We've known each other for about three years>We know each other since about three years]. We met in our first year, and we clicked right away because we're both into music.
+MV Bọn mình quen nhau khoảng ba năm rồi. Bọn mình gặp nhau hồi năm nhất và hợp nhau ngay vì cả hai đều mê nhạc.
+R Oh nice, you've known each other for three years already!
+K click right away = hợp nhau ngay ; be into = thích, mê
+T verb-patterns/prep-ing
+P Aww, that's sweet. Has he changed you in any way?
+PV Dễ thương ghê. Cậu ấy có làm cậu thay đổi gì không?
+M Definitely. I used to spend all my free time on my phone, you know. Now, [instead of scrolling all night>instead of scroll all night], I try to give a hand whenever someone needs it.
+MV Chắc chắn rồi. Trước đây rảnh là mình chỉ ôm điện thoại, cậu biết đấy. Giờ thay vì lướt mạng cả đêm, mình cố giúp một tay khi ai đó cần.
+R Good for you! Helping people instead of scrolling all night.
+K used to = trước đây từng ; give a hand = giúp một tay ; instead of = thay vì
+T nouns-articles/plural
+P I'd love to meet him! Is he free this weekend?
+PV Mình muốn gặp cậu ấy quá! Cuối tuần này cậu ấy rảnh không?
+M I think so. He's organising a small event at the library, and he still needs [two or three more volunteers>two or three more volunteer]. Why don't we go together and catch up afterwards?
+MV Mình nghĩ là có. Cậu ấy đang tổ chức một sự kiện nhỏ ở thư viện và vẫn cần thêm hai ba tình nguyện viên. Hay mình cùng đi rồi tán gẫu sau đó?
+R Two or three more volunteers? Count me in!
+K why don't we = hay là mình ; catch up = gặp gỡ, kể chuyện cho nhau
+E Sounds like a plan! Drink your latte before it gets cold. | Chốt nhé! Uống latte đi kẻo nguội.
+# market-dinner | supermarket | Mua đồ nấu bữa tối | Nam | male | Tối nay bạn và Nam nấu ăn đãi cả nhóm. Hai người vừa lấy xe đẩy.
+T future/going-to
+P Okay, we've got one hour. What's the plan for tonight?
+PV Rồi, mình có một tiếng. Tối nay kế hoạch là gì đây?
+M So, [I'm going to make spaghetti>I going to make spaghetti], because it's quick and everyone's into it. You can take care of the salad, if that's okay with you.
+MV Thế này, mình định làm mì Ý, vì nhanh mà ai cũng thích. Cậu lo món salad nhé, nếu cậu thấy ổn.
+R Great, so you're going to make spaghetti. I'm hungry already!
+K take care of = lo, chăm sóc ; if that's okay with you = nếu cậu thấy ổn
+T nouns-articles/uncount
+P No problem. Do we need anything else for the pasta?
+PV Được thôi. Món mì cần thêm gì nữa không?
+M Yeah, we've run out of cheese, and [we don't have much oil left>we don't have many oils left]. Oh, and can you pick up some garlic on the way?
+MV Có, nhà hết phô mai rồi, và dầu ăn cũng không còn nhiều. À, tiện đường cậu lấy ít tỏi nhé?
+R Not much oil left? Okay, I'll get a bottle.
+K run out of = hết ; pick up = lấy, mua ; on the way = tiện đường
+T comparison/er-more
+P Look, there are two kinds of cheese here. Which one should we get?
+PV Này, có hai loại phô mai. Mình lấy loại nào?
+M Let's go for this one. [It's a bit cheaper than the other one>It's a bit more cheap than the other one], and honestly, I can't tell the difference.
+MV Lấy loại này đi. Nó rẻ hơn loại kia một chút, mà nói thật, mình chẳng phân biệt được.
+R Yep, it's cheaper than the other one. Good choice!
+K go for = chọn ; tell the difference = phân biệt được
+T passive/be-v3
+P What about the tomatoes? These look really fresh.
+PV Còn cà chua thì sao? Mấy quả này trông tươi quá.
+M They do! And look, [they're grown right here in Da Lat>they grown right here in Da Lat]. I'd rather buy local food than something that travelled halfway around the world.
+MV Ừ tươi thật! Nhìn này, chúng được trồng ngay ở Đà Lạt. Mình thà mua đồ trong nước còn hơn thứ đi nửa vòng trái đất.
+R Oh, they're grown in Da Lat? Then let's take a kilo.
+K I'd rather … than … = mình thà … còn hơn … ; local food = đồ ăn địa phương
+T modals/must-have-to
+P Should we get some drinks too? I can carry them.
+PV Mình mua thêm đồ uống không? Mình xách được.
+M That's sweet of you, but [we don't have to buy any drinks>we mustn't buy any drinks]. Mai said she'd bring some, so let's not go over our budget.
+MV Cậu tốt quá, nhưng mình không cần mua đồ uống đâu. Mai bảo sẽ mang đến, nên đừng tiêu quá ngân sách.
+R Perfect, so we don't have to buy any. Less to carry!
+K that's sweet of you = cậu tốt quá ; go over our budget = vượt ngân sách
+T nouns-articles/article
+P Fine by me. Anything for dessert?
+PV Mình sao cũng được. Có món tráng miệng không?
+M How about ice cream? Actually, wait. My cousin is [a pastry chef, and he works at>pastry chef, and he works at] a bakery near my place. He might give us a cake if I ask nicely!
+MV Kem nhé? À khoan. Anh họ mình là thợ làm bánh, làm ở tiệm bánh gần nhà mình. Mình xin khéo thì có khi anh ấy cho cái bánh!
+R Your cousin is a pastry chef? Why didn't you tell me earlier!
+K how about = … thì sao ; ask nicely = xin khéo
+E Best idea ever. Let's pay before the queue gets longer. | Ý hay nhất hôm nay. Mình ra trả tiền trước khi hàng dài thêm.
+# park-trip | park | Kể chuyến đi chơi | Linh | female | Bạn và Linh ngồi ghế đá trong công viên, buổi chiều trời mát.
+T past-simple/ed-irregular
+P You look so relaxed! How was your trip?
+PV Trông cậu thư thái ghê! Chuyến đi thế nào?
+M It was just what I needed. [We took the night train to Da Nang>We taked the night train to Da Nang] right after our exams, just to get away from it all.
+MV Đúng thứ mình cần luôn. Bọn mình đi tàu đêm vào Đà Nẵng ngay sau khi thi xong, chỉ để thoát khỏi mọi thứ.
+R You took the night train? That sounds fun!
+K just what I needed = đúng thứ mình cần ; get away from it all = tạm thoát khỏi mọi thứ
+T past-simple/was-were
+P Lucky you! Was the weather good?
+PV Sướng thế! Thời tiết đẹp không?
+M Most of the time, yeah. [The first two days were a bit rainy>The first two days was a bit rainy], but we didn't mind. We just hung out at a café and talked for hours.
+MV Phần lớn là đẹp. Hai ngày đầu hơi mưa, nhưng bọn mình không để tâm. Bọn mình ngồi cafe nói chuyện hàng tiếng.
+R The first two days were rainy? Well, cafés are nice too.
+K hang out = đi chơi, tụ tập ; for hours = hàng tiếng liền ; we didn't mind = bọn mình không bận tâm
+T comparison/est-most
+P So what was the highlight?
+PV Vậy điều đáng nhớ nhất là gì?
+M Watching the sunrise on the beach, for sure. It was [one of the most beautiful things>one of the most beautiful thing] I've ever seen. I couldn't take my eyes off it.
+MV Chắc chắn là ngắm bình minh trên biển. Đó là một trong những điều đẹp nhất mình từng thấy. Mình không rời mắt nổi.
+R One of the most beautiful things ever? Now I'm jealous.
+K for sure = chắc chắn ; I couldn't take my eyes off it = mình không rời mắt nổi
+T present-perfect/experience
+P I'm so jealous. I should travel more.
+PV Ghen tị quá. Mình phải đi nhiều hơn mới được.
+M You really should! [Have you ever been to Hoi An>Did you ever been to Hoi An]? It's only half an hour away, and the old town is stunning at night.
+MV Nên lắm! Cậu đã bao giờ đến Hội An chưa? Chỉ cách nửa tiếng thôi, và phố cổ ban đêm đẹp mê.
+R Have I ever been to Hoi An? No, never! Is it nice?
+K half an hour away = cách nửa tiếng ; stunning = đẹp mê hồn
+T contrast-cause/because-of
+P I've only seen pictures. Isn't it always crowded, though?
+PV Mình chỉ xem ảnh thôi. Nhưng chỗ đó lúc nào cũng đông mà?
+M It can be. We nearly left early [because of the crowds>because the crowds], but then we found a quiet street by the river. It turned out to be the best part of the day.
+MV Cũng có lúc. Bọn mình suýt về sớm vì đông, nhưng rồi tìm được một con phố yên tĩnh cạnh sông. Hóa ra đó lại là lúc vui nhất trong ngày.
+R You nearly left because of the crowds? I'm glad you stayed!
+K nearly = suýt ; turn out to be = hóa ra là
+T conditionals/type-2
+P Would you go back?
+PV Cậu có muốn quay lại không?
+M In a heartbeat! [If I had more money, I'd go>If I have more money, I'd go] every summer. But what matters most is who you're with, not where you go.
+MV Quay lại ngay luôn! Nếu có nhiều tiền hơn, hè nào mình cũng đi. Nhưng quan trọng nhất là đi với ai, không phải đi đâu.
+R If you had more money, you'd live there, wouldn't you?
+K in a heartbeat = ngay lập tức, không cần nghĩ ; what matters most is = điều quan trọng nhất là
+E Then take me with you next time! | Vậy lần sau rủ mình đi cùng nhé!
+# cafe-exams | cafe | Than thở mùa thi | Mai | female | Quán cafe mùa thi. Mai gấp laptop lại và thở dài.
+T present-simple/habit
+P Ugh, I'm so tired. How do you stay calm during exam season?
+PV Ôi mệt quá. Sao mùa thi mà cậu vẫn bình tĩnh thế?
+M Honestly, I don't always! But [I usually go for a walk>I'm usually go for a walk] when I feel stressed out. It helps me clear my head.
+MV Thật ra đâu phải lúc nào cũng thế! Nhưng mình thường đi dạo khi thấy căng thẳng. Nó giúp đầu óc mình nhẹ hơn.
+R You usually go for a walk? Maybe I should try that.
+K stressed out = căng thẳng ; clear my head = cho đầu óc nhẹ nhõm
+T verb-patterns/v-ing
+P I just can't focus. I keep checking my phone.
+PV Mình không tập trung được. Cứ mở điện thoại suốt.
+M Same here! I used to be glued to mine. These days I [avoid keeping it on my desk>avoid to keep it on my desk], and it really makes a difference.
+MV Mình cũng thế! Trước đây mình dán mắt vào điện thoại. Dạo này mình tránh để nó trên bàn, và khác hẳn luôn.
+R Avoid keeping it on the desk. Okay, it's going in my bag.
+K same here = mình cũng vậy ; be glued to = dán mắt vào ; these days = dạo này
+T linking/however
+P Do you study here a lot?
+PV Cậu có hay học ở đây không?
+M Quite often, yeah. The coffee's great and I love the atmosphere. [However, it gets a bit noisy>Although, it gets a bit noisy] in the evening, so I'd rather come in the morning.
+MV Khá thường xuyên. Cà phê ngon và mình thích không khí ở đây. Tuy nhiên, buổi tối hơi ồn, nên mình thích đến buổi sáng hơn.
+R True. However, I'm never awake in the morning!
+K quite often = khá thường xuyên ; atmosphere = không khí, bầu không khí ; a bit = hơi, một chút
+T conditionals-3/should-have
+P How did your last test go, by the way?
+PV Mà bài kiểm tra vừa rồi của cậu thế nào?
+M Not as well as I'd hoped. I stayed up all night, which was a bad idea. [I should have started earlier>I should started earlier], but you live and learn, right?
+MV Không tốt như mình mong. Mình thức trắng đêm, đúng là dại. Đáng lẽ mình nên bắt đầu sớm hơn, nhưng sai thì học thôi nhỉ?
+R You should have started earlier? Me too, every single time!
+K stay up all night = thức trắng đêm ; you live and learn = sai rồi mới khôn ra
+T conditionals/type-1
+P Tell me about it! I'm worried about Friday.
+PV Còn phải nói! Mình lo cho thứ Sáu quá.
+M Don't be so hard on yourself. [If we work together, we'll get through>If we will work together, we'll get through] it. I can go over the difficult parts with you tonight.
+MV Đừng khắt khe với mình quá. Nếu mình học cùng nhau, mình sẽ vượt qua được. Tối nay mình có thể ôn lại mấy phần khó với cậu.
+R If we work together, we'll be fine. I like that!
+K be hard on yourself = khắt khe với bản thân ; get through = vượt qua ; go over = ôn lại, xem lại
+T modals/base-verb
+P You're the best! What can I do in return?
+PV Cậu là nhất! Mình trả ơn thế nào đây?
+M Don't mention it! But since you asked, [you can explain that last chapter>you can to explain that last chapter] to me. I still can't get my head around it.
+MV Có gì đâu! Nhưng cậu đã hỏi thì giảng cho mình chương cuối nhé. Mình vẫn chưa hiểu nổi nó.
+R I can explain the last chapter? Easy, I love that one!
+K don't mention it = có gì đâu ; get my head around = hiểu nổi
+E Deal! And the next coffee is on me. | Chốt! Ly cà phê sau mình mời.
+# market-staff | supermarket | Hỏi nhân viên siêu thị | David | male | Bạn đang tìm quà cho mẹ nhưng không thấy kệ nào. Một nhân viên bước tới.
+T present-simple/do-question
+P Hi there! You look a bit lost. Can I help you?
+PV Chào bạn! Bạn có vẻ đang tìm gì đó. Mình giúp được gì không?
+M Oh, yes please. I'm looking for a gift for my mum. [Do you have any nice teas>Are you have any nice teas]? She's really into that kind of thing.
+MV À, nhờ bạn với. Mình đang tìm quà cho mẹ. Bên mình có loại trà nào ngon không? Mẹ mình rất mê mấy thứ đó.
+R Do we have any nice teas? Of course, follow me!
+K look for = tìm ; that kind of thing = mấy thứ kiểu đó
+T relative/verb-agree
+P Sure, they're over here. Is she picky about tea?
+PV Có chứ, ở bên này. Mẹ bạn có kén trà không?
+M Not too picky, but she's one of those [people who drink tea>people who drinks tea] all day long. So I'd like something a little special this time.
+MV Không quá kén, nhưng mẹ là kiểu người uống trà cả ngày. Nên lần này mình muốn thứ gì đó đặc biệt một chút.
+R Ah, one of those people who drink tea all day. Just like me!
+K picky = kén chọn ; all day long = suốt cả ngày ; I'd like = mình muốn
+T word-order/adj-noun
+P How about this green tea? It's very popular.
+PV Loại trà xanh này thì sao? Nó bán chạy lắm.
+M It smells wonderful! And it comes in [such a pretty wooden box>such a box wooden pretty]. She could keep her jewellery in it afterwards.
+MV Thơm quá! Lại còn đựng trong một chiếc hộp gỗ xinh thế này. Sau này mẹ có thể dùng nó đựng trang sức.
+R Yes, it's a pretty wooden box, isn't it? People love it.
+K it comes in = nó được đựng trong ; afterwards = sau đó
+T passive/active-passive
+P Good eye! It's actually our last one this week.
+PV Tinh mắt đấy! Thật ra đây là hộp cuối trong tuần này.
+M Really? I guess I came just in time. By the way, [has the price gone up recently>has the price been gone up recently]? I thought it was a bit cheaper last month.
+MV Thật à? Vậy là mình đến vừa kịp. Nhân tiện, giá mới tăng gần đây à? Mình nhớ tháng trước rẻ hơn một chút.
+R Yes, the price has gone up a little, I'm afraid.
+K just in time = vừa kịp lúc ; by the way = nhân tiện
+T modals/may-might
+P I'm afraid so, but members get ten percent off.
+PV Tiếc là vậy, nhưng thành viên được giảm mười phần trăm.
+M That sounds good. [I might sign up, then>I maybe sign up, then]. Does it take long? I'm in a bit of a hurry.
+MV Nghe hay đấy. Vậy có lẽ mình sẽ đăng ký. Có lâu không? Mình hơi vội.
+R You might sign up? It only takes a minute!
+K sign up = đăng ký ; in a hurry = đang vội
+T past-simple/did
+P Not at all, just your name and phone number. Did you bring a bag?
+PV Không lâu đâu, chỉ cần tên và số điện thoại. Bạn có mang túi không?
+M Oh no, [I didn't bring one>I didn't brought one]. It completely slipped my mind. Could I get a paper bag, please?
+MV Ôi, mình không mang. Mình quên béng mất. Cho mình xin một túi giấy được không?
+R You didn't bring one? No worries, here you go.
+K slip my mind = quên béng mất ; could I get = cho mình xin
+E Here you go. I hope your mum loves it! | Của bạn đây. Mong là mẹ bạn sẽ thích!
+# park-films | park | Tán gẫu về phim | Nam | male | Bạn và Nam đi dạo trong công viên sau buổi chiếu phim.
+T comparison/as-as
+P So, be honest. What did you think of the film?
+PV Nào, nói thật đi. Cậu thấy phim thế nào?
+M I had a great time, but [it wasn't as good as the first one>it wasn't as good than the first one]. The first film really left an impression on me.
+MV Mình xem rất vui, nhưng nó không hay bằng phần đầu. Phần đầu để lại ấn tượng mạnh với mình.
+R Yeah, not as good as the first one. I agree.
+K have a great time = rất vui ; leave an impression on = để lại ấn tượng với
+T contrast-cause/while-whereas
+P I loved the music, though. Did your sister like it?
+PV Nhưng mình mê phần nhạc. Em gái cậu có thích không?
+M Not really! We have completely different tastes. [I'm into science fiction, while she prefers>I'm into science fiction, while but she prefers] romantic comedies, so we always argue about what to watch.
+MV Không hẳn! Hai đứa mình gu khác hẳn nhau. Mình mê khoa học viễn tưởng, còn nó thích phim hài lãng mạn, nên bọn mình luôn cãi nhau xem phim gì.
+R Ha, you like science fiction while she prefers comedies. Classic!
+K have different tastes = gu khác nhau ; argue about = cãi nhau về
+T relative/who-which
+P Ha, same in my family. What's your all-time favourite?
+PV Ha, nhà mình cũng thế. Phim cậu thích nhất mọi thời đại là gì?
+M That's a tough one. If I had to pick, I'd say Coco. It's a film [which always makes me cry>who always makes me cry], no matter how many times I watch it.
+MV Khó ghê. Nếu phải chọn thì mình chọn Coco. Đó là phim lúc nào cũng làm mình khóc, dù xem bao nhiêu lần.
+R A film which always makes you cry? Aww!
+K that's a tough one = câu này khó đây ; if I had to pick = nếu phải chọn ; no matter how many times = dù bao nhiêu lần
+T word-order/adverb
+P I didn't know you were so emotional! Do you go to the cinema a lot?
+PV Không ngờ cậu dễ xúc động thế! Cậu có hay ra rạp không?
+M Not as much as I'd like to. [I usually watch films at home>I watch usually films at home], since it's more convenient. But nothing beats the big screen, you know.
+MV Không nhiều như mình muốn. Mình thường xem ở nhà vì tiện hơn. Nhưng chẳng gì bằng màn hình lớn, cậu biết mà.
+R I usually watch them at home too. It's cheaper!
+K not as much as I'd like to = không nhiều như mình muốn ; nothing beats = chẳng gì bằng
+T linking/add-example
+P True. Do you think films can teach us anything?
+PV Đúng. Cậu có nghĩ phim dạy ta được điều gì không?
+M Absolutely. They open our eyes to other cultures. [For example, I learned>Such as, I learned] a lot about Mexico from Coco, and I'd never even thought about it before.
+MV Chắc chắn rồi. Phim mở mang cho ta về các nền văn hóa khác. Ví dụ, mình biết thêm nhiều về Mexico nhờ Coco, trước đó mình còn chưa từng nghĩ đến.
+R For example, Mexico! I learned a lot from that film too.
+K absolutely = hoàn toàn đồng ý ; open our eyes to = giúp ta mở mang về
+T agreement/everyone
+P Good point. Should we do a film night next week?
+PV Có lý. Tuần sau mình làm một buổi tối xem phim nhé?
+M Count me in! Let's do it at my place. [Everyone brings a snack>Everyone bring a snack], and we take turns choosing the film. What do you say?
+MV Tính mình vào nhé! Làm ở nhà mình đi. Mỗi người mang một món ăn vặt, rồi thay phiên nhau chọn phim. Cậu thấy sao?
+R Everyone brings a snack? I'm bringing popcorn!
+K count me in = tính mình vào ; take turns = thay phiên nhau ; what do you say = cậu thấy sao
+E I'm in! But no romantic comedies, please. | Mình tham gia! Nhưng làm ơn đừng phim hài lãng mạn.
+# cafe-plans | cafe | Chuyện tương lai | Linh | female | Linh vừa có việc làm thêm mới và muốn nghe kế hoạch của bạn.
+T verb-patterns/to-v
+P Guess what? I got the job! What about you, any plans after graduation?
+PV Đoán xem? Mình được nhận rồi! Còn cậu, tốt nghiệp xong có dự định gì không?
+M Congratulations, I'm so happy for you! As for me, [I've decided to apply>I've decided applying] for a scholarship. It's been on my mind for ages.
+MV Chúc mừng nhé, mừng cho cậu quá! Còn mình, mình quyết định nộp học bổng. Mình nghĩ về nó lâu lắm rồi.
+R You've decided to apply? That's huge!
+K as for me = còn về phần mình ; be on my mind = cứ nghĩ mãi ; for ages = lâu lắm rồi
+T future/will
+P Wow, that's a big step! Are you nervous?
+PV Ôi, một bước lớn đấy! Cậu có hồi hộp không?
+M A little bit, to be honest. But I believe [it will be worth it>it will is worth it] in the long run. I don't want to look back and regret not trying.
+MV Hơi hơi, thật lòng là vậy. Nhưng mình tin về lâu dài sẽ xứng đáng. Mình không muốn sau này nhìn lại rồi tiếc vì không thử.
+R It will be worth it, I'm sure!
+K worth it = xứng đáng ; in the long run = về lâu dài ; look back = nhìn lại
+T agreement/head-noun
+P I love that attitude. Isn't it hard to get one?
+PV Mình thích tinh thần đó. Nhưng xin học bổng khó lắm phải không?
+M It's quite competitive, yeah. [The number of applicants goes up>The number of applicants go up] every year. Still, I'd rather give it a shot than do nothing.
+MV Khá cạnh tranh. Số người nộp tăng lên mỗi năm. Dù vậy, mình thà thử một lần còn hơn không làm gì.
+R The number goes up every year? You'll stand out, though.
+K go up = tăng lên ; give it a shot = thử một lần ; still = dù vậy
+T conditionals/unless
+P So what's the hardest part?
+PV Vậy phần khó nhất là gì?
+M The language test, for sure. [Unless I practise every day, I won't get>Unless I don't practise every day, I won't get] the score I need. I'm working on my speaking at the moment.
+MV Chắc chắn là bài thi ngoại ngữ. Nếu không luyện mỗi ngày, mình sẽ không đạt điểm cần. Hiện mình đang luyện nói.
+R Unless you practise every day? Then let's practise right now!
+K work on = cố gắng cải thiện ; at the moment = hiện tại
+T linking/so-therefore
+P Your English sounds great to me!
+PV Mình thấy tiếng Anh của cậu hay mà!
+M Thanks, that means a lot! I still get nervous, [so I talk to myself>because I talk to myself] in the mirror every night. My brother thinks I've lost my mind!
+MV Cảm ơn, nghe vậy mình vui lắm! Mình vẫn hay run, nên tối nào cũng tự nói chuyện trước gương. Anh trai mình tưởng mình mất trí rồi!
+R So you talk to yourself in the mirror? I love it!
+K that means a lot = điều đó rất có ý nghĩa với mình ; lose my mind = mất trí
+T future/when-if
+P Ha! Promise me you won't forget your friends when you're abroad.
+PV Ha! Hứa với mình là đi nước ngoài rồi đừng quên bạn bè nhé.
+M No way! [When I get there, I'll call>When I will get there, I'll call] you every week. And you have to come and visit, no excuses!
+MV Không đời nào! Khi đến nơi, tuần nào mình cũng gọi cho cậu. Và cậu phải sang thăm mình đấy, không viện cớ!
+R When you get there, call me first, okay?
+K no way = không đời nào ; no excuses = không viện cớ
+E Deal! I'll start saving money today. | Chốt! Mình bắt đầu tiết kiệm từ hôm nay.
+# market-surprise | supermarket | Chuẩn bị tiệc bất ngờ | Mai | female | Bạn và Mai đi mua đồ làm sinh nhật bất ngờ cho Nam.
+T agreement/third-s
+P Okay, party time! What does Nam like?
+PV Rồi, tiệc tùng thôi! Nam thích gì nhỉ?
+M Let me think. [He loves chocolate cake, and he>He love chocolate cake, and he] can't stand anything with coconut. Let's play it safe and go for chocolate.
+MV Để mình nghĩ. Cậu ấy mê bánh sô-cô-la và không chịu được món gì có dừa. Mình chọn sô-cô-la cho chắc.
+R He loves chocolate? Then it's an easy choice!
+K can't stand = không chịu được ; play it safe = chọn cho chắc ăn
+T nouns-articles/plural
+P Chocolate it is! What about decorations?
+PV Vậy sô-cô-la nhé! Còn đồ trang trí?
+M I was thinking of keeping it simple. Maybe [a few balloons and some candles>a few balloon and some candles]. We don't want to go overboard, right?
+MV Mình định làm đơn giản thôi. Có lẽ vài quả bóng bay và ít nến. Đừng làm quá, đúng không?
+R A few balloons and some candles. Simple and cute!
+K keep it simple = làm đơn giản ; go overboard = làm quá lên
+T present-perfect/vs-past
+P Sounds good. Does anyone else know about it?
+PV Hay đấy. Có ai khác biết chưa?
+M Just his roommate. [I called him last night>I've called him last night], and he promised to keep it a secret. He's going to let us in at six.
+MV Chỉ có bạn cùng phòng của cậu ấy. Tối qua mình gọi rồi, cậu ấy hứa giữ bí mật. Sáu giờ cậu ấy sẽ mở cửa cho mình.
+R You called him last night? Good thinking!
+K keep it a secret = giữ bí mật ; let us in = cho mình vào nhà
+T word-order/place-time
+P Nice! And how do we get Nam out of the house?
+PV Tuyệt! Vậy làm sao để Nam ra khỏi nhà?
+M Don't worry, I've got it covered. He [plays football at the park every Friday>plays every Friday football at the park], so he won't be back until seven. That gives us an hour.
+MV Đừng lo, mình lo hết rồi. Thứ Sáu nào cậu ấy cũng đá bóng ở công viên, nên bảy giờ mới về. Mình có một tiếng.
+R Right, he plays football at the park every Friday. Smart!
+K I've got it covered = mình lo hết rồi ; not … until = mãi đến … mới
+T passive/modal-passive
+P You've really thought this through. What about the cake?
+PV Cậu tính kỹ thật. Còn bánh thì sao?
+M We can pick it up on the way, but [it should be kept in the fridge>it should kept in the fridge] until the last minute. Otherwise it'll melt in this heat.
+MV Mình lấy trên đường đi, nhưng nên để nó trong tủ lạnh đến phút cuối. Không thì trời nóng thế này nó chảy mất.
+R It should be kept in the fridge. Got it!
+K until the last minute = đến phút cuối ; otherwise = nếu không thì
+T conditionals-3/type-3
+P You're so organised! Remember my birthday last year?
+PV Cậu chu đáo thật! Nhớ sinh nhật mình năm ngoái không?
+M Oh no, don't remind me! [If I'd checked the date, I wouldn't have>If I checked the date, I wouldn't have] turned up a day late. I felt so bad about it.
+MV Ôi, đừng nhắc nữa! Nếu mình xem lại ngày thì đã không đến muộn một ngày. Mình áy náy mãi.
+R If you'd checked the date, we wouldn't have this funny story!
+K don't remind me = đừng nhắc nữa ; turn up = đến, xuất hiện ; feel bad about = áy náy về
+E Ha, it's fine! Come on, let's get those balloons. | Ha, không sao! Đi nào, lấy bóng bay thôi.
+# park-city | park | Sống ở thành phố | David | male | David là bạn nước ngoài mới sang Hà Nội. Hai người đi dạo quanh hồ.
+T present-perfect/since-for
+P This lake is beautiful! Have you always lived here?
+PV Hồ này đẹp quá! Bạn sống ở đây từ nhỏ à?
+M Pretty much, yeah. [I've lived in Hanoi since I was a kid>I live in Hanoi since I was a kid], so I know these streets like the back of my hand.
+MV Gần như vậy. Mình sống ở Hà Nội từ khi còn nhỏ, nên mình thuộc mấy con phố này như lòng bàn tay.
+R You've lived here since you were a kid? You must know every café!
+K pretty much = gần như vậy ; know … like the back of my hand = thuộc như lòng bàn tay
+T contrast-cause/although-despite
+P Then you're the perfect guide! What do you like most about it?
+PV Vậy bạn là hướng dẫn viên hoàn hảo rồi! Bạn thích gì nhất ở đây?
+M The food, hands down. [Although it gets crowded, there's>Although it gets crowded, but there's] always something new to try. You'll never get bored here.
+MV Đồ ăn, khỏi bàn. Dù hay đông đúc, lúc nào cũng có món mới để thử. Bạn sẽ không bao giờ chán ở đây.
+R Although it's crowded, I love it too. The food is amazing!
+K hands down = khỏi bàn cãi ; get bored = thấy chán
+T relative/no-repeat
+P I believe you! That noodle soup yesterday was incredible.
+PV Tin bạn luôn! Món phở hôm qua ngon không tưởng.
+M I knew you'd like it! [The place I took you to is>The place I took you to it is] run by an old couple. They've been there for more than thirty years.
+MV Mình biết là bạn sẽ thích mà! Chỗ mình dẫn bạn đến do một cặp vợ chồng già bán. Họ ở đó hơn ba mươi năm rồi.
+R The place you took me to? Let's go again tomorrow!
+K I knew you'd like it = biết ngay là bạn sẽ thích ; be run by = do … điều hành
+T present-simple/do-neg
+P Do your neighbours know each other well?
+PV Hàng xóm của bạn có thân nhau không?
+M Not as much as before, I'm afraid. People are always busy, so [we don't see each other much>we not see each other much]. But we still say hello and look out for one another.
+MV Tiếc là không như trước. Ai cũng bận nên bọn mình không gặp nhau nhiều. Nhưng vẫn chào hỏi và để ý giúp đỡ nhau.
+R You don't see each other much? It's the same in my city.
+K I'm afraid = tiếc là ; look out for one another = để ý, giúp đỡ nhau
+T conditionals-3/mixed-choice
+P It's the same back home. Would you ever move away?
+PV Ở quê mình cũng vậy. Bạn có bao giờ chuyển đi không?
+M It's hard to say. [If I moved away now, I'd miss>If I had moved away now, I'd miss] my family too much. Maybe one day, who knows?
+MV Khó nói lắm. Nếu bây giờ chuyển đi, mình sẽ nhớ gia đình lắm. Biết đâu một ngày nào đó?
+R If you moved away now, you'd miss the food too!
+K it's hard to say = khó nói lắm ; who knows = biết đâu đấy
+T agreement/head-noun
+P Fair enough. So what would you change about the city?
+PV Cũng phải. Vậy bạn muốn thay đổi gì ở thành phố này?
+M The traffic, without a doubt. [The number of motorbikes is>The number of motorbikes are] just crazy at rush hour. I wish more people would take the bus.
+MV Giao thông, không nghi ngờ gì. Số xe máy giờ cao điểm thật điên rồ. Ước gì nhiều người đi xe buýt hơn.
+R The number of motorbikes is crazy! I was scared to cross the road.
+K without a doubt = không nghi ngờ gì ; rush hour = giờ cao điểm ; I wish = ước gì
+E Then teach me how to cross the road first! | Vậy dạy mình cách qua đường trước đã!

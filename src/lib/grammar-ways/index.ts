@@ -1,11 +1,12 @@
 import data from '../../../content/daily/grammar-ways.json';
+import sceneData from '../../../content/daily/scenes.json';
 import { nextCard, normalise, type Card } from '@/lib/gapfill';
 import { checkTranslation, topicById } from '@/lib/grammar/drills';
 import { LIGHT_FROM, daysBetween, toDate } from '@/lib/roadmap/plan';
 
 /**
  * The daily grammar lesson (30/12/2026). Every chapter is cut into three small points; each point can be practised in
- * three ways — sentence cards, find the mistake, chat — and the way changes every day. A point with a mistake comes back
+ * three ways — sentence cards, find the mistake, a conversation in a real situation — and the way changes every day. A point with a mistake comes back
  * the next day, so in another way, until it is answered without a mistake; then after 2, 4, 7, 15 and 30 days.
  */
 
@@ -13,11 +14,23 @@ export type WayId = 'cards' | 'errors' | 'chat';
 export const WAYS: { id: WayId; name: string; how: string }[] = [
   { id: 'cards', name: 'Thẻ câu', how: 'Chọn từ đúng, điền từ, rồi gõ cả câu.' },
   { id: 'errors', name: 'Bắt lỗi', how: 'Tìm chỗ sai trong câu và sửa lại.' },
-  { id: 'chat', name: 'Hội thoại', how: 'Trả lời tin nhắn bằng câu đúng ngữ pháp.' },
+  { id: 'chat', name: 'Hội thoại', how: 'Trò chuyện trong một tình huống thật: nghe, chọn câu, nói theo.' },
 ];
 export const wayById = (id: WayId) => WAYS.find((w) => w.id === id)!;
-/** The way of a day: the three take turns, one a day. */
-export const wayOf = (date: string): WayId => WAYS[(((daysBetween(LIGHT_FROM, date) % 3) + 3) % 3)]!.id;
+const isWeekend = (date: string) => [0, 6].includes(toDate(date).getDay());
+/**
+ * The way of a day: the three take turns over the school days. A conversation is a whole situation, not a repeat of chosen
+ * points, so the weekend, which only repeats what is wrong, has the other two.
+ */
+export function wayOf(date: string): WayId {
+  const weekday = toDate(date).getDay();
+  if (weekday === 6) return 'cards';
+  if (weekday === 0) return 'errors';
+  const days = daysBetween(LIGHT_FROM, date);
+  // LIGHT_FROM is a Wednesday: count the school days since the Monday of its week
+  const n = Math.floor((days + 2) / 7) * 5 + ((((days + 2) % 7) + 7) % 7) - 2;
+  return WAYS[((n % 3) + 3) % 3]!.id;
+}
 
 export interface CardSentence {
   vi: string;
@@ -33,11 +46,37 @@ export interface ErrorSentence {
   right: string[];
   after: string;
 }
-export interface ChatLine {
+/** One exchange of a conversation: what the other person says, and the learner's answer with one part to choose. */
+export interface Turn {
+  point: string;
   say: string;
+  sayVi: string;
+  before: string;
   right: string;
   wrong: string;
+  after: string;
+  /** the idea of the answer in Vietnamese */
+  vi: string;
+  /** what the other person says when the wrong part was chosen: the right form, said naturally */
+  recast: string;
+  phrases: [string, string][];
 }
+export type PlaceId = 'cafe' | 'supermarket' | 'park';
+export interface Scene {
+  id: string;
+  place: PlaceId;
+  title: string;
+  who: string;
+  voice: 'female' | 'male';
+  intro: string;
+  turns: Turn[];
+  end: string;
+  endVi: string;
+}
+export const SCENES = (sceneData as unknown as { scenes: Scene[] }).scenes;
+export const sceneById = (id: string | undefined) => SCENES.find((s) => s.id === id);
+export const answerOf = (t: Turn) => `${t.before}${t.right}${t.after}`;
+
 export interface Point {
   id: string;
   name: string;
@@ -47,7 +86,6 @@ export interface Point {
   chapter: string;
   cards: CardSentence[];
   errors: ErrorSentence[];
-  chat: ChatLine[];
 }
 
 export const POINTS: Point[] = (data as { topics: { topic: string; points: Omit<Point, 'topic' | 'chapter'>[] }[] }).topics.flatMap((t) =>
@@ -56,7 +94,7 @@ export const POINTS: Point[] = (data as { topics: { topic: string; points: Omit<
 const BY_ID = new Map(POINTS.map((p) => [p.id, p]));
 export const pointById = (id: string) => BY_ID.get(id);
 
-export type Item = { key: string; point: Point } & ({ way: 'cards'; card: CardSentence } | { way: 'errors'; error: ErrorSentence } | { way: 'chat'; line: ChatLine });
+export type Item = { key: string; point: Point } & ({ way: 'cards'; card: CardSentence } | { way: 'errors'; error: ErrorSentence } | { way: 'chat'; turn: Turn });
 
 /** Points in one lesson; on a day that also has a gap-fill, word-form or reading task the lesson is shorter. */
 export const PER_DAY = 3;
@@ -71,6 +109,8 @@ const CARDS_PER_POINT = 2;
 export interface DayRecord {
   way: WayId;
   points: string[];
+  /** the conversation of a chat day */
+  scene?: string;
   /** points seen for the first time on this day */
   fresh: string[];
   /** first-try result of each sentence */
@@ -101,12 +141,16 @@ function write(s: WaysStore) {
   }
 }
 
-export function itemsOf(d: Pick<DayRecord, 'way' | 'points' | 'visits'>): Item[] {
+export function itemsOf(d: Pick<DayRecord, 'way' | 'points' | 'visits' | 'scene'>): Item[] {
+  if (d.way === 'chat')
+    return (sceneById(d.scene)?.turns ?? []).flatMap((turn, i): Item[] => {
+      const point = BY_ID.get(turn.point);
+      return point && d.points.includes(turn.point) ? [{ key: `${d.scene}|t${i}`, point, way: 'chat', turn }] : [];
+    });
   return d.points.flatMap((id): Item[] => {
     const point = BY_ID.get(id);
     if (!point) return [];
     if (d.way === 'errors') return point.errors.map((error, i) => ({ key: `${id}|e${i}`, point, way: 'errors', error }));
-    if (d.way === 'chat') return point.chat.map((line, i) => ({ key: `${id}|d${i}`, point, way: 'chat', line }));
     return Array.from({ length: Math.min(CARDS_PER_POINT, point.cards.length) }, (_, k) => {
       const i = ((d.visits[id] ?? 0) * CARDS_PER_POINT + k) % point.cards.length;
       return { key: `${id}|c${i}`, point, way: 'cards' as const, card: point.cards[i]! };
@@ -140,6 +184,8 @@ export function pointStates(s: WaysStore): Map<string, PointState> {
       const r = resultOf(d, id);
       if (!r) continue;
       const old = out.get(id);
+      // a conversation goes over many points: a good answer neither teaches a point not learnt yet nor moves one that is not due
+      if (d.way === 'chat' && r.right === r.total && (!old || old.card.due > date)) continue;
       out.set(id, { card: nextCard(old?.card, r.right === r.total, date), visits: (old?.visits ?? 0) + 1, mistakes: (old?.mistakes ?? 0) + r.total - r.right, lastWay: d.way });
     }
   return out;
@@ -188,12 +234,18 @@ export function wayStats(s: WaysStore): WayStat[] {
 
 /* ---------- the lesson of a day ---------- */
 
-const isWeekend = (date: string) => [0, 6].includes(toDate(date).getDay());
 /** Tuesday, Wednesday and Friday have a second task. */
 const sizeOf = (date: string) => ([2, 3, 5].includes(toDate(date).getDay()) ? PER_SHORT_DAY : PER_DAY);
 
+/** The conversation heard least often; among those, the one with the most points that are still wrong or due. */
+function chooseScene(s: WaysStore, wrong: string[], due: string[]): Scene {
+  const heard = (id: string) => Object.values(s.days).filter((d) => d.scene === id).length;
+  const weight = (x: Scene) => x.turns.reduce((n, t) => n + (wrong.includes(t.point) ? 3 : due.includes(t.point) ? 1 : 0), 0);
+  return [...SCENES].sort((a, b) => heard(a.id) - heard(b.id) || weight(b) - weight(a))[0]!;
+}
+
 /** Pure choice of a day's points: what is still wrong first, then what is due, then new ones. Weekends: only what is wrong. */
-export function choose(s: WaysStore, date: string): { points: string[]; fresh: string[] } {
+export function choose(s: WaysStore, date: string): { points: string[]; fresh: string[]; scene?: string } {
   const states = pointStates(s);
   const due = [...states]
     .filter(([id, p]) => BY_ID.has(id) && p.card.due <= date)
@@ -201,11 +253,15 @@ export function choose(s: WaysStore, date: string): { points: string[]; fresh: s
     .map(([id]) => id);
   const wrong = due.filter((id) => isWrong(states.get(id)));
   if (isWeekend(date)) return { points: wrong.slice(0, PER_DAY), fresh: [] };
+  if (wayOf(date) === 'chat') {
+    const scene = chooseScene(s, wrong, due);
+    return { points: [...new Set(scene.turns.map((t) => t.point))], fresh: [], scene: scene.id };
+  }
   const size = sizeOf(date);
   if (wrong.length >= TOO_MANY_WRONG) return { points: wrong.slice(0, PER_DAY), fresh: [] };
   const unseen = POINTS.filter((p) => !states.has(p.id)).map((p) => p.id);
-  // one place is kept for a new point while there are any
-  const review = due.slice(0, unseen.length ? size - 1 : size);
+  // places are kept for new points while there are any: what is only due can wait, what is wrong can not
+  const review = due.slice(0, unseen.length ? Math.max(wrong.length, size - NEW_MAX, 1) : size).slice(0, size);
   const fresh = unseen.slice(0, Math.min(NEW_MAX, size - review.length));
   return { points: [...review, ...fresh], fresh };
 }
@@ -215,9 +271,9 @@ export function openDay(date: string): DayRecord {
   const s = readWays();
   const have = s.days[date];
   if (have) return have;
-  const { points, fresh } = choose(s, date);
+  const { points, fresh, scene } = choose(s, date);
   const states = pointStates(s);
-  const day: DayRecord = { way: wayOf(date), points, fresh, first: {}, visits: Object.fromEntries(points.map((id) => [id, states.get(id)?.visits ?? 0])), at: new Date().toISOString() };
+  const day: DayRecord = { way: wayOf(date), points, ...(scene ? { scene } : {}), fresh, first: {}, visits: Object.fromEntries(points.map((id) => [id, states.get(id)?.visits ?? 0])), at: new Date().toISOString() };
   if (points.length) write({ days: { ...s.days, [date]: day } });
   return day;
 }
