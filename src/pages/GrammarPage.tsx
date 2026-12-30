@@ -4,9 +4,16 @@ import { Link } from 'react-router-dom';
 import { PageHeader } from '@/components/PageHeader';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
+import { ScenePicture } from '@/features/scenes/ScenePicture';
 import { TOPICS } from '@/lib/grammar/drills';
-import { POINTS, SCENES, heardScenes, isWrong, lessonDone, pointStates, readWays, wayById, wayOf, wayStats, wrongPoints, type PointState } from '@/lib/grammar-ways';
+import { POINTS, SCENES, heardScenes, isWrong, lessonDone, pointStates, readWays, wayById, wayOf, wayStats, wrongPoints, type PlaceId, type PointState } from '@/lib/grammar-ways';
 import { formatDay, todayKey } from '@/lib/roadmap/plan';
+
+const PLACES: { id: PlaceId; name: string }[] = [
+  { id: 'cafe', name: 'Quán cafe' },
+  { id: 'supermarket', name: 'Siêu thị' },
+  { id: 'park', name: 'Công viên' },
+];
 
 const pct = (right: number, total: number) => (total ? `${Math.round((right / total) * 100)}%` : '—');
 
@@ -17,7 +24,7 @@ export default function GrammarPage() {
   const wrong = wrongPoints(store);
   const ways = wayStats(store);
   const today = todayKey();
-  const heard = heardScenes(store);
+  const heardOn = new Map(heardScenes(store).map((h) => [h.scene.id, h.date]));
   const done = lessonDone(today, today);
   const chapters = [...new Set(POINTS.map((p) => p.topic))].map((topic) => POINTS.filter((p) => p.topic === topic));
 
@@ -77,9 +84,9 @@ export default function GrammarPage() {
                     <td className="py-2 font-medium">
                       {wayById(w.id).name}
                       {w.id === 'chat' && (
-                        <Link to={`/hoi-thoai/${SCENES[0]!.id}`} className="ml-2 font-normal text-primary hover:underline">
-                          Làm thử
-                        </Link>
+                        <a href="#tro-chuyen" className="ml-2 font-normal text-primary hover:underline">
+                          Chọn tình huống
+                        </a>
                       )}
                     </td>
                     <td className="py-2 text-right">{w.days}</td>
@@ -93,25 +100,35 @@ export default function GrammarPage() {
           </section>
         </div>
 
-        {heard.length > 0 && (
-          <section aria-labelledby="talks">
-            <h2 id="talks" className="mb-3 text-lg font-semibold">
-              Tổng hợp các buổi trò chuyện
-            </h2>
-            <ul className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
-              {heard.map(({ scene, date }) => (
-                <li key={scene.id}>
-                  <Link to={`/hoi-thoai/${scene.id}?xem=tong-hop`} className="block rounded-xl border bg-card p-4 hover:border-primary/40 hover:bg-accent/50">
-                    <span className="font-medium">{scene.title}</span>
-                    <span className="block text-sm text-muted-foreground">
-                      với {scene.who} · {formatDay(date)}
+        <section id="tro-chuyen" aria-labelledby="talks" className="scroll-mt-24">
+          <h2 id="talks" className="text-lg font-semibold">
+            Trò chuyện
+          </h2>
+          <p className="mb-3 text-sm text-muted-foreground">Chọn một tình huống để nghe và nói theo lúc nào cũng được. Không tính điểm, không ảnh hưởng bài hằng ngày.</p>
+          <ul className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+            {PLACES.flatMap((place) => SCENES.filter((x) => x.place === place.id).map((scene) => ({ scene, place }))).map(({ scene, place }) => {
+              const date = heardOn.get(scene.id);
+              return (
+                <li key={scene.id} className="overflow-hidden rounded-2xl border bg-card shadow-soft">
+                  <Link to={`/hoi-thoai/${scene.id}`} className="group block hover:bg-accent/50">
+                    <ScenePicture place={scene.place} who={scene.who} speaker={null} />
+                    <span className="block px-4 pb-3 pt-3">
+                      <span className="block font-medium group-hover:text-primary">{scene.title}</span>
+                      <span className="block text-sm text-muted-foreground">
+                        {place.name} · với {scene.who}
+                      </span>
                     </span>
                   </Link>
+                  {date && (
+                    <Link to={`/hoi-thoai/${scene.id}?xem=tong-hop`} className="block border-t px-4 py-2.5 text-sm text-primary hover:underline">
+                      Xem tổng hợp · học {formatDay(date)}
+                    </Link>
+                  )}
                 </li>
-              ))}
-            </ul>
-          </section>
-        )}
+              );
+            })}
+          </ul>
+        </section>
 
         <section aria-labelledby="all-points">
           <h2 id="all-points" className="mb-3 text-lg font-semibold">

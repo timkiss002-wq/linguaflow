@@ -24,7 +24,7 @@ function Try({ id }: { id: string }) {
       <Link to="/grammar" className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground hover:underline">
         <ArrowLeft className="size-3.5" aria-hidden /> Ngữ pháp
       </Link>
-      <h1 className="text-2xl font-bold tracking-tight">{summary ? 'Tổng hợp buổi trò chuyện' : 'Làm thử hội thoại'}</h1>
+      <h1 className="text-2xl font-bold tracking-tight">{summary ? 'Tổng hợp buổi trò chuyện' : scene.title}</h1>
       {over ? (
         <section className="space-y-5 rounded-2xl border bg-card p-6 shadow-soft">
           <SceneEnd scene={scene} slips={slips} title={summary ? scene.title : undefined} kept={false} />
@@ -32,7 +32,7 @@ function Try({ id }: { id: string }) {
             {summary ? (
               <Link to="/grammar">Về trang Ngữ pháp</Link>
             ) : (
-              <Link to={`/hoi-thoai/${next.id}`}>Thử đoạn khác: {next.title}</Link>
+              <Link to={`/hoi-thoai/${next.id}`}>Đoạn khác: {next.title}</Link>
             )}
           </Button>
         </section>
