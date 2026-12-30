@@ -1,36 +1,45 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useVoices } from '@/features/audio/useVoices';
 import { useProfile } from '@/features/profile/api';
 import { DEFAULT_SETTINGS } from '@/features/profile/schemas';
-import { useVoices } from '@/features/audio/useVoices';
-import type { PlaceId } from '@/lib/grammar-ways';
+import type { Scene } from '@/lib/grammar-ways';
+import { clipUrl, playClip, stopClip } from '@/lib/speech/clips';
 import { speak, stopSpeaking } from '@/lib/speech/tts';
 import { assignVoices } from '@/lib/speech/voices';
 
-const KEY = 'scene:ambient';
-const LOUD = 0.35;
-const QUIET = 0.12;
+/** What plays behind the talk, and how loud: by itself, and while somebody speaks. */
+const LAYERS = {
+  noise: { key: 'scene:ambient', loud: 0.35, quiet: 0.12 },
+  music: { key: 'scene:music', loud: 0.3, quiet: 0.1 },
+};
+type Layer = keyof typeof LAYERS;
+
+const isOn = (layer: Layer) => {
+  try {
+    return localStorage.getItem(LAYERS[layer].key) !== 'off';
+  } catch {
+    return true;
+  }
+};
 
 /** Whose turn it is to speak: the picture moves the mouth of that person. */
 export type Speaker = 'them' | 'me' | null;
 
 /**
- * The sound of a conversation: a different voice for each person and the noise of the place behind them, turned down
- * while somebody speaks. Without a voice on the device the conversation simply goes on in writing.
+ * The sound of a conversation: recorded voices (each person their own), the noise of the place, and in the café a quiet
+ * piano; both are turned down while somebody speaks. A line without a recording is read by the device's voice, and without
+ * one of those the conversation simply goes on in writing.
  */
-export function useConversation(place: PlaceId, gender: 'female' | 'male') {
+export function useConversation(scene: Scene) {
+  const { place, voice: gender, who: name } = scene;
   const settings = useProfile().data?.settings ?? DEFAULT_SETTINGS;
   const { voices } = useVoices();
   const [speaker, setSpeaker] = useState<Speaker>(null);
   const [silent, setSilent] = useState(false);
-  const [ambient, setAmbient] = useState(() => {
-    try {
-      return localStorage.getItem(KEY) !== 'off';
-    } catch {
-      return true;
-    }
-  });
+  const [on, setOn] = useState({ noise: isOn('noise'), music: isOn('music') });
   const run = useRef(0);
-  const noise = useRef<HTMLAudioElement | null>(null);
+  const line = useRef<HTMLAudioElement | null>(null);
+  const layers = useRef<Partial<Record<Layer, HTMLAudioElement>>>({});
   const cast = useMemo(() => {
     const mine = voices.find((v) => v.name === settings.voiceEn);
     const them = assignVoices(mine ? voices.filter((v) => v !== mine) : voices, [
@@ -41,65 +50,81 @@ export function useConversation(place: PlaceId, gender: 'female' | 'male') {
   }, [voices, settings.voiceEn, gender]);
 
   const volume = settings.volume / 100;
-  const level = useCallback((v: number) => noise.current && (noise.current.volume = Math.min(1, v * volume)), [volume]);
+  const level = useCallback(
+    (how: 'loud' | 'quiet') => {
+      for (const [k, el] of Object.entries(layers.current)) el.volume = Math.min(1, LAYERS[k as Layer][how] * volume);
+    },
+    [volume],
+  );
 
   /** Says a line; resolves true when it was heard to the end. */
   const say = useCallback(
-    async (who: 'them' | 'me', text: string, rate = 0.95): Promise<boolean> => {
+    async (who: 'them' | 'me', text: string, slow = false): Promise<boolean> => {
       const id = ++run.current;
+      stopSpeaking();
       setSpeaker(who);
-      level(QUIET);
+      level('quiet');
       try {
-        return (await speak(text, { language: 'en', voiceName: cast[who].voice?.name, pitch: cast[who].pitch, rate, volume })) === 'ended';
+        if (typeof Audio !== 'undefined') {
+          line.current ??= new Audio();
+          const r = await playClip(line.current, clipUrl(who === 'me' ? 'me' : name, text), { rate: slow ? 0.8 : 1, volume });
+          if (r !== 'missing') return r === 'ended';
+          if (id !== run.current) return false;
+        }
+        return (await speak(text, { language: 'en', voiceName: cast[who].voice?.name, pitch: cast[who].pitch, rate: slow ? 0.7 : 0.95, volume })) === 'ended';
       } catch {
         if (id === run.current) setSilent(true);
         return false;
       } finally {
         if (id === run.current) {
           setSpeaker(null);
-          level(LOUD);
+          level('loud');
         }
       }
     },
-    [cast, volume, level],
+    [cast, volume, level, name],
   );
   const hush = useCallback(() => {
     run.current++;
+    stopClip(line.current);
     stopSpeaking();
     setSpeaker(null);
-    level(LOUD);
+    level('loud');
   }, [level]);
 
+  const hasMusic = place === 'cafe';
   /** Called from a click or a key press, so that the browser lets the sound start. */
   const enter = useCallback(() => {
     if (typeof Audio === 'undefined') return;
-    if (!noise.current) {
-      noise.current = new Audio(`/sounds/places/${place}.mp3`);
-      noise.current.loop = true;
+    const files: Partial<Record<Layer, string>> = { noise: place, ...(hasMusic ? { music: 'cafe-piano' } : {}) };
+    for (const [k, file] of Object.entries(files) as [Layer, string][]) {
+      const el = (layers.current[k] ??= new Audio(`/sounds/places/${file}.mp3`));
+      el.loop = true;
+      if (on[k]) void el.play()?.catch(() => undefined);
     }
-    level(LOUD);
-    if (ambient) void noise.current.play()?.catch(() => undefined);
-  }, [place, ambient, level]);
-  const toggleAmbient = () => {
-    const on = !ambient;
-    setAmbient(on);
+    level('loud');
+  }, [place, hasMusic, on, level]);
+  const toggle = (k: Layer) => {
+    const next = !on[k];
+    setOn({ ...on, [k]: next });
     try {
-      localStorage.setItem(KEY, on ? 'on' : 'off');
+      localStorage.setItem(LAYERS[k].key, next ? 'on' : 'off');
     } catch {
       /* private mode */
     }
-    if (on) void noise.current?.play()?.catch(() => undefined);
-    else noise.current?.pause();
+    if (next) void layers.current[k]?.play()?.catch(() => undefined);
+    else layers.current[k]?.pause();
   };
 
   useEffect(
     () => () => {
       run.current++;
+      stopClip(line.current);
       stopSpeaking();
-      noise.current?.pause();
-      noise.current = null;
+      for (const el of Object.values(layers.current)) el.pause();
+      layers.current = {};
     },
     [],
   );
-  return { say, hush, enter, speaker, silent, ambient, toggleAmbient };
+  return { say, hush, enter, speaker, silent, on, toggle, hasMusic };
 }

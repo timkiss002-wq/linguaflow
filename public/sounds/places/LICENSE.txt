@@ -1,3 +1,6 @@
 cafe.mp3, supermarket.mp3, park.mp3: 40-second loops cut from cafe.mp3, supermarket.mp3 and birds.mp3 of
 https://github.com/remvze/moodist, whose sounds are under the Pixabay Content License
 (https://pixabay.com/service/license-summary/) or CC0. Used here as background sound of a lesson, not offered on their own.
+
+cafe-piano.mp3: an original piece (scripts/build-cafe-piano.py), played with samples of the Salamander Grand Piano V3 by
+Alexander Holm, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).

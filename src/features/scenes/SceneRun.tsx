@@ -1,4 +1,4 @@
-import { ArrowRight, Languages, Play, Turtle, Volume2, VolumeX } from 'lucide-react';
+import { ArrowRight, Languages, Music, Play, Turtle, Volume2, VolumeX } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { swapOf } from '@/features/grammar-ways/Parts';
 import { Button } from '@/components/ui/button';
@@ -21,7 +21,7 @@ export function SceneRun({ scene, date, done, onFirst, onDone }: { scene: Scene;
   const [stage, setStage] = useState<Stage>('start');
   const [slip, setSlip] = useState(false);
   const [vi, setVi] = useState(false);
-  const sound = useConversation(scene.place, scene.voice);
+  const sound = useConversation(scene);
   const turn = scene.turns[pos] as Turn | undefined;
   const last = useRef<HTMLDivElement | null>(null);
   const options = turn ? (swapOf(`${scene.id}${pos}`, date) ? [turn.wrong, turn.right] : [turn.right, turn.wrong]) : [];
@@ -89,12 +89,17 @@ export function SceneRun({ scene, date, done, onFirst, onDone }: { scene: Scene;
         <ScenePicture place={scene.place} who={scene.who} speaker={sound.speaker} className="rounded-2xl border shadow-soft" />
         <div className="flex flex-wrap items-center justify-between gap-2">
           <p className="text-sm font-medium">{scene.title}</p>
-          <div className="flex gap-1">
+          <div className="flex flex-wrap gap-1">
             <Button size="sm" variant="ghost" onClick={() => setVi((v) => !v)} aria-pressed={vi}>
               <Languages /> {vi ? 'Ẩn nghĩa' : 'Hiện nghĩa'}
             </Button>
-            <Button size="sm" variant="ghost" onClick={sound.toggleAmbient} aria-pressed={sound.ambient}>
-              {sound.ambient ? <Volume2 /> : <VolumeX />} Tiếng nền
+            {sound.hasMusic && (
+              <Button size="sm" variant="ghost" onClick={() => sound.toggle('music')} aria-pressed={sound.on.music} className={cn(!sound.on.music && 'text-muted-foreground line-through')}>
+                <Music /> Piano
+              </Button>
+            )}
+            <Button size="sm" variant="ghost" onClick={() => sound.toggle('noise')} aria-pressed={sound.on.noise}>
+              {sound.on.noise ? <Volume2 /> : <VolumeX />} Tiếng nền
             </Button>
           </div>
         </div>
@@ -161,7 +166,7 @@ export function SceneRun({ scene, date, done, onFirst, onDone }: { scene: Scene;
                     <Button variant="ghost" onClick={() => void sound.say('me', answerOf(turn))}>
                       <Volume2 /> Nghe lại
                     </Button>
-                    <Button variant="ghost" onClick={() => void sound.say('me', answerOf(turn), 0.7)}>
+                    <Button variant="ghost" onClick={() => void sound.say('me', answerOf(turn), true)}>
                       <Turtle /> Nghe chậm
                     </Button>
                     <Button onClick={next} autoFocus>
@@ -212,7 +217,7 @@ function Mine({ turn, vi, now }: { turn: Turn; vi: boolean; now?: boolean }) {
 
 /** After the talk: the whole of it to hear again, then what to keep from it. No numbers. */
 export function SceneEnd({ scene, slips, title, kept = true }: { scene: Scene; slips: string[]; title?: string; kept?: boolean }) {
-  const sound = useConversation(scene.place, scene.voice);
+  const sound = useConversation(scene);
   const run = useRef(0);
   const [playing, setPlaying] = useState(false);
   const playAll = async () => {
