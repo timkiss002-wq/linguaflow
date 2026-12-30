@@ -5,7 +5,7 @@ import { PageHeader } from '@/components/PageHeader';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { TOPICS } from '@/lib/grammar/drills';
-import { POINTS, isWrong, lessonDone, pointStates, readWays, wayById, wayOf, wayStats, wrongPoints, type PointState } from '@/lib/grammar-ways';
+import { POINTS, SCENES, isWrong, lessonDone, pointStates, readWays, wayById, wayOf, wayStats, wrongPoints, type PointState } from '@/lib/grammar-ways';
 import { formatDay, todayKey } from '@/lib/roadmap/plan';
 
 const pct = (right: number, total: number) => (total ? `${Math.round((right / total) * 100)}%` : '—');
@@ -73,7 +73,14 @@ export default function GrammarPage() {
               <tbody className="divide-y tabular-nums">
                 {ways.map((w) => (
                   <tr key={w.id}>
-                    <td className="py-2 font-medium">{wayById(w.id).name}</td>
+                    <td className="py-2 font-medium">
+                      {wayById(w.id).name}
+                      {w.id === 'chat' && (
+                        <Link to={`/hoi-thoai/${SCENES[0]!.id}`} className="ml-2 font-normal text-primary hover:underline">
+                          Làm thử
+                        </Link>
+                      )}
+                    </td>
                     <td className="py-2 text-right">{w.days}</td>
                     <td className="py-2 text-right">{pct(w.right, w.total)}</td>
                     <td className="py-2 text-right">{pct(w.laterRight, w.laterTotal)}</td>

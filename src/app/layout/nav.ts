@@ -37,11 +37,11 @@ export const SECTIONS: Section[] = [
     hint: 'Ngữ pháp · Writing & Speaking · Reading',
     to: '/cau-ngu-phap',
     icon: GraduationCap,
-    match: ['/on-writing', '/ielts', '/cau-ngu-phap', '/cau-duc-lo', '/grammar', '/ngu-phap', '/bai-tap', '/tieng-anh-cntt'],
+    match: ['/on-writing', '/ielts', '/cau-ngu-phap', '/cau-duc-lo', '/grammar', '/ngu-phap', '/hoi-thoai', '/bai-tap', '/tieng-anh-cntt'],
     tabs: [
       { to: '/cau-ngu-phap', label: 'Writing & Speaking', also: ['/cau-duc-lo'] },
       { to: '/on-writing', label: 'Ôn Writing' },
-      { to: '/grammar', label: 'Ngữ pháp', also: ['/ngu-phap'] },
+      { to: '/grammar', label: 'Ngữ pháp', also: ['/ngu-phap', '/hoi-thoai'] },
       { to: '/ielts/reading', label: 'Reading', also: ['/ielts/passage3'] },
       { to: '/bai-tap', label: 'Bài tập tổng hợp' },
       { to: '/tieng-anh-cntt', label: 'Tiếng Anh CNTT' },
@@ -82,7 +82,7 @@ export function sectionFor(pathname: string): Section | undefined {
 }
 
 /** Pages where the learner is doing one task: no menu, nothing else competing for attention. */
-const FOCUS_ROUTES = ['/lo-trinh/kiem-tra', '/ielts/:testId', '/vocabulary/practice', '/word-form-on-lai', '/writing-notebook/practice', '/grammar/:topicId', '/chang/:chapterId', '/ielts/passage3/:setId', '/ielts/passage3/edit/:key', '/cau-duc-lo/:date', '/ngu-phap/:date', '/on-writing/:taskId'];
+const FOCUS_ROUTES = ['/lo-trinh/kiem-tra', '/ielts/:testId', '/vocabulary/practice', '/word-form-on-lai', '/writing-notebook/practice', '/grammar/:topicId', '/chang/:chapterId', '/ielts/passage3/:setId', '/ielts/passage3/edit/:key', '/cau-duc-lo/:date', '/ngu-phap/:date', '/hoi-thoai/:sceneId', '/on-writing/:taskId'];
 /** List pages whose path would otherwise look like a focus route (e.g. /ielts/reading vs /ielts/:testId). */
 const LIST_ROUTES = ['/ielts/reading', '/ielts/passage3'];
 export const isFocusRoute = (pathname: string) => !LIST_ROUTES.includes(pathname) && FOCUS_ROUTES.some((p) => matchPath(p, pathname));

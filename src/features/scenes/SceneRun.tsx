@@ -238,7 +238,7 @@ export function SceneEnd({ scene, again }: { scene: Scene; again: number }) {
         <ScenePicture place={scene.place} who={scene.who} speaker={sound.speaker} className="rounded-xl border" />
         <div className="space-y-3">
           <p className="text-lg font-semibold">Bạn vừa trò chuyện xong với {scene.who}</p>
-          <p className="text-sm text-muted-foreground">{again ? 'Vài cách nói sẽ quay lại trong những bài sau để bạn quen hơn.' : 'Bạn đã chọn cách nói tự nhiên ở mọi lượt. Nghe lại cả đoạn một lần cho nhớ nhé.'}</p>
+          <p className="text-sm text-muted-foreground">{again ? 'Vài cách nói sẽ quay lại trong những bài sau để bạn quen hơn.' : 'Nghe lại cả đoạn một lần cho nhớ nhé.'}</p>
           <Button variant="outline" onClick={() => (playing ? stop() : void playAll())}>
             {playing ? <VolumeX /> : <Play />} {playing ? 'Dừng' : 'Nghe lại cả đoạn'}
           </Button>
