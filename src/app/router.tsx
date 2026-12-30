@@ -31,6 +31,8 @@ const Passage3PracticePage = lazy(() => import('@/pages/Passage3PracticePage'));
 const Passage3ImportPage = lazy(() => import('@/pages/Passage3ImportPage'));
 const OnboardingPage = lazy(() => import('@/pages/OnboardingPage'));
 const SceneTryPage = lazy(() => import('@/pages/SceneTryPage'));
+const ListeningPage = lazy(() => import('@/pages/ListeningPage'));
+const ListeningDayPage = lazy(() => import('@/pages/ListeningDayPage'));
 const GrammarDayPage = lazy(() => import('@/pages/GrammarDayPage'));
 const GrammarPage = lazy(() => import('@/pages/GrammarPage'));
 const GrammarDrillPage = lazy(() => import('@/pages/GrammarDrillPage'));
@@ -167,6 +169,9 @@ export const router = createBrowserRouter([
           { path: '/noi-lai/*', element: <Navigate to="/cau-ngu-phap" replace /> },
           { path: '/grammar', element: page(<GrammarPage />) },
           { path: '/ngu-phap/:date', element: page(<GrammarDayPage />) },
+          { path: '/luyen-nghe', element: page(<ListeningPage />) },
+          { path: '/luyen-nghe/bai/:sessionId', element: page(<ListeningDayPage />) },
+          { path: '/luyen-nghe/:date', element: page(<ListeningDayPage />) },
           { path: '/hoi-thoai/:sceneId', element: page(<SceneTryPage />) },
           // Taken out on 30/12/2026 because they were hardly used; the daily grammar lesson and Ôn Writing took their place.
           ...['/trac-nghiem', '/dich-hoi-thoai', '/dich-truyen', '/on-ngu-phap', '/on-tap-loi', '/on-tap-tuan', '/tu-noi', '/lap-luan', '/dat-cau-hoi', '/truyen'].map((p) => ({ path: `${p}/*`, element: <Navigate to="/grammar" replace /> })),

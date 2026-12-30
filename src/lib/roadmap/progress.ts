@@ -5,6 +5,7 @@ import { sentencesOf } from './sentences';
 import { dueIds, peekSet, readStore } from '@/lib/gapfill';
 import { inExam } from '@/lib/exam/schedule';
 import { lessonDone } from '@/lib/grammar-ways';
+import { listeningDone } from '@/lib/listening';
 
 /**
  * What is done on the path. Ticks and retest results are kept in this browser (like the grammar and Passage 3
@@ -171,6 +172,8 @@ export function isDone(task: Task, ctx: Context): boolean {
       return Boolean(s.done[task.id]) || (task.id.slice(0, 10) === todayKey() && ctx.dueReviews === 0);
     case 'grammar-ways':
       return lessonDone(task.id.slice(0, 10), todayKey());
+    case 'listening':
+      return listeningDone(task.id.slice(0, 10), todayKey());
     case 'gapfill': {
       if (practicePassed(task.id)) return true;
       // a weekend review with nothing due (and not started) is done by itself, once its day has come
@@ -239,6 +242,7 @@ export function lockReason(task: Task, day: Day, ctx: Context, today = todayKey(
   const locked = dayLock(day, ctx, today);
   if (locked) return locked;
   if (task.kind === 'grammar-ways' && day.date !== today) return day.date > today ? 'Bài ngữ pháp mở đúng ngày, vì nó dựa vào điểm bạn còn sai.' : 'Đã qua ngày này. Điểm còn sai nằm trong bài hôm nay.';
+  if (task.kind === 'listening' && day.date !== today) return day.date > today ? 'Bài nghe mở đúng ngày. Muốn nghe thêm thì vào Luyện thi → Listening.' : 'Đã qua ngày này. Bài chưa nghe nằm trong bài hôm nay.';
   if (task.kind === 'grammar-learn' || task.kind === 'grammar-drill' || task.kind === 'grammar-own') {
     if (blocks(previousTopic(task.topic!))) return 'Cần qua chủ điểm trước (nhận diện và dịch câu, mỗi phần ≥ 50%).';
     if (task.kind === 'grammar-drill' && !topicState(task.topic!).quizOk) return 'Làm phần nhận diện trước (≥ 50%).';
@@ -267,7 +271,7 @@ export function dayStatus(day: Day, ctx: Context, today = todayKey()): DayStatus
 }
 
 /** Habits that don't pile up when a day is missed: today's review replaces yesterday's. */
-const DAILY_HABITS: Task['kind'][] = ['rest', 'vocab-review', 'reading-p3', 'setup', 'week-mistakes', 'grammar-ways', 'reading-part', 'writing-step'];
+const DAILY_HABITS: Task['kind'][] = ['rest', 'vocab-review', 'reading-p3', 'setup', 'week-mistakes', 'grammar-ways', 'listening', 'reading-part', 'writing-step'];
 /** Gap-fill sentences are chosen from what is due, so a missed day is not owed: they come back by themselves. */
 const isHabit = (t: Task) => DAILY_HABITS.includes(t.kind) || t.kind === 'gapfill';
 

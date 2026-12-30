@@ -1,7 +1,7 @@
 import { expect, it } from 'vitest';
 import { SECTIONS, isFocusRoute, sectionFor, tabFor } from './nav';
 
-it('has five areas without Listening, dictation or Chinese, and a page belongs to the tab with the longest matching path', () => {
+it('has five areas without the old Listening tests, dictation or Chinese, and a page belongs to the tab with the longest matching path', () => {
   expect(SECTIONS.map((s) => s.id)).toEqual(['home', 'path', 'practice', 'words', 'progress']);
   const tabs = SECTIONS.flatMap((s) => s.tabs ?? []).map((t) => t.to);
   expect(tabs).not.toContain('/ielts/listening');

@@ -1,0 +1,1 @@
+Original texts (content/daily/listening.txt), read by the open voice model Kokoro v1.0 (Apache License 2.0) with scripts/build-listening-audio.py.

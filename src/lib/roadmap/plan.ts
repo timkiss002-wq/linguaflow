@@ -58,6 +58,7 @@ export type TaskKind =
   | 'week-mistakes'
   | 'gapfill'
   | 'grammar-ways'
+  | 'listening'
   | 'writing-step'
   | 'reading-skill'
   | 'reading-part'
@@ -314,6 +315,8 @@ export const CHAPTERS_FROM = '2026-12-12';
  * lesson (lib/grammar-ways) and at most one more task. What was left unfinished before this day is not owed any more.
  */
 export const LIGHT_FROM = '2026-12-30';
+/** Half a listening lesson a day (lib/listening), asked for on 30/12/2026. */
+export const LISTEN_FROM = '2026-12-31';
 export const LIGHT_WORDS_PER_DAY = 15;
 /** gap-fill sentences of a day in the lighter plan */
 export const LIGHT_GAPS = 5;
@@ -470,6 +473,15 @@ function build(): Day[] {
         minutes: weekend || [2, 3, 5].includes(weekday) ? 5 : 8,
         href: `/ngu-phap/${date}`,
       });
+      if (date >= LISTEN_FROM)
+        add('listening', {
+          title: weekend ? 'Luyện nghe · nghe lại đoạn sai' : 'Luyện nghe IELTS',
+          detail: weekend
+            ? 'Chỉ có bài khi còn đoạn nghe trả lời sai. Không còn đoạn nào thì việc này tự xong.'
+            : 'Nửa bài chia thành 5 đoạn ngắn: nghe một đoạn, chọn hoặc điền đáp án, rồi xem lời thoại.',
+          minutes: weekend ? 5 : 15,
+          href: `/luyen-nghe/${date}`,
+        });
       if (weekday === 2)
         add('gapfill', {
           title: `Câu đục lỗ Writing & Speaking · ${LIGHT_GAPS} câu`,

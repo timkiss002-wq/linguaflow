@@ -16,6 +16,7 @@ import {
   ClipboardCheck,
   Coffee,
   FileText,
+  Headphones,
   Languages,
   Layers,
   Lock,
@@ -74,6 +75,7 @@ const ICON: Record<TaskKind, LucideIcon> = {
   'week-mistakes': History,
   gapfill: LayoutList,
   'grammar-ways': Languages,
+  listening: Headphones,
   'writing-step': PenLine,
   'reading-skill': BookOpen,
   'reading-part': BookOpen,
@@ -118,6 +120,7 @@ export const AREA: Record<TaskKind, string> = {
   'week-mistakes': 'Cuối tuần · ôn lỗi sai',
   gapfill: 'Writing & Speaking · câu đục lỗ',
   'grammar-ways': 'Ngữ pháp',
+  listening: 'Listening',
   'writing-step': 'Writing',
   'reading-skill': 'Reading',
   'reading-part': 'Reading',
@@ -138,7 +141,7 @@ export const AREA: Record<TaskKind, string> = {
 function toneOf(kind: TaskKind): Tone {
   if (kind.startsWith('grammar')) return 'sky';
   if (kind.startsWith('vocab') || kind === 'wordform-week') return 'teal';
-  if (kind.startsWith('reading')) return 'violet';
+  if (kind.startsWith('reading') || kind === 'listening') return 'violet';
   if (kind.startsWith('writing') || kind.startsWith('translate') || kind === 'linking' || kind === 'questions' || kind === 'argue' || kind === 'gapfill') return 'rose';
   if (kind === 'week-mistakes') return 'amber';
   if (kind.startsWith('mock') || kind === 'placement' || kind === 'retest') return 'amber';
@@ -146,7 +149,7 @@ function toneOf(kind: TaskKind): Tone {
 }
 
 /** Tasks that only the exercise itself can tick (grammar ≥ 50 %, retest saved…). */
-const AUTO_ONLY: TaskKind[] = ['grammar-learn', 'grammar-drill', 'vocab-active', 'vocab-translate', 'grammar-fix', 'grammar-svo', 'wordform-week', 'writing-week', 'placement', 'retest', 'rest', 'grammar-mcq', 'reading-tfng', 'translate-dialogue', 'translate-story', 'grammar-weak', 'linking', 'questions', 'argue', 'week-mistakes', 'gapfill', 'grammar-ways', 'reading-short'];
+const AUTO_ONLY: TaskKind[] = ['grammar-learn', 'grammar-drill', 'vocab-active', 'vocab-translate', 'grammar-fix', 'grammar-svo', 'wordform-week', 'writing-week', 'placement', 'retest', 'rest', 'grammar-mcq', 'reading-tfng', 'translate-dialogue', 'translate-story', 'grammar-weak', 'linking', 'questions', 'argue', 'week-mistakes', 'gapfill', 'grammar-ways', 'listening', 'reading-short'];
 
 const PRACTICE_KINDS: TaskKind[] = ['vocab-translate', 'grammar-fix', 'grammar-svo', 'wordform-week', 'writing-week', 'grammar-mcq', 'reading-tfng', 'translate-dialogue', 'translate-story', 'grammar-weak', 'linking', 'questions', 'argue', 'gapfill', 'reading-short'];
 

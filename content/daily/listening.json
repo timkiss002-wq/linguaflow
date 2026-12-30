@@ -1,0 +1,3759 @@
+{
+ "parts": [
+  {
+   "id": "p3-podcast",
+   "part": 3,
+   "title": "A student podcast",
+   "intro": "Hai sinh viên truyền thông bàn về podcast mà Tessa sắp làm cho môn học.",
+   "cast": {
+    "Tessa": "bf_emma",
+    "Owen": "bm_george"
+   },
+   "halves": [
+    [
+     {
+      "lines": [
+       {
+        "who": "Tessa",
+        "text": "Hi, Owen. Have you got a minute?"
+       },
+       {
+        "who": "Owen",
+        "text": "Sure. Is it about the podcast?"
+       },
+       {
+        "who": "Tessa",
+        "text": "Yes. I've got twenty ideas and no plan."
+       },
+       {
+        "who": "Owen",
+        "text": "That's normal. I started by thinking about music, and it was a waste of a week."
+       },
+       {
+        "who": "Tessa",
+        "text": "So where should I start?"
+       },
+       {
+        "who": "Owen",
+        "text": "With the listener. Decide exactly who you're talking to. Everything else comes from that."
+       },
+       {
+        "who": "Tessa",
+        "text": "Not the topic?"
+       },
+       {
+        "who": "Owen",
+        "text": "No. The topic comes second."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "First, decide who the ",
+       "after": " is.",
+       "accept": [
+        "listener"
+       ]
+      },
+      "key": "With the listener.",
+      "why": "Owen nói bắt đầu \"With the listener\". Nhạc là việc anh ấy đã làm và phí một tuần, còn chủ đề thì \"comes second\".",
+      "words": [
+       [
+        "a waste of",
+        "phí, lãng phí"
+       ],
+       [
+        "come from",
+        "bắt nguồn từ"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Tessa",
+        "text": "Okay. And do I write the whole thing out?"
+       },
+       {
+        "who": "Owen",
+        "text": "Please don't. I wrote a full script, and I sounded like a robot."
+       },
+       {
+        "who": "Tessa",
+        "text": "Oh no."
+       },
+       {
+        "who": "Owen",
+        "text": "Oh yes. Just write some short questions on a card, and look at that."
+       },
+       {
+        "who": "Tessa",
+        "text": "Only questions?"
+       },
+       {
+        "who": "Owen",
+        "text": "Only questions. Then you have to think, and it sounds like real talking."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "Do not read a full script. Write short ",
+       "after": " on a card.",
+       "accept": [
+        "questions"
+       ]
+      },
+      "key": "Just write some short questions on a card",
+      "why": "Owen đã viết cả kịch bản và nghe như người máy, nên khuyên chỉ viết vài câu hỏi ngắn.",
+      "words": [
+       [
+        "write out",
+        "viết ra đầy đủ"
+       ],
+       [
+        "script",
+        "kịch bản"
+       ],
+       [
+        "sound like",
+        "nghe như"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Tessa",
+        "text": "Now, where do I record? The studio is always full."
+       },
+       {
+        "who": "Owen",
+        "text": "Forget the studio. I tried the library, but you can hear the doors."
+       },
+       {
+        "who": "Tessa",
+        "text": "And my kitchen?"
+       },
+       {
+        "who": "Owen",
+        "text": "Too hard. All those flat walls, the sound jumps around. Use a bedroom. Beds, curtains, clothes, they all make the room quiet."
+       },
+       {
+        "who": "Tessa",
+        "text": "Really? A bedroom?"
+       },
+       {
+        "who": "Owen",
+        "text": "Honestly, half the podcasts you love were made in one."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "Where does Owen think Tessa should record?",
+       "options": [
+        "in the library",
+        "in a kitchen",
+        "in a bedroom"
+       ],
+       "right": 2
+      },
+      "key": "Use a bedroom.",
+      "why": "Thư viện có tiếng cửa, bếp có tường phẳng nên vang. Phòng ngủ có giường, rèm, quần áo nên yên.",
+      "words": [
+       [
+        "curtains",
+        "rèm cửa"
+       ],
+       [
+        "honestly",
+        "nói thật"
+       ],
+       [
+        "flat",
+        "phẳng"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Tessa",
+        "text": "Right. How long should it be? The teacher said up to thirty minutes."
+       },
+       {
+        "who": "Owen",
+        "text": "Up to thirty. That doesn't mean thirty."
+       },
+       {
+        "who": "Tessa",
+        "text": "So, twenty?"
+       },
+       {
+        "who": "Owen",
+        "text": "Mine was twenty-five, and people stopped after ten. I'd say fifteen. If it's good, they'll want more."
+       },
+       {
+        "who": "Tessa",
+        "text": "Fifteen. That's a relief, actually."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "Owen says a good length is ",
+       "after": " minutes.",
+       "accept": [
+        "fifteen",
+        "15"
+       ]
+      },
+      "key": "I'd say fifteen.",
+      "why": "30 là mức tối đa, 25 là bài của Owen, 10 là lúc người nghe bỏ. Lời khuyên của anh ấy là 15.",
+      "words": [
+       [
+        "up to",
+        "tối đa"
+       ],
+       [
+        "that's a relief",
+        "nhẹ cả người"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Owen",
+        "text": "One more thing. Do you know what people hate most?"
+       },
+       {
+        "who": "Tessa",
+        "text": "Bad jokes?"
+       },
+       {
+        "who": "Owen",
+        "text": "They forgive bad jokes. They don't forgive a slow beginning. Hello, my name is, today I'm going to. They're gone."
+       },
+       {
+        "who": "Tessa",
+        "text": "So what do I do instead?"
+       },
+       {
+        "who": "Owen",
+        "text": "Open with a story. Something small that really happened. You can say your name later."
+       },
+       {
+        "who": "Tessa",
+        "text": "Open with a story. I like that."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "What does Owen say about the opening?",
+       "options": [
+        "It should tell a short story.",
+        "It should include a joke.",
+        "It should give the speaker's name."
+       ],
+       "right": 0
+      },
+      "key": "Open with a story.",
+      "why": "Người nghe bỏ qua được chuyện đùa dở, còn tên thì \"you can say later\". Mở đầu nên là một câu chuyện nhỏ.",
+      "words": [
+       [
+        "forgive",
+        "tha thứ"
+       ],
+       [
+        "instead",
+        "thay vào đó"
+       ]
+      ]
+     }
+    ],
+    [
+     {
+      "lines": [
+       {
+        "who": "Tessa",
+        "text": "Can I ask about guests? I want to interview somebody."
+       },
+       {
+        "who": "Owen",
+        "text": "Good. Who have you got?"
+       },
+       {
+        "who": "Tessa",
+        "text": "Well, I thought about our professor. She's an expert."
+       },
+       {
+        "who": "Owen",
+        "text": "She is, but she talks like a book. What about the man who runs the campus bakery? He gets up at three every morning."
+       },
+       {
+        "who": "Tessa",
+        "text": "Oh, he'd be wonderful."
+       },
+       {
+        "who": "Owen",
+        "text": "Ask him, then. People love hearing about a normal job."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "Who will Tessa probably interview?",
+       "options": [
+        "a professor",
+        "a baker",
+        "another student"
+       ],
+       "right": 1
+      },
+      "key": "What about the man who runs the campus bakery?",
+      "why": "Giáo sư là chuyên gia nhưng \"talks like a book\". Tessa thích người điều hành tiệm bánh: \"he'd be wonderful\".",
+      "words": [
+       [
+        "run a bakery",
+        "điều hành tiệm bánh"
+       ],
+       [
+        "expert",
+        "chuyên gia"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Tessa",
+        "text": "What if he's shy?"
+       },
+       {
+        "who": "Owen",
+        "text": "They're all shy for five minutes. So don't start with the big questions."
+       },
+       {
+        "who": "Tessa",
+        "text": "What do I start with?"
+       },
+       {
+        "who": "Owen",
+        "text": "Breakfast."
+       },
+       {
+        "who": "Tessa",
+        "text": "Breakfast?"
+       },
+       {
+        "who": "Owen",
+        "text": "Ask him what he had for breakfast. It's easy, everybody has an answer, and he forgets the microphone. I never keep that part. It's just to warm him up."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "Ask the guest about his ",
+       "after": " to help him relax.",
+       "accept": [
+        "breakfast"
+       ]
+      },
+      "key": "Ask him what he had for breakfast.",
+      "why": "Câu hỏi về bữa sáng rất dễ, làm khách quên mất micro. \"Warm up\" ở đây là làm quen cho đỡ ngại, đề viết lại thành \"relax\".",
+      "words": [
+       [
+        "shy",
+        "nhút nhát"
+       ],
+       [
+        "warm up",
+        "khởi động, làm quen"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Tessa",
+        "text": "And when he's talking, do I say yes, mm, right?"
+       },
+       {
+        "who": "Owen",
+        "text": "No. That was my worst mistake. You can't cut it out later, because it's on top of his voice."
+       },
+       {
+        "who": "Tessa",
+        "text": "But it feels rude to say nothing."
+       },
+       {
+        "who": "Owen",
+        "text": "So smile. Nod your head. He can see you, and the microphone can't."
+       },
+       {
+        "who": "Tessa",
+        "text": "Smile and nod. Got it."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "What mistake did Owen make in his interview?",
+       "options": [
+        "He asked too many questions.",
+        "He made noises while the guest was talking.",
+        "He forgot to smile."
+       ],
+       "right": 1
+      },
+      "key": "No. That was my worst mistake.",
+      "why": "\"That\" là việc nói \"yes, mm, right\" khi khách đang nói. Tiếng đó đè lên giọng khách nên không cắt được.",
+      "words": [
+       [
+        "cut out",
+        "cắt bỏ"
+       ],
+       [
+        "rude",
+        "bất lịch sự"
+       ],
+       [
+        "nod",
+        "gật đầu"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Owen",
+        "text": "Then comes the editing. How much time have you got?"
+       },
+       {
+        "who": "Tessa",
+        "text": "I've kept Saturday morning for it."
+       },
+       {
+        "who": "Owen",
+        "text": "One morning? Oh dear. For every minute people hear, I needed about ten minutes at the computer."
+       },
+       {
+        "who": "Tessa",
+        "text": "Ten? So that's the whole weekend."
+       },
+       {
+        "who": "Owen",
+        "text": "More or less. Don't leave it until the night before."
+       },
+       {
+        "who": "Tessa",
+        "text": "Okay. I'll move my shift at work and keep both days."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "Editing will take the whole ",
+       "after": ".",
+       "accept": [
+        "weekend"
+       ]
+      },
+      "key": "So that's the whole weekend.",
+      "why": "Tessa định làm một buổi sáng thứ Bảy, nhưng mỗi phút nghe cần 10 phút chỉnh, nên mất cả cuối tuần.",
+      "words": [
+       [
+        "editing",
+        "chỉnh sửa, cắt ghép"
+       ],
+       [
+        "more or less",
+        "gần như vậy"
+       ],
+       [
+        "shift",
+        "ca làm"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Tessa",
+        "text": "Last question. Who should listen to it before I hand it in?"
+       },
+       {
+        "who": "Owen",
+        "text": "Not me. I know too much about it now."
+       },
+       {
+        "who": "Tessa",
+        "text": "My flatmate?"
+       },
+       {
+        "who": "Owen",
+        "text": "She'll say it's lovely. Friends always do. Find somebody who doesn't care. I gave mine to my grandfather, and he fell asleep in minute four."
+       },
+       {
+        "who": "Tessa",
+        "text": "Ouch."
+       },
+       {
+        "who": "Owen",
+        "text": "It was the best advice I got. I cut minute four."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "Why was Owen's grandfather a good listener?",
+       "options": [
+        "He knew a lot about podcasts.",
+        "He said it was lovely.",
+        "He showed which part was boring."
+       ],
+       "right": 2
+      },
+      "key": "he fell asleep in minute four",
+      "why": "Ông ngủ gật ở phút thứ tư, nên Owen biết đoạn đó chán và cắt đi. \"Lovely\" là điều bạn bè hay nói.",
+      "words": [
+       [
+        "hand in",
+        "nộp bài"
+       ],
+       [
+        "flatmate",
+        "bạn cùng nhà"
+       ],
+       [
+        "fall asleep",
+        "ngủ gật"
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "p1-bike",
+   "part": 1,
+   "title": "Renting a bike",
+   "intro": "Một khách gọi điện thuê xe đạp cho kỳ nghỉ.",
+   "cast": {
+    "Clerk": "bf_isabella",
+    "Marco": "bm_lewis"
+   },
+   "halves": [
+    [
+     {
+      "lines": [
+       {
+        "who": "Clerk",
+        "text": "Good morning, Riverside Bikes. How can I help?"
+       },
+       {
+        "who": "Marco",
+        "text": "Hello. I'd like to rent a bike, please. For next week."
+       },
+       {
+        "who": "Clerk",
+        "text": "Lovely. Is that for one day?"
+       },
+       {
+        "who": "Marco",
+        "text": "No, I'm staying for five days, but I only need the bike for three."
+       },
+       {
+        "who": "Clerk",
+        "text": "Three days. That's fine. Which day would you like to start?"
+       },
+       {
+        "who": "Marco",
+        "text": "I arrive on Monday, but I'll be tired. So, Tuesday, please."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "The customer wants to rent a bike for ",
+       "after": " days.",
+       "accept": [
+        "three",
+        "3"
+       ]
+      },
+      "key": "I only need the bike for three.",
+      "why": "Anh ấy ở lại 5 ngày nhưng chỉ cần xe 3 ngày. Đề hỏi số ngày thuê xe.",
+      "words": [
+       [
+        "rent",
+        "thuê"
+       ],
+       [
+        "stay",
+        "ở lại"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Clerk",
+        "text": "Can I take your name?"
+       },
+       {
+        "who": "Marco",
+        "text": "Yes, it's Marco Bellam."
+       },
+       {
+        "who": "Clerk",
+        "text": "Could you spell that for me?"
+       },
+       {
+        "who": "Marco",
+        "text": "Of course. B, E, double L, A, M."
+       },
+       {
+        "who": "Clerk",
+        "text": "B, E, double L, A, M. Thank you. And a phone number?"
+       },
+       {
+        "who": "Marco",
+        "text": "It's oh seven seven, four two one, nine three six."
+       },
+       {
+        "who": "Clerk",
+        "text": "Oh seven seven, four two one, nine three six. Perfect."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "Name: Marco ",
+       "after": "",
+       "accept": [
+        "Bellam"
+       ]
+      },
+      "key": "B, E, double L, A, M.",
+      "why": "\"Double L\" là hai chữ L liền nhau: B-E-L-L-A-M.",
+      "words": [
+       [
+        "spell",
+        "đánh vần"
+       ],
+       [
+        "double L",
+        "hai chữ L"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Clerk",
+        "text": "Now, what kind of bike would you like? We've got city bikes, mountain bikes and electric ones."
+       },
+       {
+        "who": "Marco",
+        "text": "How much is the electric one?"
+       },
+       {
+        "who": "Clerk",
+        "text": "Thirty pounds a day."
+       },
+       {
+        "who": "Marco",
+        "text": "Oh. That's a bit much. And the city bike?"
+       },
+       {
+        "who": "Clerk",
+        "text": "Twelve pounds. But are you going up the hill to the castle?"
+       },
+       {
+        "who": "Marco",
+        "text": "Yes, I'd love to."
+       },
+       {
+        "who": "Clerk",
+        "text": "Then I'd take the mountain bike. It's fifteen."
+       },
+       {
+        "who": "Marco",
+        "text": "Okay, let's do that."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "Which bike does the customer choose?",
+       "options": [
+        "a mountain bike",
+        "a city bike",
+        "an electric bike"
+       ],
+       "right": 0
+      },
+      "key": "Then I'd take the mountain bike.",
+      "why": "Xe điện đắt quá, xe thành phố không hợp leo đồi. Nhân viên gợi ý xe leo núi và khách đồng ý: \"let's do that\".",
+      "words": [
+       [
+        "a bit much",
+        "hơi đắt"
+       ],
+       [
+        "castle",
+        "lâu đài"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Marco",
+        "text": "Is a helmet included?"
+       },
+       {
+        "who": "Clerk",
+        "text": "Yes, the helmet's free, and so is the lock."
+       },
+       {
+        "who": "Marco",
+        "text": "Great. What about a map?"
+       },
+       {
+        "who": "Clerk",
+        "text": "We sell maps for four pounds, but to be honest, your phone is better."
+       },
+       {
+        "who": "Marco",
+        "text": "And if it rains?"
+       },
+       {
+        "who": "Clerk",
+        "text": "Ah. We can lend you a rain jacket for two pounds a day. Most people are glad they took one."
+       },
+       {
+        "who": "Marco",
+        "text": "I'll take that, then."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "What will the customer pay extra for?",
+       "options": [
+        "a helmet",
+        "a jacket",
+        "a map"
+       ],
+       "right": 1
+      },
+      "key": "We can lend you a rain jacket for two pounds a day.",
+      "why": "Mũ bảo hiểm và khóa miễn phí. Bản đồ thì nhân viên khuyên dùng điện thoại. Khách lấy áo mưa: \"I'll take that\".",
+      "words": [
+       [
+        "include",
+        "bao gồm"
+       ],
+       [
+        "lend",
+        "cho mượn"
+       ],
+       [
+        "be glad",
+        "mừng"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Marco",
+        "text": "Do I need to bring anything?"
+       },
+       {
+        "who": "Clerk",
+        "text": "Just your passport. We make a copy and give it back."
+       },
+       {
+        "who": "Marco",
+        "text": "Not a credit card?"
+       },
+       {
+        "who": "Clerk",
+        "text": "No, you can pay in cash if you like. But we do need to see the passport."
+       },
+       {
+        "who": "Marco",
+        "text": "No problem. And where are you exactly?"
+       },
+       {
+        "who": "Clerk",
+        "text": "Behind the train station, next to the post office. You'll see a big green door."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "The customer must bring his ",
+       "after": ".",
+       "accept": [
+        "passport"
+       ]
+      },
+      "key": "Just your passport.",
+      "why": "Không cần thẻ tín dụng, trả tiền mặt cũng được. Thứ bắt buộc là hộ chiếu.",
+      "words": [
+       [
+        "make a copy",
+        "sao chụp một bản"
+       ],
+       [
+        "in cash",
+        "bằng tiền mặt"
+       ]
+      ]
+     }
+    ],
+    [
+     {
+      "lines": [
+       {
+        "who": "Clerk",
+        "text": "Have you ridden here before?"
+       },
+       {
+        "who": "Marco",
+        "text": "No, it's my first time."
+       },
+       {
+        "who": "Clerk",
+        "text": "Then let me tell you about the roads. The one along the river is flat and very pretty."
+       },
+       {
+        "who": "Marco",
+        "text": "That sounds perfect for the first day."
+       },
+       {
+        "who": "Clerk",
+        "text": "It is, but not in the morning. That's when everybody walks their dogs. Go after lunch, and you'll have it to yourself."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "The best time for the river road is after ",
+       "after": ".",
+       "accept": [
+        "lunch"
+       ]
+      },
+      "key": "Go after lunch",
+      "why": "Buổi sáng có nhiều người dắt chó đi dạo. \"Have it to yourself\" nghĩa là không có ai khác, nên đi sau bữa trưa.",
+      "words": [
+       [
+        "have it to yourself",
+        "một mình một chỗ"
+       ],
+       [
+        "pretty",
+        "đẹp"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Marco",
+        "text": "Is there anywhere to eat on the way?"
+       },
+       {
+        "who": "Clerk",
+        "text": "There's a hotel, but it's expensive. And the pub's closed this month."
+       },
+       {
+        "who": "Marco",
+        "text": "Oh, that's a shame."
+       },
+       {
+        "who": "Clerk",
+        "text": "Don't worry. After about six kilometres, there's a farm. They do soup and homemade bread, and you can sit in the garden."
+       },
+       {
+        "who": "Marco",
+        "text": "That's exactly what I want."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "Where does the clerk recommend for food?",
+       "options": [
+        "the hotel",
+        "the pub",
+        "the farm"
+       ],
+       "right": 2
+      },
+      "key": "there's a farm",
+      "why": "Khách sạn đắt, quán pub đóng cửa tháng này. Trang trại có súp và bánh mì nhà làm.",
+      "words": [
+       [
+        "that's a shame",
+        "tiếc nhỉ"
+       ],
+       [
+        "homemade",
+        "nhà làm"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Marco",
+        "text": "And the castle, is it open every day?"
+       },
+       {
+        "who": "Clerk",
+        "text": "Every day but Thursday."
+       },
+       {
+        "who": "Marco",
+        "text": "So Tuesday or Wednesday."
+       },
+       {
+        "who": "Clerk",
+        "text": "Wednesday's better. On Wednesdays, students get in for half price. Are you a student?"
+       },
+       {
+        "who": "Marco",
+        "text": "I am, yes. Wednesday it is, then."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "The customer will visit the castle on ",
+       "after": ".",
+       "accept": [
+        "Wednesday"
+       ]
+      },
+      "key": "Wednesday it is, then.",
+      "why": "Thứ Năm lâu đài đóng cửa. Thứ Tư sinh viên được giảm nửa giá, nên anh chọn thứ Tư.",
+      "words": [
+       [
+        "every day but",
+        "mọi ngày trừ"
+       ],
+       [
+        "half price",
+        "nửa giá"
+       ],
+       [
+        "get in",
+        "vào cửa"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Marco",
+        "text": "What happens if I have a problem with the bike?"
+       },
+       {
+        "who": "Clerk",
+        "text": "Call us. The number's on the lock."
+       },
+       {
+        "who": "Marco",
+        "text": "And you come and get me?"
+       },
+       {
+        "who": "Clerk",
+        "text": "If the bike breaks, yes, and it's free. But if you lose the key, that's twenty pounds."
+       },
+       {
+        "who": "Marco",
+        "text": "I'll keep it in my shoe."
+       },
+       {
+        "who": "Clerk",
+        "text": "You'd be surprised how many people say that."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "A lost ",
+       "after": " costs twenty pounds.",
+       "accept": [
+        "key"
+       ]
+      },
+      "key": "if you lose the key, that's twenty pounds",
+      "why": "Xe hỏng thì cửa hàng đến giúp miễn phí. Mất chìa khóa thì trả 20 bảng.",
+      "words": [
+       [
+        "break",
+        "hỏng"
+       ],
+       [
+        "you'd be surprised",
+        "bạn sẽ ngạc nhiên đấy"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Clerk",
+        "text": "So, that's one mountain bike, from Tuesday to Thursday, with a jacket."
+       },
+       {
+        "who": "Marco",
+        "text": "That's right. What time do you close on Thursday?"
+       },
+       {
+        "who": "Clerk",
+        "text": "At six. But please bring it back by five, because we have to clean it."
+       },
+       {
+        "who": "Marco",
+        "text": "By five. Fine. And can I leave my suitcase with you?"
+       },
+       {
+        "who": "Clerk",
+        "text": "Of course. Lots of people do."
+       },
+       {
+        "who": "Marco",
+        "text": "Brilliant. See you on Tuesday."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "What time must the bike be back on Thursday?",
+       "options": [
+        "by five o'clock",
+        "by six o'clock",
+        "by seven o'clock"
+       ],
+       "right": 0
+      },
+      "key": "please bring it back by five",
+      "why": "6 giờ là giờ đóng cửa. Xe phải trả trước 5 giờ để cửa hàng còn lau.",
+      "words": [
+       [
+        "bring back",
+        "mang trả"
+       ],
+       [
+        "suitcase",
+        "va li"
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "p2-museum",
+   "part": 2,
+   "title": "Volunteers at the museum",
+   "intro": "Người phụ trách nói chuyện với các tình nguyện viên mới của bảo tàng.",
+   "cast": {
+    "Ruth": "bf_alice"
+   },
+   "halves": [
+    [
+     {
+      "lines": [
+       {
+        "who": "Ruth",
+        "text": "Good evening, everybody, and thank you for coming. I'm Ruth, and I look after the volunteers here at the Harbour Museum."
+       },
+       {
+        "who": "Ruth",
+        "text": "Now, some of you told me you're worried because you don't know much about history."
+       },
+       {
+        "who": "Ruth",
+        "text": "Please don't be. We can teach you history. What we can't teach is being friendly. That's the one thing we really need."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "What does Ruth say volunteers need most?",
+       "options": [
+        "knowledge of history",
+        "experience in museums",
+        "a friendly manner"
+       ],
+       "right": 2
+      },
+      "key": "What we can't teach is being friendly.",
+      "why": "Lịch sử thì bảo tàng dạy được. Điều không dạy được, và cần nhất, là sự thân thiện.",
+      "words": [
+       [
+        "look after",
+        "phụ trách, chăm lo"
+       ],
+       [
+        "volunteer",
+        "tình nguyện viên"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Ruth",
+        "text": "Let me tell you a little about the building. A lot of people think it was a church, because of the tall windows."
+       },
+       {
+        "who": "Ruth",
+        "text": "Others say it was a school. In fact, it was built to keep fish cold. Yes, fish. It was full of ice, from the floor to the roof."
+       },
+       {
+        "who": "Ruth",
+        "text": "So if a child asks why it's freezing in here, now you know."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "The building was first used to store ",
+       "after": ".",
+       "accept": [
+        "fish"
+       ]
+      },
+      "key": "it was built to keep fish cold",
+      "why": "Nhiều người tưởng là nhà thờ hoặc trường học. \"In fact\" báo hiệu sự thật: nơi giữ lạnh cho cá.",
+      "words": [
+       [
+        "in fact",
+        "thật ra"
+       ],
+       [
+        "freezing",
+        "lạnh cóng"
+       ],
+       [
+        "store",
+        "cất trữ"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Ruth",
+        "text": "Right, your hours. We ask everybody for one afternoon a week. Not two, just one."
+       },
+       {
+        "who": "Ruth",
+        "text": "You can choose any day except Monday, when we're closed."
+       },
+       {
+        "who": "Ruth",
+        "text": "And if you can't come, please send me a message the day before. Don't phone the front desk. They're very busy, and I never get the note."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "Volunteers work one ",
+       "after": " a week.",
+       "accept": [
+        "afternoon"
+       ]
+      },
+      "key": "We ask everybody for one afternoon a week.",
+      "why": "Mỗi tuần một buổi chiều. Thứ Hai bảo tàng đóng cửa.",
+      "words": [
+       [
+        "except",
+        "trừ"
+       ],
+       [
+        "front desk",
+        "quầy lễ tân"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Ruth",
+        "text": "What do you wear? Well, we used to have a uniform, a rather ugly brown one, and nobody was sad when it went."
+       },
+       {
+        "who": "Ruth",
+        "text": "These days you can wear your own clothes. All I ask is that you put on the blue scarf."
+       },
+       {
+        "who": "Ruth",
+        "text": "Visitors look for it when they need help, so please don't hide it under your coat."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "What must volunteers wear?",
+       "options": [
+        "a blue scarf",
+        "a brown uniform",
+        "a name card"
+       ],
+       "right": 0
+      },
+      "key": "All I ask is that you put on the blue scarf.",
+      "why": "Đồng phục nâu là chuyện trước đây (\"used to\"). Giờ mặc đồ của mình, chỉ cần quàng khăn xanh.",
+      "words": [
+       [
+        "used to",
+        "trước đây từng"
+       ],
+       [
+        "scarf",
+        "khăn quàng"
+       ],
+       [
+        "hide",
+        "giấu"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Ruth",
+        "text": "And what do you get? No money, I'm afraid."
+       },
+       {
+        "who": "Ruth",
+        "text": "But you can have free coffee in the café, and you can bring your family to the museum without paying."
+       },
+       {
+        "who": "Ruth",
+        "text": "And the part people like best: every spring, we take all the volunteers on a boat trip round the islands. Last year we even saw dolphins."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "Every spring there is a ",
+       "after": " trip for volunteers.",
+       "accept": [
+        "boat"
+       ]
+      },
+      "key": "we take all the volunteers on a boat trip round the islands",
+      "why": "Quyền lợi gồm cà phê miễn phí, gia đình vào cửa miễn phí, và chuyến đi thuyền mỗi mùa xuân.",
+      "words": [
+       [
+        "I'm afraid",
+        "tiếc là"
+       ],
+       [
+        "island",
+        "hòn đảo"
+       ],
+       [
+        "dolphin",
+        "cá heo"
+       ]
+      ]
+     }
+    ],
+    [
+     {
+      "lines": [
+       {
+        "who": "Ruth",
+        "text": "Now let me take you round. We're standing in the main hall. The door on your left goes to the café."
+       },
+       {
+        "who": "Ruth",
+        "text": "The door on your right used to be the shop, but we've moved the shop upstairs. It's now the children's room."
+       },
+       {
+        "who": "Ruth",
+        "text": "You'll hear it before you see it."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "What is behind the door on the right?",
+       "options": [
+        "the café",
+        "the children's room",
+        "the shop"
+       ],
+       "right": 1
+      },
+      "key": "It's now the children's room.",
+      "why": "Bên trái là quán cà phê. Bên phải trước đây là cửa hàng, \"now\" là phòng trẻ em.",
+      "words": [
+       [
+        "upstairs",
+        "trên lầu"
+       ],
+       [
+        "main hall",
+        "sảnh chính"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Ruth",
+        "text": "Go straight on, and you come to the ship room. It's our most popular room, and it has one simple rule."
+       },
+       {
+        "who": "Ruth",
+        "text": "People can take photos, and they can sit on the benches. They can even talk loudly, I don't mind."
+       },
+       {
+        "who": "Ruth",
+        "text": "But nobody touches the ropes. They're two hundred years old, and they break like biscuits."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "Visitors must not touch the ",
+       "after": ".",
+       "accept": [
+        "ropes"
+       ]
+      },
+      "key": "But nobody touches the ropes.",
+      "why": "Chụp ảnh, ngồi ghế, nói to đều được. Riêng dây thừng 200 năm tuổi thì không được chạm.",
+      "words": [
+       [
+        "rope",
+        "dây thừng"
+       ],
+       [
+        "bench",
+        "ghế dài"
+       ],
+       [
+        "I don't mind",
+        "tôi không phiền"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Ruth",
+        "text": "Upstairs is the map room. It's small and dark, and most visitors walk past it."
+       },
+       {
+        "who": "Ruth",
+        "text": "That's a pity, because it has my favourite thing in the whole building. It isn't the big gold map by the door."
+       },
+       {
+        "who": "Ruth",
+        "text": "It's a letter. A sailor wrote it to his daughter in eighteen twelve, and he drew a little cat at the bottom."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "What is Ruth's favourite object?",
+       "options": [
+        "a gold map",
+        "a sailor's letter",
+        "a painting of a cat"
+       ],
+       "right": 1
+      },
+      "key": "It's a letter.",
+      "why": "\"It isn't the big gold map\" loại bản đồ. Con mèo chỉ là hình vẽ nhỏ cuối bức thư.",
+      "words": [
+       [
+        "that's a pity",
+        "thật tiếc"
+       ],
+       [
+        "sailor",
+        "thủy thủ"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Ruth",
+        "text": "One word about safety. If you hear the alarm, don't use the lift, and don't stop to get your coat."
+       },
+       {
+        "who": "Ruth",
+        "text": "Walk everybody out by the back stairs, and meet in the car park. Not the garden, please, the car park."
+       },
+       {
+        "who": "Ruth",
+        "text": "We count people there. Last time, three volunteers were in the garden eating sandwiches, and we looked for them for an hour."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "If there is an alarm, meet in the ",
+       "after": ".",
+       "accept": [
+        "car park",
+        "carpark"
+       ]
+      },
+      "key": "meet in the car park",
+      "why": "Không ra vườn mà ra bãi đỗ xe, vì ở đó người ta đếm người.",
+      "words": [
+       [
+        "alarm",
+        "chuông báo động"
+       ],
+       [
+        "lift",
+        "thang máy"
+       ],
+       [
+        "count",
+        "đếm"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Ruth",
+        "text": "So, what happens next? You don't need to send me another form. I've got all of those."
+       },
+       {
+        "who": "Ruth",
+        "text": "Before you go tonight, please choose your day on the list by the door."
+       },
+       {
+        "who": "Ruth",
+        "text": "Then, on your first visit, you'll walk round with somebody who's done it for years. Just listen and enjoy it. Thank you, everybody."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "What should people do before they leave tonight?",
+       "options": [
+        "fill in a form",
+        "meet their partner",
+        "choose a day"
+       ],
+       "right": 2
+      },
+      "key": "please choose your day on the list by the door",
+      "why": "Đơn thì đã nộp rồi. Việc của tối nay là chọn ngày trong danh sách cạnh cửa.",
+      "words": [
+       [
+        "form",
+        "mẫu đơn"
+       ],
+       [
+        "for years",
+        "nhiều năm rồi"
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "p4-sleep",
+   "part": 4,
+   "title": "Why we forget",
+   "intro": "Bài giảng tâm lý học: vì sao ta quên và làm sao để nhớ lâu.",
+   "cast": {
+    "Lecturer": "bm_daniel"
+   },
+   "halves": [
+    [
+     {
+      "lines": [
+       {
+        "who": "Lecturer",
+        "text": "Good morning. Today I want to talk about forgetting."
+       },
+       {
+        "who": "Lecturer",
+        "text": "Most of us think of it as a fault, like a hole in a bag. Things fall out, and we're annoyed."
+       },
+       {
+        "who": "Lecturer",
+        "text": "But researchers now see it differently. Your brain throws things away on purpose, to make space for what matters. In other words, forgetting is a kind of cleaning."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "The lecturer compares forgetting to a kind of ",
+       "after": ".",
+       "accept": [
+        "cleaning"
+       ]
+      },
+      "key": "forgetting is a kind of cleaning",
+      "why": "\"A hole in a bag\" là cách nghĩ thông thường. Sau \"But\", ý của người giảng là một kiểu dọn dẹp.",
+      "words": [
+       [
+        "on purpose",
+        "có chủ ý"
+       ],
+       [
+        "matter",
+        "quan trọng"
+       ],
+       [
+        "in other words",
+        "nói cách khác"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Lecturer",
+        "text": "So how fast do we forget? In the eighteen eighties, a German researcher tested this on one person. Himself."
+       },
+       {
+        "who": "Lecturer",
+        "text": "He learned lists of words that meant nothing, and checked how many were left."
+       },
+       {
+        "who": "Lecturer",
+        "text": "After one hour, he had already lost about half. After a month, most of them were gone. The biggest drop, you see, comes right at the start."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "When do we forget the most?",
+       "options": [
+        "in the first hour",
+        "after one week",
+        "after one month"
+       ],
+       "right": 0
+      },
+      "key": "The biggest drop, you see, comes right at the start.",
+      "why": "Sau một giờ đã mất khoảng một nửa. \"Right at the start\" là ngay lúc đầu.",
+      "words": [
+       [
+        "drop",
+        "sự sụt giảm"
+       ],
+       [
+        "right at the start",
+        "ngay lúc đầu"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Lecturer",
+        "text": "Now, notice what he learned. Words with no meaning."
+       },
+       {
+        "who": "Lecturer",
+        "text": "If I give you a list of numbers, you'll lose it by lunch. If I tell you a story about my neighbour's horse, you'll still have it next week."
+       },
+       {
+        "who": "Lecturer",
+        "text": "The brain keeps things that have meaning. So the first piece of advice is simple. Connect new information to something you already know."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "Information is easier to keep when it has ",
+       "after": ".",
+       "accept": [
+        "meaning"
+       ]
+      },
+      "key": "The brain keeps things that have meaning.",
+      "why": "Dãy số thì quên ngay, câu chuyện thì nhớ cả tuần, vì câu chuyện có ý nghĩa.",
+      "words": [
+       [
+        "notice",
+        "để ý"
+       ],
+       [
+        "connect ... to",
+        "nối ... với"
+       ],
+       [
+        "advice",
+        "lời khuyên"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Lecturer",
+        "text": "The second thing is time. Imagine two students with the same exam."
+       },
+       {
+        "who": "Lecturer",
+        "text": "Anna studies for five hours on Sunday. Ben studies for one hour on five different days. Same book, same number of hours."
+       },
+       {
+        "who": "Lecturer",
+        "text": "On Monday, they do equally well. But a month later, Ben remembers far more. We call this spacing, and it's one of the strongest results we have."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "What is true about Anna and Ben?",
+       "options": [
+        "Ben remembered more after a month.",
+        "Ben studied for more hours.",
+        "Anna did better on Monday."
+       ],
+       "right": 0
+      },
+      "key": "But a month later, Ben remembers far more.",
+      "why": "Số giờ học bằng nhau, thứ Hai kết quả ngang nhau. Khác biệt chỉ hiện ra sau một tháng.",
+      "words": [
+       [
+        "equally well",
+        "tốt như nhau"
+       ],
+       [
+        "spacing",
+        "giãn cách thời gian"
+       ],
+       [
+        "far more",
+        "nhiều hơn hẳn"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Lecturer",
+        "text": "Why does it work? Because each time, you've started to forget, and your brain has to look for the answer."
+       },
+       {
+        "who": "Lecturer",
+        "text": "That effort is uncomfortable. It feels as if you're learning badly."
+       },
+       {
+        "who": "Lecturer",
+        "text": "In fact, the effort is the learning. If it feels easy, be careful. You're probably just reading."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "Remembering takes ",
+       "after": ", and that is what makes learning work.",
+       "accept": [
+        "effort"
+       ]
+      },
+      "key": "In fact, the effort is the learning.",
+      "why": "Thấy khó chịu không phải là học kém. Chính sự cố gắng nhớ lại mới là học.",
+      "words": [
+       [
+        "effort",
+        "sự cố gắng"
+       ],
+       [
+        "uncomfortable",
+        "khó chịu"
+       ],
+       [
+        "as if",
+        "như thể"
+       ]
+      ]
+     }
+    ],
+    [
+     {
+      "lines": [
+       {
+        "who": "Lecturer",
+        "text": "Let's move on to sleep. For a long time, we thought the sleeping brain was simply resting."
+       },
+       {
+        "who": "Lecturer",
+        "text": "We now know it's busy. During the night, it plays the day again, very quickly, and saves the useful parts."
+       },
+       {
+        "who": "Lecturer",
+        "text": "You could say that by day you write, and by night you press save."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "What does the brain do at night, according to the lecturer?",
+       "options": [
+        "It rests completely.",
+        "It repeats the events of the day.",
+        "It learns new information."
+       ],
+       "right": 1
+      },
+      "key": "it plays the day again, very quickly",
+      "why": "\"Simply resting\" là suy nghĩ cũ. Bộ não \"plays the day again\", đề viết lại thành \"repeats the events of the day\".",
+      "words": [
+       [
+        "move on to",
+        "chuyển sang"
+       ],
+       [
+        "rest",
+        "nghỉ"
+       ],
+       [
+        "by night",
+        "ban đêm"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Lecturer",
+        "text": "Here's an experiment I like. Two groups learned the same piano tune."
+       },
+       {
+        "who": "Lecturer",
+        "text": "One group learned it in the morning and was tested in the evening. The other learned it in the evening, slept, and was tested in the morning."
+       },
+       {
+        "who": "Lecturer",
+        "text": "Both waited twelve hours. But the second group played it better, and with fewer mistakes, although nobody had practised."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "The two groups in the experiment learned a ",
+       "after": " tune.",
+       "accept": [
+        "piano"
+       ]
+      },
+      "key": "Two groups learned the same piano tune.",
+      "why": "Hai nhóm cùng chờ 12 giờ. Nhóm được ngủ chơi đúng hơn dù không tập thêm.",
+      "words": [
+       [
+        "experiment",
+        "thí nghiệm"
+       ],
+       [
+        "tune",
+        "giai điệu"
+       ],
+       [
+        "although",
+        "mặc dù"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Lecturer",
+        "text": "So what about students who study all night before an exam? I see you smiling."
+       },
+       {
+        "who": "Lecturer",
+        "text": "You may pass. The facts are still in your head at nine in the morning."
+       },
+       {
+        "who": "Lecturer",
+        "text": "But without sleep, they were never saved. Two weeks later, there's almost nothing left, and you have to start again for the final."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "What is the problem with studying all night?",
+       "options": [
+        "You will fail the exam.",
+        "You will arrive late.",
+        "You will not remember it for long."
+       ],
+       "right": 2
+      },
+      "key": "Two weeks later, there's almost nothing left",
+      "why": "\"You may pass\" nghĩa là vẫn có thể đỗ. Vấn đề là hai tuần sau gần như quên hết.",
+      "words": [
+       [
+        "pass",
+        "thi đỗ"
+       ],
+       [
+        "there's nothing left",
+        "chẳng còn gì"
+       ],
+       [
+        "the final",
+        "kỳ thi cuối"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Lecturer",
+        "text": "What about short sleeps in the day? Good news."
+       },
+       {
+        "who": "Lecturer",
+        "text": "Even twenty minutes in the afternoon helps you to remember names and faces."
+       },
+       {
+        "who": "Lecturer",
+        "text": "But don't sleep for an hour or more. You'll wake up feeling heavy, and you'll sleep badly at night. Twenty minutes, and set an alarm."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "A short sleep in the day should last about ",
+       "after": " minutes.",
+       "accept": [
+        "twenty",
+        "20"
+       ]
+      },
+      "key": "Twenty minutes, and set an alarm.",
+      "why": "Ngủ một tiếng trở lên sẽ mệt và đêm khó ngủ. Con số nên theo là 20 phút.",
+      "words": [
+       [
+        "wake up",
+        "thức dậy"
+       ],
+       [
+        "set an alarm",
+        "đặt báo thức"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Lecturer",
+        "text": "Let me finish with something you can do tonight. Don't read your notes from this lecture again."
+       },
+       {
+        "who": "Lecturer",
+        "text": "Instead, close the book, take a clean piece of paper, and write down everything you remember."
+       },
+       {
+        "who": "Lecturer",
+        "text": "You'll miss some things. That's fine. Look only at those, and then go to bed. Next week, we'll talk about false memories. Thank you."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "What does the lecturer tell students to do tonight?",
+       "options": [
+        "read their notes again",
+        "prepare for next week",
+        "write what they remember"
+       ],
+       "right": 2
+      },
+      "key": "write down everything you remember",
+      "why": "\"Don't read your notes\" loại đáp án đầu. Sau \"Instead\" là việc nên làm: viết ra mọi thứ còn nhớ.",
+      "words": [
+       [
+        "instead",
+        "thay vào đó"
+       ],
+       [
+        "write down",
+        "viết ra"
+       ],
+       [
+        "miss",
+        "bỏ sót"
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "p3-garden",
+   "part": 3,
+   "title": "The roof garden project",
+   "intro": "Hai sinh viên bàn với nhau về dự án vườn trên mái của trường.",
+   "cast": {
+    "Hana": "bf_isabella",
+    "Leo": "bm_fable"
+   },
+   "halves": [
+    [
+     {
+      "lines": [
+       {
+        "who": "Hana",
+        "text": "Leo, have you read the comments on our plan?"
+       },
+       {
+        "who": "Leo",
+        "text": "The ones from Doctor Price? Yes. I thought she'd hate the budget."
+       },
+       {
+        "who": "Hana",
+        "text": "So did I. But she says the budget's fine."
+       },
+       {
+        "who": "Leo",
+        "text": "Really? So what's wrong?"
+       },
+       {
+        "who": "Hana",
+        "text": "The title. She says nobody will understand it."
+       },
+       {
+        "who": "Leo",
+        "text": "The title! That took me an hour."
+       },
+       {
+        "who": "Hana",
+        "text": "I know. Sorry."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "What does Doctor Price want them to change?",
+       "options": [
+        "the title",
+        "the budget",
+        "the photos"
+       ],
+       "right": 0
+      },
+      "key": "The title. She says nobody will understand it.",
+      "why": "Leo nghĩ cô sẽ chê phần kinh phí, nhưng cô bảo \"the budget's fine\". Chỗ cần sửa là tiêu đề.",
+      "words": [
+       [
+        "budget",
+        "kinh phí"
+       ],
+       [
+        "so did I",
+        "tôi cũng vậy"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Leo",
+        "text": "Okay, let's go through the roof itself. How much can it hold?"
+       },
+       {
+        "who": "Hana",
+        "text": "That's the thing. It isn't the plants that are heavy. It's the soil, when it's wet."
+       },
+       {
+        "who": "Leo",
+        "text": "I'd never thought about that."
+       },
+       {
+        "who": "Hana",
+        "text": "After heavy rain, it's twice the weight. So we can't fill the whole roof. We'll use boxes along the walls, where it's strongest."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "Wet ",
+       "after": " is the heaviest part of a roof garden.",
+       "accept": [
+        "soil"
+       ]
+      },
+      "key": "It's the soil, when it's wet.",
+      "why": "\"It isn't the plants\" loại cây. Đất ướt sau mưa nặng gấp đôi.",
+      "words": [
+       [
+        "hold",
+        "chịu được"
+       ],
+       [
+        "soil",
+        "đất trồng"
+       ],
+       [
+        "twice",
+        "gấp đôi"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Leo",
+        "text": "And what do we grow? I'd love tomatoes."
+       },
+       {
+        "who": "Hana",
+        "text": "Everybody loves tomatoes. But who waters them in August?"
+       },
+       {
+        "who": "Leo",
+        "text": "Ah. Nobody's here in August."
+       },
+       {
+        "who": "Hana",
+        "text": "Exactly. So we need things that don't mind being forgotten. Herbs, mostly. They like dry places."
+       },
+       {
+        "who": "Leo",
+        "text": "Fine. Herbs. But one tomato, for me."
+       },
+       {
+        "who": "Hana",
+        "text": "One."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "Why will they mostly grow herbs?",
+       "options": [
+        "They are cheap to buy.",
+        "They need little water.",
+        "They taste better."
+       ],
+       "right": 1
+      },
+      "key": "They like dry places.",
+      "why": "Tháng Tám không có ai tưới. Cây thơm chịu khô được, nên hợp nhất.",
+      "words": [
+       [
+        "herbs",
+        "rau thơm"
+       ],
+       [
+        "water",
+        "tưới"
+       ],
+       [
+        "don't mind",
+        "không ngại"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Hana",
+        "text": "Now, the bit I'm worried about. The wind."
+       },
+       {
+        "who": "Leo",
+        "text": "Is it that bad up there?"
+       },
+       {
+        "who": "Hana",
+        "text": "I went up yesterday, and I lost my hat. It's probably in the river."
+       },
+       {
+        "who": "Leo",
+        "text": "So we need a wall?"
+       },
+       {
+        "who": "Hana",
+        "text": "A wall makes it worse, actually. The wind goes over and comes down harder. A fence with holes in it is better, because it slows the wind down."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "To slow the wind, they will use a ",
+       "after": " with holes.",
+       "accept": [
+        "fence"
+       ]
+      },
+      "key": "A fence with holes in it is better",
+      "why": "Tường làm gió dội xuống mạnh hơn. Hàng rào có lỗ mới làm gió chậm lại.",
+      "words": [
+       [
+        "fence",
+        "hàng rào"
+       ],
+       [
+        "make it worse",
+        "làm tệ hơn"
+       ],
+       [
+        "slow down",
+        "làm chậm lại"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Leo",
+        "text": "What about the students? How do we get them to come up?"
+       },
+       {
+        "who": "Hana",
+        "text": "I thought about a competition."
+       },
+       {
+        "who": "Leo",
+        "text": "Hmm. We did that last year, and four people came."
+       },
+       {
+        "who": "Hana",
+        "text": "Free food, then?"
+       },
+       {
+        "who": "Leo",
+        "text": "Now you're talking. We grow it, we cook it, they eat it. One lunch a month."
+       },
+       {
+        "who": "Hana",
+        "text": "Oh, that's good. That's really good. Put that in."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "How will they attract students to the garden?",
+       "options": [
+        "with a competition",
+        "with a monthly lunch",
+        "with music"
+       ],
+       "right": 1
+      },
+      "key": "One lunch a month.",
+      "why": "Cuộc thi năm ngoái chỉ có bốn người đến. Hana khen ý tưởng bữa trưa mỗi tháng: \"Put that in\".",
+      "words": [
+       [
+        "competition",
+        "cuộc thi"
+       ],
+       [
+        "now you're talking",
+        "thế mới đúng chứ"
+       ]
+      ]
+     }
+    ],
+    [
+     {
+      "lines": [
+       {
+        "who": "Leo",
+        "text": "Shall we share the work? I'm happy to do the drawings."
+       },
+       {
+        "who": "Hana",
+        "text": "Good, because mine look like a child did them."
+       },
+       {
+        "who": "Leo",
+        "text": "Then you do the survey?"
+       },
+       {
+        "who": "Hana",
+        "text": "I've done the survey. Forty answers. What I haven't done is phone the builder."
+       },
+       {
+        "who": "Leo",
+        "text": "I hate phoning people."
+       },
+       {
+        "who": "Hana",
+        "text": "I know you do. I'll call him tomorrow."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "What will Hana do next?",
+       "options": [
+        "draw the plan",
+        "do a survey",
+        "call the builder"
+       ],
+       "right": 2
+      },
+      "key": "I'll call him tomorrow.",
+      "why": "Leo vẽ. Khảo sát đã xong (\"I've done the survey\"). Hana sẽ gọi cho thợ xây.",
+      "words": [
+       [
+        "survey",
+        "khảo sát"
+       ],
+       [
+        "builder",
+        "thợ xây"
+       ],
+       [
+        "share the work",
+        "chia việc"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Leo",
+        "text": "What did people say in the survey, by the way?"
+       },
+       {
+        "who": "Hana",
+        "text": "It surprised me. I thought they'd want flowers, or somewhere to study."
+       },
+       {
+        "who": "Leo",
+        "text": "And?"
+       },
+       {
+        "who": "Hana",
+        "text": "Most of them just want somewhere quiet. No screens, no music. Somewhere to sit and do nothing."
+       },
+       {
+        "who": "Leo",
+        "text": "I'd come for that."
+       },
+       {
+        "who": "Hana",
+        "text": "So would I. So, more seats and fewer tables."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "Most students want a ",
+       "after": " place to sit.",
+       "accept": [
+        "quiet"
+       ]
+      },
+      "key": "Most of them just want somewhere quiet.",
+      "why": "Hana tưởng họ muốn hoa hoặc chỗ học. Kết quả là họ muốn một nơi yên tĩnh.",
+      "words": [
+       [
+        "by the way",
+        "nhân tiện"
+       ],
+       [
+        "so would I",
+        "tôi cũng thế"
+       ],
+       [
+        "seat",
+        "chỗ ngồi"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Hana",
+        "text": "Seats cost money, though."
+       },
+       {
+        "who": "Leo",
+        "text": "Not if we make them. My uncle has a shop full of old doors."
+       },
+       {
+        "who": "Hana",
+        "text": "Doors?"
+       },
+       {
+        "who": "Leo",
+        "text": "You cut them and turn them over, and you've got a bench. He'd give them to us for nothing."
+       },
+       {
+        "who": "Hana",
+        "text": "And they'd survive the rain?"
+       },
+       {
+        "who": "Leo",
+        "text": "If we paint them. Two coats."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "They will make benches from old ",
+       "after": ".",
+       "accept": [
+        "doors"
+       ]
+      },
+      "key": "My uncle has a shop full of old doors.",
+      "why": "Chú của Leo có nhiều cửa cũ. Cắt ra, lật lại là thành ghế.",
+      "words": [
+       [
+        "for nothing",
+        "miễn phí"
+       ],
+       [
+        "survive",
+        "chịu được"
+       ],
+       [
+        "a coat of paint",
+        "một lớp sơn"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Hana",
+        "text": "And when do we start? I'd like to say March."
+       },
+       {
+        "who": "Leo",
+        "text": "It's too cold in March. And I've got exams in April."
+       },
+       {
+        "who": "Hana",
+        "text": "May, then?"
+       },
+       {
+        "who": "Leo",
+        "text": "May's good. But the soil has to be there before that. It takes three weeks to arrive."
+       },
+       {
+        "who": "Hana",
+        "text": "So we order it in April, exams or no exams."
+       },
+       {
+        "who": "Leo",
+        "text": "You order it. I'll carry it."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "When will they start work on the garden?",
+       "options": [
+        "in March",
+        "in April",
+        "in May"
+       ],
+       "right": 2
+      },
+      "key": "May's good.",
+      "why": "Tháng Ba quá lạnh, tháng Tư Leo thi và chỉ đặt đất. Tháng Năm mới bắt đầu làm.",
+      "words": [
+       [
+        "order",
+        "đặt hàng"
+       ],
+       [
+        "exams or no exams",
+        "dù có thi hay không"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Leo",
+        "text": "So, is that everything for Doctor Price?"
+       },
+       {
+        "who": "Hana",
+        "text": "Nearly. She wants one page on what could go wrong."
+       },
+       {
+        "who": "Leo",
+        "text": "Only one page?"
+       },
+       {
+        "who": "Hana",
+        "text": "Very funny. I'd put the wind first, then money."
+       },
+       {
+        "who": "Leo",
+        "text": "And what about us? In two years, we'll be gone. Who looks after it?"
+       },
+       {
+        "who": "Hana",
+        "text": "Oh. That's the real problem, isn't it? Put that at the top."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "What do they decide is the biggest risk?",
+       "options": [
+        "nobody to care for the garden",
+        "the strong wind",
+        "not enough money"
+       ],
+       "right": 0
+      },
+      "key": "That's the real problem, isn't it?",
+      "why": "Lúc đầu Hana định xếp gió trước, rồi đến tiền. Nhưng cô đồng ý vấn đề thật sự là không ai chăm vườn khi họ ra trường.",
+      "words": [
+       [
+        "go wrong",
+        "trục trặc"
+       ],
+       [
+        "look after",
+        "chăm sóc"
+       ],
+       [
+        "risk",
+        "rủi ro"
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "p1-flat",
+   "part": 1,
+   "title": "Looking for a room",
+   "intro": "Một sinh viên gọi hỏi phòng cho thuê.",
+   "cast": {
+    "Landlady": "bf_lily",
+    "Daniel": "bm_daniel"
+   },
+   "halves": [
+    [
+     {
+      "lines": [
+       {
+        "who": "Landlady",
+        "text": "Hello?"
+       },
+       {
+        "who": "Daniel",
+        "text": "Oh, hello. I'm calling about the room. Is it still free?"
+       },
+       {
+        "who": "Landlady",
+        "text": "It is, yes. Somebody came this morning, but they wanted a bigger one."
+       },
+       {
+        "who": "Daniel",
+        "text": "How big is it?"
+       },
+       {
+        "who": "Landlady",
+        "text": "Well, it's not huge. There's a bed, a desk and a wardrobe. But it's got a balcony."
+       },
+       {
+        "who": "Daniel",
+        "text": "A balcony? That's wonderful."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "The room has a bed, a desk, a wardrobe and a ",
+       "after": ".",
+       "accept": [
+        "balcony"
+       ]
+      },
+      "key": "But it's got a balcony.",
+      "why": "Phòng không rộng, nhưng có ban công. \"But\" thường đi trước thông tin quan trọng.",
+      "words": [
+       [
+        "wardrobe",
+        "tủ quần áo"
+       ],
+       [
+        "balcony",
+        "ban công"
+       ],
+       [
+        "huge",
+        "rất rộng"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Daniel",
+        "text": "And how much is it a month?"
+       },
+       {
+        "who": "Landlady",
+        "text": "It was four hundred and fifty, but I've put it down to four hundred and twenty."
+       },
+       {
+        "who": "Daniel",
+        "text": "Does that include the bills?"
+       },
+       {
+        "who": "Landlady",
+        "text": "It includes water and heating. You pay for your own electricity. It's usually about thirty."
+       },
+       {
+        "who": "Daniel",
+        "text": "Okay. That's still less than I pay now."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "The rent is ",
+       "after": " pounds a month.",
+       "accept": [
+        "420",
+        "four hundred and twenty",
+        "four hundred twenty"
+       ]
+      },
+      "key": "I've put it down to four hundred and twenty",
+      "why": "450 là giá cũ. \"Put it down to\" nghĩa là hạ xuống còn 420. 30 là tiền điện.",
+      "words": [
+       [
+        "put down",
+        "hạ giá"
+       ],
+       [
+        "bill",
+        "hóa đơn"
+       ],
+       [
+        "heating",
+        "sưởi"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Landlady",
+        "text": "Are you a student?"
+       },
+       {
+        "who": "Daniel",
+        "text": "Yes, I'm in my second year. I study engineering."
+       },
+       {
+        "who": "Landlady",
+        "text": "Oh, good. The other two are students as well. One's a nurse, well, nearly a nurse, and one does art."
+       },
+       {
+        "who": "Daniel",
+        "text": "Are they noisy?"
+       },
+       {
+        "who": "Landlady",
+        "text": "The nurse sleeps in the day, so everybody has to be quiet. No parties, I'm afraid."
+       },
+       {
+        "who": "Daniel",
+        "text": "That's fine. I'm not really a party person."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "Why does the house need to be quiet?",
+       "options": [
+        "The landlady works at home.",
+        "One person sleeps in the day.",
+        "There is a baby upstairs."
+       ],
+       "right": 1
+      },
+      "key": "The nurse sleeps in the day",
+      "why": "Bạn học điều dưỡng ngủ ban ngày, nên mọi người phải giữ yên lặng.",
+      "words": [
+       [
+        "nearly",
+        "gần như"
+       ],
+       [
+        "engineering",
+        "kỹ thuật"
+       ],
+       [
+        "noisy",
+        "ồn ào"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Daniel",
+        "text": "How far is it from the university?"
+       },
+       {
+        "who": "Landlady",
+        "text": "It's twenty-five minutes on foot. There's a bus, but it goes all round the town."
+       },
+       {
+        "who": "Daniel",
+        "text": "So the bus isn't quicker?"
+       },
+       {
+        "who": "Landlady",
+        "text": "No, it's slower! Most people cycle. It's ten minutes, and it's downhill."
+       },
+       {
+        "who": "Daniel",
+        "text": "Downhill in the morning. So it's uphill in the evening."
+       },
+       {
+        "who": "Landlady",
+        "text": "Well, yes. You'll have strong legs."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "What is the fastest way to the university?",
+       "options": [
+        "on foot",
+        "by bus",
+        "by bike"
+       ],
+       "right": 2
+      },
+      "key": "It's ten minutes, and it's downhill.",
+      "why": "Đi bộ 25 phút, xe buýt đi vòng nên còn chậm hơn. Đạp xe chỉ 10 phút.",
+      "words": [
+       [
+        "on foot",
+        "đi bộ"
+       ],
+       [
+        "cycle",
+        "đạp xe"
+       ],
+       [
+        "downhill",
+        "xuống dốc"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Daniel",
+        "text": "Can I come and see it?"
+       },
+       {
+        "who": "Landlady",
+        "text": "Of course. When are you free?"
+       },
+       {
+        "who": "Daniel",
+        "text": "Tomorrow, after four?"
+       },
+       {
+        "who": "Landlady",
+        "text": "Tomorrow's no good, I'm at the dentist. What about Friday?"
+       },
+       {
+        "who": "Daniel",
+        "text": "Friday's fine. Is half past five all right?"
+       },
+       {
+        "who": "Landlady",
+        "text": "Half past five is perfect. I'll put the kettle on."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "Daniel will visit the house on ",
+       "after": " at half past five.",
+       "accept": [
+        "Friday"
+       ]
+      },
+      "key": "What about Friday?",
+      "why": "Ngày mai bà chủ đi nha sĩ. Hai người hẹn thứ Sáu lúc 5 giờ 30.",
+      "words": [
+       [
+        "be no good",
+        "không được"
+       ],
+       [
+        "put the kettle on",
+        "đun nước pha trà"
+       ]
+      ]
+     }
+    ],
+    [
+     {
+      "lines": [
+       {
+        "who": "Landlady",
+        "text": "Do you know the area at all?"
+       },
+       {
+        "who": "Daniel",
+        "text": "Not really. I live on the other side of the river."
+       },
+       {
+        "who": "Landlady",
+        "text": "Right. So, come out of the station and walk along Park Road. Go past the cinema, and turn left at the bakery."
+       },
+       {
+        "who": "Daniel",
+        "text": "Left at the bakery."
+       },
+       {
+        "who": "Landlady",
+        "text": "That's it. If you see a school, you've gone too far."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "Turn left at the ",
+       "after": ".",
+       "accept": [
+        "bakery"
+       ]
+      },
+      "key": "turn left at the bakery",
+      "why": "Đi qua rạp chiếu phim, rẽ trái ở tiệm bánh. Thấy trường học là đã đi quá.",
+      "words": [
+       [
+        "go past",
+        "đi qua"
+       ],
+       [
+        "turn left",
+        "rẽ trái"
+       ],
+       [
+        "too far",
+        "quá xa"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Daniel",
+        "text": "And what number is the house?"
+       },
+       {
+        "who": "Landlady",
+        "text": "It's number eighteen. But the eight has fallen off, so it looks like number one."
+       },
+       {
+        "who": "Daniel",
+        "text": "So I look for number one?"
+       },
+       {
+        "who": "Landlady",
+        "text": "Look for the red door. All the others are white."
+       },
+       {
+        "who": "Daniel",
+        "text": "The red door. Got it."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "How can Daniel find the house?",
+       "options": [
+        "by the number on the wall",
+        "by the white door",
+        "by the colour of its door"
+       ],
+       "right": 2
+      },
+      "key": "Look for the red door.",
+      "why": "Số 8 bị rơi nên không dựa vào số nhà được. Chỉ nhà này có cửa đỏ.",
+      "words": [
+       [
+        "fall off",
+        "rơi ra"
+       ],
+       [
+        "look for",
+        "tìm"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Daniel",
+        "text": "Can I ask about the kitchen?"
+       },
+       {
+        "who": "Landlady",
+        "text": "You share it with the other two. Everybody has their own shelf in the fridge."
+       },
+       {
+        "who": "Daniel",
+        "text": "And the washing machine?"
+       },
+       {
+        "who": "Landlady",
+        "text": "It's in the garage. Please don't use it after ten at night, because it walks across the floor."
+       },
+       {
+        "who": "Daniel",
+        "text": "It walks?"
+       },
+       {
+        "who": "Landlady",
+        "text": "You'll see."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "The washing machine is in the ",
+       "after": ".",
+       "accept": [
+        "garage"
+       ]
+      },
+      "key": "It's in the garage.",
+      "why": "Bếp dùng chung, còn máy giặt để ở nhà xe. \"It walks\" là nói vui: máy rung mạnh đến mức tự dịch chuyển.",
+      "words": [
+       [
+        "share",
+        "dùng chung"
+       ],
+       [
+        "shelf",
+        "ngăn, kệ"
+       ],
+       [
+        "garage",
+        "nhà để xe"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Daniel",
+        "text": "Are pets allowed? I haven't got one. I'm just asking."
+       },
+       {
+        "who": "Landlady",
+        "text": "No dogs, sorry. We already have a cat."
+       },
+       {
+        "who": "Daniel",
+        "text": "Oh, I love cats."
+       },
+       {
+        "who": "Landlady",
+        "text": "You say that now. He'll want to sleep on your bed. His name's Biscuit."
+       },
+       {
+        "who": "Daniel",
+        "text": "Biscuit can sleep where he likes."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "What does Daniel learn about pets?",
+       "options": [
+        "There is already a cat in the house.",
+        "Dogs are allowed.",
+        "He can bring his own cat."
+       ],
+       "right": 0
+      },
+      "key": "We already have a cat.",
+      "why": "\"No dogs\" nghĩa là không được nuôi chó. Trong nhà đã có mèo tên Biscuit.",
+      "words": [
+       [
+        "allowed",
+        "được phép"
+       ],
+       [
+        "where he likes",
+        "chỗ nào nó thích"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Daniel",
+        "text": "And if I like the room, when could I move in?"
+       },
+       {
+        "who": "Landlady",
+        "text": "It's empty now, but I want to paint it first. Give me until the end of the month."
+       },
+       {
+        "who": "Daniel",
+        "text": "So, the first of March?"
+       },
+       {
+        "who": "Landlady",
+        "text": "The first of March. And I'll need one month's rent before that."
+       },
+       {
+        "who": "Daniel",
+        "text": "No problem. Thank you so much. See you on Friday."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "Before Daniel moves in, the landlady wants to ",
+       "after": " the room.",
+       "accept": [
+        "paint"
+       ]
+      },
+      "key": "I want to paint it first",
+      "why": "Phòng đang trống, nhưng bà chủ muốn sơn lại trước. Vì vậy đến 1 tháng 3 mới dọn vào được.",
+      "words": [
+       [
+        "move in",
+        "dọn vào ở"
+       ],
+       [
+        "empty",
+        "trống"
+       ],
+       [
+        "rent",
+        "tiền thuê"
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "p2-walk",
+   "part": 2,
+   "title": "A night walk in the forest",
+   "intro": "Hướng dẫn viên dặn dò nhóm khách trước chuyến đi rừng ban đêm.",
+   "cast": {
+    "Guide": "bm_lewis"
+   },
+   "halves": [
+    [
+     {
+      "lines": [
+       {
+        "who": "Guide",
+        "text": "Good evening, everyone. Welcome to the night walk. My name's Sam, and I'll be your guide."
+       },
+       {
+        "who": "Guide",
+        "text": "I know what you're hoping to see. Everybody wants an owl. Well, I can't promise an owl."
+       },
+       {
+        "who": "Guide",
+        "text": "What I can promise is bats. In fifteen years, I've never done this walk without seeing one. So, look up."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "Which animal are visitors sure to see?",
+       "options": [
+        "owls",
+        "bats",
+        "deer"
+       ],
+       "right": 1
+      },
+      "key": "What I can promise is bats.",
+      "why": "Cú thì \"can't promise\". Dơi thì 15 năm nay chuyến nào cũng thấy.",
+      "words": [
+       [
+        "promise",
+        "hứa"
+       ],
+       [
+        "bat",
+        "con dơi"
+       ],
+       [
+        "owl",
+        "con cú"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Guide",
+        "text": "First, please turn off your phones. Not because of the noise. Because of the light."
+       },
+       {
+        "who": "Guide",
+        "text": "Your eyes need about half an hour to get used to the dark. One look at a bright screen, and you have to start all over again."
+       },
+       {
+        "who": "Guide",
+        "text": "And so does the person next to you."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "Phones must be off because of the ",
+       "after": ".",
+       "accept": [
+        "light"
+       ]
+      },
+      "key": "Because of the light.",
+      "why": "\"Not because of the noise\" là câu bẫy. Lý do là ánh sáng làm mắt phải quen lại với bóng tối từ đầu.",
+      "words": [
+       [
+        "get used to",
+        "quen với"
+       ],
+       [
+        "bright",
+        "sáng"
+       ],
+       [
+        "all over again",
+        "lại từ đầu"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Guide",
+        "text": "Now, clothes. It's warm here in the car park, and I can see some of you in T-shirts."
+       },
+       {
+        "who": "Guide",
+        "text": "Down by the water, it's five degrees colder. So take a jacket."
+       },
+       {
+        "who": "Guide",
+        "text": "And look at the person next to you. If their coat makes a noise when they move, ask them to leave it in the car. The animals hear it long before they hear you."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "What kind of coat should people leave behind?",
+       "options": [
+        "a thick one",
+        "a noisy one",
+        "a bright one"
+       ],
+       "right": 1
+      },
+      "key": "If their coat makes a noise when they move",
+      "why": "Nên mang áo khoác vì gần nước lạnh hơn 5 độ, nhưng không mang loại áo kêu sột soạt.",
+      "words": [
+       [
+        "degree",
+        "độ"
+       ],
+       [
+        "leave behind",
+        "để lại"
+       ],
+       [
+        "long before",
+        "trước đó rất lâu"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Guide",
+        "text": "We walk in one line, behind me. The path is narrow, and there are roots across it."
+       },
+       {
+        "who": "Guide",
+        "text": "So don't take big steps. Walk like a cat, slowly, with your weight on the back foot."
+       },
+       {
+        "who": "Guide",
+        "text": "If you need to stop, don't shout. Just touch the shoulder of the person in front, and it comes up the line to me."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "To stop the group, touch the ",
+       "after": " of the person in front.",
+       "accept": [
+        "shoulder"
+       ]
+      },
+      "key": "touch the shoulder of the person in front",
+      "why": "Không gọi to. Chạm vai người phía trước, rồi tín hiệu truyền dần lên người dẫn đường.",
+      "words": [
+       [
+        "narrow",
+        "hẹp"
+       ],
+       [
+        "root",
+        "rễ cây"
+       ],
+       [
+        "shoulder",
+        "vai"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Guide",
+        "text": "How long are we out? It's about three kilometres, so you might think forty minutes."
+       },
+       {
+        "who": "Guide",
+        "text": "But we stop a lot, and we stand still, and we listen. We'll be back here at eleven."
+       },
+       {
+        "who": "Guide",
+        "text": "That's two hours. So if you need the toilet, it's behind you, and this is the moment."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "The walk takes ",
+       "after": " hours.",
+       "accept": [
+        "two",
+        "2"
+       ]
+      },
+      "key": "That's two hours.",
+      "why": "3 km và 40 phút là điều người nghe có thể đoán. Vì dừng nhiều nên thật ra mất 2 tiếng.",
+      "words": [
+       [
+        "stand still",
+        "đứng yên"
+       ],
+       [
+        "this is the moment",
+        "giờ là lúc đấy"
+       ]
+      ]
+     }
+    ],
+    [
+     {
+      "lines": [
+       {
+        "who": "Guide",
+        "text": "Okay, stop here for a second. Can everybody hear that? That low sound, like somebody snoring?"
+       },
+       {
+        "who": "Guide",
+        "text": "People always say it's a bird. Last week, a man told me it was a motorbike."
+       },
+       {
+        "who": "Guide",
+        "text": "It's a frog. One small frog, about as long as your thumb. He's calling for a girlfriend, and he does it all night."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "What is making the sound?",
+       "options": [
+        "a bird",
+        "a motorbike",
+        "a frog"
+       ],
+       "right": 2
+      },
+      "key": "It's a frog.",
+      "why": "Người ta hay đoán là chim hoặc xe máy. Người dẫn đường nói rõ: một con ếch nhỏ bằng ngón tay cái.",
+      "words": [
+       [
+        "snore",
+        "ngáy"
+       ],
+       [
+        "thumb",
+        "ngón tay cái"
+       ],
+       [
+        "frog",
+        "con ếch"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Guide",
+        "text": "Look at this old tree. Put your hand in here, gently. It's empty inside."
+       },
+       {
+        "who": "Guide",
+        "text": "You might think it's dying. It isn't. It's six hundred years old, and it's doing very well."
+       },
+       {
+        "who": "Guide",
+        "text": "The living part of a tree is just under the skin. The middle can disappear, and the tree doesn't care. And lots of animals get a free house."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "The old tree is alive, but it is ",
+       "after": " inside.",
+       "accept": [
+        "empty"
+       ]
+      },
+      "key": "It's empty inside.",
+      "why": "Nhìn thì tưởng cây sắp chết, nhưng phần sống nằm ngay dưới lớp vỏ. Bên trong rỗng, thành nhà cho nhiều con vật.",
+      "words": [
+       [
+        "gently",
+        "nhẹ nhàng"
+       ],
+       [
+        "disappear",
+        "biến mất"
+       ],
+       [
+        "the living part",
+        "phần sống"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Guide",
+        "text": "Now smell the air. What does it make you think of?"
+       },
+       {
+        "who": "Guide",
+        "text": "Some people say wet dog. Others say old books. It's mushrooms."
+       },
+       {
+        "who": "Guide",
+        "text": "They're all around your feet, and under them there are threads, finer than hair, running from tree to tree. The trees use them to send each other food."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "What do trees send to each other through the threads?",
+       "options": [
+        "food",
+        "water",
+        "warning signs"
+       ],
+       "right": 0
+      },
+      "key": "The trees use them to send each other food.",
+      "why": "Các sợi nấm mảnh hơn sợi tóc nối cây này với cây kia, và cây dùng chúng để gửi thức ăn cho nhau.",
+      "words": [
+       [
+        "mushroom",
+        "nấm"
+       ],
+       [
+        "thread",
+        "sợi"
+       ],
+       [
+        "finer than",
+        "mảnh hơn"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Guide",
+        "text": "We're nearly at the lake. I'm going to ask you for one minute of silence here."
+       },
+       {
+        "who": "Guide",
+        "text": "I know, a minute sounds like nothing. Most people start moving after twenty seconds."
+       },
+       {
+        "who": "Guide",
+        "text": "Close your eyes and count the sounds. The record is eleven, and it belongs to a girl who was seven years old."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "With their eyes closed, visitors count the ",
+       "after": ".",
+       "accept": [
+        "sounds"
+       ]
+      },
+      "key": "Close your eyes and count the sounds.",
+      "why": "Trong một phút im lặng, mọi người nhắm mắt và đếm xem nghe được bao nhiêu âm thanh.",
+      "words": [
+       [
+        "silence",
+        "sự im lặng"
+       ],
+       [
+        "record",
+        "kỷ lục"
+       ],
+       [
+        "belong to",
+        "thuộc về"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Guide",
+        "text": "And here we are, back at the car park. Did you get your owl? You did. You lucky people."
+       },
+       {
+        "who": "Guide",
+        "text": "Before you go, there's hot chocolate in the little hut. It's free, but there's a box for money, and all of it goes to the bird hospital."
+       },
+       {
+        "who": "Guide",
+        "text": "Drive slowly on the way home, please. The hedgehogs are out."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "What happens to the money in the box?",
+       "options": [
+        "It pays for the hot chocolate.",
+        "It helps sick birds.",
+        "It pays the guides."
+       ],
+       "right": 1
+      },
+      "key": "all of it goes to the bird hospital",
+      "why": "Sô-cô-la nóng miễn phí. Tiền trong hộp gửi cho bệnh viện chim, đề viết lại thành \"helps sick birds\".",
+      "words": [
+       [
+        "hut",
+        "túp lều gỗ"
+       ],
+       [
+        "hedgehog",
+        "con nhím"
+       ],
+       [
+        "on the way home",
+        "trên đường về"
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "p4-boxes",
+   "part": 4,
+   "title": "The box that changed trade",
+   "intro": "Bài giảng logistics: chiếc container đã thay đổi việc vận chuyển hàng hóa ra sao.",
+   "cast": {
+    "Lecturer": "bf_emma"
+   },
+   "halves": [
+    [
+     {
+      "lines": [
+       {
+        "who": "Lecturer",
+        "text": "Good afternoon. Today's lecture is about a metal box."
+       },
+       {
+        "who": "Lecturer",
+        "text": "You've seen thousands of them, on ships, on trains, on lorries, and you've probably never thought about them."
+       },
+       {
+        "who": "Lecturer",
+        "text": "But I'd like to show you that the shipping container changed the world more than most computers did. And it has no engine, no screen and no moving parts except a door."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "What does the lecturer say about the container?",
+       "options": [
+        "It is a recent invention.",
+        "It needs an engine.",
+        "It had a very big effect."
+       ],
+       "right": 2
+      },
+      "key": "the shipping container changed the world more than most computers did",
+      "why": "\"Changed the world\" được viết lại thành \"had a very big effect\". Người giảng nói rõ nó không có động cơ.",
+      "words": [
+       [
+        "shipping container",
+        "thùng hàng"
+       ],
+       [
+        "lorry",
+        "xe tải"
+       ],
+       [
+        "effect",
+        "ảnh hưởng"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Lecturer",
+        "text": "Let's go back to the nineteen fifties. Imagine a ship full of coffee, shoes and glass."
+       },
+       {
+        "who": "Lecturer",
+        "text": "Every bag and every box was carried by hand. It took about a week to empty one ship, and another week to fill it."
+       },
+       {
+        "who": "Lecturer",
+        "text": "So a ship spent half its life in the port. And a ship in a port, remember, earns nothing."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "In the 1950s, it took about a ",
+       "after": " to empty a ship.",
+       "accept": [
+        "week"
+       ]
+      },
+      "key": "It took about a week to empty one ship",
+      "why": "Mọi thứ bốc bằng tay, nên dỡ hết một tàu mất khoảng một tuần, chất hàng lại mất thêm một tuần nữa.",
+      "words": [
+       [
+        "by hand",
+        "bằng tay"
+       ],
+       [
+        "port",
+        "cảng"
+       ],
+       [
+        "earn",
+        "kiếm tiền"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Lecturer",
+        "text": "There was another problem, and nobody liked to talk about it. Things disappeared."
+       },
+       {
+        "who": "Lecturer",
+        "text": "A bottle of whisky here, a pair of shoes there. The companies knew, and they simply added it to the price."
+       },
+       {
+        "who": "Lecturer",
+        "text": "With a locked box, that stopped almost at once. You can't put your hand into something you can't open."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "What problem did the locked box solve?",
+       "options": [
+        "broken glass",
+        "wet coffee",
+        "stolen goods"
+       ],
+       "right": 2
+      },
+      "key": "Things disappeared.",
+      "why": "\"Disappeared\" ở đây là bị lấy cắp: chai rượu, đôi giày. Đề viết lại thành \"stolen goods\".",
+      "words": [
+       [
+        "disappear",
+        "biến mất"
+       ],
+       [
+        "almost at once",
+        "gần như ngay lập tức"
+       ],
+       [
+        "goods",
+        "hàng hóa"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Lecturer",
+        "text": "So who had the idea? Not a scientist, and not a sailor. He was a lorry driver from America called Malcolm McLean."
+       },
+       {
+        "who": "Lecturer",
+        "text": "The story is that he sat in his lorry at a port, waiting all day, and thought: why don't they just lift the whole lorry?"
+       },
+       {
+        "who": "Lecturer",
+        "text": "It was a good question. And because he was impatient, he bought a ship and tried it."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "The idea came from a lorry ",
+       "after": ".",
+       "accept": [
+        "driver"
+       ]
+      },
+      "key": "He was a lorry driver from America",
+      "why": "\"Not a scientist, and not a sailor\" loại hai nghề kia. McLean là tài xế xe tải, phải chờ cả ngày ở cảng.",
+      "words": [
+       [
+        "sailor",
+        "thủy thủ"
+       ],
+       [
+        "lift",
+        "nhấc lên"
+       ],
+       [
+        "impatient",
+        "thiếu kiên nhẫn"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Lecturer",
+        "text": "His first trip was in nineteen fifty-six, with fifty-eight boxes on an old oil ship."
+       },
+       {
+        "who": "Lecturer",
+        "text": "When they counted the money, they didn't believe it. The old way cost almost six dollars for every ton. The new way cost sixteen cents."
+       },
+       {
+        "who": "Lecturer",
+        "text": "Now, that's not a small improvement. That's a different world."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "What surprised people about the first trip?",
+       "options": [
+        "how cheap it was",
+        "how fast the ship was",
+        "how many boxes there were"
+       ],
+       "right": 0
+      },
+      "key": "When they counted the money, they didn't believe it.",
+      "why": "Cách cũ gần 6 đô la mỗi tấn, cách mới 16 xu. Điều gây ngạc nhiên là chi phí, không phải tốc độ hay số thùng.",
+      "words": [
+       [
+        "ton",
+        "tấn"
+       ],
+       [
+        "improvement",
+        "sự cải thiện"
+       ]
+      ]
+     }
+    ],
+    [
+     {
+      "lines": [
+       {
+        "who": "Lecturer",
+        "text": "You'd think everybody copied him the next day. They didn't. It took more than ten years."
+       },
+       {
+        "who": "Lecturer",
+        "text": "Why? Because every company built its own box. Some were long, some were short, and one company's box didn't fit another company's crane."
+       },
+       {
+        "who": "Lecturer",
+        "text": "The world needed one size. It's a boring word, but the word is standard."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "Why did it take so long for containers to spread?",
+       "options": [
+        "They were too expensive.",
+        "They were all different sizes.",
+        "They were not strong enough."
+       ],
+       "right": 1
+      },
+      "key": "Because every company built its own box.",
+      "why": "Mỗi công ty làm một cỡ thùng nên không khớp cần cẩu của nhau. Thế giới cần một kích thước chung.",
+      "words": [
+       [
+        "fit",
+        "vừa, khớp"
+       ],
+       [
+        "crane",
+        "cần cẩu"
+       ],
+       [
+        "standard",
+        "tiêu chuẩn"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Lecturer",
+        "text": "Once the size was agreed, something interesting happened to cities."
+       },
+       {
+        "who": "Lecturer",
+        "text": "The old ports, in the middle of London or New York, had narrow streets and no space. The new boxes needed huge flat areas."
+       },
+       {
+        "who": "Lecturer",
+        "text": "So the ports moved out, to places with cheap land. And the old buildings by the river? Today, they're expensive flats."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "New ports moved to places with cheap ",
+       "after": ".",
+       "accept": [
+        "land"
+       ]
+      },
+      "key": "to places with cheap land",
+      "why": "Cảng cũ giữa thành phố không đủ chỗ. Thùng hàng cần bãi phẳng rộng, nên cảng chuyển đến nơi đất rẻ.",
+      "words": [
+       [
+        "narrow",
+        "hẹp"
+       ],
+       [
+        "flat area",
+        "khu đất phẳng"
+       ],
+       [
+        "flats",
+        "căn hộ"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Lecturer",
+        "text": "There was a human cost too. In some ports, nine out of ten jobs were lost."
+       },
+       {
+        "who": "Lecturer",
+        "text": "These were hard jobs, but whole families had done them for a hundred years."
+       },
+       {
+        "who": "Lecturer",
+        "text": "There were long strikes. In the end, the companies paid the older workers to stop, and they never hired young ones. When we talk about progress, we should count those people as well."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "What happened to older workers in the end?",
+       "options": [
+        "They learned to drive cranes.",
+        "They received money to leave.",
+        "They moved to other ports."
+       ],
+       "right": 1
+      },
+      "key": "the companies paid the older workers to stop",
+      "why": "\"Paid ... to stop\" là trả tiền để họ nghỉ việc, đề viết lại thành \"received money to leave\".",
+      "words": [
+       [
+        "strike",
+        "cuộc đình công"
+       ],
+       [
+        "hire",
+        "tuyển"
+       ],
+       [
+        "progress",
+        "sự tiến bộ"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Lecturer",
+        "text": "Now look at what you're wearing. How far did your shirt travel? Perhaps ten thousand kilometres."
+       },
+       {
+        "who": "Lecturer",
+        "text": "And what did that journey cost? A few cents. Often it costs more to drive the shirt from the port to the shop."
+       },
+       {
+        "who": "Lecturer",
+        "text": "That's why a factory can be anywhere. Distance, for the first time in history, almost stopped mattering."
+       }
+      ],
+      "q": {
+       "kind": "gap",
+       "before": "Because of containers, ",
+       "after": " is no longer very important.",
+       "accept": [
+        "distance"
+       ]
+      },
+      "key": "Distance, for the first time in history, almost stopped mattering.",
+      "why": "Áo đi 10.000 km chỉ tốn vài xu. \"Almost stopped mattering\" nghĩa là gần như không còn quan trọng.",
+      "words": [
+       [
+        "journey",
+        "chuyến đi"
+       ],
+       [
+        "factory",
+        "nhà máy"
+       ],
+       [
+        "matter",
+        "quan trọng"
+       ]
+      ]
+     },
+     {
+      "lines": [
+       {
+        "who": "Lecturer",
+        "text": "Let me end with a question for next week. The biggest ships today carry more than twenty thousand boxes."
+       },
+       {
+        "who": "Lecturer",
+        "text": "If one of them gets stuck, as one did in the Suez Canal, half the world waits."
+       },
+       {
+        "who": "Lecturer",
+        "text": "So, have we made the system too big? I don't want facts. I want your opinion, on one page. See you next Tuesday."
+       }
+      ],
+      "q": {
+       "kind": "choice",
+       "ask": "What must students write for next week?",
+       "options": [
+        "a list of facts",
+        "a report on a ship",
+        "their own opinion"
+       ],
+       "right": 2
+      },
+      "key": "I want your opinion, on one page.",
+      "why": "\"I don't want facts\" loại đáp án đầu. Bài phải nộp là ý kiến cá nhân, dài một trang.",
+      "words": [
+       [
+        "get stuck",
+        "bị mắc kẹt"
+       ],
+       [
+        "canal",
+        "kênh đào"
+       ],
+       [
+        "opinion",
+        "ý kiến"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

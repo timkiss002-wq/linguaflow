@@ -5,7 +5,7 @@ import type { Speaker } from './useConversation';
 
 const INK = '#2b2f4a';
 
-interface Look {
+export interface Look {
   skin: string;
   hair: string;
   top: string;
@@ -22,7 +22,7 @@ const LOOKS: Record<string, Look> = {
 const ME: Look = { skin: '#efbf98', hair: '#2f2a35', top: '#f2b838', style: 'cap' };
 
 /** A person from the waist up; (0,0) is the middle of the neck. `dir`: 1 looks right, -1 looks left. */
-function Person({ x, y, dir, look, talking }: { x: number; y: number; dir: 1 | -1; look: Look; talking: boolean }) {
+export function Person({ x, y, dir, look, talking }: { x: number; y: number; dir: 1 | -1; look: Look; talking: boolean }) {
   const { skin, hair, top, style } = look;
   return (
     <g transform={`translate(${x} ${y}) scale(${dir} 1)`}>

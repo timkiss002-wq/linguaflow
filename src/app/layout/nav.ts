@@ -37,11 +37,12 @@ export const SECTIONS: Section[] = [
     hint: 'Ngữ pháp · Writing & Speaking · Reading',
     to: '/cau-ngu-phap',
     icon: GraduationCap,
-    match: ['/on-writing', '/ielts', '/cau-ngu-phap', '/cau-duc-lo', '/grammar', '/ngu-phap', '/hoi-thoai', '/bai-tap', '/tieng-anh-cntt'],
+    match: ['/on-writing', '/ielts', '/cau-ngu-phap', '/cau-duc-lo', '/grammar', '/ngu-phap', '/hoi-thoai', '/luyen-nghe', '/bai-tap', '/tieng-anh-cntt'],
     tabs: [
       { to: '/cau-ngu-phap', label: 'Writing & Speaking', also: ['/cau-duc-lo'] },
       { to: '/on-writing', label: 'Ôn Writing' },
       { to: '/grammar', label: 'Ngữ pháp', also: ['/ngu-phap', '/hoi-thoai'] },
+      { to: '/luyen-nghe', label: 'Listening' },
       { to: '/ielts/reading', label: 'Reading', also: ['/ielts/passage3'] },
       { to: '/bai-tap', label: 'Bài tập tổng hợp' },
       { to: '/tieng-anh-cntt', label: 'Tiếng Anh CNTT' },
