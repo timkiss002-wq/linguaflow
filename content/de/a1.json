@@ -1,0 +1,7836 @@
+{
+ "$comment": "Ghi từ content/de/a1-*.txt bằng scripts/build-de-a1.ts, đừng sửa tay.",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Hallo!",
+   "vi": "Chào hỏi",
+   "emoji": "👋",
+   "place": "friends",
+   "words": [
+    {
+     "id": "de-01-1",
+     "de": "hallo",
+     "vi": "xin chào",
+     "pic": "👋",
+     "ex": "Hallo, Anna!",
+     "exVi": "Chào Anna!"
+    },
+    {
+     "id": "de-01-2",
+     "de": "Guten Morgen",
+     "vi": "chào buổi sáng",
+     "pic": "🌅",
+     "ex": "Guten Morgen, Anna!",
+     "exVi": "Chào buổi sáng, Anna!"
+    },
+    {
+     "id": "de-01-3",
+     "de": "Guten Tag",
+     "vi": "chào (ban ngày)",
+     "pic": "☀️",
+     "ex": "Guten Tag, Max!",
+     "exVi": "Chào Max!"
+    },
+    {
+     "id": "de-01-4",
+     "de": "Guten Abend",
+     "vi": "chào buổi tối",
+     "pic": "🌆",
+     "ex": "Guten Abend, Lan!",
+     "exVi": "Chào buổi tối, Lan!"
+    },
+    {
+     "id": "de-01-5",
+     "de": "tschüss",
+     "vi": "tạm biệt",
+     "pic": "🙋",
+     "ex": "Tschüss, Max!",
+     "exVi": "Tạm biệt, Max!"
+    },
+    {
+     "id": "de-01-6",
+     "de": "danke",
+     "vi": "cảm ơn",
+     "pic": "🙏",
+     "ex": "Danke, Anna!",
+     "exVi": "Cảm ơn Anna!"
+    },
+    {
+     "id": "de-01-7",
+     "de": "bitte",
+     "vi": "không có gì; làm ơn",
+     "pic": "🤲",
+     "ex": "Danke! – Bitte!",
+     "exVi": "Cảm ơn! – Không có gì!"
+    },
+    {
+     "id": "de-01-8",
+     "de": "ja",
+     "vi": "vâng, đúng",
+     "pic": "✅",
+     "ex": "Ja, danke!",
+     "exVi": "Vâng, cảm ơn!"
+    },
+    {
+     "id": "de-01-9",
+     "de": "nein",
+     "vi": "không",
+     "pic": "❌",
+     "ex": "Nein, danke!",
+     "exVi": "Không, cảm ơn!"
+    },
+    {
+     "id": "de-01-10",
+     "de": "und",
+     "vi": "và",
+     "pic": "➕",
+     "ex": "Anna und Max",
+     "exVi": "Anna và Max"
+    }
+   ],
+   "small": [
+    {
+     "de": "ich",
+     "vi": "tôi"
+    },
+    {
+     "de": "du",
+     "vi": "bạn (thân mật)"
+    },
+    {
+     "de": "heißen",
+     "vi": "tên là"
+    },
+    {
+     "de": "wie",
+     "vi": "như thế nào"
+    }
+   ],
+   "pattern": "ich heiße … · du heißt …",
+   "explain": "Hỏi tên: Wie heißt du? (nghĩa đen: Bạn tên là thế nào?). Trả lời: Ich heiße + tên. Động từ đổi đuôi theo người: ich → -e, du → -t (với heißen).",
+   "examples": [
+    {
+     "de": "Wie heißt du?",
+     "vi": "Bạn tên là gì?"
+    },
+    {
+     "de": "Ich heiße Lan.",
+     "vi": "Tôi tên là Lan."
+    },
+    {
+     "de": "Ich heiße Max. Und du?",
+     "vi": "Tôi tên là Max. Còn bạn?"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Ich ___ Lan.",
+     "options": [
+      "heiße",
+      "heißt",
+      "heißen"
+     ],
+     "vi": "Tôi tên là Lan.",
+     "why": "ich → heiße"
+    },
+    {
+     "q": "Wie ___ du?",
+     "options": [
+      "heißt",
+      "heiße",
+      "heißen"
+     ],
+     "vi": "Bạn tên là gì?",
+     "why": "du → heißt"
+    },
+    {
+     "q": "___ heiße Max.",
+     "options": [
+      "Ich",
+      "Du",
+      "Wie"
+     ],
+     "vi": "Tôi tên là Max.",
+     "why": "đuôi -e đi với ich"
+    },
+    {
+     "q": "___ heißt du?",
+     "options": [
+      "Wie",
+      "Und",
+      "Bitte"
+     ],
+     "vi": "Bạn tên là gì?",
+     "why": "hỏi tên dùng wie"
+    },
+    {
+     "q": "Ich heiße Anna. Und ___?",
+     "options": [
+      "du",
+      "ich",
+      "wie"
+     ],
+     "vi": "Tôi tên là Anna. Còn bạn?",
+     "why": "hỏi lại: Und du?"
+    }
+   ],
+   "mistakes": [
+    {
+     "before": "Ich ",
+     "wrong": "heißt",
+     "right": "heiße",
+     "after": " Anna.",
+     "vi": "Tôi tên là Anna.",
+     "why": "ich → heiße"
+    },
+    {
+     "before": "Wie ",
+     "wrong": "heiße",
+     "right": "heißt",
+     "after": " du?",
+     "vi": "Bạn tên là gì?",
+     "why": "du → heißt"
+    }
+   ],
+   "talk": [
+    {
+     "who": "Anna",
+     "de": "Hallo!",
+     "vi": "Xin chào!"
+    },
+    {
+     "who": "Du",
+     "de": "Hallo!",
+     "vi": "Xin chào!",
+     "wrong": [
+      "Tschüss!",
+      "Nein, danke!"
+     ]
+    },
+    {
+     "who": "Anna",
+     "de": "Ich heiße Anna. Wie heißt du?",
+     "vi": "Mình tên Anna. Bạn tên gì?"
+    },
+    {
+     "who": "Du",
+     "de": "Ich heiße Lan.",
+     "vi": "Mình tên Lan.",
+     "wrong": [
+      "Ja, danke.",
+      "Guten Abend!"
+     ]
+    },
+    {
+     "who": "Anna",
+     "de": "Guten Tag, Lan!",
+     "vi": "Chào Lan!"
+    },
+    {
+     "who": "Du",
+     "de": "Guten Tag, Anna!",
+     "vi": "Chào Anna!",
+     "wrong": [
+      "Nein, danke!",
+      "Wie heißt du?"
+     ]
+    },
+    {
+     "who": "Anna",
+     "de": "Tschüss, Lan!",
+     "vi": "Tạm biệt Lan!"
+    },
+    {
+     "who": "Du",
+     "de": "Tschüss, Anna!",
+     "vi": "Tạm biệt Anna!",
+     "wrong": [
+      "Danke, ja!",
+      "Guten Morgen!"
+     ]
+    }
+   ],
+   "check": {
+    "q": "Hai người trong đoạn này đang:",
+    "options": [
+     "làm quen",
+     "mua đồ",
+     "hỏi đường"
+    ]
+   }
+  },
+  {
+   "n": 2,
+   "title": "Wer bist du?",
+   "vi": "Bạn là ai?",
+   "emoji": "🧑‍🎓",
+   "place": "class",
+   "words": [
+    {
+     "id": "de-02-1",
+     "de": "der Student",
+     "art": "der",
+     "plural": "Studenten",
+     "vi": "sinh viên (nam)",
+     "pic": "🧑‍🎓",
+     "ex": "Max ist Student.",
+     "exVi": "Max là sinh viên."
+    },
+    {
+     "id": "de-02-2",
+     "de": "die Studentin",
+     "art": "die",
+     "plural": "Studentinnen",
+     "vi": "sinh viên (nữ)",
+     "pic": "👩‍🎓",
+     "ex": "Lan ist Studentin.",
+     "exVi": "Lan là sinh viên."
+    },
+    {
+     "id": "de-02-3",
+     "de": "der Lehrer",
+     "art": "der",
+     "plural": "Lehrer",
+     "vi": "thầy giáo",
+     "pic": "👨‍🏫",
+     "ex": "Herr Berg ist Lehrer.",
+     "exVi": "Ông Berg là giáo viên."
+    },
+    {
+     "id": "de-02-4",
+     "de": "die Lehrerin",
+     "art": "die",
+     "plural": "Lehrerinnen",
+     "vi": "cô giáo",
+     "pic": "👩‍🏫",
+     "ex": "Anna ist Lehrerin.",
+     "exVi": "Anna là giáo viên."
+    },
+    {
+     "id": "de-02-5",
+     "de": "der Arzt",
+     "art": "der",
+     "plural": "Ärzte",
+     "vi": "bác sĩ (nam)",
+     "pic": "👨‍⚕️",
+     "ex": "Er ist Arzt.",
+     "exVi": "Anh ấy là bác sĩ."
+    },
+    {
+     "id": "de-02-6",
+     "de": "die Ärztin",
+     "art": "die",
+     "plural": "Ärztinnen",
+     "vi": "bác sĩ (nữ)",
+     "pic": "👩‍⚕️",
+     "ex": "Sie ist Ärztin.",
+     "exVi": "Cô ấy là bác sĩ."
+    },
+    {
+     "id": "de-02-7",
+     "de": "der Freund",
+     "art": "der",
+     "plural": "Freunde",
+     "vi": "bạn (nam)",
+     "pic": "🧑‍🤝‍🧑",
+     "ex": "Max ist ein Freund.",
+     "exVi": "Max là một người bạn."
+    },
+    {
+     "id": "de-02-8",
+     "de": "die Frau",
+     "art": "die",
+     "plural": "Frauen",
+     "vi": "phụ nữ; bà, cô …",
+     "pic": "👩",
+     "ex": "Guten Tag, Frau Berg!",
+     "exVi": "Chào bà Berg!"
+    },
+    {
+     "id": "de-02-9",
+     "de": "der Herr",
+     "art": "der",
+     "plural": "Herren",
+     "vi": "ông …",
+     "pic": "👨",
+     "ex": "Guten Morgen, Herr Berg!",
+     "exVi": "Chào buổi sáng, ông Berg!"
+    },
+    {
+     "id": "de-02-10",
+     "de": "müde",
+     "vi": "mệt, buồn ngủ",
+     "pic": "😴",
+     "ex": "Ich bin müde.",
+     "exVi": "Tôi mệt."
+    }
+   ],
+   "small": [
+    {
+     "de": "sein",
+     "vi": "là, thì"
+    },
+    {
+     "de": "er",
+     "vi": "anh ấy"
+    },
+    {
+     "de": "sie",
+     "vi": "cô ấy"
+    },
+    {
+     "de": "wer",
+     "vi": "ai"
+    },
+    {
+     "de": "nicht",
+     "vi": "không (phủ định)"
+    },
+    {
+     "de": "ein",
+     "vi": "một"
+    }
+   ],
+   "pattern": "sein: ich bin · du bist · er/sie ist",
+   "explain": "sein nghĩa là \"là\", chia bất quy tắc nên phải thuộc lòng. Nói nghề nghiệp thì không cần mạo từ: Ich bin Student. Phủ định thêm nicht: Ich bin nicht müde.",
+   "examples": [
+    {
+     "de": "Wer bist du?",
+     "vi": "Bạn là ai?"
+    },
+    {
+     "de": "Ich bin Student.",
+     "vi": "Tôi là sinh viên."
+    },
+    {
+     "de": "Sie ist nicht müde.",
+     "vi": "Cô ấy không mệt."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Ich ___ Studentin.",
+     "options": [
+      "bin",
+      "bist",
+      "ist"
+     ],
+     "vi": "Tôi là sinh viên.",
+     "why": "ich → bin"
+    },
+    {
+     "q": "___ du müde?",
+     "options": [
+      "Bist",
+      "Bin",
+      "Ist"
+     ],
+     "vi": "Bạn có mệt không?",
+     "why": "du → bist; câu hỏi có/không: động từ đứng đầu"
+    },
+    {
+     "q": "Er ___ Arzt.",
+     "options": [
+      "ist",
+      "bin",
+      "bist"
+     ],
+     "vi": "Anh ấy là bác sĩ.",
+     "why": "er → ist"
+    },
+    {
+     "q": "Ich bin ___ müde.",
+     "options": [
+      "nicht",
+      "nein",
+      "und"
+     ],
+     "vi": "Tôi không mệt.",
+     "why": "phủ định trong câu dùng nicht, nein chỉ để trả lời"
+    },
+    {
+     "q": "___ ist Lehrerin.",
+     "options": [
+      "Sie",
+      "Ich",
+      "Du"
+     ],
+     "vi": "Cô ấy là giáo viên.",
+     "why": "ist đi với er / sie"
+    }
+   ],
+   "mistakes": [
+    {
+     "before": "Du ",
+     "wrong": "ist",
+     "right": "bist",
+     "after": " Student.",
+     "vi": "Bạn là sinh viên.",
+     "why": "du → bist"
+    },
+    {
+     "before": "Sie ",
+     "wrong": "bin",
+     "right": "ist",
+     "after": " Lehrerin.",
+     "vi": "Cô ấy là giáo viên.",
+     "why": "sie → ist"
+    }
+   ],
+   "talk": [
+    {
+     "who": "Herr Berg",
+     "de": "Guten Morgen! Ich bin Herr Berg.",
+     "vi": "Chào buổi sáng! Tôi là Berg."
+    },
+    {
+     "who": "Du",
+     "de": "Guten Morgen, Herr Berg!",
+     "vi": "Chào buổi sáng, thầy Berg!",
+     "wrong": [
+      "Tschüss, Herr Berg!",
+      "Guten Abend, Frau Berg!"
+     ]
+    },
+    {
+     "who": "Herr Berg",
+     "de": "Wie heißt du?",
+     "vi": "Em tên gì?"
+    },
+    {
+     "who": "Du",
+     "de": "Ich heiße Lan.",
+     "vi": "Em tên Lan.",
+     "wrong": [
+      "Ich bin müde.",
+      "Er ist Student."
+     ]
+    },
+    {
+     "who": "Herr Berg",
+     "de": "Bist du Studentin?",
+     "vi": "Em là sinh viên à?"
+    },
+    {
+     "who": "Du",
+     "de": "Ja, ich bin Studentin.",
+     "vi": "Vâng, em là sinh viên.",
+     "wrong": [
+      "Nein, er ist Arzt.",
+      "Ja, sie ist Lehrerin."
+     ]
+    },
+    {
+     "who": "Herr Berg",
+     "de": "Und wer ist er?",
+     "vi": "Còn cậu ấy là ai?"
+    },
+    {
+     "who": "Du",
+     "de": "Er heißt Max. Er ist ein Freund.",
+     "vi": "Bạn ấy tên Max. Bạn ấy là bạn em.",
+     "wrong": [
+      "Ich heiße Max.",
+      "Sie ist Ärztin."
+     ]
+    }
+   ],
+   "check": {
+    "q": "Lan làm gì?",
+    "options": [
+     "Lan là sinh viên",
+     "Lan là bác sĩ",
+     "Lan là giáo viên"
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "title": "Woher kommst du?",
+   "vi": "Bạn đến từ đâu?",
+   "emoji": "🌍",
+   "place": "friends",
+   "words": [
+    {
+     "id": "de-03-1",
+     "de": "kommen",
+     "vi": "đến, đến từ",
+     "pic": "✈️",
+     "ex": "Ich komme aus Vietnam.",
+     "exVi": "Tôi đến từ Việt Nam."
+    },
+    {
+     "id": "de-03-2",
+     "de": "wohnen",
+     "vi": "sống, ở",
+     "pic": "🏠",
+     "ex": "Ich wohne in Hanoi.",
+     "exVi": "Tôi sống ở Hà Nội."
+    },
+    {
+     "id": "de-03-3",
+     "de": "lernen",
+     "vi": "học",
+     "pic": "📖",
+     "ex": "Ich lerne Deutsch.",
+     "exVi": "Tôi học tiếng Đức."
+    },
+    {
+     "id": "de-03-4",
+     "de": "sprechen",
+     "vi": "nói",
+     "pic": "🗣️",
+     "ex": "Ich spreche Englisch.",
+     "exVi": "Tôi nói tiếng Anh."
+    },
+    {
+     "id": "de-03-5",
+     "de": "Deutsch",
+     "vi": "tiếng Đức",
+     "pic": "🇩🇪",
+     "ex": "Max spricht Deutsch.",
+     "exVi": "Max nói tiếng Đức."
+    },
+    {
+     "id": "de-03-6",
+     "de": "Englisch",
+     "vi": "tiếng Anh",
+     "pic": "🇬🇧",
+     "ex": "Anna lernt Englisch.",
+     "exVi": "Anna học tiếng Anh."
+    },
+    {
+     "id": "de-03-7",
+     "de": "Vietnamesisch",
+     "vi": "tiếng Việt",
+     "pic": "🇻🇳",
+     "ex": "Lan spricht Vietnamesisch.",
+     "exVi": "Lan nói tiếng Việt."
+    },
+    {
+     "id": "de-03-8",
+     "de": "Deutschland",
+     "vi": "nước Đức",
+     "pic": "🏰",
+     "ex": "Max kommt aus Deutschland.",
+     "exVi": "Max đến từ nước Đức."
+    },
+    {
+     "id": "de-03-9",
+     "de": "Vietnam",
+     "vi": "Việt Nam",
+     "pic": "🌾",
+     "ex": "Lan kommt aus Vietnam.",
+     "exVi": "Lan đến từ Việt Nam."
+    },
+    {
+     "id": "de-03-10",
+     "de": "gut",
+     "vi": "tốt, giỏi",
+     "pic": "👍",
+     "ex": "Du sprichst gut Deutsch!",
+     "exVi": "Bạn nói tiếng Đức giỏi!"
+    }
+   ],
+   "small": [
+    {
+     "de": "aus",
+     "vi": "từ (nơi xuất thân)"
+    },
+    {
+     "de": "in",
+     "vi": "ở, trong"
+    },
+    {
+     "de": "woher",
+     "vi": "từ đâu"
+    },
+    {
+     "de": "wo",
+     "vi": "ở đâu"
+    },
+    {
+     "de": "was",
+     "vi": "cái gì"
+    }
+   ],
+   "pattern": "Đuôi động từ: ich -e · du -st · er/sie -t",
+   "explain": "Bỏ -en của động từ rồi thêm đuôi: wohnen → ich wohne, du wohnst, er wohnt. Riêng sprechen đổi e → i ở du và er/sie: du sprichst, er spricht. Câu hỏi có từ để hỏi: từ để hỏi + động từ + chủ ngữ.",
+   "examples": [
+    {
+     "de": "Woher kommst du?",
+     "vi": "Bạn đến từ đâu?"
+    },
+    {
+     "de": "Er wohnt in Berlin.",
+     "vi": "Anh ấy sống ở Berlin."
+    },
+    {
+     "de": "Sprichst du Englisch?",
+     "vi": "Bạn có nói tiếng Anh không?"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Ich ___ in Hanoi.",
+     "options": [
+      "wohne",
+      "wohnst",
+      "wohnt"
+     ],
+     "vi": "Tôi sống ở Hà Nội.",
+     "why": "ich → -e"
+    },
+    {
+     "q": "Woher ___ du?",
+     "options": [
+      "kommst",
+      "komme",
+      "kommt"
+     ],
+     "vi": "Bạn đến từ đâu?",
+     "why": "du → -st"
+    },
+    {
+     "q": "Anna ___ Vietnamesisch.",
+     "options": [
+      "lernt",
+      "lerne",
+      "lernst"
+     ],
+     "vi": "Anna học tiếng Việt.",
+     "why": "Anna = sie → -t"
+    },
+    {
+     "q": "___ wohnst du?",
+     "options": [
+      "Wo",
+      "Woher",
+      "Wer"
+     ],
+     "vi": "Bạn sống ở đâu?",
+     "why": "wo = ở đâu, woher = từ đâu"
+    },
+    {
+     "q": "Ich komme ___ Vietnam.",
+     "options": [
+      "aus",
+      "in",
+      "und"
+     ],
+     "vi": "Tôi đến từ Việt Nam.",
+     "why": "kommen aus = đến từ"
+    }
+   ],
+   "mistakes": [
+    {
+     "before": "Er ",
+     "wrong": "wohnst",
+     "right": "wohnt",
+     "after": " in Berlin.",
+     "vi": "Anh ấy sống ở Berlin.",
+     "why": "er → -t"
+    },
+    {
+     "before": "Max ",
+     "wrong": "sprecht",
+     "right": "spricht",
+     "after": " gut Englisch.",
+     "vi": "Max nói tiếng Anh giỏi.",
+     "why": "sprechen: er spricht"
+    }
+   ],
+   "talk": [
+    {
+     "who": "Max",
+     "de": "Hallo, ich bin Max. Woher kommst du?",
+     "vi": "Chào, mình là Max. Bạn đến từ đâu?"
+    },
+    {
+     "who": "Du",
+     "de": "Ich komme aus Vietnam. Und du?",
+     "vi": "Mình đến từ Việt Nam. Còn bạn?",
+     "wrong": [
+      "Ich bin müde.",
+      "Ich lerne gut."
+     ]
+    },
+    {
+     "who": "Max",
+     "de": "Ich komme aus Deutschland. Ich wohne in Berlin.",
+     "vi": "Mình đến từ Đức. Mình sống ở Berlin."
+    },
+    {
+     "who": "Du",
+     "de": "Ich lerne Deutsch.",
+     "vi": "Mình đang học tiếng Đức.",
+     "wrong": [
+      "Er wohnt in Hanoi.",
+      "Ja, ich bin Arzt."
+     ]
+    },
+    {
+     "who": "Max",
+     "de": "Du sprichst gut Deutsch!",
+     "vi": "Bạn nói tiếng Đức giỏi đấy!"
+    },
+    {
+     "who": "Du",
+     "de": "Danke! Sprichst du Englisch?",
+     "vi": "Cảm ơn! Bạn nói tiếng Anh không?",
+     "wrong": [
+      "Nein, sie ist Lehrerin.",
+      "Bitte, ich heiße Lan."
+     ]
+    },
+    {
+     "who": "Max",
+     "de": "Ja, und ich lerne Vietnamesisch.",
+     "vi": "Có, và mình đang học tiếng Việt."
+    }
+   ],
+   "check": {
+    "q": "Max sống ở đâu?",
+    "options": [
+     "Berlin",
+     "Hà Nội",
+     "München"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "title": "Zahlen",
+   "vi": "Số và tuổi",
+   "emoji": "🔢",
+   "place": "class",
+   "words": [
+    {
+     "id": "de-04-1",
+     "de": "eins",
+     "vi": "một",
+     "pic": "1️⃣",
+     "ex": "Eins und eins ist zwei.",
+     "exVi": "Một cộng một là hai."
+    },
+    {
+     "id": "de-04-2",
+     "de": "zwei",
+     "vi": "hai",
+     "pic": "2️⃣",
+     "ex": "Zwei und eins ist drei.",
+     "exVi": "Hai cộng một là ba."
+    },
+    {
+     "id": "de-04-3",
+     "de": "drei",
+     "vi": "ba",
+     "pic": "3️⃣",
+     "ex": "Drei und eins ist vier.",
+     "exVi": "Ba cộng một là bốn."
+    },
+    {
+     "id": "de-04-4",
+     "de": "vier",
+     "vi": "bốn",
+     "pic": "4️⃣",
+     "ex": "Vier und eins ist fünf.",
+     "exVi": "Bốn cộng một là năm."
+    },
+    {
+     "id": "de-04-5",
+     "de": "fünf",
+     "vi": "năm",
+     "pic": "5️⃣",
+     "ex": "Fünf und zwei ist sieben.",
+     "exVi": "Năm cộng hai là bảy."
+    },
+    {
+     "id": "de-04-6",
+     "de": "sechs",
+     "vi": "sáu",
+     "pic": "6️⃣",
+     "ex": "Sechs und eins ist sieben.",
+     "exVi": "Sáu cộng một là bảy."
+    },
+    {
+     "id": "de-04-7",
+     "de": "sieben",
+     "vi": "bảy",
+     "pic": "7️⃣",
+     "ex": "Sieben und eins ist acht.",
+     "exVi": "Bảy cộng một là tám."
+    },
+    {
+     "id": "de-04-8",
+     "de": "acht",
+     "vi": "tám",
+     "pic": "8️⃣",
+     "ex": "Acht und eins ist neun.",
+     "exVi": "Tám cộng một là chín."
+    },
+    {
+     "id": "de-04-9",
+     "de": "neun",
+     "vi": "chín",
+     "pic": "9️⃣",
+     "ex": "Neun und eins ist zehn.",
+     "exVi": "Chín cộng một là mười."
+    },
+    {
+     "id": "de-04-10",
+     "de": "zehn",
+     "vi": "mười",
+     "pic": "🔟",
+     "ex": "Fünf und fünf ist zehn.",
+     "exVi": "Năm cộng năm là mười."
+    }
+   ],
+   "small": [
+    {
+     "de": "alt",
+     "vi": "… tuổi; già, cũ"
+    },
+    {
+     "de": "das Jahr",
+     "vi": "năm"
+    },
+    {
+     "de": "elf",
+     "vi": "11"
+    },
+    {
+     "de": "zwölf",
+     "vi": "12"
+    },
+    {
+     "de": "zwanzig",
+     "vi": "20"
+    },
+    {
+     "de": "einundzwanzig",
+     "vi": "21"
+    },
+    {
+     "de": "dreizehn",
+     "vi": "13"
+    },
+    {
+     "de": "dreißig",
+     "vi": "30"
+    }
+   ],
+   "pattern": "Số trên 12 đọc \"đơn vị trước, chục sau\"",
+   "explain": "13–19: số + zehn (dreizehn). 20, 30…: zwanzig, dreißig. 21 đọc là \"một-và-hai-mươi\": einundzwanzig, viết liền. Nói tuổi: Ich bin zwanzig Jahre alt.",
+   "examples": [
+    {
+     "de": "Wie alt bist du?",
+     "vi": "Bạn bao nhiêu tuổi?"
+    },
+    {
+     "de": "Ich bin zwanzig Jahre alt.",
+     "vi": "Tôi hai mươi tuổi."
+    },
+    {
+     "de": "Er ist einundzwanzig.",
+     "vi": "Anh ấy hai mươi mốt tuổi."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "13 = ___",
+     "options": [
+      "dreizehn",
+      "dreißig",
+      "drei"
+     ],
+     "vi": "mười ba",
+     "why": "số + zehn"
+    },
+    {
+     "q": "21 = ___",
+     "options": [
+      "einundzwanzig",
+      "zwanzig",
+      "zwölf"
+     ],
+     "vi": "hai mươi mốt",
+     "why": "đơn vị (ein) + und + chục (zwanzig)"
+    },
+    {
+     "q": "Wie ___ bist du?",
+     "options": [
+      "alt",
+      "gut",
+      "müde"
+     ],
+     "vi": "Bạn bao nhiêu tuổi?",
+     "why": "hỏi tuổi: wie alt"
+    },
+    {
+     "q": "Ich ___ zwanzig Jahre alt.",
+     "options": [
+      "bin",
+      "heiße",
+      "wohne"
+     ],
+     "vi": "Tôi hai mươi tuổi.",
+     "why": "tuổi dùng sein, không dùng \"có\""
+    },
+    {
+     "q": "30 = ___",
+     "options": [
+      "dreißig",
+      "dreizehn",
+      "zehn"
+     ],
+     "vi": "ba mươi",
+     "why": "13 là dreizehn, 30 là dreißig"
+    }
+   ],
+   "mistakes": [
+    {
+     "before": "Wie ",
+     "wrong": "gut",
+     "right": "alt",
+     "after": " bist du? – Zehn Jahre.",
+     "vi": "Bạn mấy tuổi? – Mười tuổi.",
+     "why": "hỏi tuổi dùng wie alt"
+    },
+    {
+     "before": "Lan ",
+     "wrong": "bin",
+     "right": "ist",
+     "after": " zwanzig Jahre alt.",
+     "vi": "Lan hai mươi tuổi.",
+     "why": "Lan = sie → ist"
+    }
+   ],
+   "talk": [
+    {
+     "who": "Anna",
+     "de": "Wie alt bist du, Lan?",
+     "vi": "Lan, bạn bao nhiêu tuổi?"
+    },
+    {
+     "who": "Du",
+     "de": "Ich bin zwanzig Jahre alt.",
+     "vi": "Mình hai mươi tuổi.",
+     "wrong": [
+      "Ich wohne in Hanoi.",
+      "Ich bin Studentin."
+     ]
+    },
+    {
+     "who": "Anna",
+     "de": "Ich bin einundzwanzig. Und Max?",
+     "vi": "Mình hai mươi mốt. Còn Max?"
+    },
+    {
+     "who": "Du",
+     "de": "Er ist dreißig.",
+     "vi": "Anh ấy ba mươi.",
+     "wrong": [
+      "Er kommt aus Berlin.",
+      "Er spricht Deutsch."
+     ]
+    },
+    {
+     "who": "Anna",
+     "de": "Dreißig? Nein!",
+     "vi": "Ba mươi? Không thể nào!"
+    },
+    {
+     "who": "Du",
+     "de": "Ja! Er ist Lehrer.",
+     "vi": "Thật đấy! Anh ấy là giáo viên.",
+     "wrong": [
+      "Nein, danke.",
+      "Ja, ich bin zehn."
+     ]
+    }
+   ],
+   "check": {
+    "q": "Ai nhiều tuổi nhất?",
+    "options": [
+     "Max",
+     "Lan",
+     "Anna"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "title": "Meine Familie",
+   "vi": "Gia đình",
+   "emoji": "👨‍👩‍👧‍👦",
+   "place": "home",
+   "words": [
+    {
+     "id": "de-05-1",
+     "de": "die Familie",
+     "art": "die",
+     "plural": "Familien",
+     "vi": "gia đình",
+     "pic": "👨‍👩‍👧",
+     "ex": "Meine Familie wohnt in Hanoi.",
+     "exVi": "Gia đình tôi sống ở Hà Nội."
+    },
+    {
+     "id": "de-05-2",
+     "de": "die Mutter",
+     "art": "die",
+     "plural": "Mütter",
+     "vi": "mẹ",
+     "pic": "👩",
+     "ex": "Meine Mutter ist Lehrerin.",
+     "exVi": "Mẹ tôi là giáo viên."
+    },
+    {
+     "id": "de-05-3",
+     "de": "der Vater",
+     "art": "der",
+     "plural": "Väter",
+     "vi": "bố",
+     "pic": "👨",
+     "ex": "Mein Vater heißt Minh.",
+     "exVi": "Bố tôi tên là Minh."
+    },
+    {
+     "id": "de-05-4",
+     "de": "der Bruder",
+     "art": "der",
+     "plural": "Brüder",
+     "vi": "anh, em trai",
+     "pic": "👦",
+     "ex": "Mein Bruder ist zehn Jahre alt.",
+     "exVi": "Em trai tôi mười tuổi."
+    },
+    {
+     "id": "de-05-5",
+     "de": "die Schwester",
+     "art": "die",
+     "plural": "Schwestern",
+     "vi": "chị, em gái",
+     "pic": "👧",
+     "ex": "Meine Schwester lernt Englisch.",
+     "exVi": "Chị tôi học tiếng Anh."
+    },
+    {
+     "id": "de-05-6",
+     "de": "die Eltern",
+     "art": "die",
+     "vi": "bố mẹ",
+     "pic": "👫",
+     "ex": "Das sind meine Eltern.",
+     "exVi": "Đây là bố mẹ tôi."
+    },
+    {
+     "id": "de-05-7",
+     "de": "das Kind",
+     "art": "das",
+     "plural": "Kinder",
+     "vi": "đứa trẻ, con",
+     "pic": "🧒",
+     "ex": "Das Kind ist müde.",
+     "exVi": "Đứa trẻ buồn ngủ."
+    },
+    {
+     "id": "de-05-8",
+     "de": "die Oma",
+     "art": "die",
+     "plural": "Omas",
+     "vi": "bà",
+     "pic": "👵",
+     "ex": "Meine Oma ist alt.",
+     "exVi": "Bà tôi già rồi."
+    },
+    {
+     "id": "de-05-9",
+     "de": "der Opa",
+     "art": "der",
+     "plural": "Opas",
+     "vi": "ông",
+     "pic": "👴",
+     "ex": "Mein Opa wohnt in Vietnam.",
+     "exVi": "Ông tôi sống ở Việt Nam."
+    },
+    {
+     "id": "de-05-10",
+     "de": "haben",
+     "vi": "có",
+     "pic": "🤝",
+     "ex": "Ich habe zwei Brüder.",
+     "exVi": "Tôi có hai anh em trai."
+    }
+   ],
+   "small": [
+    {
+     "de": "mein",
+     "vi": "của tôi"
+    },
+    {
+     "de": "dein",
+     "vi": "của bạn"
+    },
+    {
+     "de": "das",
+     "vi": "đây là; cái (giống trung)"
+    },
+    {
+     "de": "sind",
+     "vi": "là (số nhiều)"
+    },
+    {
+     "de": "die",
+     "vi": "cái, con (giống cái, số nhiều)"
+    },
+    {
+     "de": "der",
+     "vi": "cái, con (giống đực)"
+    }
+   ],
+   "pattern": "mein / meine · dein / deine",
+   "explain": "Danh từ giống đực (der) và trung (das) dùng mein, dein. Giống cái (die) và số nhiều dùng meine, deine. Giới thiệu người: Das ist … (một người), Das sind … (nhiều người).",
+   "examples": [
+    {
+     "de": "Das ist mein Vater.",
+     "vi": "Đây là bố tôi."
+    },
+    {
+     "de": "Das ist meine Mutter.",
+     "vi": "Đây là mẹ tôi."
+    },
+    {
+     "de": "Wie heißt deine Schwester?",
+     "vi": "Chị bạn tên là gì?"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Das ist ___ Bruder.",
+     "options": [
+      "mein",
+      "meine",
+      "ich"
+     ],
+     "vi": "Đây là anh trai tôi.",
+     "why": "der Bruder → mein"
+    },
+    {
+     "q": "Das ist ___ Oma.",
+     "options": [
+      "meine",
+      "mein",
+      "du"
+     ],
+     "vi": "Đây là bà tôi.",
+     "why": "die Oma → meine"
+    },
+    {
+     "q": "Wie heißt ___ Vater?",
+     "options": [
+      "dein",
+      "deine",
+      "du"
+     ],
+     "vi": "Bố bạn tên là gì?",
+     "why": "der Vater → dein"
+    },
+    {
+     "q": "Das ___ meine Eltern.",
+     "options": [
+      "sind",
+      "ist",
+      "bin"
+     ],
+     "vi": "Đây là bố mẹ tôi.",
+     "why": "nhiều người → sind"
+    },
+    {
+     "q": "Ich ___ eine Schwester.",
+     "options": [
+      "habe",
+      "hast",
+      "hat"
+     ],
+     "vi": "Tôi có một chị gái.",
+     "why": "ich → habe"
+    }
+   ],
+   "mistakes": [
+    {
+     "before": "Das ist ",
+     "wrong": "mein",
+     "right": "meine",
+     "after": " Schwester.",
+     "vi": "Đây là chị tôi.",
+     "why": "die Schwester → meine"
+    },
+    {
+     "before": "Das ",
+     "wrong": "ist",
+     "right": "sind",
+     "after": " meine Eltern.",
+     "vi": "Đây là bố mẹ tôi.",
+     "why": "Eltern là số nhiều → sind"
+    }
+   ],
+   "talk": [
+    {
+     "who": "Anna",
+     "de": "Ist das deine Familie?",
+     "vi": "Đây là gia đình bạn à?"
+    },
+    {
+     "who": "Du",
+     "de": "Ja, das sind meine Eltern.",
+     "vi": "Ừ, đây là bố mẹ mình.",
+     "wrong": [
+      "Nein, ich bin müde.",
+      "Ja, ich bin zwanzig."
+     ]
+    },
+    {
+     "who": "Anna",
+     "de": "Und wer ist das Kind?",
+     "vi": "Còn đứa trẻ là ai?"
+    },
+    {
+     "who": "Du",
+     "de": "Das ist mein Bruder.",
+     "vi": "Đó là em trai mình.",
+     "wrong": [
+      "Das ist meine Oma.",
+      "Sie ist Ärztin."
+     ]
+    },
+    {
+     "who": "Anna",
+     "de": "Wie alt ist er?",
+     "vi": "Em ấy mấy tuổi?"
+    },
+    {
+     "who": "Du",
+     "de": "Er ist acht Jahre alt.",
+     "vi": "Em ấy tám tuổi.",
+     "wrong": [
+      "Er wohnt in Berlin.",
+      "Er heißt Minh."
+     ]
+    },
+    {
+     "who": "Anna",
+     "de": "Hast du eine Schwester?",
+     "vi": "Bạn có chị em gái không?"
+    },
+    {
+     "who": "Du",
+     "de": "Nein. Und du?",
+     "vi": "Không. Còn bạn?",
+     "wrong": [
+      "Bitte, danke.",
+      "Ja, das ist mein Vater."
+     ]
+    }
+   ],
+   "check": {
+    "q": "Đứa trẻ trong ảnh là:",
+    "options": [
+     "em trai của Lan",
+     "em gái của Lan",
+     "bạn của Anna"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "title": "Was ist das?",
+   "vi": "Đồ vật quanh ta",
+   "emoji": "🎒",
+   "place": "class",
+   "words": [
+    {
+     "id": "de-06-1",
+     "de": "das Buch",
+     "art": "das",
+     "plural": "Bücher",
+     "vi": "quyển sách",
+     "pic": "📘",
+     "ex": "Das Buch ist gut.",
+     "exVi": "Quyển sách hay."
+    },
+    {
+     "id": "de-06-2",
+     "de": "der Tisch",
+     "art": "der",
+     "plural": "Tische",
+     "vi": "cái bàn",
+     "pic": "🪑",
+     "ex": "Der Tisch ist alt.",
+     "exVi": "Cái bàn cũ."
+    },
+    {
+     "id": "de-06-3",
+     "de": "der Stuhl",
+     "art": "der",
+     "plural": "Stühle",
+     "vi": "cái ghế",
+     "pic": "💺",
+     "ex": "Das ist mein Stuhl.",
+     "exVi": "Đây là ghế của tôi."
+    },
+    {
+     "id": "de-06-4",
+     "de": "die Tasche",
+     "art": "die",
+     "plural": "Taschen",
+     "vi": "cái túi, cặp",
+     "pic": "👜",
+     "ex": "Wo ist meine Tasche?",
+     "exVi": "Túi của tôi đâu?"
+    },
+    {
+     "id": "de-06-5",
+     "de": "das Handy",
+     "art": "das",
+     "plural": "Handys",
+     "vi": "điện thoại di động",
+     "pic": "📱",
+     "ex": "Ist das dein Handy?",
+     "exVi": "Đây là điện thoại của bạn à?"
+    },
+    {
+     "id": "de-06-6",
+     "de": "die Lampe",
+     "art": "die",
+     "plural": "Lampen",
+     "vi": "cái đèn",
+     "pic": "💡",
+     "ex": "Die Lampe ist alt.",
+     "exVi": "Cái đèn cũ."
+    },
+    {
+     "id": "de-06-7",
+     "de": "der Stift",
+     "art": "der",
+     "plural": "Stifte",
+     "vi": "cái bút",
+     "pic": "🖊️",
+     "ex": "Wo ist der Stift?",
+     "exVi": "Cái bút đâu?"
+    },
+    {
+     "id": "de-06-8",
+     "de": "die Uhr",
+     "art": "die",
+     "plural": "Uhren",
+     "vi": "đồng hồ",
+     "pic": "⌚",
+     "ex": "Die Uhr ist gut.",
+     "exVi": "Cái đồng hồ tốt."
+    },
+    {
+     "id": "de-06-9",
+     "de": "der Schlüssel",
+     "art": "der",
+     "plural": "Schlüssel",
+     "vi": "chìa khóa",
+     "pic": "🔑",
+     "ex": "Das ist mein Schlüssel.",
+     "exVi": "Đây là chìa khóa của tôi."
+    },
+    {
+     "id": "de-06-10",
+     "de": "das Heft",
+     "art": "das",
+     "plural": "Hefte",
+     "vi": "quyển vở",
+     "pic": "📓",
+     "ex": "Das ist dein Heft.",
+     "exVi": "Đây là vở của bạn."
+    }
+   ],
+   "small": [
+    {
+     "de": "hier",
+     "vi": "ở đây"
+    }
+   ],
+   "pattern": "der · die · das",
+   "explain": "Mỗi danh từ có một giống: der (đực), die (cái), das (trung). Giống không đoán được theo nghĩa, nên luôn học danh từ kèm mạo từ. Số nhiều luôn là die. Danh từ viết hoa chữ đầu.",
+   "examples": [
+    {
+     "de": "Der Tisch ist alt.",
+     "vi": "Cái bàn cũ."
+    },
+    {
+     "de": "Die Tasche ist hier.",
+     "vi": "Cái túi ở đây."
+    },
+    {
+     "de": "Wo ist das Buch?",
+     "vi": "Quyển sách đâu?"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "___ Tasche ist hier.",
+     "options": [
+      "Die",
+      "Der",
+      "Das"
+     ],
+     "vi": "Cái túi ở đây.",
+     "why": "die Tasche"
+    },
+    {
+     "q": "___ Stuhl ist alt.",
+     "options": [
+      "Der",
+      "Die",
+      "Das"
+     ],
+     "vi": "Cái ghế cũ.",
+     "why": "der Stuhl"
+    },
+    {
+     "q": "Wo ist ___ Handy?",
+     "options": [
+      "das",
+      "der",
+      "die"
+     ],
+     "vi": "Điện thoại đâu?",
+     "why": "das Handy"
+    },
+    {
+     "q": "___ Bücher sind gut.",
+     "options": [
+      "Die",
+      "Das",
+      "Der"
+     ],
+     "vi": "Những quyển sách hay.",
+     "why": "số nhiều luôn là die"
+    },
+    {
+     "q": "Wo ist ___ Schlüssel?",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "vi": "Chìa khóa đâu?",
+     "why": "der Schlüssel"
+    }
+   ],
+   "mistakes": [
+    {
+     "before": "",
+     "wrong": "Das",
+     "right": "Die",
+     "after": " Lampe ist alt.",
+     "vi": "Cái đèn cũ.",
+     "why": "die Lampe"
+    },
+    {
+     "before": "Wo ist ",
+     "wrong": "die",
+     "right": "der",
+     "after": " Stift?",
+     "vi": "Cái bút đâu?",
+     "why": "der Stift"
+    }
+   ],
+   "talk": [
+    {
+     "who": "Max",
+     "de": "Ist das deine Tasche?",
+     "vi": "Đây là túi của bạn à?"
+    },
+    {
+     "who": "Du",
+     "de": "Ja, das ist meine Tasche.",
+     "vi": "Ừ, đây là túi của mình.",
+     "wrong": [
+      "Nein, der Tisch ist hier.",
+      "Ja, das ist mein Bruder."
+     ]
+    },
+    {
+     "who": "Max",
+     "de": "Und wo ist dein Handy?",
+     "vi": "Còn điện thoại của bạn đâu?"
+    },
+    {
+     "who": "Du",
+     "de": "Das Handy ist hier.",
+     "vi": "Điện thoại ở đây.",
+     "wrong": [
+      "Der Stuhl ist gut.",
+      "Ich komme aus Hanoi."
+     ]
+    },
+    {
+     "who": "Max",
+     "de": "Gut! Wo ist mein Schlüssel?",
+     "vi": "Tốt! Chìa khóa của mình đâu?"
+    },
+    {
+     "who": "Du",
+     "de": "Dein Schlüssel ist hier.",
+     "vi": "Chìa khóa của bạn ở đây.",
+     "wrong": [
+      "Dein Bruder ist hier.",
+      "Meine Uhr ist alt."
+     ]
+    },
+    {
+     "who": "Max",
+     "de": "Danke, Lan!",
+     "vi": "Cảm ơn Lan!"
+    }
+   ],
+   "check": {
+    "q": "Max tìm cái gì?",
+    "options": [
+     "chìa khóa",
+     "quyển sách",
+     "cái đồng hồ"
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "title": "Ist das ein Hund?",
+   "vi": "Con vật, một và không",
+   "emoji": "🐶",
+   "place": "park",
+   "words": [
+    {
+     "id": "de-07-1",
+     "de": "der Hund",
+     "art": "der",
+     "plural": "Hunde",
+     "vi": "con chó",
+     "pic": "🐶",
+     "ex": "Der Hund heißt Bello.",
+     "exVi": "Con chó tên là Bello."
+    },
+    {
+     "id": "de-07-2",
+     "de": "die Katze",
+     "art": "die",
+     "plural": "Katzen",
+     "vi": "con mèo",
+     "pic": "🐱",
+     "ex": "Meine Katze ist alt.",
+     "exVi": "Con mèo của tôi già rồi."
+    },
+    {
+     "id": "de-07-3",
+     "de": "der Vogel",
+     "art": "der",
+     "plural": "Vögel",
+     "vi": "con chim",
+     "pic": "🐦",
+     "ex": "Das ist ein Vogel.",
+     "exVi": "Đó là một con chim."
+    },
+    {
+     "id": "de-07-4",
+     "de": "der Fisch",
+     "art": "der",
+     "plural": "Fische",
+     "vi": "con cá",
+     "pic": "🐟",
+     "ex": "Das ist ein Fisch.",
+     "exVi": "Đây là một con cá."
+    },
+    {
+     "id": "de-07-5",
+     "de": "das Pferd",
+     "art": "das",
+     "plural": "Pferde",
+     "vi": "con ngựa",
+     "pic": "🐴",
+     "ex": "Das Pferd ist müde.",
+     "exVi": "Con ngựa mệt."
+    },
+    {
+     "id": "de-07-6",
+     "de": "das Tier",
+     "art": "das",
+     "plural": "Tiere",
+     "vi": "con vật",
+     "pic": "🐾",
+     "ex": "Der Hund ist ein Tier.",
+     "exVi": "Chó là một con vật."
+    },
+    {
+     "id": "de-07-7",
+     "de": "der Baum",
+     "art": "der",
+     "plural": "Bäume",
+     "vi": "cái cây",
+     "pic": "🌳",
+     "ex": "Der Baum ist alt.",
+     "exVi": "Cái cây già."
+    },
+    {
+     "id": "de-07-8",
+     "de": "die Blume",
+     "art": "die",
+     "plural": "Blumen",
+     "vi": "bông hoa",
+     "pic": "🌸",
+     "ex": "Das ist eine Blume.",
+     "exVi": "Đây là một bông hoa."
+    },
+    {
+     "id": "de-07-9",
+     "de": "das Haus",
+     "art": "das",
+     "plural": "Häuser",
+     "vi": "ngôi nhà",
+     "pic": "🏡",
+     "ex": "Das Haus ist alt.",
+     "exVi": "Ngôi nhà cũ."
+    },
+    {
+     "id": "de-07-10",
+     "de": "oder",
+     "vi": "hay là",
+     "pic": "🔀",
+     "ex": "Ist das ein Hund oder eine Katze?",
+     "exVi": "Đó là chó hay mèo?"
+    }
+   ],
+   "small": [
+    {
+     "de": "kein",
+     "vi": "không có, không phải (một)"
+    }
+   ],
+   "pattern": "ein / eine · kein / keine",
+   "explain": "\"Một\": ein cho der và das, eine cho die. Phủ định danh từ dùng kein / keine theo cùng cách, không dùng nicht: Das ist kein Hund. Số nhiều không có \"ein\" nhưng có keine.",
+   "examples": [
+    {
+     "de": "Das ist ein Hund.",
+     "vi": "Đó là một con chó."
+    },
+    {
+     "de": "Das ist keine Katze.",
+     "vi": "Đó không phải con mèo."
+    },
+    {
+     "de": "Das sind keine Vögel.",
+     "vi": "Đó không phải là chim."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Das ist ___ Katze.",
+     "options": [
+      "eine",
+      "ein",
+      "der"
+     ],
+     "vi": "Đó là một con mèo.",
+     "why": "die Katze → eine"
+    },
+    {
+     "q": "Das ist ___ Haus.",
+     "options": [
+      "ein",
+      "eine",
+      "die"
+     ],
+     "vi": "Đó là một ngôi nhà.",
+     "why": "das Haus → ein"
+    },
+    {
+     "q": "Das ist ___ Vogel, das ist ein Fisch.",
+     "options": [
+      "kein",
+      "keine",
+      "nicht"
+     ],
+     "vi": "Đó không phải chim, đó là cá.",
+     "why": "der Vogel → kein"
+    },
+    {
+     "q": "Das ist ___ Blume.",
+     "options": [
+      "keine",
+      "kein",
+      "nein"
+     ],
+     "vi": "Đó không phải bông hoa.",
+     "why": "die Blume → keine"
+    },
+    {
+     "q": "Das sind ___ Hunde.",
+     "options": [
+      "keine",
+      "kein",
+      "eine"
+     ],
+     "vi": "Đó không phải là chó.",
+     "why": "số nhiều → keine"
+    }
+   ],
+   "mistakes": [
+    {
+     "before": "Das ist ",
+     "wrong": "ein",
+     "right": "eine",
+     "after": " Blume.",
+     "vi": "Đó là một bông hoa.",
+     "why": "die Blume → eine"
+    },
+    {
+     "before": "Das ist ",
+     "wrong": "nicht",
+     "right": "kein",
+     "after": " Hund.",
+     "vi": "Đó không phải con chó.",
+     "why": "phủ định \"một …\" dùng kein"
+    }
+   ],
+   "talk": [
+    {
+     "who": "Tom",
+     "de": "Mama, ist das ein Hund?",
+     "vi": "Mẹ ơi, kia là con chó ạ?"
+    },
+    {
+     "who": "Du",
+     "de": "Nein, das ist kein Hund. Das ist eine Katze.",
+     "vi": "Không, đó không phải chó. Đó là mèo.",
+     "wrong": [
+      "Ja, das ist ein Haus.",
+      "Nein, das ist meine Tasche."
+     ]
+    },
+    {
+     "who": "Tom",
+     "de": "Und was ist das?",
+     "vi": "Còn kia là gì ạ?"
+    },
+    {
+     "who": "Du",
+     "de": "Das ist ein Vogel.",
+     "vi": "Đó là một con chim.",
+     "wrong": [
+      "Er heißt Tom.",
+      "Das ist mein Stift."
+     ]
+    },
+    {
+     "who": "Tom",
+     "de": "Ist das ein Tier oder ein Baum?",
+     "vi": "Đó là con vật hay cái cây ạ?"
+    },
+    {
+     "who": "Du",
+     "de": "Das ist ein Baum.",
+     "vi": "Đó là cái cây.",
+     "wrong": [
+      "Ja, danke.",
+      "Ich bin müde."
+     ]
+    },
+    {
+     "who": "Tom",
+     "de": "Der Baum ist alt!",
+     "vi": "Cái cây già quá!"
+    }
+   ],
+   "check": {
+    "q": "Đầu tiên họ nhìn thấy:",
+    "options": [
+     "một con mèo",
+     "một con chó",
+     "một con ngựa"
+    ]
+   }
+  },
+  {
+   "n": 8,
+   "title": "Groß oder klein?",
+   "vi": "To hay nhỏ?",
+   "emoji": "📏",
+   "place": "shop",
+   "words": [
+    {
+     "id": "de-08-1",
+     "de": "groß",
+     "vi": "to, cao",
+     "pic": "🐘",
+     "ex": "Das Haus ist groß.",
+     "exVi": "Ngôi nhà to."
+    },
+    {
+     "id": "de-08-2",
+     "de": "klein",
+     "vi": "nhỏ",
+     "pic": "🐭",
+     "ex": "Mein Bruder ist klein.",
+     "exVi": "Em trai tôi nhỏ."
+    },
+    {
+     "id": "de-08-3",
+     "de": "neu",
+     "vi": "mới",
+     "pic": "✨",
+     "ex": "Mein Handy ist neu.",
+     "exVi": "Điện thoại của tôi mới."
+    },
+    {
+     "id": "de-08-4",
+     "de": "schön",
+     "vi": "đẹp",
+     "pic": "🌷",
+     "ex": "Die Blume ist schön.",
+     "exVi": "Bông hoa đẹp."
+    },
+    {
+     "id": "de-08-5",
+     "de": "teuer",
+     "vi": "đắt",
+     "pic": "💰",
+     "ex": "Die Uhr ist teuer.",
+     "exVi": "Cái đồng hồ đắt."
+    },
+    {
+     "id": "de-08-6",
+     "de": "billig",
+     "vi": "rẻ",
+     "pic": "🪙",
+     "ex": "Der Stift ist billig.",
+     "exVi": "Cái bút rẻ."
+    },
+    {
+     "id": "de-08-7",
+     "de": "schlecht",
+     "vi": "tệ, dở",
+     "pic": "👎",
+     "ex": "Die Lampe ist schlecht.",
+     "exVi": "Cái đèn tệ."
+    },
+    {
+     "id": "de-08-8",
+     "de": "jung",
+     "vi": "trẻ",
+     "pic": "🧒",
+     "ex": "Meine Lehrerin ist jung.",
+     "exVi": "Cô giáo tôi trẻ."
+    },
+    {
+     "id": "de-08-9",
+     "de": "sehr",
+     "vi": "rất",
+     "pic": "❗",
+     "ex": "Das ist sehr gut!",
+     "exVi": "Rất tốt!"
+    },
+    {
+     "id": "de-08-10",
+     "de": "aber",
+     "vi": "nhưng",
+     "pic": "↔️",
+     "ex": "Das Haus ist klein, aber schön.",
+     "exVi": "Ngôi nhà nhỏ nhưng đẹp."
+    }
+   ],
+   "small": [
+    {
+     "de": "es",
+     "vi": "nó (giống trung)"
+    },
+    {
+     "de": "zu",
+     "vi": "quá"
+    }
+   ],
+   "pattern": "Đồ vật cũng là er · sie · es",
+   "explain": "Nói lại một đồ vật thì dùng đại từ theo giống: der Tisch → er, die Uhr → sie, das Buch → es. Tính từ đứng sau sein giữ nguyên, không đổi đuôi.",
+   "examples": [
+    {
+     "de": "Der Tisch ist neu. Er ist schön.",
+     "vi": "Cái bàn mới. Nó đẹp."
+    },
+    {
+     "de": "Die Uhr ist teuer. Sie ist zu teuer!",
+     "vi": "Cái đồng hồ đắt. Nó đắt quá!"
+    },
+    {
+     "de": "Das Buch ist alt, aber es ist gut.",
+     "vi": "Quyển sách cũ nhưng hay."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Die Tasche ist schön, aber ___ ist teuer.",
+     "options": [
+      "sie",
+      "er",
+      "es"
+     ],
+     "vi": "Cái túi đẹp nhưng đắt.",
+     "why": "die Tasche → sie"
+    },
+    {
+     "q": "Der Hund ist jung. ___ ist klein.",
+     "options": [
+      "Er",
+      "Sie",
+      "Es"
+     ],
+     "vi": "Con chó còn nhỏ tuổi. Nó bé.",
+     "why": "der Hund → er"
+    },
+    {
+     "q": "Das Handy ist neu. ___ ist sehr gut.",
+     "options": [
+      "Es",
+      "Er",
+      "Sie"
+     ],
+     "vi": "Điện thoại mới. Nó rất tốt.",
+     "why": "das Handy → es"
+    },
+    {
+     "q": "Das Haus ist klein, ___ schön.",
+     "options": [
+      "aber",
+      "oder",
+      "sehr"
+     ],
+     "vi": "Ngôi nhà nhỏ nhưng đẹp.",
+     "why": "hai ý trái nhau: aber"
+    },
+    {
+     "q": "Der Stift ist nicht teuer. Er ist ___.",
+     "options": [
+      "billig",
+      "alt",
+      "jung"
+     ],
+     "vi": "Cái bút không đắt. Nó rẻ.",
+     "why": "teuer ↔ billig"
+    }
+   ],
+   "mistakes": [
+    {
+     "before": "Der Stuhl ist neu. ",
+     "wrong": "Es",
+     "right": "Er",
+     "after": " ist schön.",
+     "vi": "Cái ghế mới. Nó đẹp.",
+     "why": "der Stuhl → er"
+    },
+    {
+     "before": "Die Lampe ist alt. ",
+     "wrong": "Er",
+     "right": "Sie",
+     "after": " ist schlecht.",
+     "vi": "Cái đèn cũ. Nó tệ.",
+     "why": "die Lampe → sie"
+    }
+   ],
+   "talk": [
+    {
+     "who": "Frau Berg",
+     "de": "Guten Tag! Die Uhr hier ist sehr schön.",
+     "vi": "Chào chị! Cái đồng hồ này rất đẹp."
+    },
+    {
+     "who": "Du",
+     "de": "Ja, aber sie ist zu teuer.",
+     "vi": "Vâng, nhưng nó đắt quá.",
+     "wrong": [
+      "Ja, er ist jung.",
+      "Nein, ich habe kein Haus."
+     ]
+    },
+    {
+     "who": "Frau Berg",
+     "de": "Die Uhr hier ist klein, aber billig.",
+     "vi": "Cái đồng hồ này nhỏ nhưng rẻ."
+    },
+    {
+     "who": "Du",
+     "de": "Ist sie neu?",
+     "vi": "Nó mới không ạ?",
+     "wrong": [
+      "Ist er müde?",
+      "Bist du groß?"
+     ]
+    },
+    {
+     "who": "Frau Berg",
+     "de": "Nein, sie ist alt. Aber sie ist gut!",
+     "vi": "Không, nó cũ. Nhưng tốt lắm!"
+    },
+    {
+     "who": "Du",
+     "de": "Gut. Danke, Frau Berg!",
+     "vi": "Được ạ. Cảm ơn bà Berg!",
+     "wrong": [
+      "Guten Morgen, Oma!",
+      "Nein, das ist ein Baum."
+     ]
+    }
+   ],
+   "check": {
+    "q": "Cái đồng hồ thứ hai:",
+    "options": [
+     "nhỏ, cũ và rẻ",
+     "to và mới",
+     "đẹp nhưng đắt"
+    ]
+   }
+  },
+  {
+   "n": 9,
+   "title": "Im Café",
+   "vi": "Ở quán cà phê",
+   "emoji": "☕",
+   "place": "cafe",
+   "words": [
+    {
+     "id": "de-09-1",
+     "de": "der Kaffee",
+     "art": "der",
+     "plural": "Kaffees",
+     "vi": "cà phê",
+     "pic": "☕",
+     "ex": "Der Kaffee ist sehr gut.",
+     "exVi": "Cà phê rất ngon."
+    },
+    {
+     "id": "de-09-2",
+     "de": "der Tee",
+     "art": "der",
+     "plural": "Tees",
+     "vi": "trà",
+     "pic": "🍵",
+     "ex": "Ich möchte einen Tee.",
+     "exVi": "Tôi muốn một ly trà."
+    },
+    {
+     "id": "de-09-3",
+     "de": "das Wasser",
+     "art": "das",
+     "vi": "nước",
+     "pic": "💧",
+     "ex": "Ich möchte ein Wasser, bitte.",
+     "exVi": "Cho tôi một ly nước."
+    },
+    {
+     "id": "de-09-4",
+     "de": "die Milch",
+     "art": "die",
+     "vi": "sữa",
+     "pic": "🥛",
+     "ex": "Ich trinke Kaffee mit Milch.",
+     "exVi": "Tôi uống cà phê với sữa."
+    },
+    {
+     "id": "de-09-5",
+     "de": "der Zucker",
+     "art": "der",
+     "vi": "đường",
+     "pic": "🍬",
+     "ex": "Ich trinke Tee mit Zucker.",
+     "exVi": "Tôi uống trà với đường."
+    },
+    {
+     "id": "de-09-6",
+     "de": "der Saft",
+     "art": "der",
+     "plural": "Säfte",
+     "vi": "nước ép",
+     "pic": "🧃",
+     "ex": "Das Kind möchte einen Saft.",
+     "exVi": "Đứa trẻ muốn một ly nước ép."
+    },
+    {
+     "id": "de-09-7",
+     "de": "der Kuchen",
+     "art": "der",
+     "plural": "Kuchen",
+     "vi": "bánh ngọt",
+     "pic": "🍰",
+     "ex": "Der Kuchen ist schön!",
+     "exVi": "Cái bánh đẹp quá!"
+    },
+    {
+     "id": "de-09-8",
+     "de": "trinken",
+     "vi": "uống",
+     "pic": "🥤",
+     "ex": "Was trinkst du?",
+     "exVi": "Bạn uống gì?"
+    },
+    {
+     "id": "de-09-9",
+     "de": "möchten",
+     "vi": "muốn (lịch sự)",
+     "pic": "🙋",
+     "ex": "Was möchtest du?",
+     "exVi": "Bạn muốn gì?"
+    },
+    {
+     "id": "de-09-10",
+     "de": "mit",
+     "vi": "với, cùng",
+     "pic": "🤝",
+     "ex": "Ein Kaffee mit Zucker, bitte.",
+     "exVi": "Một cà phê có đường nhé."
+    }
+   ],
+   "small": [
+    {
+     "de": "einen",
+     "vi": "một (der, khi là tân ngữ)"
+    },
+    {
+     "de": "ohne",
+     "vi": "không có"
+    }
+   ],
+   "pattern": "möchten + einen / eine / ein",
+   "explain": "Thứ mình muốn, uống, mua là tân ngữ (Akkusativ). Chỉ giống đực đổi: ein → einen. Giống cái và trung giữ nguyên: eine, ein. ich möchte · du möchtest · er/sie möchte.",
+   "examples": [
+    {
+     "de": "Ich möchte einen Kaffee, bitte.",
+     "vi": "Cho tôi một ly cà phê."
+    },
+    {
+     "de": "Sie möchte ein Wasser.",
+     "vi": "Cô ấy muốn một ly nước."
+    },
+    {
+     "de": "Ich trinke Tee ohne Zucker.",
+     "vi": "Tôi uống trà không đường."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Ich möchte ___ Tee.",
+     "options": [
+      "einen",
+      "ein",
+      "eine"
+     ],
+     "vi": "Tôi muốn một ly trà.",
+     "why": "der Tee → einen"
+    },
+    {
+     "q": "Er möchte ___ Wasser.",
+     "options": [
+      "ein",
+      "einen",
+      "eine"
+     ],
+     "vi": "Anh ấy muốn một ly nước.",
+     "why": "das Wasser → ein"
+    },
+    {
+     "q": "Was ___ du?",
+     "options": [
+      "möchtest",
+      "möchte",
+      "möchten"
+     ],
+     "vi": "Bạn muốn gì?",
+     "why": "du → möchtest"
+    },
+    {
+     "q": "Ich trinke Kaffee ___ Milch und Zucker.",
+     "options": [
+      "mit",
+      "und",
+      "in"
+     ],
+     "vi": "Tôi uống cà phê với sữa và đường.",
+     "why": "mit = với"
+    },
+    {
+     "q": "Ich möchte ___ Kuchen und einen Tee.",
+     "options": [
+      "einen",
+      "eine",
+      "ein"
+     ],
+     "vi": "Tôi muốn một cái bánh và một ly trà.",
+     "why": "der Kuchen → einen"
+    }
+   ],
+   "mistakes": [
+    {
+     "before": "Ich möchte ",
+     "wrong": "ein",
+     "right": "einen",
+     "after": " Kaffee.",
+     "vi": "Tôi muốn một ly cà phê.",
+     "why": "der Kaffee → einen"
+    },
+    {
+     "before": "Was ",
+     "wrong": "trinkt",
+     "right": "trinkst",
+     "after": " du?",
+     "vi": "Bạn uống gì?",
+     "why": "du → -st"
+    }
+   ],
+   "talk": [
+    {
+     "who": "Kellner",
+     "de": "Guten Tag! Was möchtest du?",
+     "vi": "Xin chào! Bạn muốn dùng gì?"
+    },
+    {
+     "who": "Du",
+     "de": "Ich möchte einen Kaffee, bitte.",
+     "vi": "Cho tôi một ly cà phê.",
+     "wrong": [
+      "Ich trinke keine Milch.",
+      "Ich bin Studentin."
+     ]
+    },
+    {
+     "who": "Kellner",
+     "de": "Mit Milch und Zucker?",
+     "vi": "Có sữa và đường không ạ?"
+    },
+    {
+     "who": "Du",
+     "de": "Mit Milch, aber ohne Zucker.",
+     "vi": "Có sữa nhưng không đường.",
+     "wrong": [
+      "Ja, ich trinke Tee.",
+      "Nein, er ist teuer."
+     ]
+    },
+    {
+     "who": "Kellner",
+     "de": "Und einen Kuchen?",
+     "vi": "Và một cái bánh nhé?"
+    },
+    {
+     "who": "Du",
+     "de": "Ja, einen Kuchen, bitte.",
+     "vi": "Vâng, cho tôi một cái bánh.",
+     "wrong": [
+      "Nein, ohne Milch.",
+      "Ja, ich komme aus Vietnam."
+     ]
+    },
+    {
+     "who": "Kellner",
+     "de": "Hier, bitte!",
+     "vi": "Của chị đây ạ!"
+    },
+    {
+     "who": "Du",
+     "de": "Danke!",
+     "vi": "Cảm ơn!",
+     "wrong": [
+      "Tschüss!",
+      "Ja, gut."
+     ]
+    }
+   ],
+   "check": {
+    "q": "Cô ấy uống cà phê:",
+    "options": [
+     "có sữa, không đường",
+     "có đường, không sữa",
+     "không sữa, không đường"
+    ]
+   }
+  },
+  {
+   "n": 10,
+   "title": "Was isst du?",
+   "vi": "Đồ ăn",
+   "emoji": "🍞",
+   "place": "home",
+   "words": [
+    {
+     "id": "de-10-1",
+     "de": "das Brot",
+     "art": "das",
+     "plural": "Brote",
+     "vi": "bánh mì",
+     "pic": "🍞",
+     "ex": "Das Brot ist gut.",
+     "exVi": "Bánh mì ngon."
+    },
+    {
+     "id": "de-10-2",
+     "de": "der Reis",
+     "art": "der",
+     "vi": "cơm, gạo",
+     "pic": "🍚",
+     "ex": "Meine Familie isst Reis.",
+     "exVi": "Gia đình tôi ăn cơm."
+    },
+    {
+     "id": "de-10-3",
+     "de": "das Ei",
+     "art": "das",
+     "plural": "Eier",
+     "vi": "quả trứng",
+     "pic": "🥚",
+     "ex": "Ich esse ein Ei.",
+     "exVi": "Tôi ăn một quả trứng."
+    },
+    {
+     "id": "de-10-4",
+     "de": "das Fleisch",
+     "art": "das",
+     "vi": "thịt",
+     "pic": "🥩",
+     "ex": "Meine Schwester isst kein Fleisch.",
+     "exVi": "Chị tôi không ăn thịt."
+    },
+    {
+     "id": "de-10-5",
+     "de": "das Gemüse",
+     "art": "das",
+     "vi": "rau củ",
+     "pic": "🥦",
+     "ex": "Gemüse ist gut.",
+     "exVi": "Rau thì tốt."
+    },
+    {
+     "id": "de-10-6",
+     "de": "das Obst",
+     "art": "das",
+     "vi": "hoa quả",
+     "pic": "🍇",
+     "ex": "Das Kind isst Obst.",
+     "exVi": "Đứa trẻ ăn hoa quả."
+    },
+    {
+     "id": "de-10-7",
+     "de": "der Apfel",
+     "art": "der",
+     "plural": "Äpfel",
+     "vi": "quả táo",
+     "pic": "🍎",
+     "ex": "Ich möchte den Apfel.",
+     "exVi": "Tôi muốn quả táo đó."
+    },
+    {
+     "id": "de-10-8",
+     "de": "der Käse",
+     "art": "der",
+     "vi": "phô mai",
+     "pic": "🧀",
+     "ex": "Ich esse Brot mit Käse.",
+     "exVi": "Tôi ăn bánh mì với phô mai."
+    },
+    {
+     "id": "de-10-9",
+     "de": "essen",
+     "vi": "ăn",
+     "pic": "🍽️",
+     "ex": "Was isst du?",
+     "exVi": "Bạn ăn gì?"
+    },
+    {
+     "id": "de-10-10",
+     "de": "lecker",
+     "vi": "ngon",
+     "pic": "😋",
+     "ex": "Der Kuchen ist sehr lecker.",
+     "exVi": "Bánh rất ngon."
+    }
+   ],
+   "small": [
+    {
+     "de": "den",
+     "vi": "cái (der, khi là tân ngữ)"
+    },
+    {
+     "de": "keinen",
+     "vi": "không (der, khi là tân ngữ)"
+    }
+   ],
+   "pattern": "Akkusativ: der → den, ein → einen, kein → keinen",
+   "explain": "Sau essen, trinken, haben, möchten, chỉ giống đực đổi: der → den, kein → keinen. die và das giữ nguyên. essen chia: ich esse, du isst, er/sie isst.",
+   "examples": [
+    {
+     "de": "Ich esse den Apfel.",
+     "vi": "Tôi ăn quả táo."
+    },
+    {
+     "de": "Er isst keinen Käse.",
+     "vi": "Anh ấy không ăn phô mai."
+    },
+    {
+     "de": "Isst du Fleisch?",
+     "vi": "Bạn có ăn thịt không?"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Ich möchte ___ Apfel.",
+     "options": [
+      "den",
+      "der",
+      "das"
+     ],
+     "vi": "Tôi muốn quả táo đó.",
+     "why": "der Apfel → den"
+    },
+    {
+     "q": "Sie isst ___ Brot.",
+     "options": [
+      "das",
+      "den",
+      "der"
+     ],
+     "vi": "Cô ấy ăn bánh mì.",
+     "why": "das giữ nguyên"
+    },
+    {
+     "q": "Ich habe ___ Schlüssel.",
+     "options": [
+      "keinen",
+      "kein",
+      "keine"
+     ],
+     "vi": "Tôi không có chìa khóa.",
+     "why": "der Schlüssel → keinen"
+    },
+    {
+     "q": "___ du Obst?",
+     "options": [
+      "Isst",
+      "Esse",
+      "Essen"
+     ],
+     "vi": "Bạn có ăn hoa quả không?",
+     "why": "du → isst"
+    },
+    {
+     "q": "Er hat ___ Katze.",
+     "options": [
+      "keine",
+      "keinen",
+      "kein"
+     ],
+     "vi": "Anh ấy không có mèo.",
+     "why": "die giữ nguyên"
+    }
+   ],
+   "mistakes": [
+    {
+     "before": "Ich esse ",
+     "wrong": "der",
+     "right": "den",
+     "after": " Kuchen.",
+     "vi": "Tôi ăn cái bánh.",
+     "why": "der Kuchen → den"
+    },
+    {
+     "before": "Mein Vater ",
+     "wrong": "esst",
+     "right": "isst",
+     "after": " Reis.",
+     "vi": "Bố tôi ăn cơm.",
+     "why": "essen: er isst"
+    }
+   ],
+   "talk": [
+    {
+     "who": "Mutter",
+     "de": "Guten Morgen! Was möchtest du?",
+     "vi": "Chào buổi sáng! Con muốn ăn gì?"
+    },
+    {
+     "who": "Du",
+     "de": "Ich möchte Brot mit Käse.",
+     "vi": "Con muốn bánh mì với phô mai.",
+     "wrong": [
+      "Ich habe einen Bruder.",
+      "Ich trinke gut."
+     ]
+    },
+    {
+     "who": "Mutter",
+     "de": "Möchtest du ein Ei?",
+     "vi": "Con muốn một quả trứng không?"
+    },
+    {
+     "who": "Du",
+     "de": "Ja, bitte. Und einen Saft.",
+     "vi": "Vâng ạ. Và một ly nước ép.",
+     "wrong": [
+      "Nein, das ist mein Bruder.",
+      "Ja, ich bin alt."
+     ]
+    },
+    {
+     "who": "Mutter",
+     "de": "Hier ist ein Apfel.",
+     "vi": "Đây là một quả táo."
+    },
+    {
+     "who": "Du",
+     "de": "Danke! Der Apfel ist lecker.",
+     "vi": "Cảm ơn mẹ! Táo ngon quá.",
+     "wrong": [
+      "Danke! Die Uhr ist neu.",
+      "Der Hund isst Fleisch."
+     ]
+    }
+   ],
+   "check": {
+    "q": "Bữa sáng này không có:",
+    "options": [
+     "cơm",
+     "trứng",
+     "nước ép"
+    ]
+   }
+  },
+  {
+   "n": 11,
+   "title": "Im Supermarkt",
+   "vi": "Ở siêu thị",
+   "emoji": "🛒",
+   "place": "supermarket",
+   "words": [
+    {
+     "id": "de-11-1",
+     "de": "kaufen",
+     "vi": "mua",
+     "pic": "🛍️",
+     "ex": "Ich kaufe Obst und Gemüse.",
+     "exVi": "Tôi mua hoa quả và rau."
+    },
+    {
+     "id": "de-11-2",
+     "de": "kosten",
+     "vi": "có giá",
+     "pic": "🏷️",
+     "ex": "Was kostet das Brot?",
+     "exVi": "Bánh mì giá bao nhiêu?"
+    },
+    {
+     "id": "de-11-3",
+     "de": "brauchen",
+     "vi": "cần",
+     "pic": "📝",
+     "ex": "Wir brauchen Milch.",
+     "exVi": "Chúng tôi cần sữa."
+    },
+    {
+     "id": "de-11-4",
+     "de": "der Euro",
+     "art": "der",
+     "plural": "Euro",
+     "vi": "đồng euro",
+     "pic": "💶",
+     "ex": "Das kostet zwei Euro.",
+     "exVi": "Cái đó giá hai euro."
+    },
+    {
+     "id": "de-11-5",
+     "de": "das Geld",
+     "art": "das",
+     "vi": "tiền",
+     "pic": "💵",
+     "ex": "Ich habe kein Geld.",
+     "exVi": "Tôi không có tiền."
+    },
+    {
+     "id": "de-11-6",
+     "de": "die Kartoffel",
+     "art": "die",
+     "plural": "Kartoffeln",
+     "vi": "khoai tây",
+     "pic": "🥔",
+     "ex": "Die Kartoffeln sind billig.",
+     "exVi": "Khoai tây rẻ."
+    },
+    {
+     "id": "de-11-7",
+     "de": "die Tomate",
+     "art": "die",
+     "plural": "Tomaten",
+     "vi": "cà chua",
+     "pic": "🍅",
+     "ex": "Ich möchte vier Tomaten.",
+     "exVi": "Tôi muốn bốn quả cà chua."
+    },
+    {
+     "id": "de-11-8",
+     "de": "die Banane",
+     "art": "die",
+     "plural": "Bananen",
+     "vi": "quả chuối",
+     "pic": "🍌",
+     "ex": "Das Kind isst eine Banane.",
+     "exVi": "Đứa trẻ ăn một quả chuối."
+    },
+    {
+     "id": "de-11-9",
+     "de": "die Flasche",
+     "art": "die",
+     "plural": "Flaschen",
+     "vi": "cái chai",
+     "pic": "🍾",
+     "ex": "Ich kaufe eine Flasche Wasser.",
+     "exVi": "Tôi mua một chai nước."
+    },
+    {
+     "id": "de-11-10",
+     "de": "viel",
+     "vi": "nhiều",
+     "pic": "📦",
+     "ex": "Das ist viel Geld!",
+     "exVi": "Nhiều tiền quá!"
+    }
+   ],
+   "small": [
+    {
+     "de": "wir",
+     "vi": "chúng tôi, chúng ta"
+    },
+    {
+     "de": "Sie",
+     "vi": "ngài, ông, bà (lịch sự)"
+    },
+    {
+     "de": "wie viel",
+     "vi": "bao nhiêu"
+    }
+   ],
+   "pattern": "Số nhiều",
+   "explain": "Số nhiều không có một quy tắc chung: -e (Tische), -er (Bücher), -n/-en (Tomaten), -s (Handys) hoặc giữ nguyên (Lehrer). Nhiều từ đổi a, o, u thành ä, ö, ü. Mẹo: từ tận cùng -e thường thêm -n. Với wir và Sie, động từ giữ nguyên đuôi -en.",
+   "examples": [
+    {
+     "de": "Was kosten die Äpfel?",
+     "vi": "Táo giá bao nhiêu?"
+    },
+    {
+     "de": "Wir kaufen zwei Flaschen Saft.",
+     "vi": "Chúng tôi mua hai chai nước ép."
+    },
+    {
+     "de": "Was möchten Sie?",
+     "vi": "Ông muốn gì ạ?"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Ich möchte zwei ___.",
+     "options": [
+      "Bananen",
+      "Banane",
+      "Bananer"
+     ],
+     "vi": "Tôi muốn hai quả chuối.",
+     "why": "từ tận cùng -e → thêm -n"
+    },
+    {
+     "q": "Was ___ die Kartoffeln?",
+     "options": [
+      "kosten",
+      "kostet",
+      "kostest"
+     ],
+     "vi": "Khoai tây giá bao nhiêu?",
+     "why": "số nhiều → kosten"
+    },
+    {
+     "q": "Was ___ der Käse?",
+     "options": [
+      "kostet",
+      "kosten",
+      "koste"
+     ],
+     "vi": "Phô mai giá bao nhiêu?",
+     "why": "một thứ → kostet"
+    },
+    {
+     "q": "Ich habe drei ___.",
+     "options": [
+      "Bücher",
+      "Buch",
+      "Buche"
+     ],
+     "vi": "Tôi có ba quyển sách.",
+     "why": "das Buch → die Bücher"
+    },
+    {
+     "q": "Wir ___ Brot und Eier.",
+     "options": [
+      "brauchen",
+      "braucht",
+      "brauche"
+     ],
+     "vi": "Chúng tôi cần bánh mì và trứng.",
+     "why": "wir → -en"
+    }
+   ],
+   "mistakes": [
+    {
+     "before": "Ich kaufe vier ",
+     "wrong": "Tomate",
+     "right": "Tomaten",
+     "after": ".",
+     "vi": "Tôi mua bốn quả cà chua.",
+     "why": "số nhiều: Tomaten"
+    },
+    {
+     "before": "Was ",
+     "wrong": "kostet",
+     "right": "kosten",
+     "after": " die Bananen?",
+     "vi": "Chuối giá bao nhiêu?",
+     "why": "die Bananen là số nhiều → kosten"
+    }
+   ],
+   "talk": [
+    {
+     "who": "Herr Berg",
+     "de": "Guten Tag! Was möchten Sie?",
+     "vi": "Xin chào! Cô muốn mua gì?"
+    },
+    {
+     "who": "Du",
+     "de": "Ich möchte vier Tomaten, bitte.",
+     "vi": "Cho tôi bốn quả cà chua.",
+     "wrong": [
+      "Ich habe viel Geld.",
+      "Das kostet vier Euro."
+     ]
+    },
+    {
+     "who": "Herr Berg",
+     "de": "Brauchen Sie Kartoffeln? Sie sind sehr billig.",
+     "vi": "Cô có cần khoai tây không? Rẻ lắm."
+    },
+    {
+     "who": "Du",
+     "de": "Nein, danke. Was kosten die Äpfel?",
+     "vi": "Không, cảm ơn. Táo giá bao nhiêu ạ?",
+     "wrong": [
+      "Ja, ich bin Studentin.",
+      "Nein, das ist zu alt."
+     ]
+    },
+    {
+     "who": "Herr Berg",
+     "de": "Die Äpfel kosten drei Euro.",
+     "vi": "Táo ba euro."
+    },
+    {
+     "who": "Du",
+     "de": "Gut, ich kaufe die Äpfel.",
+     "vi": "Được, tôi mua táo.",
+     "wrong": [
+      "Gut, ich trinke einen Tee.",
+      "Nein, ich habe drei Kinder."
+     ]
+    },
+    {
+     "who": "Herr Berg",
+     "de": "Das sind fünf Euro, bitte.",
+     "vi": "Tất cả năm euro ạ."
+    }
+   ],
+   "check": {
+    "q": "Cô ấy không mua:",
+    "options": [
+     "khoai tây",
+     "cà chua",
+     "táo"
+    ]
+   }
+  },
+  {
+   "n": 12,
+   "title": "Farben und Kleidung",
+   "vi": "Màu sắc và quần áo",
+   "emoji": "👗",
+   "place": "supermarket",
+   "words": [
+    {
+     "id": "de-12-1",
+     "de": "rot",
+     "vi": "đỏ",
+     "pic": "🔴",
+     "ex": "Die Tomate ist rot.",
+     "exVi": "Quả cà chua đỏ."
+    },
+    {
+     "id": "de-12-2",
+     "de": "blau",
+     "vi": "xanh dương",
+     "pic": "🔵",
+     "ex": "Mein Stift ist blau.",
+     "exVi": "Bút của tôi màu xanh."
+    },
+    {
+     "id": "de-12-3",
+     "de": "grün",
+     "vi": "xanh lá",
+     "pic": "🟢",
+     "ex": "Der Baum ist grün.",
+     "exVi": "Cái cây xanh."
+    },
+    {
+     "id": "de-12-4",
+     "de": "gelb",
+     "vi": "vàng",
+     "pic": "🟡",
+     "ex": "Die Banane ist gelb.",
+     "exVi": "Quả chuối vàng."
+    },
+    {
+     "id": "de-12-5",
+     "de": "schwarz",
+     "vi": "đen",
+     "pic": "⚫",
+     "ex": "Meine Katze ist schwarz.",
+     "exVi": "Con mèo của tôi màu đen."
+    },
+    {
+     "id": "de-12-6",
+     "de": "weiß",
+     "vi": "trắng",
+     "pic": "⚪",
+     "ex": "Die Milch ist weiß.",
+     "exVi": "Sữa màu trắng."
+    },
+    {
+     "id": "de-12-7",
+     "de": "die Jacke",
+     "art": "die",
+     "plural": "Jacken",
+     "vi": "áo khoác",
+     "pic": "🧥",
+     "ex": "Die Jacke ist sehr teuer.",
+     "exVi": "Áo khoác rất đắt."
+    },
+    {
+     "id": "de-12-8",
+     "de": "die Hose",
+     "art": "die",
+     "plural": "Hosen",
+     "vi": "cái quần",
+     "pic": "👖",
+     "ex": "Ich brauche eine Hose.",
+     "exVi": "Tôi cần một cái quần."
+    },
+    {
+     "id": "de-12-9",
+     "de": "der Schuh",
+     "art": "der",
+     "plural": "Schuhe",
+     "vi": "chiếc giày",
+     "pic": "👟",
+     "ex": "Die Schuhe sind zu klein.",
+     "exVi": "Đôi giày chật quá."
+    },
+    {
+     "id": "de-12-10",
+     "de": "das Kleid",
+     "art": "das",
+     "plural": "Kleider",
+     "vi": "váy liền",
+     "pic": "👗",
+     "ex": "Das Kleid ist schön.",
+     "exVi": "Cái váy đẹp."
+    }
+   ],
+   "small": [
+    {
+     "de": "finden",
+     "vi": "thấy (là)"
+    },
+    {
+     "de": "ihn",
+     "vi": "nó, anh ấy (tân ngữ)"
+    }
+   ],
+   "pattern": "Ich finde … schön",
+   "explain": "finden + vật (Akkusativ) + tính từ = thấy cái gì thế nào. Tính từ đứng cuối, không đổi đuôi: Ich finde den Stuhl gut. Hỏi ý kiến: Wie findest du …? Nói lại vật giống đực bằng ihn, giống cái bằng sie, giống trung bằng es.",
+   "examples": [
+    {
+     "de": "Wie findest du die Jacke?",
+     "vi": "Bạn thấy cái áo khoác thế nào?"
+    },
+    {
+     "de": "Ich finde sie zu teuer.",
+     "vi": "Tôi thấy nó đắt quá."
+    },
+    {
+     "de": "Er findet das Kleid schön.",
+     "vi": "Anh ấy thấy cái váy đẹp."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wie ___ du die Schuhe?",
+     "options": [
+      "findest",
+      "finde",
+      "finden"
+     ],
+     "vi": "Bạn thấy đôi giày thế nào?",
+     "why": "du → findest"
+    },
+    {
+     "q": "Die Hose? Ich finde ___ gut.",
+     "options": [
+      "sie",
+      "ihn",
+      "es"
+     ],
+     "vi": "Cái quần à? Tôi thấy nó đẹp.",
+     "why": "die Hose → sie"
+    },
+    {
+     "q": "Der Stuhl? Ich finde ___ schön.",
+     "options": [
+      "ihn",
+      "er",
+      "es"
+     ],
+     "vi": "Cái ghế à? Tôi thấy nó đẹp.",
+     "why": "der, tân ngữ → ihn"
+    },
+    {
+     "q": "Das Kleid? Ich finde ___ zu groß.",
+     "options": [
+      "es",
+      "ihn",
+      "sie"
+     ],
+     "vi": "Cái váy à? Tôi thấy nó rộng quá.",
+     "why": "das Kleid → es"
+    },
+    {
+     "q": "Die Banane ist ___.",
+     "options": [
+      "gelb",
+      "blau",
+      "schwarz"
+     ],
+     "vi": "Quả chuối màu vàng.",
+     "why": "gelb = vàng"
+    }
+   ],
+   "mistakes": [
+    {
+     "before": "Der Tisch? Ich finde ",
+     "wrong": "er",
+     "right": "ihn",
+     "after": " gut.",
+     "vi": "Cái bàn à? Tôi thấy nó tốt.",
+     "why": "tân ngữ của er là ihn"
+    },
+    {
+     "before": "Wie ",
+     "wrong": "findet",
+     "right": "findest",
+     "after": " du das Kleid?",
+     "vi": "Bạn thấy cái váy thế nào?",
+     "why": "du → findest"
+    }
+   ],
+   "talk": [
+    {
+     "who": "Anna",
+     "de": "Wie findest du das Kleid?",
+     "vi": "Bạn thấy cái váy này thế nào?"
+    },
+    {
+     "who": "Du",
+     "de": "Ich finde es sehr schön.",
+     "vi": "Mình thấy nó rất đẹp.",
+     "wrong": [
+      "Ich finde ihn sehr gut.",
+      "Ich kaufe keinen Käse."
+     ]
+    },
+    {
+     "who": "Anna",
+     "de": "Ja, aber ich möchte kein Kleid. Ich brauche eine Jacke.",
+     "vi": "Ừ, nhưng mình không muốn váy. Mình cần áo khoác."
+    },
+    {
+     "who": "Du",
+     "de": "Hier ist eine Jacke. Sie ist blau.",
+     "vi": "Đây có một cái áo khoác. Nó màu xanh.",
+     "wrong": [
+      "Hier ist ein Kleid. Es ist rot.",
+      "Hier ist eine Hose. Sie ist grün."
+     ]
+    },
+    {
+     "who": "Anna",
+     "de": "Sie kostet zwanzig Euro. Das ist billig!",
+     "vi": "Có hai mươi euro. Rẻ quá!"
+    },
+    {
+     "who": "Du",
+     "de": "Ja, aber sie ist zu groß.",
+     "vi": "Ừ, nhưng nó rộng quá.",
+     "wrong": [
+      "Ja, er ist zu teuer.",
+      "Nein, ich möchte ein Kleid."
+     ]
+    },
+    {
+     "who": "Anna",
+     "de": "Nein, ich finde sie gut. Ich kaufe sie!",
+     "vi": "Không, mình thấy đẹp mà. Mình mua!"
+    }
+   ],
+   "check": {
+    "q": "Anna mua:",
+    "options": [
+     "áo khoác xanh",
+     "váy",
+     "quần đen"
+    ]
+   }
+  },
+  {
+   "n": 13,
+   "title": "Wie spät ist es?",
+   "vi": "Mấy giờ rồi?",
+   "emoji": "🕒",
+   "place": "class",
+   "words": [
+    {
+     "id": "de-13-1",
+     "de": "spät",
+     "vi": "muộn",
+     "pic": "🌙",
+     "ex": "Es ist sehr spät.",
+     "exVi": "Muộn lắm rồi."
+    },
+    {
+     "id": "de-13-2",
+     "de": "früh",
+     "vi": "sớm",
+     "pic": "🐓",
+     "ex": "Es ist zu früh!",
+     "exVi": "Sớm quá!"
+    },
+    {
+     "id": "de-13-3",
+     "de": "die Stunde",
+     "art": "die",
+     "plural": "Stunden",
+     "vi": "giờ, tiếng",
+     "pic": "⏳",
+     "ex": "Ich lerne eine Stunde Deutsch.",
+     "exVi": "Tôi học tiếng Đức một tiếng."
+    },
+    {
+     "id": "de-13-4",
+     "de": "die Minute",
+     "art": "die",
+     "plural": "Minuten",
+     "vi": "phút",
+     "pic": "⏱️",
+     "ex": "Ich brauche fünf Minuten.",
+     "exVi": "Tôi cần năm phút."
+    },
+    {
+     "id": "de-13-5",
+     "de": "halb",
+     "vi": "rưỡi (kém nửa tiếng)",
+     "pic": "🕜",
+     "ex": "Es ist halb zwei.",
+     "exVi": "Một giờ rưỡi rồi."
+    },
+    {
+     "id": "de-13-6",
+     "de": "das Viertel",
+     "art": "das",
+     "plural": "Viertel",
+     "vi": "một khắc (15 phút)",
+     "pic": "🕒",
+     "ex": "Es ist Viertel nach drei.",
+     "exVi": "Ba giờ mười lăm."
+    },
+    {
+     "id": "de-13-7",
+     "de": "der Film",
+     "art": "der",
+     "plural": "Filme",
+     "vi": "bộ phim",
+     "pic": "🎬",
+     "ex": "Der Film ist sehr gut.",
+     "exVi": "Bộ phim rất hay."
+    },
+    {
+     "id": "de-13-8",
+     "de": "der Kurs",
+     "art": "der",
+     "plural": "Kurse",
+     "vi": "lớp, khóa học",
+     "pic": "🏫",
+     "ex": "Mein Kurs ist um acht Uhr.",
+     "exVi": "Lớp tôi lúc tám giờ."
+    },
+    {
+     "id": "de-13-9",
+     "de": "die Zeit",
+     "art": "die",
+     "plural": "Zeiten",
+     "vi": "thời gian",
+     "pic": "⌛",
+     "ex": "Hast du Zeit?",
+     "exVi": "Bạn có thời gian không?"
+    },
+    {
+     "id": "de-13-10",
+     "de": "jetzt",
+     "vi": "bây giờ",
+     "pic": "👉",
+     "ex": "Ich habe jetzt keine Zeit.",
+     "exVi": "Bây giờ tôi không có thời gian."
+    }
+   ],
+   "small": [
+    {
+     "de": "vor",
+     "vi": "kém, trước"
+    },
+    {
+     "de": "nach",
+     "vi": "hơn, sau"
+    },
+    {
+     "de": "um",
+     "vi": "vào lúc"
+    },
+    {
+     "de": "wann",
+     "vi": "khi nào"
+    },
+    {
+     "de": "Uhr",
+     "vi": "giờ (đọc giờ)"
+    }
+   ],
+   "pattern": "nach · vor · halb",
+   "explain": "Giờ hơn: Viertel nach drei (3:15), zehn nach drei (3:10). Giờ kém: Viertel vor drei (2:45). Cẩn thận: halb drei là 2:30 (nửa đường tới 3), không phải 3:30. Lúc mấy giờ: um + giờ.",
+   "examples": [
+    {
+     "de": "Wie spät ist es? – Es ist halb drei.",
+     "vi": "Mấy giờ rồi? – Hai rưỡi."
+    },
+    {
+     "de": "Der Film ist um acht Uhr.",
+     "vi": "Phim lúc tám giờ."
+    },
+    {
+     "de": "Wann ist dein Kurs?",
+     "vi": "Lớp của bạn lúc nào?"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "2:30 = Es ist ___.",
+     "options": [
+      "halb drei",
+      "halb zwei",
+      "drei nach zwei"
+     ],
+     "vi": "hai rưỡi",
+     "why": "halb + giờ sắp tới"
+    },
+    {
+     "q": "3:15 = Es ist Viertel ___ drei.",
+     "options": [
+      "nach",
+      "vor",
+      "um"
+     ],
+     "vi": "ba giờ mười lăm",
+     "why": "hơn → nach"
+    },
+    {
+     "q": "6:45 = Es ist Viertel vor ___.",
+     "options": [
+      "sieben",
+      "sechs",
+      "acht"
+     ],
+     "vi": "bảy giờ kém mười lăm",
+     "why": "kém 15 phút là 7 giờ"
+    },
+    {
+     "q": "Mein Kurs ist ___ neun Uhr.",
+     "options": [
+      "um",
+      "in",
+      "vor"
+     ],
+     "vi": "Lớp tôi lúc chín giờ.",
+     "why": "lúc mấy giờ: um"
+    },
+    {
+     "q": "___ ist der Film? – Um acht Uhr.",
+     "options": [
+      "Wann",
+      "Wo",
+      "Wer"
+     ],
+     "vi": "Phim lúc nào? – Lúc tám giờ.",
+     "why": "hỏi thời gian: wann"
+    }
+   ],
+   "mistakes": [
+    {
+     "before": "7:30 = Es ist halb ",
+     "wrong": "sieben",
+     "right": "acht",
+     "after": ".",
+     "vi": "bảy rưỡi",
+     "why": "7:30 là nửa đường tới 8"
+    },
+    {
+     "before": "Der Kurs ist ",
+     "wrong": "in",
+     "right": "um",
+     "after": " zehn Uhr.",
+     "vi": "Lớp học lúc mười giờ.",
+     "why": "giờ → um"
+    }
+   ],
+   "talk": [
+    {
+     "who": "Max",
+     "de": "Hallo Lan! Hast du Zeit?",
+     "vi": "Chào Lan! Bạn có thời gian không?"
+    },
+    {
+     "who": "Du",
+     "de": "Wie spät ist es?",
+     "vi": "Mấy giờ rồi?",
+     "wrong": [
+      "Wie alt bist du?",
+      "Was kostet das?"
+     ]
+    },
+    {
+     "who": "Max",
+     "de": "Es ist halb sieben. Der Film ist um acht Uhr.",
+     "vi": "Sáu rưỡi. Phim lúc tám giờ."
+    },
+    {
+     "who": "Du",
+     "de": "Mein Kurs ist um sieben Uhr.",
+     "vi": "Lớp mình lúc bảy giờ.",
+     "wrong": [
+      "Mein Kurs ist gut.",
+      "Ich habe zwei Kurse."
+     ]
+    },
+    {
+     "who": "Max",
+     "de": "Wann hast du Zeit?",
+     "vi": "Khi nào bạn rảnh?"
+    },
+    {
+     "who": "Du",
+     "de": "Um Viertel nach acht.",
+     "vi": "Lúc tám giờ mười lăm.",
+     "wrong": [
+      "Fünf Minuten.",
+      "Es ist halb sieben."
+     ]
+    },
+    {
+     "who": "Max",
+     "de": "Das ist zu spät!",
+     "vi": "Thế thì muộn quá!"
+    }
+   ],
+   "check": {
+    "q": "Vì sao Lan không xem được phim?",
+    "options": [
+     "Lan có lớp học",
+     "Lan mệt",
+     "Lan không có tiền"
+    ]
+   }
+  },
+  {
+   "n": 14,
+   "title": "Die Woche",
+   "vi": "Các ngày trong tuần",
+   "emoji": "📅",
+   "place": "class",
+   "words": [
+    {
+     "id": "de-14-1",
+     "de": "der Montag",
+     "art": "der",
+     "vi": "thứ hai",
+     "pic": "1️⃣",
+     "ex": "Am Montag habe ich Deutsch.",
+     "exVi": "Thứ hai tôi có tiếng Đức."
+    },
+    {
+     "id": "de-14-2",
+     "de": "der Dienstag",
+     "art": "der",
+     "vi": "thứ ba",
+     "pic": "2️⃣",
+     "ex": "Am Dienstag lerne ich Englisch.",
+     "exVi": "Thứ ba tôi học tiếng Anh."
+    },
+    {
+     "id": "de-14-3",
+     "de": "der Mittwoch",
+     "art": "der",
+     "vi": "thứ tư",
+     "pic": "3️⃣",
+     "ex": "Am Mittwoch hat er Zeit.",
+     "exVi": "Thứ tư anh ấy rảnh."
+    },
+    {
+     "id": "de-14-4",
+     "de": "der Donnerstag",
+     "art": "der",
+     "vi": "thứ năm",
+     "pic": "4️⃣",
+     "ex": "Der Kurs ist am Donnerstag.",
+     "exVi": "Lớp học vào thứ năm."
+    },
+    {
+     "id": "de-14-5",
+     "de": "der Freitag",
+     "art": "der",
+     "vi": "thứ sáu",
+     "pic": "5️⃣",
+     "ex": "Am Freitag kommt mein Freund.",
+     "exVi": "Thứ sáu bạn tôi đến."
+    },
+    {
+     "id": "de-14-6",
+     "de": "der Samstag",
+     "art": "der",
+     "vi": "thứ bảy",
+     "pic": "6️⃣",
+     "ex": "Am Samstag kaufe ich Obst.",
+     "exVi": "Thứ bảy tôi mua hoa quả."
+    },
+    {
+     "id": "de-14-7",
+     "de": "der Sonntag",
+     "art": "der",
+     "vi": "chủ nhật",
+     "pic": "7️⃣",
+     "ex": "Am Sonntag essen wir Kuchen.",
+     "exVi": "Chủ nhật chúng tôi ăn bánh."
+    },
+    {
+     "id": "de-14-8",
+     "de": "heute",
+     "vi": "hôm nay",
+     "pic": "📍",
+     "ex": "Heute ist Montag.",
+     "exVi": "Hôm nay là thứ hai."
+    },
+    {
+     "id": "de-14-9",
+     "de": "morgen",
+     "vi": "ngày mai",
+     "pic": "➡️",
+     "ex": "Morgen habe ich keine Zeit.",
+     "exVi": "Ngày mai tôi không rảnh."
+    },
+    {
+     "id": "de-14-10",
+     "de": "die Woche",
+     "art": "die",
+     "plural": "Wochen",
+     "vi": "tuần",
+     "pic": "🗓️",
+     "ex": "Die Woche hat sieben Tage.",
+     "exVi": "Một tuần có bảy ngày."
+    }
+   ],
+   "small": [
+    {
+     "de": "am",
+     "vi": "vào (ngày)"
+    },
+    {
+     "de": "der Tag",
+     "vi": "ngày"
+    }
+   ],
+   "pattern": "Động từ luôn đứng thứ 2",
+   "explain": "Đưa thời gian lên đầu thì chủ ngữ phải ra sau động từ: Ich lerne heute → Heute lerne ich. Vào ngày nào: am + thứ.",
+   "examples": [
+    {
+     "de": "Heute lerne ich Deutsch.",
+     "vi": "Hôm nay tôi học tiếng Đức."
+    },
+    {
+     "de": "Am Samstag habe ich Zeit.",
+     "vi": "Thứ bảy tôi rảnh."
+    },
+    {
+     "de": "Morgen kommt Anna.",
+     "vi": "Ngày mai Anna đến."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Heute ___ Deutsch.",
+     "options": [
+      "lerne ich",
+      "ich lerne",
+      "lernen ich"
+     ],
+     "vi": "Hôm nay tôi học tiếng Đức.",
+     "why": "động từ đứng thứ 2"
+    },
+    {
+     "q": "___ Montag habe ich Zeit.",
+     "options": [
+      "Am",
+      "Um",
+      "In"
+     ],
+     "vi": "Thứ hai tôi rảnh.",
+     "why": "ngày → am"
+    },
+    {
+     "q": "Am Freitag ___ meine Oma.",
+     "options": [
+      "kommt",
+      "kommen",
+      "komme"
+     ],
+     "vi": "Thứ sáu bà tôi đến.",
+     "why": "meine Oma = sie → -t"
+    },
+    {
+     "q": "Heute ist Dienstag. Morgen ist ___.",
+     "options": [
+      "Mittwoch",
+      "Montag",
+      "Sonntag"
+     ],
+     "vi": "Hôm nay thứ ba. Mai là thứ tư.",
+     "why": "sau Dienstag là Mittwoch"
+    },
+    {
+     "q": "Morgen ___ keine Zeit.",
+     "options": [
+      "habe ich",
+      "ich habe",
+      "hat ich"
+     ],
+     "vi": "Ngày mai tôi không rảnh.",
+     "why": "động từ thứ 2, ich → habe"
+    }
+   ],
+   "mistakes": [
+    {
+     "before": "",
+     "wrong": "Um",
+     "right": "Am",
+     "after": " Sonntag esse ich Fisch.",
+     "vi": "Chủ nhật tôi ăn cá.",
+     "why": "ngày dùng am, giờ dùng um"
+    },
+    {
+     "before": "Heute ",
+     "wrong": "trinken",
+     "right": "trinke",
+     "after": " ich keinen Kaffee.",
+     "vi": "Hôm nay tôi không uống cà phê.",
+     "why": "ich → -e dù đứng sau động từ"
+    }
+   ],
+   "talk": [
+    {
+     "who": "Anna",
+     "de": "Hast du heute Zeit?",
+     "vi": "Hôm nay bạn rảnh không?"
+    },
+    {
+     "who": "Du",
+     "de": "Nein, heute lerne ich Deutsch.",
+     "vi": "Không, hôm nay mình học tiếng Đức.",
+     "wrong": [
+      "Nein, morgen ist Freitag.",
+      "Ja, heute ist Montag."
+     ]
+    },
+    {
+     "who": "Anna",
+     "de": "Und am Samstag?",
+     "vi": "Còn thứ bảy?"
+    },
+    {
+     "who": "Du",
+     "de": "Am Samstag habe ich Zeit.",
+     "vi": "Thứ bảy mình rảnh.",
+     "wrong": [
+      "Heute ist Samstag.",
+      "Am Samstag habe ich keine Uhr."
+     ]
+    },
+    {
+     "who": "Anna",
+     "de": "Gut! Trinken wir einen Kaffee?",
+     "vi": "Tốt! Mình đi uống cà phê nhé?"
+    },
+    {
+     "who": "Du",
+     "de": "Ja! Wann?",
+     "vi": "Ừ! Mấy giờ?",
+     "wrong": [
+      "Ja! Wo wohnst du?",
+      "Nein, ich esse keinen Kuchen."
+     ]
+    },
+    {
+     "who": "Anna",
+     "de": "Um halb drei.",
+     "vi": "Hai rưỡi nhé."
+    }
+   ],
+   "check": {
+    "q": "Họ gặp nhau lúc nào?",
+    "options": [
+     "thứ bảy, 2:30",
+     "thứ bảy, 3:30",
+     "hôm nay, 2:30"
+    ]
+   }
+  },
+  {
+   "n": 15,
+   "title": "Mein Tag",
+   "vi": "Một ngày của tôi",
+   "emoji": "🌞",
+   "place": "home",
+   "words": [
+    {
+     "id": "de-15-1",
+     "de": "aufstehen",
+     "vi": "dậy",
+     "pic": "🛌",
+     "ex": "Ich stehe um sechs Uhr auf.",
+     "exVi": "Tôi dậy lúc sáu giờ."
+    },
+    {
+     "id": "de-15-2",
+     "de": "frühstücken",
+     "vi": "ăn sáng",
+     "pic": "🥣",
+     "ex": "Wir frühstücken um sieben Uhr.",
+     "exVi": "Chúng tôi ăn sáng lúc bảy giờ."
+    },
+    {
+     "id": "de-15-3",
+     "de": "arbeiten",
+     "vi": "làm việc",
+     "pic": "💼",
+     "ex": "Mein Vater arbeitet viel.",
+     "exVi": "Bố tôi làm việc nhiều."
+    },
+    {
+     "id": "de-15-4",
+     "de": "schlafen",
+     "vi": "ngủ",
+     "pic": "😴",
+     "ex": "Das Kind schläft jetzt.",
+     "exVi": "Đứa trẻ đang ngủ."
+    },
+    {
+     "id": "de-15-5",
+     "de": "einkaufen",
+     "vi": "đi chợ, mua sắm",
+     "pic": "🛒",
+     "ex": "Ich kaufe am Samstag ein.",
+     "exVi": "Thứ bảy tôi đi chợ."
+    },
+    {
+     "id": "de-15-6",
+     "de": "fernsehen",
+     "vi": "xem ti-vi",
+     "pic": "📺",
+     "ex": "Am Abend sehe ich fern.",
+     "exVi": "Buổi tối tôi xem ti-vi."
+    },
+    {
+     "id": "de-15-7",
+     "de": "der Morgen",
+     "art": "der",
+     "vi": "buổi sáng",
+     "pic": "🌅",
+     "ex": "Am Morgen trinke ich Tee.",
+     "exVi": "Buổi sáng tôi uống trà."
+    },
+    {
+     "id": "de-15-8",
+     "de": "der Abend",
+     "art": "der",
+     "plural": "Abende",
+     "vi": "buổi tối",
+     "pic": "🌇",
+     "ex": "Am Abend lerne ich.",
+     "exVi": "Buổi tối tôi học."
+    },
+    {
+     "id": "de-15-9",
+     "de": "die Nacht",
+     "art": "die",
+     "plural": "Nächte",
+     "vi": "đêm",
+     "pic": "🌃",
+     "ex": "Gute Nacht, Mama!",
+     "exVi": "Chúc mẹ ngủ ngon!"
+    },
+    {
+     "id": "de-15-10",
+     "de": "dann",
+     "vi": "rồi, sau đó",
+     "pic": "⏭️",
+     "ex": "Ich esse, dann schlafe ich.",
+     "exVi": "Tôi ăn, rồi tôi ngủ."
+    }
+   ],
+   "small": [
+    {
+     "de": "der Mittag",
+     "vi": "buổi trưa"
+    }
+   ],
+   "pattern": "Động từ tách: auf",
+   "explain": "stehen → ich stehe … auf | Một số động từ có đầu tách rời (auf-, ein-, fern-…). Khi chia, đầu này nhảy xuống cuối câu: aufstehen → Ich stehe um sechs Uhr auf. einkaufen → Ich kaufe heute ein. Từ điển ghi liền.",
+   "examples": [
+    {
+     "de": "Wann stehst du auf?",
+     "vi": "Mấy giờ bạn dậy?"
+    },
+    {
+     "de": "Er kauft am Freitag ein.",
+     "vi": "Anh ấy đi chợ vào thứ sáu."
+    },
+    {
+     "de": "Am Abend sehen wir fern.",
+     "vi": "Buổi tối chúng tôi xem ti-vi."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Ich stehe um sieben Uhr ___.",
+     "options": [
+      "auf",
+      "ein",
+      "fern"
+     ],
+     "vi": "Tôi dậy lúc bảy giờ.",
+     "why": "aufstehen → … auf"
+    },
+    {
+     "q": "Wir kaufen am Samstag ___.",
+     "options": [
+      "ein",
+      "auf",
+      "fern"
+     ],
+     "vi": "Thứ bảy chúng tôi đi chợ.",
+     "why": "einkaufen → … ein"
+    },
+    {
+     "q": "Wann ___ du auf?",
+     "options": [
+      "stehst",
+      "stehe",
+      "aufstehst"
+     ],
+     "vi": "Mấy giờ bạn dậy?",
+     "why": "chỉ chia phần động từ, auf ở cuối"
+    },
+    {
+     "q": "Mein Bruder ___ viel.",
+     "options": [
+      "schläft",
+      "schlaft",
+      "schlafen"
+     ],
+     "vi": "Em trai tôi ngủ nhiều.",
+     "why": "schlafen: er schläft"
+    },
+    {
+     "q": "Am Abend sieht er ___.",
+     "options": [
+      "fern",
+      "auf",
+      "ein"
+     ],
+     "vi": "Buổi tối anh ấy xem ti-vi.",
+     "why": "fernsehen → … fern"
+    }
+   ],
+   "mistakes": [
+    {
+     "before": "Ich ",
+     "wrong": "aufstehe",
+     "right": "stehe",
+     "after": " um acht Uhr auf.",
+     "vi": "Tôi dậy lúc tám giờ.",
+     "why": "đầu auf- tách ra cuối câu"
+    },
+    {
+     "before": "Sie ",
+     "wrong": "arbeitst",
+     "right": "arbeitet",
+     "after": " am Montag.",
+     "vi": "Cô ấy làm việc vào thứ hai.",
+     "why": "arbeiten: er/sie arbeitet"
+    }
+   ],
+   "talk": [
+    {
+     "who": "Max",
+     "de": "Wann stehst du auf?",
+     "vi": "Bạn dậy lúc mấy giờ?"
+    },
+    {
+     "who": "Du",
+     "de": "Ich stehe um sechs Uhr auf.",
+     "vi": "Mình dậy lúc sáu giờ.",
+     "wrong": [
+      "Ich schlafe acht Stunden.",
+      "Ich sehe um sechs Uhr fern."
+     ]
+    },
+    {
+     "who": "Max",
+     "de": "Das ist früh! Frühstückst du dann?",
+     "vi": "Sớm thế! Rồi bạn ăn sáng à?"
+    },
+    {
+     "who": "Du",
+     "de": "Ja, ich esse Brot und trinke Tee.",
+     "vi": "Ừ, mình ăn bánh mì và uống trà.",
+     "wrong": [
+      "Nein, ich arbeite am Abend.",
+      "Ja, ich kaufe Brot ein."
+     ]
+    },
+    {
+     "who": "Max",
+     "de": "Und am Abend?",
+     "vi": "Còn buổi tối?"
+    },
+    {
+     "who": "Du",
+     "de": "Am Abend lerne ich, dann schlafe ich.",
+     "vi": "Buổi tối mình học, rồi ngủ.",
+     "wrong": [
+      "Am Morgen trinke ich Tee.",
+      "Der Abend ist schön."
+     ]
+    },
+    {
+     "who": "Max",
+     "de": "Ich sehe am Abend fern. Gute Nacht, Lan!",
+     "vi": "Buổi tối mình xem ti-vi. Ngủ ngon nhé, Lan!"
+    }
+   ],
+   "check": {
+    "q": "Buổi tối Lan làm gì?",
+    "options": [
+     "học",
+     "xem ti-vi",
+     "đi chợ"
+    ]
+   }
+  },
+  {
+   "n": 16,
+   "title": "Hobbys",
+   "vi": "Sở thích",
+   "emoji": "⚽",
+   "place": "park",
+   "words": [
+    {
+     "id": "de-16-1",
+     "de": "spielen",
+     "vi": "chơi",
+     "pic": "🎲",
+     "ex": "Die Kinder spielen Fußball.",
+     "exVi": "Bọn trẻ chơi bóng đá."
+    },
+    {
+     "id": "de-16-2",
+     "de": "lesen",
+     "vi": "đọc",
+     "pic": "📚",
+     "ex": "Meine Schwester liest viel.",
+     "exVi": "Chị tôi đọc nhiều."
+    },
+    {
+     "id": "de-16-3",
+     "de": "hören",
+     "vi": "nghe",
+     "pic": "🎧",
+     "ex": "Ich höre am Abend Musik.",
+     "exVi": "Buổi tối tôi nghe nhạc."
+    },
+    {
+     "id": "de-16-4",
+     "de": "schwimmen",
+     "vi": "bơi",
+     "pic": "🏊",
+     "ex": "Der Fisch schwimmt.",
+     "exVi": "Con cá bơi."
+    },
+    {
+     "id": "de-16-5",
+     "de": "kochen",
+     "vi": "nấu ăn",
+     "pic": "🍳",
+     "ex": "Mein Vater kocht heute.",
+     "exVi": "Hôm nay bố tôi nấu ăn."
+    },
+    {
+     "id": "de-16-6",
+     "de": "fahren",
+     "vi": "đi (xe)",
+     "pic": "🚗",
+     "ex": "Er fährt morgen nach Berlin.",
+     "exVi": "Mai anh ấy đi Berlin."
+    },
+    {
+     "id": "de-16-7",
+     "de": "die Musik",
+     "art": "die",
+     "vi": "âm nhạc",
+     "pic": "🎵",
+     "ex": "Die Musik ist schön.",
+     "exVi": "Nhạc hay."
+    },
+    {
+     "id": "de-16-8",
+     "de": "der Fußball",
+     "art": "der",
+     "vi": "bóng đá",
+     "pic": "⚽",
+     "ex": "Fußball ist mein Hobby.",
+     "exVi": "Bóng đá là sở thích của tôi."
+    },
+    {
+     "id": "de-16-9",
+     "de": "das Hobby",
+     "art": "das",
+     "plural": "Hobbys",
+     "vi": "sở thích",
+     "pic": "🎨",
+     "ex": "Was ist dein Hobby?",
+     "exVi": "Sở thích của bạn là gì?"
+    },
+    {
+     "id": "de-16-10",
+     "de": "gern",
+     "vi": "thích (làm gì)",
+     "pic": "💚",
+     "ex": "Ich lese gern.",
+     "exVi": "Tôi thích đọc sách."
+    }
+   ],
+   "small": [
+    {
+     "de": "auch",
+     "vi": "cũng"
+    }
+   ],
+   "pattern": "gern · a → ä, e → ie",
+   "explain": "Thích làm gì: động từ + gern (Ich schwimme gern). Không thích: nicht gern. Một số động từ đổi nguyên âm ở du và er/sie: fahren → du fährst, er fährt; lesen → du liest, er liest.",
+   "examples": [
+    {
+     "de": "Ich spiele gern Fußball.",
+     "vi": "Tôi thích chơi bóng đá."
+    },
+    {
+     "de": "Was liest du gern?",
+     "vi": "Bạn thích đọc gì?"
+    },
+    {
+     "de": "Sie kocht nicht gern.",
+     "vi": "Cô ấy không thích nấu ăn."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Ich höre ___ Musik.",
+     "options": [
+      "gern",
+      "gut",
+      "sehr"
+     ],
+     "vi": "Tôi thích nghe nhạc.",
+     "why": "thích làm gì → gern"
+    },
+    {
+     "q": "Er ___ ein Buch.",
+     "options": [
+      "liest",
+      "lest",
+      "lese"
+     ],
+     "vi": "Anh ấy đọc một quyển sách.",
+     "why": "lesen: er liest"
+    },
+    {
+     "q": "___ du nach München?",
+     "options": [
+      "Fährst",
+      "Fahrst",
+      "Fahre"
+     ],
+     "vi": "Bạn đi München à?",
+     "why": "fahren: du fährst"
+    },
+    {
+     "q": "Sie schwimmt ___ gern.",
+     "options": [
+      "nicht",
+      "kein",
+      "nein"
+     ],
+     "vi": "Cô ấy không thích bơi.",
+     "why": "không thích → nicht gern"
+    },
+    {
+     "q": "Die Kinder ___ Fußball.",
+     "options": [
+      "spielen",
+      "spielt",
+      "spielst"
+     ],
+     "vi": "Bọn trẻ chơi bóng đá.",
+     "why": "số nhiều → -en"
+    }
+   ],
+   "mistakes": [
+    {
+     "before": "Mein Bruder ",
+     "wrong": "fahrt",
+     "right": "fährt",
+     "after": " gern.",
+     "vi": "Anh tôi thích lái xe.",
+     "why": "er fährt"
+    },
+    {
+     "before": "Ich ",
+     "wrong": "gern lese",
+     "right": "lese gern",
+     "after": ".",
+     "vi": "Tôi thích đọc sách.",
+     "why": "gern đứng sau động từ"
+    }
+   ],
+   "talk": [
+    {
+     "who": "Max",
+     "de": "Was ist dein Hobby, Lan?",
+     "vi": "Sở thích của bạn là gì, Lan?"
+    },
+    {
+     "who": "Du",
+     "de": "Ich lese gern. Und du?",
+     "vi": "Mình thích đọc sách. Còn bạn?",
+     "wrong": [
+      "Ich lese ein Buch. Es ist neu.",
+      "Mein Buch ist hier."
+     ]
+    },
+    {
+     "who": "Max",
+     "de": "Ich spiele gern Fußball. Spielst du auch?",
+     "vi": "Mình thích chơi bóng đá. Bạn có chơi không?"
+    },
+    {
+     "who": "Du",
+     "de": "Nein, aber ich schwimme gern.",
+     "vi": "Không, nhưng mình thích bơi.",
+     "wrong": [
+      "Ja, ich höre gern Musik.",
+      "Nein, der Fußball ist neu."
+     ]
+    },
+    {
+     "who": "Max",
+     "de": "Gut! Am Sonntag schwimmen wir!",
+     "vi": "Tuyệt! Chủ nhật bọn mình đi bơi!"
+    },
+    {
+     "who": "Du",
+     "de": "Ja, am Sonntag habe ich Zeit.",
+     "vi": "Ừ, chủ nhật mình rảnh.",
+     "wrong": [
+      "Nein, heute ist Samstag.",
+      "Ja, ich koche gern Reis."
+     ]
+    },
+    {
+     "who": "Max",
+     "de": "Dann kochen wir und hören Musik.",
+     "vi": "Rồi bọn mình nấu ăn và nghe nhạc."
+    }
+   ],
+   "check": {
+    "q": "Cả hai sẽ làm gì vào chủ nhật?",
+    "options": [
+     "đi bơi",
+     "chơi bóng đá",
+     "xem phim"
+    ]
+   }
+  },
+  {
+   "n": 17,
+   "title": "Ich kann das!",
+   "vi": "Tôi làm được",
+   "emoji": "💪",
+   "place": "class",
+   "words": [
+    {
+     "id": "de-17-1",
+     "de": "tanzen",
+     "vi": "nhảy, khiêu vũ",
+     "pic": "💃",
+     "ex": "Anna tanzt sehr gut.",
+     "exVi": "Anna nhảy rất giỏi."
+    },
+    {
+     "id": "de-17-2",
+     "de": "singen",
+     "vi": "hát",
+     "pic": "🎤",
+     "ex": "Meine Oma singt gern.",
+     "exVi": "Bà tôi thích hát."
+    },
+    {
+     "id": "de-17-3",
+     "de": "schreiben",
+     "vi": "viết",
+     "pic": "✍️",
+     "ex": "Ich schreibe ein Buch.",
+     "exVi": "Tôi viết một quyển sách."
+    },
+    {
+     "id": "de-17-4",
+     "de": "verstehen",
+     "vi": "hiểu",
+     "pic": "💡",
+     "ex": "Ich verstehe das nicht.",
+     "exVi": "Tôi không hiểu cái đó."
+    },
+    {
+     "id": "de-17-5",
+     "de": "helfen",
+     "vi": "giúp",
+     "pic": "🤝",
+     "ex": "Er hilft gern.",
+     "exVi": "Anh ấy thích giúp đỡ."
+    },
+    {
+     "id": "de-17-6",
+     "de": "schnell",
+     "vi": "nhanh",
+     "pic": "🏃",
+     "ex": "Das Pferd ist schnell.",
+     "exVi": "Con ngựa nhanh."
+    },
+    {
+     "id": "de-17-7",
+     "de": "langsam",
+     "vi": "chậm",
+     "pic": "🐢",
+     "ex": "Bitte langsam!",
+     "exVi": "Làm ơn chậm thôi!"
+    },
+    {
+     "id": "de-17-8",
+     "de": "die Frage",
+     "art": "die",
+     "plural": "Fragen",
+     "vi": "câu hỏi",
+     "pic": "❓",
+     "ex": "Ich habe eine Frage.",
+     "exVi": "Tôi có một câu hỏi."
+    },
+    {
+     "id": "de-17-9",
+     "de": "das Wort",
+     "art": "das",
+     "plural": "Wörter",
+     "vi": "từ",
+     "pic": "🔤",
+     "ex": "Das Wort ist neu.",
+     "exVi": "Từ này mới."
+    },
+    {
+     "id": "de-17-10",
+     "de": "ein bisschen",
+     "vi": "một chút",
+     "pic": "🤏",
+     "ex": "Ich spreche ein bisschen Deutsch.",
+     "exVi": "Tôi nói được một chút tiếng Đức."
+    }
+   ],
+   "small": [
+    {
+     "de": "können",
+     "vi": "có thể, biết (làm gì)"
+    },
+    {
+     "de": "mir",
+     "vi": "cho tôi, giúp tôi"
+    }
+   ],
+   "pattern": "können: ich kann · du kannst · er/sie kann",
+   "explain": "Động từ khuyết thiếu đứng thứ 2, động từ chính để nguyên mẫu ở cuối câu: Ich kann gut kochen. ich và er/sie giống nhau, không có đuôi. wir/Sie: können.",
+   "examples": [
+    {
+     "de": "Ich kann ein bisschen Deutsch sprechen.",
+     "vi": "Tôi nói được một chút tiếng Đức."
+    },
+    {
+     "de": "Kannst du schwimmen?",
+     "vi": "Bạn biết bơi không?"
+    },
+    {
+     "de": "Er kann nicht kochen.",
+     "vi": "Anh ấy không biết nấu ăn."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Ich ___ gut tanzen.",
+     "options": [
+      "kann",
+      "kannst",
+      "können"
+     ],
+     "vi": "Tôi nhảy giỏi.",
+     "why": "ich → kann"
+    },
+    {
+     "q": "Sie kann gut ___.",
+     "options": [
+      "singen",
+      "singt",
+      "singe"
+     ],
+     "vi": "Cô ấy hát hay.",
+     "why": "động từ chính để nguyên mẫu"
+    },
+    {
+     "q": "___ du das Wort lesen?",
+     "options": [
+      "Kannst",
+      "Kann",
+      "Können"
+     ],
+     "vi": "Bạn đọc được từ này không?",
+     "why": "du → kannst"
+    },
+    {
+     "q": "Er ___ sehr schnell schwimmen.",
+     "options": [
+      "kann",
+      "kannst",
+      "kannt"
+     ],
+     "vi": "Anh ấy bơi được rất nhanh.",
+     "why": "er → kann, không có -t"
+    },
+    {
+     "q": "___ Sie bitte langsam sprechen?",
+     "options": [
+      "Können",
+      "Kannst",
+      "Kann"
+     ],
+     "vi": "Ông có thể nói chậm không ạ?",
+     "why": "Sie → können"
+    }
+   ],
+   "mistakes": [
+    {
+     "before": "Er ",
+     "wrong": "kannt",
+     "right": "kann",
+     "after": " Englisch sprechen.",
+     "vi": "Anh ấy biết nói tiếng Anh.",
+     "why": "er → kann"
+    },
+    {
+     "before": "Ich kann gut ",
+     "wrong": "koche",
+     "right": "kochen",
+     "after": ".",
+     "vi": "Tôi nấu ăn giỏi.",
+     "why": "sau können dùng nguyên mẫu"
+    }
+   ],
+   "talk": [
+    {
+     "who": "Frau Berg",
+     "de": "Können Sie Deutsch sprechen?",
+     "vi": "Cô nói được tiếng Đức không?"
+    },
+    {
+     "who": "Du",
+     "de": "Ja, ein bisschen.",
+     "vi": "Vâng, một chút ạ.",
+     "wrong": [
+      "Ja, sie singt gern.",
+      "Nein, ich kann tanzen."
+     ]
+    },
+    {
+     "who": "Frau Berg",
+     "de": "Verstehen Sie das Wort hier?",
+     "vi": "Cô có hiểu từ này không?"
+    },
+    {
+     "who": "Du",
+     "de": "Nein. Können Sie mir bitte helfen?",
+     "vi": "Không ạ. Bà giúp tôi được không?",
+     "wrong": [
+      "Nein, ich kann nicht schwimmen.",
+      "Ja, ich habe das Buch gern."
+     ]
+    },
+    {
+     "who": "Frau Berg",
+     "de": "Ja, gern! Haben Sie eine Frage?",
+     "vi": "Được, rất sẵn lòng! Cô có câu hỏi nào không?"
+    },
+    {
+     "who": "Du",
+     "de": "Ja. Können Sie langsam sprechen?",
+     "vi": "Vâng. Bà nói chậm được không ạ?",
+     "wrong": [
+      "Ja. Können Sie gut kochen?",
+      "Nein, ich schreibe schnell."
+     ]
+    },
+    {
+     "who": "Frau Berg",
+     "de": "Gut, ich spreche jetzt langsam.",
+     "vi": "Được, giờ tôi nói chậm."
+    }
+   ],
+   "check": {
+    "q": "Cô gái muốn bà Berg:",
+    "options": [
+     "nói chậm hơn",
+     "nói tiếng Anh",
+     "viết ra giấy"
+    ]
+   }
+  },
+  {
+   "n": 18,
+   "title": "Meine Wohnung",
+   "vi": "Căn hộ của tôi",
+   "emoji": "🏢",
+   "place": "home",
+   "words": [
+    {
+     "id": "de-18-1",
+     "de": "die Wohnung",
+     "art": "die",
+     "plural": "Wohnungen",
+     "vi": "căn hộ",
+     "pic": "🏢",
+     "ex": "Meine Wohnung ist klein.",
+     "exVi": "Căn hộ của tôi nhỏ."
+    },
+    {
+     "id": "de-18-2",
+     "de": "das Zimmer",
+     "art": "das",
+     "plural": "Zimmer",
+     "vi": "căn phòng",
+     "pic": "🚪",
+     "ex": "Die Wohnung hat drei Zimmer.",
+     "exVi": "Căn hộ có ba phòng."
+    },
+    {
+     "id": "de-18-3",
+     "de": "die Küche",
+     "art": "die",
+     "plural": "Küchen",
+     "vi": "nhà bếp",
+     "pic": "🍳",
+     "ex": "Die Küche ist sehr groß.",
+     "exVi": "Bếp rất rộng."
+    },
+    {
+     "id": "de-18-4",
+     "de": "das Bad",
+     "art": "das",
+     "plural": "Bäder",
+     "vi": "phòng tắm",
+     "pic": "🛁",
+     "ex": "Wo ist das Bad?",
+     "exVi": "Phòng tắm ở đâu?"
+    },
+    {
+     "id": "de-18-5",
+     "de": "das Schlafzimmer",
+     "art": "das",
+     "plural": "Schlafzimmer",
+     "vi": "phòng ngủ",
+     "pic": "🛏️",
+     "ex": "Das Schlafzimmer ist blau.",
+     "exVi": "Phòng ngủ màu xanh."
+    },
+    {
+     "id": "de-18-6",
+     "de": "der Balkon",
+     "art": "der",
+     "plural": "Balkone",
+     "vi": "ban công",
+     "pic": "🌇",
+     "ex": "Der Balkon ist klein, aber schön.",
+     "exVi": "Ban công nhỏ nhưng đẹp."
+    },
+    {
+     "id": "de-18-7",
+     "de": "der Garten",
+     "art": "der",
+     "plural": "Gärten",
+     "vi": "khu vườn",
+     "pic": "🌻",
+     "ex": "Der Hund spielt gern im Garten.",
+     "exVi": "Con chó thích chơi trong vườn."
+    },
+    {
+     "id": "de-18-8",
+     "de": "das Fenster",
+     "art": "das",
+     "plural": "Fenster",
+     "vi": "cửa sổ",
+     "pic": "🪟",
+     "ex": "Das Zimmer hat zwei Fenster.",
+     "exVi": "Phòng có hai cửa sổ."
+    },
+    {
+     "id": "de-18-9",
+     "de": "die Tür",
+     "art": "die",
+     "plural": "Türen",
+     "vi": "cửa ra vào",
+     "pic": "🚪",
+     "ex": "Die Tür ist grün.",
+     "exVi": "Cánh cửa màu xanh lá."
+    },
+    {
+     "id": "de-18-10",
+     "de": "hell",
+     "vi": "sáng (nhiều ánh sáng)",
+     "pic": "🔆",
+     "ex": "Das Zimmer ist hell.",
+     "exVi": "Căn phòng sáng."
+    }
+   ],
+   "small": [
+    {
+     "de": "es gibt",
+     "vi": "có (tồn tại)"
+    },
+    {
+     "de": "im",
+     "vi": "ở trong (der, das)"
+    }
+   ],
+   "pattern": "es gibt + Akkusativ",
+   "explain": "\"Có cái gì ở đâu\" dùng es gibt, luôn là gibt dù một hay nhiều. Sau đó là Akkusativ: Es gibt einen Balkon. Không có: Es gibt keinen Balkon.",
+   "examples": [
+    {
+     "de": "Es gibt einen Garten.",
+     "vi": "Có một khu vườn."
+    },
+    {
+     "de": "Es gibt keine Küche!",
+     "vi": "Không có bếp!"
+    },
+    {
+     "de": "Gibt es hier ein Bad?",
+     "vi": "Ở đây có phòng tắm không?"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Es gibt ___ Balkon.",
+     "options": [
+      "einen",
+      "ein",
+      "eine"
+     ],
+     "vi": "Có một cái ban công.",
+     "why": "der Balkon → einen"
+    },
+    {
+     "q": "Es ___ zwei Zimmer.",
+     "options": [
+      "gibt",
+      "geben",
+      "gibst"
+     ],
+     "vi": "Có hai phòng.",
+     "why": "luôn là es gibt"
+    },
+    {
+     "q": "Es gibt ___ Garten.",
+     "options": [
+      "keinen",
+      "kein",
+      "keine"
+     ],
+     "vi": "Không có vườn.",
+     "why": "der Garten → keinen"
+    },
+    {
+     "q": "___ es hier eine Küche?",
+     "options": [
+      "Gibt",
+      "Gib",
+      "Hat"
+     ],
+     "vi": "Ở đây có bếp không?",
+     "why": "câu hỏi: Gibt es …?"
+    },
+    {
+     "q": "Das Zimmer hat zwei Fenster. Es ist sehr ___.",
+     "options": [
+      "hell",
+      "müde",
+      "teuer"
+     ],
+     "vi": "Phòng có hai cửa sổ. Nó rất sáng.",
+     "why": "nhiều cửa sổ → sáng"
+    }
+   ],
+   "mistakes": [
+    {
+     "before": "Es gibt ",
+     "wrong": "ein",
+     "right": "einen",
+     "after": " Tisch.",
+     "vi": "Có một cái bàn.",
+     "why": "der Tisch → einen"
+    },
+    {
+     "before": "Es ",
+     "wrong": "geben",
+     "right": "gibt",
+     "after": " drei Zimmer.",
+     "vi": "Có ba phòng.",
+     "why": "luôn là es gibt"
+    }
+   ],
+   "talk": [
+    {
+     "who": "Herr Berg",
+     "de": "Guten Tag! Hier ist die Wohnung.",
+     "vi": "Xin chào! Đây là căn hộ."
+    },
+    {
+     "who": "Du",
+     "de": "Wie viele Zimmer gibt es?",
+     "vi": "Có mấy phòng ạ?",
+     "wrong": [
+      "Wie spät ist es jetzt?",
+      "Was kostet die Lampe?"
+     ]
+    },
+    {
+     "who": "Herr Berg",
+     "de": "Es gibt zwei Zimmer, eine Küche und ein Bad.",
+     "vi": "Có hai phòng, một bếp và một phòng tắm."
+    },
+    {
+     "who": "Du",
+     "de": "Gibt es einen Balkon?",
+     "vi": "Có ban công không ạ?",
+     "wrong": [
+      "Haben Sie einen Hund?",
+      "Können Sie gut kochen?"
+     ]
+    },
+    {
+     "who": "Herr Berg",
+     "de": "Nein, aber es gibt einen Garten.",
+     "vi": "Không, nhưng có một khu vườn."
+    },
+    {
+     "who": "Du",
+     "de": "Schön! Das Schlafzimmer ist sehr hell.",
+     "vi": "Đẹp quá! Phòng ngủ rất sáng.",
+     "wrong": [
+      "Nein, es gibt keine Küche.",
+      "Nein, ich habe keine Wohnung."
+     ]
+    },
+    {
+     "who": "Herr Berg",
+     "de": "Ja, es hat drei Fenster.",
+     "vi": "Vâng, có ba cửa sổ."
+    }
+   ],
+   "check": {
+    "q": "Căn hộ này không có:",
+    "options": [
+     "ban công",
+     "vườn",
+     "bếp"
+    ]
+   }
+  },
+  {
+   "n": 19,
+   "title": "Wo ist die Katze?",
+   "vi": "Đồ đạc, ở đâu?",
+   "emoji": "🛋️",
+   "place": "home",
+   "words": [
+    {
+     "id": "de-19-1",
+     "de": "das Bett",
+     "art": "das",
+     "plural": "Betten",
+     "vi": "cái giường",
+     "pic": "🛏️",
+     "ex": "Mein Bett ist neu.",
+     "exVi": "Giường của tôi mới."
+    },
+    {
+     "id": "de-19-2",
+     "de": "der Schrank",
+     "art": "der",
+     "plural": "Schränke",
+     "vi": "cái tủ",
+     "pic": "🗄️",
+     "ex": "Die Jacke ist im Schrank.",
+     "exVi": "Áo khoác ở trong tủ."
+    },
+    {
+     "id": "de-19-3",
+     "de": "das Sofa",
+     "art": "das",
+     "plural": "Sofas",
+     "vi": "ghế sofa",
+     "pic": "🛋️",
+     "ex": "Opa schläft auf dem Sofa.",
+     "exVi": "Ông ngủ trên sofa."
+    },
+    {
+     "id": "de-19-4",
+     "de": "der Teppich",
+     "art": "der",
+     "plural": "Teppiche",
+     "vi": "tấm thảm",
+     "pic": "🟥",
+     "ex": "Der Teppich ist rot.",
+     "exVi": "Tấm thảm đỏ."
+    },
+    {
+     "id": "de-19-5",
+     "de": "das Bild",
+     "art": "das",
+     "plural": "Bilder",
+     "vi": "bức tranh, ảnh",
+     "pic": "🖼️",
+     "ex": "Das Bild ist von meiner Tochter.",
+     "exVi": "Bức tranh là của con gái tôi."
+    },
+    {
+     "id": "de-19-6",
+     "de": "der Kühlschrank",
+     "art": "der",
+     "plural": "Kühlschränke",
+     "vi": "tủ lạnh",
+     "pic": "🧊",
+     "ex": "Die Milch ist im Kühlschrank.",
+     "exVi": "Sữa ở trong tủ lạnh."
+    },
+    {
+     "id": "de-19-7",
+     "de": "auf",
+     "vi": "ở trên",
+     "pic": "⬆️",
+     "ex": "Das Buch ist auf dem Tisch.",
+     "exVi": "Quyển sách ở trên bàn."
+    },
+    {
+     "id": "de-19-8",
+     "de": "unter",
+     "vi": "ở dưới",
+     "pic": "⬇️",
+     "ex": "Der Hund schläft unter dem Tisch.",
+     "exVi": "Con chó ngủ dưới bàn."
+    },
+    {
+     "id": "de-19-9",
+     "de": "neben",
+     "vi": "bên cạnh",
+     "pic": "↔️",
+     "ex": "Der Stuhl ist neben dem Bett.",
+     "exVi": "Cái ghế ở cạnh giường."
+    },
+    {
+     "id": "de-19-10",
+     "de": "suchen",
+     "vi": "tìm",
+     "pic": "🔍",
+     "ex": "Ich suche meinen Schlüssel.",
+     "exVi": "Tôi tìm chìa khóa của tôi."
+    }
+   ],
+   "small": [
+    {
+     "de": "dem",
+     "vi": "cái (der, das, khi nói ở đâu)"
+    },
+    {
+     "de": "von",
+     "vi": "của"
+    },
+    {
+     "de": "die Tochter",
+     "vi": "con gái"
+    },
+    {
+     "de": "vielleicht",
+     "vi": "có thể, có lẽ"
+    },
+    {
+     "de": "nur",
+     "vi": "chỉ"
+    }
+   ],
+   "pattern": "Ở đâu? in / auf / unter / neben + Dativ",
+   "explain": "Trả lời wo? thì mạo từ đổi: der và das → dem, die → der. in dem viết gọn thành im. Auf dem Tisch, unter dem Bett, in der Küche.",
+   "examples": [
+    {
+     "de": "Die Katze ist unter dem Bett.",
+     "vi": "Con mèo ở dưới giường."
+    },
+    {
+     "de": "Mein Handy ist in der Tasche.",
+     "vi": "Điện thoại của tôi trong túi."
+    },
+    {
+     "de": "Das Bild ist im Schlafzimmer.",
+     "vi": "Bức tranh ở trong phòng ngủ."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Das Buch ist auf ___ Tisch.",
+     "options": [
+      "dem",
+      "der",
+      "den"
+     ],
+     "vi": "Quyển sách ở trên bàn.",
+     "why": "der Tisch → dem"
+    },
+    {
+     "q": "Oma ist in ___ Küche.",
+     "options": [
+      "der",
+      "dem",
+      "die"
+     ],
+     "vi": "Bà ở trong bếp.",
+     "why": "die Küche → der"
+    },
+    {
+     "q": "Der Käse ist ___ Kühlschrank.",
+     "options": [
+      "im",
+      "in",
+      "am"
+     ],
+     "vi": "Phô mai trong tủ lạnh.",
+     "why": "in dem = im"
+    },
+    {
+     "q": "Die Schuhe sind ___ dem Bett.",
+     "options": [
+      "unter",
+      "mit",
+      "aus"
+     ],
+     "vi": "Giày ở dưới giường.",
+     "why": "unter = ở dưới"
+    },
+    {
+     "q": "Die Lampe ist neben ___ Sofa.",
+     "options": [
+      "dem",
+      "das",
+      "der"
+     ],
+     "vi": "Cái đèn ở cạnh sofa.",
+     "why": "das Sofa → dem"
+    }
+   ],
+   "mistakes": [
+    {
+     "before": "Die Katze schläft auf ",
+     "wrong": "der",
+     "right": "dem",
+     "after": " Sofa.",
+     "vi": "Con mèo ngủ trên sofa.",
+     "why": "das Sofa → dem"
+    },
+    {
+     "before": "Mein Stift ist in ",
+     "wrong": "die",
+     "right": "der",
+     "after": " Tasche.",
+     "vi": "Bút của tôi trong túi.",
+     "why": "die Tasche → der"
+    }
+   ],
+   "talk": [
+    {
+     "who": "Tom",
+     "de": "Mama, wo ist die Katze? Ich suche sie!",
+     "vi": "Mẹ ơi, con mèo đâu? Con đang tìm nó!"
+    },
+    {
+     "who": "Du",
+     "de": "Ist sie in der Küche?",
+     "vi": "Nó ở trong bếp à?",
+     "wrong": [
+      "Ist sie müde?",
+      "Wie heißt sie?"
+     ]
+    },
+    {
+     "who": "Tom",
+     "de": "Nein. Und sie ist nicht im Garten.",
+     "vi": "Không ạ. Và nó cũng không ở ngoài vườn."
+    },
+    {
+     "who": "Du",
+     "de": "Vielleicht ist sie unter dem Bett.",
+     "vi": "Có thể nó ở dưới giường.",
+     "wrong": [
+      "Vielleicht ist sie sehr alt.",
+      "Vielleicht kommt sie am Montag."
+     ]
+    },
+    {
+     "who": "Tom",
+     "de": "Nein, hier ist nur mein Schuh!",
+     "vi": "Không, ở đây chỉ có giày của con!"
+    },
+    {
+     "who": "Du",
+     "de": "Hier ist sie! Sie schläft im Schrank.",
+     "vi": "Nó đây rồi! Nó ngủ trong tủ.",
+     "wrong": [
+      "Hier ist er! Er ist in der Küche.",
+      "Dein Schuh ist sehr schön."
+     ]
+    },
+    {
+     "who": "Tom",
+     "de": "Auf meiner Jacke!",
+     "vi": "Nằm trên áo khoác của con!"
+    }
+   ],
+   "check": {
+    "q": "Con mèo ở đâu?",
+    "options": [
+     "trong tủ",
+     "dưới giường",
+     "ngoài vườn"
+    ]
+   }
+  },
+  {
+   "n": 20,
+   "title": "In der Stadt",
+   "vi": "Trong thành phố",
+   "emoji": "🏙️",
+   "place": "park",
+   "words": [
+    {
+     "id": "de-20-1",
+     "de": "die Stadt",
+     "art": "die",
+     "plural": "Städte",
+     "vi": "thành phố",
+     "pic": "🏙️",
+     "ex": "Berlin ist eine Stadt.",
+     "exVi": "Berlin là một thành phố."
+    },
+    {
+     "id": "de-20-2",
+     "de": "der Bahnhof",
+     "art": "der",
+     "plural": "Bahnhöfe",
+     "vi": "nhà ga",
+     "pic": "🚉",
+     "ex": "Wo ist der Bahnhof?",
+     "exVi": "Nhà ga ở đâu?"
+    },
+    {
+     "id": "de-20-3",
+     "de": "die Bank",
+     "art": "die",
+     "plural": "Banken",
+     "vi": "ngân hàng",
+     "pic": "🏦",
+     "ex": "Die Bank ist neben dem Hotel.",
+     "exVi": "Ngân hàng ở cạnh khách sạn."
+    },
+    {
+     "id": "de-20-4",
+     "de": "die Apotheke",
+     "art": "die",
+     "plural": "Apotheken",
+     "vi": "hiệu thuốc",
+     "pic": "💊",
+     "ex": "Gibt es hier eine Apotheke?",
+     "exVi": "Ở đây có hiệu thuốc không?"
+    },
+    {
+     "id": "de-20-5",
+     "de": "das Hotel",
+     "art": "das",
+     "plural": "Hotels",
+     "vi": "khách sạn",
+     "pic": "🏨",
+     "ex": "Das Hotel ist sehr teuer.",
+     "exVi": "Khách sạn rất đắt."
+    },
+    {
+     "id": "de-20-6",
+     "de": "die Straße",
+     "art": "die",
+     "plural": "Straßen",
+     "vi": "con đường",
+     "pic": "🛣️",
+     "ex": "Die Straße ist lang.",
+     "exVi": "Con đường dài."
+    },
+    {
+     "id": "de-20-7",
+     "de": "links",
+     "vi": "bên trái",
+     "pic": "⬅️",
+     "ex": "Die Bank ist links.",
+     "exVi": "Ngân hàng ở bên trái."
+    },
+    {
+     "id": "de-20-8",
+     "de": "rechts",
+     "vi": "bên phải",
+     "pic": "➡️",
+     "ex": "Das Bad ist rechts.",
+     "exVi": "Phòng tắm ở bên phải."
+    },
+    {
+     "id": "de-20-9",
+     "de": "geradeaus",
+     "vi": "thẳng",
+     "pic": "⬆️",
+     "ex": "Gehen Sie geradeaus!",
+     "exVi": "Hãy đi thẳng!"
+    },
+    {
+     "id": "de-20-10",
+     "de": "gehen",
+     "vi": "đi, đi bộ",
+     "pic": "🚶",
+     "ex": "Ich gehe jetzt.",
+     "exVi": "Tôi đi đây."
+    }
+   ],
+   "small": [
+    {
+     "de": "lang",
+     "vi": "dài"
+    },
+    {
+     "de": "zur",
+     "vi": "tới (die)"
+    },
+    {
+     "de": "zum",
+     "vi": "tới (der, das)"
+    },
+    {
+     "de": "entschuldigung",
+     "vi": "xin lỗi, cho hỏi"
+    },
+    {
+     "de": "etwas",
+     "vi": "cái gì đó"
+    },
+    {
+     "de": "weit",
+     "vi": "xa"
+    },
+    {
+     "de": "vielen Dank",
+     "vi": "cảm ơn nhiều"
+    }
+   ],
+   "pattern": "Gehen Sie …! · zum / zur",
+   "explain": "Bảo ai làm gì một cách lịch sự: động từ + Sie: Gehen Sie nach links! Đi tới đâu: zu + Dativ, viết gọn: zum (der, das) và zur (die): zum Bahnhof, zur Bank.",
+   "examples": [
+    {
+     "de": "Wie komme ich zum Bahnhof?",
+     "vi": "Tôi tới nhà ga thế nào?"
+    },
+    {
+     "de": "Gehen Sie geradeaus und dann nach rechts.",
+     "vi": "Đi thẳng rồi rẽ phải."
+    },
+    {
+     "de": "Ich gehe zur Apotheke.",
+     "vi": "Tôi đi tới hiệu thuốc."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wie komme ich ___ Bahnhof?",
+     "options": [
+      "zum",
+      "zur",
+      "im"
+     ],
+     "vi": "Tôi tới nhà ga thế nào?",
+     "why": "der Bahnhof → zum"
+    },
+    {
+     "q": "Ich gehe ___ Bank.",
+     "options": [
+      "zur",
+      "zum",
+      "am"
+     ],
+     "vi": "Tôi đi tới ngân hàng.",
+     "why": "die Bank → zur"
+    },
+    {
+     "q": "___ Sie nach links!",
+     "options": [
+      "Gehen",
+      "Geht",
+      "Gehst"
+     ],
+     "vi": "Hãy rẽ trái!",
+     "why": "bảo lịch sự: động từ -en + Sie"
+    },
+    {
+     "q": "Wie komme ich ___ Hotel?",
+     "options": [
+      "zum",
+      "zur",
+      "auf"
+     ],
+     "vi": "Tôi tới khách sạn thế nào?",
+     "why": "das Hotel → zum"
+    },
+    {
+     "q": "Nicht links, nicht rechts: ___!",
+     "options": [
+      "geradeaus",
+      "unter",
+      "langsam"
+     ],
+     "vi": "Không trái, không phải: đi thẳng!",
+     "why": "geradeaus = thẳng"
+    }
+   ],
+   "mistakes": [
+    {
+     "before": "Ich gehe ",
+     "wrong": "zum",
+     "right": "zur",
+     "after": " Apotheke.",
+     "vi": "Tôi đi tới hiệu thuốc.",
+     "why": "die Apotheke → zur"
+    },
+    {
+     "before": "",
+     "wrong": "Geht",
+     "right": "Gehen",
+     "after": " Sie geradeaus!",
+     "vi": "Hãy đi thẳng!",
+     "why": "với Sie dùng đuôi -en"
+    }
+   ],
+   "talk": [
+    {
+     "who": "Frau Berg",
+     "de": "Guten Tag! Suchen Sie etwas?",
+     "vi": "Xin chào! Cô tìm gì à?"
+    },
+    {
+     "who": "Du",
+     "de": "Entschuldigung, wie komme ich zum Bahnhof?",
+     "vi": "Xin lỗi, cho hỏi tới nhà ga thế nào ạ?",
+     "wrong": [
+      "Entschuldigung, wie spät ist es?",
+      "Nein, ich wohne hier."
+     ]
+    },
+    {
+     "who": "Frau Berg",
+     "de": "Gehen Sie geradeaus und dann nach links.",
+     "vi": "Cô đi thẳng rồi rẽ trái."
+    },
+    {
+     "who": "Du",
+     "de": "Ist es weit?",
+     "vi": "Có xa không ạ?",
+     "wrong": [
+      "Ist es teuer?",
+      "Ist es groß?"
+     ]
+    },
+    {
+     "who": "Frau Berg",
+     "de": "Nein, zehn Minuten. Der Bahnhof ist neben der Bank.",
+     "vi": "Không, mười phút. Nhà ga ở cạnh ngân hàng."
+    },
+    {
+     "who": "Du",
+     "de": "Vielen Dank!",
+     "vi": "Cảm ơn bà nhiều!",
+     "wrong": [
+      "Guten Morgen!",
+      "Ja, bitte?"
+     ]
+    },
+    {
+     "who": "Frau Berg",
+     "de": "Bitte!",
+     "vi": "Không có gì!"
+    }
+   ],
+   "check": {
+    "q": "Nhà ga ở cạnh:",
+    "options": [
+     "ngân hàng",
+     "hiệu thuốc",
+     "khách sạn"
+    ]
+   }
+  },
+  {
+   "n": 21,
+   "title": "Mit dem Bus",
+   "vi": "Đi lại",
+   "emoji": "🚌",
+   "place": "park",
+   "words": [
+    {
+     "id": "de-21-1",
+     "de": "der Bus",
+     "art": "der",
+     "plural": "Busse",
+     "vi": "xe buýt",
+     "pic": "🚌",
+     "ex": "Der Bus kommt um acht Uhr.",
+     "exVi": "Xe buýt đến lúc tám giờ."
+    },
+    {
+     "id": "de-21-2",
+     "de": "der Zug",
+     "art": "der",
+     "plural": "Züge",
+     "vi": "tàu hỏa",
+     "pic": "🚆",
+     "ex": "Der Zug ist sehr schnell.",
+     "exVi": "Tàu rất nhanh."
+    },
+    {
+     "id": "de-21-3",
+     "de": "das Auto",
+     "art": "das",
+     "plural": "Autos",
+     "vi": "ô tô",
+     "pic": "🚗",
+     "ex": "Mein Vater hat ein Auto.",
+     "exVi": "Bố tôi có một chiếc ô tô."
+    },
+    {
+     "id": "de-21-4",
+     "de": "das Fahrrad",
+     "art": "das",
+     "plural": "Fahrräder",
+     "vi": "xe đạp",
+     "pic": "🚲",
+     "ex": "Mein Fahrrad ist alt.",
+     "exVi": "Xe đạp của tôi cũ."
+    },
+    {
+     "id": "de-21-5",
+     "de": "die U-Bahn",
+     "art": "die",
+     "plural": "U-Bahnen",
+     "vi": "tàu điện ngầm",
+     "pic": "🚇",
+     "ex": "Gibt es in Hanoi eine U-Bahn?",
+     "exVi": "Ở Hà Nội có tàu điện ngầm không?"
+    },
+    {
+     "id": "de-21-6",
+     "de": "das Taxi",
+     "art": "das",
+     "plural": "Taxis",
+     "vi": "xe taxi",
+     "pic": "🚕",
+     "ex": "Ein Taxi ist zu teuer.",
+     "exVi": "Taxi đắt quá."
+    },
+    {
+     "id": "de-21-7",
+     "de": "die Fahrkarte",
+     "art": "die",
+     "plural": "Fahrkarten",
+     "vi": "vé xe",
+     "pic": "🎫",
+     "ex": "Ich brauche eine Fahrkarte.",
+     "exVi": "Tôi cần một vé xe."
+    },
+    {
+     "id": "de-21-8",
+     "de": "zu Fuß",
+     "vi": "đi bộ",
+     "pic": "👣",
+     "ex": "Ich gehe gern zu Fuß.",
+     "exVi": "Tôi thích đi bộ."
+    },
+    {
+     "id": "de-21-9",
+     "de": "pünktlich",
+     "vi": "đúng giờ",
+     "pic": "⏰",
+     "ex": "Der Zug ist heute pünktlich.",
+     "exVi": "Hôm nay tàu đúng giờ."
+    },
+    {
+     "id": "de-21-10",
+     "de": "die Arbeit",
+     "art": "die",
+     "plural": "Arbeiten",
+     "vi": "công việc, chỗ làm",
+     "pic": "💼",
+     "ex": "Ich fahre zur Arbeit.",
+     "exVi": "Tôi đi làm."
+    }
+   ],
+   "small": [
+    {
+     "de": "warten",
+     "vi": "chờ"
+    },
+    {
+     "de": "einer",
+     "vi": "một (die, sau mit)"
+    }
+   ],
+   "pattern": "mit + Dativ: mit dem Bus · mit der U-Bahn",
+   "explain": "Đi bằng gì: fahren mit + Dativ. der và das → dem, die → der. Riêng đi bộ là zu Fuß gehen, không dùng mit.",
+   "examples": [
+    {
+     "de": "Ich fahre mit dem Bus.",
+     "vi": "Tôi đi bằng xe buýt."
+    },
+    {
+     "de": "Anna fährt mit der U-Bahn zur Arbeit.",
+     "vi": "Anna đi làm bằng tàu điện ngầm."
+    },
+    {
+     "de": "Wir gehen zu Fuß.",
+     "vi": "Chúng tôi đi bộ."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Ich fahre mit ___ Zug.",
+     "options": [
+      "dem",
+      "der",
+      "den"
+     ],
+     "vi": "Tôi đi bằng tàu hỏa.",
+     "why": "der Zug → dem"
+    },
+    {
+     "q": "Er fährt mit ___ U-Bahn.",
+     "options": [
+      "der",
+      "dem",
+      "die"
+     ],
+     "vi": "Anh ấy đi tàu điện ngầm.",
+     "why": "die U-Bahn → der"
+    },
+    {
+     "q": "Wir fahren ___ dem Auto.",
+     "options": [
+      "mit",
+      "aus",
+      "zu"
+     ],
+     "vi": "Chúng tôi đi bằng ô tô.",
+     "why": "đi bằng gì: mit"
+    },
+    {
+     "q": "Ich gehe zu ___.",
+     "options": [
+      "Fuß",
+      "Schuh",
+      "Bus"
+     ],
+     "vi": "Tôi đi bộ.",
+     "why": "zu Fuß = đi bộ"
+    },
+    {
+     "q": "Sie ___ mit dem Fahrrad.",
+     "options": [
+      "fährt",
+      "fahrt",
+      "geht"
+     ],
+     "vi": "Cô ấy đi xe đạp.",
+     "why": "fahren: sie fährt"
+    }
+   ],
+   "mistakes": [
+    {
+     "before": "Ich fahre mit ",
+     "wrong": "das",
+     "right": "dem",
+     "after": " Fahrrad.",
+     "vi": "Tôi đi xe đạp.",
+     "why": "sau mit: das → dem"
+    },
+    {
+     "before": "Er ",
+     "wrong": "geht",
+     "right": "fährt",
+     "after": " mit dem Zug nach Berlin.",
+     "vi": "Anh ấy đi tàu tới Berlin.",
+     "why": "đi bằng xe dùng fahren"
+    }
+   ],
+   "talk": [
+    {
+     "who": "Max",
+     "de": "Wie kommst du zur Arbeit, Anna?",
+     "vi": "Bạn đi làm bằng gì, Anna?"
+    },
+    {
+     "who": "Du",
+     "de": "Ich fahre mit der U-Bahn.",
+     "vi": "Mình đi tàu điện ngầm.",
+     "wrong": [
+      "Ich arbeite am Samstag.",
+      "Ich fahre am Morgen."
+     ]
+    },
+    {
+     "who": "Max",
+     "de": "Ist sie pünktlich?",
+     "vi": "Nó có đúng giờ không?"
+    },
+    {
+     "who": "Du",
+     "de": "Ja, sehr! Und du?",
+     "vi": "Có, rất đúng giờ! Còn bạn?",
+     "wrong": [
+      "Ja, sie ist sehr groß.",
+      "Nein, sie ist nicht teuer."
+     ]
+    },
+    {
+     "who": "Max",
+     "de": "Ich fahre mit dem Bus. Ich warte heute dreißig Minuten!",
+     "vi": "Mình đi xe buýt. Hôm nay mình chờ ba mươi phút rồi!"
+    },
+    {
+     "who": "Du",
+     "de": "Fahren wir mit dem Taxi?",
+     "vi": "Bọn mình đi taxi nhé?",
+     "wrong": [
+      "Hast du ein Fahrrad?",
+      "Kaufst du die Fahrkarte?"
+     ]
+    },
+    {
+     "who": "Max",
+     "de": "Nein, zu teuer. Wir gehen zu Fuß!",
+     "vi": "Không, đắt quá. Mình đi bộ thôi!"
+    }
+   ],
+   "check": {
+    "q": "Cuối cùng họ đi bằng gì?",
+    "options": [
+     "đi bộ",
+     "taxi",
+     "xe buýt"
+    ]
+   }
+  },
+  {
+   "n": 22,
+   "title": "Das Wetter",
+   "vi": "Thời tiết",
+   "emoji": "⛅",
+   "place": "park",
+   "words": [
+    {
+     "id": "de-22-1",
+     "de": "das Wetter",
+     "art": "das",
+     "vi": "thời tiết",
+     "pic": "⛅",
+     "ex": "Das Wetter ist heute schön.",
+     "exVi": "Hôm nay thời tiết đẹp."
+    },
+    {
+     "id": "de-22-2",
+     "de": "die Sonne",
+     "art": "die",
+     "vi": "mặt trời",
+     "pic": "☀️",
+     "ex": "Heute scheint die Sonne.",
+     "exVi": "Hôm nay trời nắng."
+    },
+    {
+     "id": "de-22-3",
+     "de": "regnen",
+     "vi": "mưa",
+     "pic": "🌧️",
+     "ex": "Heute regnet es viel.",
+     "exVi": "Hôm nay mưa nhiều."
+    },
+    {
+     "id": "de-22-4",
+     "de": "schneien",
+     "vi": "có tuyết",
+     "pic": "❄️",
+     "ex": "In Vietnam schneit es nicht.",
+     "exVi": "Ở Việt Nam không có tuyết."
+    },
+    {
+     "id": "de-22-5",
+     "de": "warm",
+     "vi": "ấm",
+     "pic": "🌤️",
+     "ex": "Heute ist es warm.",
+     "exVi": "Hôm nay trời ấm."
+    },
+    {
+     "id": "de-22-6",
+     "de": "kalt",
+     "vi": "lạnh",
+     "pic": "🥶",
+     "ex": "Es ist sehr kalt!",
+     "exVi": "Trời lạnh quá!"
+    },
+    {
+     "id": "de-22-7",
+     "de": "heiß",
+     "vi": "nóng",
+     "pic": "🥵",
+     "ex": "Der Kaffee ist zu heiß.",
+     "exVi": "Cà phê nóng quá."
+    },
+    {
+     "id": "de-22-8",
+     "de": "der Sommer",
+     "art": "der",
+     "plural": "Sommer",
+     "vi": "mùa hè",
+     "pic": "🏖️",
+     "ex": "Im Sommer schwimme ich gern.",
+     "exVi": "Mùa hè tôi thích bơi."
+    },
+    {
+     "id": "de-22-9",
+     "de": "der Winter",
+     "art": "der",
+     "plural": "Winter",
+     "vi": "mùa đông",
+     "pic": "⛄",
+     "ex": "Im Winter ist es kalt.",
+     "exVi": "Mùa đông trời lạnh."
+    },
+    {
+     "id": "de-22-10",
+     "de": "der Regenschirm",
+     "art": "der",
+     "plural": "Regenschirme",
+     "vi": "cái ô",
+     "pic": "☂️",
+     "ex": "Hast du einen Regenschirm?",
+     "exVi": "Bạn có ô không?"
+    }
+   ],
+   "small": [
+    {
+     "de": "der Frühling",
+     "vi": "mùa xuân"
+    },
+    {
+     "de": "der Herbst",
+     "vi": "mùa thu"
+    }
+   ],
+   "pattern": "es + thời tiết · im + mùa",
+   "explain": "Nói thời tiết luôn dùng es: Es regnet. Es ist kalt. Mùa nào thì dùng im: im Sommer, im Winter, im Frühling, im Herbst. Đưa mùa lên đầu câu thì es đứng sau động từ.",
+   "examples": [
+    {
+     "de": "Es regnet.",
+     "vi": "Trời mưa."
+    },
+    {
+     "de": "Im Winter schneit es in Deutschland.",
+     "vi": "Mùa đông ở Đức có tuyết."
+    },
+    {
+     "de": "Wie ist das Wetter? – Es ist warm.",
+     "vi": "Thời tiết thế nào? – Trời ấm."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "___ regnet.",
+     "options": [
+      "Es",
+      "Er",
+      "Das"
+     ],
+     "vi": "Trời mưa.",
+     "why": "thời tiết → es"
+    },
+    {
+     "q": "___ Sommer ist es heiß.",
+     "options": [
+      "Im",
+      "Am",
+      "Um"
+     ],
+     "vi": "Mùa hè trời nóng.",
+     "why": "mùa → im"
+    },
+    {
+     "q": "Im Winter ___ in Berlin.",
+     "options": [
+      "schneit es",
+      "es schneit",
+      "schneien es"
+     ],
+     "vi": "Mùa đông ở Berlin có tuyết.",
+     "why": "động từ đứng thứ 2"
+    },
+    {
+     "q": "Es regnet. Ich brauche einen ___.",
+     "options": [
+      "Regenschirm",
+      "Kühlschrank",
+      "Garten"
+     ],
+     "vi": "Trời mưa. Tôi cần một cái ô.",
+     "why": "Regen = mưa, Schirm = ô"
+    },
+    {
+     "q": "Es ist nicht kalt, es ist ___.",
+     "options": [
+      "warm",
+      "spät",
+      "alt"
+     ],
+     "vi": "Trời không lạnh, trời ấm.",
+     "why": "kalt ↔ warm"
+    }
+   ],
+   "mistakes": [
+    {
+     "before": "",
+     "wrong": "Am",
+     "right": "Im",
+     "after": " Winter ist es kalt.",
+     "vi": "Mùa đông trời lạnh.",
+     "why": "mùa → im, ngày → am"
+    },
+    {
+     "before": "Heute ",
+     "wrong": "ist",
+     "right": "scheint",
+     "after": " die Sonne.",
+     "vi": "Hôm nay trời nắng.",
+     "why": "mặt trời chiếu: scheinen"
+    }
+   ],
+   "talk": [
+    {
+     "who": "Anna",
+     "de": "Hallo Lan! Wie ist das Wetter in Hanoi?",
+     "vi": "Chào Lan! Thời tiết Hà Nội thế nào?"
+    },
+    {
+     "who": "Du",
+     "de": "Es ist sehr heiß.",
+     "vi": "Trời rất nóng.",
+     "wrong": [
+      "Es ist halb zwei.",
+      "Es ist sehr weit."
+     ]
+    },
+    {
+     "who": "Anna",
+     "de": "Hier ist es kalt und es schneit!",
+     "vi": "Ở đây lạnh và có tuyết!"
+    },
+    {
+     "who": "Du",
+     "de": "Schön! In Vietnam schneit es nicht.",
+     "vi": "Đẹp thế! Ở Việt Nam không có tuyết.",
+     "wrong": [
+      "Schön! Ich schwimme gern.",
+      "Ja, der Sommer ist heiß."
+     ]
+    },
+    {
+     "who": "Anna",
+     "de": "Im Sommer komme ich nach Vietnam.",
+     "vi": "Mùa hè mình sẽ sang Việt Nam."
+    },
+    {
+     "who": "Du",
+     "de": "Gut! Im Sommer regnet es viel. Du brauchst einen Regenschirm.",
+     "vi": "Hay quá! Mùa hè mưa nhiều. Bạn cần một cái ô.",
+     "wrong": [
+      "Gut! Im Winter ist es kalt. Du brauchst eine Jacke.",
+      "Nein, ich komme im Winter."
+     ]
+    },
+    {
+     "who": "Anna",
+     "de": "Ja! Und du kommst im Winter nach Berlin.",
+     "vi": "Ừ! Còn bạn thì mùa đông sang Berlin nhé."
+    }
+   ],
+   "check": {
+    "q": "Ở chỗ Anna, thời tiết:",
+    "options": [
+     "lạnh, có tuyết",
+     "nóng, nắng",
+     "ấm, có mưa"
+    ]
+   }
+  },
+  {
+   "n": 23,
+   "title": "Zum Geburtstag",
+   "vi": "Sinh nhật và tháng",
+   "emoji": "🎂",
+   "place": "home",
+   "words": [
+    {
+     "id": "de-23-1",
+     "de": "der Geburtstag",
+     "art": "der",
+     "plural": "Geburtstage",
+     "vi": "sinh nhật",
+     "pic": "🎂",
+     "ex": "Heute ist mein Geburtstag!",
+     "exVi": "Hôm nay là sinh nhật tôi!"
+    },
+    {
+     "id": "de-23-2",
+     "de": "das Geschenk",
+     "art": "das",
+     "plural": "Geschenke",
+     "vi": "món quà",
+     "pic": "🎁",
+     "ex": "Ich habe ein Geschenk für dich.",
+     "exVi": "Tôi có quà cho bạn."
+    },
+    {
+     "id": "de-23-3",
+     "de": "die Party",
+     "art": "die",
+     "plural": "Partys",
+     "vi": "bữa tiệc",
+     "pic": "🥳",
+     "ex": "Die Party ist am Samstag.",
+     "exVi": "Bữa tiệc vào thứ bảy."
+    },
+    {
+     "id": "de-23-4",
+     "de": "einladen",
+     "vi": "mời",
+     "pic": "💌",
+     "ex": "Ich lade meine Freunde ein.",
+     "exVi": "Tôi mời bạn bè."
+    },
+    {
+     "id": "de-23-5",
+     "de": "feiern",
+     "vi": "ăn mừng",
+     "pic": "🎉",
+     "ex": "Wir feiern heute Abend.",
+     "exVi": "Tối nay chúng tôi ăn mừng."
+    },
+    {
+     "id": "de-23-6",
+     "de": "der Januar",
+     "art": "der",
+     "vi": "tháng một",
+     "pic": "🎆",
+     "ex": "Im Januar ist es kalt.",
+     "exVi": "Tháng một trời lạnh."
+    },
+    {
+     "id": "de-23-7",
+     "de": "der Mai",
+     "art": "der",
+     "vi": "tháng năm",
+     "pic": "🌼",
+     "ex": "Im Mai ist das Wetter schön.",
+     "exVi": "Tháng năm thời tiết đẹp."
+    },
+    {
+     "id": "de-23-8",
+     "de": "der Juli",
+     "art": "der",
+     "vi": "tháng bảy",
+     "pic": "🌞",
+     "ex": "Im Juli ist es heiß.",
+     "exVi": "Tháng bảy trời nóng."
+    },
+    {
+     "id": "de-23-9",
+     "de": "der Dezember",
+     "art": "der",
+     "vi": "tháng mười hai",
+     "pic": "🎄",
+     "ex": "Im Dezember schneit es.",
+     "exVi": "Tháng mười hai có tuyết."
+    },
+    {
+     "id": "de-23-10",
+     "de": "der Monat",
+     "art": "der",
+     "plural": "Monate",
+     "vi": "tháng",
+     "pic": "🗓️",
+     "ex": "Ein Jahr hat zwölf Monate.",
+     "exVi": "Một năm có mười hai tháng."
+    }
+   ],
+   "small": [
+    {
+     "de": "für",
+     "vi": "cho, dành cho"
+    },
+    {
+     "de": "dich",
+     "vi": "bạn (tân ngữ)"
+    },
+    {
+     "de": "mich",
+     "vi": "tôi (tân ngữ)"
+    },
+    {
+     "de": "Februar",
+     "vi": "tháng 2"
+    },
+    {
+     "de": "März",
+     "vi": "tháng 3"
+    },
+    {
+     "de": "April",
+     "vi": "tháng 4"
+    },
+    {
+     "de": "Juni",
+     "vi": "tháng 6"
+    },
+    {
+     "de": "August",
+     "vi": "tháng 8"
+    },
+    {
+     "de": "September",
+     "vi": "tháng 9"
+    },
+    {
+     "de": "Oktober",
+     "vi": "tháng 10"
+    },
+    {
+     "de": "November",
+     "vi": "tháng 11"
+    },
+    {
+     "de": "alles Gute",
+     "vi": "chúc mọi điều tốt lành"
+    },
+    {
+     "de": "ersten",
+     "vi": "mồng một"
+    }
+   ],
+   "pattern": "im Mai · am zweiten Mai · für mich / dich",
+   "explain": "Tháng dùng im: im Mai. Ngày cụ thể dùng am + số thứ tự: đến 19 thêm -ten (am zweiten Mai, riêng am ersten, am dritten), từ 20 thêm -sten (am zwanzigsten Juli). für + Akkusativ: für mich, für dich, für ihn.",
+   "examples": [
+    {
+     "de": "Wann hast du Geburtstag?",
+     "vi": "Sinh nhật bạn khi nào?"
+    },
+    {
+     "de": "Ich habe am ersten Juli Geburtstag.",
+     "vi": "Sinh nhật tôi ngày một tháng bảy."
+    },
+    {
+     "de": "Das Geschenk ist für dich.",
+     "vi": "Món quà này dành cho bạn."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Mein Geburtstag ist ___ Mai.",
+     "options": [
+      "im",
+      "am",
+      "um"
+     ],
+     "vi": "Sinh nhật tôi vào tháng năm.",
+     "why": "tháng → im"
+    },
+    {
+     "q": "Ich habe ___ ersten Januar Geburtstag.",
+     "options": [
+      "am",
+      "im",
+      "um"
+     ],
+     "vi": "Sinh nhật tôi ngày một tháng một.",
+     "why": "ngày cụ thể → am"
+    },
+    {
+     "q": "Das ist für ___.",
+     "options": [
+      "dich",
+      "du",
+      "dein"
+     ],
+     "vi": "Cái này cho bạn.",
+     "why": "für + Akkusativ: du → dich"
+    },
+    {
+     "q": "Der Kuchen ist für ___.",
+     "options": [
+      "mich",
+      "ich",
+      "mein"
+     ],
+     "vi": "Cái bánh cho tôi.",
+     "why": "für: ich → mich"
+    },
+    {
+     "q": "Ich lade meine Freunde ___.",
+     "options": [
+      "ein",
+      "auf",
+      "fern"
+     ],
+     "vi": "Tôi mời bạn bè.",
+     "why": "einladen tách: … ein"
+    }
+   ],
+   "mistakes": [
+    {
+     "before": "Das Geschenk ist für ",
+     "wrong": "er",
+     "right": "ihn",
+     "after": ".",
+     "vi": "Món quà cho anh ấy.",
+     "why": "sau für: er → ihn"
+    },
+    {
+     "before": "Die Party ist ",
+     "wrong": "im",
+     "right": "am",
+     "after": " zweiten Juni.",
+     "vi": "Bữa tiệc ngày hai tháng sáu.",
+     "why": "có ngày cụ thể → am"
+    }
+   ],
+   "talk": [
+    {
+     "who": "Anna",
+     "de": "Lan, ich habe am Samstag Geburtstag!",
+     "vi": "Lan ơi, thứ bảy là sinh nhật mình!"
+    },
+    {
+     "who": "Du",
+     "de": "Schön! Feierst du?",
+     "vi": "Hay quá! Bạn có tổ chức không?",
+     "wrong": [
+      "Schön! Regnet es?",
+      "Wann hast du Geburtstag?"
+     ]
+    },
+    {
+     "who": "Anna",
+     "de": "Ja, ich lade dich ein. Die Party ist um sieben Uhr.",
+     "vi": "Có, mình mời bạn. Bữa tiệc lúc bảy giờ."
+    },
+    {
+     "who": "Du",
+     "de": "Danke, ich komme gern!",
+     "vi": "Cảm ơn, mình rất muốn đến!",
+     "wrong": [
+      "Danke, das Geschenk ist schön!",
+      "Nein, sie ist im Juli."
+     ]
+    },
+    {
+     "who": "Anna",
+     "de": "Gut! Max kommt auch.",
+     "vi": "Tốt quá! Max cũng đến."
+    },
+    {
+     "who": "Du",
+     "de": "Alles Gute zum Geburtstag! Das ist für dich.",
+     "vi": "Chúc mừng sinh nhật! Cái này cho bạn.",
+     "wrong": [
+      "Alles Gute! Ich habe im Mai Geburtstag.",
+      "Danke! Das ist für mich."
+     ]
+    },
+    {
+     "who": "Anna",
+     "de": "Ein Buch! Vielen Dank, Lan!",
+     "vi": "Một quyển sách! Cảm ơn Lan nhiều!"
+    }
+   ],
+   "check": {
+    "q": "Lan tặng Anna:",
+    "options": [
+     "một quyển sách",
+     "một cái bánh",
+     "một cái túi"
+    ]
+   }
+  },
+  {
+   "n": 24,
+   "title": "Beim Arzt",
+   "vi": "Ở phòng khám",
+   "emoji": "🏥",
+   "place": "clinic",
+   "words": [
+    {
+     "id": "de-24-1",
+     "de": "der Kopf",
+     "art": "der",
+     "plural": "Köpfe",
+     "vi": "cái đầu",
+     "pic": "🗣️",
+     "ex": "Mein Kopf ist heiß.",
+     "exVi": "Đầu tôi nóng."
+    },
+    {
+     "id": "de-24-2",
+     "de": "der Bauch",
+     "art": "der",
+     "plural": "Bäuche",
+     "vi": "cái bụng",
+     "pic": "🫃",
+     "ex": "Mein Bauch tut weh.",
+     "exVi": "Bụng tôi đau."
+    },
+    {
+     "id": "de-24-3",
+     "de": "der Hals",
+     "art": "der",
+     "plural": "Hälse",
+     "vi": "cổ, họng",
+     "pic": "🧣",
+     "ex": "Mein Hals tut weh.",
+     "exVi": "Họng tôi đau."
+    },
+    {
+     "id": "de-24-4",
+     "de": "die Hand",
+     "art": "die",
+     "plural": "Hände",
+     "vi": "bàn tay",
+     "pic": "✋",
+     "ex": "Die Hand ist klein.",
+     "exVi": "Bàn tay nhỏ."
+    },
+    {
+     "id": "de-24-5",
+     "de": "das Bein",
+     "art": "das",
+     "plural": "Beine",
+     "vi": "cái chân",
+     "pic": "🦵",
+     "ex": "Ein Hund hat vier Beine.",
+     "exVi": "Con chó có bốn chân."
+    },
+    {
+     "id": "de-24-6",
+     "de": "krank",
+     "vi": "ốm",
+     "pic": "🤒",
+     "ex": "Ich bin heute krank.",
+     "exVi": "Hôm nay tôi ốm."
+    },
+    {
+     "id": "de-24-7",
+     "de": "gesund",
+     "vi": "khỏe",
+     "pic": "💪",
+     "ex": "Obst ist gesund.",
+     "exVi": "Hoa quả tốt cho sức khỏe."
+    },
+    {
+     "id": "de-24-8",
+     "de": "das Fieber",
+     "art": "das",
+     "vi": "cơn sốt",
+     "pic": "🌡️",
+     "ex": "Das Kind hat Fieber.",
+     "exVi": "Đứa trẻ bị sốt."
+    },
+    {
+     "id": "de-24-9",
+     "de": "das Medikament",
+     "art": "das",
+     "plural": "Medikamente",
+     "vi": "thuốc",
+     "pic": "💊",
+     "ex": "Ich brauche ein Medikament.",
+     "exVi": "Tôi cần thuốc."
+    },
+    {
+     "id": "de-24-10",
+     "de": "bleiben",
+     "vi": "ở lại",
+     "pic": "🏠",
+     "ex": "Ich bleibe heute im Bett.",
+     "exVi": "Hôm nay tôi nằm trên giường."
+    }
+   ],
+   "small": [
+    {
+     "de": "müssen",
+     "vi": "phải"
+    },
+    {
+     "de": "wehtun",
+     "vi": "đau"
+    },
+    {
+     "de": "seit",
+     "vi": "từ (khi nào tới nay)"
+    },
+    {
+     "de": "nehmen",
+     "vi": "lấy, dùng, uống (thuốc)"
+    }
+   ],
+   "pattern": "müssen: ich muss · du musst · er/sie muss",
+   "explain": "Dùng như können: müssen đứng thứ 2, động từ chính nguyên mẫu ở cuối câu. Nói đau ở đâu: Mein Kopf tut weh (một), Meine Beine tun weh (nhiều).",
+   "examples": [
+    {
+     "de": "Ich muss im Bett bleiben.",
+     "vi": "Tôi phải nằm trên giường."
+    },
+    {
+     "de": "Du musst viel Wasser trinken.",
+     "vi": "Bạn phải uống nhiều nước."
+    },
+    {
+     "de": "Meine Beine tun weh.",
+     "vi": "Chân tôi đau."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Ich ___ heute arbeiten.",
+     "options": [
+      "muss",
+      "musst",
+      "müssen"
+     ],
+     "vi": "Hôm nay tôi phải làm việc.",
+     "why": "ich → muss"
+    },
+    {
+     "q": "Du ___ viel schlafen.",
+     "options": [
+      "musst",
+      "muss",
+      "müsst"
+     ],
+     "vi": "Bạn phải ngủ nhiều.",
+     "why": "du → musst"
+    },
+    {
+     "q": "Mein Kopf ___ weh.",
+     "options": [
+      "tut",
+      "tun",
+      "ist"
+     ],
+     "vi": "Đầu tôi đau.",
+     "why": "một → tut weh"
+    },
+    {
+     "q": "Sie muss zum Arzt ___.",
+     "options": [
+      "gehen",
+      "geht",
+      "gehe"
+     ],
+     "vi": "Cô ấy phải đi bác sĩ.",
+     "why": "động từ chính để nguyên mẫu"
+    },
+    {
+     "q": "Ich habe Fieber. Ich bin ___.",
+     "options": [
+      "krank",
+      "gesund",
+      "pünktlich"
+     ],
+     "vi": "Tôi bị sốt. Tôi ốm.",
+     "why": "có sốt → ốm"
+    }
+   ],
+   "mistakes": [
+    {
+     "before": "Er ",
+     "wrong": "musst",
+     "right": "muss",
+     "after": " zum Arzt gehen.",
+     "vi": "Anh ấy phải đi bác sĩ.",
+     "why": "er → muss"
+    },
+    {
+     "before": "Meine Hände ",
+     "wrong": "tut",
+     "right": "tun",
+     "after": " weh.",
+     "vi": "Tay tôi đau.",
+     "why": "nhiều → tun weh"
+    }
+   ],
+   "talk": [
+    {
+     "who": "Herr Berg",
+     "de": "Guten Tag! Was haben Sie?",
+     "vi": "Xin chào! Cô bị sao?"
+    },
+    {
+     "who": "Du",
+     "de": "Mein Hals tut weh und ich habe Fieber.",
+     "vi": "Tôi đau họng và bị sốt.",
+     "wrong": [
+      "Ich habe zwei Kinder und einen Hund.",
+      "Ich bin gesund, danke."
+     ]
+    },
+    {
+     "who": "Herr Berg",
+     "de": "Seit wann sind Sie krank?",
+     "vi": "Cô ốm từ bao giờ?"
+    },
+    {
+     "who": "Du",
+     "de": "Seit Montag.",
+     "vi": "Từ thứ hai.",
+     "wrong": [
+      "Am Montag.",
+      "Um halb acht."
+     ]
+    },
+    {
+     "who": "Herr Berg",
+     "de": "Sie müssen im Bett bleiben und viel trinken.",
+     "vi": "Cô phải nằm nghỉ và uống nhiều nước."
+    },
+    {
+     "who": "Du",
+     "de": "Muss ich ein Medikament nehmen?",
+     "vi": "Tôi có phải uống thuốc không?",
+     "wrong": [
+      "Muss ich heute kochen?",
+      "Kann ich Fußball spielen?"
+     ]
+    },
+    {
+     "who": "Herr Berg",
+     "de": "Ja, die Apotheke ist hier rechts.",
+     "vi": "Có, hiệu thuốc ở ngay bên phải."
+    }
+   ],
+   "check": {
+    "q": "Cô ấy bị:",
+    "options": [
+     "đau họng, sốt",
+     "đau bụng",
+     "đau chân"
+    ]
+   }
+  },
+  {
+   "n": 25,
+   "title": "Arbeit und Beruf",
+   "vi": "Công việc",
+   "emoji": "💼",
+   "place": "class",
+   "words": [
+    {
+     "id": "de-25-1",
+     "de": "der Beruf",
+     "art": "der",
+     "plural": "Berufe",
+     "vi": "nghề nghiệp",
+     "pic": "🧑‍🔧",
+     "ex": "Was ist dein Beruf?",
+     "exVi": "Nghề của bạn là gì?"
+    },
+    {
+     "id": "de-25-2",
+     "de": "das Büro",
+     "art": "das",
+     "plural": "Büros",
+     "vi": "văn phòng",
+     "pic": "🏢",
+     "ex": "Mein Büro ist in der Stadt.",
+     "exVi": "Văn phòng tôi ở trong thành phố."
+    },
+    {
+     "id": "de-25-3",
+     "de": "die Firma",
+     "art": "die",
+     "plural": "Firmen",
+     "vi": "công ty",
+     "pic": "🏭",
+     "ex": "Die Firma ist sehr groß.",
+     "exVi": "Công ty rất lớn."
+    },
+    {
+     "id": "de-25-4",
+     "de": "der Kollege",
+     "art": "der",
+     "plural": "Kollegen",
+     "vi": "đồng nghiệp (nam)",
+     "pic": "👨‍💼",
+     "ex": "Mein Kollege heißt Paul.",
+     "exVi": "Đồng nghiệp của tôi tên là Paul."
+    },
+    {
+     "id": "de-25-5",
+     "de": "die Kollegin",
+     "art": "die",
+     "plural": "Kolleginnen",
+     "vi": "đồng nghiệp (nữ)",
+     "pic": "👩‍💼",
+     "ex": "Meine Kollegin ist krank.",
+     "exVi": "Đồng nghiệp của tôi ốm."
+    },
+    {
+     "id": "de-25-6",
+     "de": "der Chef",
+     "art": "der",
+     "plural": "Chefs",
+     "vi": "sếp",
+     "pic": "🧑‍💼",
+     "ex": "Der Chef kommt heute spät.",
+     "exVi": "Hôm nay sếp đến muộn."
+    },
+    {
+     "id": "de-25-7",
+     "de": "der Computer",
+     "art": "der",
+     "plural": "Computer",
+     "vi": "máy tính",
+     "pic": "💻",
+     "ex": "Ich arbeite viel am Computer.",
+     "exVi": "Tôi làm việc nhiều với máy tính."
+    },
+    {
+     "id": "de-25-8",
+     "de": "das Problem",
+     "art": "das",
+     "plural": "Probleme",
+     "vi": "vấn đề",
+     "pic": "⚠️",
+     "ex": "Kein Problem!",
+     "exVi": "Không vấn đề gì!"
+    },
+    {
+     "id": "de-25-9",
+     "de": "die Pause",
+     "art": "die",
+     "plural": "Pausen",
+     "vi": "giờ nghỉ",
+     "pic": "☕",
+     "ex": "Wir machen jetzt eine Pause.",
+     "exVi": "Giờ chúng tôi nghỉ một lát."
+    },
+    {
+     "id": "de-25-10",
+     "de": "machen",
+     "vi": "làm",
+     "pic": "🔨",
+     "ex": "Was machst du heute?",
+     "exVi": "Hôm nay bạn làm gì?"
+    }
+   ],
+   "small": [
+    {
+     "de": "wollen",
+     "vi": "muốn"
+    },
+    {
+     "de": "warum",
+     "vi": "tại sao"
+    },
+    {
+     "de": "weil",
+     "vi": "bởi vì"
+    },
+    {
+     "de": "ihr",
+     "vi": "các bạn"
+    },
+    {
+     "de": "werden",
+     "vi": "trở thành"
+    },
+    {
+     "de": "noch",
+     "vi": "vẫn, còn"
+    },
+    {
+     "de": "dir",
+     "vi": "cho bạn, giúp bạn"
+    }
+   ],
+   "pattern": "wollen: ich will · du willst · er/sie will",
+   "explain": "Muốn làm gì (ý định mạnh hơn möchten). Dùng như können: động từ chính nguyên mẫu ở cuối câu. Với ihr (các bạn), đuôi động từ là -t: ihr macht, ihr habt, riêng sein là ihr seid.",
+   "examples": [
+    {
+     "de": "Ich will heute nicht arbeiten.",
+     "vi": "Hôm nay tôi không muốn làm việc."
+    },
+    {
+     "de": "Was willst du machen?",
+     "vi": "Bạn muốn làm gì?"
+    },
+    {
+     "de": "Macht ihr jetzt eine Pause?",
+     "vi": "Các bạn nghỉ bây giờ à?"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Ich ___ Arzt werden.",
+     "options": [
+      "will",
+      "willst",
+      "wollen"
+     ],
+     "vi": "Tôi muốn trở thành bác sĩ.",
+     "why": "ich → will"
+    },
+    {
+     "q": "Er will eine Pause ___.",
+     "options": [
+      "machen",
+      "macht",
+      "mache"
+     ],
+     "vi": "Anh ấy muốn nghỉ.",
+     "why": "động từ chính để nguyên mẫu"
+    },
+    {
+     "q": "Was ___ ihr heute?",
+     "options": [
+      "macht",
+      "machen",
+      "machst"
+     ],
+     "vi": "Hôm nay các bạn làm gì?",
+     "why": "ihr → -t"
+    },
+    {
+     "q": "Wir ___ am Computer arbeiten.",
+     "options": [
+      "wollen",
+      "will",
+      "willst"
+     ],
+     "vi": "Chúng tôi muốn làm việc với máy tính.",
+     "why": "wir → wollen"
+    },
+    {
+     "q": "___ ihr müde?",
+     "options": [
+      "Seid",
+      "Sind",
+      "Bist"
+     ],
+     "vi": "Các bạn mệt à?",
+     "why": "ihr → seid"
+    }
+   ],
+   "mistakes": [
+    {
+     "before": "Sie ",
+     "wrong": "willt",
+     "right": "will",
+     "after": " in Berlin arbeiten.",
+     "vi": "Cô ấy muốn làm việc ở Berlin.",
+     "why": "er/sie → will, không có -t"
+    },
+    {
+     "before": "",
+     "wrong": "Haben",
+     "right": "Habt",
+     "after": " ihr ein Problem?",
+     "vi": "Các bạn có vấn đề gì à?",
+     "why": "ihr → habt"
+    }
+   ],
+   "talk": [
+    {
+     "who": "Max",
+     "de": "Hallo Anna! Bist du noch im Büro?",
+     "vi": "Chào Anna! Bạn vẫn ở văn phòng à?"
+    },
+    {
+     "who": "Du",
+     "de": "Ja, mein Computer hat ein Problem.",
+     "vi": "Ừ, máy tính của mình bị trục trặc.",
+     "wrong": [
+      "Nein, mein Büro ist groß.",
+      "Ja, der Chef ist jung."
+     ]
+    },
+    {
+     "who": "Max",
+     "de": "Kann ich dir helfen?",
+     "vi": "Mình giúp bạn được không?"
+    },
+    {
+     "who": "Du",
+     "de": "Ja, bitte! Ich verstehe es nicht.",
+     "vi": "Có, giúp mình với! Mình không hiểu.",
+     "wrong": [
+      "Nein, danke. Ich habe Pause.",
+      "Ja, ich helfe dir gern."
+     ]
+    },
+    {
+     "who": "Max",
+     "de": "Kein Problem. Er ist zu alt. Du brauchst einen Computer!",
+     "vi": "Không sao. Nó cũ quá rồi. Bạn cần một cái máy tính!"
+    },
+    {
+     "who": "Du",
+     "de": "Der Chef will keinen Computer kaufen.",
+     "vi": "Sếp không muốn mua máy tính.",
+     "wrong": [
+      "Der Chef kommt heute nicht.",
+      "Meine Kollegin arbeitet gern."
+     ]
+    },
+    {
+     "who": "Max",
+     "de": "Dann machen wir jetzt eine Pause!",
+     "vi": "Thế thì bọn mình nghỉ thôi!"
+    }
+   ],
+   "check": {
+    "q": "Máy tính bị sao?",
+    "options": [
+     "cũ quá",
+     "mất rồi",
+     "bẩn quá"
+    ]
+   }
+  },
+  {
+   "n": 26,
+   "title": "Im Restaurant",
+   "vi": "Ở nhà hàng",
+   "emoji": "🍽️",
+   "place": "cafe",
+   "words": [
+    {
+     "id": "de-26-1",
+     "de": "das Restaurant",
+     "art": "das",
+     "plural": "Restaurants",
+     "vi": "nhà hàng",
+     "pic": "🍽️",
+     "ex": "Das Restaurant ist sehr gut.",
+     "exVi": "Nhà hàng rất ngon."
+    },
+    {
+     "id": "de-26-2",
+     "de": "die Speisekarte",
+     "art": "die",
+     "plural": "Speisekarten",
+     "vi": "thực đơn",
+     "pic": "📋",
+     "ex": "Die Speisekarte, bitte!",
+     "exVi": "Cho tôi xem thực đơn!"
+    },
+    {
+     "id": "de-26-3",
+     "de": "die Rechnung",
+     "art": "die",
+     "plural": "Rechnungen",
+     "vi": "hóa đơn",
+     "pic": "🧾",
+     "ex": "Wir möchten die Rechnung, bitte.",
+     "exVi": "Cho chúng tôi hóa đơn."
+    },
+    {
+     "id": "de-26-4",
+     "de": "die Suppe",
+     "art": "die",
+     "plural": "Suppen",
+     "vi": "món súp",
+     "pic": "🍲",
+     "ex": "Die Suppe ist zu heiß.",
+     "exVi": "Súp nóng quá."
+    },
+    {
+     "id": "de-26-5",
+     "de": "das Bier",
+     "art": "das",
+     "plural": "Biere",
+     "vi": "bia",
+     "pic": "🍺",
+     "ex": "Mein Opa trinkt gern Bier.",
+     "exVi": "Ông tôi thích uống bia."
+    },
+    {
+     "id": "de-26-6",
+     "de": "das Hähnchen",
+     "art": "das",
+     "plural": "Hähnchen",
+     "vi": "thịt gà",
+     "pic": "🍗",
+     "ex": "Ich nehme das Hähnchen mit Reis.",
+     "exVi": "Tôi lấy món gà với cơm."
+    },
+    {
+     "id": "de-26-7",
+     "de": "bestellen",
+     "vi": "gọi món, đặt",
+     "pic": "🛎️",
+     "ex": "Ich möchte bestellen.",
+     "exVi": "Tôi muốn gọi món."
+    },
+    {
+     "id": "de-26-8",
+     "de": "bezahlen",
+     "vi": "trả tiền",
+     "pic": "💳",
+     "ex": "Kann ich mit Karte bezahlen?",
+     "exVi": "Tôi trả bằng thẻ được không?"
+    },
+    {
+     "id": "de-26-9",
+     "de": "der Hunger",
+     "art": "der",
+     "vi": "cơn đói",
+     "pic": "😋",
+     "ex": "Ich habe Hunger.",
+     "exVi": "Tôi đói."
+    },
+    {
+     "id": "de-26-10",
+     "de": "der Durst",
+     "art": "der",
+     "vi": "cơn khát",
+     "pic": "🥵",
+     "ex": "Hast du Durst?",
+     "exVi": "Bạn khát không?"
+    }
+   ],
+   "small": [
+    {
+     "de": "die Karte",
+     "vi": "thẻ"
+    },
+    {
+     "de": "zusammen",
+     "vi": "cùng nhau"
+    },
+    {
+     "de": "getrennt",
+     "vi": "riêng (trả tiền)"
+    },
+    {
+     "de": "hätte",
+     "vi": "muốn (rất lịch sự)"
+    }
+   ],
+   "pattern": "Ich hätte gern … · Ich nehme …",
+   "explain": "Gọi món lịch sự: Ich hätte gern + Akkusativ (đồ ăn). Nói gọn: Ich nehme + món. nehmen chia bất quy tắc: du nimmst, er nimmt. Đói, khát dùng haben: Ich habe Hunger, không nói \"Ich bin\".",
+   "examples": [
+    {
+     "de": "Ich hätte gern eine Suppe.",
+     "vi": "Cho tôi một bát súp."
+    },
+    {
+     "de": "Er nimmt den Fisch.",
+     "vi": "Anh ấy lấy món cá."
+    },
+    {
+     "de": "Zusammen oder getrennt?",
+     "vi": "Trả chung hay riêng ạ?"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Ich ___ Hunger.",
+     "options": [
+      "habe",
+      "bin",
+      "mache"
+     ],
+     "vi": "Tôi đói.",
+     "why": "đói dùng haben"
+    },
+    {
+     "q": "Ich hätte gern ___ Kaffee.",
+     "options": [
+      "einen",
+      "ein",
+      "eine"
+     ],
+     "vi": "Cho tôi một ly cà phê.",
+     "why": "der Kaffee → einen"
+    },
+    {
+     "q": "Was ___ du? – Das Hähnchen.",
+     "options": [
+      "nimmst",
+      "nehmst",
+      "nehme"
+     ],
+     "vi": "Bạn lấy món gì? – Món gà.",
+     "why": "nehmen: du nimmst"
+    },
+    {
+     "q": "Ich möchte bezahlen. Die ___, bitte!",
+     "options": [
+      "Rechnung",
+      "Speisekarte",
+      "Suppe"
+     ],
+     "vi": "Tôi muốn trả tiền. Cho tôi hóa đơn!",
+     "why": "trả tiền → Rechnung"
+    },
+    {
+     "q": "Er ___ die Suppe.",
+     "options": [
+      "nimmt",
+      "nehmt",
+      "nimmst"
+     ],
+     "vi": "Anh ấy lấy món súp.",
+     "why": "er nimmt"
+    }
+   ],
+   "mistakes": [
+    {
+     "before": "Ich ",
+     "wrong": "bin",
+     "right": "habe",
+     "after": " Durst.",
+     "vi": "Tôi khát.",
+     "why": "khát dùng haben"
+    },
+    {
+     "before": "Sie ",
+     "wrong": "nehmt",
+     "right": "nimmt",
+     "after": " ein Bier.",
+     "vi": "Cô ấy lấy một ly bia.",
+     "why": "nehmen: sie nimmt"
+    }
+   ],
+   "talk": [
+    {
+     "who": "Kellner",
+     "de": "Guten Abend! Möchten Sie bestellen?",
+     "vi": "Chào buổi tối! Quý khách gọi món chưa ạ?"
+    },
+    {
+     "who": "Du",
+     "de": "Ja, ich hätte gern das Hähnchen mit Reis.",
+     "vi": "Vâng, cho tôi món gà với cơm.",
+     "wrong": [
+      "Ja, die Rechnung, bitte.",
+      "Nein, ich bezahle mit Karte."
+     ]
+    },
+    {
+     "who": "Kellner",
+     "de": "Und was trinken Sie?",
+     "vi": "Và quý khách uống gì ạ?"
+    },
+    {
+     "who": "Du",
+     "de": "Ich nehme ein Wasser, bitte.",
+     "vi": "Cho tôi một ly nước.",
+     "wrong": [
+      "Ich nehme die Suppe, bitte.",
+      "Ich habe Hunger."
+     ]
+    },
+    {
+     "who": "Kellner",
+     "de": "Hier, bitte! Ist das Essen gut?",
+     "vi": "Của quý khách đây! Đồ ăn có ngon không ạ?"
+    },
+    {
+     "who": "Du",
+     "de": "Ja, sehr lecker! Ich möchte bezahlen.",
+     "vi": "Rất ngon! Tôi muốn trả tiền.",
+     "wrong": [
+      "Ja, ich möchte bestellen.",
+      "Nein, ich habe keinen Durst."
+     ]
+    },
+    {
+     "who": "Kellner",
+     "de": "Das sind zwölf Euro. Mit Karte?",
+     "vi": "Mười hai euro ạ. Trả bằng thẻ chứ ạ?"
+    }
+   ],
+   "check": {
+    "q": "Cô ấy gọi:",
+    "options": [
+     "gà với cơm và nước",
+     "súp và bia",
+     "cá với cơm"
+    ]
+   }
+  },
+  {
+   "n": 27,
+   "title": "Am Telefon",
+   "vi": "Gọi điện và nhắn tin",
+   "emoji": "📞",
+   "place": "home",
+   "words": [
+    {
+     "id": "de-27-1",
+     "de": "anrufen",
+     "vi": "gọi điện",
+     "pic": "📞",
+     "ex": "Ich rufe dich morgen an.",
+     "exVi": "Mai tôi gọi cho bạn."
+    },
+    {
+     "id": "de-27-2",
+     "de": "die Nummer",
+     "art": "die",
+     "plural": "Nummern",
+     "vi": "số (điện thoại)",
+     "pic": "🔢",
+     "ex": "Wie ist deine Nummer?",
+     "exVi": "Số của bạn là gì?"
+    },
+    {
+     "id": "de-27-3",
+     "de": "die E-Mail",
+     "art": "die",
+     "plural": "E-Mails",
+     "vi": "thư điện tử",
+     "pic": "📧",
+     "ex": "Ich schreibe eine E-Mail.",
+     "exVi": "Tôi viết một email."
+    },
+    {
+     "id": "de-27-4",
+     "de": "die Nachricht",
+     "art": "die",
+     "plural": "Nachrichten",
+     "vi": "tin nhắn",
+     "pic": "💬",
+     "ex": "Ich habe eine Nachricht von Anna.",
+     "exVi": "Tôi có tin nhắn của Anna."
+    },
+    {
+     "id": "de-27-5",
+     "de": "treffen",
+     "vi": "gặp",
+     "pic": "🤝",
+     "ex": "Ich treffe heute meine Freunde.",
+     "exVi": "Hôm nay tôi gặp bạn bè."
+    },
+    {
+     "id": "de-27-6",
+     "de": "vergessen",
+     "vi": "quên",
+     "pic": "🤦",
+     "ex": "Er vergisst alles!",
+     "exVi": "Anh ấy quên hết mọi thứ!"
+    },
+    {
+     "id": "de-27-7",
+     "de": "wissen",
+     "vi": "biết",
+     "pic": "🧠",
+     "ex": "Ich weiß es nicht.",
+     "exVi": "Tôi không biết."
+    },
+    {
+     "id": "de-27-8",
+     "de": "lieben",
+     "vi": "yêu",
+     "pic": "❤️",
+     "ex": "Ich liebe dich.",
+     "exVi": "Anh yêu em."
+    },
+    {
+     "id": "de-27-9",
+     "de": "das Foto",
+     "art": "das",
+     "plural": "Fotos",
+     "vi": "bức ảnh",
+     "pic": "📷",
+     "ex": "Das Foto ist sehr schön.",
+     "exVi": "Bức ảnh rất đẹp."
+    },
+    {
+     "id": "de-27-10",
+     "de": "wichtig",
+     "vi": "quan trọng",
+     "pic": "❗",
+     "ex": "Die Nachricht ist wichtig.",
+     "exVi": "Tin nhắn này quan trọng."
+    }
+   ],
+   "small": [
+    {
+     "de": "alles",
+     "vi": "tất cả, mọi thứ"
+    },
+    {
+     "de": "uns",
+     "vi": "chúng tôi (tân ngữ)"
+    },
+    {
+     "de": "euch",
+     "vi": "các bạn (tân ngữ)"
+    },
+    {
+     "de": "kennen",
+     "vi": "quen, biết (ai)"
+    },
+    {
+     "de": "das Café",
+     "vi": "quán cà phê"
+    }
+   ],
+   "pattern": "mich · dich · ihn / sie / es · uns · euch",
+   "explain": "Đại từ khi là tân ngữ (Akkusativ): ich → mich, du → dich, er → ihn, wir → uns, ihr → euch. sie và es giữ nguyên: Ich rufe dich an. Er liebt sie.",
+   "examples": [
+    {
+     "de": "Rufst du mich morgen an?",
+     "vi": "Mai bạn gọi cho tôi nhé?"
+    },
+    {
+     "de": "Ich kenne ihn nicht.",
+     "vi": "Tôi không quen anh ấy."
+    },
+    {
+     "de": "Wir treffen euch am Bahnhof.",
+     "vi": "Chúng tôi gặp các bạn ở nhà ga."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Ich rufe ___ an.",
+     "options": [
+      "dich",
+      "du",
+      "dein"
+     ],
+     "vi": "Tôi gọi cho bạn.",
+     "why": "du → dich"
+    },
+    {
+     "q": "Kennst du Max? – Ja, ich kenne ___.",
+     "options": [
+      "ihn",
+      "er",
+      "es"
+     ],
+     "vi": "Bạn quen Max không? – Có, tôi quen anh ấy.",
+     "why": "er → ihn"
+    },
+    {
+     "q": "Er liebt ___.",
+     "options": [
+      "mich",
+      "ich",
+      "mein"
+     ],
+     "vi": "Anh ấy yêu tôi.",
+     "why": "ich → mich"
+    },
+    {
+     "q": "Treffen wir ___ morgen?",
+     "options": [
+      "uns",
+      "wir",
+      "euch"
+     ],
+     "vi": "Mai mình gặp nhau nhé?",
+     "why": "wir → uns"
+    },
+    {
+     "q": "Sie ruft um acht Uhr ___.",
+     "options": [
+      "an",
+      "auf",
+      "ein"
+     ],
+     "vi": "Cô ấy gọi lúc tám giờ.",
+     "why": "anrufen tách: … an"
+    }
+   ],
+   "mistakes": [
+    {
+     "before": "Ich treffe ",
+     "wrong": "er",
+     "right": "ihn",
+     "after": " am Montag.",
+     "vi": "Tôi gặp anh ấy vào thứ hai.",
+     "why": "tân ngữ: ihn"
+    },
+    {
+     "before": "",
+     "wrong": "Anrufst",
+     "right": "Rufst",
+     "after": " du mich an?",
+     "vi": "Bạn gọi cho tôi nhé?",
+     "why": "an tách xuống cuối câu"
+    }
+   ],
+   "talk": [
+    {
+     "who": "Max",
+     "de": "Hallo Lan, hier ist Max!",
+     "vi": "A lô Lan, Max đây!"
+    },
+    {
+     "who": "Du",
+     "de": "Hallo Max! Wie geht es dir?",
+     "vi": "Chào Max! Bạn khỏe không?",
+     "wrong": [
+      "Hallo Max! Wie heißt du?",
+      "Tschüss, Max!"
+     ]
+    },
+    {
+     "who": "Max",
+     "de": "Gut, danke! Treffen wir uns am Freitag?",
+     "vi": "Khỏe, cảm ơn! Thứ sáu gặp nhau nhé?"
+    },
+    {
+     "who": "Du",
+     "de": "Am Freitag muss ich arbeiten. Am Samstag?",
+     "vi": "Thứ sáu mình phải làm việc. Thứ bảy nhé?",
+     "wrong": [
+      "Am Freitag kaufe ich ein.",
+      "Nein, ich kenne ihn nicht."
+     ]
+    },
+    {
+     "who": "Max",
+     "de": "Ja, um drei Uhr im Café. Kommt Anna auch?",
+     "vi": "Ừ, ba giờ ở quán cà phê. Anna có đến không?"
+    },
+    {
+     "who": "Du",
+     "de": "Ich weiß es nicht. Ich rufe sie an.",
+     "vi": "Mình không biết. Mình sẽ gọi cho bạn ấy.",
+     "wrong": [
+      "Ich weiß es nicht. Ich rufe dich an.",
+      "Ja, ich liebe das Café."
+     ]
+    },
+    {
+     "who": "Max",
+     "de": "Gut, ich schreibe euch eine Nachricht.",
+     "vi": "Được, mình sẽ nhắn tin cho các bạn."
+    }
+   ],
+   "check": {
+    "q": "Họ hẹn gặp nhau ở đâu?",
+    "options": [
+     "quán cà phê",
+     "nhà ga",
+     "văn phòng"
+    ]
+   }
+  },
+  {
+   "n": 28,
+   "title": "Reisen",
+   "vi": "Du lịch",
+   "emoji": "🧳",
+   "place": "park",
+   "words": [
+    {
+     "id": "de-28-1",
+     "de": "reisen",
+     "vi": "đi du lịch",
+     "pic": "🧳",
+     "ex": "Meine Eltern reisen gern.",
+     "exVi": "Bố mẹ tôi thích đi du lịch."
+    },
+    {
+     "id": "de-28-2",
+     "de": "der Koffer",
+     "art": "der",
+     "plural": "Koffer",
+     "vi": "va-li",
+     "pic": "🧳",
+     "ex": "Mein Koffer ist zu klein.",
+     "exVi": "Va-li của tôi nhỏ quá."
+    },
+    {
+     "id": "de-28-3",
+     "de": "der Pass",
+     "art": "der",
+     "plural": "Pässe",
+     "vi": "hộ chiếu",
+     "pic": "🛂",
+     "ex": "Wo ist mein Pass?",
+     "exVi": "Hộ chiếu của tôi đâu?"
+    },
+    {
+     "id": "de-28-4",
+     "de": "das Flugzeug",
+     "art": "das",
+     "plural": "Flugzeuge",
+     "vi": "máy bay",
+     "pic": "✈️",
+     "ex": "Das Flugzeug ist sehr groß.",
+     "exVi": "Máy bay rất to."
+    },
+    {
+     "id": "de-28-5",
+     "de": "der Flughafen",
+     "art": "der",
+     "plural": "Flughäfen",
+     "vi": "sân bay",
+     "pic": "🛫",
+     "ex": "Wir fahren zum Flughafen.",
+     "exVi": "Chúng tôi đi ra sân bay."
+    },
+    {
+     "id": "de-28-6",
+     "de": "das Meer",
+     "art": "das",
+     "plural": "Meere",
+     "vi": "biển",
+     "pic": "🌊",
+     "ex": "Im Sommer fahren wir ans Meer.",
+     "exVi": "Mùa hè chúng tôi đi biển."
+    },
+    {
+     "id": "de-28-7",
+     "de": "der Berg",
+     "art": "der",
+     "plural": "Berge",
+     "vi": "ngọn núi",
+     "pic": "⛰️",
+     "ex": "Der Berg ist sehr schön.",
+     "exVi": "Ngọn núi rất đẹp."
+    },
+    {
+     "id": "de-28-8",
+     "de": "der Urlaub",
+     "art": "der",
+     "plural": "Urlaube",
+     "vi": "kỳ nghỉ",
+     "pic": "🏝️",
+     "ex": "Ich habe im Juli Urlaub.",
+     "exVi": "Tháng bảy tôi được nghỉ."
+    },
+    {
+     "id": "de-28-9",
+     "de": "fliegen",
+     "vi": "bay",
+     "pic": "🛩️",
+     "ex": "Ich fliege nach Deutschland.",
+     "exVi": "Tôi bay sang Đức."
+    },
+    {
+     "id": "de-28-10",
+     "de": "vergleichen",
+     "vi": "so sánh",
+     "pic": "⚖️",
+     "ex": "Ich vergleiche die Hotels.",
+     "exVi": "Tôi so sánh các khách sạn."
+    }
+   ],
+   "small": [
+    {
+     "de": "das Ticket",
+     "vi": "vé"
+    },
+    {
+     "de": "als",
+     "vi": "hơn (so sánh)"
+    },
+    {
+     "de": "größer",
+     "vi": "to hơn"
+    },
+    {
+     "de": "besser",
+     "vi": "tốt hơn"
+    },
+    {
+     "de": "lieber",
+     "vi": "thích hơn"
+    },
+    {
+     "de": "kleiner",
+     "vi": "nhỏ hơn"
+    },
+    {
+     "de": "wohin",
+     "vi": "đi đâu"
+    }
+   ],
+   "pattern": "nach Deutschland · ans Meer · billiger als",
+   "explain": "Đi tới nước, thành phố: nach. Đi biển: ans Meer. So sánh hơn: tính từ + -er + als: klein → kleiner als, billig → billiger als. Vài từ ngắn đổi nguyên âm: groß → größer. Bất quy tắc: gut → besser.",
+   "examples": [
+    {
+     "de": "Ich fliege nach Berlin.",
+     "vi": "Tôi bay tới Berlin."
+    },
+    {
+     "de": "Der Zug ist billiger als das Flugzeug.",
+     "vi": "Tàu rẻ hơn máy bay."
+    },
+    {
+     "de": "Das Hotel hier ist besser.",
+     "vi": "Khách sạn này tốt hơn."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wir fliegen ___ Vietnam.",
+     "options": [
+      "nach",
+      "zu",
+      "in"
+     ],
+     "vi": "Chúng tôi bay sang Việt Nam.",
+     "why": "nước → nach"
+    },
+    {
+     "q": "Der Bus ist billiger ___ das Taxi.",
+     "options": [
+      "als",
+      "wie",
+      "und"
+     ],
+     "vi": "Xe buýt rẻ hơn taxi.",
+     "why": "so sánh hơn: als"
+    },
+    {
+     "q": "Mein Koffer ist ___ als dein Koffer.",
+     "options": [
+      "kleiner",
+      "klein",
+      "kleine"
+     ],
+     "vi": "Va-li tôi nhỏ hơn va-li bạn.",
+     "why": "thêm -er"
+    },
+    {
+     "q": "Das Hotel ist gut, aber die Wohnung ist ___.",
+     "options": [
+      "besser",
+      "guter",
+      "gut"
+     ],
+     "vi": "Khách sạn tốt, nhưng căn hộ tốt hơn.",
+     "why": "gut → besser"
+    },
+    {
+     "q": "Im Juli fahren wir ans ___.",
+     "options": [
+      "Meer",
+      "Büro",
+      "Fieber"
+     ],
+     "vi": "Tháng bảy chúng tôi đi biển.",
+     "why": "ans Meer = ra biển"
+    }
+   ],
+   "mistakes": [
+    {
+     "before": "Berlin ist ",
+     "wrong": "großer",
+     "right": "größer",
+     "after": " als Hamburg.",
+     "vi": "Berlin lớn hơn Hamburg.",
+     "why": "groß → größer"
+    },
+    {
+     "before": "Ich fliege ",
+     "wrong": "zu",
+     "right": "nach",
+     "after": " Deutschland.",
+     "vi": "Tôi bay sang Đức.",
+     "why": "nước → nach"
+    }
+   ],
+   "talk": [
+    {
+     "who": "Anna",
+     "de": "Wohin reisen wir im Sommer? Ans Meer?",
+     "vi": "Mùa hè mình đi đâu? Đi biển nhé?"
+    },
+    {
+     "who": "Du",
+     "de": "Ich fahre lieber in die Berge.",
+     "vi": "Mình thích đi núi hơn.",
+     "wrong": [
+      "Ich fahre im Winter.",
+      "Ich bin jetzt am Meer."
+     ]
+    },
+    {
+     "who": "Anna",
+     "de": "Gut! Fliegen wir oder fahren wir mit dem Zug?",
+     "vi": "Được! Mình bay hay đi tàu?"
+    },
+    {
+     "who": "Du",
+     "de": "Der Zug ist billiger.",
+     "vi": "Tàu rẻ hơn.",
+     "wrong": [
+      "Mein Koffer ist kleiner.",
+      "Das Hotel ist besser."
+     ]
+    },
+    {
+     "who": "Anna",
+     "de": "Ja, aber das Flugzeug ist schneller.",
+     "vi": "Ừ, nhưng máy bay nhanh hơn."
+    },
+    {
+     "who": "Du",
+     "de": "Wir haben Zeit. Wir haben Urlaub!",
+     "vi": "Bọn mình có thời gian mà. Đang nghỉ phép!",
+     "wrong": [
+      "Wir haben keine Zeit.",
+      "Das Flugzeug ist sehr groß."
+     ]
+    },
+    {
+     "who": "Anna",
+     "de": "Gut, ich kaufe zwei Tickets!",
+     "vi": "Được, mình mua hai vé!"
+    }
+   ],
+   "check": {
+    "q": "Họ sẽ đi:",
+    "options": [
+     "núi, bằng tàu",
+     "biển, bằng tàu",
+     "núi, bằng máy bay"
+    ]
+   }
+  },
+  {
+   "n": 29,
+   "title": "Was hast du gemacht?",
+   "vi": "Kể chuyện đã qua (haben)",
+   "emoji": "📔",
+   "place": "cafe",
+   "words": [
+    {
+     "id": "de-29-1",
+     "de": "gestern",
+     "vi": "hôm qua",
+     "pic": "⏪",
+     "ex": "Gestern war Sonntag.",
+     "exVi": "Hôm qua là chủ nhật."
+    },
+    {
+     "id": "de-29-2",
+     "de": "letzte Woche",
+     "vi": "tuần trước",
+     "pic": "📆",
+     "ex": "Letzte Woche war ich krank.",
+     "exVi": "Tuần trước tôi ốm."
+    },
+    {
+     "id": "de-29-3",
+     "de": "das Wochenende",
+     "art": "das",
+     "plural": "Wochenenden",
+     "vi": "cuối tuần",
+     "pic": "🛋️",
+     "ex": "Am Wochenende schlafe ich viel.",
+     "exVi": "Cuối tuần tôi ngủ nhiều."
+    },
+    {
+     "id": "de-29-4",
+     "de": "schon",
+     "vi": "rồi, đã",
+     "pic": "☑️",
+     "ex": "Hast du schon gegessen?",
+     "exVi": "Bạn ăn chưa?"
+    },
+    {
+     "id": "de-29-5",
+     "de": "die Hausaufgabe",
+     "art": "die",
+     "plural": "Hausaufgaben",
+     "vi": "bài tập về nhà",
+     "pic": "📝",
+     "ex": "Ich habe die Hausaufgaben gemacht.",
+     "exVi": "Tôi đã làm bài tập."
+    },
+    {
+     "id": "de-29-6",
+     "de": "aufräumen",
+     "vi": "dọn dẹp",
+     "pic": "🧹",
+     "ex": "Ich räume mein Zimmer auf.",
+     "exVi": "Tôi dọn phòng."
+    },
+    {
+     "id": "de-29-7",
+     "de": "putzen",
+     "vi": "lau chùi",
+     "pic": "🧽",
+     "ex": "Er putzt die Küche.",
+     "exVi": "Anh ấy lau bếp."
+    },
+    {
+     "id": "de-29-8",
+     "de": "sehen",
+     "vi": "nhìn, xem",
+     "pic": "👀",
+     "ex": "Ich habe einen Film gesehen.",
+     "exVi": "Tôi đã xem một bộ phim."
+    },
+    {
+     "id": "de-29-9",
+     "de": "das Spiel",
+     "art": "das",
+     "plural": "Spiele",
+     "vi": "trò chơi, trận đấu",
+     "pic": "🎮",
+     "ex": "Das Spiel war sehr gut.",
+     "exVi": "Trận đấu rất hay."
+    },
+    {
+     "id": "de-29-10",
+     "de": "langweilig",
+     "vi": "chán",
+     "pic": "🥱",
+     "ex": "Der Film war langweilig.",
+     "exVi": "Bộ phim chán."
+    }
+   ],
+   "small": [
+    {
+     "de": "hatte",
+     "vi": "đã có"
+    },
+    {
+     "de": "warst",
+     "vi": "(bạn) đã là, đã ở"
+    },
+    {
+     "de": "gekauft",
+     "vi": "đã mua"
+    },
+    {
+     "de": "getrunken",
+     "vi": "đã uống"
+    },
+    {
+     "de": "die Pizza",
+     "vi": "bánh pizza"
+    }
+   ],
+   "pattern": "Perfekt: haben + ge…t / ge…en",
+   "explain": "Kể việc đã qua khi nói chuyện: haben đứng thứ 2, phân từ ở cuối câu. Động từ có quy tắc: ge- + gốc + -t (machen → gemacht, kaufen → gekauft). Bất quy tắc phải thuộc: essen → gegessen, sehen → gesehen, trinken → getrunken. Riêng sein và haben hay dùng war, hatte.",
+   "examples": [
+    {
+     "de": "Was hast du gestern gemacht?",
+     "vi": "Hôm qua bạn làm gì?"
+    },
+    {
+     "de": "Ich habe Deutsch gelernt.",
+     "vi": "Tôi đã học tiếng Đức."
+    },
+    {
+     "de": "Wir haben Pizza gegessen.",
+     "vi": "Chúng tôi đã ăn pizza."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Ich habe ein Buch ___.",
+     "options": [
+      "gekauft",
+      "gekaufen",
+      "kaufen"
+     ],
+     "vi": "Tôi đã mua một quyển sách.",
+     "why": "ge- + kauf + -t"
+    },
+    {
+     "q": "Was ___ du gestern gemacht?",
+     "options": [
+      "hast",
+      "bist",
+      "habe"
+     ],
+     "vi": "Hôm qua bạn làm gì?",
+     "why": "machen dùng haben, du → hast"
+    },
+    {
+     "q": "Er hat einen Film ___.",
+     "options": [
+      "gesehen",
+      "geseht",
+      "sehen"
+     ],
+     "vi": "Anh ấy đã xem một bộ phim.",
+     "why": "bất quy tắc: gesehen"
+    },
+    {
+     "q": "Wir ___ Fußball gespielt.",
+     "options": [
+      "haben",
+      "hat",
+      "sind"
+     ],
+     "vi": "Chúng tôi đã chơi bóng đá.",
+     "why": "wir → haben"
+    },
+    {
+     "q": "Gestern ___ ich keine Zeit.",
+     "options": [
+      "hatte",
+      "habe",
+      "war"
+     ],
+     "vi": "Hôm qua tôi không có thời gian.",
+     "why": "haben ở quá khứ: hatte"
+    }
+   ],
+   "mistakes": [
+    {
+     "before": "Ich habe Reis ",
+     "wrong": "geesst",
+     "right": "gegessen",
+     "after": ".",
+     "vi": "Tôi đã ăn cơm.",
+     "why": "bất quy tắc: gegessen"
+    },
+    {
+     "before": "Sie ",
+     "wrong": "ist",
+     "right": "hat",
+     "after": " Musik gehört.",
+     "vi": "Cô ấy đã nghe nhạc.",
+     "why": "hören dùng haben"
+    }
+   ],
+   "talk": [
+    {
+     "who": "Max",
+     "de": "Hallo! Was hast du am Wochenende gemacht?",
+     "vi": "Chào! Cuối tuần bạn làm gì?"
+    },
+    {
+     "who": "Du",
+     "de": "Ich habe mein Zimmer aufgeräumt.",
+     "vi": "Mình dọn phòng.",
+     "wrong": [
+      "Ich räume morgen auf.",
+      "Mein Zimmer ist langweilig."
+     ]
+    },
+    {
+     "who": "Max",
+     "de": "Das ist langweilig!",
+     "vi": "Chán thế!"
+    },
+    {
+     "who": "Du",
+     "de": "Ja! Und du?",
+     "vi": "Ừ! Còn bạn?",
+     "wrong": [
+      "Nein, das Spiel war gut.",
+      "Ja, ich war krank."
+     ]
+    },
+    {
+     "who": "Max",
+     "de": "Ich habe Fußball gespielt und einen Film gesehen.",
+     "vi": "Mình đá bóng và xem một bộ phim."
+    },
+    {
+     "who": "Du",
+     "de": "War der Film gut?",
+     "vi": "Phim có hay không?",
+     "wrong": [
+      "Wann ist das Spiel?",
+      "Hast du die Küche geputzt?"
+     ]
+    },
+    {
+     "who": "Max",
+     "de": "Ja, sehr! Aber ich habe die Hausaufgaben vergessen!",
+     "vi": "Hay lắm! Nhưng mình quên làm bài tập!"
+    }
+   ],
+   "check": {
+    "q": "Max quên gì?",
+    "options": [
+     "bài tập về nhà",
+     "dọn phòng",
+     "mua vé"
+    ]
+   }
+  },
+  {
+   "n": 30,
+   "title": "Wo bist du gewesen?",
+   "vi": "Kể chuyện đã qua (sein)",
+   "emoji": "🎓",
+   "place": "friends",
+   "words": [
+    {
+     "id": "de-30-1",
+     "de": "das Museum",
+     "art": "das",
+     "plural": "Museen",
+     "vi": "bảo tàng",
+     "pic": "🏛️",
+     "ex": "Das Museum ist sehr groß.",
+     "exVi": "Bảo tàng rất rộng."
+    },
+    {
+     "id": "de-30-2",
+     "de": "das Kino",
+     "art": "das",
+     "plural": "Kinos",
+     "vi": "rạp phim",
+     "pic": "🍿",
+     "ex": "Wir gehen heute ins Kino.",
+     "exVi": "Hôm nay chúng tôi đi xem phim."
+    },
+    {
+     "id": "de-30-3",
+     "de": "der See",
+     "art": "der",
+     "plural": "Seen",
+     "vi": "cái hồ",
+     "pic": "🏞️",
+     "ex": "Der See ist sehr kalt.",
+     "exVi": "Cái hồ rất lạnh."
+    },
+    {
+     "id": "de-30-4",
+     "de": "die Reise",
+     "art": "die",
+     "plural": "Reisen",
+     "vi": "chuyến đi",
+     "pic": "🗺️",
+     "ex": "Die Reise war sehr schön.",
+     "exVi": "Chuyến đi rất đẹp."
+    },
+    {
+     "id": "de-30-5",
+     "de": "die Leute",
+     "art": "die",
+     "vi": "mọi người",
+     "pic": "👥",
+     "ex": "Die Leute hier sind nett.",
+     "exVi": "Người ở đây tốt bụng."
+    },
+    {
+     "id": "de-30-6",
+     "de": "nett",
+     "vi": "tốt bụng, dễ mến",
+     "pic": "😊",
+     "ex": "Deine Schwester ist sehr nett.",
+     "exVi": "Chị bạn rất dễ mến."
+    },
+    {
+     "id": "de-30-7",
+     "de": "interessant",
+     "vi": "thú vị",
+     "pic": "🤩",
+     "ex": "Das Buch ist interessant.",
+     "exVi": "Quyển sách thú vị."
+    },
+    {
+     "id": "de-30-8",
+     "de": "zurück",
+     "vi": "trở lại",
+     "pic": "🔙",
+     "ex": "Ich bin am Sonntag zurück.",
+     "exVi": "Chủ nhật tôi về."
+    },
+    {
+     "id": "de-30-9",
+     "de": "immer",
+     "vi": "luôn luôn",
+     "pic": "♾️",
+     "ex": "Er kommt immer zu spät.",
+     "exVi": "Anh ấy luôn đến muộn."
+    },
+    {
+     "id": "de-30-10",
+     "de": "die Sprache",
+     "art": "die",
+     "plural": "Sprachen",
+     "vi": "ngôn ngữ",
+     "pic": "🌐",
+     "ex": "Deutsch ist eine schöne Sprache.",
+     "exVi": "Tiếng Đức là một ngôn ngữ đẹp."
+    }
+   ],
+   "small": [
+    {
+     "de": "gegangen",
+     "vi": "đã đi"
+    },
+    {
+     "de": "zu Hause",
+     "vi": "ở nhà"
+    },
+    {
+     "de": "das Eis",
+     "vi": "kem"
+    },
+    {
+     "de": "gesprochen",
+     "vi": "đã nói"
+    }
+   ],
+   "pattern": "Perfekt với sein",
+   "explain": "Động từ di chuyển từ nơi này sang nơi khác (gehen, fahren, kommen, fliegen) và bleiben, aufstehen dùng sein thay cho haben: Ich bin nach Berlin gefahren. Phân từ vẫn ở cuối câu.",
+   "examples": [
+    {
+     "de": "Ich bin ins Kino gegangen.",
+     "vi": "Tôi đã đi xem phim."
+    },
+    {
+     "de": "Sie ist gestern gekommen.",
+     "vi": "Hôm qua cô ấy đã đến."
+    },
+    {
+     "de": "Wir sind mit dem Zug gefahren.",
+     "vi": "Chúng tôi đã đi bằng tàu."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Ich ___ nach Hamburg gefahren.",
+     "options": [
+      "bin",
+      "habe",
+      "war"
+     ],
+     "vi": "Tôi đã đi Hamburg.",
+     "why": "di chuyển → sein"
+    },
+    {
+     "q": "Er ist zu Hause ___.",
+     "options": [
+      "geblieben",
+      "gebleibt",
+      "bleiben"
+     ],
+     "vi": "Anh ấy đã ở nhà.",
+     "why": "bleiben → geblieben, dùng sein"
+    },
+    {
+     "q": "Wir ___ Kaffee getrunken.",
+     "options": [
+      "haben",
+      "sind",
+      "waren"
+     ],
+     "vi": "Chúng tôi đã uống cà phê.",
+     "why": "không di chuyển → haben"
+    },
+    {
+     "q": "Wann ___ du aufgestanden?",
+     "options": [
+      "bist",
+      "hast",
+      "warst"
+     ],
+     "vi": "Bạn dậy lúc mấy giờ?",
+     "why": "aufstehen dùng sein"
+    },
+    {
+     "q": "Sie sind nach Vietnam ___.",
+     "options": [
+      "geflogen",
+      "gefliegt",
+      "fliegen"
+     ],
+     "vi": "Họ đã bay sang Việt Nam.",
+     "why": "fliegen → geflogen"
+    }
+   ],
+   "mistakes": [
+    {
+     "before": "Ich ",
+     "wrong": "habe",
+     "right": "bin",
+     "after": " ins Museum gegangen.",
+     "vi": "Tôi đã đi bảo tàng.",
+     "why": "gehen dùng sein"
+    },
+    {
+     "before": "Er ",
+     "wrong": "ist",
+     "right": "hat",
+     "after": " ein Eis gegessen.",
+     "vi": "Anh ấy đã ăn kem.",
+     "why": "essen dùng haben"
+    }
+   ],
+   "talk": [
+    {
+     "who": "Anna",
+     "de": "Lan! Wo bist du gewesen?",
+     "vi": "Lan! Bạn đã đi đâu thế?"
+    },
+    {
+     "who": "Du",
+     "de": "Ich bin nach München gefahren.",
+     "vi": "Mình đã đi München.",
+     "wrong": [
+      "Ich fahre morgen nach München.",
+      "Ich habe einen Film gesehen."
+     ]
+    },
+    {
+     "who": "Anna",
+     "de": "Wie war die Reise?",
+     "vi": "Chuyến đi thế nào?"
+    },
+    {
+     "who": "Du",
+     "de": "Sehr interessant! Ich bin ins Museum gegangen.",
+     "vi": "Rất thú vị! Mình đã đi bảo tàng.",
+     "wrong": [
+      "Der Koffer war zu klein.",
+      "Ich bin am Sonntag zurück."
+     ]
+    },
+    {
+     "who": "Anna",
+     "de": "Hast du Deutsch gesprochen?",
+     "vi": "Bạn có nói tiếng Đức không?"
+    },
+    {
+     "who": "Du",
+     "de": "Ja, immer! Die Leute sind sehr nett.",
+     "vi": "Có, lúc nào cũng nói! Mọi người rất tốt bụng.",
+     "wrong": [
+      "Nein, ich war im Kino.",
+      "Ja, die Reise war lang."
+     ]
+    },
+    {
+     "who": "Anna",
+     "de": "Dein Deutsch ist jetzt sehr gut!",
+     "vi": "Tiếng Đức của bạn bây giờ rất giỏi!"
+    }
+   ],
+   "check": {
+    "q": "Ở München, Lan đã:",
+    "options": [
+     "đi bảo tàng",
+     "đi xem phim",
+     "bơi ở hồ"
+    ]
+   }
+  }
+ ]
+}

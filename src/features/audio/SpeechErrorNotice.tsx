@@ -8,6 +8,7 @@ const NAME: Record<SpeechLanguage, [string, string, string]> = {
   zh: ['Chinese (Simplified, China)', 'Chinese (China mainland)', 'Chinese (Mandarin)'],
   en: ['English', 'English', 'English'],
   ko: ['Korean', 'Korean', 'Korean'],
+  de: ['German', 'German', 'German'],
 };
 
 /** Explains how to get a voice when the device can't speak the lesson language. */

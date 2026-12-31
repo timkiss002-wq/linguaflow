@@ -7,7 +7,7 @@ import { DEFAULT_SETTINGS } from '@/features/profile/schemas';
 const pause = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 /** Plays sentences with the learner's voice/volume settings. Only one thing plays at a time. */
-export function useSpeech(language: SpeechLanguage, overrides: { volume?: number } = {}) {
+export function useSpeech(language: SpeechLanguage, overrides: { volume?: number; pitch?: number } = {}) {
   const { data: profile } = useProfile();
   const settings = profile?.settings ?? DEFAULT_SETTINGS;
   const [playingKey, setPlayingKey] = useState<string | null>(null);
@@ -27,7 +27,8 @@ export function useSpeech(language: SpeechLanguage, overrides: { volume?: number
           language,
           rate,
           volume: (overrides.volume ?? settings.volume) / 100,
-          voiceName: language === 'zh' ? settings.voiceZh : language === 'ko' ? null : settings.voiceEn,
+          pitch: overrides.pitch,
+          voiceName: language === 'zh' ? settings.voiceZh : language === 'ko' || language === 'de' ? null : settings.voiceEn,
         });
       } catch (e) {
         if (id === runId.current) setError(e instanceof SpeechError ? e : new SpeechError('failed', String(e)));
@@ -36,7 +37,7 @@ export function useSpeech(language: SpeechLanguage, overrides: { volume?: number
         if (id === runId.current) setPlayingKey(null);
       }
     },
-    [language, overrides.volume, settings.volume, settings.voiceEn, settings.voiceZh],
+    [language, overrides.volume, overrides.pitch, settings.volume, settings.voiceEn, settings.voiceZh],
   );
 
   const stop = useCallback(() => {

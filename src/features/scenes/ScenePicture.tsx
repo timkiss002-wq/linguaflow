@@ -13,13 +13,13 @@ export interface Look {
   beard?: boolean;
   glasses?: boolean;
 }
-const LOOKS: Record<string, Look> = {
+export const LOOKS: Record<string, Look> = {
   Linh: { skin: '#f3c9a5', hair: '#3a2a2a', top: '#e8736a', style: 'long' },
   Mai: { skin: '#f0c19a', hair: '#2b2230', top: '#5aa88f', style: 'bun', glasses: true },
   Nam: { skin: '#e8b48c', hair: '#26232b', top: '#4f79c4', style: 'short' },
   David: { skin: '#f7d6bf', hair: '#b9773f', top: '#6f8f55', style: 'wavy', beard: true },
 };
-const ME: Look = { skin: '#efbf98', hair: '#2f2a35', top: '#f2b838', style: 'cap' };
+export const ME: Look = { skin: '#efbf98', hair: '#2f2a35', top: '#f2b838', style: 'cap' };
 
 /** A person from the waist up; (0,0) is the middle of the neck. `dir`: 1 looks right, -1 looks left. */
 export function Person({ x, y, dir, look, talking }: { x: number; y: number; dir: 1 | -1; look: Look; talking: boolean }) {
@@ -203,7 +203,7 @@ const PLACE = { cafe: Cafe, supermarket: Market, park: Park };
 const NAME: Record<PlaceId, string> = { cafe: 'quán cafe', supermarket: 'siêu thị', park: 'công viên' };
 
 /** The place with the two people in it; whoever speaks moves. The other person sits on the left, the learner on the right. */
-export function ScenePicture({ place, who, speaker, className }: { place: PlaceId; who: string; speaker: Speaker; className?: string }) {
+export function ScenePicture({ place, who, look = who, speaker, className }: { place: PlaceId; who: string; /** whose looks the other person has */ look?: string; speaker: Speaker; className?: string }) {
   const Place = PLACE[place];
   const y = place === 'supermarket' ? 226 : 222;
   return (
@@ -211,7 +211,7 @@ export function ScenePicture({ place, who, speaker, className }: { place: PlaceI
       <Place
         people={
           <>
-            <Person x={200} y={y} dir={1} look={LOOKS[who] ?? LOOKS.Linh!} talking={speaker === 'them'} />
+            <Person x={200} y={y} dir={1} look={LOOKS[look] ?? LOOKS.Linh!} talking={speaker === 'them'} />
             <Person x={440} y={y} dir={-1} look={ME} talking={speaker === 'me'} />
           </>
         }

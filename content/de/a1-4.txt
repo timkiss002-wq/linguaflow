@@ -1,0 +1,362 @@
+@ 21 | Mit dem Bus | Đi lại | 🚌 | park
+w der Bus, Busse | xe buýt | 🚌 | Der Bus kommt um acht Uhr. | Xe buýt đến lúc tám giờ.
+w der Zug, Züge | tàu hỏa | 🚆 | Der Zug ist sehr schnell. | Tàu rất nhanh.
+w das Auto, Autos | ô tô | 🚗 | Mein Vater hat ein Auto. | Bố tôi có một chiếc ô tô.
+w das Fahrrad, Fahrräder | xe đạp | 🚲 | Mein Fahrrad ist alt. | Xe đạp của tôi cũ.
+w die U-Bahn, U-Bahnen | tàu điện ngầm | 🚇 | Gibt es in Hanoi eine U-Bahn? | Ở Hà Nội có tàu điện ngầm không?
+w das Taxi, Taxis | xe taxi | 🚕 | Ein Taxi ist zu teuer. | Taxi đắt quá.
+w die Fahrkarte, Fahrkarten | vé xe | 🎫 | Ich brauche eine Fahrkarte. | Tôi cần một vé xe.
+w zu Fuß | đi bộ | 👣 | Ich gehe gern zu Fuß. | Tôi thích đi bộ. | Fuß
+w pünktlich | đúng giờ | ⏰ | Der Zug ist heute pünktlich. | Hôm nay tàu đúng giờ.
+w die Arbeit, Arbeiten | công việc, chỗ làm | 💼 | Ich fahre zur Arbeit. | Tôi đi làm.
++ warten = chờ ; warte wartest wartet
++ einer = một (die, sau mit)
+g mit + Dativ: mit dem Bus · mit der U-Bahn | Đi bằng gì: fahren mit + Dativ. der và das → dem, die → der. Riêng đi bộ là zu Fuß gehen, không dùng mit.
+e Ich fahre mit dem Bus. | Tôi đi bằng xe buýt.
+e Anna fährt mit der U-Bahn zur Arbeit. | Anna đi làm bằng tàu điện ngầm.
+e Wir gehen zu Fuß. | Chúng tôi đi bộ.
+q Ich fahre mit ___ Zug. | *dem / der / den | Tôi đi bằng tàu hỏa. | der Zug → dem
+q Er fährt mit ___ U-Bahn. | *der / dem / die | Anh ấy đi tàu điện ngầm. | die U-Bahn → der
+q Wir fahren ___ dem Auto. | *mit / aus / zu | Chúng tôi đi bằng ô tô. | đi bằng gì: mit
+q Ich gehe zu ___. | *Fuß / Schuh / Bus | Tôi đi bộ. | zu Fuß = đi bộ
+q Sie ___ mit dem Fahrrad. | *fährt / fahrt / geht | Cô ấy đi xe đạp. | fahren: sie fährt
+f Ich fahre mit [das>dem] Fahrrad. | Tôi đi xe đạp. | sau mit: das → dem
+f Er [geht>fährt] mit dem Zug nach Berlin. | Anh ấy đi tàu tới Berlin. | đi bằng xe dùng fahren
+d Max | Wie kommst du zur Arbeit, Anna? | Bạn đi làm bằng gì, Anna?
+D Ich fahre mit der U-Bahn. | Mình đi tàu điện ngầm. | Ich arbeite am Samstag. | Ich fahre am Morgen.
+d Max | Ist sie pünktlich? | Nó có đúng giờ không?
+D Ja, sehr! Und du? | Có, rất đúng giờ! Còn bạn? | Ja, sie ist sehr groß. | Nein, sie ist nicht teuer.
+d Max | Ich fahre mit dem Bus. Ich warte heute dreißig Minuten! | Mình đi xe buýt. Hôm nay mình chờ ba mươi phút rồi!
+D Fahren wir mit dem Taxi? | Bọn mình đi taxi nhé? | Hast du ein Fahrrad? | Kaufst du die Fahrkarte?
+d Max | Nein, zu teuer. Wir gehen zu Fuß! | Không, đắt quá. Mình đi bộ thôi!
+c Cuối cùng họ đi bằng gì? | đi bộ | taxi | xe buýt
+
+@ 22 | Das Wetter | Thời tiết | ⛅ | park
+w das Wetter | thời tiết | ⛅ | Das Wetter ist heute schön. | Hôm nay thời tiết đẹp.
+w die Sonne | mặt trời | ☀️ | Heute scheint die Sonne. | Hôm nay trời nắng. | scheint
+w regnen | mưa | 🌧️ | Heute regnet es viel. | Hôm nay mưa nhiều. | regnet
+w schneien | có tuyết | ❄️ | In Vietnam schneit es nicht. | Ở Việt Nam không có tuyết. | schneit
+w warm | ấm | 🌤️ | Heute ist es warm. | Hôm nay trời ấm.
+w kalt | lạnh | 🥶 | Es ist sehr kalt! | Trời lạnh quá!
+w heiß | nóng | 🥵 | Der Kaffee ist zu heiß. | Cà phê nóng quá.
+w der Sommer, Sommer | mùa hè | 🏖️ | Im Sommer schwimme ich gern. | Mùa hè tôi thích bơi.
+w der Winter, Winter | mùa đông | ⛄ | Im Winter ist es kalt. | Mùa đông trời lạnh.
+w der Regenschirm, Regenschirme | cái ô | ☂️ | Hast du einen Regenschirm? | Bạn có ô không?
++ der Frühling = mùa xuân
++ der Herbst = mùa thu
+g es + thời tiết · im + mùa | Nói thời tiết luôn dùng es: Es regnet. Es ist kalt. Mùa nào thì dùng im: im Sommer, im Winter, im Frühling, im Herbst. Đưa mùa lên đầu câu thì es đứng sau động từ.
+e Es regnet. | Trời mưa.
+e Im Winter schneit es in Deutschland. | Mùa đông ở Đức có tuyết.
+e Wie ist das Wetter? – Es ist warm. | Thời tiết thế nào? – Trời ấm.
+q ___ regnet. | *Es / Er / Das | Trời mưa. | thời tiết → es
+q ___ Sommer ist es heiß. | *Im / Am / Um | Mùa hè trời nóng. | mùa → im
+q Im Winter ___ in Berlin. | *schneit es / es schneit / schneien es | Mùa đông ở Berlin có tuyết. | động từ đứng thứ 2
+q Es regnet. Ich brauche einen ___. | *Regenschirm / Kühlschrank / Garten | Trời mưa. Tôi cần một cái ô. | Regen = mưa, Schirm = ô
+q Es ist nicht kalt, es ist ___. | *warm / spät / alt | Trời không lạnh, trời ấm. | kalt ↔ warm
+f [Am>Im] Winter ist es kalt. | Mùa đông trời lạnh. | mùa → im, ngày → am
+f Heute [ist>scheint] die Sonne. | Hôm nay trời nắng. | mặt trời chiếu: scheinen
+d Anna | Hallo Lan! Wie ist das Wetter in Hanoi? | Chào Lan! Thời tiết Hà Nội thế nào?
+D Es ist sehr heiß. | Trời rất nóng. | Es ist halb zwei. | Es ist sehr weit.
+d Anna | Hier ist es kalt und es schneit! | Ở đây lạnh và có tuyết!
+D Schön! In Vietnam schneit es nicht. | Đẹp thế! Ở Việt Nam không có tuyết. | Schön! Ich schwimme gern. | Ja, der Sommer ist heiß.
+d Anna | Im Sommer komme ich nach Vietnam. | Mùa hè mình sẽ sang Việt Nam.
+D Gut! Im Sommer regnet es viel. Du brauchst einen Regenschirm. | Hay quá! Mùa hè mưa nhiều. Bạn cần một cái ô. | Gut! Im Winter ist es kalt. Du brauchst eine Jacke. | Nein, ich komme im Winter.
+d Anna | Ja! Und du kommst im Winter nach Berlin. | Ừ! Còn bạn thì mùa đông sang Berlin nhé.
+c Ở chỗ Anna, thời tiết: | lạnh, có tuyết | nóng, nắng | ấm, có mưa
+
+@ 23 | Zum Geburtstag | Sinh nhật và tháng | 🎂 | home
+w der Geburtstag, Geburtstage | sinh nhật | 🎂 | Heute ist mein Geburtstag! | Hôm nay là sinh nhật tôi!
+w das Geschenk, Geschenke | món quà | 🎁 | Ich habe ein Geschenk für dich. | Tôi có quà cho bạn.
+w die Party, Partys | bữa tiệc | 🥳 | Die Party ist am Samstag. | Bữa tiệc vào thứ bảy.
+w einladen | mời | 💌 | Ich lade meine Freunde ein. | Tôi mời bạn bè. | lade lädst lädt laden
+w feiern | ăn mừng | 🎉 | Wir feiern heute Abend. | Tối nay chúng tôi ăn mừng. | feiere feierst feiert
+w der Januar | tháng một | 🎆 | Im Januar ist es kalt. | Tháng một trời lạnh.
+w der Mai | tháng năm | 🌼 | Im Mai ist das Wetter schön. | Tháng năm thời tiết đẹp.
+w der Juli | tháng bảy | 🌞 | Im Juli ist es heiß. | Tháng bảy trời nóng.
+w der Dezember | tháng mười hai | 🎄 | Im Dezember schneit es. | Tháng mười hai có tuyết.
+w der Monat, Monate | tháng | 🗓️ | Ein Jahr hat zwölf Monate. | Một năm có mười hai tháng.
++ für = cho, dành cho
++ dich = bạn (tân ngữ)
++ mich = tôi (tân ngữ)
++ Februar = tháng 2
++ März = tháng 3
++ April = tháng 4
++ Juni = tháng 6
++ August = tháng 8
++ September = tháng 9
++ Oktober = tháng 10
++ November = tháng 11
++ alles Gute = chúc mọi điều tốt lành
++ ersten = mồng một ; zweiten dritten zwanzigsten
+g im Mai · am zweiten Mai · für mich / dich | Tháng dùng im: im Mai. Ngày cụ thể dùng am + số thứ tự: đến 19 thêm -ten (am zweiten Mai, riêng am ersten, am dritten), từ 20 thêm -sten (am zwanzigsten Juli). für + Akkusativ: für mich, für dich, für ihn.
+e Wann hast du Geburtstag? | Sinh nhật bạn khi nào?
+e Ich habe am ersten Juli Geburtstag. | Sinh nhật tôi ngày một tháng bảy.
+e Das Geschenk ist für dich. | Món quà này dành cho bạn.
+q Mein Geburtstag ist ___ Mai. | *im / am / um | Sinh nhật tôi vào tháng năm. | tháng → im
+q Ich habe ___ ersten Januar Geburtstag. | *am / im / um | Sinh nhật tôi ngày một tháng một. | ngày cụ thể → am
+q Das ist für ___. | *dich / du / dein | Cái này cho bạn. | für + Akkusativ: du → dich
+q Der Kuchen ist für ___. | *mich / ich / mein | Cái bánh cho tôi. | für: ich → mich
+q Ich lade meine Freunde ___. | *ein / auf / fern | Tôi mời bạn bè. | einladen tách: … ein
+f Das Geschenk ist für [er>ihn]. | Món quà cho anh ấy. | sau für: er → ihn
+f Die Party ist [im>am] zweiten Juni. | Bữa tiệc ngày hai tháng sáu. | có ngày cụ thể → am
+d Anna | Lan, ich habe am Samstag Geburtstag! | Lan ơi, thứ bảy là sinh nhật mình!
+D Schön! Feierst du? | Hay quá! Bạn có tổ chức không? | Schön! Regnet es? | Wann hast du Geburtstag?
+d Anna | Ja, ich lade dich ein. Die Party ist um sieben Uhr. | Có, mình mời bạn. Bữa tiệc lúc bảy giờ.
+D Danke, ich komme gern! | Cảm ơn, mình rất muốn đến! | Danke, das Geschenk ist schön! | Nein, sie ist im Juli.
+d Anna | Gut! Max kommt auch. | Tốt quá! Max cũng đến.
+D Alles Gute zum Geburtstag! Das ist für dich. | Chúc mừng sinh nhật! Cái này cho bạn. | Alles Gute! Ich habe im Mai Geburtstag. | Danke! Das ist für mich.
+d Anna | Ein Buch! Vielen Dank, Lan! | Một quyển sách! Cảm ơn Lan nhiều!
+c Lan tặng Anna: | một quyển sách | một cái bánh | một cái túi
+
+@ 24 | Beim Arzt | Ở phòng khám | 🏥 | clinic
+w der Kopf, Köpfe | cái đầu | 🗣️ | Mein Kopf ist heiß. | Đầu tôi nóng.
+w der Bauch, Bäuche | cái bụng | 🫃 | Mein Bauch tut weh. | Bụng tôi đau. | tut weh
+w der Hals, Hälse | cổ, họng | 🧣 | Mein Hals tut weh. | Họng tôi đau.
+w die Hand, Hände | bàn tay | ✋ | Die Hand ist klein. | Bàn tay nhỏ.
+w das Bein, Beine | cái chân | 🦵 | Ein Hund hat vier Beine. | Con chó có bốn chân.
+w krank | ốm | 🤒 | Ich bin heute krank. | Hôm nay tôi ốm.
+w gesund | khỏe | 💪 | Obst ist gesund. | Hoa quả tốt cho sức khỏe.
+w das Fieber | cơn sốt | 🌡️ | Das Kind hat Fieber. | Đứa trẻ bị sốt.
+w das Medikament, Medikamente | thuốc | 💊 | Ich brauche ein Medikament. | Tôi cần thuốc.
+w bleiben | ở lại | 🏠 | Ich bleibe heute im Bett. | Hôm nay tôi nằm trên giường. | bleibe bleibst bleibt
++ müssen = phải ; muss musst
++ wehtun = đau ; tun
++ seit = từ (khi nào tới nay)
+g müssen: ich muss · du musst · er/sie muss | Dùng như können: müssen đứng thứ 2, động từ chính nguyên mẫu ở cuối câu. Nói đau ở đâu: Mein Kopf tut weh (một), Meine Beine tun weh (nhiều).
+e Ich muss im Bett bleiben. | Tôi phải nằm trên giường.
+e Du musst viel Wasser trinken. | Bạn phải uống nhiều nước.
+e Meine Beine tun weh. | Chân tôi đau.
+q Ich ___ heute arbeiten. | *muss / musst / müssen | Hôm nay tôi phải làm việc. | ich → muss
+q Du ___ viel schlafen. | *musst / muss / müsst | Bạn phải ngủ nhiều. | du → musst
+q Mein Kopf ___ weh. | *tut / tun / ist | Đầu tôi đau. | một → tut weh
+q Sie muss zum Arzt ___. | *gehen / geht / gehe | Cô ấy phải đi bác sĩ. | động từ chính để nguyên mẫu
+q Ich habe Fieber. Ich bin ___. | *krank / gesund / pünktlich | Tôi bị sốt. Tôi ốm. | có sốt → ốm
+f Er [musst>muss] zum Arzt gehen. | Anh ấy phải đi bác sĩ. | er → muss
+f Meine Hände [tut>tun] weh. | Tay tôi đau. | nhiều → tun weh
+d Herr Berg | Guten Tag! Was haben Sie? | Xin chào! Cô bị sao?
+D Mein Hals tut weh und ich habe Fieber. | Tôi đau họng và bị sốt. | Ich habe zwei Kinder und einen Hund. | Ich bin gesund, danke.
+d Herr Berg | Seit wann sind Sie krank? | Cô ốm từ bao giờ?
+D Seit Montag. | Từ thứ hai. | Am Montag. | Um halb acht.
+d Herr Berg | Sie müssen im Bett bleiben und viel trinken. | Cô phải nằm nghỉ và uống nhiều nước.
+D Muss ich ein Medikament nehmen? | Tôi có phải uống thuốc không? | Muss ich heute kochen? | Kann ich Fußball spielen?
+d Herr Berg | Ja, die Apotheke ist hier rechts. | Có, hiệu thuốc ở ngay bên phải.
++ nehmen = lấy, dùng, uống (thuốc)
+c Cô ấy bị: | đau họng, sốt | đau bụng | đau chân
+
+@ 25 | Arbeit und Beruf | Công việc | 💼 | class
+w der Beruf, Berufe | nghề nghiệp | 🧑‍🔧 | Was ist dein Beruf? | Nghề của bạn là gì?
+w das Büro, Büros | văn phòng | 🏢 | Mein Büro ist in der Stadt. | Văn phòng tôi ở trong thành phố.
+w die Firma, Firmen | công ty | 🏭 | Die Firma ist sehr groß. | Công ty rất lớn.
+w der Kollege, Kollegen | đồng nghiệp (nam) | 👨‍💼 | Mein Kollege heißt Paul. | Đồng nghiệp của tôi tên là Paul.
+w die Kollegin, Kolleginnen | đồng nghiệp (nữ) | 👩‍💼 | Meine Kollegin ist krank. | Đồng nghiệp của tôi ốm.
+w der Chef, Chefs | sếp | 🧑‍💼 | Der Chef kommt heute spät. | Hôm nay sếp đến muộn.
+w der Computer, Computer | máy tính | 💻 | Ich arbeite viel am Computer. | Tôi làm việc nhiều với máy tính.
+w das Problem, Probleme | vấn đề | ⚠️ | Kein Problem! | Không vấn đề gì!
+w die Pause, Pausen | giờ nghỉ | ☕ | Wir machen jetzt eine Pause. | Giờ chúng tôi nghỉ một lát.
+w machen | làm | 🔨 | Was machst du heute? | Hôm nay bạn làm gì? | mache machst macht
++ wollen = muốn ; will willst
++ warum = tại sao
++ weil = bởi vì
++ ihr = các bạn ; habt seid
+g wollen: ich will · du willst · er/sie will | Muốn làm gì (ý định mạnh hơn möchten). Dùng như können: động từ chính nguyên mẫu ở cuối câu. Với ihr (các bạn), đuôi động từ là -t: ihr macht, ihr habt, riêng sein là ihr seid.
+e Ich will heute nicht arbeiten. | Hôm nay tôi không muốn làm việc.
+e Was willst du machen? | Bạn muốn làm gì?
+e Macht ihr jetzt eine Pause? | Các bạn nghỉ bây giờ à?
+q Ich ___ Arzt werden. | *will / willst / wollen | Tôi muốn trở thành bác sĩ. | ich → will
+q Er will eine Pause ___. | *machen / macht / mache | Anh ấy muốn nghỉ. | động từ chính để nguyên mẫu
+q Was ___ ihr heute? | *macht / machen / machst | Hôm nay các bạn làm gì? | ihr → -t
+q Wir ___ am Computer arbeiten. | *wollen / will / willst | Chúng tôi muốn làm việc với máy tính. | wir → wollen
+q ___ ihr müde? | *Seid / Sind / Bist | Các bạn mệt à? | ihr → seid
+f Sie [willt>will] in Berlin arbeiten. | Cô ấy muốn làm việc ở Berlin. | er/sie → will, không có -t
+f [Haben>Habt] ihr ein Problem? | Các bạn có vấn đề gì à? | ihr → habt
++ werden = trở thành
+d Max | Hallo Anna! Bist du noch im Büro? | Chào Anna! Bạn vẫn ở văn phòng à?
+D Ja, mein Computer hat ein Problem. | Ừ, máy tính của mình bị trục trặc. | Nein, mein Büro ist groß. | Ja, der Chef ist jung.
+d Max | Kann ich dir helfen? | Mình giúp bạn được không?
+D Ja, bitte! Ich verstehe es nicht. | Có, giúp mình với! Mình không hiểu. | Nein, danke. Ich habe Pause. | Ja, ich helfe dir gern.
+d Max | Kein Problem. Er ist zu alt. Du brauchst einen Computer! | Không sao. Nó cũ quá rồi. Bạn cần một cái máy tính!
+D Der Chef will keinen Computer kaufen. | Sếp không muốn mua máy tính. | Der Chef kommt heute nicht. | Meine Kollegin arbeitet gern.
+d Max | Dann machen wir jetzt eine Pause! | Thế thì bọn mình nghỉ thôi!
++ noch = vẫn, còn
++ dir = cho bạn, giúp bạn
+c Máy tính bị sao? | cũ quá | mất rồi | bẩn quá
+
+@ 26 | Im Restaurant | Ở nhà hàng | 🍽️ | cafe
+w das Restaurant, Restaurants | nhà hàng | 🍽️ | Das Restaurant ist sehr gut. | Nhà hàng rất ngon.
+w die Speisekarte, Speisekarten | thực đơn | 📋 | Die Speisekarte, bitte! | Cho tôi xem thực đơn!
+w die Rechnung, Rechnungen | hóa đơn | 🧾 | Wir möchten die Rechnung, bitte. | Cho chúng tôi hóa đơn.
+w die Suppe, Suppen | món súp | 🍲 | Die Suppe ist zu heiß. | Súp nóng quá.
+w das Bier, Biere | bia | 🍺 | Mein Opa trinkt gern Bier. | Ông tôi thích uống bia.
+w das Hähnchen, Hähnchen | thịt gà | 🍗 | Ich nehme das Hähnchen mit Reis. | Tôi lấy món gà với cơm. | nehme nimmst nimmt
+w bestellen | gọi món, đặt | 🛎️ | Ich möchte bestellen. | Tôi muốn gọi món. | bestelle bestellst bestellt
+w bezahlen | trả tiền | 💳 | Kann ich mit Karte bezahlen? | Tôi trả bằng thẻ được không? | bezahle bezahlst bezahlt
+w der Hunger | cơn đói | 😋 | Ich habe Hunger. | Tôi đói.
+w der Durst | cơn khát | 🥵 | Hast du Durst? | Bạn khát không?
++ die Karte = thẻ
++ zusammen = cùng nhau
++ getrennt = riêng (trả tiền)
++ hätte = muốn (rất lịch sự)
+g Ich hätte gern … · Ich nehme … | Gọi món lịch sự: Ich hätte gern + Akkusativ (đồ ăn). Nói gọn: Ich nehme + món. nehmen chia bất quy tắc: du nimmst, er nimmt. Đói, khát dùng haben: Ich habe Hunger, không nói "Ich bin".
+e Ich hätte gern eine Suppe. | Cho tôi một bát súp.
+e Er nimmt den Fisch. | Anh ấy lấy món cá.
+e Zusammen oder getrennt? | Trả chung hay riêng ạ?
+q Ich ___ Hunger. | *habe / bin / mache | Tôi đói. | đói dùng haben
+q Ich hätte gern ___ Kaffee. | *einen / ein / eine | Cho tôi một ly cà phê. | der Kaffee → einen
+q Was ___ du? – Das Hähnchen. | *nimmst / nehmst / nehme | Bạn lấy món gì? – Món gà. | nehmen: du nimmst
+q Ich möchte bezahlen. Die ___, bitte! | *Rechnung / Speisekarte / Suppe | Tôi muốn trả tiền. Cho tôi hóa đơn! | trả tiền → Rechnung
+q Er ___ die Suppe. | *nimmt / nehmt / nimmst | Anh ấy lấy món súp. | er nimmt
+f Ich [bin>habe] Durst. | Tôi khát. | khát dùng haben
+f Sie [nehmt>nimmt] ein Bier. | Cô ấy lấy một ly bia. | nehmen: sie nimmt
+d Kellner | Guten Abend! Möchten Sie bestellen? | Chào buổi tối! Quý khách gọi món chưa ạ?
+D Ja, ich hätte gern das Hähnchen mit Reis. | Vâng, cho tôi món gà với cơm. | Ja, die Rechnung, bitte. | Nein, ich bezahle mit Karte.
+d Kellner | Und was trinken Sie? | Và quý khách uống gì ạ?
+D Ich nehme ein Wasser, bitte. | Cho tôi một ly nước. | Ich nehme die Suppe, bitte. | Ich habe Hunger.
+d Kellner | Hier, bitte! Ist das Essen gut? | Của quý khách đây! Đồ ăn có ngon không ạ?
+D Ja, sehr lecker! Ich möchte bezahlen. | Rất ngon! Tôi muốn trả tiền. | Ja, ich möchte bestellen. | Nein, ich habe keinen Durst.
+d Kellner | Das sind zwölf Euro. Mit Karte? | Mười hai euro ạ. Trả bằng thẻ chứ ạ?
+c Cô ấy gọi: | gà với cơm và nước | súp và bia | cá với cơm
+
+@ 27 | Am Telefon | Gọi điện và nhắn tin | 📞 | home
+w anrufen | gọi điện | 📞 | Ich rufe dich morgen an. | Mai tôi gọi cho bạn. | rufe rufst ruft rufen an
+w die Nummer, Nummern | số (điện thoại) | 🔢 | Wie ist deine Nummer? | Số của bạn là gì?
+w die E-Mail, E-Mails | thư điện tử | 📧 | Ich schreibe eine E-Mail. | Tôi viết một email.
+w die Nachricht, Nachrichten | tin nhắn | 💬 | Ich habe eine Nachricht von Anna. | Tôi có tin nhắn của Anna.
+w treffen | gặp | 🤝 | Ich treffe heute meine Freunde. | Hôm nay tôi gặp bạn bè. | treffe triffst trifft
+w vergessen | quên | 🤦 | Er vergisst alles! | Anh ấy quên hết mọi thứ! | vergesse vergisst
+w wissen | biết | 🧠 | Ich weiß es nicht. | Tôi không biết. | weiß weißt
+w lieben | yêu | ❤️ | Ich liebe dich. | Anh yêu em. | liebe liebst liebt
+w das Foto, Fotos | bức ảnh | 📷 | Das Foto ist sehr schön. | Bức ảnh rất đẹp.
+w wichtig | quan trọng | ❗ | Die Nachricht ist wichtig. | Tin nhắn này quan trọng.
++ alles = tất cả, mọi thứ
++ uns = chúng tôi (tân ngữ)
++ euch = các bạn (tân ngữ)
+g mich · dich · ihn / sie / es · uns · euch | Đại từ khi là tân ngữ (Akkusativ): ich → mich, du → dich, er → ihn, wir → uns, ihr → euch. sie và es giữ nguyên: Ich rufe dich an. Er liebt sie.
+e Rufst du mich morgen an? | Mai bạn gọi cho tôi nhé?
+e Ich kenne ihn nicht. | Tôi không quen anh ấy.
+e Wir treffen euch am Bahnhof. | Chúng tôi gặp các bạn ở nhà ga.
++ kennen = quen, biết (ai) ; kenne kennst kennt
+q Ich rufe ___ an. | *dich / du / dein | Tôi gọi cho bạn. | du → dich
+q Kennst du Max? – Ja, ich kenne ___. | *ihn / er / es | Bạn quen Max không? – Có, tôi quen anh ấy. | er → ihn
+q Er liebt ___. | *mich / ich / mein | Anh ấy yêu tôi. | ich → mich
+q Treffen wir ___ morgen? | *uns / wir / euch | Mai mình gặp nhau nhé? | wir → uns
+q Sie ruft um acht Uhr ___. | *an / auf / ein | Cô ấy gọi lúc tám giờ. | anrufen tách: … an
+f Ich treffe [er>ihn] am Montag. | Tôi gặp anh ấy vào thứ hai. | tân ngữ: ihn
+f [Anrufst>Rufst] du mich an? | Bạn gọi cho tôi nhé? | an tách xuống cuối câu
+d Max | Hallo Lan, hier ist Max! | A lô Lan, Max đây!
+D Hallo Max! Wie geht es dir? | Chào Max! Bạn khỏe không? | Hallo Max! Wie heißt du? | Tschüss, Max!
+d Max | Gut, danke! Treffen wir uns am Freitag? | Khỏe, cảm ơn! Thứ sáu gặp nhau nhé?
+D Am Freitag muss ich arbeiten. Am Samstag? | Thứ sáu mình phải làm việc. Thứ bảy nhé? | Am Freitag kaufe ich ein. | Nein, ich kenne ihn nicht.
+d Max | Ja, um drei Uhr im Café. Kommt Anna auch? | Ừ, ba giờ ở quán cà phê. Anna có đến không?
+D Ich weiß es nicht. Ich rufe sie an. | Mình không biết. Mình sẽ gọi cho bạn ấy. | Ich weiß es nicht. Ich rufe dich an. | Ja, ich liebe das Café.
+d Max | Gut, ich schreibe euch eine Nachricht. | Được, mình sẽ nhắn tin cho các bạn.
++ das Café = quán cà phê
+c Họ hẹn gặp nhau ở đâu? | quán cà phê | nhà ga | văn phòng
+
+@ 28 | Reisen | Du lịch | 🧳 | park
+w reisen | đi du lịch | 🧳 | Meine Eltern reisen gern. | Bố mẹ tôi thích đi du lịch. | reise reist
+w der Koffer, Koffer | va-li | 🧳 | Mein Koffer ist zu klein. | Va-li của tôi nhỏ quá.
+w der Pass, Pässe | hộ chiếu | 🛂 | Wo ist mein Pass? | Hộ chiếu của tôi đâu?
+w das Flugzeug, Flugzeuge | máy bay | ✈️ | Das Flugzeug ist sehr groß. | Máy bay rất to.
+w der Flughafen, Flughäfen | sân bay | 🛫 | Wir fahren zum Flughafen. | Chúng tôi đi ra sân bay.
+w das Meer, Meere | biển | 🌊 | Im Sommer fahren wir ans Meer. | Mùa hè chúng tôi đi biển. | ans
+w der Berg, Berge | ngọn núi | ⛰️ | Der Berg ist sehr schön. | Ngọn núi rất đẹp.
+w der Urlaub, Urlaube | kỳ nghỉ | 🏝️ | Ich habe im Juli Urlaub. | Tháng bảy tôi được nghỉ.
+w fliegen | bay | 🛩️ | Ich fliege nach Deutschland. | Tôi bay sang Đức. | fliege fliegst fliegt
+w vergleichen | so sánh | ⚖️ | Ich vergleiche die Hotels. | Tôi so sánh các khách sạn. | vergleiche vergleichst vergleicht
++ das Ticket = vé ; Tickets
++ als = hơn (so sánh)
++ größer = to hơn
++ besser = tốt hơn
++ lieber = thích hơn
+g nach Deutschland · ans Meer · billiger als | Đi tới nước, thành phố: nach. Đi biển: ans Meer. So sánh hơn: tính từ + -er + als: klein → kleiner als, billig → billiger als. Vài từ ngắn đổi nguyên âm: groß → größer. Bất quy tắc: gut → besser.
+e Ich fliege nach Berlin. | Tôi bay tới Berlin.
+e Der Zug ist billiger als das Flugzeug. | Tàu rẻ hơn máy bay.
+e Das Hotel hier ist besser. | Khách sạn này tốt hơn.
+q Wir fliegen ___ Vietnam. | *nach / zu / in | Chúng tôi bay sang Việt Nam. | nước → nach
+q Der Bus ist billiger ___ das Taxi. | *als / wie / und | Xe buýt rẻ hơn taxi. | so sánh hơn: als
+q Mein Koffer ist ___ als dein Koffer. | *kleiner / klein / kleine | Va-li tôi nhỏ hơn va-li bạn. | thêm -er
+q Das Hotel ist gut, aber die Wohnung ist ___. | *besser / guter / gut | Khách sạn tốt, nhưng căn hộ tốt hơn. | gut → besser
+q Im Juli fahren wir ans ___. | *Meer / Büro / Fieber | Tháng bảy chúng tôi đi biển. | ans Meer = ra biển
+f Berlin ist [großer>größer] als Hamburg. | Berlin lớn hơn Hamburg. | groß → größer
+f Ich fliege [zu>nach] Deutschland. | Tôi bay sang Đức. | nước → nach
++ kleiner = nhỏ hơn ; billiger schneller teurer
+d Anna | Wohin reisen wir im Sommer? Ans Meer? | Mùa hè mình đi đâu? Đi biển nhé?
+D Ich fahre lieber in die Berge. | Mình thích đi núi hơn. | Ich fahre im Winter. | Ich bin jetzt am Meer.
+d Anna | Gut! Fliegen wir oder fahren wir mit dem Zug? | Được! Mình bay hay đi tàu?
+D Der Zug ist billiger. | Tàu rẻ hơn. | Mein Koffer ist kleiner. | Das Hotel ist besser.
+d Anna | Ja, aber das Flugzeug ist schneller. | Ừ, nhưng máy bay nhanh hơn.
+D Wir haben Zeit. Wir haben Urlaub! | Bọn mình có thời gian mà. Đang nghỉ phép! | Wir haben keine Zeit. | Das Flugzeug ist sehr groß.
+d Anna | Gut, ich kaufe zwei Tickets! | Được, mình mua hai vé!
++ wohin = đi đâu
+c Họ sẽ đi: | núi, bằng tàu | biển, bằng tàu | núi, bằng máy bay
+
+@ 29 | Was hast du gemacht? | Kể chuyện đã qua (haben) | 📔 | cafe
+w gestern | hôm qua | ⏪ | Gestern war Sonntag. | Hôm qua là chủ nhật. | war
+w letzte Woche | tuần trước | 📆 | Letzte Woche war ich krank. | Tuần trước tôi ốm. | letzte
+w das Wochenende, Wochenenden | cuối tuần | 🛋️ | Am Wochenende schlafe ich viel. | Cuối tuần tôi ngủ nhiều.
+w schon | rồi, đã | ☑️ | Hast du schon gegessen? | Bạn ăn chưa? | gegessen
+w die Hausaufgabe, Hausaufgaben | bài tập về nhà | 📝 | Ich habe die Hausaufgaben gemacht. | Tôi đã làm bài tập. | gemacht
+w aufräumen | dọn dẹp | 🧹 | Ich räume mein Zimmer auf. | Tôi dọn phòng. | räume räumst räumt aufgeräumt
+w putzen | lau chùi | 🧽 | Er putzt die Küche. | Anh ấy lau bếp. | putze putzt geputzt
+w sehen | nhìn, xem | 👀 | Ich habe einen Film gesehen. | Tôi đã xem một bộ phim. | gesehen
+w das Spiel, Spiele | trò chơi, trận đấu | 🎮 | Das Spiel war sehr gut. | Trận đấu rất hay.
+w langweilig | chán | 🥱 | Der Film war langweilig. | Bộ phim chán.
++ hatte = đã có ; hattest
++ warst = (bạn) đã là, đã ở ; waren
++ gekauft = đã mua ; gelernt gespielt gekocht gearbeitet gehört
++ getrunken = đã uống ; gelesen geschlafen geschrieben
+g Perfekt: haben + ge…t / ge…en | Kể việc đã qua khi nói chuyện: haben đứng thứ 2, phân từ ở cuối câu. Động từ có quy tắc: ge- + gốc + -t (machen → gemacht, kaufen → gekauft). Bất quy tắc phải thuộc: essen → gegessen, sehen → gesehen, trinken → getrunken. Riêng sein và haben hay dùng war, hatte.
+e Was hast du gestern gemacht? | Hôm qua bạn làm gì?
+e Ich habe Deutsch gelernt. | Tôi đã học tiếng Đức.
+e Wir haben Pizza gegessen. | Chúng tôi đã ăn pizza.
++ die Pizza = bánh pizza
+q Ich habe ein Buch ___. | *gekauft / gekaufen / kaufen | Tôi đã mua một quyển sách. | ge- + kauf + -t
+q Was ___ du gestern gemacht? | *hast / bist / habe | Hôm qua bạn làm gì? | machen dùng haben, du → hast
+q Er hat einen Film ___. | *gesehen / geseht / sehen | Anh ấy đã xem một bộ phim. | bất quy tắc: gesehen
+q Wir ___ Fußball gespielt. | *haben / hat / sind | Chúng tôi đã chơi bóng đá. | wir → haben
+q Gestern ___ ich keine Zeit. | *hatte / habe / war | Hôm qua tôi không có thời gian. | haben ở quá khứ: hatte
+f Ich habe Reis [geesst>gegessen]. | Tôi đã ăn cơm. | bất quy tắc: gegessen
+f Sie [ist>hat] Musik gehört. | Cô ấy đã nghe nhạc. | hören dùng haben
+d Max | Hallo! Was hast du am Wochenende gemacht? | Chào! Cuối tuần bạn làm gì?
+D Ich habe mein Zimmer aufgeräumt. | Mình dọn phòng. | Ich räume morgen auf. | Mein Zimmer ist langweilig.
+d Max | Das ist langweilig! | Chán thế!
+D Ja! Und du? | Ừ! Còn bạn? | Nein, das Spiel war gut. | Ja, ich war krank.
+d Max | Ich habe Fußball gespielt und einen Film gesehen. | Mình đá bóng và xem một bộ phim.
+D War der Film gut? | Phim có hay không? | Wann ist das Spiel? | Hast du die Küche geputzt?
+d Max | Ja, sehr! Aber ich habe die Hausaufgaben vergessen! | Hay lắm! Nhưng mình quên làm bài tập!
+c Max quên gì? | bài tập về nhà | dọn phòng | mua vé
+
+@ 30 | Wo bist du gewesen? | Kể chuyện đã qua (sein) | 🎓 | friends
+w das Museum, Museen | bảo tàng | 🏛️ | Das Museum ist sehr groß. | Bảo tàng rất rộng.
+w das Kino, Kinos | rạp phim | 🍿 | Wir gehen heute ins Kino. | Hôm nay chúng tôi đi xem phim. | ins
+w der See, Seen | cái hồ | 🏞️ | Der See ist sehr kalt. | Cái hồ rất lạnh.
+w die Reise, Reisen | chuyến đi | 🗺️ | Die Reise war sehr schön. | Chuyến đi rất đẹp.
+w die Leute | mọi người | 👥 | Die Leute hier sind nett. | Người ở đây tốt bụng. | nett
+w nett | tốt bụng, dễ mến | 😊 | Deine Schwester ist sehr nett. | Chị bạn rất dễ mến.
+w interessant | thú vị | 🤩 | Das Buch ist interessant. | Quyển sách thú vị.
+w zurück | trở lại | 🔙 | Ich bin am Sonntag zurück. | Chủ nhật tôi về.
+w immer | luôn luôn | ♾️ | Er kommt immer zu spät. | Anh ấy luôn đến muộn.
+w die Sprache, Sprachen | ngôn ngữ | 🌐 | Deutsch ist eine schöne Sprache. | Tiếng Đức là một ngôn ngữ đẹp. | schöne
++ gegangen = đã đi ; gefahren gekommen geflogen geblieben gewesen geschwommen aufgestanden
+g Perfekt với sein | Động từ di chuyển từ nơi này sang nơi khác (gehen, fahren, kommen, fliegen) và bleiben, aufstehen dùng sein thay cho haben: Ich bin nach Berlin gefahren. Phân từ vẫn ở cuối câu.
+e Ich bin ins Kino gegangen. | Tôi đã đi xem phim.
+e Sie ist gestern gekommen. | Hôm qua cô ấy đã đến.
+e Wir sind mit dem Zug gefahren. | Chúng tôi đã đi bằng tàu.
+q Ich ___ nach Hamburg gefahren. | *bin / habe / war | Tôi đã đi Hamburg. | di chuyển → sein
+q Er ist zu Hause ___. | *geblieben / gebleibt / bleiben | Anh ấy đã ở nhà. | bleiben → geblieben, dùng sein
+q Wir ___ Kaffee getrunken. | *haben / sind / waren | Chúng tôi đã uống cà phê. | không di chuyển → haben
+q Wann ___ du aufgestanden? | *bist / hast / warst | Bạn dậy lúc mấy giờ? | aufstehen dùng sein
+q Sie sind nach Vietnam ___. | *geflogen / gefliegt / fliegen | Họ đã bay sang Việt Nam. | fliegen → geflogen
+f Ich [habe>bin] ins Museum gegangen. | Tôi đã đi bảo tàng. | gehen dùng sein
+f Er [ist>hat] ein Eis gegessen. | Anh ấy đã ăn kem. | essen dùng haben
++ zu Hause = ở nhà ; Hause
++ das Eis = kem
+d Anna | Lan! Wo bist du gewesen? | Lan! Bạn đã đi đâu thế?
+D Ich bin nach München gefahren. | Mình đã đi München. | Ich fahre morgen nach München. | Ich habe einen Film gesehen.
+d Anna | Wie war die Reise? | Chuyến đi thế nào?
+D Sehr interessant! Ich bin ins Museum gegangen. | Rất thú vị! Mình đã đi bảo tàng. | Der Koffer war zu klein. | Ich bin am Sonntag zurück.
+d Anna | Hast du Deutsch gesprochen? | Bạn có nói tiếng Đức không?
+D Ja, immer! Die Leute sind sehr nett. | Có, lúc nào cũng nói! Mọi người rất tốt bụng. | Nein, ich war im Kino. | Ja, die Reise war lang.
+d Anna | Dein Deutsch ist jetzt sehr gut! | Tiếng Đức của bạn bây giờ rất giỏi!
++ gesprochen = đã nói
+c Ở München, Lan đã: | đi bảo tàng | đi xem phim | bơi ở hồ

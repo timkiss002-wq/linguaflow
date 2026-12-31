@@ -56,6 +56,8 @@ export async function speak(text: string, opts: SpeakOptions): Promise<'ended' |
         ? 'No Chinese (Mandarin) voice is installed on this device.'
         : opts.language === 'ko'
           ? 'Máy chưa có giọng đọc tiếng Hàn.'
+          : opts.language === 'de'
+            ? 'Máy chưa có giọng đọc tiếng Đức.'
           : 'No English voice is installed on this device.',
     );
   }

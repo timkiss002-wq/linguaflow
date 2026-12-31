@@ -1,0 +1,161 @@
+@ 6 | Was ist das? | Đồ vật quanh ta | 🎒 | class
+w das Buch, Bücher | quyển sách | 📘 | Das Buch ist gut. | Quyển sách hay.
+w der Tisch, Tische | cái bàn | 🪑 | Der Tisch ist alt. | Cái bàn cũ.
+w der Stuhl, Stühle | cái ghế | 💺 | Das ist mein Stuhl. | Đây là ghế của tôi.
+w die Tasche, Taschen | cái túi, cặp | 👜 | Wo ist meine Tasche? | Túi của tôi đâu?
+w das Handy, Handys | điện thoại di động | 📱 | Ist das dein Handy? | Đây là điện thoại của bạn à?
+w die Lampe, Lampen | cái đèn | 💡 | Die Lampe ist alt. | Cái đèn cũ.
+w der Stift, Stifte | cái bút | 🖊️ | Wo ist der Stift? | Cái bút đâu?
+w die Uhr, Uhren | đồng hồ | ⌚ | Die Uhr ist gut. | Cái đồng hồ tốt.
+w der Schlüssel, Schlüssel | chìa khóa | 🔑 | Das ist mein Schlüssel. | Đây là chìa khóa của tôi.
+w das Heft, Hefte | quyển vở | 📓 | Das ist dein Heft. | Đây là vở của bạn.
++ hier = ở đây
+g der · die · das | Mỗi danh từ có một giống: der (đực), die (cái), das (trung). Giống không đoán được theo nghĩa, nên luôn học danh từ kèm mạo từ. Số nhiều luôn là die. Danh từ viết hoa chữ đầu.
+e Der Tisch ist alt. | Cái bàn cũ.
+e Die Tasche ist hier. | Cái túi ở đây.
+e Wo ist das Buch? | Quyển sách đâu?
+q ___ Tasche ist hier. | *Die / Der / Das | Cái túi ở đây. | die Tasche
+q ___ Stuhl ist alt. | *Der / Die / Das | Cái ghế cũ. | der Stuhl
+q Wo ist ___ Handy? | *das / der / die | Điện thoại đâu? | das Handy
+q ___ Bücher sind gut. | *Die / Das / Der | Những quyển sách hay. | số nhiều luôn là die
+q Wo ist ___ Schlüssel? | *der / die / das | Chìa khóa đâu? | der Schlüssel
+f [Das>Die] Lampe ist alt. | Cái đèn cũ. | die Lampe
+f Wo ist [die>der] Stift? | Cái bút đâu? | der Stift
+d Max | Ist das deine Tasche? | Đây là túi của bạn à?
+D Ja, das ist meine Tasche. | Ừ, đây là túi của mình. | Nein, der Tisch ist hier. | Ja, das ist mein Bruder.
+d Max | Und wo ist dein Handy? | Còn điện thoại của bạn đâu?
+D Das Handy ist hier. | Điện thoại ở đây. | Der Stuhl ist gut. | Ich komme aus Hanoi.
+d Max | Gut! Wo ist mein Schlüssel? | Tốt! Chìa khóa của mình đâu?
+D Dein Schlüssel ist hier. | Chìa khóa của bạn ở đây. | Dein Bruder ist hier. | Meine Uhr ist alt.
+d Max | Danke, Lan! | Cảm ơn Lan!
+c Max tìm cái gì? | chìa khóa | quyển sách | cái đồng hồ
+
+@ 7 | Ist das ein Hund? | Con vật, một và không | 🐶 | park
+w der Hund, Hunde | con chó | 🐶 | Der Hund heißt Bello. | Con chó tên là Bello.
+w die Katze, Katzen | con mèo | 🐱 | Meine Katze ist alt. | Con mèo của tôi già rồi.
+w der Vogel, Vögel | con chim | 🐦 | Das ist ein Vogel. | Đó là một con chim.
+w der Fisch, Fische | con cá | 🐟 | Das ist ein Fisch. | Đây là một con cá.
+w das Pferd, Pferde | con ngựa | 🐴 | Das Pferd ist müde. | Con ngựa mệt.
+w das Tier, Tiere | con vật | 🐾 | Der Hund ist ein Tier. | Chó là một con vật.
+w der Baum, Bäume | cái cây | 🌳 | Der Baum ist alt. | Cái cây già.
+w die Blume, Blumen | bông hoa | 🌸 | Das ist eine Blume. | Đây là một bông hoa.
+w das Haus, Häuser | ngôi nhà | 🏡 | Das Haus ist alt. | Ngôi nhà cũ.
+w oder | hay là | 🔀 | Ist das ein Hund oder eine Katze? | Đó là chó hay mèo?
++ kein = không có, không phải (một) ; keine
+g ein / eine · kein / keine | "Một": ein cho der và das, eine cho die. Phủ định danh từ dùng kein / keine theo cùng cách, không dùng nicht: Das ist kein Hund. Số nhiều không có "ein" nhưng có keine.
+e Das ist ein Hund. | Đó là một con chó.
+e Das ist keine Katze. | Đó không phải con mèo.
+e Das sind keine Vögel. | Đó không phải là chim.
+q Das ist ___ Katze. | *eine / ein / der | Đó là một con mèo. | die Katze → eine
+q Das ist ___ Haus. | *ein / eine / die | Đó là một ngôi nhà. | das Haus → ein
+q Das ist ___ Vogel, das ist ein Fisch. | *kein / keine / nicht | Đó không phải chim, đó là cá. | der Vogel → kein
+q Das ist ___ Blume. | *keine / kein / nein | Đó không phải bông hoa. | die Blume → keine
+q Das sind ___ Hunde. | *keine / kein / eine | Đó không phải là chó. | số nhiều → keine
+f Das ist [ein>eine] Blume. | Đó là một bông hoa. | die Blume → eine
+f Das ist [nicht>kein] Hund. | Đó không phải con chó. | phủ định "một …" dùng kein
+d Tom | Mama, ist das ein Hund? | Mẹ ơi, kia là con chó ạ?
+D Nein, das ist kein Hund. Das ist eine Katze. | Không, đó không phải chó. Đó là mèo. | Ja, das ist ein Haus. | Nein, das ist meine Tasche.
+d Tom | Und was ist das? | Còn kia là gì ạ?
+D Das ist ein Vogel. | Đó là một con chim. | Er heißt Tom. | Das ist mein Stift.
+d Tom | Ist das ein Tier oder ein Baum? | Đó là con vật hay cái cây ạ?
+D Das ist ein Baum. | Đó là cái cây. | Ja, danke. | Ich bin müde.
+d Tom | Der Baum ist alt! | Cái cây già quá!
+c Đầu tiên họ nhìn thấy: | một con mèo | một con chó | một con ngựa
+
+@ 8 | Groß oder klein? | To hay nhỏ? | 📏 | shop
+w groß | to, cao | 🐘 | Das Haus ist groß. | Ngôi nhà to.
+w klein | nhỏ | 🐭 | Mein Bruder ist klein. | Em trai tôi nhỏ.
+w neu | mới | ✨ | Mein Handy ist neu. | Điện thoại của tôi mới.
+w schön | đẹp | 🌷 | Die Blume ist schön. | Bông hoa đẹp.
+w teuer | đắt | 💰 | Die Uhr ist teuer. | Cái đồng hồ đắt.
+w billig | rẻ | 🪙 | Der Stift ist billig. | Cái bút rẻ.
+w schlecht | tệ, dở | 👎 | Die Lampe ist schlecht. | Cái đèn tệ.
+w jung | trẻ | 🧒 | Meine Lehrerin ist jung. | Cô giáo tôi trẻ.
+w sehr | rất | ❗ | Das ist sehr gut! | Rất tốt!
+w aber | nhưng | ↔️ | Das Haus ist klein, aber schön. | Ngôi nhà nhỏ nhưng đẹp.
++ es = nó (giống trung)
++ zu = quá
+g Đồ vật cũng là er · sie · es | Nói lại một đồ vật thì dùng đại từ theo giống: der Tisch → er, die Uhr → sie, das Buch → es. Tính từ đứng sau sein giữ nguyên, không đổi đuôi.
+e Der Tisch ist neu. Er ist schön. | Cái bàn mới. Nó đẹp.
+e Die Uhr ist teuer. Sie ist zu teuer! | Cái đồng hồ đắt. Nó đắt quá!
+e Das Buch ist alt, aber es ist gut. | Quyển sách cũ nhưng hay.
+q Die Tasche ist schön, aber ___ ist teuer. | *sie / er / es | Cái túi đẹp nhưng đắt. | die Tasche → sie
+q Der Hund ist jung. ___ ist klein. | *Er / Sie / Es | Con chó còn nhỏ tuổi. Nó bé. | der Hund → er
+q Das Handy ist neu. ___ ist sehr gut. | *Es / Er / Sie | Điện thoại mới. Nó rất tốt. | das Handy → es
+q Das Haus ist klein, ___ schön. | *aber / oder / sehr | Ngôi nhà nhỏ nhưng đẹp. | hai ý trái nhau: aber
+q Der Stift ist nicht teuer. Er ist ___. | *billig / alt / jung | Cái bút không đắt. Nó rẻ. | teuer ↔ billig
+f Der Stuhl ist neu. [Es>Er] ist schön. | Cái ghế mới. Nó đẹp. | der Stuhl → er
+f Die Lampe ist alt. [Er>Sie] ist schlecht. | Cái đèn cũ. Nó tệ. | die Lampe → sie
+d Frau Berg | Guten Tag! Die Uhr hier ist sehr schön. | Chào chị! Cái đồng hồ này rất đẹp.
+D Ja, aber sie ist zu teuer. | Vâng, nhưng nó đắt quá. | Ja, er ist jung. | Nein, ich habe kein Haus.
+d Frau Berg | Die Uhr hier ist klein, aber billig. | Cái đồng hồ này nhỏ nhưng rẻ.
+D Ist sie neu? | Nó mới không ạ? | Ist er müde? | Bist du groß?
+d Frau Berg | Nein, sie ist alt. Aber sie ist gut! | Không, nó cũ. Nhưng tốt lắm!
+D Gut. Danke, Frau Berg! | Được ạ. Cảm ơn bà Berg! | Guten Morgen, Oma! | Nein, das ist ein Baum.
+c Cái đồng hồ thứ hai: | nhỏ, cũ và rẻ | to và mới | đẹp nhưng đắt
+
+@ 9 | Im Café | Ở quán cà phê | ☕ | cafe
+w der Kaffee, Kaffees | cà phê | ☕ | Der Kaffee ist sehr gut. | Cà phê rất ngon.
+w der Tee, Tees | trà | 🍵 | Ich möchte einen Tee. | Tôi muốn một ly trà.
+w das Wasser | nước | 💧 | Ich möchte ein Wasser, bitte. | Cho tôi một ly nước.
+w die Milch | sữa | 🥛 | Ich trinke Kaffee mit Milch. | Tôi uống cà phê với sữa.
+w der Zucker | đường | 🍬 | Ich trinke Tee mit Zucker. | Tôi uống trà với đường.
+w der Saft, Säfte | nước ép | 🧃 | Das Kind möchte einen Saft. | Đứa trẻ muốn một ly nước ép.
+w der Kuchen, Kuchen | bánh ngọt | 🍰 | Der Kuchen ist schön! | Cái bánh đẹp quá!
+w trinken | uống | 🥤 | Was trinkst du? | Bạn uống gì? | trinke trinkst trinkt
+w möchten | muốn (lịch sự) | 🙋 | Was möchtest du? | Bạn muốn gì? | möchte möchtest
+w mit | với, cùng | 🤝 | Ein Kaffee mit Zucker, bitte. | Một cà phê có đường nhé.
++ einen = một (der, khi là tân ngữ)
++ ohne = không có
+g möchten + einen / eine / ein | Thứ mình muốn, uống, mua là tân ngữ (Akkusativ). Chỉ giống đực đổi: ein → einen. Giống cái và trung giữ nguyên: eine, ein. ich möchte · du möchtest · er/sie möchte.
+e Ich möchte einen Kaffee, bitte. | Cho tôi một ly cà phê.
+e Sie möchte ein Wasser. | Cô ấy muốn một ly nước.
+e Ich trinke Tee ohne Zucker. | Tôi uống trà không đường.
+q Ich möchte ___ Tee. | *einen / ein / eine | Tôi muốn một ly trà. | der Tee → einen
+q Er möchte ___ Wasser. | *ein / einen / eine | Anh ấy muốn một ly nước. | das Wasser → ein
+q Was ___ du? | *möchtest / möchte / möchten | Bạn muốn gì? | du → möchtest
+q Ich trinke Kaffee ___ Milch und Zucker. | *mit / und / in | Tôi uống cà phê với sữa và đường. | mit = với
+q Ich möchte ___ Kuchen und einen Tee. | *einen / eine / ein | Tôi muốn một cái bánh và một ly trà. | der Kuchen → einen
+f Ich möchte [ein>einen] Kaffee. | Tôi muốn một ly cà phê. | der Kaffee → einen
+f Was [trinkt>trinkst] du? | Bạn uống gì? | du → -st
+d Kellner | Guten Tag! Was möchtest du? | Xin chào! Bạn muốn dùng gì?
+D Ich möchte einen Kaffee, bitte. | Cho tôi một ly cà phê. | Ich trinke keine Milch. | Ich bin Studentin.
+d Kellner | Mit Milch und Zucker? | Có sữa và đường không ạ?
+D Mit Milch, aber ohne Zucker. | Có sữa nhưng không đường. | Ja, ich trinke Tee. | Nein, er ist teuer.
+d Kellner | Und einen Kuchen? | Và một cái bánh nhé?
+D Ja, einen Kuchen, bitte. | Vâng, cho tôi một cái bánh. | Nein, ohne Milch. | Ja, ich komme aus Vietnam.
+d Kellner | Hier, bitte! | Của chị đây ạ!
+D Danke! | Cảm ơn! | Tschüss! | Ja, gut.
+c Cô ấy uống cà phê: | có sữa, không đường | có đường, không sữa | không sữa, không đường
+
+@ 10 | Was isst du? | Đồ ăn | 🍞 | home
+w das Brot, Brote | bánh mì | 🍞 | Das Brot ist gut. | Bánh mì ngon.
+w der Reis | cơm, gạo | 🍚 | Meine Familie isst Reis. | Gia đình tôi ăn cơm.
+w das Ei, Eier | quả trứng | 🥚 | Ich esse ein Ei. | Tôi ăn một quả trứng.
+w das Fleisch | thịt | 🥩 | Meine Schwester isst kein Fleisch. | Chị tôi không ăn thịt.
+w das Gemüse | rau củ | 🥦 | Gemüse ist gut. | Rau thì tốt.
+w das Obst | hoa quả | 🍇 | Das Kind isst Obst. | Đứa trẻ ăn hoa quả.
+w der Apfel, Äpfel | quả táo | 🍎 | Ich möchte den Apfel. | Tôi muốn quả táo đó.
+w der Käse | phô mai | 🧀 | Ich esse Brot mit Käse. | Tôi ăn bánh mì với phô mai.
+w essen | ăn | 🍽️ | Was isst du? | Bạn ăn gì? | esse isst
+w lecker | ngon | 😋 | Der Kuchen ist sehr lecker. | Bánh rất ngon.
++ den = cái (der, khi là tân ngữ)
+g Akkusativ: der → den, ein → einen, kein → keinen | Sau essen, trinken, haben, möchten, chỉ giống đực đổi: der → den, kein → keinen. die và das giữ nguyên. essen chia: ich esse, du isst, er/sie isst.
+e Ich esse den Apfel. | Tôi ăn quả táo.
+e Er isst keinen Käse. | Anh ấy không ăn phô mai.
+e Isst du Fleisch? | Bạn có ăn thịt không?
++ keinen = không (der, khi là tân ngữ)
+q Ich möchte ___ Apfel. | *den / der / das | Tôi muốn quả táo đó. | der Apfel → den
+q Sie isst ___ Brot. | *das / den / der | Cô ấy ăn bánh mì. | das giữ nguyên
+q Ich habe ___ Schlüssel. | *keinen / kein / keine | Tôi không có chìa khóa. | der Schlüssel → keinen
+q ___ du Obst? | *Isst / Esse / Essen | Bạn có ăn hoa quả không? | du → isst
+q Er hat ___ Katze. | *keine / keinen / kein | Anh ấy không có mèo. | die giữ nguyên
+f Ich esse [der>den] Kuchen. | Tôi ăn cái bánh. | der Kuchen → den
+f Mein Vater [esst>isst] Reis. | Bố tôi ăn cơm. | essen: er isst
+d Mutter | Guten Morgen! Was möchtest du? | Chào buổi sáng! Con muốn ăn gì?
+D Ich möchte Brot mit Käse. | Con muốn bánh mì với phô mai. | Ich habe einen Bruder. | Ich trinke gut.
+d Mutter | Möchtest du ein Ei? | Con muốn một quả trứng không?
+D Ja, bitte. Und einen Saft. | Vâng ạ. Và một ly nước ép. | Nein, das ist mein Bruder. | Ja, ich bin alt.
+d Mutter | Hier ist ein Apfel. | Đây là một quả táo.
+D Danke! Der Apfel ist lecker. | Cảm ơn mẹ! Táo ngon quá. | Danke! Die Uhr ist neu. | Der Hund isst Fleisch.
+c Bữa sáng này không có: | cơm | trứng | nước ép

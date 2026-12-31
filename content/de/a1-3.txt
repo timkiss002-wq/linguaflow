@@ -1,0 +1,339 @@
+@ 11 | Im Supermarkt | Ở siêu thị | 🛒 | supermarket
+w kaufen | mua | 🛍️ | Ich kaufe Obst und Gemüse. | Tôi mua hoa quả và rau. | kaufe kaufst kauft
+w kosten | có giá | 🏷️ | Was kostet das Brot? | Bánh mì giá bao nhiêu? | kostet
+w brauchen | cần | 📝 | Wir brauchen Milch. | Chúng tôi cần sữa. | brauche brauchst braucht
+w der Euro, Euro | đồng euro | 💶 | Das kostet zwei Euro. | Cái đó giá hai euro.
+w das Geld | tiền | 💵 | Ich habe kein Geld. | Tôi không có tiền.
+w die Kartoffel, Kartoffeln | khoai tây | 🥔 | Die Kartoffeln sind billig. | Khoai tây rẻ.
+w die Tomate, Tomaten | cà chua | 🍅 | Ich möchte vier Tomaten. | Tôi muốn bốn quả cà chua.
+w die Banane, Bananen | quả chuối | 🍌 | Das Kind isst eine Banane. | Đứa trẻ ăn một quả chuối.
+w die Flasche, Flaschen | cái chai | 🍾 | Ich kaufe eine Flasche Wasser. | Tôi mua một chai nước.
+w viel | nhiều | 📦 | Das ist viel Geld! | Nhiều tiền quá! | viele
++ wir = chúng tôi, chúng ta
++ Sie = ngài, ông, bà (lịch sự)
++ wie viel = bao nhiêu
+g Số nhiều | Số nhiều không có một quy tắc chung: -e (Tische), -er (Bücher), -n/-en (Tomaten), -s (Handys) hoặc giữ nguyên (Lehrer). Nhiều từ đổi a, o, u thành ä, ö, ü. Mẹo: từ tận cùng -e thường thêm -n. Với wir và Sie, động từ giữ nguyên đuôi -en.
+e Was kosten die Äpfel? | Táo giá bao nhiêu?
+e Wir kaufen zwei Flaschen Saft. | Chúng tôi mua hai chai nước ép.
+e Was möchten Sie? | Ông muốn gì ạ?
+q Ich möchte zwei ___. | *Bananen / Banane / Bananer | Tôi muốn hai quả chuối. | từ tận cùng -e → thêm -n
+q Was ___ die Kartoffeln? | *kosten / kostet / kostest | Khoai tây giá bao nhiêu? | số nhiều → kosten
+q Was ___ der Käse? | *kostet / kosten / koste | Phô mai giá bao nhiêu? | một thứ → kostet
+q Ich habe drei ___. | *Bücher / Buch / Buche | Tôi có ba quyển sách. | das Buch → die Bücher
+q Wir ___ Brot und Eier. | *brauchen / braucht / brauche | Chúng tôi cần bánh mì và trứng. | wir → -en
+f Ich kaufe vier [Tomate>Tomaten]. | Tôi mua bốn quả cà chua. | số nhiều: Tomaten
+f Was [kostet>kosten] die Bananen? | Chuối giá bao nhiêu? | die Bananen là số nhiều → kosten
+d Herr Berg | Guten Tag! Was möchten Sie? | Xin chào! Cô muốn mua gì?
+D Ich möchte vier Tomaten, bitte. | Cho tôi bốn quả cà chua. | Ich habe viel Geld. | Das kostet vier Euro.
+d Herr Berg | Brauchen Sie Kartoffeln? Sie sind sehr billig. | Cô có cần khoai tây không? Rẻ lắm.
+D Nein, danke. Was kosten die Äpfel? | Không, cảm ơn. Táo giá bao nhiêu ạ? | Ja, ich bin Studentin. | Nein, das ist zu alt.
+d Herr Berg | Die Äpfel kosten drei Euro. | Táo ba euro.
+D Gut, ich kaufe die Äpfel. | Được, tôi mua táo. | Gut, ich trinke einen Tee. | Nein, ich habe drei Kinder.
+d Herr Berg | Das sind fünf Euro, bitte. | Tất cả năm euro ạ.
+c Cô ấy không mua: | khoai tây | cà chua | táo
+
+@ 12 | Farben und Kleidung | Màu sắc và quần áo | 👗 | supermarket
+w rot | đỏ | 🔴 | Die Tomate ist rot. | Quả cà chua đỏ.
+w blau | xanh dương | 🔵 | Mein Stift ist blau. | Bút của tôi màu xanh.
+w grün | xanh lá | 🟢 | Der Baum ist grün. | Cái cây xanh.
+w gelb | vàng | 🟡 | Die Banane ist gelb. | Quả chuối vàng.
+w schwarz | đen | ⚫ | Meine Katze ist schwarz. | Con mèo của tôi màu đen.
+w weiß | trắng | ⚪ | Die Milch ist weiß. | Sữa màu trắng.
+w die Jacke, Jacken | áo khoác | 🧥 | Die Jacke ist sehr teuer. | Áo khoác rất đắt.
+w die Hose, Hosen | cái quần | 👖 | Ich brauche eine Hose. | Tôi cần một cái quần.
+w der Schuh, Schuhe | chiếc giày | 👟 | Die Schuhe sind zu klein. | Đôi giày chật quá.
+w das Kleid, Kleider | váy liền | 👗 | Das Kleid ist schön. | Cái váy đẹp.
++ finden = thấy (là) ; finde findest findet
++ ihn = nó, anh ấy (tân ngữ)
+g Ich finde … schön | finden + vật (Akkusativ) + tính từ = thấy cái gì thế nào. Tính từ đứng cuối, không đổi đuôi: Ich finde den Stuhl gut. Hỏi ý kiến: Wie findest du …? Nói lại vật giống đực bằng ihn, giống cái bằng sie, giống trung bằng es.
+e Wie findest du die Jacke? | Bạn thấy cái áo khoác thế nào?
+e Ich finde sie zu teuer. | Tôi thấy nó đắt quá.
+e Er findet das Kleid schön. | Anh ấy thấy cái váy đẹp.
+q Wie ___ du die Schuhe? | *findest / finde / finden | Bạn thấy đôi giày thế nào? | du → findest
+q Die Hose? Ich finde ___ gut. | *sie / ihn / es | Cái quần à? Tôi thấy nó đẹp. | die Hose → sie
+q Der Stuhl? Ich finde ___ schön. | *ihn / er / es | Cái ghế à? Tôi thấy nó đẹp. | der, tân ngữ → ihn
+q Das Kleid? Ich finde ___ zu groß. | *es / ihn / sie | Cái váy à? Tôi thấy nó rộng quá. | das Kleid → es
+q Die Banane ist ___. | *gelb / blau / schwarz | Quả chuối màu vàng. | gelb = vàng
+f Der Tisch? Ich finde [er>ihn] gut. | Cái bàn à? Tôi thấy nó tốt. | tân ngữ của er là ihn
+f Wie [findet>findest] du das Kleid? | Bạn thấy cái váy thế nào? | du → findest
+d Anna | Wie findest du das Kleid? | Bạn thấy cái váy này thế nào?
+D Ich finde es sehr schön. | Mình thấy nó rất đẹp. | Ich finde ihn sehr gut. | Ich kaufe keinen Käse.
+d Anna | Ja, aber ich möchte kein Kleid. Ich brauche eine Jacke. | Ừ, nhưng mình không muốn váy. Mình cần áo khoác.
+D Hier ist eine Jacke. Sie ist blau. | Đây có một cái áo khoác. Nó màu xanh. | Hier ist ein Kleid. Es ist rot. | Hier ist eine Hose. Sie ist grün.
+d Anna | Sie kostet zwanzig Euro. Das ist billig! | Có hai mươi euro. Rẻ quá!
+D Ja, aber sie ist zu groß. | Ừ, nhưng nó rộng quá. | Ja, er ist zu teuer. | Nein, ich möchte ein Kleid.
+d Anna | Nein, ich finde sie gut. Ich kaufe sie! | Không, mình thấy đẹp mà. Mình mua!
+c Anna mua: | áo khoác xanh | váy | quần đen
+
+@ 13 | Wie spät ist es? | Mấy giờ rồi? | 🕒 | class
+w spät | muộn | 🌙 | Es ist sehr spät. | Muộn lắm rồi.
+w früh | sớm | 🐓 | Es ist zu früh! | Sớm quá!
+w die Stunde, Stunden | giờ, tiếng | ⏳ | Ich lerne eine Stunde Deutsch. | Tôi học tiếng Đức một tiếng.
+w die Minute, Minuten | phút | ⏱️ | Ich brauche fünf Minuten. | Tôi cần năm phút.
+w halb | rưỡi (kém nửa tiếng) | 🕜 | Es ist halb zwei. | Một giờ rưỡi rồi.
+w das Viertel, Viertel | một khắc (15 phút) | 🕒 | Es ist Viertel nach drei. | Ba giờ mười lăm.
+w der Film, Filme | bộ phim | 🎬 | Der Film ist sehr gut. | Bộ phim rất hay.
+w der Kurs, Kurse | lớp, khóa học | 🏫 | Mein Kurs ist um acht Uhr. | Lớp tôi lúc tám giờ.
+w die Zeit, Zeiten | thời gian | ⌛ | Hast du Zeit? | Bạn có thời gian không?
+w jetzt | bây giờ | 👉 | Ich habe jetzt keine Zeit. | Bây giờ tôi không có thời gian.
++ vor = kém, trước
++ nach = hơn, sau
++ um = vào lúc
++ wann = khi nào
++ Uhr = giờ (đọc giờ)
+g nach · vor · halb | Giờ hơn: Viertel nach drei (3:15), zehn nach drei (3:10). Giờ kém: Viertel vor drei (2:45). Cẩn thận: halb drei là 2:30 (nửa đường tới 3), không phải 3:30. Lúc mấy giờ: um + giờ.
+e Wie spät ist es? – Es ist halb drei. | Mấy giờ rồi? – Hai rưỡi.
+e Der Film ist um acht Uhr. | Phim lúc tám giờ.
+e Wann ist dein Kurs? | Lớp của bạn lúc nào?
+q 2:30 = Es ist ___. | *halb drei / halb zwei / drei nach zwei | hai rưỡi | halb + giờ sắp tới
+q 3:15 = Es ist Viertel ___ drei. | *nach / vor / um | ba giờ mười lăm | hơn → nach
+q 6:45 = Es ist Viertel vor ___. | *sieben / sechs / acht | bảy giờ kém mười lăm | kém 15 phút là 7 giờ
+q Mein Kurs ist ___ neun Uhr. | *um / in / vor | Lớp tôi lúc chín giờ. | lúc mấy giờ: um
+q ___ ist der Film? – Um acht Uhr. | *Wann / Wo / Wer | Phim lúc nào? – Lúc tám giờ. | hỏi thời gian: wann
+f 7:30 = Es ist halb [sieben>acht]. | bảy rưỡi | 7:30 là nửa đường tới 8
+f Der Kurs ist [in>um] zehn Uhr. | Lớp học lúc mười giờ. | giờ → um
+d Max | Hallo Lan! Hast du Zeit? | Chào Lan! Bạn có thời gian không?
+D Wie spät ist es? | Mấy giờ rồi? | Wie alt bist du? | Was kostet das?
+d Max | Es ist halb sieben. Der Film ist um acht Uhr. | Sáu rưỡi. Phim lúc tám giờ.
+D Mein Kurs ist um sieben Uhr. | Lớp mình lúc bảy giờ. | Mein Kurs ist gut. | Ich habe zwei Kurse.
+d Max | Wann hast du Zeit? | Khi nào bạn rảnh?
+D Um Viertel nach acht. | Lúc tám giờ mười lăm. | Fünf Minuten. | Es ist halb sieben.
+d Max | Das ist zu spät! | Thế thì muộn quá!
+c Vì sao Lan không xem được phim? | Lan có lớp học | Lan mệt | Lan không có tiền
+
+@ 14 | Die Woche | Các ngày trong tuần | 📅 | class
+w der Montag | thứ hai | 1️⃣ | Am Montag habe ich Deutsch. | Thứ hai tôi có tiếng Đức.
+w der Dienstag | thứ ba | 2️⃣ | Am Dienstag lerne ich Englisch. | Thứ ba tôi học tiếng Anh.
+w der Mittwoch | thứ tư | 3️⃣ | Am Mittwoch hat er Zeit. | Thứ tư anh ấy rảnh.
+w der Donnerstag | thứ năm | 4️⃣ | Der Kurs ist am Donnerstag. | Lớp học vào thứ năm.
+w der Freitag | thứ sáu | 5️⃣ | Am Freitag kommt mein Freund. | Thứ sáu bạn tôi đến.
+w der Samstag | thứ bảy | 6️⃣ | Am Samstag kaufe ich Obst. | Thứ bảy tôi mua hoa quả.
+w der Sonntag | chủ nhật | 7️⃣ | Am Sonntag essen wir Kuchen. | Chủ nhật chúng tôi ăn bánh.
+w heute | hôm nay | 📍 | Heute ist Montag. | Hôm nay là thứ hai.
+w morgen | ngày mai | ➡️ | Morgen habe ich keine Zeit. | Ngày mai tôi không rảnh.
+w die Woche, Wochen | tuần | 🗓️ | Die Woche hat sieben Tage. | Một tuần có bảy ngày.
++ am = vào (ngày)
++ der Tag = ngày ; Tage
+g Động từ luôn đứng thứ 2 | Đưa thời gian lên đầu thì chủ ngữ phải ra sau động từ: Ich lerne heute → Heute lerne ich. Vào ngày nào: am + thứ.
+e Heute lerne ich Deutsch. | Hôm nay tôi học tiếng Đức.
+e Am Samstag habe ich Zeit. | Thứ bảy tôi rảnh.
+e Morgen kommt Anna. | Ngày mai Anna đến.
+q Heute ___ Deutsch. | *lerne ich / ich lerne / lernen ich | Hôm nay tôi học tiếng Đức. | động từ đứng thứ 2
+q ___ Montag habe ich Zeit. | *Am / Um / In | Thứ hai tôi rảnh. | ngày → am
+q Am Freitag ___ meine Oma. | *kommt / kommen / komme | Thứ sáu bà tôi đến. | meine Oma = sie → -t
+q Heute ist Dienstag. Morgen ist ___. | *Mittwoch / Montag / Sonntag | Hôm nay thứ ba. Mai là thứ tư. | sau Dienstag là Mittwoch
+q Morgen ___ keine Zeit. | *habe ich / ich habe / hat ich | Ngày mai tôi không rảnh. | động từ thứ 2, ich → habe
+f [Um>Am] Sonntag esse ich Fisch. | Chủ nhật tôi ăn cá. | ngày dùng am, giờ dùng um
+f Heute [trinken>trinke] ich keinen Kaffee. | Hôm nay tôi không uống cà phê. | ich → -e dù đứng sau động từ
+d Anna | Hast du heute Zeit? | Hôm nay bạn rảnh không?
+D Nein, heute lerne ich Deutsch. | Không, hôm nay mình học tiếng Đức. | Nein, morgen ist Freitag. | Ja, heute ist Montag.
+d Anna | Und am Samstag? | Còn thứ bảy?
+D Am Samstag habe ich Zeit. | Thứ bảy mình rảnh. | Heute ist Samstag. | Am Samstag habe ich keine Uhr.
+d Anna | Gut! Trinken wir einen Kaffee? | Tốt! Mình đi uống cà phê nhé?
+D Ja! Wann? | Ừ! Mấy giờ? | Ja! Wo wohnst du? | Nein, ich esse keinen Kuchen.
+d Anna | Um halb drei. | Hai rưỡi nhé.
+c Họ gặp nhau lúc nào? | thứ bảy, 2:30 | thứ bảy, 3:30 | hôm nay, 2:30
+
+@ 15 | Mein Tag | Một ngày của tôi | 🌞 | home
+w aufstehen | dậy | 🛌 | Ich stehe um sechs Uhr auf. | Tôi dậy lúc sáu giờ. | stehe stehst steht stehen auf
+w frühstücken | ăn sáng | 🥣 | Wir frühstücken um sieben Uhr. | Chúng tôi ăn sáng lúc bảy giờ. | frühstücke frühstückst frühstückt
+w arbeiten | làm việc | 💼 | Mein Vater arbeitet viel. | Bố tôi làm việc nhiều. | arbeite arbeitest arbeitet
+w schlafen | ngủ | 😴 | Das Kind schläft jetzt. | Đứa trẻ đang ngủ. | schlafe schläfst schläft
+w einkaufen | đi chợ, mua sắm | 🛒 | Ich kaufe am Samstag ein. | Thứ bảy tôi đi chợ. | ein
+w fernsehen | xem ti-vi | 📺 | Am Abend sehe ich fern. | Buổi tối tôi xem ti-vi. | sehe siehst sieht sehen fern
+w der Morgen | buổi sáng | 🌅 | Am Morgen trinke ich Tee. | Buổi sáng tôi uống trà.
+w der Abend, Abende | buổi tối | 🌇 | Am Abend lerne ich. | Buổi tối tôi học.
+w die Nacht, Nächte | đêm | 🌃 | Gute Nacht, Mama! | Chúc mẹ ngủ ngon! | Gute
+w dann | rồi, sau đó | ⏭️ | Ich esse, dann schlafe ich. | Tôi ăn, rồi tôi ngủ.
++ der Mittag = buổi trưa
+g Động từ tách: auf|stehen → ich stehe … auf | Một số động từ có đầu tách rời (auf-, ein-, fern-…). Khi chia, đầu này nhảy xuống cuối câu: aufstehen → Ich stehe um sechs Uhr auf. einkaufen → Ich kaufe heute ein. Từ điển ghi liền.
+e Wann stehst du auf? | Mấy giờ bạn dậy?
+e Er kauft am Freitag ein. | Anh ấy đi chợ vào thứ sáu.
+e Am Abend sehen wir fern. | Buổi tối chúng tôi xem ti-vi.
+q Ich stehe um sieben Uhr ___. | *auf / ein / fern | Tôi dậy lúc bảy giờ. | aufstehen → … auf
+q Wir kaufen am Samstag ___. | *ein / auf / fern | Thứ bảy chúng tôi đi chợ. | einkaufen → … ein
+q Wann ___ du auf? | *stehst / stehe / aufstehst | Mấy giờ bạn dậy? | chỉ chia phần động từ, auf ở cuối
+q Mein Bruder ___ viel. | *schläft / schlaft / schlafen | Em trai tôi ngủ nhiều. | schlafen: er schläft
+q Am Abend sieht er ___. | *fern / auf / ein | Buổi tối anh ấy xem ti-vi. | fernsehen → … fern
+f Ich [aufstehe>stehe] um acht Uhr auf. | Tôi dậy lúc tám giờ. | đầu auf- tách ra cuối câu
+f Sie [arbeitst>arbeitet] am Montag. | Cô ấy làm việc vào thứ hai. | arbeiten: er/sie arbeitet
+d Max | Wann stehst du auf? | Bạn dậy lúc mấy giờ?
+D Ich stehe um sechs Uhr auf. | Mình dậy lúc sáu giờ. | Ich schlafe acht Stunden. | Ich sehe um sechs Uhr fern.
+d Max | Das ist früh! Frühstückst du dann? | Sớm thế! Rồi bạn ăn sáng à?
+D Ja, ich esse Brot und trinke Tee. | Ừ, mình ăn bánh mì và uống trà. | Nein, ich arbeite am Abend. | Ja, ich kaufe Brot ein.
+d Max | Und am Abend? | Còn buổi tối?
+D Am Abend lerne ich, dann schlafe ich. | Buổi tối mình học, rồi ngủ. | Am Morgen trinke ich Tee. | Der Abend ist schön.
+d Max | Ich sehe am Abend fern. Gute Nacht, Lan! | Buổi tối mình xem ti-vi. Ngủ ngon nhé, Lan!
+c Buổi tối Lan làm gì? | học | xem ti-vi | đi chợ
+
+@ 16 | Hobbys | Sở thích | ⚽ | park
+w spielen | chơi | 🎲 | Die Kinder spielen Fußball. | Bọn trẻ chơi bóng đá. | spiele spielst spielt
+w lesen | đọc | 📚 | Meine Schwester liest viel. | Chị tôi đọc nhiều. | lese liest
+w hören | nghe | 🎧 | Ich höre am Abend Musik. | Buổi tối tôi nghe nhạc. | höre hörst hört
+w schwimmen | bơi | 🏊 | Der Fisch schwimmt. | Con cá bơi. | schwimme schwimmst schwimmt
+w kochen | nấu ăn | 🍳 | Mein Vater kocht heute. | Hôm nay bố tôi nấu ăn. | koche kochst kocht
+w fahren | đi (xe) | 🚗 | Er fährt morgen nach Berlin. | Mai anh ấy đi Berlin. | fahre fährst fährt
+w die Musik | âm nhạc | 🎵 | Die Musik ist schön. | Nhạc hay.
+w der Fußball | bóng đá | ⚽ | Fußball ist mein Hobby. | Bóng đá là sở thích của tôi.
+w das Hobby, Hobbys | sở thích | 🎨 | Was ist dein Hobby? | Sở thích của bạn là gì?
+w gern | thích (làm gì) | 💚 | Ich lese gern. | Tôi thích đọc sách.
+g gern · a → ä, e → ie | Thích làm gì: động từ + gern (Ich schwimme gern). Không thích: nicht gern. Một số động từ đổi nguyên âm ở du và er/sie: fahren → du fährst, er fährt; lesen → du liest, er liest.
+e Ich spiele gern Fußball. | Tôi thích chơi bóng đá.
+e Was liest du gern? | Bạn thích đọc gì?
+e Sie kocht nicht gern. | Cô ấy không thích nấu ăn.
+q Ich höre ___ Musik. | *gern / gut / sehr | Tôi thích nghe nhạc. | thích làm gì → gern
+q Er ___ ein Buch. | *liest / lest / lese | Anh ấy đọc một quyển sách. | lesen: er liest
+q ___ du nach München? | *Fährst / Fahrst / Fahre | Bạn đi München à? | fahren: du fährst
+q Sie schwimmt ___ gern. | *nicht / kein / nein | Cô ấy không thích bơi. | không thích → nicht gern
+q Die Kinder ___ Fußball. | *spielen / spielt / spielst | Bọn trẻ chơi bóng đá. | số nhiều → -en
+f Mein Bruder [fahrt>fährt] gern. | Anh tôi thích lái xe. | er fährt
+f Ich [gern lese>lese gern]. | Tôi thích đọc sách. | gern đứng sau động từ
+d Max | Was ist dein Hobby, Lan? | Sở thích của bạn là gì, Lan?
+D Ich lese gern. Und du? | Mình thích đọc sách. Còn bạn? | Ich lese ein Buch. Es ist neu. | Mein Buch ist hier.
+d Max | Ich spiele gern Fußball. Spielst du auch? | Mình thích chơi bóng đá. Bạn có chơi không?
+D Nein, aber ich schwimme gern. | Không, nhưng mình thích bơi. | Ja, ich höre gern Musik. | Nein, der Fußball ist neu.
+d Max | Gut! Am Sonntag schwimmen wir! | Tuyệt! Chủ nhật bọn mình đi bơi!
+D Ja, am Sonntag habe ich Zeit. | Ừ, chủ nhật mình rảnh. | Nein, heute ist Samstag. | Ja, ich koche gern Reis.
+d Max | Dann kochen wir und hören Musik. | Rồi bọn mình nấu ăn và nghe nhạc.
++ auch = cũng
+c Cả hai sẽ làm gì vào chủ nhật? | đi bơi | chơi bóng đá | xem phim
+
+@ 17 | Ich kann das! | Tôi làm được | 💪 | class
+w tanzen | nhảy, khiêu vũ | 💃 | Anna tanzt sehr gut. | Anna nhảy rất giỏi. | tanze tanzt
+w singen | hát | 🎤 | Meine Oma singt gern. | Bà tôi thích hát. | singe singst singt
+w schreiben | viết | ✍️ | Ich schreibe ein Buch. | Tôi viết một quyển sách. | schreibe schreibst schreibt
+w verstehen | hiểu | 💡 | Ich verstehe das nicht. | Tôi không hiểu cái đó. | verstehe verstehst versteht
+w helfen | giúp | 🤝 | Er hilft gern. | Anh ấy thích giúp đỡ. | helfe hilfst hilft
+w schnell | nhanh | 🏃 | Das Pferd ist schnell. | Con ngựa nhanh.
+w langsam | chậm | 🐢 | Bitte langsam! | Làm ơn chậm thôi!
+w die Frage, Fragen | câu hỏi | ❓ | Ich habe eine Frage. | Tôi có một câu hỏi.
+w das Wort, Wörter | từ | 🔤 | Das Wort ist neu. | Từ này mới.
+w ein bisschen | một chút | 🤏 | Ich spreche ein bisschen Deutsch. | Tôi nói được một chút tiếng Đức. | bisschen
++ können = có thể, biết (làm gì) ; kann kannst
+g können: ich kann · du kannst · er/sie kann | Động từ khuyết thiếu đứng thứ 2, động từ chính để nguyên mẫu ở cuối câu: Ich kann gut kochen. ich và er/sie giống nhau, không có đuôi. wir/Sie: können.
+e Ich kann ein bisschen Deutsch sprechen. | Tôi nói được một chút tiếng Đức.
+e Kannst du schwimmen? | Bạn biết bơi không?
+e Er kann nicht kochen. | Anh ấy không biết nấu ăn.
+q Ich ___ gut tanzen. | *kann / kannst / können | Tôi nhảy giỏi. | ich → kann
+q Sie kann gut ___. | *singen / singt / singe | Cô ấy hát hay. | động từ chính để nguyên mẫu
+q ___ du das Wort lesen? | *Kannst / Kann / Können | Bạn đọc được từ này không? | du → kannst
+q Er ___ sehr schnell schwimmen. | *kann / kannst / kannt | Anh ấy bơi được rất nhanh. | er → kann, không có -t
+q ___ Sie bitte langsam sprechen? | *Können / Kannst / Kann | Ông có thể nói chậm không ạ? | Sie → können
+f Er [kannt>kann] Englisch sprechen. | Anh ấy biết nói tiếng Anh. | er → kann
+f Ich kann gut [koche>kochen]. | Tôi nấu ăn giỏi. | sau können dùng nguyên mẫu
+d Frau Berg | Können Sie Deutsch sprechen? | Cô nói được tiếng Đức không?
+D Ja, ein bisschen. | Vâng, một chút ạ. | Ja, sie singt gern. | Nein, ich kann tanzen.
+d Frau Berg | Verstehen Sie das Wort hier? | Cô có hiểu từ này không?
+D Nein. Können Sie mir bitte helfen? | Không ạ. Bà giúp tôi được không? | Nein, ich kann nicht schwimmen. | Ja, ich habe das Buch gern.
+d Frau Berg | Ja, gern! Haben Sie eine Frage? | Được, rất sẵn lòng! Cô có câu hỏi nào không?
+D Ja. Können Sie langsam sprechen? | Vâng. Bà nói chậm được không ạ? | Ja. Können Sie gut kochen? | Nein, ich schreibe schnell.
+d Frau Berg | Gut, ich spreche jetzt langsam. | Được, giờ tôi nói chậm.
++ mir = cho tôi, giúp tôi
+c Cô gái muốn bà Berg: | nói chậm hơn | nói tiếng Anh | viết ra giấy
+
+@ 18 | Meine Wohnung | Căn hộ của tôi | 🏢 | home
+w die Wohnung, Wohnungen | căn hộ | 🏢 | Meine Wohnung ist klein. | Căn hộ của tôi nhỏ.
+w das Zimmer, Zimmer | căn phòng | 🚪 | Die Wohnung hat drei Zimmer. | Căn hộ có ba phòng.
+w die Küche, Küchen | nhà bếp | 🍳 | Die Küche ist sehr groß. | Bếp rất rộng.
+w das Bad, Bäder | phòng tắm | 🛁 | Wo ist das Bad? | Phòng tắm ở đâu?
+w das Schlafzimmer, Schlafzimmer | phòng ngủ | 🛏️ | Das Schlafzimmer ist blau. | Phòng ngủ màu xanh.
+w der Balkon, Balkone | ban công | 🌇 | Der Balkon ist klein, aber schön. | Ban công nhỏ nhưng đẹp.
+w der Garten, Gärten | khu vườn | 🌻 | Der Hund spielt gern im Garten. | Con chó thích chơi trong vườn.
+w das Fenster, Fenster | cửa sổ | 🪟 | Das Zimmer hat zwei Fenster. | Phòng có hai cửa sổ.
+w die Tür, Türen | cửa ra vào | 🚪 | Die Tür ist grün. | Cánh cửa màu xanh lá.
+w hell | sáng (nhiều ánh sáng) | 🔆 | Das Zimmer ist hell. | Căn phòng sáng.
++ es gibt = có (tồn tại) ; gibt
++ im = ở trong (der, das)
+g es gibt + Akkusativ | "Có cái gì ở đâu" dùng es gibt, luôn là gibt dù một hay nhiều. Sau đó là Akkusativ: Es gibt einen Balkon. Không có: Es gibt keinen Balkon.
+e Es gibt einen Garten. | Có một khu vườn.
+e Es gibt keine Küche! | Không có bếp!
+e Gibt es hier ein Bad? | Ở đây có phòng tắm không?
+q Es gibt ___ Balkon. | *einen / ein / eine | Có một cái ban công. | der Balkon → einen
+q Es ___ zwei Zimmer. | *gibt / geben / gibst | Có hai phòng. | luôn là es gibt
+q Es gibt ___ Garten. | *keinen / kein / keine | Không có vườn. | der Garten → keinen
+q ___ es hier eine Küche? | *Gibt / Gib / Hat | Ở đây có bếp không? | câu hỏi: Gibt es …?
+q Das Zimmer hat zwei Fenster. Es ist sehr ___. | *hell / müde / teuer | Phòng có hai cửa sổ. Nó rất sáng. | nhiều cửa sổ → sáng
+f Es gibt [ein>einen] Tisch. | Có một cái bàn. | der Tisch → einen
+f Es [geben>gibt] drei Zimmer. | Có ba phòng. | luôn là es gibt
+d Herr Berg | Guten Tag! Hier ist die Wohnung. | Xin chào! Đây là căn hộ.
+D Wie viele Zimmer gibt es? | Có mấy phòng ạ? | Wie spät ist es jetzt? | Was kostet die Lampe?
+d Herr Berg | Es gibt zwei Zimmer, eine Küche und ein Bad. | Có hai phòng, một bếp và một phòng tắm.
+D Gibt es einen Balkon? | Có ban công không ạ? | Haben Sie einen Hund? | Können Sie gut kochen?
+d Herr Berg | Nein, aber es gibt einen Garten. | Không, nhưng có một khu vườn.
+D Schön! Das Schlafzimmer ist sehr hell. | Đẹp quá! Phòng ngủ rất sáng. | Nein, es gibt keine Küche. | Nein, ich habe keine Wohnung.
+d Herr Berg | Ja, es hat drei Fenster. | Vâng, có ba cửa sổ.
+c Căn hộ này không có: | ban công | vườn | bếp
+
+@ 19 | Wo ist die Katze? | Đồ đạc, ở đâu? | 🛋️ | home
+w das Bett, Betten | cái giường | 🛏️ | Mein Bett ist neu. | Giường của tôi mới.
+w der Schrank, Schränke | cái tủ | 🗄️ | Die Jacke ist im Schrank. | Áo khoác ở trong tủ.
+w das Sofa, Sofas | ghế sofa | 🛋️ | Opa schläft auf dem Sofa. | Ông ngủ trên sofa.
+w der Teppich, Teppiche | tấm thảm | 🟥 | Der Teppich ist rot. | Tấm thảm đỏ.
+w das Bild, Bilder | bức tranh, ảnh | 🖼️ | Das Bild ist von meiner Tochter. | Bức tranh là của con gái tôi. | meiner
+w der Kühlschrank, Kühlschränke | tủ lạnh | 🧊 | Die Milch ist im Kühlschrank. | Sữa ở trong tủ lạnh.
+w auf | ở trên | ⬆️ | Das Buch ist auf dem Tisch. | Quyển sách ở trên bàn.
+w unter | ở dưới | ⬇️ | Der Hund schläft unter dem Tisch. | Con chó ngủ dưới bàn.
+w neben | bên cạnh | ↔️ | Der Stuhl ist neben dem Bett. | Cái ghế ở cạnh giường.
+w suchen | tìm | 🔍 | Ich suche meinen Schlüssel. | Tôi tìm chìa khóa của tôi. | suche suchst sucht meinen
++ dem = cái (der, das, khi nói ở đâu)
++ von = của
++ die Tochter = con gái
+g Ở đâu? in / auf / unter / neben + Dativ | Trả lời wo? thì mạo từ đổi: der và das → dem, die → der. in dem viết gọn thành im. Auf dem Tisch, unter dem Bett, in der Küche.
+e Die Katze ist unter dem Bett. | Con mèo ở dưới giường.
+e Mein Handy ist in der Tasche. | Điện thoại của tôi trong túi.
+e Das Bild ist im Schlafzimmer. | Bức tranh ở trong phòng ngủ.
+q Das Buch ist auf ___ Tisch. | *dem / der / den | Quyển sách ở trên bàn. | der Tisch → dem
+q Oma ist in ___ Küche. | *der / dem / die | Bà ở trong bếp. | die Küche → der
+q Der Käse ist ___ Kühlschrank. | *im / in / am | Phô mai trong tủ lạnh. | in dem = im
+q Die Schuhe sind ___ dem Bett. | *unter / mit / aus | Giày ở dưới giường. | unter = ở dưới
+q Die Lampe ist neben ___ Sofa. | *dem / das / der | Cái đèn ở cạnh sofa. | das Sofa → dem
+f Die Katze schläft auf [der>dem] Sofa. | Con mèo ngủ trên sofa. | das Sofa → dem
+f Mein Stift ist in [die>der] Tasche. | Bút của tôi trong túi. | die Tasche → der
+d Tom | Mama, wo ist die Katze? Ich suche sie! | Mẹ ơi, con mèo đâu? Con đang tìm nó!
+D Ist sie in der Küche? | Nó ở trong bếp à? | Ist sie müde? | Wie heißt sie?
+d Tom | Nein. Und sie ist nicht im Garten. | Không ạ. Và nó cũng không ở ngoài vườn.
+D Vielleicht ist sie unter dem Bett. | Có thể nó ở dưới giường. | Vielleicht ist sie sehr alt. | Vielleicht kommt sie am Montag.
+d Tom | Nein, hier ist nur mein Schuh! | Không, ở đây chỉ có giày của con!
+D Hier ist sie! Sie schläft im Schrank. | Nó đây rồi! Nó ngủ trong tủ. | Hier ist er! Er ist in der Küche. | Dein Schuh ist sehr schön.
+d Tom | Auf meiner Jacke! | Nằm trên áo khoác của con!
++ vielleicht = có thể, có lẽ
++ nur = chỉ
+c Con mèo ở đâu? | trong tủ | dưới giường | ngoài vườn
+
+@ 20 | In der Stadt | Trong thành phố | 🏙️ | park
+w die Stadt, Städte | thành phố | 🏙️ | Berlin ist eine Stadt. | Berlin là một thành phố.
+w der Bahnhof, Bahnhöfe | nhà ga | 🚉 | Wo ist der Bahnhof? | Nhà ga ở đâu?
+w die Bank, Banken | ngân hàng | 🏦 | Die Bank ist neben dem Hotel. | Ngân hàng ở cạnh khách sạn.
+w die Apotheke, Apotheken | hiệu thuốc | 💊 | Gibt es hier eine Apotheke? | Ở đây có hiệu thuốc không?
+w das Hotel, Hotels | khách sạn | 🏨 | Das Hotel ist sehr teuer. | Khách sạn rất đắt.
+w die Straße, Straßen | con đường | 🛣️ | Die Straße ist lang. | Con đường dài. | lang
+w links | bên trái | ⬅️ | Die Bank ist links. | Ngân hàng ở bên trái.
+w rechts | bên phải | ➡️ | Das Bad ist rechts. | Phòng tắm ở bên phải.
+w geradeaus | thẳng | ⬆️ | Gehen Sie geradeaus! | Hãy đi thẳng!
+w gehen | đi, đi bộ | 🚶 | Ich gehe jetzt. | Tôi đi đây. | gehe gehst geht
++ lang = dài
++ zur = tới (die)
++ zum = tới (der, das)
++ entschuldigung = xin lỗi, cho hỏi
+g Gehen Sie …! · zum / zur | Bảo ai làm gì một cách lịch sự: động từ + Sie: Gehen Sie nach links! Đi tới đâu: zu + Dativ, viết gọn: zum (der, das) và zur (die): zum Bahnhof, zur Bank.
+e Wie komme ich zum Bahnhof? | Tôi tới nhà ga thế nào?
+e Gehen Sie geradeaus und dann nach rechts. | Đi thẳng rồi rẽ phải.
+e Ich gehe zur Apotheke. | Tôi đi tới hiệu thuốc.
+q Wie komme ich ___ Bahnhof? | *zum / zur / im | Tôi tới nhà ga thế nào? | der Bahnhof → zum
+q Ich gehe ___ Bank. | *zur / zum / am | Tôi đi tới ngân hàng. | die Bank → zur
+q ___ Sie nach links! | *Gehen / Geht / Gehst | Hãy rẽ trái! | bảo lịch sự: động từ -en + Sie
+q Wie komme ich ___ Hotel? | *zum / zur / auf | Tôi tới khách sạn thế nào? | das Hotel → zum
+q Nicht links, nicht rechts: ___! | *geradeaus / unter / langsam | Không trái, không phải: đi thẳng! | geradeaus = thẳng
+f Ich gehe [zum>zur] Apotheke. | Tôi đi tới hiệu thuốc. | die Apotheke → zur
+f [Geht>Gehen] Sie geradeaus! | Hãy đi thẳng! | với Sie dùng đuôi -en
+d Frau Berg | Guten Tag! Suchen Sie etwas? | Xin chào! Cô tìm gì à?
+D Entschuldigung, wie komme ich zum Bahnhof? | Xin lỗi, cho hỏi tới nhà ga thế nào ạ? | Entschuldigung, wie spät ist es? | Nein, ich wohne hier.
+d Frau Berg | Gehen Sie geradeaus und dann nach links. | Cô đi thẳng rồi rẽ trái.
+D Ist es weit? | Có xa không ạ? | Ist es teuer? | Ist es groß?
+d Frau Berg | Nein, zehn Minuten. Der Bahnhof ist neben der Bank. | Không, mười phút. Nhà ga ở cạnh ngân hàng.
+D Vielen Dank! | Cảm ơn bà nhiều! | Guten Morgen! | Ja, bitte?
+d Frau Berg | Bitte! | Không có gì!
++ etwas = cái gì đó
++ weit = xa
++ vielen Dank = cảm ơn nhiều
+c Nhà ga ở cạnh: | ngân hàng | hiệu thuốc | khách sạn
