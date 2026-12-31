@@ -47,9 +47,24 @@ kiểm tra trình độ thích ứng cũ đã được bỏ (đường dẫn cũ
 - **Kiểm tra trình độ** (`/lo-trinh/kiem-tra`): bài làm ngày 14/11/2026, làm lại 10/01 và 07/03, so với lần đầu.
 - Logic lộ trình: `src/lib/roadmap/plan.ts` (thuần, có test), tiến độ: `src/lib/roadmap/progress.ts` (lưu trong trình duyệt).
 
+## Trang tiếng Đức (`/de`, 1/2027)
+
+Tiếng Đức từ con số 0 tới phần cơ bản của A1, khoảng 15 phút mỗi ngày: ôn từ đến hạn rồi học bài tiếp theo. Menu: Hôm nay, Phát âm,
+Từ vựng (Sổ từ | Ôn tập), Ngữ pháp, Hội thoại; cùng giao diện với trang tiếng Anh.
+
+- **Phát âm**: 4 bài (`src/lib/de/sounds.ts`) và bảng chữ cái, cách đọc ghi cho người Việt.
+- **30 bài**, mỗi bài 10 từ (danh từ kèm der / die / das, mỗi giống một màu), 1 điểm ngữ pháp và 1 hội thoại người học tự chọn câu trả lời.
+  Bài sau mở khi xong cả 3 phần của bài trước.
+- Nội dung viết ở `content/de/a1-*.txt`, dựng thành `a1.json` bằng `npx vite-node scripts/build-de-a1.ts`; script báo lỗi nếu câu nào
+  dùng từ chưa dạy tới bài đó.
+- **Ôn tập**: từ theo lặp lại ngắt quãng, 3 bước (chọn nghĩa → der/die/das hoặc nghe chọn từ → gõ lại); câu ngữ pháp làm sai quay lại
+  từ hôm sau cho tới khi đúng ngay lần đầu.
+- Tiến độ ở `de:v1` trong trình duyệt, đồng bộ theo tài khoản qua `progress_sync` nên không cần migration mới (`src/lib/de/progress.ts`).
+- Đọc bằng giọng tiếng Đức của máy; máy không có giọng thì câu nghe hiện bằng chữ.
+
 ## Trang tiếng Hàn (`/ko`, 12/2026)
 
-Học Hangul từ con số 0, chuyển bằng nút **EN / 中文 / 한국어**. 8 bài (10 nguyên âm cơ bản → phụ âm → nguyên âm ghép →
+Học Hangul từ con số 0, chuyển bằng nút **EN / 中文 / 한국어 / DE**. 8 bài (10 nguyên âm cơ bản → phụ âm → nguyên âm ghép →
 phụ âm căng → phụ âm cuối → 10 từ đầu tiên, `src/lib/ko/hangul.ts`), mỗi bài 4 bước: nghe → chọn chữ, nhìn chữ → chọn cách
 đọc, nghe → gõ, ghép khối. Có bàn phím Hàn trên màn hình. Ôn theo lặp lại ngắt quãng (bảng `ko_cards`). Trang Bảng chữ:
 cách đọc từng chữ cho người Việt + ô ghép khối thử.

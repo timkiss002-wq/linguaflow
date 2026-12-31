@@ -6,7 +6,7 @@ import LandingPage from '@/pages/LandingPage';
 import NotFoundPage from '@/pages/NotFoundPage';
 import RouteErrorPage from '@/pages/RouteErrorPage';
 import { AppLayout } from './layout/AppLayout';
-import { KoLayout, ZhLayout } from './layout/ZhLayout';
+import { DeLayout, KoLayout, ZhLayout } from './layout/ZhLayout';
 
 const LoginPage = lazy(() => import('@/pages/LoginPage'));
 const RegisterPage = lazy(() => import('@/pages/RegisterPage'));
@@ -59,6 +59,14 @@ const ZhGapPage = lazy(() => import('@/pages/zh/ZhGapPage'));
 const ZhGapDayPage = lazy(() => import('@/pages/zh/ZhGapDayPage'));
 const ZhRoadPage = lazy(() => import('@/pages/zh/ZhRoadPage'));
 const HskkPage = lazy(() => import('@/pages/zh/HskkPage'));
+const DeHomePage = lazy(() => import('@/pages/de/DeHomePage'));
+const DeLessonPage = lazy(() => import('@/pages/de/DeLessonPage'));
+const DeSoundsPage = lazy(() => import('@/pages/de/DeSoundsPage'));
+const DeSoundLessonPage = lazy(() => import('@/pages/de/DeSoundLessonPage'));
+const DeWordsPage = lazy(() => import('@/pages/de/DeWordsPage'));
+const DeReviewPage = lazy(() => import('@/pages/de/DeReviewPage'));
+const DeGrammarPage = lazy(() => import('@/pages/de/DeGrammarPage'));
+const DeTalksPage = lazy(() => import('@/pages/de/DeTalksPage'));
 const KoHomePage = lazy(() => import('@/pages/ko/KoHomePage'));
 const KoStudyPage = lazy(() => import('@/pages/ko/KoStudyPage'));
 const KoAlphabetPage = lazy(() => import('@/pages/ko/KoAlphabetPage'));
@@ -94,6 +102,24 @@ export const router = createBrowserRouter([
           { path: '/ko/so-cap', element: page(<KoCoursePage />) },
           { path: '/ko/so-cap/on', element: page(<KoCourseReviewPage />) },
           { path: '/ko/so-cap/:lesson', element: page(<KoLessonPage />) },
+        ],
+      },
+      // German site: sounds, then 30 lessons for the basics of A1 (words, grammar, conversations).
+      {
+        element: (
+          <RequireAuth>
+            <DeLayout />
+          </RequireAuth>
+        ),
+        children: [
+          { path: '/de', element: page(<DeHomePage />) },
+          { path: '/de/bai/:n', element: page(<DeLessonPage />) },
+          { path: '/de/phat-am', element: page(<DeSoundsPage />) },
+          { path: '/de/phat-am/:n', element: page(<DeSoundLessonPage />) },
+          { path: '/de/tu-vung', element: page(<DeWordsPage />) },
+          { path: '/de/on-tap', element: page(<DeReviewPage />) },
+          { path: '/de/ngu-phap', element: page(<DeGrammarPage />) },
+          { path: '/de/hoi-thoai', element: page(<DeTalksPage />) },
         ],
       },
       // Chinese site: its own menu and pages (HSK 3.0, up to HSK5), switched to with EN / 中文 in the rail.

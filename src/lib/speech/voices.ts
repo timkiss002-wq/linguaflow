@@ -6,12 +6,13 @@ export interface VoiceInfo {
   default?: boolean;
 }
 
-export type SpeechLanguage = 'en' | 'zh' | 'ko';
+export type SpeechLanguage = 'en' | 'zh' | 'ko' | 'de';
 
 const PRIMARY: Record<SpeechLanguage, string[]> = {
   zh: ['zh-cn', 'zh-hans', 'cmn-hans-cn', 'cmn-cn'],
   en: ['en-us', 'en-gb'],
   ko: ['ko-kr'],
+  de: ['de-de'],
 };
 
 const normalize = (lang: string) => lang.toLowerCase().replace('_', '-');
@@ -19,7 +20,7 @@ const normalize = (lang: string) => lang.toLowerCase().replace('_', '-');
 export function matchesLanguage(v: VoiceInfo, language: SpeechLanguage): boolean {
   const l = normalize(v.lang);
   if (language === 'zh') return l.startsWith('zh') || l.startsWith('cmn');
-  if (language === 'ko') return l.startsWith('ko');
+  if (language === 'ko' || language === 'de') return l.startsWith(language);
   return l.startsWith('en');
 }
 

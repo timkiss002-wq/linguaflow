@@ -1,14 +1,14 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 
-/** The three sites of the app: English (IELTS), Chinese (HSK) and Korean (Hangul). */
-export type Site = 'en' | 'zh' | 'ko';
+/** The four sites of the app: English (IELTS), Chinese (HSK), Korean (Hangul) and German (A1). */
+export type Site = 'en' | 'zh' | 'ko' | 'de';
 
-export const siteOf = (pathname: string): Site => (pathname === '/zh' || pathname.startsWith('/zh/') ? 'zh' : pathname === '/ko' || pathname.startsWith('/ko/') ? 'ko' : 'en');
+export const siteOf = (pathname: string): Site => (['zh', 'ko', 'de'] as const).find((s) => pathname === `/${s}` || pathname.startsWith(`/${s}/`)) ?? 'en';
 
 export const useSite = (): Site => siteOf(useLocation().pathname);
 
-/** Puts the look of the site on <html> so its colours, fonts and paper apply everywhere, dialogs included. Chinese wears the English look. */
+/** Puts the look of the site on <html> so its colours, fonts and paper apply everywhere, dialogs included. Chinese and German wear the English look. */
 export function useSiteTheme(): Site {
   const site = useSite();
   useEffect(() => {
@@ -25,4 +25,5 @@ export const SITE_GLYPH: Record<Site, { logo: string; font: string }> = {
   en: { logo: 'A', font: 'font-display' },
   zh: { logo: '字', font: 'font-hanzi' },
   ko: { logo: '한', font: 'font-hangul' },
+  de: { logo: 'ß', font: 'font-display' },
 };

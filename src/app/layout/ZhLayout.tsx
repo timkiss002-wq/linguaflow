@@ -1,4 +1,4 @@
-import { BookA, GraduationCap, Languages, type LucideIcon, MessagesSquare, Route, Sun, X } from 'lucide-react';
+import { AudioLines, BookA, GraduationCap, Languages, type LucideIcon, MessagesSquare, Route, Sun, X } from 'lucide-react';
 import type { ReactNode } from 'react';
 import { Link, Outlet, useLocation } from 'react-router-dom';
 import { ErrorState } from '@/components/ErrorState';
@@ -6,9 +6,11 @@ import { Logo } from '@/components/Logo';
 import { Button } from '@/components/ui/button';
 import { Skeleton } from '@/components/ui/skeleton';
 import { useDueToday } from '@/features/dashboard/api';
+import { useDeProgress } from '@/features/de/store';
 import { useMoveOldProgress } from '@/features/hsk/api';
 import { TypingSoundButton } from '@/features/profile/TypingSoundButton';
 import { StudyLanguageProvider } from '@/features/study/StudyLanguageProvider';
+import { dueCards } from '@/lib/de/progress';
 import { useSiteTheme } from '@/lib/ui/site';
 import { BottomTabs } from './BottomNav';
 import type { SectionTab } from './nav';
@@ -19,7 +21,7 @@ import { TodayChip } from './TodayMini';
 import { UserMenu } from './UserMenu';
 
 /**
- * The Chinese (/zh) and Korean (/ko) sites, with the same EN / 中文 / 한국어 switch as the English site. Chinese looks like the
+ * The Chinese (/zh), Korean (/ko) and German (/de) sites, with the same EN / 中文 / 한국어 / DE switch as the English site. Chinese looks like the
  * English site and shares its vocabulary pages (Từ vựng: Sổ từ | Ôn tập | Đục lỗ). Korean: Hôm nay (Hangul lessons + review) and Bảng chữ.
  * Practising is a focus page with only a way out.
  */
@@ -80,6 +82,34 @@ const KO: SiteConfig = {
   ],
 };
 
+const DE: SiteConfig = {
+  home: '/de',
+  badge: 'Deutsch',
+  lang: 'de',
+  name: 'Tiếng Đức',
+  items: [
+    { to: '/de', label: 'Hôm nay', hint: 'Ôn từ đến hạn và bài học tiếp theo', icon: Sun, end: true },
+    { to: '/de/phat-am', label: 'Phát âm', hint: 'Bảng chữ cái, ä ö ü ß và cách đọc cho người Việt', icon: AudioLines, end: false },
+    {
+      to: '/de/tu-vung',
+      label: 'Từ vựng',
+      hint: 'Sổ từ và ôn tập',
+      icon: BookA,
+      end: false,
+      tabs: [
+        { to: '/de/tu-vung', label: 'Sổ từ' },
+        { to: '/de/on-tap', label: 'Ôn tập' },
+      ],
+    },
+    { to: '/de/ngu-phap', label: 'Ngữ pháp', hint: 'Các điểm ngữ pháp A1 đã học', icon: Languages, end: false },
+    { to: '/de/hoi-thoai', label: 'Hội thoại', hint: 'Nói chuyện trong các tình huống', icon: MessagesSquare, end: false },
+  ],
+  focus: [
+    { prefix: '/de/bai/', exit: '/de' },
+    { prefix: '/de/phat-am/', exit: '/de/phat-am' },
+  ],
+};
+
 export const ZhLayout = () => (
   <StudyLanguageProvider lang="zh">
     <ZhSite />
@@ -90,6 +120,15 @@ export const KoLayout = () => (
     <Outlet />
   </SiteLayout>
 );
+
+export const DeLayout = () => <DeSite />;
+function DeSite() {
+  return (
+    <SiteLayout site={DE} due={dueCards(useDeProgress()).length}>
+      <Outlet />
+    </SiteLayout>
+  );
+}
 
 function ZhSite() {
   return (
@@ -158,7 +197,7 @@ function SiteLayout({ site, due, children }: { site: SiteConfig; /** cards to re
         </div>
       </header>
       <div className="lg:pl-60">
-        {site === ZH ? (
+        {site !== KO ? (
           <TabBar label={title} tabs={item?.tabs ?? []} current={item?.tabs?.find((t) => at(t.to))} />
         ) : (
           <div className="sticky top-0 z-30 border-b bg-card/95 backdrop-blur">

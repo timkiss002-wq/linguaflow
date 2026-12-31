@@ -1,15 +1,14 @@
 import { NavLink, useLocation } from 'react-router-dom';
+import { siteOf } from '@/lib/ui/site';
 import { cn } from '@/lib/utils';
 
-/** English (IELTS) ↔ Chinese (HSK) ↔ Korean (Hangul) sites. Each keeps its own menu, data and pages. */
-const siteOf = (pathname: string) => (pathname === '/zh' || pathname.startsWith('/zh/') ? 'zh' : pathname === '/ko' || pathname.startsWith('/ko/') ? 'ko' : 'en');
-
+/** English (IELTS) ↔ Chinese (HSK) ↔ Korean (Hangul) ↔ German (A1) sites. Each keeps its own menu, data and pages. */
 export function SiteSwitch({ vertical = false }: { vertical?: boolean }) {
   const site = siteOf(useLocation().pathname);
   const item = (on: boolean) =>
     cn(
       'flex items-center justify-center whitespace-nowrap rounded-md text-xs font-bold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
-      vertical ? 'h-7 w-12' : 'h-7 px-2.5',
+      vertical ? 'h-7 w-12' : 'h-7 px-2',
       on ? 'bg-card text-foreground shadow-sm' : 'text-muted-foreground hover:text-foreground',
     );
   return (
@@ -22,6 +21,9 @@ export function SiteSwitch({ vertical = false }: { vertical?: boolean }) {
       </NavLink>
       <NavLink to="/ko" className={item(site === 'ko')} aria-current={site === 'ko' ? 'page' : undefined} title="Tiếng Hàn · Hangul" lang="ko">
         한국어
+      </NavLink>
+      <NavLink to="/de" className={item(site === 'de')} aria-current={site === 'de' ? 'page' : undefined} title="Tiếng Đức · A1" lang="de">
+        DE
       </NavLink>
     </nav>
   );

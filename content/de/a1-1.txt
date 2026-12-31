@@ -1,0 +1,185 @@
+@ 1 | Hallo! | Chào hỏi | 👋 | friends
+w hallo | xin chào | 👋 | Hallo, Anna! | Chào Anna!
+w Guten Morgen | chào buổi sáng | 🌅 | Guten Morgen, Anna! | Chào buổi sáng, Anna!
+w Guten Tag | chào (ban ngày) | ☀️ | Guten Tag, Max! | Chào Max!
+w Guten Abend | chào buổi tối | 🌆 | Guten Abend, Lan! | Chào buổi tối, Lan!
+w tschüss | tạm biệt | 🙋 | Tschüss, Max! | Tạm biệt, Max!
+w danke | cảm ơn | 🙏 | Danke, Anna! | Cảm ơn Anna!
+w bitte | không có gì; làm ơn | 🤲 | Danke! – Bitte! | Cảm ơn! – Không có gì!
+w ja | vâng, đúng | ✅ | Ja, danke! | Vâng, cảm ơn!
+w nein | không | ❌ | Nein, danke! | Không, cảm ơn!
+w und | và | ➕ | Anna und Max | Anna và Max
++ ich = tôi
++ du = bạn (thân mật)
++ heißen = tên là ; heiße heißt
++ wie = như thế nào
+g ich heiße … · du heißt … | Hỏi tên: Wie heißt du? (nghĩa đen: Bạn tên là thế nào?). Trả lời: Ich heiße + tên. Động từ đổi đuôi theo người: ich → -e, du → -t (với heißen).
+e Wie heißt du? | Bạn tên là gì?
+e Ich heiße Lan. | Tôi tên là Lan.
+e Ich heiße Max. Und du? | Tôi tên là Max. Còn bạn?
+q Ich ___ Lan. | *heiße / heißt / heißen | Tôi tên là Lan. | ich → heiße
+q Wie ___ du? | *heißt / heiße / heißen | Bạn tên là gì? | du → heißt
+q ___ heiße Max. | *Ich / Du / Wie | Tôi tên là Max. | đuôi -e đi với ich
+q ___ heißt du? | *Wie / Und / Bitte | Bạn tên là gì? | hỏi tên dùng wie
+q Ich heiße Anna. Und ___? | *du / ich / wie | Tôi tên là Anna. Còn bạn? | hỏi lại: Und du?
+f Ich [heißt>heiße] Anna. | Tôi tên là Anna. | ich → heiße
+f Wie [heiße>heißt] du? | Bạn tên là gì? | du → heißt
+d Anna | Hallo! | Xin chào!
+D Hallo! | Xin chào! | Tschüss! | Nein, danke!
+d Anna | Ich heiße Anna. Wie heißt du? | Mình tên Anna. Bạn tên gì?
+D Ich heiße Lan. | Mình tên Lan. | Ja, danke. | Guten Abend!
+d Anna | Guten Tag, Lan! | Chào Lan!
+D Guten Tag, Anna! | Chào Anna! | Nein, danke! | Wie heißt du?
+d Anna | Tschüss, Lan! | Tạm biệt Lan!
+D Tschüss, Anna! | Tạm biệt Anna! | Danke, ja! | Guten Morgen!
+c Hai người trong đoạn này đang: | làm quen | mua đồ | hỏi đường
+
+@ 2 | Wer bist du? | Bạn là ai? | 🧑‍🎓 | class
+w der Student, Studenten | sinh viên (nam) | 🧑‍🎓 | Max ist Student. | Max là sinh viên.
+w die Studentin, Studentinnen | sinh viên (nữ) | 👩‍🎓 | Lan ist Studentin. | Lan là sinh viên.
+w der Lehrer, Lehrer | thầy giáo | 👨‍🏫 | Herr Berg ist Lehrer. | Ông Berg là giáo viên.
+w die Lehrerin, Lehrerinnen | cô giáo | 👩‍🏫 | Anna ist Lehrerin. | Anna là giáo viên.
+w der Arzt, Ärzte | bác sĩ (nam) | 👨‍⚕️ | Er ist Arzt. | Anh ấy là bác sĩ.
+w die Ärztin, Ärztinnen | bác sĩ (nữ) | 👩‍⚕️ | Sie ist Ärztin. | Cô ấy là bác sĩ.
+w der Freund, Freunde | bạn (nam) | 🧑‍🤝‍🧑 | Max ist ein Freund. | Max là một người bạn.
+w die Frau, Frauen | phụ nữ; bà, cô … | 👩 | Guten Tag, Frau Berg! | Chào bà Berg!
+w der Herr, Herren | ông … | 👨 | Guten Morgen, Herr Berg! | Chào buổi sáng, ông Berg!
+w müde | mệt, buồn ngủ | 😴 | Ich bin müde. | Tôi mệt.
++ sein = là, thì ; bin bist ist
++ er = anh ấy
++ sie = cô ấy
++ wer = ai
++ nicht = không (phủ định)
++ ein = một ; eine
+g sein: ich bin · du bist · er/sie ist | sein nghĩa là "là", chia bất quy tắc nên phải thuộc lòng. Nói nghề nghiệp thì không cần mạo từ: Ich bin Student. Phủ định thêm nicht: Ich bin nicht müde.
+e Wer bist du? | Bạn là ai?
+e Ich bin Student. | Tôi là sinh viên.
+e Sie ist nicht müde. | Cô ấy không mệt.
+q Ich ___ Studentin. | *bin / bist / ist | Tôi là sinh viên. | ich → bin
+q ___ du müde? | *Bist / Bin / Ist | Bạn có mệt không? | du → bist; câu hỏi có/không: động từ đứng đầu
+q Er ___ Arzt. | *ist / bin / bist | Anh ấy là bác sĩ. | er → ist
+q Ich bin ___ müde. | *nicht / nein / und | Tôi không mệt. | phủ định trong câu dùng nicht, nein chỉ để trả lời
+q ___ ist Lehrerin. | *Sie / Ich / Du | Cô ấy là giáo viên. | ist đi với er / sie
+f Du [ist>bist] Student. | Bạn là sinh viên. | du → bist
+f Sie [bin>ist] Lehrerin. | Cô ấy là giáo viên. | sie → ist
+d Herr Berg | Guten Morgen! Ich bin Herr Berg. | Chào buổi sáng! Tôi là Berg.
+D Guten Morgen, Herr Berg! | Chào buổi sáng, thầy Berg! | Tschüss, Herr Berg! | Guten Abend, Frau Berg!
+d Herr Berg | Wie heißt du? | Em tên gì?
+D Ich heiße Lan. | Em tên Lan. | Ich bin müde. | Er ist Student.
+d Herr Berg | Bist du Studentin? | Em là sinh viên à?
+D Ja, ich bin Studentin. | Vâng, em là sinh viên. | Nein, er ist Arzt. | Ja, sie ist Lehrerin.
+d Herr Berg | Und wer ist er? | Còn cậu ấy là ai?
+D Er heißt Max. Er ist ein Freund. | Bạn ấy tên Max. Bạn ấy là bạn em. | Ich heiße Max. | Sie ist Ärztin.
+c Lan làm gì? | Lan là sinh viên | Lan là bác sĩ | Lan là giáo viên
+
+@ 3 | Woher kommst du? | Bạn đến từ đâu? | 🌍 | friends
+w kommen | đến, đến từ | ✈️ | Ich komme aus Vietnam. | Tôi đến từ Việt Nam. | komme kommst kommt
+w wohnen | sống, ở | 🏠 | Ich wohne in Hanoi. | Tôi sống ở Hà Nội. | wohne wohnst wohnt
+w lernen | học | 📖 | Ich lerne Deutsch. | Tôi học tiếng Đức. | lerne lernst lernt
+w sprechen | nói | 🗣️ | Ich spreche Englisch. | Tôi nói tiếng Anh. | spreche sprichst spricht
+w Deutsch | tiếng Đức | 🇩🇪 | Max spricht Deutsch. | Max nói tiếng Đức.
+w Englisch | tiếng Anh | 🇬🇧 | Anna lernt Englisch. | Anna học tiếng Anh.
+w Vietnamesisch | tiếng Việt | 🇻🇳 | Lan spricht Vietnamesisch. | Lan nói tiếng Việt.
+w Deutschland | nước Đức | 🏰 | Max kommt aus Deutschland. | Max đến từ nước Đức.
+w Vietnam | Việt Nam | 🌾 | Lan kommt aus Vietnam. | Lan đến từ Việt Nam.
+w gut | tốt, giỏi | 👍 | Du sprichst gut Deutsch! | Bạn nói tiếng Đức giỏi!
++ aus = từ (nơi xuất thân)
++ in = ở, trong
++ woher = từ đâu
++ wo = ở đâu
++ was = cái gì
+g Đuôi động từ: ich -e · du -st · er/sie -t | Bỏ -en của động từ rồi thêm đuôi: wohnen → ich wohne, du wohnst, er wohnt. Riêng sprechen đổi e → i ở du và er/sie: du sprichst, er spricht. Câu hỏi có từ để hỏi: từ để hỏi + động từ + chủ ngữ.
+e Woher kommst du? | Bạn đến từ đâu?
+e Er wohnt in Berlin. | Anh ấy sống ở Berlin.
+e Sprichst du Englisch? | Bạn có nói tiếng Anh không?
+q Ich ___ in Hanoi. | *wohne / wohnst / wohnt | Tôi sống ở Hà Nội. | ich → -e
+q Woher ___ du? | *kommst / komme / kommt | Bạn đến từ đâu? | du → -st
+q Anna ___ Vietnamesisch. | *lernt / lerne / lernst | Anna học tiếng Việt. | Anna = sie → -t
+q ___ wohnst du? | *Wo / Woher / Wer | Bạn sống ở đâu? | wo = ở đâu, woher = từ đâu
+q Ich komme ___ Vietnam. | *aus / in / und | Tôi đến từ Việt Nam. | kommen aus = đến từ
+f Er [wohnst>wohnt] in Berlin. | Anh ấy sống ở Berlin. | er → -t
+f Max [sprecht>spricht] gut Englisch. | Max nói tiếng Anh giỏi. | sprechen: er spricht
+d Max | Hallo, ich bin Max. Woher kommst du? | Chào, mình là Max. Bạn đến từ đâu?
+D Ich komme aus Vietnam. Und du? | Mình đến từ Việt Nam. Còn bạn? | Ich bin müde. | Ich lerne gut.
+d Max | Ich komme aus Deutschland. Ich wohne in Berlin. | Mình đến từ Đức. Mình sống ở Berlin.
+D Ich lerne Deutsch. | Mình đang học tiếng Đức. | Er wohnt in Hanoi. | Ja, ich bin Arzt.
+d Max | Du sprichst gut Deutsch! | Bạn nói tiếng Đức giỏi đấy!
+D Danke! Sprichst du Englisch? | Cảm ơn! Bạn nói tiếng Anh không? | Nein, sie ist Lehrerin. | Bitte, ich heiße Lan.
+d Max | Ja, und ich lerne Vietnamesisch. | Có, và mình đang học tiếng Việt.
+c Max sống ở đâu? | Berlin | Hà Nội | München
+
+@ 4 | Zahlen | Số và tuổi | 🔢 | class
+w eins | một | 1️⃣ | Eins und eins ist zwei. | Một cộng một là hai.
+w zwei | hai | 2️⃣ | Zwei und eins ist drei. | Hai cộng một là ba.
+w drei | ba | 3️⃣ | Drei und eins ist vier. | Ba cộng một là bốn.
+w vier | bốn | 4️⃣ | Vier und eins ist fünf. | Bốn cộng một là năm.
+w fünf | năm | 5️⃣ | Fünf und zwei ist sieben. | Năm cộng hai là bảy.
+w sechs | sáu | 6️⃣ | Sechs und eins ist sieben. | Sáu cộng một là bảy.
+w sieben | bảy | 7️⃣ | Sieben und eins ist acht. | Bảy cộng một là tám.
+w acht | tám | 8️⃣ | Acht und eins ist neun. | Tám cộng một là chín.
+w neun | chín | 9️⃣ | Neun und eins ist zehn. | Chín cộng một là mười.
+w zehn | mười | 🔟 | Fünf und fünf ist zehn. | Năm cộng năm là mười.
++ alt = … tuổi; già, cũ
++ das Jahr = năm ; Jahre
++ elf = 11
++ zwölf = 12
++ zwanzig = 20
++ einundzwanzig = 21
++ dreizehn = 13
++ dreißig = 30
+g Số trên 12 đọc "đơn vị trước, chục sau" | 13–19: số + zehn (dreizehn). 20, 30…: zwanzig, dreißig. 21 đọc là "một-và-hai-mươi": einundzwanzig, viết liền. Nói tuổi: Ich bin zwanzig Jahre alt.
+e Wie alt bist du? | Bạn bao nhiêu tuổi?
+e Ich bin zwanzig Jahre alt. | Tôi hai mươi tuổi.
+e Er ist einundzwanzig. | Anh ấy hai mươi mốt tuổi.
+q 13 = ___ | *dreizehn / dreißig / drei | mười ba | số + zehn
+q 21 = ___ | *einundzwanzig / zwanzig / zwölf | hai mươi mốt | đơn vị (ein) + und + chục (zwanzig)
+q Wie ___ bist du? | *alt / gut / müde | Bạn bao nhiêu tuổi? | hỏi tuổi: wie alt
+q Ich ___ zwanzig Jahre alt. | *bin / heiße / wohne | Tôi hai mươi tuổi. | tuổi dùng sein, không dùng "có"
+q 30 = ___ | *dreißig / dreizehn / zehn | ba mươi | 13 là dreizehn, 30 là dreißig
+f Wie [gut>alt] bist du? – Zehn Jahre. | Bạn mấy tuổi? – Mười tuổi. | hỏi tuổi dùng wie alt
+f Lan [bin>ist] zwanzig Jahre alt. | Lan hai mươi tuổi. | Lan = sie → ist
+d Anna | Wie alt bist du, Lan? | Lan, bạn bao nhiêu tuổi?
+D Ich bin zwanzig Jahre alt. | Mình hai mươi tuổi. | Ich wohne in Hanoi. | Ich bin Studentin.
+d Anna | Ich bin einundzwanzig. Und Max? | Mình hai mươi mốt. Còn Max?
+D Er ist dreißig. | Anh ấy ba mươi. | Er kommt aus Berlin. | Er spricht Deutsch.
+d Anna | Dreißig? Nein! | Ba mươi? Không thể nào!
+D Ja! Er ist Lehrer. | Thật đấy! Anh ấy là giáo viên. | Nein, danke. | Ja, ich bin zehn.
+c Ai nhiều tuổi nhất? | Max | Lan | Anna
+
+@ 5 | Meine Familie | Gia đình | 👨‍👩‍👧‍👦 | home
+w die Familie, Familien | gia đình | 👨‍👩‍👧 | Meine Familie wohnt in Hanoi. | Gia đình tôi sống ở Hà Nội.
+w die Mutter, Mütter | mẹ | 👩 | Meine Mutter ist Lehrerin. | Mẹ tôi là giáo viên.
+w der Vater, Väter | bố | 👨 | Mein Vater heißt Minh. | Bố tôi tên là Minh.
+w der Bruder, Brüder | anh, em trai | 👦 | Mein Bruder ist zehn Jahre alt. | Em trai tôi mười tuổi.
+w die Schwester, Schwestern | chị, em gái | 👧 | Meine Schwester lernt Englisch. | Chị tôi học tiếng Anh.
+w die Eltern | bố mẹ | 👫 | Das sind meine Eltern. | Đây là bố mẹ tôi.
+w das Kind, Kinder | đứa trẻ, con | 🧒 | Das Kind ist müde. | Đứa trẻ buồn ngủ.
+w die Oma, Omas | bà | 👵 | Meine Oma ist alt. | Bà tôi già rồi.
+w der Opa, Opas | ông | 👴 | Mein Opa wohnt in Vietnam. | Ông tôi sống ở Việt Nam.
+w haben | có | 🤝 | Ich habe zwei Brüder. | Tôi có hai anh em trai. | habe hast hat
++ mein = của tôi ; meine
++ dein = của bạn ; deine
++ das = đây là; cái (giống trung)
++ sind = là (số nhiều)
++ die = cái, con (giống cái, số nhiều)
++ der = cái, con (giống đực)
+g mein / meine · dein / deine | Danh từ giống đực (der) và trung (das) dùng mein, dein. Giống cái (die) và số nhiều dùng meine, deine. Giới thiệu người: Das ist … (một người), Das sind … (nhiều người).
+e Das ist mein Vater. | Đây là bố tôi.
+e Das ist meine Mutter. | Đây là mẹ tôi.
+e Wie heißt deine Schwester? | Chị bạn tên là gì?
+q Das ist ___ Bruder. | *mein / meine / ich | Đây là anh trai tôi. | der Bruder → mein
+q Das ist ___ Oma. | *meine / mein / du | Đây là bà tôi. | die Oma → meine
+q Wie heißt ___ Vater? | *dein / deine / du | Bố bạn tên là gì? | der Vater → dein
+q Das ___ meine Eltern. | *sind / ist / bin | Đây là bố mẹ tôi. | nhiều người → sind
+q Ich ___ eine Schwester. | *habe / hast / hat | Tôi có một chị gái. | ich → habe
+f Das ist [mein>meine] Schwester. | Đây là chị tôi. | die Schwester → meine
+f Das [ist>sind] meine Eltern. | Đây là bố mẹ tôi. | Eltern là số nhiều → sind
+d Anna | Ist das deine Familie? | Đây là gia đình bạn à?
+D Ja, das sind meine Eltern. | Ừ, đây là bố mẹ mình. | Nein, ich bin müde. | Ja, ich bin zwanzig.
+d Anna | Und wer ist das Kind? | Còn đứa trẻ là ai?
+D Das ist mein Bruder. | Đó là em trai mình. | Das ist meine Oma. | Sie ist Ärztin.
+d Anna | Wie alt ist er? | Em ấy mấy tuổi?
+D Er ist acht Jahre alt. | Em ấy tám tuổi. | Er wohnt in Berlin. | Er heißt Minh.
+d Anna | Hast du eine Schwester? | Bạn có chị em gái không?
+D Nein. Und du? | Không. Còn bạn? | Bitte, danke. | Ja, das ist mein Vater.
+c Đứa trẻ trong ảnh là: | em trai của Lan | em gái của Lan | bạn của Anna
