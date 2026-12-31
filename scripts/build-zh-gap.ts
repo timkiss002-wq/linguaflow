@@ -63,5 +63,4 @@ if (errors.length) {
   fs.writeFileSync('content/zh/gap.json', `${JSON.stringify({ items }, null, 1)}\n`);
 }
 const perStage = [0, ...book.stages.map((s) => s.n)].map((k) => items.filter((it) => stageOf(it, book) === k).length);
-const taught = book.all.filter((w) => w.id < 'h5');
-console.log(`${items.length} câu, theo chặng: ${perStage.join(' + ')}; ${taught.filter((w) => gapCount.has(w.hz)).length}/${taught.length} từ HSK3–4 của lộ trình có ô trống`);
+console.log(`${items.length} câu, theo chặng: ${perStage.join(' + ')}; ${book.all.filter((w) => gapCount.has(w.hz)).length}/${book.all.length} từ của lộ trình có ô trống`);

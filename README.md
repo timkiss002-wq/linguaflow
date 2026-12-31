@@ -71,9 +71,9 @@ và cùng trang Từ vựng với tiếng Anh.
   cấp mà người học đã biết từ trước (`known` trong mỗi file: HSK1–3 bản cũ và từ đã tích trong sheet) không dạy lại, chỉ đếm vào
   tiến độ; ở **Lộ trình** xem được danh sách này và đưa từ đã quên vào Sổ từ. Mã từ (`h4-0001`) tính từ chỗ đứng khi nạp
   (`makeBook`), không lưu ở đâu: Sổ từ nhận từ theo chữ Hán, nên đổi thứ tự hay danh sách không mất tiến độ.
-- Mỗi từ HSK3–4 có 2 câu ví dụ, 1 câu đọc hiểu (`choice.txt`) và ít nhất 1 câu đục lỗ, chỉ dùng từ đã biết (`base.json`), từ đứng
-  trước nó trong lộ trình và chính nó: `src/lib/hsk/need.ts` tách câu thành từ, script và test kiểm tra. HSK5 mới có danh sách, thứ
-  tự, nghĩa và một phần câu đọc hiểu (`choice5.txt`), chưa có câu ví dụ nên bỏ qua bước điền câu. `syllabus.json` (từ của đề thi
+- Mỗi từ có 2 câu ví dụ và ít nhất 1 câu đục lỗ, từ HSK3–4 thêm 1 câu đọc hiểu (`choice.txt`); mọi câu chỉ dùng từ đã biết (`base.json`), từ đứng
+  trước nó trong lộ trình và chính nó: `src/lib/hsk/need.ts` tách câu thành từ, script và test kiểm tra. HSK5 mới có
+  một phần câu đọc hiểu (`choice5.txt`, 162 từ); từ chưa có thì bước 2 của Ôn tập là gõ từ vào câu ví dụ. `syllabus.json` (từ của đề thi
   theo cấp) và `base.json` chỉ dùng cho script và test.
 - Từ học trước khi đổi sang HSK 3.0 vẫn ở Sổ từ và vẫn ôn như cũ: `extra.json` giữ nghĩa các câu ví dụ cũ, `choice-old.txt` giữ câu
   đọc hiểu của chúng.
@@ -82,7 +82,7 @@ và cùng trang Từ vựng với tiếng Anh.
 - **Chuyển tiến độ cũ**: bản đầu của trang tiếng Trung lưu tiến độ ở `hsk_cards` và `hsk_review_inputs`. Lần đầu mở trang, app
   chép sang Sổ từ (lịch ôn, số lần quên, mức gõ, Check); hai bảng cũ giữ nguyên. Những lần sau chỉ lấy phần làm thêm trên
   trang cũ, nên từ đã xoá khỏi sổ không quay lại (`planMove` trong `src/features/hsk/notebook.ts`, có test).
-- **Đục lỗ** (`/zh/duc-lo`, bài mỗi ngày ở `/zh/duc-lo/hom-nay`): như câu đục lỗ bên tiếng Anh nhưng kéo thả. 1.125 câu; câu và khung
+- **Đục lỗ** (`/zh/duc-lo`, bài mỗi ngày ở `/zh/duc-lo/hom-nay`): như câu đục lỗ bên tiếng Anh nhưng kéo thả. 2.598 câu; câu và khung
   từ chỉ dùng từ đã biết và từ của lộ trình, và câu chỉ mở khi mọi từ của lộ trình trong đó đã học. Trang tổng hợp chia theo chặng
   của lộ trình (HSK3, HSK4 phần 1–5, HSK5). Mỗi ngày 3 câu: câu sai quay lại hôm sau, tối đa một câu đúng đến hạn (2, 4, 7, 15, 30
   ngày), còn lại là câu mới của từ vừa học. Câu viết ở `content/zh/gap.txt`; sửa xong chạy `npx vite-node scripts/build-zh-gap.ts`

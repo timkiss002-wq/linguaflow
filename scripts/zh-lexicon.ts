@@ -59,7 +59,11 @@ export function pinyinOf(words: string[]): string {
     else if (w === '大') py = 'dà';
     else if (w === '着') py = before.endsWith('睡不') ? 'zháo' : 'zhe';
     else if (w === '长') py = after.startsWith('得') ? 'zhǎng' : 'cháng';
-    else if (w === '倒') py = /^(茶|进)/.test(after) ? 'dào' : 'dǎo';
+    else if (w === '倒') py = /^(茶|进|了一杯)/.test(after) ? 'dào' : 'dǎo';
+    else if (w === '炸') py = 'zhá';
+    else if (w === '划') py = /^[着船]/.test(after) ? 'huá' : py;
+    else if (w === '扇') py = after.startsWith('扇') ? 'shān' : py;
+    else if (w === '为') py = /[评升分视称]$/.test(before) ? 'wéi' : py;
     else if (w.length > 1 && listed.has(w) && !listed.get(w)!.some((r) => sameReading(r, py))) py = listed.get(w)![0]!.replace(/ r$/, 'r');
     out += `${i && !/[\s"]$/.test(out) ? ' ' : ''}${py}`;
   });

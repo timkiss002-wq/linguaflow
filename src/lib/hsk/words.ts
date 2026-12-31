@@ -5,7 +5,7 @@ import type { Pos } from '@/lib/vocab/pos';
  * lessons of 10 words about one topic, in the order they are learnt. content/zh/hsk3.json holds what was still missing of
  * HSK 1–3, then hsk4.json and hsk5.json. Words of a level the learner knew before are only listed (`known`), not taught.
  *
- * Each HSK3–4 word has two example sentences that use only known words, words before it on the road and the word itself — see
+ * Each word has two example sentences that use only known words, words before it on the road and the word itself — see
  * need.ts and need.test.ts. HSK5 examples are not written yet: those words are practised without the sentence steps.
  */
 
