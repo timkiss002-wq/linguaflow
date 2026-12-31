@@ -1,15 +1,12 @@
 import { describe, expect, it } from 'vitest';
-import hsk4 from '../../../content/zh/hsk4.json';
-import hsk5 from '../../../content/zh/hsk5.json';
-import hsk6 from '../../../content/zh/hsk6.json';
-import types from '../../../content/zh/pos.json';
+import syllabus from '../../../content/zh/syllabus.json';
 import { afterBatch, allowedToday, DEFAULT_HSK_SETTINGS, progress, unlockMore, type HskCard } from './plan';
 import { ratingFor } from './session';
-import { makeBook, withTypes, type HskWord } from './words';
+import { book, FILES, TAUGHT } from './testing';
+import { LEVELS } from './words';
 
-const words = [...hsk4.words, ...hsk5.words, ...hsk6.words] as HskWord[];
-const book = makeBook(words);
-const h4 = words.filter((w) => w.id.startsWith('h4'));
+const exam = Object.entries(syllabus as Record<string, string>).flatMap(([l, list]) => (l.startsWith('$') ? [] : list.split(' ').map((w) => [w, Number(l)] as const)));
+const levelIn = new Map(exam);
 
 const card = (word_id: string, over: Partial<HskCard> = {}): HskCard => ({
   word_id,
@@ -25,43 +22,58 @@ const card = (word_id: string, over: Partial<HskCard> = {}): HskCard => ({
   ...over,
 });
 
-describe('HSK content', () => {
-  it('has the sheet counts, in order, with unique ids', () => {
-    expect(book.count).toEqual({ 4: 600, 5: 1295, 6: 2513 });
-    expect(new Set(words.map((w) => w.id)).size).toBe(words.length);
-    expect(h4[0]!.hz).toBe('爱情');
-    expect(h4[599]!.hz).toBe('座位');
+describe('the road', () => {
+  it('covers the HSK 3.0 exam list up to HSK5: every word is either known before or taught once', () => {
+    const count = Object.fromEntries(LEVELS.map((l) => [l, [book.known[l].length, book.all.filter((w) => w.id.startsWith(`h${l}`)).length]]));
+    expect(count).toEqual({ 3: [858, 130], 4: [440, 550], 5: [99, 1480] });
+    const words = [...LEVELS.flatMap((l) => book.known[l].map((w) => w.hz)), ...book.all.map((w) => w.hz)];
+    expect(new Set(words).size).toBe(words.length);
+    expect(words.filter((w) => (levelIn.get(w) ?? 9) > 5)).toEqual([]);
+    // taught at the level the exam lists them (hsk3.json: HSK 1–3)
+    expect(book.all.filter((w) => Math.max(3, levelIn.get(w.hz)!) !== Number(w.id[1])).map((w) => w.hz)).toEqual([]);
   });
 
-  it('gives every HSK4 word two examples that contain the word', () => {
-    for (const w of h4) {
+  it('is cut into lessons of 10 words with a topic, and stages of about 11 lessons', () => {
+    expect(book.lessons.map((l) => l.words.length).every((n) => n === 10)).toBe(true);
+    expect(FILES.map((f) => f.lessons.length)).toEqual([13, 55, 148]);
+    expect(book.lessons.map((l) => l.n)).toEqual(book.lessons.map((_, i) => i + 1));
+    expect(book.lessons.every((l) => l.topic.length > 1 && l.topic.length < 28)).toBe(true);
+    expect(book.stages.map((s) => s.title).slice(0, 7)).toEqual(['HSK3', 'HSK4 · phần 1', 'HSK4 · phần 2', 'HSK4 · phần 3', 'HSK4 · phần 4', 'HSK4 · phần 5', 'HSK5 · phần 1']);
+    expect(book.stages.flatMap((s) => s.lessons)).toEqual(book.lessons);
+    expect(book.stages.every((s) => s.lessons.length >= 10 && s.lessons.length <= 17)).toBe(true);
+  });
+
+  it('numbers the words along the road, level by level', () => {
+    expect(new Set(book.all.map((w) => w.id)).size).toBe(book.all.length);
+    expect([...book.all.map((w) => w.id)].sort()).toEqual(book.all.map((w) => w.id));
+    expect(book.idOf.get(book.all[130]!.hz)).toBe('h4-0001');
+    expect(book.all[130]!.lesson).toBe(14);
+  });
+
+  it('gives every HSK3–4 word two examples that contain the word', () => {
+    for (const w of TAUGHT) {
       expect(w.ex, w.hz).toHaveLength(2);
       for (const e of w.ex) {
         expect(e.zh, w.hz).toContain(w.hz);
-        expect(e.vi.length).toBeGreaterThan(3);
-        for (const n of e.notes ?? []) {
-          expect(e.zh).toContain(n.w);
-          expect(n.py && n.vi, n.w).toBeTruthy();
-        }
+        expect(e.zh, w.hz).toMatch(/[。？！]$/);
+        expect(e.vi.length, w.hz).toBeGreaterThan(3);
       }
     }
+    const all = TAUGHT.flatMap((w) => w.ex.map((e) => e.zh));
+    expect(all.filter((zh, i) => all.indexOf(zh) !== i)).toEqual([]);
   });
 
-  it('gives every word one type the notebook knows', () => {
-    const typed = withTypes(words, types as Record<string, string>);
+  it('gives every word a pinyin syllable for each character, a meaning and a type the notebook knows', () => {
     const POS = ['noun', 'verb', 'adj', 'adv', 'idiom', 'phrase', 'other'];
-    expect(typed.filter((w) => !w.pos || !POS.includes(w.pos)).map((w) => w.hz)).toEqual([]);
-    const listed = Object.entries(types as Record<string, string>).flatMap(([k, v]) => (k.startsWith('$') ? [] : v.split(' ')));
-    expect(new Set(listed).size).toBe(listed.length);
-    expect(listed).toHaveLength(book.idsOf.size);
-    const of = (hz: string) => typed.find((w) => w.hz === hz)?.pos;
-    expect([of('爱情'), of('安排'), of('安全'), of('按时')]).toEqual(['noun', 'verb', 'adj', 'adv']);
+    const syllables = (w: { hz: string; py: string }) => w.py.split(' ').length + (w.hz.length > 1 && w.hz.endsWith('儿') && /r$/.test(w.py) && !/ [eéěè]r$/.test(w.py) ? 1 : 0);
+    expect(book.all.filter((w) => syllables(w) !== [...w.hz].length || !w.vi || !POS.includes(w.pos)).map((w) => `${w.hz} ${w.py}`)).toEqual([]);
+    for (const l of LEVELS) expect(book.known[l].filter((w) => !w.py || !w.vi).map((w) => w.hz)).toEqual([]);
+    expect(book.glosses.get('爱情')).toEqual({ py: 'ài qíng', vi: 'tình yêu' });
   });
 
-  it('strips the grammar tag from the characters to type', () => {
-    const de = h4.find((w) => w.tag === '助动词')!;
-    expect(de.hz).toBe('得');
-    expect(de.py).toBe('děi');
+  it('still translates the examples saved in the notebook from the list before HSK 3.0', () => {
+    expect(book.examples.get('我很喜欢看关于爱情的电影。')?.vi).toBe('Tôi rất thích xem phim về tình yêu.');
+    expect(book.examples.get(book.all[0]!.ex[1]!.zh)?.vi).toBe(book.all[0]!.ex[1]!.vi);
   });
 });
 
@@ -75,12 +87,12 @@ describe('today', () => {
     expect(allowedToday(more, new Date('2026-12-07T10:00:00'))).toBe(20);
   });
 
-  it('reports progress per level', () => {
-    const p = progress(book, [card('h4-0001', { status: 'mastered' }), card('h5-0001')]);
-    expect(p.map((x) => [x.level, x.started, x.mastered])).toEqual([
-      [4, 1, 1],
-      [5, 1, 0],
-      [6, 0, 0],
+  it('reports progress per level, with the words known before', () => {
+    const p = progress(book, [card('h3-0001', { status: 'mastered' }), card('h4-0001'), card('h4-0002')]);
+    expect(p).toEqual([
+      { level: 3, total: 988, known: 858, started: 1, mastered: 1 },
+      { level: 4, total: 990, known: 440, started: 2, mastered: 0 },
+      { level: 5, total: 1579, known: 99, started: 0, mastered: 0 },
     ]);
   });
 });

@@ -2,19 +2,19 @@ import { fireEvent, render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { MemoryRouter } from 'react-router-dom';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import hsk4 from '../../../content/zh/hsk4.json';
 import gapJson from '../../../content/zh/gap.json';
-import { answersOf, boxOf, partOf, readGap, type GapItem } from '@/lib/hsk/gap';
-import { makeBook, type HskWord } from '@/lib/hsk/words';
+import { answersOf, boxOf, readGap, stageOf, type GapItem } from '@/lib/hsk/gap';
+import { book, upTo } from '@/lib/hsk/testing';
 import { todayKey } from '@/lib/roadmap/plan';
 import ZhGapDayPage from './ZhGapDayPage';
 import ZhGapPage from './ZhGapPage';
 
 const items = gapJson.items as GapItem[];
-const learnt = hsk4.words.slice(0, 140).map((w) => ({ word_id: w.id, status: 'reviewing', lapses: 0 }));
+// HSK3 and the first lesson of HSK4
+const learnt = [...upTo(140)].map((word_id) => ({ word_id, status: 'reviewing', lapses: 0 }));
 
 vi.mock('@/features/hsk/api', () => ({
-  useHskBook: () => ({ data: makeBook(hsk4.words as HskWord[]) }),
+  useHskBook: () => ({ data: book }),
   useLearntWords: () => ({ data: learnt, error: null }),
   useGapItems: () => ({ data: items, error: null }),
 }));
@@ -142,12 +142,15 @@ describe('/zh/duc-lo', () => {
     await user.click(screen.getByRole('button', { name: 'Còn sai (0)' }));
     expect(screen.queryByText(it1.vi)).toBeNull();
 
-    await user.click(screen.getByRole('button', { name: '6 mảng HSK4' }));
-    const size = (part: number) => items.filter((it) => partOf(it.id) === part).length;
-    expect(screen.getByTestId('part-1')).toHaveTextContent(`mở ${size(1)}/${size(1)} câu`);
-    expect(screen.getByTestId('part-2')).toHaveTextContent('Đang học');
-    expect(screen.getByTestId('part-2')).toHaveTextContent('Đã học 40/100 từ');
-    expect(screen.getByTestId('part-3')).toHaveTextContent('Chưa mở');
-    expect(screen.getByTestId('part-3')).toHaveTextContent(`mở 0/${size(3)} câu`);
+    await user.click(screen.getByRole('button', { name: 'Theo chặng của lộ trình' }));
+    const size = (stage: number) => items.filter((it) => stageOf(it, book) === stage).length;
+    // made of words known before; HSK3, learnt; HSK4 part 1, 10 words in; part 2, not begun
+    expect(screen.getByTestId('stage-0')).toHaveTextContent(`mở ${size(0)}/${size(0)} câu`);
+    expect(screen.getByTestId('stage-1')).toHaveTextContent('HSK3');
+    expect(screen.getByTestId('stage-1')).toHaveTextContent(`mở ${size(1)}/${size(1)} câu`);
+    expect(screen.getByTestId('stage-2')).toHaveTextContent('Đang học');
+    expect(screen.getByTestId('stage-2')).toHaveTextContent('Đã học 10/110 từ');
+    expect(screen.getByTestId('stage-3')).toHaveTextContent('Chưa mở');
+    expect(screen.getByTestId('stage-3')).toHaveTextContent(`mở 0/${size(3)} câu`);
   });
 });

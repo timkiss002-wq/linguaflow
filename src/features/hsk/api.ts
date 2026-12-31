@@ -12,16 +12,16 @@ import { DEFAULT_HSK_SETTINGS, unlockMore, type HskSettings } from '@/lib/hsk/pl
 import { toUserMessage } from '@/lib/errors';
 import { loadChoices } from '@/lib/hsk/choice';
 import { loadGap } from '@/lib/hsk/gap';
-import { loadBook, seededIds } from '@/lib/hsk/words';
+import { loadBook } from '@/lib/hsk/words';
 import type { SrsMode } from '@/lib/srs/sm2';
 import { getSupabase } from '@/lib/supabase';
-import { learntWords, planMove, seedNotebook, toNotebookRows, zhToday, type NotebookInsert, type OldCard, type OldInput } from './notebook';
+import { learntWords, planMove, toNotebookRows, zhToday, type NotebookInsert, type OldCard, type OldInput, type OldList } from './notebook';
 
 export const hskKeys = {
   settings: (userId: string) => ['hsk-settings', userId] as const,
 };
 
-/** The word list (bundled JSON, loaded once, only on the Chinese site). */
+/** The road to HSK5 (bundled JSON, loaded once, only on the Chinese site). */
 export function useHskBook(enabled = true) {
   return useQuery({ queryKey: ['hsk-book'], queryFn: loadBook, staleTime: Infinity, gcTime: Infinity, enabled });
 }
@@ -36,7 +36,7 @@ export function useChoices(enabled = true) {
   return useQuery({ queryKey: ['zh-choice'], queryFn: loadChoices, staleTime: Infinity, gcTime: Infinity, enabled });
 }
 
-/** The words of the list the learner has learnt, read from the notebook (Sổ từ tiếng Trung). */
+/** The words of the road the learner has learnt, read from the notebook (Sổ từ tiếng Trung). */
 export function useLearntWords() {
   const book = useHskBook();
   const vocab = useVocabulary();
@@ -123,21 +123,16 @@ async function insertWords(userId: string, rows: NotebookInsert[]) {
   return added;
 }
 
-/** First visit: the first 100 HSK4 words go into the notebook as words in review, and the settings row is created. */
+/** First visit: the settings row is created. The words known before the road are not put into the notebook. */
 export function useStartHsk() {
   const user = useUser();
   const qc = useQueryClient();
   return useMutation({
     mutationFn: async () => {
-      const book = await loadBook();
-      await insertWords(user.id, seedNotebook(seededIds(book).map((id) => book.byId.get(id)!)));
       const { error } = await getSupabase().from('hsk_settings').upsert({ ...DEFAULT_HSK_SETTINGS }, { onConflict: 'user_id', ignoreDuplicates: true });
       if (error) throw error;
     },
-    onSuccess: () => {
-      qc.invalidateQueries({ queryKey: vocabKeys.all(user.id) });
-      qc.invalidateQueries({ queryKey: hskKeys.settings(user.id) });
-    },
+    onSuccess: () => qc.invalidateQueries({ queryKey: hskKeys.settings(user.id) }),
   });
 }
 
@@ -192,8 +187,8 @@ export function useMoveOldProgress() {
       ]);
       let moved = 0;
       if (cards.length || inputs.length) {
-        const [book, notebook] = await Promise.all([loadBook(), qc.fetchQuery(vocabularyQuery(user.id))]);
-        const plan = planMove(book, cards, inputs, notebook);
+        const [old, notebook] = await Promise.all([import('../../../content/zh/old.json'), qc.fetchQuery(vocabularyQuery(user.id))]);
+        const plan = planMove(old.default as unknown as OldList, cards, inputs, notebook);
         const added = await insertWords(user.id, plan.insert);
         const reviews = added.flatMap((w) => (plan.learntToday.has(w.term) ? [{ ...plan.learntToday.get(w.term)!, vocabulary_id: w.id }] : []));
         if (reviews.length) {

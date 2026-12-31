@@ -96,7 +96,7 @@ export const router = createBrowserRouter([
           { path: '/ko/so-cap/:lesson', element: page(<KoLessonPage />) },
         ],
       },
-      // Chinese site: its own menu and pages (HSK4–6 characters), switched to with EN / 中文 in the rail.
+      // Chinese site: its own menu and pages (HSK 3.0, up to HSK5), switched to with EN / 中文 in the rail.
       {
         element: (
           <RequireAuth>

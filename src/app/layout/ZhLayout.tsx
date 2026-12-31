@@ -42,7 +42,7 @@ const ZH: SiteConfig = {
   name: 'Tiếng Trung',
   items: [
     { to: '/zh', label: 'Hôm nay', hint: 'Ôn từ đến hạn và học từ mới', icon: Sun, end: true },
-    { to: '/zh/lo-trinh', label: 'Lộ trình', hint: 'HSK4 trong 25 ngày, 4 phần × 15 phút', icon: Route, end: false },
+    { to: '/zh/lo-trinh', label: 'Lộ trình', hint: 'HSK3 → HSK5 theo chủ đề, 4 phần × 15 phút mỗi ngày', icon: Route, end: false },
     {
       to: '/zh/tu-vung',
       label: 'Từ vựng',
@@ -55,7 +55,7 @@ const ZH: SiteConfig = {
         { to: '/zh/duc-lo', label: 'Đục lỗ' },
       ],
     },
-    { to: '/zh/ngu-phap', label: 'Ngữ pháp', hint: 'Ngữ pháp HSK4 và sắp xếp câu', icon: Languages, end: false },
+    { to: '/zh/ngu-phap', label: 'Ngữ pháp', hint: 'Ngữ pháp và sắp xếp câu', icon: Languages, end: false },
     { to: '/zh/hskk', label: 'HSKK', hint: 'Ôn luyện nói HSKK: 1 phút gợi ý + 7 phút gõ bài', icon: MessagesSquare, end: false },
   ],
   focus: [

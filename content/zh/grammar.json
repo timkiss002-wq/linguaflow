@@ -98,9 +98,6 @@
      "zh": "请把这个工作安排好。",
      "py": "qǐng bǎ zhè ge gōng zuò ān pái hǎo.",
      "vi": "Hãy sắp xếp ổn thỏa công việc này.",
-     "need": [
-      "h4-0002"
-     ],
      "parts": [
       "请",
       "把",
@@ -147,9 +144,6 @@
      "zh": "我明天在图书馆等你。",
      "py": "wǒ míng tiān zài tú shū guǎn děng nǐ.",
      "vi": "Ngày mai tôi đợi bạn ở thư viện.",
-     "need": [
-      "h4-0087"
-     ],
      "parts": [
       "我",
       "明天",
@@ -222,9 +216,6 @@
      "zh": "经理下个月去北京出差。",
      "py": "jīng lǐ xià gè yuè qù Běi jīng chū chāi.",
      "vi": "Tháng sau giám đốc đi Bắc Kinh công tác.",
-     "need": [
-      "h4-0052"
-     ],
      "parts": [
       "经理",
       "下个月",
@@ -311,11 +302,8 @@
     {
      "id": "bei-4",
      "zh": "窗户被风打开了。",
-     "py": "chuāng hù bèi fēng dǎ kāi le.",
+     "py": "chuāng hu bèi fēng dǎ kāi le.",
      "vi": "Cửa sổ bị gió thổi mở.",
-     "need": [
-      "h4-0058"
-     ],
      "parts": [
       "窗户",
       "被",
@@ -328,9 +316,6 @@
      "zh": "他被老师批评了。",
      "py": "tā bèi lǎo shī pī píng le.",
      "vi": "Cậu ấy bị thầy giáo phê bình.",
-     "need": [
-      "h4-0325"
-     ],
      "parts": [
       "他",
       "被",
@@ -356,9 +341,6 @@
      "zh": "他的错误被经理发现了。",
      "py": "tā de cuò wù bèi jīng lǐ fā xiàn le.",
      "vi": "Lỗi của anh ấy bị giám đốc phát hiện rồi.",
-     "need": [
-      "h4-0063"
-     ],
      "parts": [
       "他的错误",
       "被",
@@ -464,10 +446,6 @@
      "zh": "这张表格是谁打印的？",
      "py": "zhè zhāng biǎo gé shì shéi dǎ yìn de?",
      "vi": "Tờ biểu mẫu này ai in?",
-     "need": [
-      "h4-0021",
-      "h4-0067"
-     ],
      "parts": [
       "这张表格",
       "是",
@@ -537,9 +515,6 @@
      "zh": "坐飞机比坐火车快得多。",
      "py": "zuò fēi jī bǐ zuò huǒ chē kuài de duō.",
      "vi": "Đi máy bay nhanh hơn đi tàu nhiều.",
-     "need": [
-      "h4-0085"
-     ],
      "parts": [
       "坐飞机",
       "比",
@@ -706,18 +681,12 @@
     {
      "zh": "他说得很清楚。",
      "py": "tā shuō de hěn qīng chu.",
-     "vi": "Anh ấy nói rất rõ.",
-     "need": [
-      "h4-0085"
-     ]
+     "vi": "Anh ấy nói rất rõ."
     },
     {
      "zh": "她写汉字写得很好。",
      "py": "tā xiě hàn zì xiě de hěn hǎo.",
-     "vi": "Cô ấy viết chữ Hán rất đẹp.",
-     "need": [
-      "h4-0085"
-     ]
+     "vi": "Cô ấy viết chữ Hán rất đẹp."
     }
    ],
    "sentences": [
@@ -727,7 +696,7 @@
      "py": "tā pǎo de fēi cháng kuài.",
      "vi": "Anh ấy chạy vô cùng nhanh.",
      "need": [
-      "h4-0085"
+      "h3-0043"
      ],
      "parts": [
       "他",
@@ -741,9 +710,6 @@
      "zh": "她唱歌唱得很好听。",
      "py": "tā chàng gē chàng de hěn hǎo tīng.",
      "vi": "Cô ấy hát rất hay.",
-     "need": [
-      "h4-0085"
-     ],
      "parts": [
       "她",
       "唱歌",
@@ -756,9 +722,6 @@
      "zh": "你今天起得真早。",
      "py": "nǐ jīn tiān qǐ de zhēn zǎo.",
      "vi": "Hôm nay bạn dậy sớm thật.",
-     "need": [
-      "h4-0085"
-     ],
      "parts": [
       "你",
       "今天",
@@ -774,9 +737,6 @@
      "zh": "他开车开得太快了。",
      "py": "tā kāi chē kāi de tài kuài le.",
      "vi": "Anh ấy lái xe nhanh quá.",
-     "need": [
-      "h4-0085"
-     ],
      "parts": [
       "他",
       "开车",
@@ -789,9 +749,6 @@
      "zh": "这个问题你回答得很好。",
      "py": "zhè ge wèn tí nǐ huí dá de hěn hǎo.",
      "vi": "Câu hỏi này bạn trả lời rất tốt.",
-     "need": [
-      "h4-0085"
-     ],
      "parts": [
       "这个问题",
       "你",
@@ -807,11 +764,6 @@
      "zh": "他们昨天表演得非常成功。",
      "py": "tā men zuó tiān biǎo yǎn de fēi cháng chéng gōng.",
      "vi": "Hôm qua họ biểu diễn vô cùng thành công.",
-     "need": [
-      "h4-0023",
-      "h4-0045",
-      "h4-0085"
-     ],
      "parts": [
       "他们",
       "昨天",
@@ -965,9 +917,6 @@
      "zh": "老师说的话，你听得懂吗？",
      "py": "lǎo shī shuō de huà, nǐ tīng de dǒng ma?",
      "vi": "Lời thầy nói bạn nghe có hiểu không?",
-     "need": [
-      "h4-0085"
-     ],
      "parts": [
       "老师说的话，",
       "你",
@@ -983,9 +932,6 @@
      "zh": "黑板上的字，你看得清楚吗？",
      "py": "hēi bǎn shàng de zì, nǐ kàn de qīng chu ma?",
      "vi": "Chữ trên bảng bạn nhìn rõ không?",
-     "need": [
-      "h4-0085"
-     ],
      "parts": [
       "黑板上的字，",
       "你",
@@ -1016,9 +962,6 @@
      "zh": "我怎么也找不到我的眼镜。",
      "py": "wǒ zěn me yě zhǎo bú dào wǒ de yǎn jìng.",
      "vi": "Tôi tìm thế nào cũng không thấy kính của mình.",
-     "need": [
-      "h4-0499"
-     ],
      "parts": [
       "我",
       "怎么也",
@@ -1049,9 +992,6 @@
      "zh": "今天的作业我做得完。",
      "py": "jīn tiān de zuò yè wǒ zuò de wán.",
      "vi": "Bài tập hôm nay tôi làm xong được.",
-     "need": [
-      "h4-0085"
-     ],
      "parts": [
       "今天的",
       "作业",
@@ -1131,6 +1071,9 @@
      "zh": "孩子们都跑回家去了。",
      "py": "hái zi men dōu pǎo huí jiā qù le.",
      "vi": "Bọn trẻ đều chạy về nhà rồi.",
+     "need": [
+      "h3-0043"
+     ],
      "parts": [
       "孩子们",
       "都",
@@ -1143,6 +1086,9 @@
      "zh": "小狗从外面跑进来了。",
      "py": "xiǎo gǒu cóng wài miàn pǎo jìn lái le.",
      "vi": "Chú chó con từ bên ngoài chạy vào rồi.",
+     "need": [
+      "h3-0043"
+     ],
      "parts": [
       "小狗",
       "从外面",
@@ -1210,7 +1156,7 @@
     {
      "id": "zhe-2",
      "zh": "教室里坐着很多学生。",
-     "py": "jiào shì lǐ zuò zhe hěn duō xué sheng.",
+     "py": "jiào shì lǐ zuò zhe hěn duō xué shēng.",
      "vi": "Trong lớp có rất nhiều học sinh đang ngồi.",
      "parts": [
       "教室里",
@@ -1274,11 +1220,8 @@
     {
      "id": "zhe-7",
      "zh": "窗户旁边站着一个小女孩儿。",
-     "py": "chuāng hù páng biān zhàn zhe yí gè xiǎo nǚ háir.",
+     "py": "chuāng hu páng biān zhàn zhe yí gè xiǎo nǚ háir.",
      "vi": "Bên cửa sổ có một bé gái đang đứng.",
-     "need": [
-      "h4-0058"
-     ],
      "parts": [
       "窗户旁边",
       "站着",
@@ -1351,9 +1294,6 @@
      "zh": "我在门口等了你半个小时。",
      "py": "wǒ zài mén kǒu děng le nǐ bàn gè xiǎo shí.",
      "vi": "Tôi đợi bạn ở cửa nửa tiếng.",
-     "need": [
-      "h4-0087"
-     ],
      "parts": [
       "我",
       "在门口",
@@ -1432,9 +1372,6 @@
      "zh": "这个消息让大家很高兴。",
      "py": "zhè ge xiāo xi ràng dà jiā hěn gāo xìng.",
      "vi": "Tin này làm mọi người rất vui.",
-     "need": [
-      "h4-0471"
-     ],
      "parts": [
       "这个消息",
       "让",
@@ -1471,9 +1408,6 @@
      "zh": "经理让他明天出差。",
      "py": "jīng lǐ ràng tā míng tiān chū chāi.",
      "vi": "Giám đốc bảo anh ấy mai đi công tác.",
-     "need": [
-      "h4-0052"
-     ],
      "parts": [
       "经理",
       "让",
@@ -1581,7 +1515,7 @@
     {
      "id": "jieci-5",
      "zh": "老师对每个学生都很好。",
-     "py": "lǎo shī duì měi gè xué sheng dōu hěn hǎo.",
+     "py": "lǎo shī duì měi gè xué shēng dōu hěn hǎo.",
      "vi": "Thầy giáo đối với học sinh nào cũng tốt.",
      "parts": [
       "老师",
@@ -1691,9 +1625,6 @@
      "zh": "我说汉语没有他说得那么好。",
      "py": "wǒ shuō Hàn yǔ méi yǒu tā shuō de nà me hǎo.",
      "vi": "Tôi nói tiếng Trung không giỏi bằng anh ấy.",
-     "need": [
-      "h4-0085"
-     ],
      "parts": [
       "我说汉语",
       "没有",
@@ -1765,9 +1696,6 @@
      "zh": "因为堵车，所以我来晚了。",
      "py": "yīn wèi dǔ chē, suǒ yǐ wǒ lái wǎn le.",
      "vi": "Vì tắc đường nên tôi đến muộn.",
-     "need": [
-      "h4-0097"
-     ],
      "parts": [
       "因为",
       "堵车，",
@@ -1843,9 +1771,6 @@
      "zh": "我从来没坐过飞机。",
      "py": "wǒ cóng lái méi zuò guò fēi jī.",
      "vi": "Tôi chưa từng đi máy bay.",
-     "need": [
-      "h4-0060"
-     ],
      "parts": [
       "我",
       "从来",
@@ -1893,9 +1818,6 @@
      "zh": "他没去过长城。",
      "py": "tā méi qù guò Cháng chéng.",
      "vi": "Anh ấy chưa từng đi Trường Thành.",
-     "need": [
-      "h4-0040"
-     ],
      "parts": [
       "他",
       "没",
@@ -1938,9 +1860,6 @@
      "zh": "这本书我看过三遍。",
      "py": "zhè běn shū wǒ kàn guò sān biàn.",
      "vi": "Quyển sách này tôi đọc ba lượt rồi.",
-     "need": [
-      "h4-0019"
-     ],
      "parts": [
       "这本书",
       "我",
@@ -2002,9 +1921,6 @@
      "zh": "虽然汉字很难，可是我喜欢写。",
      "py": "suī rán hàn zì hěn nán, kě shì wǒ xǐ huan xiě.",
      "vi": "Tuy chữ Hán khó nhưng tôi thích viết.",
-     "need": [
-      "h4-0255"
-     ],
      "parts": [
       "虽然",
       "汉字很难，",
@@ -2086,9 +2002,6 @@
      "zh": "妈妈正在厨房里做饭呢。",
      "py": "mā ma zhèng zài chú fáng lǐ zuò fàn ne.",
      "vi": "Mẹ đang nấu cơm trong bếp.",
-     "need": [
-      "h4-0056"
-     ],
      "parts": [
       "妈妈",
       "正在",
@@ -2312,9 +2225,6 @@
      "zh": "请你说得慢一点儿。",
      "py": "qǐng nǐ shuō de màn yì diǎnr.",
      "vi": "Bạn hãy nói chậm một chút.",
-     "need": [
-      "h4-0085"
-     ],
      "parts": [
       "请",
       "你",
@@ -2354,10 +2264,6 @@
      "zh": "这个菜好像有点儿咸。",
      "py": "zhè ge cài hǎo xiàng yǒu diǎnr xián.",
      "vi": "Món này hình như hơi mặn.",
-     "need": [
-      "h4-0170",
-      "h4-0462"
-     ],
      "parts": [
       "这个菜",
       "好像",
@@ -2430,9 +2336,6 @@
      "zh": "她不仅漂亮，而且很聪明。",
      "py": "tā bù jǐn piào liang, ér qiě hěn cōng ming.",
      "vi": "Cô ấy không chỉ xinh mà còn thông minh.",
-     "need": [
-      "h4-0031"
-     ],
      "parts": [
       "她",
       "不仅漂亮，",
@@ -2445,10 +2348,6 @@
      "zh": "抽烟不仅影响自己，而且影响家人。",
      "py": "chōu yān bù jǐn yǐng xiǎng zì jǐ, ér qiě yǐng xiǎng jiā rén.",
      "vi": "Hút thuốc không chỉ ảnh hưởng mình mà còn ảnh hưởng người nhà.",
-     "need": [
-      "h4-0031",
-      "h4-0051"
-     ],
      "parts": [
       "抽烟",
       "不仅影响自己，",
@@ -2475,10 +2374,6 @@
      "zh": "这家餐厅不仅菜好吃，而且服务员也热情。",
      "py": "zhè jiā cān tīng bù jǐn cài hǎo chī, ér qiě fú wù yuán yě rè qíng.",
      "vi": "Nhà hàng này không chỉ đồ ăn ngon mà nhân viên cũng nhiệt tình.",
-     "need": [
-      "h4-0031",
-      "h4-0037"
-     ],
      "parts": [
       "这家餐厅",
       "不仅",
@@ -2574,9 +2469,6 @@
      "zh": "我的爱好跟他的差不多。",
      "py": "wǒ de ài hào gēn tā de chà bù duō.",
      "vi": "Sở thích của tôi gần giống của anh ấy.",
-     "need": [
-      "h4-0039"
-     ],
      "parts": [
       "我的爱好",
       "跟",
@@ -2658,9 +2550,6 @@
      "zh": "她一紧张就说不出话。",
      "py": "tā yì jǐn zhāng jiù shuō bù chū huà.",
      "vi": "Cô ấy cứ căng thẳng là không nói nên lời.",
-     "need": [
-      "h4-0226"
-     ],
      "parts": [
       "她",
       "一紧张",
@@ -2774,9 +2663,6 @@
      "zh": "我等了一个小时，他才来。",
      "py": "wǒ děng le yí gè xiǎo shí, tā cái lái.",
      "vi": "Tôi đợi một tiếng anh ấy mới đến.",
-     "need": [
-      "h4-0087"
-     ],
      "parts": [
       "我等了",
       "一个小时，",
@@ -3172,7 +3058,7 @@
      "py": "wǒ men jīng cháng yòng Hàn yǔ xiě rì jì.",
      "vi": "Chúng tôi thường viết nhật ký bằng tiếng Trung.",
      "need": [
-      "h4-0362"
+      "h4-0277"
      ],
      "parts": [
       "我们",
@@ -3297,7 +3183,7 @@
     {
      "id": "chule-5",
      "zh": "除了工作，爸爸还要照顾奶奶。",
-     "py": "chú le gōng zuò, bà ba hái yào zhào gu nǎi nai.",
+     "py": "chú le gōng zuò, bà ba hái yào zhào gù nǎi nai.",
      "vi": "Ngoài công việc, bố còn phải chăm bà.",
      "parts": [
       "除了",
@@ -3391,9 +3277,6 @@
      "zh": "你们先听一遍，然后回答问题。",
      "py": "nǐ men xiān tīng yí biàn, rán hòu huí dá wèn tí.",
      "vi": "Các em nghe một lượt trước, sau đó trả lời câu hỏi.",
-     "need": [
-      "h4-0019"
-     ],
      "parts": [
       "你们",
       "先",
@@ -3471,6 +3354,9 @@
      "zh": "他刚才一句话也没说。",
      "py": "tā gāng cái yí jù huà yě méi shuō.",
      "vi": "Vừa nãy anh ấy không nói một câu nào.",
+     "need": [
+      "h3-0065"
+     ],
      "parts": [
       "他",
       "刚才",
@@ -3547,12 +3433,18 @@
     {
      "zh": "只有你去，我才去。",
      "py": "zhǐ yǒu nǐ qù, wǒ cái qù.",
-     "vi": "Chỉ khi bạn đi tôi mới đi."
+     "vi": "Chỉ khi bạn đi tôi mới đi.",
+     "need": [
+      "h3-0099"
+     ]
     },
     {
      "zh": "只有多练习，才能说好。",
      "py": "zhǐ yǒu duō liàn xí, cái néng shuō hǎo.",
-     "vi": "Chỉ có luyện nhiều mới nói tốt được."
+     "vi": "Chỉ có luyện nhiều mới nói tốt được.",
+     "need": [
+      "h3-0099"
+     ]
     }
    ],
    "sentences": [
@@ -3561,6 +3453,9 @@
      "zh": "只有努力学习，才能学好汉语。",
      "py": "zhǐ yǒu nǔ lì xué xí, cái néng xué hǎo Hàn yǔ.",
      "vi": "Chỉ có chăm học mới học giỏi tiếng Trung.",
+     "need": [
+      "h3-0099"
+     ],
      "parts": [
       "只有",
       "努力学习，",
@@ -3573,6 +3468,9 @@
      "zh": "只有你去，他才会去。",
      "py": "zhǐ yǒu nǐ qù, tā cái huì qù.",
      "vi": "Chỉ khi bạn đi anh ấy mới đi.",
+     "need": [
+      "h3-0099"
+     ],
      "parts": [
       "只有",
       "你去，",
@@ -3585,6 +3483,9 @@
      "zh": "只有休息好，才能工作好。",
      "py": "zhǐ yǒu xiū xi hǎo, cái néng gōng zuò hǎo.",
      "vi": "Chỉ có nghỉ ngơi tốt mới làm việc tốt.",
+     "need": [
+      "h3-0099"
+     ],
      "parts": [
       "只有",
       "休息好，",
@@ -3597,6 +3498,9 @@
      "zh": "只有妈妈做的菜，他才喜欢吃。",
      "py": "zhǐ yǒu mā ma zuò de cài, tā cái xǐ huan chī.",
      "vi": "Chỉ món mẹ nấu nó mới thích ăn.",
+     "need": [
+      "h3-0099"
+     ],
      "parts": [
       "只有",
       "妈妈",
@@ -3613,6 +3517,9 @@
      "zh": "只有多听多说，才能提高汉语水平。",
      "py": "zhǐ yǒu duō tīng duō shuō, cái néng tí gāo Hàn yǔ shuǐ píng.",
      "vi": "Chỉ có nghe nói nhiều mới nâng cao được trình độ tiếng Trung.",
+     "need": [
+      "h3-0099"
+     ],
      "parts": [
       "只有",
       "多听多说，",
@@ -3626,6 +3533,9 @@
      "zh": "只有周末，爸爸才有时间休息。",
      "py": "zhǐ yǒu zhōu mò, bà ba cái yǒu shí jiān xiū xi.",
      "vi": "Chỉ cuối tuần bố mới có thời gian nghỉ.",
+     "need": [
+      "h3-0099"
+     ],
      "parts": [
       "只有",
       "周末，",
@@ -3727,9 +3637,6 @@
      "zh": "打电话或者写短信都可以。",
      "py": "dǎ diàn huà huò zhě xiě duǎn xìn dōu kě yǐ.",
      "vi": "Gọi điện hoặc nhắn tin đều được.",
-     "need": [
-      "h4-0099"
-     ],
      "parts": [
       "打电话",
       "或者",
@@ -3776,10 +3683,7 @@
     {
      "zh": "对于这个问题，大家都很关心。",
      "py": "duì yú zhè ge wèn tí, dà jiā dōu hěn guān xīn.",
-     "vi": "Mọi người đều rất quan tâm đến vấn đề này.",
-     "need": [
-      "h4-0102"
-     ]
+     "vi": "Mọi người đều rất quan tâm đến vấn đề này."
     }
    ],
    "sentences": [
@@ -3804,9 +3708,6 @@
      "zh": "这是一个关于爱情的故事。",
      "py": "zhè shì yí gè guān yú ài qíng de gù shì.",
      "vi": "Đây là một câu chuyện về tình yêu.",
-     "need": [
-      "h4-0001"
-     ],
      "parts": [
       "这是",
       "一个",
@@ -3870,9 +3771,6 @@
      "zh": "对于我来说，汉字很难。",
      "py": "duì yú wǒ lái shuō, hàn zì hěn nán.",
      "vi": "Đối với tôi, chữ Hán rất khó.",
-     "need": [
-      "h4-0102"
-     ],
      "parts": [
       "对于",
       "我",
@@ -3889,9 +3787,6 @@
      "zh": "对于学习，他非常认真。",
      "py": "duì yú xué xí, tā fēi cháng rèn zhēn.",
      "vi": "Đối với việc học, anh ấy vô cùng nghiêm túc.",
-     "need": [
-      "h4-0102"
-     ],
      "parts": [
       "对于",
       "学习，",
@@ -4011,18 +3906,12 @@
     {
      "zh": "他从来不迟到。",
      "py": "tā cóng lái bù chí dào.",
-     "vi": "Anh ấy không bao giờ đến muộn.",
-     "need": [
-      "h4-0060"
-     ]
+     "vi": "Anh ấy không bao giờ đến muộn."
     },
     {
      "zh": "你到底想去哪儿？",
      "py": "nǐ dào dǐ xiǎng qù nǎr?",
-     "vi": "Rốt cuộc bạn muốn đi đâu?",
-     "need": [
-      "h4-0081"
-     ]
+     "vi": "Rốt cuộc bạn muốn đi đâu?"
     }
    ],
    "sentences": [
@@ -4031,10 +3920,6 @@
      "zh": "我爸爸从来不抽烟。",
      "py": "wǒ bà ba cóng lái bù chōu yān.",
      "vi": "Bố tôi không bao giờ hút thuốc.",
-     "need": [
-      "h4-0051",
-      "h4-0060"
-     ],
      "parts": [
       "我爸爸",
       "从来",
@@ -4047,9 +3932,6 @@
      "zh": "你到底想买什么？",
      "py": "nǐ dào dǐ xiǎng mǎi shén me?",
      "vi": "Rốt cuộc bạn muốn mua gì?",
-     "need": [
-      "h4-0081"
-     ],
      "parts": [
       "你",
       "到底",
@@ -4065,9 +3947,6 @@
      "zh": "从这儿到学校大概要二十分钟。",
      "py": "cóng zhèr dào xué xiào dà gài yào èr shí fēn zhōng.",
      "vi": "Từ đây đến trường mất khoảng hai mươi phút.",
-     "need": [
-      "h4-0071"
-     ],
      "parts": [
       "从这儿到学校",
       "大概",
@@ -4080,10 +3959,6 @@
      "zh": "请你重新写一遍。",
      "py": "qǐng nǐ chóng xīn xiě yí biàn.",
      "vi": "Bạn hãy viết lại một lượt.",
-     "need": [
-      "h4-0019",
-      "h4-0050"
-     ],
      "parts": [
       "请",
       "你",
@@ -4096,9 +3971,6 @@
      "zh": "我本来想去跑步的。",
      "py": "wǒ běn lái xiǎng qù pǎo bù de.",
      "vi": "Tôi vốn định đi chạy bộ.",
-     "need": [
-      "h4-0015"
-     ],
      "parts": [
       "我",
       "本来",
@@ -4114,9 +3986,6 @@
      "zh": "他跟他哥哥差不多一样高。",
      "py": "tā gēn tā gē ge chà bù duō yí yàng gāo.",
      "vi": "Anh ấy cao gần bằng anh trai mình.",
-     "need": [
-      "h4-0039"
-     ],
      "parts": [
       "他",
       "跟他哥哥",
@@ -4229,18 +4098,12 @@
     {
      "zh": "请按照老师说的做。",
      "py": "qǐng àn zhào lǎo shī shuō de zuò.",
-     "vi": "Hãy làm theo lời thầy nói.",
-     "need": [
-      "h4-0005"
-     ]
+     "vi": "Hãy làm theo lời thầy nói."
     },
     {
      "zh": "我们按照要求做完了。",
      "py": "wǒ men àn zhào yāo qiú zuò wán le.",
-     "vi": "Chúng tôi làm xong theo yêu cầu.",
-     "need": [
-      "h4-0005"
-     ]
+     "vi": "Chúng tôi làm xong theo yêu cầu."
     }
    ],
    "sentences": [
@@ -4249,9 +4112,6 @@
      "zh": "请按照老师的要求完成作业。",
      "py": "qǐng àn zhào lǎo shī de yāo qiú wán chéng zuò yè.",
      "vi": "Hãy hoàn thành bài tập theo yêu cầu của thầy.",
-     "need": [
-      "h4-0005"
-     ],
      "parts": [
       "请",
       "按照",
@@ -4264,9 +4124,6 @@
      "zh": "她每天按照医生的要求吃药。",
      "py": "tā měi tiān àn zhào yī shēng de yāo qiú chī yào.",
      "vi": "Hằng ngày cô ấy uống thuốc theo yêu cầu của bác sĩ.",
-     "need": [
-      "h4-0005"
-     ],
      "parts": [
       "她",
       "每天",
@@ -4284,10 +4141,6 @@
      "zh": "我们按照经理的安排开始工作。",
      "py": "wǒ men àn zhào jīng lǐ de ān pái kāi shǐ gōng zuò.",
      "vi": "Chúng tôi bắt đầu làm việc theo sắp xếp của giám đốc.",
-     "need": [
-      "h4-0002",
-      "h4-0005"
-     ],
      "parts": [
       "我们",
       "按照",
@@ -4304,8 +4157,7 @@
      "py": "dà jiā dōu yào àn zhào xué xiào de guī dìng zuò.",
      "vi": "Mọi người đều phải làm theo quy định của trường.",
      "need": [
-      "h4-0005",
-      "h4-0159"
+      "h4-0361"
      ],
      "parts": [
       "大家",
@@ -4323,10 +4175,6 @@
      "zh": "他们按照计划去了上海。",
      "py": "tā men àn zhào jì huà qù le Shàng hǎi.",
      "vi": "Họ đi Thượng Hải theo kế hoạch.",
-     "need": [
-      "h4-0005",
-      "h4-0192"
-     ],
      "parts": [
       "他们",
       "按照",
@@ -4343,10 +4191,7 @@
      "py": "qǐng àn zhào zhè ge shùn xù pái liè cí yǔ.",
      "vi": "Hãy sắp xếp các từ theo thứ tự này.",
      "need": [
-      "h4-0005",
-      "h4-0059",
-      "h4-0322",
-      "h4-0407"
+      "h4-0367"
      ],
      "parts": [
       "请",
@@ -4368,18 +4213,12 @@
     {
      "zh": "不管是谁，都要买票。",
      "py": "bù guǎn shì shéi, dōu yào mǎi piào.",
-     "vi": "Bất kể là ai cũng phải mua vé.",
-     "need": [
-      "h4-0029"
-     ]
+     "vi": "Bất kể là ai cũng phải mua vé."
     },
     {
      "zh": "不管多累，他都去跑步。",
      "py": "bù guǎn duō lèi, tā dōu qù pǎo bù.",
-     "vi": "Mệt mấy anh ấy cũng đi chạy bộ.",
-     "need": [
-      "h4-0029"
-     ]
+     "vi": "Mệt mấy anh ấy cũng đi chạy bộ."
     }
    ],
    "sentences": [
@@ -4388,9 +4227,6 @@
      "zh": "不管天气怎么样，我都要去。",
      "py": "bù guǎn tiān qì zěn me yàng, wǒ dōu yào qù.",
      "vi": "Dù thời tiết thế nào tôi cũng đi.",
-     "need": [
-      "h4-0029"
-     ],
      "parts": [
       "不管",
       "天气怎么样，",
@@ -4406,9 +4242,6 @@
      "zh": "不管多忙，他都给妈妈打电话。",
      "py": "bù guǎn duō máng, tā dōu gěi mā ma dǎ diàn huà.",
      "vi": "Bận mấy anh ấy cũng gọi cho mẹ.",
-     "need": [
-      "h4-0029"
-     ],
      "parts": [
       "不管",
       "多忙，",
@@ -4424,9 +4257,6 @@
      "zh": "不管你喜欢不喜欢，都要学习。",
      "py": "bù guǎn nǐ xǐ huan bù xǐ huan, dōu yào xué xí.",
      "vi": "Dù thích hay không cũng phải học.",
-     "need": [
-      "h4-0029"
-     ],
      "parts": [
       "不管",
       "你喜欢不喜欢，",
@@ -4439,9 +4269,6 @@
      "zh": "不管做什么工作，她都很认真。",
      "py": "bù guǎn zuò shén me gōng zuò, tā dōu hěn rèn zhēn.",
      "vi": "Dù làm việc gì cô ấy cũng rất nghiêm túc.",
-     "need": [
-      "h4-0029"
-     ],
      "parts": [
       "不管",
       "做什么工作，",
@@ -4458,9 +4285,6 @@
      "zh": "不管大家怎么说，我都相信你。",
      "py": "bù guǎn dà jiā zěn me shuō, wǒ dōu xiāng xìn nǐ.",
      "vi": "Dù mọi người nói gì tôi cũng tin bạn.",
-     "need": [
-      "h4-0029"
-     ],
      "parts": [
       "不管",
       "大家",
@@ -4478,9 +4302,6 @@
      "zh": "无论遇到什么问题，他都不害怕。",
      "py": "wú lùn yù dào shén me wèn tí, tā dōu bú hài pà.",
      "vi": "Dù gặp vấn đề gì anh ấy cũng không sợ.",
-     "need": [
-      "h4-0458"
-     ],
      "parts": [
       "无论",
       "遇到",
@@ -4504,18 +4325,12 @@
     {
      "zh": "下大雨了，我们不得不回家。",
      "py": "xià dà yǔ le, wǒ men bù dé bù huí jiā.",
-     "vi": "Mưa to, chúng tôi đành về nhà.",
-     "need": [
-      "h4-0028"
-     ]
+     "vi": "Mưa to, chúng tôi đành về nhà."
     },
     {
      "zh": "太晚了，我不得不走了。",
      "py": "tài wǎn le, wǒ bù dé bù zǒu le.",
-     "vi": "Muộn quá rồi, tôi đành phải đi thôi.",
-     "need": [
-      "h4-0028"
-     ]
+     "vi": "Muộn quá rồi, tôi đành phải đi thôi."
     }
    ],
    "sentences": [
@@ -4524,9 +4339,6 @@
      "zh": "因为没有公共汽车了，我不得不走路回家。",
      "py": "yīn wèi méi yǒu gōng gòng qì chē le, wǒ bù dé bù zǒu lù huí jiā.",
      "vi": "Vì hết xe buýt, tôi đành đi bộ về.",
-     "need": [
-      "h4-0028"
-     ],
      "parts": [
       "因为没有公共汽车了，",
       "我",
@@ -4539,9 +4351,6 @@
      "zh": "他病了，不得不在家休息。",
      "py": "tā bìng le, bù dé bú zài jiā xiū xi.",
      "vi": "Anh ấy ốm, đành nghỉ ở nhà.",
-     "need": [
-      "h4-0028"
-     ],
      "parts": [
       "他病了，",
       "不得不",
@@ -4554,9 +4363,6 @@
      "zh": "票卖完了，我们不得不明天再来。",
      "py": "piào mài wán le, wǒ men bù dé bù míng tiān zài lái.",
      "vi": "Vé bán hết rồi, chúng tôi đành mai quay lại.",
-     "need": [
-      "h4-0028"
-     ],
      "parts": [
       "票卖完了，",
       "我们",
@@ -4567,11 +4373,8 @@
     {
      "id": "budebu-4",
      "zh": "为了照顾孩子，她不得不离开公司。",
-     "py": "wèi le zhào gu hái zi, tā bù dé bù lí kāi gōng sī.",
+     "py": "wèi le zhào gù hái zi, tā bù dé bù lí kāi gōng sī.",
      "vi": "Để chăm con, cô ấy đành rời công ty.",
-     "need": [
-      "h4-0028"
-     ],
      "parts": [
       "为了",
       "照顾孩子，",
@@ -4588,9 +4391,6 @@
      "zh": "电梯坏了，我不得不走上六楼。",
      "py": "diàn tī huài le, wǒ bù dé bù zǒu shàng liù lóu.",
      "vi": "Thang máy hỏng, tôi đành đi bộ lên tầng sáu.",
-     "need": [
-      "h4-0028"
-     ],
      "parts": [
       "电梯坏了，",
       "我",
@@ -4604,9 +4404,6 @@
      "zh": "手机坏了，他不得不再买一个。",
      "py": "shǒu jī huài le, tā bù dé bú zài mǎi yí gè.",
      "vi": "Điện thoại hỏng, anh ấy đành mua cái khác.",
-     "need": [
-      "h4-0028"
-     ],
      "parts": [
       "手机坏了，",
       "他",
@@ -4627,18 +4424,12 @@
     {
      "zh": "既然你来了，就一起吃饭吧。",
      "py": "jì rán nǐ lái le, jiù yì qǐ chī fàn ba.",
-     "vi": "Đã đến rồi thì cùng ăn cơm nhé.",
-     "need": [
-      "h4-0195"
-     ]
+     "vi": "Đã đến rồi thì cùng ăn cơm nhé."
     },
     {
      "zh": "既然你累了，我们就休息吧。",
      "py": "jì rán nǐ lèi le, wǒ men jiù xiū xi ba.",
-     "vi": "Bạn đã mệt thì chúng ta nghỉ nhé.",
-     "need": [
-      "h4-0195"
-     ]
+     "vi": "Bạn đã mệt thì chúng ta nghỉ nhé."
     }
    ],
    "sentences": [
@@ -4647,10 +4438,6 @@
      "zh": "既然你已经决定了，就别后悔。",
      "py": "jì rán nǐ yǐ jīng jué dìng le, jiù bié hòu huǐ.",
      "vi": "Bạn đã quyết định rồi thì đừng hối hận.",
-     "need": [
-      "h4-0175",
-      "h4-0195"
-     ],
      "parts": [
       "既然",
       "你",
@@ -4667,9 +4454,6 @@
      "zh": "既然下雨了，我们就别出去了。",
      "py": "jì rán xià yǔ le, wǒ men jiù bié chū qù le.",
      "vi": "Đã mưa rồi thì chúng ta đừng ra ngoài nữa.",
-     "need": [
-      "h4-0195"
-     ],
      "parts": [
       "既然",
       "下雨了，",
@@ -4683,9 +4467,6 @@
      "zh": "既然你不舒服，就回家休息吧。",
      "py": "jì rán nǐ bù shū fu, jiù huí jiā xiū xi ba.",
      "vi": "Bạn đã không khỏe thì về nhà nghỉ đi.",
-     "need": [
-      "h4-0195"
-     ],
      "parts": [
       "既然",
       "你",
@@ -4702,9 +4483,6 @@
      "zh": "既然大家都同意，我们就这么做吧。",
      "py": "jì rán dà jiā dōu tóng yì, wǒ men jiù zhè me zuò ba.",
      "vi": "Mọi người đã đồng ý thì chúng ta làm thế nhé.",
-     "need": [
-      "h4-0195"
-     ],
      "parts": [
       "既然",
       "大家都同意，",
@@ -4718,9 +4496,6 @@
      "zh": "既然票这么贵，我们就不去了。",
      "py": "jì rán piào zhè me guì, wǒ men jiù bú qù le.",
      "vi": "Vé đã đắt thế thì chúng ta không đi nữa.",
-     "need": [
-      "h4-0195"
-     ],
      "parts": [
       "既然",
       "票",
@@ -4735,9 +4510,6 @@
      "zh": "既然你喜欢她，就告诉她吧。",
      "py": "jì rán nǐ xǐ huan tā, jiù gào sù tā ba.",
      "vi": "Bạn đã thích cô ấy thì nói với cô ấy đi.",
-     "need": [
-      "h4-0195"
-     ],
      "parts": [
       "既然",
       "你",
@@ -4761,18 +4533,12 @@
     {
      "zh": "快走吧，否则要迟到了。",
      "py": "kuài zǒu ba, fǒu zé yào chí dào le.",
-     "vi": "Đi nhanh lên, không thì muộn mất.",
-     "need": [
-      "h4-0120"
-     ]
+     "vi": "Đi nhanh lên, không thì muộn mất."
     },
     {
      "zh": "你要多穿衣服，否则会感冒。",
      "py": "nǐ yào duō chuān yī fu, fǒu zé huì gǎn mào.",
-     "vi": "Bạn phải mặc nhiều áo vào, không thì cảm đấy.",
-     "need": [
-      "h4-0120"
-     ]
+     "vi": "Bạn phải mặc nhiều áo vào, không thì cảm đấy."
     }
    ],
    "sentences": [
@@ -4781,9 +4547,6 @@
      "zh": "你应该早一点儿睡觉，否则明天会很累。",
      "py": "nǐ yīng gāi zǎo yì diǎnr shuì jiào, fǒu zé míng tiān huì hěn lèi.",
      "vi": "Bạn nên ngủ sớm, không thì mai sẽ rất mệt.",
-     "need": [
-      "h4-0120"
-     ],
      "parts": [
       "你",
       "应该",
@@ -4797,9 +4560,6 @@
      "zh": "多穿一点儿衣服，否则会生病的。",
      "py": "duō chuān yì diǎnr yī fu, fǒu zé huì shēng bìng de.",
      "vi": "Mặc thêm áo vào, không thì ốm đấy.",
-     "need": [
-      "h4-0120"
-     ],
      "parts": [
       "多穿",
       "一点儿衣服，",
@@ -4813,10 +4573,6 @@
      "zh": "我们快走吧，否则来不及了。",
      "py": "wǒ men kuài zǒu ba, fǒu zé lái bù jí le.",
      "vi": "Chúng ta đi nhanh thôi, không thì không kịp mất.",
-     "need": [
-      "h4-0120",
-      "h4-0269"
-     ],
      "parts": [
       "我们",
       "快",
@@ -4830,10 +4586,6 @@
      "zh": "你必须先报名，否则不能参加。",
      "py": "nǐ bì xū xiān bào míng, fǒu zé bù néng cān jiā.",
      "vi": "Bạn phải đăng ký trước, không thì không được tham gia.",
-     "need": [
-      "h4-0011",
-      "h4-0120"
-     ],
      "parts": [
       "你",
       "必须",
@@ -4847,10 +4599,6 @@
      "zh": "出门时要带上地图，否则会迷路。",
      "py": "chū mén shí yào dài shàng dì tú, fǒu zé huì mí lù.",
      "vi": "Ra ngoài phải mang bản đồ, không thì lạc đường.",
-     "need": [
-      "h4-0120",
-      "h4-0304"
-     ],
      "parts": [
       "出门时",
       "要",
@@ -4864,9 +4612,6 @@
      "zh": "一定要认真检查，否则很容易出错。",
      "py": "yí dìng yào rèn zhēn jiǎn chá, fǒu zé hěn róng yì chū cuò.",
      "vi": "Nhất định phải kiểm tra kỹ, không thì rất dễ sai.",
-     "need": [
-      "h4-0120"
-     ],
      "parts": [
       "一定",
       "要",
@@ -4889,7 +4634,7 @@
      "py": "tā lián fàn yě bù chī.",
      "vi": "Đến cơm anh ấy cũng không ăn.",
      "need": [
-      "h4-0286"
+      "h4-0338"
      ]
     },
     {
@@ -4897,7 +4642,7 @@
      "py": "zhè me jiǎn dān de zì, lián xiǎo hái zi dōu rèn shi.",
      "vi": "Chữ đơn giản thế này đến trẻ con cũng biết.",
      "need": [
-      "h4-0286"
+      "h4-0338"
      ]
     }
    ],
@@ -4908,7 +4653,7 @@
      "py": "tā lián zì jǐ de míng zi dōu bú huì xiě.",
      "vi": "Đến tên mình nó cũng không biết viết.",
      "need": [
-      "h4-0286"
+      "h4-0338"
      ],
      "parts": [
       "他",
@@ -4923,8 +4668,7 @@
      "py": "wǒ máng de lián fàn dōu méi chī.",
      "vi": "Tôi bận đến cơm cũng chưa ăn.",
      "need": [
-      "h4-0085",
-      "h4-0286"
+      "h4-0338"
      ],
      "parts": [
       "我忙得",
@@ -4939,7 +4683,7 @@
      "py": "zhè ge zì lián lǎo shī yě bú rèn shi.",
      "vi": "Chữ này đến thầy giáo cũng không biết.",
      "need": [
-      "h4-0286"
+      "h4-0338"
      ],
      "parts": [
       "这个字",
@@ -4954,7 +4698,8 @@
      "py": "tā lián yí jù Hàn yǔ yě bú huì shuō.",
      "vi": "Đến một câu tiếng Trung cô ấy cũng không biết nói.",
      "need": [
-      "h4-0286"
+      "h3-0065",
+      "h4-0338"
      ],
      "parts": [
       "她",
@@ -4970,7 +4715,7 @@
      "py": "zhè jiàn shì lián tā qī zi dōu bù zhī dào.",
      "vi": "Chuyện này đến vợ anh ấy cũng không biết.",
      "need": [
-      "h4-0286"
+      "h4-0338"
      ],
      "parts": [
       "这件事",
@@ -4986,7 +4731,7 @@
      "py": "tā lián zhōu mò yě yào gōng zuò.",
      "vi": "Đến cuối tuần anh ấy cũng phải làm việc.",
      "need": [
-      "h4-0286"
+      "h4-0338"
      ],
      "parts": [
       "他",
@@ -5008,18 +4753,12 @@
     {
      "zh": "即使明天下雨，我也去。",
      "py": "jí shǐ míng tiān xià yǔ, wǒ yě qù.",
-     "vi": "Dù mai có mưa tôi cũng đi.",
-     "need": [
-      "h4-0191"
-     ]
+     "vi": "Dù mai có mưa tôi cũng đi."
     },
     {
      "zh": "即使再忙，也要吃饭。",
      "py": "jí shǐ zài máng, yě yào chī fàn.",
-     "vi": "Dù bận nữa cũng phải ăn cơm.",
-     "need": [
-      "h4-0191"
-     ]
+     "vi": "Dù bận nữa cũng phải ăn cơm."
     }
    ],
    "sentences": [
@@ -5028,9 +4767,6 @@
      "zh": "即使下雨，我们也要去。",
      "py": "jí shǐ xià yǔ, wǒ men yě yào qù.",
      "vi": "Kể cả mưa chúng tôi cũng đi.",
-     "need": [
-      "h4-0191"
-     ],
      "parts": [
       "即使",
       "下雨，",
@@ -5046,9 +4782,6 @@
      "zh": "即使很累，他也每天学习汉语。",
      "py": "jí shǐ hěn lèi, tā yě měi tiān xué xí Hàn yǔ.",
      "vi": "Dù rất mệt anh ấy vẫn học tiếng Trung mỗi ngày.",
-     "need": [
-      "h4-0191"
-     ],
      "parts": [
       "即使",
       "很累，",
@@ -5064,9 +4797,6 @@
      "zh": "即使你不说，我也知道。",
      "py": "jí shǐ nǐ bù shuō, wǒ yě zhī dào.",
      "vi": "Dù bạn không nói tôi cũng biết.",
-     "need": [
-      "h4-0191"
-     ],
      "parts": [
       "即使",
       "你不说，",
@@ -5081,9 +4811,7 @@
      "py": "jí shǐ shī bài le, yě bú yào fàng qì.",
      "vi": "Dù thất bại cũng đừng bỏ cuộc.",
      "need": [
-      "h4-0115",
-      "h4-0191",
-      "h4-0380"
+      "h4-0519"
      ],
      "parts": [
       "即使",
@@ -5098,9 +4826,6 @@
      "zh": "即使没有人帮忙，她也能完成。",
      "py": "jí shǐ méi yǒu rén bāng máng, tā yě néng wán chéng.",
      "vi": "Dù không ai giúp cô ấy cũng hoàn thành được.",
-     "need": [
-      "h4-0191"
-     ],
      "parts": [
       "即使",
       "没有人帮忙，",
@@ -5114,9 +4839,6 @@
      "zh": "即使工作再忙，也要注意身体。",
      "py": "jí shǐ gōng zuò zài máng, yě yào zhù yì shēn tǐ.",
      "vi": "Công việc có bận đến mấy cũng phải giữ sức khỏe.",
-     "need": [
-      "h4-0191"
-     ],
      "parts": [
       "即使",
       "工作",
@@ -5140,18 +4862,12 @@
     {
      "zh": "尽管很累，他还是来了。",
      "py": "jǐn guǎn hěn lèi, tā hái shi lái le.",
-     "vi": "Mặc dù rất mệt anh ấy vẫn đến.",
-     "need": [
-      "h4-0225"
-     ]
+     "vi": "Mặc dù rất mệt anh ấy vẫn đến."
     },
     {
      "zh": "尽管下雨，比赛还是开始了。",
      "py": "jǐn guǎn xià yǔ, bǐ sài hái shi kāi shǐ le.",
-     "vi": "Mặc dù mưa, trận đấu vẫn bắt đầu.",
-     "need": [
-      "h4-0225"
-     ]
+     "vi": "Mặc dù mưa, trận đấu vẫn bắt đầu."
     }
    ],
    "sentences": [
@@ -5160,9 +4876,6 @@
      "zh": "尽管外面下着雪，他还是去跑步了。",
      "py": "jǐn guǎn wài miàn xià zhe xuě, tā hái shi qù pǎo bù le.",
      "vi": "Mặc dù bên ngoài tuyết đang rơi, anh ấy vẫn đi chạy.",
-     "need": [
-      "h4-0225"
-     ],
      "parts": [
       "尽管",
       "外面下着雪，",
@@ -5179,9 +4892,6 @@
      "zh": "尽管工作很忙，她还是每天学习。",
      "py": "jǐn guǎn gōng zuò hěn máng, tā hái shi měi tiān xué xí.",
      "vi": "Mặc dù công việc bận, cô ấy vẫn học mỗi ngày.",
-     "need": [
-      "h4-0225"
-     ],
      "parts": [
       "尽管",
       "工作很忙，",
@@ -5195,9 +4905,6 @@
      "zh": "尽管这件衣服很贵，我还是买了。",
      "py": "jǐn guǎn zhè jiàn yī fu hěn guì, wǒ hái shi mǎi le.",
      "vi": "Mặc dù cái áo này đắt, tôi vẫn mua.",
-     "need": [
-      "h4-0225"
-     ],
      "parts": [
       "尽管",
       "这件衣服",
@@ -5215,10 +4922,6 @@
      "zh": "尽管他很努力，但是没有成功。",
      "py": "jǐn guǎn tā hěn nǔ lì, dàn shì méi yǒu chéng gōng.",
      "vi": "Mặc dù rất cố gắng nhưng anh ấy không thành công.",
-     "need": [
-      "h4-0045",
-      "h4-0225"
-     ],
      "parts": [
       "尽管",
       "他",
@@ -5235,9 +4938,6 @@
      "zh": "尽管题很难，大家还是做完了。",
      "py": "jǐn guǎn tí hěn nán, dà jiā hái shi zuò wán le.",
      "vi": "Mặc dù đề khó, mọi người vẫn làm xong.",
-     "need": [
-      "h4-0225"
-     ],
      "parts": [
       "尽管",
       "题很难，",
@@ -5251,10 +4951,6 @@
      "zh": "尽管我解释了很多次，他还是不明白。",
      "py": "jǐn guǎn wǒ jiě shì le hěn duō cì, tā hái shi bù míng bai.",
      "vi": "Mặc dù tôi đã giải thích nhiều lần, anh ấy vẫn không hiểu.",
-     "need": [
-      "h4-0224",
-      "h4-0225"
-     ],
      "parts": [
       "尽管",
       "我",
@@ -5279,18 +4975,12 @@
     {
      "zh": "现在去还来得及。",
      "py": "xiàn zài qù hái lái de jí.",
-     "vi": "Bây giờ đi vẫn kịp.",
-     "need": [
-      "h4-0270"
-     ]
+     "vi": "Bây giờ đi vẫn kịp."
     },
     {
      "zh": "来不及了，我们快走吧。",
      "py": "lái bù jí le, wǒ men kuài zǒu ba.",
-     "vi": "Không kịp mất, chúng ta đi nhanh thôi.",
-     "need": [
-      "h4-0269"
-     ]
+     "vi": "Không kịp mất, chúng ta đi nhanh thôi."
     }
    ],
    "sentences": [
@@ -5299,10 +4989,6 @@
      "zh": "我们现在出发还来得及。",
      "py": "wǒ men xiàn zài chū fā hái lái de jí.",
      "vi": "Bây giờ chúng ta xuất phát vẫn kịp.",
-     "need": [
-      "h4-0053",
-      "h4-0270"
-     ],
      "parts": [
       "我们",
       "现在",
@@ -5319,9 +5005,6 @@
      "zh": "我今天来不及吃早饭了。",
      "py": "wǒ jīn tiān lái bù jí chī zǎo fàn le.",
      "vi": "Hôm nay tôi không kịp ăn sáng rồi.",
-     "need": [
-      "h4-0269"
-     ],
      "parts": [
       "我",
       "今天",
@@ -5337,9 +5020,6 @@
      "zh": "别着急，我们还来得及。",
      "py": "bié zháo jí, wǒ men hái lái de jí.",
      "vi": "Đừng vội, chúng ta vẫn kịp.",
-     "need": [
-      "h4-0270"
-     ],
      "parts": [
       "别着急，",
       "我们",
@@ -5355,9 +5035,6 @@
      "zh": "时间太短，我来不及复习。",
      "py": "shí jiān tài duǎn, wǒ lái bù jí fù xí.",
      "vi": "Thời gian ngắn quá, tôi không kịp ôn tập.",
-     "need": [
-      "h4-0269"
-     ],
      "parts": [
       "时间太短，",
       "我",
@@ -5370,9 +5047,6 @@
      "zh": "他来不及说再见，就走了。",
      "py": "tā lái bù jí shuō zài jiàn, jiù zǒu le.",
      "vi": "Anh ấy chưa kịp chào tạm biệt đã đi rồi.",
-     "need": [
-      "h4-0269"
-     ],
      "parts": [
       "他",
       "来不及",
@@ -5386,9 +5060,6 @@
      "zh": "火车快要开了，现在买票来不及了。",
      "py": "huǒ chē kuài yào kāi le, xiàn zài mǎi piào lái bù jí le.",
      "vi": "Tàu sắp chạy rồi, giờ mua vé không kịp nữa.",
-     "need": [
-      "h4-0269"
-     ],
      "parts": [
       "火车",
       "快要开了，",
@@ -5412,18 +5083,12 @@
     {
      "zh": "他很有钱，却不快乐。",
      "py": "tā hěn yǒu qián, què bú kuài lè.",
-     "vi": "Anh ấy giàu mà lại không vui.",
-     "need": [
-      "h4-0354"
-     ]
+     "vi": "Anh ấy giàu mà lại không vui."
     },
     {
      "zh": "房子很大，人却很少。",
      "py": "fáng zi hěn dà, rén què hěn shǎo.",
-     "vi": "Nhà to mà người lại ít.",
-     "need": [
-      "h4-0354"
-     ]
+     "vi": "Nhà to mà người lại ít."
     }
    ],
    "sentences": [
@@ -5432,9 +5097,6 @@
      "zh": "大家都在笑，她却哭了。",
      "py": "dà jiā dōu zài xiào, tā què kū le.",
      "vi": "Mọi người đều cười, cô ấy lại khóc.",
-     "need": [
-      "h4-0354"
-     ],
      "parts": [
       "大家",
       "都在笑，",
@@ -5448,10 +5110,6 @@
      "zh": "我等了很久，他却没来。",
      "py": "wǒ děng le hěn jiǔ, tā què méi lái.",
      "vi": "Tôi đợi rất lâu, thế mà anh ấy không đến.",
-     "need": [
-      "h4-0087",
-      "h4-0354"
-     ],
      "parts": [
       "我",
       "等了很久，",
@@ -5465,9 +5123,6 @@
      "zh": "他很聪明，却不努力。",
      "py": "tā hěn cōng ming, què bù nǔ lì.",
      "vi": "Cậu ấy thông minh mà lại không chăm.",
-     "need": [
-      "h4-0354"
-     ],
      "parts": [
       "他",
       "很聪明，",
@@ -5481,9 +5136,6 @@
      "zh": "这个房间虽然小，却很干净。",
      "py": "zhè ge fáng jiān suī rán xiǎo, què hěn gān jìng.",
      "vi": "Phòng này tuy nhỏ mà lại rất sạch.",
-     "need": [
-      "h4-0354"
-     ],
      "parts": [
       "这个房间",
       "虽然小，",
@@ -5497,9 +5149,6 @@
      "zh": "同事们都走了，他却还在工作。",
      "py": "tóng shì men dōu zǒu le, tā què hái zài gōng zuò.",
      "vi": "Đồng nghiệp đều về rồi, anh ấy lại vẫn làm việc.",
-     "need": [
-      "h4-0354"
-     ],
      "parts": [
       "同事们",
       "都走了，",
@@ -5513,10 +5162,6 @@
      "zh": "她学汉语的时间不长，却说得很好。",
      "py": "tā xué Hàn yǔ de shí jiān bù cháng, què shuō de hěn hǎo.",
      "vi": "Cô ấy học tiếng Trung chưa lâu mà nói rất tốt.",
-     "need": [
-      "h4-0085",
-      "h4-0354"
-     ],
      "parts": [
       "她",
       "学汉语的",
@@ -5537,18 +5182,12 @@
     {
      "zh": "难道你不知道吗？",
      "py": "nán dào nǐ bù zhī dào ma?",
-     "vi": "Chẳng lẽ bạn không biết?",
-     "need": [
-      "h4-0312"
-     ]
+     "vi": "Chẳng lẽ bạn không biết?"
     },
     {
      "zh": "难道我说错了吗？",
      "py": "nán dào wǒ shuō cuò le ma?",
-     "vi": "Chẳng lẽ tôi nói sai?",
-     "need": [
-      "h4-0312"
-     ]
+     "vi": "Chẳng lẽ tôi nói sai?"
     }
    ],
    "sentences": [
@@ -5557,9 +5196,6 @@
      "zh": "难道你忘了我的名字吗？",
      "py": "nán dào nǐ wàng le wǒ de míng zi ma?",
      "vi": "Chẳng lẽ bạn quên tên tôi rồi?",
-     "need": [
-      "h4-0312"
-     ],
      "parts": [
       "难道",
       "你",
@@ -5576,9 +5212,6 @@
      "zh": "难道你不想去北京吗？",
      "py": "nán dào nǐ bù xiǎng qù Běi jīng ma?",
      "vi": "Chẳng lẽ bạn không muốn đi Bắc Kinh?",
-     "need": [
-      "h4-0312"
-     ],
      "parts": [
       "难道",
       "你",
@@ -5595,9 +5228,6 @@
      "zh": "难道他真的不来了吗？",
      "py": "nán dào tā zhēn de bù lái le ma?",
      "vi": "Chẳng lẽ anh ấy không đến thật?",
-     "need": [
-      "h4-0312"
-     ],
      "parts": [
       "难道",
       "他",
@@ -5614,9 +5244,6 @@
      "zh": "这难道不是你的书吗？",
      "py": "zhè nán dào bú shì nǐ de shū ma?",
      "vi": "Đây chẳng phải sách của bạn sao?",
-     "need": [
-      "h4-0312"
-     ],
      "parts": [
       "这",
       "难道",
@@ -5633,10 +5260,6 @@
      "zh": "难道你们没看到通知吗？",
      "py": "nán dào nǐ men méi kàn dào tōng zhī ma?",
      "vi": "Chẳng lẽ các bạn không thấy thông báo?",
-     "need": [
-      "h4-0312",
-      "h4-0439"
-     ],
      "parts": [
       "难道",
       "你们",
@@ -5653,9 +5276,6 @@
      "zh": "难道这不是一个好办法吗？",
      "py": "nán dào zhè bú shì yí gè hǎo bàn fǎ ma?",
      "vi": "Đây chẳng phải là một cách hay sao?",
-     "need": [
-      "h4-0312"
-     ],
      "parts": [
       "难道",
       "这",
@@ -5681,9 +5301,8 @@
      "py": "suí zhe jīng jì de fā zhǎn, chéng shì biàn huà hěn dà.",
      "vi": "Kinh tế phát triển, thành phố thay đổi nhiều.",
      "need": [
-      "h4-0106",
-      "h4-0230",
-      "h4-0415"
+      "h4-0411",
+      "h4-0418"
      ]
     },
     {
@@ -5691,8 +5310,7 @@
      "py": "suí zhe tiān qì biàn lěng, rén men chuān de yuè lái yuè duō.",
      "vi": "Trời lạnh dần, người ta mặc ngày càng nhiều áo.",
      "need": [
-      "h4-0085",
-      "h4-0415"
+      "h4-0418"
      ]
     }
    ],
@@ -5703,10 +5321,8 @@
      "py": "suí zhe shè huì de fā zhǎn, rén men de shēng huó yuè lái yuè hǎo.",
      "vi": "Xã hội phát triển, đời sống con người ngày càng tốt.",
      "need": [
-      "h4-0106",
-      "h4-0371",
-      "h4-0375",
-      "h4-0415"
+      "h4-0412",
+      "h4-0418"
      ],
      "parts": [
       "随着",
@@ -5725,9 +5341,8 @@
      "py": "suí zhe jì shù de fā zhǎn, shǒu jī yuè lái yuè pián yi.",
      "vi": "Kỹ thuật phát triển, điện thoại ngày càng rẻ.",
      "need": [
-      "h4-0106",
-      "h4-0194",
-      "h4-0415"
+      "h4-0383",
+      "h4-0418"
      ],
      "parts": [
       "随着",
@@ -5746,7 +5361,7 @@
      "py": "suí zhe tiān qì biàn lěng, gǎn mào de rén yuè lái yuè duō.",
      "vi": "Trời lạnh dần, người bị cảm ngày càng nhiều.",
      "need": [
-      "h4-0415"
+      "h4-0418"
      ],
      "parts": [
       "随着",
@@ -5765,10 +5380,8 @@
      "py": "suí zhe nián líng de zēng jiā, tā yuè lái yuè lěng jìng.",
      "vi": "Tuổi tăng dần, anh ấy ngày càng điềm tĩnh.",
      "need": [
-      "h4-0276",
-      "h4-0317",
-      "h4-0415",
-      "h4-0552"
+      "h4-0413",
+      "h4-0418"
      ],
      "parts": [
       "随着",
@@ -5787,9 +5400,7 @@
      "py": "suí zhe bǐ sài de jìn xíng, dà jiā yuè lái yuè jǐn zhāng.",
      "vi": "Trận đấu diễn ra, mọi người ngày càng căng thẳng.",
      "need": [
-      "h4-0226",
-      "h4-0227",
-      "h4-0415"
+      "h4-0418"
      ],
      "parts": [
       "随着",
@@ -5808,9 +5419,8 @@
      "py": "suí zhe hù lián wǎng de fā zhǎn, mǎi dōng xi yuè lái yuè fāng biàn.",
      "vi": "Internet phát triển, mua sắm ngày càng tiện.",
      "need": [
-      "h4-0106",
-      "h4-0177",
-      "h4-0415"
+      "h4-0418",
+      "h4-0442"
      ],
      "parts": [
       "随着",
@@ -5835,19 +5445,12 @@
     {
      "zh": "只要努力，就会成功。",
      "py": "zhǐ yào nǔ lì, jiù huì chéng gōng.",
-     "vi": "Chỉ cần cố gắng là sẽ thành công.",
-     "need": [
-      "h4-0045",
-      "h4-0571"
-     ]
+     "vi": "Chỉ cần cố gắng là sẽ thành công."
     },
     {
      "zh": "只要天气好，我就去。",
      "py": "zhǐ yào tiān qì hǎo, wǒ jiù qù.",
-     "vi": "Chỉ cần thời tiết đẹp là tôi đi.",
-     "need": [
-      "h4-0571"
-     ]
+     "vi": "Chỉ cần thời tiết đẹp là tôi đi."
     }
    ],
    "sentences": [
@@ -5856,9 +5459,6 @@
      "zh": "只要你来，我就很高兴。",
      "py": "zhǐ yào nǐ lái, wǒ jiù hěn gāo xìng.",
      "vi": "Chỉ cần bạn đến là tôi vui.",
-     "need": [
-      "h4-0571"
-     ],
      "parts": [
       "只要",
       "你来，",
@@ -5871,9 +5471,6 @@
      "zh": "只要多听多说，汉语就会越来越好。",
      "py": "zhǐ yào duō tīng duō shuō, Hàn yǔ jiù huì yuè lái yuè hǎo.",
      "vi": "Chỉ cần nghe nói nhiều, tiếng Trung sẽ ngày càng tốt.",
-     "need": [
-      "h4-0571"
-     ],
      "parts": [
       "只要",
       "多听多说，",
@@ -5887,9 +5484,6 @@
      "zh": "只要有时间，他就去运动。",
      "py": "zhǐ yào yǒu shí jiān, tā jiù qù yùn dòng.",
      "vi": "Chỉ cần có thời gian là anh ấy đi tập.",
-     "need": [
-      "h4-0571"
-     ],
      "parts": [
       "只要",
       "有时间，",
@@ -5906,9 +5500,6 @@
      "zh": "只要你需要，我就会帮你。",
      "py": "zhǐ yào nǐ xū yào, wǒ jiù huì bāng nǐ.",
      "vi": "Chỉ cần bạn cần là tôi sẽ giúp.",
-     "need": [
-      "h4-0571"
-     ],
      "parts": [
       "只要",
       "你需要，",
@@ -5922,10 +5513,6 @@
      "zh": "只要坚持锻炼，身体就会健康。",
      "py": "zhǐ yào jiān chí duàn liàn, shēn tǐ jiù huì jiàn kāng.",
      "vi": "Chỉ cần kiên trì tập luyện là người sẽ khỏe.",
-     "need": [
-      "h4-0203",
-      "h4-0571"
-     ],
      "parts": [
       "只要",
       "坚持锻炼，",
@@ -5939,9 +5526,6 @@
      "zh": "只要吃了药，你的病就会好的。",
      "py": "zhǐ yào chī le yào, nǐ de bìng jiù huì hǎo de.",
      "vi": "Chỉ cần uống thuốc là bệnh của bạn sẽ khỏi.",
-     "need": [
-      "h4-0571"
-     ],
      "parts": [
       "只要",
       "吃了药，",
@@ -5964,8 +5548,7 @@
      "py": "yóu yú xià yǔ, bǐ sài bù néng jǔ xíng le.",
      "vi": "Do trời mưa, trận đấu không thể tổ chức.",
      "need": [
-      "h4-0242",
-      "h4-0528"
+      "h4-0425"
      ]
     },
     {
@@ -5973,7 +5556,7 @@
      "py": "tā hěn nǔ lì, yīn cǐ chéng jì hěn hǎo.",
      "vi": "Anh ấy rất chăm, vì vậy thành tích tốt.",
      "need": [
-      "h4-0516"
+      "h4-0049"
      ]
     }
    ],
@@ -5984,8 +5567,7 @@
      "py": "yóu yú dǔ chē, wǒ men lái wǎn le.",
      "vi": "Do tắc đường, chúng tôi đến muộn.",
      "need": [
-      "h4-0097",
-      "h4-0528"
+      "h4-0425"
      ],
      "parts": [
       "由于",
@@ -6003,10 +5585,9 @@
      "py": "yóu yú tiān qì de yuán yīn, háng bān tuī chí le.",
      "vi": "Do thời tiết, chuyến bay bị hoãn.",
      "need": [
-      "h4-0168",
-      "h4-0443",
-      "h4-0528",
-      "h4-0542"
+      "h4-0201",
+      "h4-0210",
+      "h4-0425"
      ],
      "parts": [
       "由于",
@@ -6024,7 +5605,7 @@
      "py": "tā měi tiān duàn liàn, yīn cǐ shēn tǐ hěn jiàn kāng.",
      "vi": "Anh ấy tập mỗi ngày, vì vậy người rất khỏe.",
      "need": [
-      "h4-0516"
+      "h4-0049"
      ],
      "parts": [
       "他",
@@ -6040,8 +5621,8 @@
      "py": "yóu yú gōng zuò yā lì dà, tā jīng cháng shuì bù hǎo.",
      "vi": "Do áp lực công việc lớn, anh ấy thường ngủ không ngon.",
      "need": [
-      "h4-0491",
-      "h4-0528"
+      "h4-0425",
+      "h4-0525"
      ],
      "parts": [
       "由于",
@@ -6060,8 +5641,8 @@
      "py": "tā duì rén hěn yǒu hǎo, yīn cǐ péng you hěn duō.",
      "vi": "Cô ấy thân thiện, vì vậy có nhiều bạn.",
      "need": [
-      "h4-0516",
-      "h4-0530"
+      "h4-0024",
+      "h4-0049"
      ],
      "parts": [
       "她",
@@ -6077,9 +5658,8 @@
      "py": "yóu yú méi yǒu jīng yàn, tā dì yī cì shī bài le.",
      "vi": "Do không có kinh nghiệm, lần đầu anh ấy thất bại.",
      "need": [
-      "h4-0232",
-      "h4-0380",
-      "h4-0528"
+      "h4-0425",
+      "h4-0519"
      ],
      "parts": [
       "由于",
@@ -6107,7 +5687,7 @@
      "py": "nǐ zuì hǎo zǎo yì diǎnr shuì jiào.",
      "vi": "Bạn tốt nhất nên ngủ sớm.",
      "need": [
-      "h4-0593"
+      "h3-0020"
      ]
     },
     {
@@ -6115,7 +5695,7 @@
      "py": "méi yǒu gōng gòng qì chē le, wǒ zhǐ hǎo zǒu lù.",
      "vi": "Hết xe buýt rồi, tôi đành đi bộ.",
      "need": [
-      "h4-0570"
+      "h4-0230"
      ]
     }
    ],
@@ -6126,7 +5706,7 @@
      "py": "nǐ zuì hǎo xiān wèn wen lǎo shī.",
      "vi": "Bạn tốt nhất nên hỏi thầy trước.",
      "need": [
-      "h4-0593"
+      "h3-0020"
      ],
      "parts": [
       "你",
@@ -6141,7 +5721,7 @@
      "py": "nǐ zuì hǎo bú yào gào sù tā.",
      "vi": "Bạn tốt nhất đừng nói cho anh ấy.",
      "need": [
-      "h4-0593"
+      "h3-0020"
      ],
      "parts": [
       "你",
@@ -6156,9 +5736,7 @@
      "py": "méi dài sǎn, wǒ zhǐ hǎo děng yǔ tíng.",
      "vi": "Không mang ô, tôi đành đợi mưa tạnh.",
      "need": [
-      "h4-0087",
-      "h4-0436",
-      "h4-0570"
+      "h4-0230"
      ],
      "parts": [
       "没带伞，",
@@ -6173,8 +5751,7 @@
      "py": "nǐ zuì hǎo tí qián yí gè xiǎo shí dào jī chǎng.",
      "vi": "Bạn tốt nhất nên đến sân bay sớm một tiếng.",
      "need": [
-      "h4-0432",
-      "h4-0593"
+      "h3-0020"
      ],
      "parts": [
       "你",
@@ -6187,12 +5764,10 @@
     {
      "id": "zuihao-5",
      "zh": "我忘了带钥匙，只好等妈妈回来。",
-     "py": "wǒ wàng le dài yào shi, zhǐ hǎo děng mā ma huí lai.",
+     "py": "wǒ wàng le dài yào shi, zhǐ hǎo děng mā ma huí lái.",
      "vi": "Tôi quên mang chìa khóa, đành đợi mẹ về.",
      "need": [
-      "h4-0087",
-      "h4-0507",
-      "h4-0570"
+      "h4-0230"
      ],
      "parts": [
       "我",
@@ -6208,7 +5783,7 @@
      "py": "diàn yǐng piào mài wán le, wǒ men zhǐ hǎo huí jiā.",
      "vi": "Vé xem phim bán hết rồi, chúng tôi đành về nhà.",
      "need": [
-      "h4-0570"
+      "h4-0230"
      ],
      "parts": [
       "电影票",
@@ -6232,7 +5807,7 @@
      "py": "zhè běn shū zhí dé kàn.",
      "vi": "Quyển sách này đáng đọc.",
      "need": [
-      "h4-0567"
+      "h4-0120"
      ]
     },
     {
@@ -6240,7 +5815,7 @@
      "py": "zhè ge dì fāng bù zhí dé qù.",
      "vi": "Chỗ này không đáng đi.",
      "need": [
-      "h4-0567"
+      "h4-0120"
      ]
     }
    ],
@@ -6251,8 +5826,7 @@
      "py": "zhè ge wèn tí zhí dé wǒ men rèn zhēn tǎo lùn.",
      "vi": "Vấn đề này đáng để chúng ta thảo luận nghiêm túc.",
      "need": [
-      "h4-0427",
-      "h4-0567"
+      "h4-0120"
      ],
      "parts": [
       "这个问题",
@@ -6267,7 +5841,7 @@
      "py": "nà ge chéng shì hěn zhí dé qù kàn kan.",
      "vi": "Thành phố đó rất đáng đến xem.",
      "need": [
-      "h4-0567"
+      "h4-0120"
      ],
      "parts": [
       "那个城市",
@@ -6282,8 +5856,7 @@
      "py": "tā de jīng yàn zhí dé dà jiā xué xí.",
      "vi": "Kinh nghiệm của anh ấy đáng để mọi người học tập.",
      "need": [
-      "h4-0232",
-      "h4-0567"
+      "h4-0120"
      ],
      "parts": [
       "他的经验",
@@ -6298,8 +5871,7 @@
      "py": "zhè ge diàn yǐng zhí dé zài kàn yí biàn.",
      "vi": "Phim này đáng xem lại một lượt.",
      "need": [
-      "h4-0019",
-      "h4-0567"
+      "h4-0120"
      ],
      "parts": [
       "这个电影",
@@ -6314,7 +5886,7 @@
      "py": "wèi zhè jiàn xiǎo shì shēng qì bù zhí dé.",
      "vi": "Tức giận vì chuyện nhỏ này không đáng.",
      "need": [
-      "h4-0567"
+      "h4-0120"
      ],
      "parts": [
       "为这件小事",
@@ -6329,7 +5901,7 @@
      "py": "tā de huà zhí dé wǒ men xiāng xìn.",
      "vi": "Lời anh ấy đáng để chúng ta tin.",
      "need": [
-      "h4-0567"
+      "h4-0120"
      ],
      "parts": [
       "他的话",

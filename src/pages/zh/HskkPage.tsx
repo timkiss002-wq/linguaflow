@@ -11,8 +11,8 @@ import { Skeleton } from '@/components/ui/skeleton';
 import { HskkHint } from '@/features/hsk/HskkHint';
 import { useDeleteHskkAnswer, useHskBook, useHskkAnswers, useLearntWords, type HskkAnswer } from '@/features/hsk/api';
 import { toUserMessage } from '@/lib/errors';
-import { hanCount, mmss, promptById, PROMPTS, suggest } from '@/lib/hsk/hskk';
-import { LEVELS, levelOf, type HskLevel } from '@/lib/hsk/words';
+import { hanCount, HSKK_LEVELS, mmss, promptById, PROMPTS, suggest, type HskkLevel } from '@/lib/hsk/hskk';
+import { levelOf } from '@/lib/hsk/words';
 import { cn } from '@/lib/utils';
 
 /** HSKK speaking prompts at the learner's HSK level: 1 minute of ideas, 7 minutes to type, saved without grading. */
@@ -21,16 +21,16 @@ export default function HskkPage() {
   const words = useLearntWords();
   const answers = useHskkAnswers();
   const del = useDeleteHskkAnswer();
-  const [picked, setPicked] = useState<HskLevel | null>(null);
+  const [picked, setPicked] = useState<HskkLevel | null>(null);
   const [open, setOpen] = useState<string | null>(null);
   const [removing, setRemoving] = useState<HskkAnswer | null>(null);
 
-  // the level being learnt now = the level of the next new word in the sheet's order
-  const current = useMemo<HskLevel>(() => {
+  // the level being learnt now = the level of the next new word of the road (HSK3: the HSK4 prompts, the easiest there are)
+  const current = useMemo<HskkLevel>(() => {
     if (!book.data || !words.data) return 4;
     const started = new Set(words.data.map((c) => c.word_id));
     const next = book.data.all.find((w) => !started.has(w.id));
-    return next ? levelOf(next.id) : 6;
+    return next && levelOf(next.id) < 5 ? 4 : 5;
   }, [book.data, words.data]);
   const level = picked ?? current;
 
@@ -38,7 +38,7 @@ export default function HskkPage() {
   if (failed) return <ErrorState error={failed} onRetry={() => void Promise.all([words.refetch(), answers.refetch()])} />;
   if (!book.data || !words.data || !answers.data) return <Skeleton className="h-96" />;
 
-  const learned = new Set(words.data.map((c) => book.data.byId.get(c.word_id)?.hz).filter((x): x is string => Boolean(x)));
+  const learned = new Set([...Object.values(book.data.known).flat(), ...words.data.flatMap((c) => book.data.byId.get(c.word_id) ?? [])].map((w) => w.hz));
   const done = new Set(answers.data.map((a) => a.prompt_id));
   const today = suggest(level, learned, done);
   const list = PROMPTS.filter((p) => p.level === level);
@@ -54,10 +54,10 @@ export default function HskkPage() {
       />
 
       <div className="flex gap-1 rounded-lg bg-muted p-1 w-fit" role="tablist">
-        {LEVELS.map((l) => (
+        {HSKK_LEVELS.map((l) => (
           <button key={l} role="tab" aria-selected={level === l} onClick={() => setPicked(l)} className={cn('rounded-md px-3 py-1.5 text-sm font-medium', level === l ? 'bg-card shadow-sm' : 'text-muted-foreground hover:text-foreground')}>
             HSK{l}
-            {l === current && <span className="ml-1 text-xs text-primary">· đang học</span>}
+            {l === current && <span className="ml-1 text-xs text-primary">· hợp với bạn</span>}
           </button>
         ))}
       </div>
@@ -70,7 +70,7 @@ export default function HskkPage() {
               {today.q}
             </p>
             <p className="text-sm text-muted-foreground">
-              {today.qvi} · đã học {today.words.filter((w) => learned.has(w.hz)).length}/{today.words.length} từ gợi ý
+              {today.qvi} · đã biết {today.words.filter((w) => learned.has(w.hz)).length}/{today.words.length} từ gợi ý
             </p>
           </div>
           <Button asChild size="lg">

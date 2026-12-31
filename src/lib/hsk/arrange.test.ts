@@ -1,12 +1,11 @@
 import { beforeEach, describe, expect, it } from 'vitest';
-import hsk4 from '../../../content/zh/hsk4.json';
 import { addDays } from '@/lib/roadmap/plan';
 import { mergeProgress } from '@/lib/sync/merge';
 import type { Json } from '@/types/database';
 import { arrangeToday, choose, insertAt, moreToday, openDay, PER_DAY, placesRight, pointsLearnt, readArrange, recordArrange, rightOrder, scramble } from './arrange';
 import { pointById, pointOfSentence, POINTS, sentenceById, usable } from './grammar';
+import { upTo } from './testing';
 
-const upTo = (n: number) => new Set(hsk4.words.slice(0, n).map((w) => w.id));
 const START = '2026-12-25';
 beforeEach(() => localStorage.clear());
 
@@ -110,7 +109,7 @@ describe('a day', () => {
         k = (k * 1103515245 + 12345) & 0x7fffffff;
         recordArrange(id, k / 0x7fffffff < 0.8, date);
       }
-      known = Math.min(600, known + 20);
+      known = Math.min(680, known + 20);
     }
     expect(new Set(taught).size).toBe(taught.length);
     expect(taught).toHaveLength(POINTS.length);

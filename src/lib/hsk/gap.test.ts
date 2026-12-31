@@ -1,49 +1,44 @@
 import { readFileSync } from 'node:fs';
 import { beforeEach, describe, expect, it } from 'vitest';
+import base from '../../../content/zh/base.json';
 import gapJson from '../../../content/zh/gap.json';
-import hsk4 from '../../../content/zh/hsk4.json';
-import hsk5 from '../../../content/zh/hsk5.json';
-import hsk6 from '../../../content/zh/hsk6.json';
+import syllabus from '../../../content/zh/syllabus.json';
 import general from '../../../content/hsk-words.json';
 import { addDays } from '@/lib/roadmap/plan';
 import { mergeProgress } from '@/lib/sync/merge';
 import type { Json } from '@/types/database';
-import { answersOf, boxOf, choose, gapToday, isOpen, moreToday, openDay, partOf, PARTS, partStats, piecesOf, readGap, recordGap, textOf, type GapItem, type GapStore } from './gap';
-import { makeLexicon, needOf } from './need';
+import { answersOf, boxOf, choose, gapToday, groupStats, isOpen, moreToday, openDay, piecesOf, readGap, recordGap, stageOf, textOf, type GapItem, type GapStore } from './gap';
+import { makeLexicon, needOf, type WordLists } from './need';
+import { book, TAUGHT, upTo } from './testing';
 
 const items = gapJson.items as GapItem[];
-const id = (n: number) => `h4-${String(n).padStart(4, '0')}`;
-const upTo = (n: number) => new Set(hsk4.words.slice(0, n).map((w) => w.id));
-const placeOf = new Map(hsk4.words.map((w, i) => [w.hz, i + 1]));
 const empty: GapStore = { cards: {}, days: {} };
 const byId = new Map(items.map((it) => [it.id, it]));
 
 describe('the sentences', () => {
-  const lex = makeLexicon(general.words as unknown as [string, string, number | null, number | null][], [...hsk4.words, ...hsk5.words, ...hsk6.words]);
+  const lex = makeLexicon({ general: general.words as unknown as WordLists['general'], syllabus: syllabus as unknown as WordLists['syllabus'], base, road: book.all });
 
-  it('use only HSK 1–3 and words of their own and earlier groups; every gap is a word of their own group', () => {
+  it('use only known words and words of the road, and name those of the road that have to be learnt first', () => {
     const broken: string[] = [];
     for (const it of items) {
-      const part = partOf(it.id);
       const between = piecesOf(it).flatMap((p) => (p.t === 'txt' ? [needOf(lex, p.v)] : []));
       const words = [...answersOf(it), ...it.more];
-      const need = [...new Set([...between.flatMap((b) => b.need), ...words.map((w) => id(placeOf.get(w) ?? 9999))])].sort();
+      const need = [...new Set([...between.flatMap((b) => b.need), ...words.flatMap((w) => (lex.basic.has(w) ? [] : [book.idOf.get(w) ?? `? ${w}`]))])].sort();
       if (between.some((b) => b.off.length)) broken.push(`${it.id}: từ ngoài danh sách`);
       if (JSON.stringify(need) !== JSON.stringify(it.need)) broken.push(`${it.id}: need`);
-      if (need.some((n) => n > id(part * 100))) broken.push(`${it.id}: từ của mảng sau`);
-      if (answersOf(it).some((w) => Math.ceil(placeOf.get(w)! / 100) !== part)) broken.push(`${it.id}: ô trống khác mảng`);
+      if (words.some((w) => !book.glosses.has(w))) broken.push(`${it.id}: từ không có nghĩa`);
       if (new Set(words).size !== words.length || it.more.length < 2 || answersOf(it).length < 2) broken.push(`${it.id}: khung từ`);
     }
     expect(broken).toEqual([]);
-  });
-
-  it('practise every one of the 600 words at least twice, with about 100 sentences for each group', () => {
-    const seen = new Map<string, number>();
-    for (const it of items) for (const w of answersOf(it)) seen.set(w, (seen.get(w) ?? 0) + 1);
-    expect(hsk4.words.filter((w) => (seen.get(w.hz) ?? 0) < 2).map((w) => w.hz)).toEqual([]);
-    for (const p of PARTS) expect(items.filter((it) => partOf(it.id) === p).length, `mảng ${p}`).toBeGreaterThanOrEqual(100);
     expect(new Set(items.map((it) => it.id)).size).toBe(items.length);
     expect(new Set(items.map(textOf)).size).toBe(items.length);
+  });
+
+  it('practise every HSK3–4 word of the road, with plenty open from the start and about 100 for each stage', () => {
+    const gaps = new Set(items.flatMap(answersOf));
+    expect(TAUGHT.filter((w) => !gaps.has(w.hz)).map((w) => w.hz)).toEqual([]);
+    expect(items.filter((it) => isOpen(it, new Set())).length).toBeGreaterThan(150);
+    for (const s of book.stages.filter((x) => x.level < 5)) expect(items.filter((it) => stageOf(it, book) === s.n).length, s.title).toBeGreaterThan(90);
   });
 
   it('have a translation and a pinyin syllable for every character', () => {
@@ -80,20 +75,19 @@ describe('the sentences of a day', () => {
   const answer = (ids: string[], date: string, right: (id: string) => boolean) => ids.forEach((x) => recordGap(x, answersOf(byId.get(x)!).map(() => right(x)), date));
 
   it('open with the words learnt, the newest words first, and never use a word that is not learnt', () => {
-    expect(choose(items, new Set(), empty, '2026-12-25')).toEqual([]);
-    for (const n of [100, 120, 140, 333, 600]) {
+    for (const n of [0, 60, 130, 260, 430, 680]) {
       const learnt = upTo(n);
       const ids = choose(items, learnt, empty, '2026-12-25');
       expect(ids).toHaveLength(3);
-      for (const x of ids) {
-        expect(isOpen(byId.get(x)!, learnt), x).toBe(true);
-        expect(partOf(x)).toBe(Math.ceil(n / 100));
-      }
+      const last = (x: string) => byId.get(x)!.need.at(-1) ?? '';
+      const newest = items.filter((it) => isOpen(it, learnt)).map((it) => it.need.at(-1) ?? '').sort().at(-1);
+      for (const x of ids) expect(isOpen(byId.get(x)!, learnt), x).toBe(true);
+      expect(last(ids[0]!)).toBe(newest);
       const words = ids.flatMap((x) => answersOf(byId.get(x)!));
       expect(new Set(words).size).toBe(words.length);
     }
     // 20 more words open more sentences
-    expect(items.filter((it) => isOpen(it, upTo(120))).length).toBeGreaterThan(items.filter((it) => isOpen(it, upTo(100))).length + 10);
+    expect(items.filter((it) => isOpen(it, upTo(240))).length).toBeGreaterThan(items.filter((it) => isOpen(it, upTo(140))).length + 10);
   });
 
   it('are fixed for the day; a wrong one comes back the next day, a right one after 2, 4, 7 … days', () => {
@@ -157,11 +151,11 @@ describe('the sentences of a day', () => {
       for (const x of wrongYesterday) expect(day.ids, date).toContain(x);
       fresh += day.fresh.length;
       answer(day.ids, date, (x) => (x.charCodeAt(4) + i) % 5 !== 0);
-      known = Math.min(600, known + 20);
+      known = Math.min(TAUGHT.length, known + 20);
       date = addDays(date, 1);
     }
     expect(fresh).toBeGreaterThan(300);
-    const stats = partStats(items, upTo(600), readGap(), date);
+    const stats = groupStats(items, book, upTo(book.all.length), readGap(), date);
     expect(stats.reduce((n, s) => n + s.seen, 0)).toBe(fresh);
     expect(stats.every((s) => s.open === s.total && s.seen === s.right + s.wrong)).toBe(true);
   });

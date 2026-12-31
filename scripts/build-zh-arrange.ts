@@ -1,13 +1,13 @@
 /**
  * content/zh/arrange.txt → content/zh/grammar.json ("Ngữ pháp · Sắp xếp câu"). Run: npx vite-node scripts/build-zh-arrange.ts
  *
- * It refuses the file when a sentence uses a word outside HSK 1–3 and the learner's HSK4 list, when another correct order is
- * not made of the same pieces, or when a sentence is written twice. Add new sentences at the end of a point: the place in
+ * It refuses the file when a sentence uses a word that is neither known nor on the road, when another correct order is not made
+ * of the same pieces, or when a sentence is written twice. Add new sentences at the end of a point: the place in
  * the point is the sentence's id, which the learner's progress refers to.
  */
 import fs from 'node:fs';
 import { needOf, segment } from '../src/lib/hsk/need';
-import { hsk4, isHan, lex, pinyinOf, placeOfId } from './zh-lexicon';
+import { isHan, lex, pinyinOf, placeOfId } from './zh-lexicon';
 
 const han = (s: string) => s.replace(/[\s\p{P}]/gu, '');
 /** what the word-by-word reading gets wrong */
@@ -51,7 +51,6 @@ for (const [i, raw] of fs.readFileSync('content/zh/arrange.txt', 'utf8').split('
   seen.add(han(zh));
   const { need, off } = needOf(lex, zh);
   if (off.length) bad(`từ ngoài danh sách: ${off.join(' ')}`);
-  for (const id of need) if (!placeOfId.has(id)) bad(`cần từ HSK5–6: ${[...lex.sheet].find(([, v]) => v === id)?.[0]}`);
   const base = { zh, py: pinyin(zh), vi, ...(need.length ? { need } : {}) };
   if (line.startsWith('= ')) {
     p.examples.push(base);
@@ -73,5 +72,5 @@ if (errors.length) {
   fs.writeFileSync('content/zh/grammar.json', `${JSON.stringify({ $comment, points }, null, 1)}\n`);
 }
 const all = points.flatMap((p) => p.sentences);
-const place = (s: Sentence) => Math.max(0, ...(s.need ?? []).map((id) => placeOfId.get(id) ?? 9999));
-console.log(`${points.length} điểm, ${all.length} câu, mở theo số từ HSK4 đã học:`, [0, 100, 200, 300, 400, 500, hsk4.length].map((n) => `${n}: ${all.filter((s) => place(s) <= n).length} câu / ${points.filter((p) => p.sentences.filter((s) => place(s) <= n).length >= 3).length} điểm`).join(' · '));
+const place = (x: Sentence) => Math.max(0, ...(x.need ?? []).map((id) => placeOfId.get(id)!));
+console.log(`${points.length} điểm, ${all.length} câu, mở theo số từ đã học trên lộ trình:`, [0, 130, 260, 390, 520, 680].map((n) => `${n}: ${all.filter((s) => place(s) <= n).length} câu / ${points.filter((p) => p.sentences.filter((s) => place(s) <= n).length >= 3).length} điểm`).join(' · '));

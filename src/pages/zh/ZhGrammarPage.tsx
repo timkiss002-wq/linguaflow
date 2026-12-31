@@ -9,7 +9,7 @@ import { Skeleton } from '@/components/ui/skeleton';
 import { ResultList } from '@/features/gapfill/ResultList';
 import { useHskBook, useLearntWords } from '@/features/hsk/api';
 import { ArrangeRound } from '@/features/hsk/ArrangeRound';
-import { knownIds } from '@/features/hsk/notebook';
+import { learntIds } from '@/features/hsk/notebook';
 import { PointNote } from '@/features/hsk/PointLesson';
 import { PageBanner } from '@/features/hub/Hub';
 import { arrangeToday, PER_DAY, pointsLearnt, readArrange } from '@/lib/hsk/arrange';
@@ -29,7 +29,7 @@ export default function ZhGrammarPage() {
   if (!book.data || !words.data) return <Skeleton className="h-96" />;
   if (round) return <ArrangeRound sentences={round} onExit={() => setRound(null)} />;
 
-  const learnt = knownIds(book.data, words.data);
+  const learnt = learntIds(words.data);
   const all = POINTS.flatMap((p) => usableOf(p, learnt));
   const start = (list: GrammarSentence[]) => setRound(shuffle(list, Date.now() % 100_000).slice(0, ROUND));
   const store = readArrange();
@@ -47,7 +47,7 @@ export default function ZhGrammarPage() {
         icon={Languages}
         tone="violet"
         title="Ngữ pháp · Sắp xếp câu"
-        description={`Mỗi ngày một điểm ngữ pháp và ${PER_DAY} câu xếp bằng kéo thả, như phần viết của đề HSK. Câu chỉ dùng HSK1–3 và những từ HSK4 bạn đã học; học thêm từ thì mở thêm câu.`}
+        description={`Mỗi ngày một điểm ngữ pháp và ${PER_DAY} câu xếp bằng kéo thả, như phần viết của đề HSK. Câu chỉ dùng từ bạn đã biết và những từ đã học trong Sổ từ; học thêm từ thì mở thêm câu.`}
         aside={`Đã học ${done.size}/${POINTS.length} điểm · ${all.length} câu đang mở`}
       />
       <div className="flex flex-wrap gap-2">

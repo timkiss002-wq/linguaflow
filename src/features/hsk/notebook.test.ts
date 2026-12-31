@@ -3,17 +3,16 @@ import type { VocabWord } from '@/features/vocabulary/api';
 import { buildReviewQueue, isNewCard } from '@/features/review/queue';
 import { DEFAULT_HSK_SETTINGS, unlockMore } from '@/lib/hsk/plan';
 import { schedule } from '@/lib/srs/sm2';
-import { makeBook, seededIds, withTypes, type HskWord } from '@/lib/hsk/words';
-import hsk4 from '../../../content/zh/hsk4.json';
-import hsk5 from '../../../content/zh/hsk5.json';
-import hsk6 from '../../../content/zh/hsk6.json';
-import types from '../../../content/zh/pos.json';
-import { learntWords, nextWords, planMove, seedNotebook, toNotebookRow, toNotebookRows, zhTerms, zhToday, type NotebookInsert, type OldCard, type OldInput } from './notebook';
+import { book } from '@/lib/hsk/testing';
+import oldJson from '../../../content/zh/old.json';
+import { answeredWords, knownRows, learntWords, nextWords, planMove, toNotebookRow, toNotebookRows, zhTerms, zhToday, type NotebookInsert, type OldCard, type OldInput, type OldList } from './notebook';
 
-const list = withTypes([...hsk4.words, ...hsk5.words, ...hsk6.words] as HskWord[], types as Record<string, string>);
-const book = makeBook(list);
 const now = new Date('2026-12-24T10:00:00');
-const word = (id: string) => book.byId.get(id)!;
+/** the n-th word of the road */
+const word = (n: number) => book.all[n - 1]!;
+/** the list the site had before HSK 3.0; its ids are those of the old progress */
+const old = oldJson as unknown as OldList;
+const oldTerm = (id: string) => old[id[1] as keyof OldList][Number(id.slice(3)) - 1]![0];
 
 /** A row of the notebook as the database returns it. */
 let n = 0;
@@ -52,83 +51,91 @@ const card = (word_id: string, over: Partial<OldCard> = {}): OldCard => ({
 });
 const input = (word_id: string, over: Partial<OldInput> = {}): OldInput => ({ word_id, input: '', correct: false, typing_level: 0, typing_streak: 0, last_typed_at: null, ...over });
 
-describe('a word of the list in the notebook', () => {
+describe('a word of the road in the notebook', () => {
   it('keeps the level as topic, its type, pinyin, meaning and example sentences', () => {
-    expect(toNotebookRow(word('h4-0001'))).toEqual({
-      term: '爱情',
-      meaning_vi: word('h4-0001').vi,
+    const w = book.byId.get(book.idOf.get('父母')!)!;
+    expect(toNotebookRow(w)).toEqual({
+      term: '父母',
+      meaning_vi: 'bố mẹ',
       topic: 'HSK4',
       part_of_speech: 'noun',
-      reading: 'ài qíng',
-      context_sentence: word('h4-0001').ex[0]!.zh,
-      examples: [word('h4-0001').ex[1]!.zh],
+      reading: 'fù mǔ',
+      context_sentence: w.ex[0]!.zh,
+      examples: [w.ex[1]!.zh],
     });
-    expect(toNotebookRow(word('h5-0001'))).toMatchObject({ topic: 'HSK5', context_sentence: null, examples: [] });
+    expect(toNotebookRow(book.byId.get('h3-0001')!)).toMatchObject({ topic: 'HSK3' });
+    expect(toNotebookRow(book.byId.get('h5-0001')!)).toMatchObject({ topic: 'HSK5', context_sentence: null, examples: [] });
   });
 
-  it('fits the limits of the notebook table, for all 4,408 entries', () => {
+  it('fits the limits of the notebook table, for every word', () => {
     const POS = ['noun', 'verb', 'adj', 'adv', 'idiom', 'phrase', 'other'];
-    for (const w of list) {
+    for (const w of book.all) {
       const r = toNotebookRow(w);
       expect(r.term.length <= 100 && r.meaning_vi!.length <= 500 && r.examples.length <= 5 && (r.context_sentence?.length ?? 0) <= 1000 && POS.includes(r.part_of_speech!), w.id).toBe(true);
     }
   });
 
-  it('is added in the order of the sheet', () => {
-    const at = toNotebookRows([word('h4-0101'), word('h4-0102'), word('h4-0103')], now).map((r) => r.created_at!);
+  it('is added in the order of the road', () => {
+    const at = toNotebookRows([word(1), word(2), word(3)], now).map((r) => r.created_at!);
     expect([...at].sort()).toEqual(at);
     expect(new Set(at).size).toBe(3);
+  });
+
+  it('can also be one the learner knew before and wants to learn again', () => {
+    const [w] = book.known[4];
+    expect(knownRows([w!], 4)).toEqual([{ term: w!.hz, meaning_vi: w!.vi, reading: w!.py, topic: 'HSK4', part_of_speech: null, context_sentence: null, examples: [] }]);
   });
 });
 
 describe('next words', () => {
-  it('follow the sheet, skip what is in the notebook and take a word of two levels once', () => {
-    expect(nextWords(book, new Set(), 3).map((w) => w.id)).toEqual(['h4-0001', 'h4-0002', 'h4-0003']);
-    expect(nextWords(book, new Set([word('h4-0001').hz, word('h4-0003').hz]), 2).map((w) => w.id)).toEqual(['h4-0002', 'h4-0004']);
-    const all = nextWords(book, new Set(), Infinity);
-    expect(all).toHaveLength(book.idsOf.size);
-    expect(new Set(all.map((w) => w.hz)).size).toBe(all.length);
+  it('follow the road and skip what is in the notebook', () => {
+    expect(nextWords(book, new Set(), 3)).toEqual([word(1), word(2), word(3)]);
+    expect(nextWords(book, new Set([word(1).hz, word(3).hz]), 2)).toEqual([word(2), word(4)]);
+    expect(nextWords(book, new Set(), Infinity)).toEqual(book.all);
   });
 });
 
 describe('learnt words', () => {
-  it('are the answered ones, counted at every level that lists them', () => {
-    const twice = [...book.idsOf].find(([, ids]) => ids.length === 2)!;
-    const words = [row({ term: twice[0], repetitions: 1, last_reviewed_at: now.toISOString(), status: 'learning' }), row({ term: word('h4-0002').hz }), row({ term: '不在表里', repetitions: 2 }), row({ term: 'again', repetitions: 2 }, 'en')];
-    expect(learntWords(book, words).map((w) => w.word_id)).toEqual(twice[1]);
+  it('are the answered ones; words that are not on the road count in the notebook only', () => {
+    const words = [
+      row({ term: word(5).hz, repetitions: 1, last_reviewed_at: now.toISOString(), status: 'learning' }),
+      row({ term: word(2).hz }),
+      row({ term: '不在表里', repetitions: 2, lapses: 1 }),
+      row({ term: 'again', repetitions: 2 }, 'en'),
+    ];
+    expect(learntWords(book, words).map((w) => w.word_id)).toEqual([word(5).id]);
+    expect(answeredWords(words).map((w) => w.term)).toEqual([word(5).hz, '不在表里']);
   });
 });
 
 describe('today', () => {
   const settings = DEFAULT_HSK_SETTINGS;
-  it('starts with 20 words of the first hundred to review and 20 new words after them', () => {
-    const notebook = seedNotebook(seededIds(book).map(word), now).map((r) => row(r));
-    expect(notebook).toHaveLength(100);
-    expect(notebook.some(isNewCard)).toBe(false);
-    const t = zhToday(book, notebook, new Set(), settings, now);
-    expect(t).toMatchObject({ due: 20, newAllowed: 20, newDone: 0, newLeft: 20, reviewedToday: 0, listDone: false });
-    expect(t.toAdd[0]!.id).toBe('h4-0101');
+  it('goes on with the road where the notebook is, whatever was learnt from the old list', () => {
+    // the first 140 words of the old list, as learnt before the road changed
+    const learnt = old['4'].slice(0, 140).map(([term]) => row({ term, repetitions: 3, interval_days: 6, status: 'reviewing', last_reviewed_at: '2026-12-20T03:00:00.000Z', due_at: '2026-12-26T03:00:00.000Z' }));
+    const t = zhToday(book, learnt, new Set(), settings, now);
+    expect(t).toMatchObject({ due: 0, newAllowed: 20, newDone: 0, newLeft: 20, reviewedToday: 0, listDone: false });
+    // none of them is taught again
+    expect(t.toAdd).toEqual(book.all.slice(0, 20));
     expect(t.next).toEqual(t.toAdd.map((w) => w.hz));
-    // the next day another 20
-    expect(zhToday(book, notebook, new Set(), settings, new Date('2026-12-25T10:00:00')).due).toBe(40);
   });
 
-  it('takes the words already waiting in the notebook first, then the next of the list', () => {
-    const waiting = toNotebookRows([word('h4-0101'), word('h4-0102')], now).map((r) => row({ ...r, created_at: r.created_at! }));
+  it('takes the words already waiting in the notebook first, then the next of the road', () => {
+    const waiting = toNotebookRows([word(101), word(102)], now).map((r) => row({ ...r, created_at: r.created_at! }));
     const own = row({ term: '我的词', created_at: '2026-12-02T00:00:00.000Z' });
     const t = zhToday(book, [...waiting, own], new Set(), { ...settings, daily_new: 5 }, now);
-    expect(t.next).toEqual(['我的词', word('h4-0101').hz, word('h4-0102').hz, word('h4-0001').hz, word('h4-0002').hz]);
-    expect(t.toAdd.map((w) => w.id)).toEqual(['h4-0001', 'h4-0002']);
+    expect(t.next).toEqual(['我的词', word(101).hz, word(102).hz, word(1).hz, word(2).hz]);
+    expect(t.toAdd).toEqual([word(1), word(2)]);
     expect(t.newLeft).toBe(5);
   });
 
   it('is done after the daily goal; unlocking opens one more day of words', () => {
-    const done = toNotebookRows(list.slice(0, 20), now).map((r) => row({ ...r, created_at: r.created_at!, repetitions: 1, interval_days: 1, last_reviewed_at: now.toISOString(), due_at: '2026-12-25T10:00:00.000Z' }));
+    const done = toNotebookRows(book.all.slice(0, 20), now).map((r) => row({ ...r, created_at: r.created_at!, repetitions: 1, interval_days: 1, last_reviewed_at: now.toISOString(), due_at: '2026-12-25T10:00:00.000Z' }));
     const today = new Set(done.map((w) => w.id));
     expect(zhToday(book, done, today, settings, now)).toMatchObject({ due: 0, newDone: 20, newLeft: 0, next: [], toAdd: [], reviewedToday: 20 });
     const more = zhToday(book, done, today, unlockMore(settings, now), now);
     expect(more).toMatchObject({ newAllowed: 40, newLeft: 20 });
-    expect(more.next[0]).toBe(word('h4-0021').hz);
+    expect(more.next[0]).toBe(word(21).hz);
   });
 
   it('leaves English words out', () => {
@@ -138,14 +145,14 @@ describe('today', () => {
 });
 
 describe('moving the progress of the old word list', () => {
-  const insert = (cards: OldCard[], inputs: OldInput[] = [], notebook: VocabWord[] = []) => planMove(book, cards, inputs, notebook, now);
+  const insert = (cards: OldCard[], inputs: OldInput[] = [], notebook: VocabWord[] = []) => planMove(old, cards, inputs, notebook, now);
 
   it('brings every learnt word over with its review dates, typing level and Check', () => {
-    const plan = insert([card('h4-0120')], [input('h4-0120', { input: word('h4-0120').hz, correct: true, typing_level: 3, typing_streak: 2, last_typed_at: '2026-12-21T03:00:00.000Z' })]);
+    const plan = insert([card('h4-0120')], [input('h4-0120', { input: oldTerm('h4-0120'), correct: true, typing_level: 3, typing_streak: 2, last_typed_at: '2026-12-21T03:00:00.000Z' })]);
     expect(plan.update).toEqual([]);
     expect(plan.insert).toHaveLength(1);
     expect(plan.insert[0]).toMatchObject({
-      term: word('h4-0120').hz,
+      term: oldTerm('h4-0120'),
       topic: 'HSK4',
       status: 'reviewing',
       interval_days: 6,
@@ -157,7 +164,7 @@ describe('moving the progress of the old word list', () => {
       typing_level: 3,
       typing_streak: 2,
       last_typed_at: '2026-12-21T03:00:00.000Z',
-      review_input: word('h4-0120').hz,
+      review_input: oldTerm('h4-0120'),
       review_correct: true,
     });
     expect(new Date(plan.insert[0]!.created_at!).toLocaleDateString('en-CA')).toBe('2026-12-10');
@@ -170,7 +177,7 @@ describe('moving the progress of the old word list', () => {
   });
 
   it('never turns the first hundred words into new words, answered or not', () => {
-    const seeds = seededIds(book).map((id, i) => card(id, { source: 'seed', status: 'learning', interval_days: 0, ease_factor: 2.5, repetitions: 0, lapses: 0, learned_on: '2026-12-06', due_at: `2026-12-${10 + Math.floor(i / 20)}T00:00:00.000Z`, last_reviewed_at: null }));
+    const seeds = old['4'].slice(0, 100).map((_, i) => card(`h4-${String(i + 1).padStart(4, '0')}`, { source: 'seed', status: 'learning', interval_days: 0, ease_factor: 2.5, repetitions: 0, lapses: 0, learned_on: '2026-12-06', due_at: `2026-12-${10 + Math.floor(i / 20)}T00:00:00.000Z`, last_reviewed_at: null }));
     const moved = insert(seeds).insert.map((r) => row(r));
     expect(moved).toHaveLength(100);
     expect(moved.some(isNewCard)).toBe(false);
@@ -181,8 +188,10 @@ describe('moving the progress of the old word list', () => {
   });
 
   it('keeps one row for a word listed at two levels: the one reviewed last', () => {
-    const [hz, ids] = [...book.idsOf].find(([, x]) => x.length === 2)!;
-    const plan = insert([card(ids[0]!, { last_reviewed_at: '2026-12-22T03:00:00.000Z', repetitions: 5 }), card(ids[1]!, { repetitions: 1 })]);
+    const in6 = new Map(old['6'].map(([hz], i) => [hz, `h6-${String(i + 1).padStart(4, '0')}`]));
+    const at = old['5'].findIndex(([x]) => in6.has(x));
+    const hz = old['5'][at]![0];
+    const plan = insert([card(`h5-${String(at + 1).padStart(4, '0')}`, { last_reviewed_at: '2026-12-22T03:00:00.000Z', repetitions: 5 }), card(in6.get(hz)!, { repetitions: 1 })]);
     expect(plan.insert.map((r) => [r.term, r.repetitions])).toEqual([[hz, 5]]);
   });
 
@@ -205,7 +214,7 @@ describe('moving the progress of the old word list', () => {
   });
 
   it('adds progress to a Chinese word the learner had saved before, and leaves an English one alone', () => {
-    const hz = word('h4-0120').hz;
+    const hz = oldTerm('h4-0120');
     const mine = row({ term: hz, meaning_vi: 'nghĩa của tôi' });
     const plan = insert([card('h4-0120')], [], [mine, row({ term: hz }, 'en')]);
     expect(plan.insert).toEqual([]);
@@ -217,17 +226,20 @@ describe('moving the progress of the old word list', () => {
     const today = { learned_on: '2026-12-24', repetitions: 1, interval_days: 1, ease_factor: 2.5, last_reviewed_at: '2026-12-24T01:00:00.000Z' };
     const plan = insert([card('h4-0121', today), card('h4-0122', { ...today, ease_factor: 2.35 }), card('h4-0123', { ...today, repetitions: 0, interval_days: 0.01, ease_factor: 2.3 }), card('h4-0001', { ...today, source: 'seed' }), card('h4-0120')]);
     expect([...plan.learntToday].map(([hz, r]) => [hz, r.rating, r.prev_interval_days])).toEqual([
-      [word('h4-0121').hz, 'good', 0],
-      [word('h4-0122').hz, 'hard', 0],
-      [word('h4-0123').hz, 'again', 0],
+      [oldTerm('h4-0121'), 'good', 0],
+      [oldTerm('h4-0122'), 'hard', 0],
+      [oldTerm('h4-0123'), 'again', 0],
     ]);
   });
 
-  it('counts the same words as learnt as before', () => {
-    const cards = ['h4-0001', 'h4-0120', 'h5-0003'].map((id) => card(id));
-    const notebook = insert(cards).insert.map((r) => row(r));
-    const ids = learntWords(book, notebook).map((w) => w.word_id);
-    for (const c of cards) expect(ids).toContain(c.word_id);
-    expect(zhTerms(notebook).size).toBe(3);
+  it('knows the old ids by the old list, not by the road', () => {
+    const plan = insert(['h4-0001', 'h4-0120', 'h5-0003', 'h6-0001'].map((id) => card(id)));
+    expect(plan.insert.map((r) => [r.term, r.topic])).toEqual([
+      ['爱情', 'HSK4'],
+      [oldTerm('h4-0120'), 'HSK4'],
+      [oldTerm('h5-0003'), 'HSK5'],
+      [oldTerm('h6-0001'), 'HSK6'],
+    ]);
+    expect(zhTerms(plan.insert.map((r) => row(r))).size).toBe(4);
   });
 });

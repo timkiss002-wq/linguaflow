@@ -1,14 +1,15 @@
 import { POINTS, type GrammarPoint } from './grammar';
 import { BATCH } from './plan';
-import { indexOf, levelOf, SEEDED, type HskBook } from './words';
+import type { HskBook, HskLevel, Lesson } from './words';
 
 /**
- * The road through HSK4: the words after the first {@link SEEDED} in the learner's sheet, 20 a day (two rounds of 10),
- * with a review round before them and one grammar point after them — four parts of 15 minutes, one hour a day.
- * Days are numbered, not dated: a day is done when its words are learnt, so the road follows the learner.
+ * The road to HSK5: two lessons (20 words) a day, with a review round before them and one grammar point after them — four parts
+ * of 15 minutes, one hour a day. Days are numbered, not dated: a day is done when its words are learnt, so the road follows the
+ * learner.
  */
 export const PART_MINUTES = 15;
-export const DAILY_NEW = BATCH * 2;
+export const DAILY_LESSONS = 2;
+export const DAILY_NEW = BATCH * DAILY_LESSONS;
 
 export type RoadPartId = 'review' | 'new1' | 'new2' | 'grammar';
 export interface RoadPart {
@@ -21,35 +22,33 @@ export interface RoadPart {
 }
 export interface RoadDay {
   n: number;
-  /** HSK4 word positions, 1-based, both included */
-  from: number;
-  to: number;
+  /** the level of its first lesson */
+  level: HskLevel;
+  lessons: Lesson[];
   point: GrammarPoint;
   parts: RoadPart[];
 }
 
-const idOf = (pos: number) => `h4-${String(pos).padStart(4, '0')}`;
-
-export function hsk4Road(book: HskBook): RoadDay[] {
-  const total = book.count[4];
+export function roadOf(book: HskBook): RoadDay[] {
   const days: RoadDay[] = [];
-  for (let from = SEEDED + 1, n = 1; from <= total; from += DAILY_NEW, n += 1) {
-    const to = Math.min(total, from + DAILY_NEW - 1);
-    const mid = Math.min(to, from + BATCH - 1);
-    const range = (a: number, b: number) => Array.from({ length: Math.max(0, b - a + 1) }, (_, i) => idOf(a + i));
-    const show = (ids: string[]) => ids.map((id) => book.byId.get(id)?.hz ?? '').join('、');
+  for (let i = 0; i < book.lessons.length; i += DAILY_LESSONS) {
+    const lessons = book.lessons.slice(i, i + DAILY_LESSONS);
+    const n = days.length + 1;
     const point = POINTS[(n - 1) % POINTS.length]!;
-    const first = range(from, mid);
-    const second = range(mid + 1, to);
     days.push({
       n,
-      from,
-      to,
+      level: lessons[0]!.level,
+      lessons,
       point,
       parts: [
         { id: 'review', title: 'Ôn từ đến hạn', detail: `1 lượt ${BATCH} từ: chọn nghĩa → đọc hiểu → dịch sang từ`, to: '/zh/on-tap', words: [] },
-        { id: 'new1', title: `Từ mới ${from}–${mid}`, detail: show(first), to: '/zh/on-tap', words: first },
-        ...(second.length ? [{ id: 'new2' as const, title: `Từ mới ${mid + 1}–${to}`, detail: show(second), to: '/zh/on-tap', words: second }] : []),
+        ...lessons.map((l, k) => ({
+          id: k ? ('new2' as const) : ('new1' as const),
+          title: `Bài ${l.n}: ${l.topic}`,
+          detail: l.words.map((w) => w.hz).join('、'),
+          to: '/zh/on-tap',
+          words: l.words.map((w) => w.id),
+        })),
         { id: 'grammar', title: `Ngữ pháp: ${point.title}`, detail: point.pattern, to: '/zh/ngu-phap', words: [] },
       ],
     });
@@ -61,4 +60,3 @@ export function hsk4Road(book: HskBook): RoadDay[] {
 export const partDone = (p: RoadPart, started: Set<string>) => p.words.length > 0 && p.words.every((id) => started.has(id));
 /** A day counts as done when all of its words are started. */
 export const dayDone = (d: RoadDay, started: Set<string>) => d.parts.filter((p) => p.words.length).every((p) => partDone(p, started));
-export const hsk4Started = (started: Set<string>) => [...started].filter((id) => levelOf(id) === 4 && indexOf(id) > SEEDED).length;

@@ -8,7 +8,7 @@ import { Progress } from '@/components/ui/progress';
 import { Skeleton } from '@/components/ui/skeleton';
 import { useHskBook, useLearntWords } from '@/features/hsk/api';
 import { ArrangeSentence } from '@/features/hsk/ArrangeSentence';
-import { knownIds } from '@/features/hsk/notebook';
+import { learntIds } from '@/features/hsk/notebook';
 import { PointLesson } from '@/features/hsk/PointLesson';
 import { NOTEBOOK_PATHS } from '@/features/study/context';
 import { choose, moreToday, openDay, PER_DAY, readArrange, recordArrange, TOO_MANY_WRONG, type ArrangeDay } from '@/lib/hsk/arrange';
@@ -30,7 +30,7 @@ export default function ZhArrangeDayPage() {
         <details className="mt-1 text-sm text-muted-foreground">
           <summary className="w-fit cursor-pointer font-medium text-primary hover:underline">Cách làm bài này</summary>
           <div className="mt-1.5 max-w-3xl leading-relaxed">
-            Đọc ngữ pháp của hôm nay, rồi kéo các mảnh thành câu đúng như phần viết của đề HSK. Câu chỉ có từ HSK1–3 và những từ HSK4 bạn đã học. Xếp sai thì xếp lại cho đúng mới sang câu tiếp. Mỗi ngày {PER_DAY} câu: câu của điểm mới, kèm tối đa 2 câu ôn. Câu sai quay lại ngay hôm sau, câu đúng quay
+            Đọc ngữ pháp của hôm nay, rồi kéo các mảnh thành câu đúng như phần viết của đề HSK. Câu chỉ có từ bạn đã biết và những từ đã học trong Sổ từ. Xếp sai thì xếp lại cho đúng mới sang câu tiếp. Mỗi ngày {PER_DAY} câu: câu của điểm mới, kèm tối đa 2 câu ôn. Câu sai quay lại ngay hôm sau, câu đúng quay
             lại sau 2, 4, 7, 15, 30 ngày; khi dồn từ {TOO_MANY_WRONG} câu sai thì hôm đó chỉ ôn, không học điểm mới.{' '}
             <Link to="/zh/ngu-phap" className="underline underline-offset-2">
               Xem tất cả ngữ pháp
@@ -38,7 +38,7 @@ export default function ZhArrangeDayPage() {
           </div>
         </details>
       </header>
-      {words.error ? <ErrorState error={words.error} onRetry={() => void words.refetch()} /> : book.data && words.data ? <Run learnt={knownIds(book.data, words.data)} date={date} /> : <Skeleton className="h-96" />}
+      {words.error ? <ErrorState error={words.error} onRetry={() => void words.refetch()} /> : book.data && words.data ? <Run learnt={learntIds(words.data)} date={date} /> : <Skeleton className="h-96" />}
     </div>
   );
 }
@@ -62,7 +62,7 @@ function Run({ learnt, date }: { learnt: Set<string>; date: string }) {
       <EmptyState
         icon={CheckCircle2}
         title="Chưa có câu nào mở"
-        description="Câu mở dần theo những từ HSK4 bạn đã học trong Sổ từ."
+        description="Câu mở dần theo những từ bạn đã học trong Sổ từ."
         action={
           <Button asChild variant="outline">
             <Link to={NOTEBOOK_PATHS.zh.review}>Học từ mới</Link>

@@ -46,8 +46,11 @@ export type LearntWord = Pick<HskCard, 'word_id' | 'status' | 'lapses'>;
 
 export interface LevelProgress {
   level: HskLevel;
+  /** words of the exam at this level (level 3: HSK 1–3 together) */
   total: number;
-  /** started (learning or reviewed) */
+  /** known before the road, not taught */
+  known: number;
+  /** learnt here (learning or reviewed) */
   started: number;
   /** interval ≥ 21 days */
   mastered: number;
@@ -56,7 +59,9 @@ export interface LevelProgress {
 export function progress(book: HskBook, cards: LearntWord[]): LevelProgress[] {
   return LEVELS.map((level) => {
     const mine = cards.filter((c) => levelOf(c.word_id) === level);
-    return { level, total: book.count[level], started: mine.length, mastered: mine.filter((c) => c.status === 'mastered').length };
+    const known = book.known[level].length;
+    const toLearn = book.all.filter((w) => levelOf(w.id) === level).length;
+    return { level, total: known + toLearn, known, started: mine.length, mastered: mine.filter((c) => c.status === 'mastered').length };
   });
 }
 

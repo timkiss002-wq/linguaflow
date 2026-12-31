@@ -2,10 +2,9 @@ import { describe, expect, it } from 'vitest';
 import { clock, hanCount, mmss, PROMPTS, suggest } from './hskk';
 
 describe('HSKK prompts', () => {
-  it('has prompts for HSK4, 5 and 6, each with a plan, ideas and sheet words', () => {
+  it('has prompts for HSK4 and 5, each with a plan, ideas and words to use', () => {
     expect(PROMPTS.filter((p) => p.level === 4)).toHaveLength(30);
     expect(PROMPTS.filter((p) => p.level === 5)).toHaveLength(15);
-    expect(PROMPTS.filter((p) => p.level === 6)).toHaveLength(10);
     expect(new Set(PROMPTS.map((p) => p.id)).size).toBe(PROMPTS.length);
     for (const p of PROMPTS) {
       expect(p.steps.length, p.id).toBeGreaterThanOrEqual(3);
