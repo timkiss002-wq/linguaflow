@@ -5,7 +5,7 @@ import { sentencesOf } from './sentences';
 import { dueIds, peekSet, readStore } from '@/lib/gapfill';
 import { inExam } from '@/lib/exam/schedule';
 import { lessonDone } from '@/lib/grammar-ways';
-import { listeningDone } from '@/lib/listening';
+import { listeningDone } from '@/lib/listening/store';
 
 /**
  * What is done on the path. Ticks and retest results are kept in this browser (like the grammar and Passage 3

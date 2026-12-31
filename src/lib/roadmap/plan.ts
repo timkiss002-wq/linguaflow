@@ -478,7 +478,7 @@ function build(): Day[] {
           title: weekend ? 'Luyện nghe · nghe lại đoạn sai' : 'Luyện nghe IELTS',
           detail: weekend
             ? 'Chỉ có bài khi còn đoạn nghe trả lời sai. Không còn đoạn nào thì việc này tự xong.'
-            : 'Nửa bài chia thành 5 đoạn ngắn: nghe một đoạn, chọn hoặc điền đáp án, rồi xem lời thoại.',
+            : 'Nửa bài có 5 câu hỏi theo kiểu đề IELTS: nghe từng đoạn ngắn, trả lời, rồi xem lời thoại và chỗ gài bẫy.',
           minutes: weekend ? 5 : 15,
           href: `/luyen-nghe/${date}`,
         });

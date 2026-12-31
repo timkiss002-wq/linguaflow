@@ -3,8 +3,16 @@ import { Link } from 'react-router-dom';
 import { PageHeader } from '@/components/PageHeader';
 import { Button } from '@/components/ui/button';
 import { ListenPicture } from '@/features/listening/ListenPicture';
-import { LESSONS, PART_NAME, SESSIONS, listeningDone, readStore, sessionState, wrongIds } from '@/lib/listening';
+import { KIND_NAME, LESSONS, PART_NAME, SESSIONS, TRAPS, listeningDone, readStore, sessionState, trapStats, wrongIds, type Lesson } from '@/lib/listening';
 import { todayKey } from '@/lib/roadmap/plan';
+
+/** What the test asks in each part. */
+const PARTS: { part: Lesson['part']; asks: string }[] = [
+  { part: 1, asks: 'Hai người nói chuyện, bạn điền biểu mẫu hoặc ghi chú. Hay gài tên đánh vần và con số bị sửa lại.' },
+  { part: 2, asks: 'Một người nói. Có chọn đáp án, nối thông tin và tìm chỗ trên bản đồ.' },
+  { part: 3, asks: 'Hai sinh viên bàn bài. Phải nghe ra họ chốt điều gì sau khi nhắc nhiều ý.' },
+  { part: 4, asks: 'Một bài giảng. Bạn điền ghi chú, mỗi chỗ một từ, băng nói liền không nghỉ.' },
+];
 
 /** Other sites, opened there: their recordings are theirs. */
 const OUTSIDE = [
@@ -14,12 +22,13 @@ const OUTSIDE = [
   { name: 'British Council · nghe B1', what: '12 bài hội thoại và phỏng vấn, dễ hơn đề thi.', url: 'https://learnenglish.britishcouncil.org/free-resources/listening/b1' },
 ];
 
-/** /luyen-nghe — today's listening, every lesson, and where to find more. */
+/** /luyen-nghe — today's listening, every lesson by part, and where to find more. */
 export default function ListeningPage() {
   const store = readStore();
   const today = todayKey();
   const done = Boolean(store.days[today]) && listeningDone(today, today);
   const wrong = wrongIds(store).length;
+  const trap = trapStats(store)[0];
   return (
     <>
       <PageHeader
@@ -34,35 +43,44 @@ export default function ListeningPage() {
         }
       />
       <div className="space-y-8">
-        <ul className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-          {[...LESSONS]
-            .sort((a, b) => a.part - b.part)
-            .map((l) => (
-              <li key={l.id} className="flex flex-col overflow-hidden rounded-2xl border bg-card shadow-soft">
-                <ListenPicture lesson={l} speaker={null} className="h-44" />
-                <div className="flex-1 space-y-1 p-4">
-                  <p className="text-sm font-medium text-primary">
-                    Part {l.part} · {PART_NAME[l.part]}
-                  </p>
-                  <h2 className="font-semibold">{l.title}</h2>
-                  <p className="text-sm text-muted-foreground">{l.intro}</p>
-                </div>
-                <div className="grid grid-cols-2 divide-x border-t text-sm">
-                  {SESSIONS.filter((s) => s.lesson.id === l.id).map((s) => {
-                    const st = sessionState(store, s);
-                    return (
-                      <Link key={s.id} to={`/luyen-nghe/bai/${s.id}`} aria-label={`${l.title}, nửa ${s.half}`} className="px-4 py-2.5 hover:bg-accent/60">
-                        <span className="flex items-center gap-1 font-medium">
-                          Nửa {s.half} {st.right === st.total && <CheckCircle2 className="size-3.5 text-success" aria-hidden />}
-                        </span>
-                        <span className="text-muted-foreground">{st.heard ? `đúng ${st.right}/${st.total}` : 'chưa nghe'}</span>
-                      </Link>
-                    );
-                  })}
-                </div>
-              </li>
-            ))}
-        </ul>
+        {trap && (
+          <p className="rounded-xl border border-destructive/25 bg-destructive/5 px-4 py-3">
+            <b className="font-semibold">Bẫy bạn hay mắc nhất: {TRAPS[trap.kind].name.toLowerCase()}</b> (sai {trap.wrong}/{trap.total} đoạn). {TRAPS[trap.kind].tip}
+          </p>
+        )}
+        {PARTS.map(({ part, asks }) => (
+          <section key={part} aria-labelledby={`part-${part}`}>
+            <h2 id={`part-${part}`} className="text-lg font-semibold">
+              Part {part} · {PART_NAME[part]}
+            </h2>
+            <p className="mb-3 text-sm text-muted-foreground">{asks}</p>
+            <ul className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+              {LESSONS.filter((l) => l.part === part).map((l) => (
+                <li key={l.id} className="flex flex-col overflow-hidden rounded-2xl border bg-card shadow-soft">
+                  <ListenPicture lesson={l} speaker={null} className="h-36" />
+                  <div className="flex-1 space-y-1 p-4">
+                    <h3 className="font-semibold leading-snug">{l.title}</h3>
+                    <p className="text-sm text-muted-foreground">{l.intro}</p>
+                  </div>
+                  <div className="grid grid-cols-2 divide-x border-t text-sm">
+                    {SESSIONS.filter((s) => s.lesson.id === l.id).map((s) => {
+                      const st = sessionState(store, s);
+                      return (
+                        <Link key={s.id} to={`/luyen-nghe/bai/${s.id}`} aria-label={`${l.title}, nửa ${s.half}: ${KIND_NAME[s.paper.kind]}`} className="px-3 py-2.5 hover:bg-accent/60">
+                          <span className="flex items-center gap-1 font-medium">
+                            Nửa {s.half} {st.right === st.total && <CheckCircle2 className="size-3.5 text-success" aria-hidden />}
+                          </span>
+                          <span className="block text-xs text-muted-foreground">{KIND_NAME[s.paper.kind]}</span>
+                          <span className="block text-xs text-muted-foreground">{st.heard ? `đúng ${st.right}/${st.total}` : 'chưa nghe'}</span>
+                        </Link>
+                      );
+                    })}
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
         <section aria-labelledby="outside">
           <h2 id="outside" className="text-lg font-semibold">
             Nghe thêm ở trang khác

@@ -4,7 +4,7 @@ import { Link, Navigate, useParams } from 'react-router-dom';
 import { EmptyState } from '@/components/EmptyState';
 import { Button } from '@/components/ui/button';
 import { ListenRun, WholeTalk } from '@/features/listening/ListenRun';
-import { isAnswered, openDay, readStore, record, segmentsOf, sessionById, type Segment } from '@/lib/listening';
+import { TRAPS, answerText, isAnswered, numbersOf, openDay, readStore, record, segmentsOf, sessionById, type Segment } from '@/lib/listening';
 import { todayKey } from '@/lib/roadmap/plan';
 import { refreshRoadmap } from '@/lib/roadmap/progress';
 
@@ -31,9 +31,8 @@ function Day({ date }: { date: string }) {
 function Lesson({ segments, left, date }: { segments: Segment[]; left: Segment[]; date: string }) {
   const [over, setOver] = useState(left.length === 0);
   const main = segments.at(-1);
-  const again = main ? left.filter((g) => g.lesson !== main.lesson).length : 0;
   return (
-    <div className="mx-auto max-w-5xl space-y-5">
+    <div className="mx-auto max-w-6xl space-y-5">
       <Link to="/luyen-nghe" className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground hover:underline">
         <ArrowLeft className="size-3.5" aria-hidden /> Listening
       </Link>
@@ -54,8 +53,6 @@ function Lesson({ segments, left, date }: { segments: Segment[]; left: Segment[]
       ) : (
         <ListenRun
           segments={left}
-          title={main.lesson.title}
-          lead={again ? `${again} đoạn hôm trước sai được nghe lại trước. ${main.lesson.intro}` : main.lesson.intro}
           onFirst={(id, right) => record(id, right, date)}
           onDone={() => {
             setOver(true);
@@ -77,9 +74,24 @@ function Result({ segments }: { segments: Segment[] }) {
           <CheckCircle2 className="size-5 text-success" aria-hidden /> Nghe ra ngay lần đầu {segments.length - wrong.length}/{segments.length} đoạn
         </p>
         {wrong.length > 0 && (
-          <p className="flex items-start gap-2 text-sm">
-            <Repeat className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden /> {wrong.length} đoạn chưa nghe ra sẽ quay lại trong những bài sau.
-          </p>
+          <>
+            <p className="flex items-start gap-2 text-sm">
+              <Repeat className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden /> {wrong.length} đoạn chưa nghe ra sẽ quay lại trong những bài sau.
+            </p>
+            <ul className="divide-y rounded-xl border">
+              {wrong.map((g) => (
+                <li key={g.id} className="flex flex-wrap items-baseline justify-between gap-x-4 px-4 py-2.5">
+                  <span>
+                    <span className="block text-sm text-muted-foreground">
+                      Câu {numbersOf([g])} · {g.q.kind === 'gap' ? `${g.q.before}…${g.q.after}` : g.q.kind === 'pick' ? g.q.item : g.q.ask}
+                    </span>
+                    <span className="font-medium">{answerText(g)}</span>
+                  </span>
+                  <span className="text-sm text-muted-foreground">Bẫy: {TRAPS[g.trap.kind].name.toLowerCase()}</span>
+                </li>
+              ))}
+            </ul>
+          </>
         )}
       </div>
       <div className="flex flex-wrap gap-2">
