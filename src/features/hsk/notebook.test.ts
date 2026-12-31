@@ -64,7 +64,8 @@ describe('a word of the road in the notebook', () => {
       examples: [w.ex[1]!.zh],
     });
     expect(toNotebookRow(book.byId.get('h3-0001')!)).toMatchObject({ topic: 'HSK3' });
-    expect(toNotebookRow(book.byId.get('h5-0001')!)).toMatchObject({ topic: 'HSK5', context_sentence: null, examples: [] });
+    const five = book.byId.get('h5-0001')!;
+    expect(toNotebookRow(five)).toMatchObject({ topic: 'HSK5', context_sentence: five.ex[0]!.zh, examples: [five.ex[1]!.zh] });
   });
 
   it('fits the limits of the notebook table, for every word', () => {

@@ -4,7 +4,7 @@ import grammar from '../../../content/zh/grammar.json';
 import syllabus from '../../../content/zh/syllabus.json';
 import general from '../../../content/hsk-words.json';
 import { makeLexicon, needOf, type WordLists } from './need';
-import { book, TAUGHT } from './testing';
+import { book } from './testing';
 
 const lex = makeLexicon({ general: general.words as unknown as WordLists['general'], syllabus: syllabus as unknown as WordLists['syllabus'], base, road: book.all });
 const id = (hz: string) => book.idOf.get(hz)!;
@@ -18,9 +18,9 @@ describe('examples use only words already learnt', () => {
     expect(needOf(lex, '他是这部电影的模特儿。').off).toEqual(['模特儿']);
   });
 
-  it('every HSK3–4 example: known words, words before it on the road and the word itself', () => {
+  it('every example of the road: known words, words before it on the road and the word itself', () => {
     const broken: string[] = [];
-    for (const w of TAUGHT) {
+    for (const w of book.all) {
       for (const e of w.ex) {
         const r = needOf(lex, e.zh);
         if (r.off.length || r.need.some((n) => n > w.id)) broken.push(`${w.hz}: ${e.zh} ${r.off.join(' ')}`);

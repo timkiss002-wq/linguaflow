@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import syllabus from '../../../content/zh/syllabus.json';
 import { afterBatch, allowedToday, DEFAULT_HSK_SETTINGS, progress, unlockMore, type HskCard } from './plan';
 import { ratingFor } from './session';
-import { book, FILES, TAUGHT } from './testing';
+import { book, FILES } from './testing';
 import { LEVELS } from './words';
 
 const exam = Object.entries(syllabus as Record<string, string>).flatMap(([l, list]) => (l.startsWith('$') ? [] : list.split(' ').map((w) => [w, Number(l)] as const)));
@@ -50,8 +50,8 @@ describe('the road', () => {
     expect(book.all[130]!.lesson).toBe(14);
   });
 
-  it('gives every HSK3–4 word two examples that contain the word', () => {
-    for (const w of TAUGHT) {
+  it('gives every word two examples that contain the word', () => {
+    for (const w of book.all) {
       expect(w.ex, w.hz).toHaveLength(2);
       for (const e of w.ex) {
         expect(e.zh, w.hz).toContain(w.hz);
@@ -59,7 +59,7 @@ describe('the road', () => {
         expect(e.vi.length, w.hz).toBeGreaterThan(3);
       }
     }
-    const all = TAUGHT.flatMap((w) => w.ex.map((e) => e.zh));
+    const all = book.all.flatMap((w) => w.ex.map((e) => e.zh));
     expect(all.filter((zh, i) => all.indexOf(zh) !== i)).toEqual([]);
   });
 
