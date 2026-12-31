@@ -4,7 +4,7 @@ import { GUIDED_PROMPTS, GUIDED_TYPES } from '@/lib/writing/guided';
 import { SKILLS } from '@/lib/ielts/skills';
 import writingTasks from '../../../content/writing-tasks.json';
 import { GRAMMAR_CHAPTERS } from '@/lib/path';
-import { ALL_WORDS, CHAPTERS_FROM, DAYS, FRESH_START, GRAMMAR_SEQUENCE, LIGHT_FROM, LIGHT_WORDS_PER_DAY, NEW_WORDS, NEW_WORDS_PER_DAY, START, TARGET, WEEKS, addDays, daysBetween, wordsOf } from './plan';
+import { ALL_WORDS, CHAPTERS_FROM, DAYS, FRESH_START, GRAMMAR_SEQUENCE, LIGHT_FROM, LISTEN_FROM, LIGHT_WORDS_PER_DAY, NEW_WORDS, NEW_WORDS_PER_DAY, START, TARGET, WEEKS, addDays, daysBetween, wordsOf } from './plan';
 
 describe('learning path', () => {
   it('covers every day from 14/11/2026 to 15/04/2027, in order', () => {
@@ -67,15 +67,16 @@ describe('learning path', () => {
     expect(DAYS.find((d) => d.date === '2026-12-19')!.tasks.map((t) => t.kind)).toEqual(['rest']);
   });
 
-  it('from 30/12: card review and a short grammar lesson every day, at most one more task, 50 minutes at most', () => {
+  it('from 30/12: card review, a short grammar lesson and (from 31/12) listening every day, at most one more task, 70 minutes at most', () => {
     const extra: Record<number, string | undefined> = { 2: 'gapfill', 3: 'wordform-week', 5: 'reading-part', 6: 'writing-step' };
     for (const d of DAYS.filter((x) => x.date >= LIGHT_FROM && x.date < TARGET && !x.light)) {
       const kinds = d.tasks.map((t) => t.kind as string);
       expect(kinds, d.date).toEqual(expect.arrayContaining(['vocab-review', 'grammar-ways']));
-      const more = kinds.filter((k) => !['vocab-review', 'vocab-new', 'grammar-ways'].includes(k));
+      expect(kinds.includes('listening'), d.date).toBe(d.date >= LISTEN_FROM);
+      const more = kinds.filter((k) => !['vocab-review', 'vocab-new', 'grammar-ways', 'listening'].includes(k));
       expect(more.length, d.date).toBeLessThanOrEqual(1);
       if (more.length) expect(more[0], d.date).toBe(extra[d.weekday]);
-      expect(d.tasks.reduce((m, t) => m + t.minutes, 0), d.date).toBeLessThanOrEqual(55);
+      expect(d.tasks.reduce((m, t) => m + t.minutes, 0), d.date).toBeLessThanOrEqual(70);
     }
     expect(DAYS.at(-1)!.tasks.map((t) => t.kind)).toEqual(['rest']);
   });

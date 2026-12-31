@@ -1,0 +1,1932 @@
+// Bài nghe tự soạn theo cách ra đề IELTS Listening. Sửa xong chạy: node scripts/build-listening.mjs rồi python scripts/build-listening-audio.py
+//
+// Cách ra đề (theo Cambridge, Studies in Language Testing 53, bảng dạng câu theo từng Part):
+//   Part 1 điền biểu mẫu, ghi chú · Part 2 chọn đáp án, nối, bản đồ · Part 3 chọn đáp án, chọn hai, nối · Part 4 điền ghi chú
+//   Câu hỏi theo thứ tự băng. Đề nói bằng từ khác băng (P). Từ cần điền giữ nguyên như trong băng. Mỗi câu có chỗ dễ nhầm (T).
+//   Không hỏi điều đoán được mà không cần nghe. Tên trên bản đồ dùng đúng như trong băng.
+//
+// # mã | part | tên | tình huống | lời dẫn tiếng Anh | người nói=giọng, ...
+// == notes hoặc form | tên tờ đề | giới hạn từ   == choice   == match | câu hỏi | once hoặc reuse (O lựa chọn)   == map | bản đồ | tên
+// h tiêu đề · - dòng cho sẵn · @ đoạn mới · Tên: lời thoại
+// G câu điền [đáp án/cách viết khác] · C câu hỏi | *đúng | sai | sai (C! giữ thứ tự) · D chọn hai trong năm · M mục > chữ cái
+// A chỗ có đáp án · W vì sao · P từ trong đề = từ trong băng · T loại bẫy | chỗ gây nhầm · V từ = nghĩa
+
+# p3-podcast | 3 | A student podcast | Hai sinh viên truyền thông bàn về podcast mà Tessa sắp làm cho môn học. | You will hear two media students, Owen and Tessa, talking about a podcast that Tessa is going to make. | Tessa=bf_emma, Owen=bm_george
+== notes | Making a student podcast | ONE WORD AND/OR A NUMBER
+h Planning
+@
+Tessa: Hi, Owen. Have you got a minute?
+Owen: Sure. Is it about the podcast?
+Tessa: Yes. I've got twenty ideas and no plan.
+Owen: That's normal. I started by thinking about music, and it was a waste of a week.
+Tessa: So where should I start?
+Owen: With the listener. Decide exactly who you're talking to. Everything else comes from that.
+Tessa: Not the topic?
+Owen: No. The topic comes second.
+G First, decide who the [listener] is.
+A With the listener.
+W Owen nói bắt đầu "With the listener". Nhạc là việc anh ấy đã làm và phí một tuần, còn chủ đề thì "comes second".
+P First = where should I start
+T other | I started by thinking about music ; The topic comes second
+V a waste of = phí, lãng phí ; come from = bắt nguồn từ
+@
+Tessa: Okay. And do I write the whole thing out?
+Owen: Please don't. I wrote a full script, and I sounded like a robot.
+Tessa: Oh no.
+Owen: Oh yes. Just write some short questions on a card, and look at that.
+Tessa: Only questions?
+Owen: Only questions. Then you have to think, and it sounds like real talking.
+G Write short [questions] on a card instead of a full script.
+A Just write some short questions on a card
+W Owen đã viết cả kịch bản và nghe như người máy, nên khuyên chỉ viết vài câu hỏi ngắn.
+P a full script = the whole thing
+T other | I wrote a full script
+V write out = viết ra đầy đủ ; script = kịch bản ; sound like = nghe như
+h Recording
+@
+Tessa: Now, where do I record? The studio is always full.
+Owen: Forget the studio. I tried the library, but you can hear the doors.
+Tessa: And my kitchen?
+Owen: Too hard. All those flat walls, the sound jumps around. Use a bedroom. Beds, curtains, clothes, they all make the room quiet.
+Tessa: Really? A bedroom?
+Owen: Honestly, half the podcasts you love were made in one.
+G Record in a [bedroom], because soft things keep the room quiet.
+A Use a bedroom.
+W Thư viện có tiếng cửa, bếp có tường phẳng nên vang. Phòng ngủ có giường, rèm, quần áo nên yên.
+P soft things = Beds, curtains, clothes
+T not | I tried the library ; And my kitchen
+V curtains = rèm cửa ; honestly = nói thật ; flat = phẳng
+@
+Tessa: Right. How long should it be? The teacher said up to thirty minutes.
+Owen: Up to thirty. That doesn't mean thirty.
+Tessa: So, twenty?
+Owen: Mine was twenty-five, and people stopped after ten. I'd say fifteen. If it's good, they'll want more.
+Tessa: Fifteen. That's a relief, actually.
+G Best length: about [fifteen/15] minutes
+A I'd say fifteen.
+W 30 là mức tối đa, 25 là bài của Owen, 10 là lúc người nghe bỏ. Lời khuyên của anh ấy là 15.
+P Best length = How long should it be
+T number | up to thirty minutes ; Mine was twenty-five ; people stopped after ten
+V up to = tối đa ; that's a relief = nhẹ cả người
+@
+Owen: One more thing. Do you know what people hate most?
+Tessa: Bad jokes?
+Owen: They forgive bad jokes. They don't forgive a slow beginning. Hello, my name is, today I'm going to. They're gone.
+Tessa: So what do I do instead?
+Owen: Open with a story. Something small that really happened. You can say your name later.
+Tessa: Open with a story. I like that.
+G Begin with a short [story], not with your name.
+A Open with a story.
+W Người nghe bỏ qua được chuyện đùa dở, còn tên thì "you can say later". Mở đầu nên là một câu chuyện nhỏ.
+P Begin = Open ; not with your name = You can say your name later
+T not | Hello, my name is ; Bad jokes
+V forgive = tha thứ ; instead = thay vào đó
+== choice
+@
+Tessa: Can I ask about guests? I want to interview somebody.
+Owen: Good. Who have you got?
+Tessa: Well, I thought about our professor. She's an expert.
+Owen: She is, but she talks like a book. What about the man who runs the campus bakery? He gets up at three every morning.
+Tessa: Oh, he'd be wonderful.
+Owen: Ask him, then. People love hearing about a normal job.
+C Who will Tessa probably interview? | a professor | *a baker | a writer
+A What about the man who runs the campus bakery?
+W Giáo sư là chuyên gia nhưng "talks like a book". Tessa thích người điều hành tiệm bánh: "he'd be wonderful".
+P a baker = the man who runs the campus bakery
+T words | I thought about our professor ; she talks like a book
+V run a bakery = điều hành tiệm bánh ; expert = chuyên gia
+@
+Tessa: What if he's shy?
+Owen: They're all shy for five minutes. So don't start with the big questions.
+Tessa: What do I start with?
+Owen: Breakfast.
+Tessa: Breakfast?
+Owen: Ask him what he had for breakfast. It's easy, everybody has an answer, and he forgets the microphone. I never keep that part. It's just to warm him up.
+C Why does Owen ask his guests about breakfast? | to use it in the podcast | to learn about their daily life | *to help them feel comfortable
+A It's just to warm him up.
+W "Warm him up" là làm khách bớt ngại. Owen luôn cắt phần này ("I never keep that part"), nên không phải để đưa vào podcast.
+P help them feel comfortable = warm him up
+T not | I never keep that part
+V shy = nhút nhát ; warm up = khởi động, làm quen
+@
+Tessa: And when he's talking, do I say yes, mm, right?
+Owen: No. That was my worst mistake. You can't cut it out later, because it's on top of his voice.
+Tessa: But it feels rude to say nothing.
+Owen: So smile. Nod your head. He can see you, and the microphone can't.
+Tessa: Smile and nod. Got it.
+C What mistake did Owen make in his interview? | He asked too many questions. | He forgot to smile. | *He made sounds while the guest was talking.
+A No. That was my worst mistake.
+W "That" là việc nói "yes, mm, right" khi khách đang nói. Tiếng đó đè lên giọng khách nên không cắt được. Mỉm cười là việc nên làm, không phải lỗi.
+P made sounds = do I say yes, mm, right
+T words | So smile. Nod your head.
+V cut out = cắt bỏ ; rude = bất lịch sự ; nod = gật đầu
+@
+Owen: Then comes the editing. How much time have you got?
+Tessa: I've kept Saturday morning for it.
+Owen: One morning? Oh dear. For every minute people hear, I needed about ten minutes at the computer.
+Tessa: Ten? So that's the whole weekend.
+Owen: More or less. Don't leave it until the night before.
+Tessa: Okay. I'll move my shift at work and keep both days.
+C How long will Tessa spend on editing? | one morning | one night | *a whole weekend
+A I'll move my shift at work and keep both days.
+W Lúc đầu Tessa chỉ để dành sáng thứ Bảy. Nghe Owen nói mỗi phút cần mười phút chỉnh, cô đổi ca làm để giữ cả hai ngày.
+P a whole weekend = keep both days
+T change | I've kept Saturday morning for it ; the night before
+V editing = chỉnh sửa, cắt ghép ; more or less = gần như vậy ; shift = ca làm
+@
+Tessa: Last question. Who should listen to it before I hand it in?
+Owen: Not me. I know too much about it now.
+Tessa: My flatmate?
+Owen: She'll say it's lovely. Friends always do. Find somebody who doesn't care. I gave mine to my grandfather, and he fell asleep in minute four.
+Tessa: Ouch.
+Owen: It was the best advice I got. I cut minute four.
+C Why was Owen's grandfather a useful listener? | He knew a lot about podcasts. | *He showed which part was boring. | He said something kind.
+A he fell asleep in minute four
+W Ông ngủ gật ở phút thứ tư, nên Owen biết đoạn đó chán và cắt đi. "Lovely" là điều bạn bè hay nói.
+P boring = he fell asleep
+T other | I know too much about it now ; She'll say it's lovely
+V hand in = nộp bài ; flatmate = bạn cùng nhà ; fall asleep = ngủ gật
+
+# p2-cinema | 2 | The outdoor film festival | Người tổ chức dặn các tình nguyện viên trước liên hoan phim ngoài trời. | You will hear the organiser of an outdoor film festival talking to a group of volunteers. | Grace=bf_emma
+== choice
+@
+Grace: Hello, everybody, and thank you for giving up your weekend. A few of you were here last year, so let me start with what's changed.
+Grace: The festival still runs for three nights, from Friday to Sunday, and tickets still cost the same. I know some of you were hoping for free ones. Sorry.
+Grace: But we've said goodbye to the beach. It was beautiful, but nobody could hear a word over the waves. So here we are, in a field behind an old farm, and so far, I love it.
+C What is different about the festival this year? | the price of the tickets | *the place | the number of nights
+A we've said goodbye to the beach
+W Số đêm và giá vé đều "still", tức là vẫn như cũ. Chỉ có địa điểm đổi: từ bãi biển sang cánh đồng sau trang trại.
+P the place = in a field behind an old farm
+T all | The festival still runs for three nights ; tickets still cost the same
+V give up your weekend = bỏ cuối tuần ra để giúp ; wave = con sóng ; so far = tới giờ
+@
+Grace: Now, timing. The programme in your hand says that the first film begins at half past eight. Please cross that out.
+Grace: It isn't a problem with the equipment. That all arrived yesterday. And the band's happy to finish early.
+Grace: It's simply that in June, at half past eight, the sky's still bright, and you can't see anything on the screen. So we'll start at a quarter past nine. If people complain, send them to the food stalls.
+C Why will the first film start later than planned? | Some equipment has not arrived. | The band needs more time. | *It will not be dark enough.
+A the sky's still bright
+W "It isn't a problem with the equipment" loại đáp án đầu, ban nhạc thì vui vẻ nghỉ sớm. Lý do là tháng Sáu 8 giờ 30 trời vẫn sáng.
+P not be dark enough = the sky's still bright
+T not | It isn't a problem with the equipment ; the band's happy to finish early
+V cross out = gạch bỏ ; equipment = thiết bị ; complain = phàn nàn
+@
+Grace: What if you find a child who's lost? It happened four times last year, and every time, the parents were less than twenty metres away.
+Grace: So don't take the child to the office, because then the parents have to find you as well. And please don't shout the name across the field. It only frightens everybody.
+Grace: Just stay exactly where you are, hold your yellow torch up in the air, and one of my team will come to you.
+C What should volunteers do if they find a lost child? | take the child to the office | *wait with the child | call the child's name loudly
+A Just stay exactly where you are
+W Hai việc đầu đều bắt đầu bằng "don't". Sau "Just" mới là việc nên làm: đứng yên tại chỗ và giơ đèn pin lên.
+P wait with the child = stay exactly where you are
+T not | don't take the child to the office ; please don't shout the name
+V torch = đèn pin ; frighten = làm sợ ; less than = chưa tới
+@
+Grace: People always ask what they can bring. Blankets, yes, as many as they like. Their own food, that's fine too. We used to say no, but it made people angry, and it isn't worth it.
+Grace: Dogs are welcome if they're quiet. In my experience, they're quieter than the teenagers.
+Grace: The one thing we can't have is chairs, I'm afraid. If somebody sits on a chair, the person behind them watches a chair instead of a film.
+C What are visitors not allowed to bring? | their own food | their dogs | *chairs
+A The one thing we can't have is chairs
+W Đồ ăn trước đây bị cấm ("used to say no"), giờ thì được. Chó cũng được nếu yên lặng. Chỉ có ghế là không.
+P not allowed to bring = we can't have
+T past | We used to say no ; Dogs are welcome if they're quiet
+V blanket = tấm trải, chăn ; it isn't worth it = không đáng ; teenager = thiếu niên
+@
+Grace: And finally, what do you get for all this work? Last year, we gave everybody a T-shirt, and I still see people painting their houses in them.
+Grace: This year, we thought about cinema tickets, but the money went on the new screen.
+Grace: So on Sunday night, when everybody's gone home, the cooks are going to make us all a big dinner, and we'll watch one more film together. And you can choose which one.
+C What will the volunteers get at the end of the weekend? | a T-shirt | some cinema tickets | *a meal
+A the cooks are going to make us all a big dinner
+W Áo là chuyện năm ngoái. Vé xem phim chỉ là ý định, vì tiền đã mua màn hình mới. Sau "So" là quyết định thật: một bữa tối lớn.
+P a meal = a big dinner
+T change | Last year, we gave everybody a T-shirt ; we thought about cinema tickets
+V go on = được chi cho ; cook = đầu bếp ; one more = thêm một
+== map | field | Plan of the festival field
+@
+Grace: Right, let's look at the plan. We're standing at the entrance, and the main screen is straight ahead of us, at the far end of the path.
+Grace: As you walk in, there's a tent on either side of you. The one on your left is where people collect their tickets.
+Grace: You'll need the other one, though I hope not for yourselves. That's the first aid tent, and there'll be a nurse in it from six o'clock every evening.
+M the first aid tent > I
+A You'll need the other one
+W Hai bên lối vào có hai lều. Lều bên trái là chỗ lấy vé, nên "the other one" là lều bên phải.
+T other | The one on your left is where people collect their tickets
+V on either side = ở hai bên ; straight ahead = thẳng phía trước ; first aid = sơ cứu
+@
+Grace: Now, the children's tent. Last year, it was next to the food stalls, which was a mistake. We had chocolate on everything.
+Grace: This time, it's on the left side of the field, near the water. Can you see the pond? The tent isn't on the far side, because we want parents to find it quickly.
+Grace: It's between the pond and the main path. And before you ask, yes, there's a fence all the way round the pond.
+M the children's tent > F
+A It's between the pond and the main path.
+W Cạnh quầy đồ ăn là chỗ của năm ngoái. "Isn't on the far side" loại chỗ phía xa hồ. Lều nằm giữa hồ và lối đi chính.
+T past | it was next to the food stalls ; The tent isn't on the far side
+V pond = hồ nhỏ ; the far side = phía bên kia ; all the way round = quanh hết
+@
+Grace: People leave a lot of rubbish at a cinema, so you'll all need to know the recycling point.
+Grace: From the entrance, walk up to where the two paths cross, and turn right. Keep going. You'll pass the food stalls on your right, and it's at the very end of that path.
+Grace: I know that's a long walk with a heavy bag. People ask why it isn't next to the stalls. It's June, it'll be hot, and you'll be glad it's far away.
+M the recycling point > D
+A it's at the very end of that path
+W Đến chỗ hai lối cắt nhau thì rẽ phải, đi qua quầy đồ ăn, tới tận cuối lối đi. Nó không nằm cạnh quầy đồ ăn.
+T not | why it isn't next to the stalls
+V rubbish = rác ; keep going = cứ đi tiếp ; at the very end = ở tận cuối
+@
+Grace: When you need a rest, there's a tent just for you, with tea, cake and somewhere to charge your phone.
+Grace: Go back to where the paths cross, and this time turn left, towards the barn. The barn itself is locked, so don't try the door.
+Grace: Our tent's beside it, on the side nearer to the main screen. The farmer's dog will probably be lying in front of it. He's called Duke, he's very old, and he likes cake.
+M the volunteers' tent > A
+A Our tent's beside it, on the side nearer to the main screen.
+W Kho thóc thì khóa cửa. Lều của tình nguyện viên nằm cạnh kho, về phía màn hình chính.
+T other | The barn itself is locked
+V barn = kho thóc ; beside = bên cạnh ; charge your phone = sạc điện thoại
+@
+Grace: And last of all, the tent for the talks. Some of the film-makers are coming to answer questions, every evening at seven.
+Grace: From the place where the paths cross, go straight on, as if you're walking to the main screen. Before you get there, look to your right, and you'll see a big oak tree. The tent's underneath it.
+Grace: Please don't tell people it's next to the screen. Somebody did that last year, and fifty people stood behind the screen and listened to nothing.
+M the tent for talks > C
+A The tent's underneath it.
+W Chưa tới màn hình thì nhìn sang phải sẽ thấy cây sồi lớn, lều nằm dưới gốc cây. "Next to the screen" là chỗ năm ngoái có người chỉ sai.
+T other | Please don't tell people it's next to the screen
+V oak tree = cây sồi ; underneath = bên dưới ; as if = như thể
+
+# p1-bike | 1 | Renting a bike | Một khách gọi điện thuê xe đạp cho kỳ nghỉ. | You will hear a man phoning a shop to rent a bike. | Clerk=bf_isabella, Marco=bm_lewis
+== form | Riverside Bikes: booking form | ONE WORD AND/OR A NUMBER
+@
+Clerk: Good morning, Riverside Bikes. How can I help?
+Marco: Hello. I'd like to rent a bike, please. For next week.
+Clerk: Lovely. Is that for one day?
+Marco: No, I'm staying for five days, but I only need the bike for three.
+Clerk: Three days. That's fine. Which day would you like to start?
+Marco: I arrive on Monday, but I'll be tired. So, Tuesday, please.
+G Length of rental: [three/3] days
+A I only need the bike for three.
+W Anh ấy ở lại 5 ngày nhưng chỉ cần xe 3 ngày. Đề hỏi số ngày thuê xe.
+P Length of rental = I only need the bike for
+T number | I'm staying for five days
+V rent = thuê ; stay = ở lại
+@
+Clerk: Can I take your name?
+Marco: Yes, it's Marco Bellam.
+Clerk: Could you spell that for me?
+Marco: Of course. B, E, double L, A, M.
+Clerk: B, E, double L, A, M. Thank you. And a phone number?
+Marco: It's oh seven seven, four two one, nine three six.
+Clerk: Oh seven seven, four two one, nine three six. Perfect.
+G Name: Marco [Bellam]
+A B, E, double L, A, M.
+W "Double L" là hai chữ L liền nhau: B-E-L-L-A-M.
+T spell | double L
+V spell = đánh vần ; double L = hai chữ L
+@
+Clerk: Now, what kind of bike would you like? We've got city bikes, mountain bikes and electric ones.
+Marco: How much is the electric one?
+Clerk: Thirty pounds a day.
+Marco: Oh. That's a bit much. And the city bike?
+Clerk: Twelve pounds. But are you going up the hill to the castle?
+Marco: Yes, I'd love to.
+Clerk: Then I'd take the mountain bike. It's fifteen.
+Marco: Okay, let's do that.
+G Type of bike: [mountain] bike
+A Then I'd take the mountain bike.
+W Xe điện đắt quá, xe thành phố không hợp leo đồi. Nhân viên gợi ý xe leo núi và khách đồng ý: "let's do that".
+P Type of bike = what kind of bike
+T change | How much is the electric one ; And the city bike
+V a bit much = hơi đắt ; castle = lâu đài
+@
+Marco: Is a helmet included?
+Clerk: Yes, the helmet's free, and so is the lock.
+Marco: Great. What about a map?
+Clerk: We sell maps for four pounds, but to be honest, your phone is better.
+Marco: And if it rains?
+Clerk: Ah. We can lend you a rain jacket for two pounds a day. Most people are glad they took one.
+Marco: I'll take that, then.
+G Extra: a rain [jacket], £2 a day
+A We can lend you a rain jacket for two pounds a day.
+W Mũ bảo hiểm và khóa miễn phí. Bản đồ thì nhân viên khuyên dùng điện thoại. Khách lấy áo mưa: "I'll take that".
+P £2 = two pounds
+T all | the helmet's free ; We sell maps for four pounds
+V include = bao gồm ; lend = cho mượn ; be glad = mừng
+@
+Marco: Do I need to bring anything?
+Clerk: Just your passport. We make a copy and give it back.
+Marco: Not a credit card?
+Clerk: No, you can pay in cash if you like. But we do need to see the passport.
+Marco: No problem. And where are you exactly?
+Clerk: Behind the train station, next to the post office. You'll see a big green door.
+G Customer must bring: his [passport]
+A Just your passport.
+W Không cần thẻ tín dụng, trả tiền mặt cũng được. Thứ bắt buộc là hộ chiếu.
+P must bring = we do need to see
+T not | Not a credit card
+V make a copy = sao chụp một bản ; in cash = bằng tiền mặt
+== notes | Cycling around the town | ONE WORD AND/OR A NUMBER
+h The river road
+- flat and pretty
+@
+Clerk: Have you ridden here before?
+Marco: No, it's my first time.
+Clerk: Then let me tell you about the roads. The one along the river is flat and very pretty.
+Marco: That sounds perfect for the first day.
+Clerk: It is, but not in the morning. That's when everybody walks their dogs. Go after lunch, and you'll have it to yourself.
+G Quietest time: after [lunch]
+A Go after lunch
+W Buổi sáng có nhiều người dắt chó đi dạo. "Have it to yourself" nghĩa là không có ai khác, nên đi sau bữa trưa.
+P Quietest = you'll have it to yourself
+T not | not in the morning
+V have it to yourself = một mình một chỗ ; pretty = đẹp
+@
+Marco: Is there anywhere to eat on the way?
+Clerk: There's a hotel, but it's expensive. And the pub's closed this month.
+Marco: Oh, that's a shame.
+Clerk: Don't worry. After about six kilometres, there's a farm. They do soup and homemade bread, and you can sit in the garden.
+Marco: That's exactly what I want.
+G Good food at the [farm], about 6 km away
+A there's a farm
+W Khách sạn đắt, quán pub đóng cửa tháng này. Trang trại có súp và bánh mì nhà làm.
+P Good food = soup and homemade bread
+T all | There's a hotel ; the pub's closed this month
+V that's a shame = tiếc nhỉ ; homemade = nhà làm
+h The castle
+@
+Marco: And the castle, is it open every day?
+Clerk: Every day but Thursday.
+Marco: So Tuesday or Wednesday.
+Clerk: Wednesday's better. On Wednesdays, students get in for half price. Are you a student?
+Marco: I am, yes. Wednesday it is, then.
+G Best day for students: [Wednesday]
+A Wednesday it is, then.
+W Thứ Năm lâu đài đóng cửa. Thứ Tư sinh viên được giảm nửa giá, nên anh chọn thứ Tư.
+P Best day for students = students get in for half price
+T change | So Tuesday or Wednesday ; Every day but Thursday
+V every day but = mọi ngày trừ ; half price = nửa giá ; get in = vào cửa
+h Problems and return
+@
+Marco: What happens if I have a problem with the bike?
+Clerk: Call us. The number's on the lock.
+Marco: And you come and get me?
+Clerk: If the bike breaks, yes, and it's free. But if you lose the key, that's twenty pounds.
+Marco: I'll keep it in my shoe.
+Clerk: You'd be surprised how many people say that.
+G A lost [key] costs £20
+A if you lose the key, that's twenty pounds
+W Xe hỏng thì cửa hàng đến giúp miễn phí. Mất chìa khóa thì trả 20 bảng.
+P A lost = if you lose
+T other | If the bike breaks, yes, and it's free
+V break = hỏng ; you'd be surprised = bạn sẽ ngạc nhiên đấy
+@
+Clerk: So, that's one mountain bike, from Tuesday to Thursday, with a jacket.
+Marco: That's right. What time do you close on Thursday?
+Clerk: At six. But please bring it back by five, because we have to clean it.
+Marco: By five. Fine. And can I leave my suitcase with you?
+Clerk: Of course. Lots of people do.
+Marco: Brilliant. See you on Tuesday.
+G Return the bike by [five/5] o'clock
+A please bring it back by five
+W 6 giờ là giờ đóng cửa. Xe phải trả trước 5 giờ để cửa hàng còn lau.
+P Return = bring it back
+T number | At six
+V bring back = mang trả ; suitcase = va li
+
+# p4-banana | 4 | How a banana crosses the world | Bài giảng logistics: làm sao đưa một quả chuối đi nửa vòng trái đất mà không hỏng. | You will hear part of a lecture about how bananas are transported around the world. | Lecturer=am_fenrir
+== notes | The journey of a banana | ONE WORD ONLY
+h A fruit with a problem
+@
+Lecturer: Good morning, everybody. Last week, we followed a parcel. Today, we're going to follow a banana. It's one of the most traded fruits in the world, and it's also one of the most difficult to move.
+Lecturer: But the banana you had for breakfast isn't the kind your grandparents ate. Theirs was sweeter, and in the nineteen sixties, it almost disappeared from the shops.
+Lecturer: It wasn't the weather, and it wasn't insects. It was a disease that lived in the soil, and no chemical could stop it.
+G The old type of banana was lost because of a disease in the [soil].
+A It was a disease that lived in the soil
+W Người giảng loại trước hai nguyên nhân dễ đoán là thời tiết và côn trùng, rồi mới nói nguyên nhân thật: bệnh nằm trong đất.
+P was lost = it almost disappeared from the shops
+T not | It wasn't the weather, and it wasn't insects
+V parcel = bưu kiện ; disease = bệnh ; chemical = hóa chất
+@
+Lecturer: So the growers had to choose another type. The one they found grows well, it gives plenty of fruit, and that old disease doesn't hurt it.
+Lecturer: There was only one difficulty, and it was a big one for people like us, who think about transport.
+Lecturer: You could almost throw the old banana into a ship, and it arrived in one piece. The new one has a much thinner skin, so every little knock leaves a mark. And nobody buys a banana with a mark on it.
+G The new type is easy to damage, because its [skin] is thinner.
+A The new one has a much thinner skin
+W Loại mới trồng tốt, sai quả, không mắc bệnh cũ. Nhược điểm duy nhất là vỏ mỏng, va nhẹ là để lại vết.
+P easy to damage = every little knock leaves a mark
+T past | You could almost throw the old banana into a ship
+V grower = người trồng ; plenty of = nhiều ; in one piece = còn nguyên vẹn
+h Packing and shipping
+@
+Lecturer: That changed the whole industry. Until then, bananas travelled the way they grow, in one huge bunch, as tall as a child. Men carried them on their shoulders, and they were hung up inside the ship, like coats.
+Lecturer: With the new fruit, that was impossible. So in the nineteen sixties, companies began to cut up the bunches on the farm and pack the fruit in boxes.
+Lecturer: It sounds like a small thing. But you can count a box, you can put a label on it, and nobody touches the fruit again until it reaches the shop.
+G From the 1960s, the fruit was put into [boxes] before it left the farm.
+A pack the fruit in boxes
+W Trước đó cả buồng chuối được vác trên vai và treo trong tàu. Từ những năm 1960, chuối được cắt và đóng thùng ngay tại nông trại.
+P was put into = pack the fruit in
+T past | in one huge bunch ; they were hung up inside the ship
+V bunch = buồng, nải ; label = nhãn ; hang up = treo lên
+@
+Lecturer: Now, the ships. The first banana ships, more than a hundred years ago, used a very simple trick.
+Lecturer: Many ships in those days were black, because coal was dirty, and black didn't show it. But most banana ships were painted white. It wasn't to look nice, although they did.
+Lecturer: White paint throws back the heat of the sun, and near the equator, that makes a real difference. Today, of course, we have cooling machines. But if you look at old photographs of a port, you can pick out the banana ships at once.
+G Early banana ships were painted [white] to keep the heat out.
+A most banana ships were painted white
+W Nhiều tàu thời đó sơn đen cho đỡ lộ bụi than. Tàu chở chuối sơn trắng để hắt bớt sức nóng của mặt trời.
+P keep the heat out = throws back the heat of the sun
+T other | Many ships in those days were black
+V trick = mẹo ; coal = than ; at once = ngay lập tức
+@
+Lecturer: So how cold should it be inside the ship? Most people say, as cold as possible, like a fridge. And that's exactly wrong.
+Lecturer: A banana's a tropical plant, and it hates the cold. The right temperature is between thirteen and fourteen degrees. If it falls below that, even for a few hours, the fruit's damaged, and its skin turns brown.
+Lecturer: But if it's a few degrees too warm, it starts to turn yellow in the middle of the ocean, and that's even worse.
+G If the ship is too cold, the outside of the fruit goes [brown].
+A its skin turns brown
+W Quá lạnh thì vỏ ngả nâu. Quá ấm thì chuối chín vàng giữa đường. Đề hỏi trường hợp quá lạnh.
+P too cold = If it falls below that ; the outside of the fruit goes = its skin turns
+T words | it starts to turn yellow in the middle of the ocean
+V tropical = thuộc vùng nhiệt đới ; fall below = xuống dưới mức ; damaged = bị hỏng
+== notes | From the port to the shop | ONE WORD ONLY
+h Making it ripe
+@
+Lecturer: Let's go inside the container. A green banana's asleep, if you like. What wakes it up isn't light. It's a gas.
+Lecturer: Every ripe fruit gives off a little of it, and when the green ones notice it, they start to ripen too, and then they produce even more. So one yellow banana in the wrong place can wake up thousands of others.
+Lecturer: That's why the fruit's checked so carefully before it leaves. And it's why you shouldn't keep your bananas next to your apples.
+G One ripe banana produces a [gas] that can make all the others ripe.
+A It's a gas.
+W "Isn't light" loại ánh sáng. Quả chín tỏa ra một loại khí, và chính khí đó làm các quả xanh chín theo.
+P make all the others ripe = wake up thousands of others
+T not | What wakes it up isn't light
+V ripe = chín ; give off = tỏa ra ; asleep = đang ngủ
+@
+Lecturer: When the ship arrives, the bananas are still green and hard, and no shop wants them. So they go to a kind of building that most people have never heard of, usually just outside a big city.
+Lecturer: It has rows of closed rooms. There, the workers add the same gas, but only for a day or two. After that, it's all about temperature.
+Lecturer: The whole process takes about a week. You can do it in four days, if a shop's in a hurry. But then the fruit doesn't keep as long.
+G The bananas usually spend a [week] in closed rooms near a city.
+A The whole process takes about a week.
+W Bơm khí chỉ một hai ngày, làm gấp thì bốn ngày. Nhưng cả quá trình bình thường mất khoảng một tuần.
+P usually = The whole process takes about ; near a city = just outside a big city
+T number | only for a day or two ; You can do it in four days
+V row = dãy ; be in a hurry = đang vội ; keep = để được lâu
+h Ordering
+@
+Lecturer: And when are they ready? You might expect a shop to ask for a date, or a weight. But for a long time now, shops have ordered their bananas by colour.
+Lecturer: There's a chart with seven pictures. Number one's completely green, and number seven's yellow with brown spots.
+Lecturer: A supermarket usually wants something in the middle, because its customers like to keep them for a few days. But a café that makes cakes might ask for number seven. That's when a banana's at its sweetest.
+G Shops order by [colour/color], not by date or weight.
+A shops have ordered their bananas by colour
+W Ngày tháng và cân nặng là điều người nghe dễ đoán. Thật ra cửa hàng đặt hàng theo màu, dựa vào bảng bảy hình.
+P Shops order by = shops have ordered their bananas by
+T not | You might expect a shop to ask for a date, or a weight
+V chart = bảng ; spot = đốm ; at its sweetest = lúc ngọt nhất
+h Wasting less
+@
+Lecturer: Now, what could we do better? Today, the first box that arrives in the warehouse is usually the first box that leaves. It sounds fair, but it isn't clever, because some boxes have had a harder journey than others.
+Lecturer: So some companies put small sensors in with the fruit. They measure the temperature all the way across the ocean, and they tell us which boxes are getting old.
+Lecturer: Then we don't ask which box came first. We ask which box should be sold first. That one small change could save a lot of food.
+G Small sensors show which boxes should be [sold] first.
+A We ask which box should be sold first.
+W "First" được nhắc nhiều lần: đến trước, đi trước. Ý mới là thùng nào cần bán trước, dựa vào số đo của cảm biến.
+P show = they tell us
+T words | the first box that arrives in the warehouse ; which box came first
+V warehouse = nhà kho ; sensor = cảm biến ; measure = đo
+@
+Lecturer: There's one last problem, and it's in the shop itself. People like to buy bananas in a bunch. The single ones get left behind, and in the end, they're thrown away.
+Lecturer: So researchers tried something in a German supermarket. They didn't cut the price, and they didn't move the fruit. They only put up a sign with a picture of a banana with a sad face. It said that single bananas wanted to be bought as well.
+Lecturer: Sales went up by more than half. So remember, our job isn't only about ships. Sometimes, it's about feelings.
+G A picture of a banana with a sad [face] helped to sell single bananas.
+A a picture of a banana with a sad face
+W Họ không giảm giá, cũng không đổi chỗ bày. Chỉ một tấm biển có quả chuối mặt buồn đã làm lượng bán tăng hơn một nửa.
+P helped to sell = Sales went up
+T not | They didn't cut the price, and they didn't move the fruit
+V single = lẻ, đơn ; get left behind = bị bỏ lại ; sales = lượng bán
+
+# p3-bridges | 3 | A stand for the open day | Hai sinh viên kỹ thuật chuẩn bị gian hàng về những cây cầu cho ngày hội mở cửa của trường. | You will hear two engineering students, Priya and Jack, planning a stand about bridges for their university's open day. | Priya=bf_emma, Jack=am_puck
+== choice
+@
+Jack: So, the open day. You know I helped on the stand last year?
+Priya: I do. Was it a good day?
+Jack: Not really. I've made a list of what went wrong.
+Priya: I heard it was in a bad place.
+Jack: No, the place was great. We were right by the main door, so everybody had to walk past us. But they only stopped for about three seconds. We had these huge posters, and we'd written everything we know about bridges on them. It was like a wall of words.
+Priya: Nobody reads that on a Saturday.
+Jack: And a lot of families came. The parents wanted to talk, and we had plenty of people to talk to them. But after a minute, the kids were bored, because we'd put up a sign that said, please don't touch.
+Priya: So they pulled their parents away.
+Jack: Exactly. We took four hundred leaflets, and I've still got most of them under my bed.
+D Which TWO problems did last year's stand have? | It was hard to find. | *There was too much to read. | Nobody was there to answer questions. | *Children had nothing to do. | There were not enough leaflets.
+A It was like a wall of words ; after a minute, the kids were bored
+W "Right by the main door" là rất dễ thấy, người trực thì đông, tờ rơi còn thừa cả đống. Hai chỗ hỏng thật là chữ quá nhiều và trẻ con không được chạm vào gì.
+P too much to read = It was like a wall of words ; Children had nothing to do = the kids were bored
+T all | the place was great ; we had plenty of people to talk to them ; I've still got most of them
+V stand = gian hàng ; leaflet = tờ rơi ; pull away = kéo đi
+@
+Priya: So this year, let's give them something to do. I'd like everybody to build a bridge between two tables, out of one sheet of paper.
+Jack: One sheet? Is that possible?
+Priya: If you fold it like a fan, it holds a mug of coffee. I've tried it.
+Jack: That's brilliant. Let's do that. And I could show my film about the bridge in Norway.
+Priya: How long is it?
+Jack: Twenty minutes.
+Priya: Jack, nobody's going to stand there for twenty minutes.
+Jack: Okay, no film. What about the big model from the second-year lab?
+Priya: It's behind glass. It's the same problem as last year.
+Jack: True. A quiz, then, with a prize?
+Priya: Every stand has a quiz. I'd rather put up a big map, and ask people to tell us about a bridge they remember. Where they met somebody, or where they dropped their phone in the river.
+Jack: Oh, I love that. People like telling stories.
+D Which TWO things will visitors do at the stand this year? | *make a bridge out of paper | watch a film | look at a model | take part in a quiz | *talk about a bridge they remember
+A That's brilliant. Let's do that. ; Oh, I love that.
+W Năm ý đều được nhắc, nên phải nghe người kia phản ứng thế nào. "Let's do that" và "I love that" là đồng ý. Phim quá dài, mô hình để trong tủ kính, câu đố thì gian nào cũng có.
+P make a bridge out of paper = build a bridge between two tables, out of one sheet of paper ; talk about = tell us about
+T change | I could show my film ; What about the big model ; A quiz, then, with a prize
+V fold = gấp ; fan = cái quạt ; I'd rather = mình thích ... hơn
+@
+Jack: Did you show the plan to Doctor Hale?
+Priya: I did. I was afraid she'd say it costs too much, but she didn't even look at the money.
+Jack: That's a first.
+Priya: And she likes the paper bridges. She only asked who'd be standing there. When I said you and me, she made a face.
+Jack: Thank you very much.
+Priya: No, it's a good point. She wants two first-year students with us, because visitors ask them different questions. Is the food good? Was it hard to make friends?
+Jack: That's true. We've forgotten all that.
+Priya: So I've asked Sam and Lucy, and they've both said yes.
+C What change does their tutor want? | They should spend less money. | They should make fewer paper bridges. | *They should include some new students.
+A She wants two first-year students with us
+W Priya sợ cô chê tốn tiền, nhưng cô không hề xem tới. Cô thích cầu giấy. Điều cô muốn đổi là thêm hai sinh viên năm nhất.
+P some new students = two first-year students
+T not | I was afraid she'd say it costs too much ; she likes the paper bridges
+V That's a first = lần đầu đấy ; make a face = nhăn mặt ; a good point = ý đúng
+== match | How will the students get each of these things for the stand? | reuse
+O make their own
+O borrow from somebody
+O buy new
+@
+Jack: Okay, let's go through the things we need. Lights first. That corner's really dark.
+Priya: I saw some nice ones in town, for thirty pounds each.
+Jack: Thirty! And we need four of them.
+Priya: I know. So I thought, we're engineers. Why don't we build some?
+Jack: I'd love to, but the safety people would never let us plug them in. Listen, the theatre club's got a room full of lights. My flatmate has the key, and she owes me a favour.
+Priya: Then ask her tonight, before somebody else does.
+M the lights > B
+A the theatre club's got a room full of lights
+W Mua thì 30 bảng một cái, tự làm thì không được phép cắm điện. Cuối cùng Jack nhờ bạn cùng nhà lấy đèn của câu lạc bộ kịch.
+P borrow from somebody = she owes me a favour
+T change | I saw some nice ones in town ; Why don't we build some
+V plug in = cắm điện ; owe somebody a favour = nợ ai một lần giúp ; go through = xem lại từng thứ
+@
+Priya: Next, the big map for the stories.
+Jack: The geography department must have one.
+Priya: They do, and it's beautiful. But people are going to write on ours, and put pins in it. We can't give it back full of holes.
+Jack: Good point. Can you order one that size?
+Priya: You can, but it takes three weeks to come. I'd rather paint it myself, on an old bed sheet. It doesn't have to be perfect. In fact, it's nicer if it isn't.
+Jack: I'll bring the tea. I can't paint.
+M the map > A
+A I'd rather paint it myself
+W Mượn của khoa Địa lý thì trả lại sẽ đầy lỗ ghim, đặt mua thì ba tuần mới tới. "I'd rather" báo quyết định: Priya tự vẽ.
+P make their own = I'd rather paint it myself
+T change | The geography department must have one ; Can you order one that size
+V pin = ghim ; hole = lỗ ; bed sheet = ga trải giường
+@
+Jack: And the paper for the bridges? The office throws away boxes of it every week. It's only printed on one side.
+Priya: I tried that. It's been through the printer, so it's soft, and the bridges fall down.
+Jack: So it has to be new?
+Priya: New, and a bit thicker. It's four pounds for a big packet. I'll get two on my way home, and you can put it in the budget.
+Jack: Fine, but keep the receipt this time.
+Priya: That was one time, Jack.
+M the paper > C
+A I'll get two on my way home
+W Giấy cũ của văn phòng bị mềm nên cầu sập. Priya sẽ ghé mua hai gói giấy mới trên đường về. "Keep the receipt" cũng là dấu hiệu của việc mua.
+P buy new = It's four pounds for a big packet
+T other | The office throws away boxes of it every week
+V throw away = vứt đi ; packet = gói ; thick = dày
+@
+Priya: And I'd like everybody who builds a bridge to get a badge. Something like, my bridge stood up.
+Jack: That's a nice idea. There's a website that prints them. It's sixty pence each, though.
+Priya: And we need three hundred. No, that's far too much.
+Jack: Don't the art students have a machine for that?
+Priya: They do, and they said we can come in on Thursday evening and use it. So bring your friends, because three hundred badges is a lot of work.
+Jack: I'll tell them there's pizza.
+M the badges > A
+A we can come in on Thursday evening and use it
+W Thứ được mượn là cái máy, không phải huy hiệu. Hai bạn sẽ đến tự làm 300 cái, nên đáp án là tự làm.
+P make their own = three hundred badges is a lot of work
+T words | There's a website that prints them ; Don't the art students have a machine
+V badge = huy hiệu ; though = nhưng mà ; far too much = quá nhiều
+@
+Jack: Last thing. What do we wear? It should be something that looks the same.
+Priya: Last year, they bought T-shirts, didn't they?
+Jack: They did, and they were so ugly that I clean my bike with mine.
+Priya: So, not those.
+Jack: What about yellow jackets, like real engineers wear? The company I worked for last summer has hundreds. I'm sure they'd let us have six for the day, if they come back clean.
+Priya: Perfect. People will see us from the car park.
+M the clothes > B
+A I'm sure they'd let us have six for the day
+W Mua áo là chuyện năm ngoái. Lần này Jack xin công ty cũ cho dùng sáu áo khoác trong một ngày rồi trả, tức là mượn.
+P borrow from somebody = if they come back clean
+T past | Last year, they bought T-shirts
+V ugly = xấu ; the company I worked for = công ty mình từng làm ; let us have = cho mình lấy
+
+# p1-washing | 1 | A repair visit | Một khách gọi thợ đến sửa máy giặt. | You will hear a woman phoning a repair company about her washing machine. | Steve=bm_george, Paula=af_bella
+== form | Quick Fix Repairs: booking form | ONE WORD AND/OR A NUMBER
+- Machine: washing machine
+@
+Steve: Good morning, Quick Fix Repairs. Steve speaking.
+Paula: Oh, hello. It's about my washing machine. I think it's dying.
+Steve: Let's see if we can save it. Can I start with your name?
+Paula: It's Paula Wexley.
+Steve: Is that W, E, X, F, O, R, D?
+Paula: No, everybody writes that. It's W, E, X, L, E, Y.
+Steve: L, E, Y. Got it. Thanks, Paula.
+G Name: Paula [Wexley]
+A It's W, E, X, L, E, Y.
+W Steve đánh vần sai thành Wexford, Paula sửa lại. Trong đề thi, cách viết đúng thường đến sau chữ "No".
+T change | W, E, X, F, O, R, D
+V Got it = hiểu rồi ; save = cứu ; start with = bắt đầu bằng
+- Address: flat 3, 28 Orchard Road
+@
+Steve: And what's the address, please?
+Paula: It's flat three, twenty-eight Orchard Road.
+Steve: Is that the one by the hospital?
+Paula: No, that's Orchard Street. We're near the swimming pool. Everybody gets it wrong.
+Steve: I'll tell the engineer. Can he park outside?
+Paula: Not in front of the building, I'm afraid. But there's plenty of space at the back.
+Steve: At the back. Lovely. He's got a big van.
+G Parking: at the [back] of the building
+A But there's plenty of space at the back.
+W Phía trước tòa nhà không đỗ được. Sau "But" mới là chỗ đỗ xe: phía sau.
+P Parking = Can he park outside
+T not | Not in front of the building, I'm afraid
+V engineer = thợ kỹ thuật ; plenty of = nhiều ; van = xe tải nhỏ
+@
+Steve: Now, the machine itself. How old is it?
+Paula: Well, we've been in this flat for ten years, and we bought it a bit later. So, eight?
+Steve: Eight years.
+Paula: No, hang on. We got it the week my son was born, and he's just had his seventh birthday.
+Steve: So, seven years.
+Paula: Yes. That's old for a washing machine, isn't it?
+Steve: It's not young. But I've got one at home that's twenty.
+G Age of machine: [seven/7] years
+A So, seven years.
+W Có bốn con số: 10 năm ở căn hộ, 8 là đoán, 20 là máy của Steve. "No, hang on" báo hiệu Paula sửa lại thành 7.
+P Age = How old is it
+T number | we've been in this flat for ten years ; So, eight ; one at home that's twenty
+V hang on = khoan đã ; a bit later = muộn hơn chút ; flat = căn hộ
+@
+Steve: And what exactly is it doing?
+Paula: Well, it fills up, and it turns round. There's no strange noise, and nothing comes out on the floor.
+Steve: That's something. So, what's wrong?
+Paula: When it finishes, the clothes are still completely wet. I have to squeeze every shirt by hand.
+Steve: Ah. That sounds like the pump. It's usually something small, like a coin or a sock.
+Paula: With my children, it could be a sandwich.
+G Problem: clothes are [wet] at the end
+A the clothes are still completely wet
+W Không có tiếng lạ, không rò nước ra sàn. Vấn đề là giặt xong quần áo vẫn còn ướt sũng.
+P at the end = When it finishes
+T not | There's no strange noise ; nothing comes out on the floor
+V squeeze = vắt ; pump = máy bơm ; coin = đồng xu
+@
+Steve: Right, let's find a time. I could send somebody tomorrow, between two and four.
+Paula: Tomorrow's Wednesday. I'm at work all day on Wednesdays.
+Steve: Okay. Friday morning?
+Paula: Friday would be fine, but I really can't wait that long. I've got the shirts of a whole football team here.
+Steve: Then it'll have to be Thursday. But it's early. Half past seven.
+Paula: Half past seven's perfect. I'm always up.
+G Day of visit: [Thursday], early in the morning
+A Then it'll have to be Thursday.
+W Thứ Tư Paula đi làm cả ngày, thứ Sáu thì lâu quá. "Then it'll have to be" là câu chốt: thứ Năm.
+P early in the morning = Half past seven
+T change | Tomorrow's Wednesday ; Friday would be fine
+V I'm always up = lúc nào mình cũng dậy rồi ; it'll have to be = đành phải là ; that long = lâu tới vậy
+== notes | Cost and preparation | ONE WORD AND/OR A NUMBER
+h Cost
+@
+Paula: Can I ask how much this is going to cost?
+Steve: Of course. It's forty-five pounds for the visit, and that includes the first hour.
+Paula: The website said thirty-five.
+Steve: That's our old price, I'm afraid. We put it up in January, and nobody's changed the website. I'm sorry about that.
+Paula: And if he needs a new part?
+Steve: Then he'll ask you before he does anything. A new pump's about sixty, but most of the time, we don't need one.
+G Price of a visit: £[45/forty-five]
+A It's forty-five pounds for the visit
+W 35 trên trang web là giá cũ, 60 là giá một cái bơm mới. Tiền công một lần đến là 45 bảng.
+P Price = how much this is going to cost
+T past | The website said thirty-five ; A new pump's about sixty
+V put up = tăng giá ; include = bao gồm ; part = linh kiện
+@
+Paula: Is there any kind of discount? I'm a student. Well, an old one.
+Steve: We don't do one for students, sorry. But are you a member of the library?
+Paula: The library? Yes, I am. Why?
+Steve: It's a bit unusual, but my boss loves it. If you show your library card, you get ten per cent off.
+Paula: That's wonderful. I knew that reading was good for something.
+Steve: He says the same.
+G 10% discount with a [library] card
+A If you show your library card, you get ten per cent off.
+W Sinh viên không được giảm. Người có thẻ thư viện thì được bớt 10%.
+P 10% discount = ten per cent off
+T not | We don't do one for students
+V discount = giảm giá ; member = thành viên ; unusual = lạ
+h Before the visit
+@
+Steve: Now, before he comes, could you do a couple of things for us?
+Paula: Sure. Should I pull the machine out from the wall?
+Steve: No, please don't. It's heavy, and people hurt their backs. He'll do that.
+Paula: What, then?
+Steve: Just take everything out of the cupboard next to it. He needs to get to the pipes, and the last lady had forty tins of cat food in there.
+Paula: I've only got shoes.
+G Empty the [cupboard] next to the machine.
+A Just take everything out of the cupboard next to it.
+W Kéo máy ra là việc của thợ. Paula chỉ cần dọn hết đồ trong tủ bên cạnh, đề viết gọn thành "empty".
+P Empty = take everything out of
+T not | Should I pull the machine out from the wall
+V a couple of = vài ; cupboard = tủ ; pipe = ống nước
+@
+Paula: Should I turn the electricity off?
+Steve: No, leave it on. He has to test the machine. But do switch off the water, if you know where the tap is.
+Paula: I think it's under the sink.
+Steve: It usually is. Turn it to the right until it stops. And put an old towel on the floor, just in case.
+Paula: Water off, towel down. Fine.
+G Turn off the [water] and put a towel on the floor.
+A But do switch off the water
+W Điện thì để nguyên vì thợ cần thử máy. "Do switch off" nhấn mạnh việc cần làm: khóa nước.
+P Turn off = switch off
+T not | Should I turn the electricity off
+V tap = vòi, van nước ; sink = bồn rửa ; just in case = phòng khi
+h After the repair
+@
+Paula: And what if it breaks again the week after?
+Steve: Then we come back for nothing. Every repair is covered for six months.
+Paula: Do I need to sign something?
+Steve: No. He'll give you a receipt. Don't throw it away, because that's all we need to see. Some people take a photo of it, which is a good idea.
+Paula: I'll put it on the fridge.
+Steve: Perfect. We'll see you on Thursday, then.
+G Keep the [receipt]: repairs are free for six months.
+A He'll give you a receipt.
+W Không cần ký gì cả. "Don't throw it away" là cách nói khác của "keep": giữ lại hóa đơn.
+P Keep = Don't throw it away ; free = for nothing
+T other | Do I need to sign something ; Some people take a photo of it
+V for nothing = miễn phí ; be covered = được bảo hành ; receipt = hóa đơn, biên nhận
+
+# p2-island | 2 | A day on Fenna Island | Người lái thuyền giới thiệu hòn đảo cho khách trên đường ra đảo. | You will hear a guide on a boat giving visitors information about an island. | Nick=am_michael
+== match | What does the guide say about each of these places on the island? | once
+O It is closed at the moment.
+O It is a good place to swim.
+O Visitors have to pay to go in.
+O Visitors must not take anything away.
+O It has the best view of the mainland.
+O It gets busy later in the day.
+O It is now used in a different way.
+@
+Nick: Good morning, everybody, and welcome on board. My name's Nick. It's forty minutes to Fenna Island, so let me tell you what you'll find there.
+Nick: First, the café at the harbour. You'll smell it before we land, because they bake their own bread. At this time of the morning, it's lovely, and you'll have it almost to yourselves.
+Nick: But at about one o'clock, three more boats arrive, and then there's a queue out of the door. So if you want your lunch in peace, have it early.
+M the harbour café > F
+A there's a queue out of the door
+W Buổi sáng quán vắng, nhưng khoảng một giờ có thêm ba chuyến thuyền và khách xếp hàng ra tận cửa: tức là về sau mới đông.
+P gets busy later in the day = at about one o'clock, three more boats arrive
+T change | you'll have it almost to yourselves
+V on board = lên tàu ; queue = hàng người chờ ; in peace = yên tĩnh
+@
+Nick: Next, the lighthouse. Everybody wants to climb it, and I understand why, because on a clear day, you can see the mainland from the top.
+Nick: It doesn't cost anything, by the way. It used to be two pounds. But the stairs are a hundred and fifty years old, and last month, one of them broke.
+Nick: They're repairing it now, so I'm afraid that this time, you'll have to enjoy it from the outside.
+M the lighthouse > A
+A you'll have to enjoy it from the outside
+W Hai lựa chọn khác cũng được nhắc: nhìn thấy đất liền và phải trả tiền ("used to be"). Nhưng cầu thang đang sửa, chỉ được ngắm từ bên ngoài.
+P closed at the moment = you'll have to enjoy it from the outside
+T past | you can see the mainland from the top ; It used to be two pounds
+V lighthouse = hải đăng ; mainland = đất liền ; stairs = cầu thang
+@
+Nick: Then there's the old school. There hasn't been a child in it since nineteen sixty, but please don't walk past it.
+Nick: A few years ago, a group of artists moved in. They paint, they make cups and plates, and they're happy to talk while they work.
+Nick: Some people think it's rude to go in without buying anything. It isn't. The artists told me that the thing they miss most on the island is conversation. So go in, and ask them something.
+M the old school > G
+A a group of artists moved in
+W Trường không còn học sinh từ năm 1960, giờ là chỗ làm việc của các họa sĩ. Vào xem không phải trả tiền, cũng không cần mua gì.
+P used in a different way = a group of artists moved in
+T words | go in without buying anything
+V move in = dọn vào ; rude = bất lịch sự ; miss = thấy thiếu, nhớ
+@
+Nick: Now, beaches. There are two. The one by the harbour is very pretty, but that's where the boats turn round, so please stay out of the water there.
+Nick: Walk for fifteen minutes to the west beach instead. The water isn't deep, it's clean, and at this time of year, it's almost warm. I did say almost.
+Nick: Just remember that nobody's watching you. So stay where you can stand, and keep an eye on your children.
+M the west beach > B
+A Walk for fifteen minutes to the west beach instead.
+W Bãi cạnh bến đẹp nhưng thuyền quay đầu ở đó nên không được xuống nước. Bãi phía tây nước nông và sạch, hợp để bơi.
+P a good place to swim = The water isn't deep, it's clean
+T not | The one by the harbour is very pretty
+V turn round = quay đầu ; deep = sâu ; keep an eye on = để mắt tới
+@
+Nick: And finally, the cliffs, where the seabirds live. You'll see thousands of them, and they aren't afraid of people at all. That's exactly the problem.
+Nick: They put their eggs on the ground, right next to the path, and the eggs look just like stones. So keep your hands in your pockets, please, and leave everything as you find it. Not one feather, not one stone.
+Nick: My grandmother used to say that the birds were here first, and we're only visitors.
+M the cliffs > D
+A leave everything as you find it
+W Trứng nằm dưới đất và trông giống hòn đá, nên không được nhặt bất cứ thứ gì, kể cả một cái lông chim.
+P must not take anything away = leave everything as you find it
+T words | they aren't afraid of people at all
+V cliff = vách đá ; feather = lông chim ; pocket = túi áo, túi quần
+== map | island | Map of Fenna Island
+@
+Nick: Have a look at the map on the back of your ticket. We land here, at the harbour, in the south of the island.
+Nick: If you don't feel like walking, you can hire a bike. The bike shop used to be right at the harbour, and some maps still show it there, but it's moved.
+Nick: Go up the main road, and it's on the left-hand side, just before you reach the old school. Tell them Nick sent you, and you'll get, well, nothing, actually. But they'll smile.
+M the bike shop > F
+A it's on the left-hand side, just before you reach the old school
+W "Used to be right at the harbour" là chỗ cũ. Đi lên đường chính, tiệm nằm bên trái, ngay trước trường học cũ.
+T past | The bike shop used to be right at the harbour
+V land = cập bến ; feel like walking = muốn đi bộ ; left-hand side = phía bên trái
+@
+Nick: If you've brought your own lunch, there's a picnic area with tables. When you get to the old school, the road divides.
+Nick: Take the right fork, towards the lighthouse, and after five minutes, you'll see the lake on your right. The tables are on the north side of it, between the road and the water.
+Nick: Don't go round to the south side. It's very pretty, but the ground's wet all year, and I've lost a shoe there.
+M the picnic area > G
+A The tables are on the north side of it
+W Đến trường học, đi theo nhánh phải. Bàn nằm ở bờ bắc của hồ, giữa đường và mặt nước. Bờ nam bị ướt quanh năm.
+T not | Don't go round to the south side
+V divide = chia ra ; fork = nhánh rẽ ; ground = mặt đất
+@
+Nick: The stone circle is the oldest thing on the island. It's about four thousand years old, and nobody knows what it was for.
+Nick: Don't believe the postcards, because they make it look as if it's by the sea. In fact, it's in the wood, north-west of the old school.
+Nick: Follow the path until the trees open up, right in the middle of the wood. If you come out at the cliffs, you've gone too far. The cliffs are nice too, of course, but you've missed the stones.
+M the stone circle > A
+A right in the middle of the wood
+W Bưu thiếp chụp như thể nó nằm cạnh biển. Thật ra vòng đá ở giữa khu rừng, phía tây bắc trường học.
+T other | they make it look as if it's by the sea ; you've gone too far
+V stone circle = vòng đá cổ ; wood = khu rừng nhỏ ; go too far = đi quá
+@
+Nick: Please don't drink from the lake. There's clean water at the well, and it's free, but it's easy to miss.
+Nick: From the old school, take the left fork, as if you're going to the west beach. After about ten minutes, you'll cross a little bridge.
+Nick: The well's just after the bridge, on your right. Not on the left, that's a private garden, and the lady who lives there is tired of people asking for water. There's a sign, but the goats have eaten most of it.
+M the well > D
+A The well's just after the bridge, on your right.
+W Đi nhánh trái, qua cầu rồi nhìn bên phải. Bạn đang đi về hướng tây, nên bên phải là phía bắc của con đường.
+T not | Not on the left, that's a private garden
+V well = giếng ; private = riêng tư ; goat = con dê
+@
+Nick: Now, this is the most important thing I'll say all day, and it's about going home. We don't leave from the harbour, because in the afternoon, the water there is too low.
+Nick: We leave from the small pier on the east coast. From the lighthouse, walk back along the road for two minutes, and take the steps down to the sea. Look for the blue flag.
+Nick: The boat goes at five o'clock. Not five past five. Last week, two people had to spend the night with the goats.
+M the boat home > C
+A We leave from the small pier on the east coast.
+W Đến bằng bến ở phía nam nhưng về ở chỗ khác: cầu tàu nhỏ bên bờ đông, gần hải đăng.
+T change | We don't leave from the harbour
+V pier = cầu tàu ; coast = bờ biển ; steps = bậc thang
+
+# p4-sleep | 4 | Why we forget | Bài giảng tâm lý học: vì sao ta quên và làm sao để nhớ lâu. | You will hear part of a lecture about memory and forgetting. | Lecturer=bm_daniel
+== notes | Why we forget | ONE WORD ONLY
+h Forgetting
+@
+Lecturer: Good morning. Today I want to talk about forgetting.
+Lecturer: Most of us think of it as a fault, like a hole in a bag. Things fall out, and we're annoyed.
+Lecturer: But researchers now see it differently. Your brain throws things away on purpose, to make space for what matters. In other words, forgetting is a kind of cleaning.
+G Forgetting is a kind of [cleaning] that makes space for important things.
+A forgetting is a kind of cleaning
+W "A hole in a bag" là cách nghĩ thông thường. Sau "But", ý của người giảng là một kiểu dọn dẹp.
+P important things = what matters
+T other | like a hole in a bag
+V on purpose = có chủ ý ; matter = quan trọng ; in other words = nói cách khác
+@
+Lecturer: So how fast do we forget? In the eighteen eighties, a German researcher tested this on one person. Himself.
+Lecturer: He learned lists of words that meant nothing, and checked how many were left.
+Lecturer: After one hour, he had already lost about half. After a month, most of them were gone. The biggest drop, you see, comes right at the start.
+G In the first test, half of the words were lost after one [hour].
+A After one hour, he had already lost about half.
+W Sau một giờ đã mất khoảng một nửa. Sau một tháng thì gần như mất hết, nên "month" là chỗ dễ nhầm.
+P were lost = he had already lost
+T number | After a month, most of them were gone
+V drop = sự sụt giảm ; right at the start = ngay lúc đầu
+@
+Lecturer: Now, notice what he learned. Words with no meaning.
+Lecturer: If I give you a list of numbers, you'll lose it by lunch. If I tell you a story about my neighbour's horse, you'll still have it next week.
+Lecturer: The brain keeps things that have meaning. So the first piece of advice is simple. Connect new information to something you already know.
+G Things are easier to keep in mind when they have [meaning].
+A The brain keeps things that have meaning.
+W Dãy số thì quên ngay, câu chuyện thì nhớ cả tuần, vì câu chuyện có ý nghĩa.
+P easier to keep in mind = The brain keeps
+T other | If I give you a list of numbers
+V notice = để ý ; connect ... to = nối ... với ; advice = lời khuyên
+h Learning
+@
+Lecturer: The second thing is time. Imagine two students with the same exam.
+Lecturer: Anna studies for five hours on Sunday. Ben studies for one hour on five different days. Same book, same number of hours.
+Lecturer: On Monday, they do equally well. But a month later, Ben remembers far more. We call this spacing, and it's one of the strongest results we have.
+G Studying a little on different [days] is better than one long session.
+A Ben studies for one hour on five different days.
+W Anna học năm tiếng liền, Ben chia ra năm ngày. Thứ Hai kết quả ngang nhau, nhưng một tháng sau Ben nhớ nhiều hơn hẳn.
+P a little = for one hour ; one long session = five hours on Sunday
+T words | On Monday, they do equally well
+V equally well = tốt như nhau ; spacing = giãn cách thời gian ; far more = nhiều hơn hẳn
+@
+Lecturer: Why does it work? Because each time, you've started to forget, and your brain has to look for the answer.
+Lecturer: That effort is uncomfortable. It feels as if you're learning badly.
+Lecturer: In fact, the effort is the learning. If it feels easy, be careful. You're probably just reading.
+G Real learning happens when remembering takes [effort].
+A In fact, the effort is the learning.
+W Thấy khó chịu không phải là học kém. Chính sự cố gắng nhớ lại mới là học.
+P Real learning happens = is the learning
+T words | It feels as if you're learning badly
+V effort = sự cố gắng ; uncomfortable = khó chịu ; as if = như thể
+== notes | Sleep and memory | ONE WORD AND/OR A NUMBER
+h What the brain does at night
+@
+Lecturer: Let's move on to sleep. For a long time, we thought the sleeping brain was simply resting.
+Lecturer: We now know it's busy. During the night, it plays the day again, very quickly, and saves the useful parts.
+Lecturer: You could say that by day you write, and by night you press save.
+G The brain repeats the [day] very quickly and saves the useful parts.
+A it plays the day again, very quickly
+W "Simply resting" là suy nghĩ cũ. Bộ não "plays the day again", đề viết lại thành "repeats".
+P repeats = plays the day again
+T past | the sleeping brain was simply resting
+V move on to = chuyển sang ; rest = nghỉ ; by night = ban đêm
+@
+Lecturer: Here's an experiment I like. Two groups learned the same piano tune.
+Lecturer: One group learned it in the morning and was tested in the evening. The other learned it in the evening, slept, and was tested in the morning.
+Lecturer: Both waited twelve hours. But the second group played it better, and with fewer mistakes, although nobody had practised.
+G In one experiment, people who slept played a [piano] tune with fewer mistakes.
+A Two groups learned the same piano tune.
+W Hai nhóm cùng chờ 12 giờ. Nhóm được ngủ chơi đúng hơn dù không tập thêm.
+P people who slept = learned it in the evening, slept
+T words | Both waited twelve hours
+V experiment = thí nghiệm ; tune = giai điệu ; although = mặc dù
+@
+Lecturer: So what about students who study all night before an exam? I see you smiling.
+Lecturer: You may pass. The facts are still in your head at nine in the morning.
+Lecturer: But without sleep, they were never saved. Two weeks later, there's almost nothing left, and you have to start again for the final.
+G Students who study all night forget almost everything within two [weeks].
+A Two weeks later, there's almost nothing left
+W "You may pass" nghĩa là vẫn có thể đỗ. Vấn đề là hai tuần sau gần như quên hết.
+P forget almost everything = there's almost nothing left
+T words | You may pass
+V pass = thi đỗ ; there's nothing left = chẳng còn gì ; the final = kỳ thi cuối
+h Advice
+@
+Lecturer: What about short sleeps in the day? Good news.
+Lecturer: Even twenty minutes in the afternoon helps you to remember names and faces.
+Lecturer: But don't sleep for an hour or more. You'll wake up feeling heavy, and you'll sleep badly at night. Twenty minutes, and set an alarm.
+G Afternoon sleep: about [twenty/20] minutes
+A Twenty minutes, and set an alarm.
+W Ngủ một tiếng trở lên sẽ mệt và đêm khó ngủ. Con số nên theo là 20 phút.
+P Afternoon sleep = short sleeps in the day
+T number | don't sleep for an hour or more
+V wake up = thức dậy ; set an alarm = đặt báo thức
+@
+Lecturer: Let me finish with something you can do tonight. Don't read your notes from this lecture again.
+Lecturer: Instead, close the book, take a clean piece of paper, and write down everything you remember.
+Lecturer: You'll miss some things. That's fine. Look only at those, and then go to bed. Next week, we'll talk about false memories. Thank you.
+G After a lecture, write what you remember on a clean piece of [paper].
+A take a clean piece of paper
+W "Don't read your notes" là việc không nên làm. Sau "Instead" là việc nên làm: gấp sách, lấy tờ giấy trắng và viết ra.
+P what you remember = everything you remember
+T not | Don't read your notes from this lecture again
+V instead = thay vào đó ; write down = viết ra ; miss = bỏ sót
+
+# p3-railway | 3 | Voices from the old railway | Hai sinh viên lịch sử bàn về các cuộc phỏng vấn người lớn tuổi về một tuyến đường sắt cũ. | You will hear two history students, Ella and Ben, discussing a project in which they interviewed older people about a railway line that has closed. | Ella=af_heart, Ben=bm_george
+== choice
+@
+Ella: So, Ben, how do we start the introduction? We have to say why we chose the old railway.
+Ben: Well, the honest answer is that the library was closed, and we were bored.
+Ella: We can't write that. Your grandfather worked there, didn't he?
+Ben: No, he was a bus driver. He hated trains. I think the real reason is the people. Everybody who remembers that line is over seventy-five now. In ten years, there'll be nobody left to ask.
+Ella: That's it. That's our first sentence.
+Ben: Quick, write it down.
+C Why did they choose to study the old railway? | Ben's grandfather used to work there. | *People's memories of it will soon be lost. | The library had a lot of information about it.
+A In ten years, there'll be nobody left to ask.
+W Ông của Ben lái xe buýt, thư viện thì hôm đó đóng cửa. "The real reason" báo trước lý do thật: mười năm nữa không còn ai để hỏi.
+P will soon be lost = In ten years, there'll be nobody left to ask
+T not | Your grandfather worked there ; the library was closed
+V honest = thành thật ; line = tuyến đường ; nobody left = không còn ai
+@
+Ella: What surprised you most, when we started the interviews?
+Ben: I thought people would say no. I'd written this long, polite letter, because I was sure that nobody would want to talk to us.
+Ella: And everybody said yes.
+Ben: In one day. That was nice, but it wasn't the big surprise. It was how much they remembered. Mr Hall told me the number of the train he took to school. Sixty-eight years ago!
+Ella: And I don't even know my own phone number.
+Ben: Exactly. I went home and wrote down my grandmother's stories the same night.
+C What surprised Ben most about the interviews? | how many people agreed to take part | *how good people's memories were | how old some of the people were
+A It was how much they remembered.
+W "That was nice, but it wasn't the big surprise" loại việc ai cũng đồng ý. Điều bất ngờ nhất là họ nhớ rất nhiều chi tiết.
+P how good people's memories were = how much they remembered
+T change | everybody said yes ; Sixty-eight years ago
+V polite = lịch sự ; I was sure that = mình cứ chắc rằng ; the same night = ngay tối đó
+@
+Ben: And you? What was the hardest part?
+Ella: Not the questions. We'd practised those. And the recorder was easy, once I'd read the instructions.
+Ben: So what was it?
+Ella: Keeping quiet. When somebody stops talking, I want to help them. So I say something, and then they lose the thought.
+Ben: I do that, too.
+Ella: Our tutor told me to count to five in my head. The first time I did it, the lady told me the best story of the whole project, and I'd only got to four.
+C What did Ella find most difficult? | thinking of questions | using the equipment | *staying silent
+A Keeping quiet.
+W Câu hỏi thì đã luyện trước, máy ghi âm thì dễ. Khó nhất là giữ im lặng khi người kia ngừng nói.
+P staying silent = Keeping quiet ; most difficult = the hardest part
+T not | Not the questions ; the recorder was easy
+V instructions = hướng dẫn ; lose the thought = quên mất ý đang nói ; tutor = giảng viên hướng dẫn
+@
+Ben: Should we put the photographs in? We've got about sixty.
+Ella: Sixty's far too many. And half of them are trains, and they all look the same to me.
+Ben: Never say that to a train person. We could put them all on a website, and just give people the link.
+Ella: We could, but nobody opens links. Why don't we choose one for each person? A picture of them when they were young, next to their own words.
+Ben: Five people, five pictures. That's much stronger.
+Ella: And it's less work.
+C What will they do with the photographs? | put them all on a website | *use only a few of them | leave them out of the project
+A Why don't we choose one for each person?
+W Đưa hết lên web là ý của Ben, nhưng Ella bác: "nobody opens links". Hai bạn chốt mỗi người một tấm, tức là chỉ dùng năm trong sáu mươi tấm.
+P only a few of them = Five people, five pictures
+T change | We could put them all on a website ; Should we put the photographs in
+V link = đường dẫn ; far too many = quá nhiều ; each = mỗi
+@
+Ella: What did Doctor Marsh say about the ending?
+Ben: She said, don't finish with the day the line closed. Everybody does that, and it's sad.
+Ella: But it was sad.
+Ben: She knows. But she asked me what the place is now. And I said, it's a path for bikes, with a café in the old ticket office. And she said, there's your ending.
+Ella: Oh, she's right. Children ride to school on it. It's still taking people somewhere.
+Ben: Write that down before you forget it.
+C How does their tutor think the project should end? | with a sad memory | with the day when the line closed | *with the way the line is used today
+A she asked me what the place is now
+W Cô dặn "don't finish with the day the line closed" vì ai cũng làm thế và buồn. "There's your ending" chỉ vào chuyện nơi đó bây giờ là đường xe đạp.
+P the way the line is used today = what the place is now
+T not | don't finish with the day the line closed ; it's sad
+V ending = phần kết ; ticket office = phòng bán vé ; ride = đạp xe
+== match | What do the students say about each of these interviews? | once
+O It was about something else.
+O The sound is not clear.
+O It needs to be shorter.
+O Some of the facts were wrong.
+O The speaker became upset.
+O The speaker did not want to be recorded.
+O It was better the second time.
+@
+Ben: Right, let's go through the interviews one by one. Mr Hall first, the man with the train numbers.
+Ella: He was charming. And he brought that lovely old map.
+Ben: He did. But I checked his dates, and the bridge wasn't built in nineteen forty-eight. It was six years later. And the big snow was a different winter.
+Ella: Does it matter? It's how he remembers it.
+Ben: We can keep it, but we have to add a note. If we don't, people will think it's our mistake.
+Ella: Fair enough.
+M Mr Hall > D
+A the bridge wasn't built in nineteen forty-eight
+W Ella khen ông dễ mến, nhưng Ben kiểm tra lại thì năm xây cầu và mùa đông có tuyết lớn đều sai.
+P Some of the facts were wrong = the bridge wasn't built in nineteen forty-eight
+T words | He was charming
+V charming = dễ mến ; add a note = thêm ghi chú ; fair enough = cũng đúng
+@
+Ella: Then the twin sisters. I laughed so much that day.
+Ben: Me too. They finish each other's sentences.
+Ella: That's the trouble. When I listened at home, I couldn't tell who was speaking. And they were both drinking tea. There's a spoon in every answer.
+Ben: Can't you clean it up on the computer?
+Ella: I've tried. You can understand about half of it. It's a pity, because what they say is wonderful.
+Ben: Then let's write to them, and ask them to check the words.
+M the twin sisters > B
+A You can understand about half of it.
+W Nội dung thì hay, nhưng hai người nói chen nhau, lại có tiếng thìa khuấy trà, nên chỉ nghe ra khoảng một nửa.
+P The sound is not clear = You can understand about half of it
+T words | They finish each other's sentences ; what they say is wonderful
+V twin = sinh đôi ; tell = phân biệt ; it's a pity = thật tiếc
+@
+Ben: Next, Mrs Brandt, from the ticket office. You did that one alone.
+Ella: I did. Twice, actually. The first time, her son sat next to her and answered everything. He's very nice, but he wasn't even born when the line closed.
+Ben: Oh dear.
+Ella: So I went back on a Tuesday, when he was at work. And she was a different person. She even sang me the song that they used to sing on the night train.
+Ben: You're joking. We have to use that.
+Ella: I know. I've listened to it ten times.
+M Mrs Brandt > G
+A So I went back on a Tuesday
+W Lần đầu con trai bà trả lời thay hết. Lần sau anh ấy đi làm, bà nói chuyện như một người khác, còn hát nữa.
+P better the second time = she was a different person
+T other | her son sat next to her and answered everything
+V actually = thật ra ; you're joking = đùa à ; go back = quay lại
+@
+Ben: Now, the farmer. I was there for three hours.
+Ella: Three hours! So that's the one we have to cut.
+Ben: Not really. I only recorded twenty minutes. The problem is, there isn't a train in it. He told me about his cows, all of them, by name. And when I asked about the railway, he said, what railway?
+Ella: But the line went right through his field!
+Ben: I know. He'd never noticed.
+Ella: That's the funniest thing I've heard all week.
+M the farmer > A
+A there isn't a train in it
+W Ba tiếng là thời gian Ben ngồi đó, bản ghi chỉ dài hai mươi phút nên không cần cắt. Vấn đề là bác nông dân chỉ kể về đàn bò.
+P about something else = He told me about his cows
+T change | So that's the one we have to cut
+V cut = cắt bớt ; by name = gọi tên từng con ; notice = để ý
+@
+Ella: Which leaves the engine driver, Mr Costa. For me, that's the heart of the whole project.
+Ben: For me, too. Not too long, not too short.
+Ella: And when he got to the last journey, he couldn't go on. He just looked at his hands. I didn't know what to do, so I turned the recorder off.
+Ben: That was the right thing to do. Can we use it?
+Ella: He says yes. He'd only like to hear it first.
+Ben: Then let's take it to him on Sunday. I'll bring a cake.
+M the engine driver > E
+A he couldn't go on
+W Kể đến chuyến tàu cuối, ông nghẹn lại không nói tiếp được. Ella tắt máy vì tế nhị, còn ông vẫn đồng ý cho dùng bản ghi.
+P The speaker became upset = he couldn't go on
+T words | I turned the recorder off ; He'd only like to hear it first
+V the heart of = phần cốt lõi của ; go on = nói tiếp ; engine driver = người lái tàu
+
+# p1-telescope | 1 | Borrowing a telescope | Một ông bố gọi câu lạc bộ thiên văn để mượn kính cho con gái. | You will hear a man phoning an astronomy club to borrow a telescope. | Helen=bf_isabella, Ravi=bm_fable
+== form | Northfield Astronomy Club: loan form | ONE WORD AND/OR A NUMBER
+@
+Helen: Northfield Astronomy Club, Helen speaking.
+Ravi: Hello. I heard that you lend telescopes to people. Is that really true?
+Helen: It is. You don't even have to be a member. Shall I take your details?
+Ravi: Please. My name's Ravi Kapoor.
+Helen: Is that with a C?
+Ravi: With a K. K, A, P, double O, R.
+Helen: Lovely. And have you used a telescope before?
+Ravi: Once. I looked at a street light for ten minutes.
+G Name: Ravi [Kapoor]
+A With a K. K, A, P, double O, R.
+W Helen hỏi có phải chữ C không, Ravi sửa thành chữ K. "Double O" là hai chữ O liền nhau.
+T spell | Is that with a C ; double O
+V lend = cho mượn ; details = thông tin cá nhân ; member = thành viên
+@
+Helen: Don't worry, everybody does that. So, is it for yourself?
+Ravi: It's for my daughter, really. She's nine, and she's mad about space.
+Helen: How lovely. Is it a birthday present?
+Ravi: No, her birthday's in the summer. Her class is doing a project on the moon, and she has to draw what she sees for two weeks. I thought the internet would be enough, but the teacher wants real drawings.
+Helen: What a good teacher.
+G Reason: daughter's school project about the [moon]
+A Her class is doing a project on the moon
+W Con gái mê vũ trụ, nhưng đề hỏi dự án ở trường làm về gì: mặt trăng. Quà sinh nhật thì Ravi nói "No".
+P school project = Her class is doing a project
+T not | Is it a birthday present ; she's mad about space
+V be mad about = mê ; real = thật ; What a good teacher = Cô giáo tốt quá
+@
+Helen: Then you won't want our biggest one. It's wonderful, but it weighs twenty kilos, and it takes an hour to put together.
+Ravi: Goodness. What else is there?
+Helen: There's a middle one, but that's out until March. And there's a small one, which is what I'd choose for a child anyway. It's only four kilos, and it stands on a table.
+Ravi: Four kilos sounds perfect. She can carry it herself.
+Helen: She'll want to take it to bed.
+G Weight of telescope: [four/4] kilos
+A It's only four kilos, and it stands on a table.
+W Cái lớn nặng 20 kg, cái vừa thì đang có người mượn tới tháng Ba. Ravi chọn cái nhỏ, 4 kg.
+P Weight = it weighs
+T number | it weighs twenty kilos ; There's a middle one
+V weigh = nặng ; put together = lắp ráp ; anyway = dù sao đi nữa
+@
+Ravi: And how much does it cost?
+Helen: The loan's free, but we do ask for a deposit. It's sixty pounds, and you get it back when the telescope comes home.
+Ravi: That's fair. Can I pay by card?
+Helen: I'm afraid we're not that modern. It has to be cash. And if it's late, we keep five pounds for every day.
+Ravi: That sounds serious.
+Helen: Well, somebody once kept one for a year.
+G Deposit: £60, in [cash]
+A It has to be cash.
+W Ravi hỏi trả bằng thẻ. "We're not that modern" là cách nói lịch sự của "không": phải trả tiền mặt.
+P £60 = sixty pounds
+T not | Can I pay by card
+V deposit = tiền đặt cọc ; loan = việc cho mượn ; That's fair = hợp lý
+@
+Ravi: Where do I pick it up? Do you have an office?
+Helen: No, we're just eleven people and a lot of biscuits. We used to meet in the church hall, but the lights next door were too bright. Now we're at the old mill, at the top of the hill.
+Ravi: The one by the river?
+Helen: No, that's the new one, and it's a restaurant. Ours is the old one. There's a wooden owl above the door.
+Ravi: An owl. Got it.
+G Collect from: the old [mill], at the top of the hill
+A Now we're at the old mill
+W Hội trường nhà thờ là chỗ cũ. Cối xay cạnh sông là cái mới, giờ thành nhà hàng. Câu lạc bộ ở cối xay cũ trên đồi.
+P Collect from = Where do I pick it up
+T past | We used to meet in the church hall ; The one by the river
+V pick up = đến lấy ; mill = cối xay ; next door = nhà bên cạnh
+== notes | Using the telescope | ONE WORD AND/OR A NUMBER
+h When and where
+@
+Ravi: Is there anything I should know before we start?
+Helen: A few things. First, don't wait until midnight. People think that it has to be completely dark, and for stars, that's true. But the moon's so bright that you can begin an hour after sunset.
+Ravi: Oh, that's good. She has to be in bed by nine.
+Helen: And half a moon is better than a full one. When it's full, there are no shadows, and everything looks flat.
+Ravi: I never knew that.
+G Start about an hour after [sunset].
+A you can begin an hour after sunset
+W Trời tối hẳn chỉ cần khi ngắm sao. Mặt trăng đủ sáng nên bắt đầu sau khi mặt trời lặn một tiếng.
+P Start = begin
+T not | don't wait until midnight
+V sunset = lúc mặt trời lặn ; shadow = bóng ; completely = hoàn toàn
+@
+Ravi: Can we use it from her bedroom?
+Helen: You can try, but you'll be disappointed. The glass in the window makes everything swim.
+Ravi: What if we open the window?
+Helen: That's worse, believe it or not. The warm air goes out, and the picture shakes. No, take it into the garden. And leave it there for half an hour before you use it, so that it gets as cold as the air.
+Ravi: So the telescope needs a coat, and then it doesn't.
+G Leave it in the [garden] for 30 minutes before you use it.
+A take it into the garden
+W Nhìn từ phòng ngủ hay mở cửa sổ đều làm hình rung. Phải mang ra vườn và để đó nửa tiếng cho nguội.
+P 30 minutes = half an hour
+T not | Can we use it from her bedroom ; What if we open the window
+V disappointed = thất vọng ; believe it or not = tin hay không thì tùy ; shake = rung
+h Care
+@
+Ravi: And what do I do if the glass gets dirty?
+Helen: Well, don't use your shirt. Everybody does, and it leaves little lines on the glass. And no water, please.
+Ravi: So what do I use?
+Helen: There's a soft brush in the box. It looks like something for make-up, and that's because it is. I bought it myself. Two seconds, very gently, and that's enough.
+Ravi: I'll hide it from my wife.
+G Clean the glass with the soft [brush] in the box.
+A There's a soft brush in the box.
+W Áo để lại vết xước, nước cũng không được dùng. Trong hộp có sẵn một cái cọ mềm.
+P Clean the glass = if the glass gets dirty
+T not | don't use your shirt ; no water, please
+V dirty = bẩn ; brush = cọ, bàn chải ; gently = nhẹ nhàng
+h Help
+@
+Ravi: How will she know what she's looking at?
+Helen: There's a book in the box as well, but it's rather old, and it's heavy. I'd print the map from our website. It's one page, and it shows the twelve biggest holes on the moon.
+Ravi: Only twelve?
+Helen: Twelve's plenty for two weeks. Let her find one every night, and give it her own name first. Then you look up the real one. My son called his Dave, and Big Dave.
+G Print the [map] from the club's website.
+A I'd print the map from our website
+W Trong hộp cũng có sách, nhưng "rather old". Lời khuyên bắt đầu bằng "I'd": in bản đồ trên trang web.
+P the club's website = our website
+T other | There's a book in the box as well
+V rather = khá là ; plenty = quá đủ ; look up = tra cứu
+@
+Ravi: This is so kind of you. Is there any way to say thank you?
+Helen: Well, we have our normal meeting on Tuesdays, but that's mostly about money. Come to the open evening. It's on the last Friday of every month. We'd love to see her drawings.
+Ravi: She'd be so proud. Do we need tickets?
+Helen: No, just turn up. But do bring something warm to drink. We've got biscuits, as I said, but our kettle died in October.
+G Visitors' evening: last [Friday] of the month
+A It's on the last Friday of every month.
+W Thứ Ba là buổi họp bình thường. Buổi mở cho khách là thứ Sáu cuối tháng.
+P Visitors' evening = the open evening
+T other | we have our normal meeting on Tuesdays
+V proud = tự hào ; turn up = cứ đến ; kettle = ấm đun nước
+
+# p2-museum | 2 | Volunteers at the museum | Người phụ trách nói chuyện với các tình nguyện viên mới của bảo tàng. | You will hear the manager of a museum's volunteers talking to a group of new people. | Ruth=bf_alice
+== choice
+@
+Ruth: Good evening, everybody, and thank you for coming. I'm Ruth, and I look after the volunteers here at the Harbour Museum.
+Ruth: Now, some of you told me you're worried because you don't know much about history.
+Ruth: Please don't be. We can teach you history. What we can't teach is being friendly. That's the one thing we really need.
+C What do new volunteers need most, according to Ruth? | a good knowledge of history | *a friendly manner | experience as a teacher
+A What we can't teach is being friendly.
+W Lịch sử thì bảo tàng dạy được. Điều không dạy được, và cần nhất, là sự thân thiện.
+P a friendly manner = being friendly
+T words | you don't know much about history ; We can teach you history
+V look after = phụ trách, chăm lo ; volunteer = tình nguyện viên
+@
+Ruth: Let me tell you a little about the building. A lot of people think it was a church, because of the tall windows.
+Ruth: Others say it was a school. In fact, it was built to keep fish cold. It was full of ice, from the floor to the roof.
+Ruth: So if a child asks why it's freezing in here, now you know.
+C What was the building first used for? | as a church | as a school | *for keeping food cold
+A it was built to keep fish cold
+W Nhiều người tưởng là nhà thờ hoặc trường học. "In fact" báo hiệu sự thật: nơi giữ lạnh cho cá.
+P keeping food cold = keep fish cold
+T other | A lot of people think it was a church ; Others say it was a school
+V in fact = thật ra ; freezing = lạnh cóng ; roof = mái nhà
+@
+Ruth: Right, your hours. We ask everybody for one afternoon a week. Not two, just one.
+Ruth: You can choose any day except Monday, when we're closed.
+Ruth: And if you can't come, please send me a message the day before. Don't phone the front desk. They're very busy, and I never get the note.
+C What should volunteers do if they cannot come? | phone the front desk | *write to Ruth | come on Monday instead
+A please send me a message the day before
+W Lễ tân rất bận nên không gọi điện. Thứ Hai bảo tàng đóng cửa. Việc cần làm là nhắn tin cho Ruth trước một ngày.
+P write to Ruth = send me a message
+T not | Don't phone the front desk ; any day except Monday
+V except = trừ ; front desk = quầy lễ tân
+@
+Ruth: What do you wear? Well, we used to have a uniform, a rather ugly brown one, and nobody was sad when it went.
+Ruth: These days you can wear your own clothes. All I ask is that you put on the blue scarf.
+Ruth: Visitors look for it when they need help, so please don't hide it under your coat.
+C What must volunteers wear? | a brown uniform | a blue coat | *something round the neck
+A All I ask is that you put on the blue scarf.
+W Đồng phục nâu là chuyện trước đây ("used to"). Giờ mặc đồ của mình, chỉ cần quàng khăn xanh. Áo khoác chỉ được nhắc để dặn đừng che mất khăn.
+P something round the neck = the blue scarf
+T past | we used to have a uniform ; don't hide it under your coat
+V used to = trước đây từng ; scarf = khăn quàng ; hide = giấu
+@
+Ruth: And what do you get? No money, I'm afraid.
+Ruth: But you can have free coffee in the café, and you can bring your family to the museum without paying.
+Ruth: And the part people like best: every spring, we take all the volunteers on a boat trip round the islands. Last year we even saw dolphins.
+C What do the volunteers enjoy most? | the free coffee | free entry for their families | *a day out at sea
+A we take all the volunteers on a boat trip round the islands
+W Cả ba quyền lợi đều có thật, nhưng "the part people like best" là chuyến đi thuyền mỗi mùa xuân.
+P enjoy most = the part people like best ; a day out at sea = a boat trip round the islands
+T all | you can have free coffee in the café ; you can bring your family to the museum without paying
+V I'm afraid = tiếc là ; island = hòn đảo ; dolphin = cá heo
+== choice
+@
+Ruth: Now let me take you round. We're standing in the main hall. The door on your left goes to the café.
+Ruth: The door on your right used to be the shop, but we've moved the shop upstairs. It's now the children's room.
+Ruth: You'll hear it before you see it.
+C What is behind the door on the right now? | the café | the shop | *a room for young visitors
+A It's now the children's room.
+W Bên trái là quán cà phê. Bên phải trước đây là cửa hàng, "now" là phòng trẻ em.
+P a room for young visitors = the children's room
+T past | The door on your left goes to the café ; used to be the shop
+V upstairs = trên lầu ; main hall = sảnh chính
+@
+Ruth: Go straight on, and you come to the ship room. It's our most popular room, and it has one simple rule.
+Ruth: People can take photos, and they can sit on the benches. They can even talk loudly, I don't mind.
+Ruth: But nobody touches the ropes. They're two hundred years old, and they break like biscuits.
+C What are visitors not allowed to do in the ship room? | take photographs | *touch the ropes | talk loudly
+A But nobody touches the ropes.
+W Chụp ảnh, ngồi ghế, nói to đều được. Riêng dây thừng 200 năm tuổi thì không được chạm.
+P not allowed to = nobody
+T all | People can take photos ; They can even talk loudly
+V rope = dây thừng ; bench = ghế dài ; I don't mind = tôi không phiền
+@
+Ruth: Upstairs is the map room. It's small and dark, and most visitors walk past it.
+Ruth: That's a pity, because it has my favourite thing in the whole building. It isn't the big gold map by the door.
+Ruth: It's a letter. A sailor wrote it to his daughter in eighteen twelve, and he drew a little cat at the bottom.
+C What is Ruth's favourite object in the museum? | a gold map | *an old letter | a painting of a cat
+A It's a letter.
+W "It isn't the big gold map" loại bản đồ. Con mèo chỉ là hình vẽ nhỏ cuối bức thư.
+P favourite object = my favourite thing
+T not | It isn't the big gold map ; he drew a little cat
+V that's a pity = thật tiếc ; sailor = thủy thủ
+@
+Ruth: One word about safety. If you hear the alarm, don't use the lift, and don't stop to get your coat.
+Ruth: Walk everybody out by the back stairs, and meet in the car park. Not the garden, please, the car park.
+Ruth: We count people there. Last time, three volunteers were in the garden eating sandwiches, and we looked for them for an hour.
+C Where should everybody go if they hear the alarm? | the garden | *the car park | the coat room
+A meet in the car park
+W Không ra vườn mà ra bãi đỗ xe, vì ở đó người ta đếm người. Áo khoác được nhắc để dặn đừng quay lại lấy.
+P Where should everybody go = Walk everybody out
+T not | Not the garden, please ; don't stop to get your coat
+V alarm = chuông báo động ; lift = thang máy ; count = đếm
+@
+Ruth: So, what happens next? You don't need to send me another form. I've got all of those.
+Ruth: Before you go tonight, please choose your day on the list by the door.
+Ruth: Then, on your first visit, you'll walk round with somebody who's done it for years. Just listen and enjoy it. Thank you, everybody.
+C What should the volunteers do before they go home tonight? | fill in a form | *choose a day | walk round the museum
+A please choose your day on the list by the door
+W Đơn thì đã nộp rồi. Đi quanh bảo tàng là việc của buổi đầu tiên. Việc của tối nay là chọn ngày trong danh sách cạnh cửa.
+P before they go home tonight = Before you go tonight
+T not | You don't need to send me another form ; on your first visit, you'll walk round
+V form = mẫu đơn ; for years = nhiều năm rồi
+
+# p4-fog | 4 | Catching water from fog | Bài giảng môi trường: những tấm lưới hứng nước từ sương mù. | You will hear part of a lecture about collecting water from fog. | Lecturer=bf_isabella
+== notes | How to catch fog | ONE WORD ONLY
+h An old idea
+@
+Lecturer: Good afternoon. Today, I want to talk about water, in places where there's almost none. There are no rivers, there's hardly any rain, and there's no money for machines that take the salt out of the sea.
+Lecturer: But some of these places do have something else. For months every year, they have fog. And fog, after all, is water.
+Lecturer: Catching it isn't a new idea. On one of the Canary Islands, hundreds of years ago, people got their water from a tree. It stood high on a hill, its leaves caught the fog, and the islanders collected what fell.
+G On one of the Canary Islands, a [tree] once gave people their water.
+A people got their water from a tree
+W Sông, mưa và nước biển đều được nhắc nhưng để nói là không có. Người trên đảo từng hứng nước nhỏ từ lá của một cái cây.
+P once = hundreds of years ago
+T not | There are no rivers ; hardly any rain
+V fog = sương mù ; hardly any = hầu như không có ; after all = suy cho cùng
+h The equipment
+@
+Lecturer: So how do you build a tree? In fact, it's very simple. If you saw one of these things from a distance, you'd think that somebody was going to play volleyball.
+Lecturer: There are two tall poles, and between them, there's a net, about as long as a bus. The wind pushes the fog through it, and tiny drops of water stay on the threads.
+Lecturer: They join together, they get heavy, and they run down into a pipe at the bottom. That's all it is. There's no engine, and there's nothing to switch on.
+G It looks like the equipment for playing [volleyball].
+A you'd think that somebody was going to play volleyball
+W Người giảng không nói "looks like" mà nói "you'd think that somebody was going to play": nhìn xa cứ tưởng sắp có trận bóng chuyền.
+P It looks like = you'd think that
+T words | how do you build a tree
+V pole = cột ; net = lưới ; thread = sợi
+@
+Lecturer: Now, the net. There are some very clever materials today, made in laboratories, and they can catch a lot more water. But they aren't cheap.
+Lecturer: So in most villages, they use a simple plastic net, which you can buy in any farm shop. Farmers put it over young plants to give them shade.
+Lecturer: Nobody designed it for fog. It just happens to work. And that matters, because when it tears, you can buy another piece the same day.
+G Most villages use a cheap net that is sold to give plants [shade].
+A Farmers put it over young plants to give them shade.
+W Vật liệu trong phòng thí nghiệm hứng được nhiều hơn nhưng đắt. Phần lớn dùng loại lưới nhựa nông dân che nắng cho cây non.
+P cheap = simple plastic net ; plants = young plants
+T other | very clever materials today, made in laboratories
+V material = vật liệu ; tear = rách ; it just happens to work = tình cờ lại dùng được
+@
+Lecturer: Here's the part I like best. The nets stand on hills, hundreds of metres above the houses. That sounds like a problem, because somebody has to carry everything up there.
+Lecturer: But they only have to do it once. After that, the water comes down through the pipe by itself, so nobody pays for electricity.
+Lecturer: And there isn't much work. All somebody has to do is climb up from time to time and brush the net, because dust stops the water.
+G The only regular job is to go up and [brush] the net.
+A climb up from time to time and brush the net
+W Khiêng đồ lên núi chỉ làm một lần. Việc làm đều đặn là thỉnh thoảng leo lên chải sạch bụi trên lưới.
+P regular = from time to time ; go up = climb up
+T change | somebody has to carry everything up there
+V by itself = tự nó ; from time to time = thỉnh thoảng ; dust = bụi
+h The right place
+@
+Lecturer: So can we do this everywhere? I'm afraid not. Plenty of cities have fog, but if it just sits there, it's no use to us. The drops are too light to fall. The fog has to move.
+Lecturer: So when an engineer looks for a good place, the first question isn't, how thick is the fog? It's about wind. It has to be there most days, and it should come from the same direction.
+Lecturer: Then you need a hill, not too far from the sea. And you need people who live close enough to use the water.
+G A good place has fog and a regular [wind].
+A It's about wind.
+W Sương dày mà đứng yên thì vô ích. Cần có gió gần như mỗi ngày và thổi cùng một hướng.
+P a regular = It has to be there most days
+T not | how thick is the fog
+V it's no use = vô ích ; thick = dày ; direction = hướng
+== notes | One village in Chile | ONE WORD AND/OR A NUMBER
+h A good beginning
+@
+Lecturer: Let me tell you about one village, because we can learn a lot from it. It's a small fishing village in the north of Chile.
+Lecturer: In nineteen ninety-two, after years of experiments, ninety-four nets on the mountain began to send water down to about three hundred people.
+Lecturer: Suddenly, they had enough to drink and to wash, and there was still some left over. So in a place where almost nothing had ever grown, people planted gardens. Visitors wrote that everybody was healthier, and happier too.
+G With the extra water, the villagers planted [gardens].
+A people planted gardens
+W Nước đủ uống, đủ tắm giặt mà vẫn còn thừa. Phần thừa ("left over") được dùng để trồng vườn.
+P extra = there was still some left over
+T number | ninety-four nets ; about three hundred people
+V experiment = thử nghiệm ; left over = còn thừa ; healthy = khỏe mạnh
+@
+Lecturer: It was a success. In some ways, it was too much of a success. The village got electricity, and then the telephone. People built summer houses, and the tourists came.
+Lecturer: In a few years, the number of people grew from three hundred to nine hundred. But the number of nets stayed the same.
+Lecturer: And in the months when there was no fog, which everybody had forgotten about, the tank was empty.
+G The population rose to [900/nine hundred], but there were no new nets.
+A the number of people grew from three hundred to nine hundred
+W Có hai con số trong cùng một câu: "from" là lúc đầu, "to" là về sau. Đề hỏi con số về sau.
+P The population rose = the number of people grew ; there were no new nets = the number of nets stayed the same
+T number | from three hundred
+V in some ways = xét theo mặt nào đó ; stay the same = giữ nguyên ; tank = bể chứa
+h What went wrong
+@
+Lecturer: Then there was the question of money. The families did pay for their water, a small amount every month. That was enough for the everyday work.
+Lecturer: But when something big broke, there was nothing left for repairs. And nobody knew whose job it was.
+Lecturer: The government said that it was the town's job. The town said that it was the village's. At one point, there were eight different groups in the discussion, and not one of them had a ladder.
+G There was no money for large [repairs].
+A there was nothing left for repairs
+W Tiền dân đóng chỉ đủ cho việc hằng ngày. Khi hỏng nặng thì không còn đồng nào để sửa.
+P no money = nothing left ; large = something big
+T change | That was enough for the everyday work
+V amount = khoản tiền ; whose job it was = việc của ai ; ladder = cái thang
+@
+Lecturer: You can guess the rest. One by one, the nets came down. Some were damaged, and some were taken away and used for other things.
+Lecturer: Ten years after that happy beginning, only nine of the ninety-four were still up there.
+Lecturer: And the water? It came by lorry, as it does in so many dry places, and it cost the village far more than the fog ever did.
+G After ten years, only [nine/9] nets were left.
+A only nine of the ninety-four were still up there
+W 94 là số lưới ban đầu, 10 là số năm. Số lưới còn lại là 9.
+P were left = were still up there
+T number | Ten years after that happy beginning ; the ninety-four
+V one by one = từng cái một ; damaged = bị hỏng ; far more = nhiều hơn hẳn
+h What we can learn
+@
+Lecturer: So, was it a bad idea? Not at all. There's a newer project in the mountains of Morocco, and it brings water to about thirteen villages.
+Lecturer: The nets are better there, but I don't think that's the reason it works. The team spent a long time with the families first. And everybody pays something, so there's always money for the next repair.
+Lecturer: So the lesson for engineers is a simple one. The net is the easy part. The difficult part is people. For next week, please read chapter six.
+G In a project like this, the hardest part is the [people].
+A The difficult part is people.
+W Lưới tốt hơn không phải lý do dự án ở Morocco chạy được. "The net is the easy part" là phần dễ, phần khó là con người.
+P the hardest part = The difficult part
+T not | The nets are better there ; The net is the easy part
+V not at all = không hề ; reason = lý do ; lesson = bài học
+
+# p3-garden | 3 | The roof garden project | Hai sinh viên bàn với nhau về dự án vườn trên mái của trường. | You will hear two students, Hana and Leo, discussing their plan for a garden on the roof of their college. | Hana=bf_isabella, Leo=bm_fable
+== choice
+@
+Hana: Leo, have you read the comments on our plan?
+Leo: The ones from Doctor Price? Yes. I thought she'd hate the budget.
+Hana: So did I. But she says the budget's fine.
+Leo: Really? So what's wrong?
+Hana: The title. She says nobody will understand it.
+Leo: The title! That took me an hour.
+Hana: I know. Sorry.
+C What does Doctor Price want them to change? | the budget | *the name of the plan | the length of the plan
+A The title. She says nobody will understand it.
+W Leo nghĩ cô sẽ chê phần kinh phí, nhưng cô bảo "the budget's fine". Chỗ cần sửa là tiêu đề. "An hour" là thời gian Leo nghĩ ra tiêu đề.
+P the name of the plan = The title
+T change | I thought she'd hate the budget ; That took me an hour
+V budget = kinh phí ; so did I = tôi cũng vậy
+@
+Leo: Okay, let's go through the roof itself. How much can it hold?
+Hana: That's the thing. It isn't the plants that are heavy. It's the soil, when it's wet.
+Leo: I'd never thought about that.
+Hana: After heavy rain, it's twice the weight. So we can't fill the whole roof. We'll use boxes along the walls, where it's strongest.
+C Why can't they put plants all over the roof? | The plants are too tall. | *The soil is too heavy after rain. | The walls are not strong enough.
+A It's the soil, when it's wet.
+W "It isn't the plants" loại cây. Đất ướt sau mưa nặng gấp đôi. Sát tường lại là chỗ chắc nhất.
+P after rain = when it's wet ; too heavy = it's twice the weight
+T not | It isn't the plants that are heavy ; along the walls, where it's strongest
+V hold = chịu được ; soil = đất trồng ; twice = gấp đôi
+@
+Leo: And what do we grow? I'd love tomatoes.
+Hana: Everybody loves tomatoes. But who waters them in August?
+Leo: Ah. Nobody's here in August.
+Hana: Exactly. So we need things that don't mind being forgotten. Herbs, mostly. They like dry places.
+Leo: Fine. Herbs. But one tomato, for me.
+Hana: One.
+C Why will they mostly grow herbs? | They are popular with students. | *They need little water. | They grow fast in August.
+A They like dry places.
+W Tháng Tám không có ai tưới. Cây thơm chịu khô được, nên hợp nhất. Thứ ai cũng thích là cà chua.
+P need little water = like dry places
+T words | Everybody loves tomatoes ; Nobody's here in August
+V herbs = rau thơm ; water = tưới ; don't mind = không ngại
+@
+Hana: Now, the bit I'm worried about. The wind.
+Leo: Is it that bad up there?
+Hana: I went up yesterday, and I lost my hat. It's probably in the river.
+Leo: So we need a wall?
+Hana: A wall makes it worse, actually. The wind goes over and comes down harder. A fence with holes in it is better, because it slows the wind down.
+C What does Hana say about building a wall? | It is too expensive. | *It makes the wind stronger. | It might fall into the river.
+A A wall makes it worse, actually.
+W Gió vượt qua tường rồi dội xuống mạnh hơn. Thứ rơi xuống sông là cái mũ của Hana.
+P makes the wind stronger = comes down harder
+T words | It's probably in the river
+V fence = hàng rào ; make it worse = làm tệ hơn ; slow down = làm chậm lại
+@
+Leo: What about the students? How do we get them to come up?
+Hana: I thought about a competition.
+Leo: Hmm. We did that last year, and four people came.
+Hana: Free food, then?
+Leo: Now you're talking. We grow it, we cook it, they eat it. One lunch a month.
+Hana: Oh, that's good. That's really good. Put that in.
+C How will they bring students to the garden? | *with a free meal every month | with a competition | with cooking lessons
+A One lunch a month.
+W Cuộc thi năm ngoái chỉ có bốn người đến. "We cook it" là hai bạn nấu, không phải lớp dạy nấu. Hana chốt ý bữa trưa: "Put that in".
+P a free meal every month = One lunch a month
+T change | I thought about a competition ; we cook it
+V competition = cuộc thi ; now you're talking = thế mới đúng chứ
+== choice
+@
+Leo: Shall we share the work? I'm happy to do the drawings.
+Hana: Good, because mine look like a child did them.
+Leo: Then you do the survey?
+Hana: I've done the survey. Forty answers. What I haven't done is phone the builder.
+Leo: I hate phoning people.
+Hana: I know you do. I'll call him tomorrow.
+C What will Hana do next? | draw the plan | ask people questions | *phone the builder
+A I'll call him tomorrow.
+W Leo vẽ. Khảo sát đã xong ("I've done the survey"). Hana sẽ gọi cho thợ xây.
+P phone = call
+T past | I'm happy to do the drawings ; I've done the survey
+V survey = khảo sát ; builder = thợ xây ; share the work = chia việc
+@
+Leo: What did people say in the survey, by the way?
+Hana: It surprised me. I thought they'd want flowers, or somewhere to study.
+Leo: And?
+Hana: Most of them just want somewhere quiet. No screens, no music. Somewhere to sit and do nothing.
+Leo: I'd come for that.
+Hana: So would I. So, more seats and fewer tables.
+C What do most students want from the garden? | beautiful flowers | a place to study | *somewhere to rest
+A Most of them just want somewhere quiet.
+W Hana tưởng họ muốn hoa hoặc chỗ học. Kết quả là họ muốn một nơi yên tĩnh để ngồi, không làm gì.
+P somewhere to rest = Somewhere to sit and do nothing
+T change | I thought they'd want flowers, or somewhere to study
+V by the way = nhân tiện ; so would I = tôi cũng thế ; seat = chỗ ngồi
+@
+Hana: Seats cost money, though.
+Leo: Not if we make them. My uncle has a shop full of old doors.
+Hana: Doors?
+Leo: You cut them and turn them over, and you've got a bench. He'd give them to us for nothing.
+Hana: And they'd survive the rain?
+Leo: If we paint them. Two coats.
+C How will they get the benches? | They will buy them in a shop. | *They will make them from old doors. | They will borrow them from Leo's uncle.
+A You cut them and turn them over, and you've got a bench.
+W Chú của Leo cho luôn những cánh cửa cũ, không phải cho mượn ghế. Hai bạn tự cắt và làm thành ghế.
+P make them from old doors = You cut them and turn them over
+T words | My uncle has a shop ; He'd give them to us
+V for nothing = miễn phí ; survive = chịu được ; a coat of paint = một lớp sơn
+@
+Hana: And when do we start? I'd like to say March.
+Leo: It's too cold in March. And I've got exams in April.
+Hana: May, then?
+Leo: May's good. But the soil has to be there before that. It takes three weeks to arrive.
+Hana: So we order it in April, exams or no exams.
+Leo: You order it. I'll carry it.
+C! When will they start work on the garden? | in March | in April | *in May
+A May's good.
+W Tháng Ba quá lạnh, tháng Tư Leo thi và chỉ đặt đất. Tháng Năm mới bắt đầu làm.
+P start work = when do we start
+T change | I'd like to say March ; So we order it in April
+V order = đặt hàng ; exams or no exams = dù có thi hay không
+@
+Leo: So, is that everything for Doctor Price?
+Hana: Nearly. She wants one page on what could go wrong.
+Leo: Only one page?
+Hana: Very funny. I'd put the wind first, then money.
+Leo: And what about us? In two years, we'll be gone. Who looks after it?
+Hana: Oh. That's the real problem, isn't it? Put that at the top.
+C What do they agree is the biggest risk? | the strong wind | *having nobody to look after the garden | not having enough money
+A That's the real problem, isn't it?
+W Lúc đầu Hana định xếp gió trước, rồi đến tiền. Nhưng cô đồng ý vấn đề thật sự là không ai chăm vườn khi họ ra trường.
+P the biggest risk = the real problem ; having nobody to look after the garden = In two years, we'll be gone
+T change | I'd put the wind first, then money
+V go wrong = trục trặc ; look after = chăm sóc ; risk = rủi ro
+
+# p1-flat | 1 | Looking for a room | Một sinh viên gọi hỏi phòng cho thuê. | You will hear a student phoning a woman about a room to rent. | Landlady=bf_lily, Daniel=bm_daniel
+== form | Room to rent | ONE WORD AND/OR A NUMBER
+@
+Landlady: Hello?
+Daniel: Oh, hello. I'm calling about the room. Is it still free?
+Landlady: It is, yes. Somebody came this morning, but they wanted a bigger one.
+Daniel: How big is it?
+Landlady: Well, it's not huge. There's a bed, a desk and a wardrobe. But it's got a balcony.
+Daniel: A balcony? That's wonderful.
+G Size: small, but it has a [balcony]
+A But it's got a balcony.
+W Phòng không rộng, nhưng có ban công. "But" thường đi trước thông tin quan trọng.
+P small = it's not huge
+T other | they wanted a bigger one
+V wardrobe = tủ quần áo ; balcony = ban công ; huge = rất rộng
+@
+Daniel: And how much is it a month?
+Landlady: It was four hundred and fifty, but I've put it down to four hundred and twenty.
+Daniel: Does that include the bills?
+Landlady: It includes water and heating. You pay for your own electricity. It's usually about thirty.
+Daniel: Okay. That's still less than I pay now.
+G Rent: £[420/four hundred and twenty/four hundred twenty] a month
+A I've put it down to four hundred and twenty
+W 450 là giá cũ. "Put it down to" nghĩa là hạ xuống còn 420. 30 là tiền điện.
+P Rent = how much is it a month
+T past | It was four hundred and fifty ; about thirty
+V put down = hạ giá ; bill = hóa đơn ; heating = sưởi
+@
+Landlady: Are you a student?
+Daniel: Yes, I'm in my second year. I study engineering.
+Landlady: Oh, good. The other two are students as well. One's a nurse, well, nearly a nurse, and one does art.
+Daniel: Are they noisy?
+Landlady: The nurse sleeps in the day, so everybody has to be quiet. No parties, I'm afraid.
+Daniel: That's fine. I'm not really a party person.
+G Other people in the house: an art student and a student [nurse]
+A One's a nurse, well, nearly a nurse
+W "Nearly a nurse" nghĩa là sắp thành điều dưỡng, tức là vẫn đang học. Bạn còn lại "does art".
+P an art student = one does art ; a student = nearly a nurse
+T words | No parties, I'm afraid
+V nearly = gần như ; engineering = kỹ thuật ; noisy = ồn ào
+@
+Daniel: How far is it from the university?
+Landlady: It's twenty-five minutes on foot. There's a bus, but it goes all round the town.
+Daniel: So the bus isn't quicker?
+Landlady: No, it's slower! Most people go by bike. It's ten minutes, and it's downhill.
+Daniel: Downhill in the morning. So it's uphill in the evening.
+Landlady: Well, yes. You'll have strong legs.
+G Fastest way to the university: by [bike]
+A Most people go by bike.
+W Đi bộ 25 phút, xe buýt đi vòng nên còn chậm hơn. Đạp xe chỉ 10 phút.
+P Fastest = quicker
+T all | It's twenty-five minutes on foot ; There's a bus
+V on foot = đi bộ ; quicker = nhanh hơn ; downhill = xuống dốc
+@
+Daniel: Can I come and see it?
+Landlady: Of course. When are you free?
+Daniel: Tomorrow, after four?
+Landlady: Tomorrow's no good, I'm at the dentist. What about Friday?
+Daniel: Friday's fine. Is half past five all right?
+Landlady: Half past five is perfect. I'll put the kettle on.
+G Visit: [Friday], 5.30 p.m.
+A What about Friday?
+W Ngày mai bà chủ đi nha sĩ. Hai người hẹn thứ Sáu lúc 5 giờ 30.
+P Visit = come and see it ; 5.30 = half past five
+T change | Tomorrow's no good
+V be no good = không được ; put the kettle on = đun nước pha trà
+== notes | Finding the house, and the rules | ONE WORD AND/OR A NUMBER
+h Getting there
+- walk along Park Road from the station
+@
+Landlady: Do you know the area at all?
+Daniel: Not really. I live on the other side of the river.
+Landlady: Right. So, come out of the station and walk along Park Road. Go past the cinema, and turn left at the bakery.
+Daniel: Left at the bakery.
+Landlady: That's it. If you see a school, you've gone too far.
+G After the cinema, turn left at the [bakery].
+A turn left at the bakery
+W Đi qua rạp chiếu phim, rẽ trái ở tiệm bánh. Thấy trường học là đã đi quá.
+P After the cinema = Go past the cinema
+T other | If you see a school, you've gone too far
+V go past = đi qua ; turn left = rẽ trái ; too far = quá xa
+@
+Daniel: And what number is the house?
+Landlady: It's number eighteen. But the eight has fallen off, so it looks like number one.
+Daniel: So I look for number one?
+Landlady: Look for the red door. All the others are white.
+Daniel: The red door. Got it.
+G It is the only house with a [red] door.
+A Look for the red door.
+W Số 8 bị rơi nên không dựa vào số nhà được. Chỉ nhà này có cửa đỏ.
+P the only house = All the others are white
+T not | it looks like number one
+V fall off = rơi ra ; look for = tìm
+h Rules
+@
+Daniel: Can I ask about the kitchen?
+Landlady: You share it with the other two. Everybody has their own shelf in the fridge.
+Daniel: And the washing machine?
+Landlady: It's in the garage. Please don't use it after ten at night, because it walks across the floor.
+Daniel: It walks?
+Landlady: You'll see.
+G Washing machine in the [garage]: not after 10 p.m.
+A It's in the garage.
+W Bếp dùng chung, còn máy giặt để ở nhà xe. "It walks" là nói vui: máy rung mạnh đến mức tự dịch chuyển.
+P not after 10 p.m. = Please don't use it after ten at night
+T other | You share it with the other two
+V share = dùng chung ; shelf = ngăn, kệ ; garage = nhà để xe
+@
+Daniel: Are pets allowed? I haven't got one. I'm just asking.
+Landlady: No dogs, sorry. We already have a cat.
+Daniel: Oh, I love cats.
+Landlady: You say that now. He'll want to sleep on your bed. His name's Biscuit.
+Daniel: Biscuit can sleep where he likes.
+G No dogs, because there is already a [cat].
+A We already have a cat.
+W "No dogs" nghĩa là không được nuôi chó. Trong nhà đã có mèo tên Biscuit.
+P there is already = We already have
+T not | No dogs, sorry
+V allowed = được phép ; where he likes = chỗ nào nó thích
+h Moving in
+@
+Daniel: And if I like the room, when could I move in?
+Landlady: It's empty now, but I want to paint it first. Give me until the end of the month.
+Daniel: So, the first of March?
+Landlady: The first of March. And I'll need one month's rent before that.
+Daniel: No problem. Thank you so much. See you on Friday.
+G Free from 1 March: the owner wants to [paint] it first.
+A I want to paint it first
+W Phòng đang trống, nhưng bà chủ muốn sơn lại trước. Vì vậy đến 1 tháng 3 mới dọn vào được.
+P Free from 1 March = Give me until the end of the month
+T other | It's empty now
+V move in = dọn vào ở ; empty = trống ; rent = tiền thuê
+
+# p2-walk | 2 | A night walk in the forest | Hướng dẫn viên dặn dò nhóm khách trước và trong chuyến đi rừng ban đêm. | You will hear a guide talking to visitors before and during a night walk in a forest. | Guide=bm_lewis
+== choice
+@
+Guide: Good evening, everyone. Welcome to the night walk. My name's Sam, and I'll be your guide.
+Guide: I know what you're hoping to see. Everybody wants an owl. Well, I can't promise an owl.
+Guide: What I can promise is bats. In fifteen years, I've never done this walk without seeing one. So, look up.
+C Which animal does the guide promise the group will see? | an owl | *a bat | a deer
+A What I can promise is bats.
+W Cú thì "can't promise". Dơi thì 15 năm nay chuyến nào cũng thấy.
+P will see = I've never done this walk without seeing one
+T not | I can't promise an owl
+V promise = hứa ; bat = con dơi ; owl = con cú
+@
+Guide: First, please turn off your phones. Not because of the noise. Because of the light.
+Guide: Your eyes need about half an hour to get used to the dark. One look at a bright screen, and you have to start all over again.
+Guide: And so does the person next to you.
+C Why must phones be turned off? | They are too noisy. | *They make it harder to see in the dark. | They frighten the animals.
+A Because of the light.
+W "Not because of the noise" là câu bẫy. Lý do là ánh sáng làm mắt phải quen lại với bóng tối từ đầu.
+P make it harder to see in the dark = Your eyes need about half an hour to get used to the dark
+T not | Not because of the noise
+V get used to = quen với ; bright = sáng ; all over again = lại từ đầu
+@
+Guide: Now, clothes. It's warm here in the car park, and I can see some of you in T-shirts.
+Guide: Down by the water, it's five degrees colder. So take a jacket.
+Guide: And look at the person next to you. If their coat makes a noise when they move, ask them to leave it in the car. The animals hear it long before they hear you.
+C What should people leave in the car? | a warm jacket | a T-shirt | *a noisy coat
+A If their coat makes a noise when they move
+W Nên mang áo khoác vì gần nước lạnh hơn 5 độ, nhưng không mang loại áo kêu sột soạt.
+P a noisy coat = their coat makes a noise
+T words | So take a jacket ; some of you in T-shirts
+V degree = độ ; leave behind = để lại ; long before = trước đó rất lâu
+@
+Guide: We walk in one line, behind me. The path is narrow, and there are roots across it.
+Guide: So don't take big steps. Walk like a cat, slowly, with your weight on the back foot.
+Guide: If you need to stop, don't shout. Just touch the shoulder of the person in front, and it comes up the line to me.
+C How can someone ask the group to stop? | by calling to the guide | *by touching the next person | by taking a big step
+A touch the shoulder of the person in front
+W Không gọi to. Chạm vai người phía trước, rồi tín hiệu truyền dần lên người dẫn đường.
+P the next person = the person in front
+T not | don't shout ; don't take big steps
+V narrow = hẹp ; root = rễ cây ; shoulder = vai
+@
+Guide: How long are we out? It's about three kilometres, so you might think forty minutes.
+Guide: But we stop a lot, and we stand still, and we listen. We'll be back here at eleven.
+Guide: That's two hours. So if you need the toilet, it's behind you, and this is the moment.
+C! How long does the walk take? | forty minutes | *two hours | three hours
+A That's two hours.
+W 3 km và 40 phút là điều người nghe có thể đoán. Vì dừng nhiều nên thật ra mất 2 tiếng.
+P How long does the walk take = How long are we out
+T number | you might think forty minutes ; It's about three kilometres
+V stand still = đứng yên ; this is the moment = giờ là lúc đấy
+== choice
+@
+Guide: Okay, stop here for a second. Can everybody hear that? That low sound, like somebody snoring?
+Guide: People always say it's a bird. Last week, a man told me it was a motorbike.
+Guide: It's a frog. One small frog, about as long as your thumb. He's calling for a girlfriend, and he does it all night.
+C What is making the low sound? | a bird | a motorbike | *a frog
+A It's a frog.
+W Người ta hay đoán là chim hoặc xe máy. Người dẫn đường nói rõ: một con ếch nhỏ bằng ngón tay cái.
+P the low sound = like somebody snoring
+T other | People always say it's a bird ; a man told me it was a motorbike
+V snore = ngáy ; thumb = ngón tay cái ; frog = con ếch
+@
+Guide: Look at this old tree. Put your hand in here, gently. It's empty inside.
+Guide: You might think it's dying. It isn't. It's six hundred years old, and it's doing very well.
+Guide: The living part of a tree is just under the skin. The middle can disappear, and the tree doesn't care. And lots of animals get a free house.
+C What does the guide say about the old tree? | It is dying. | *It is in good health. | It is not safe to touch.
+A It's six hundred years old, and it's doing very well.
+W Nhìn thì tưởng cây sắp chết, nhưng phần sống nằm ngay dưới lớp vỏ. Người dẫn đường còn mời khách đặt tay vào.
+P in good health = it's doing very well
+T not | You might think it's dying ; Put your hand in here
+V gently = nhẹ nhàng ; disappear = biến mất ; the living part = phần sống
+@
+Guide: Now smell the air. What does it make you think of?
+Guide: Some people say wet dog. Others say old books. It's mushrooms.
+Guide: They're all around your feet, and under them there are threads, finer than hair, running from tree to tree. The trees use them to send each other food.
+C What is special about the mushrooms? | They smell of old books. | They are difficult to find. | *They connect the trees.
+A The trees use them to send each other food.
+W "Old books" là mùi người ta đoán. Nấm ở khắp nơi, không khó tìm. Điều đặc biệt là các sợi nấm nối cây này với cây kia.
+P connect the trees = running from tree to tree
+T words | Others say old books ; They're all around your feet
+V mushroom = nấm ; thread = sợi ; finer than = mảnh hơn
+@
+Guide: We're nearly at the lake. I'm going to ask you for one minute of silence here.
+Guide: I know, a minute sounds like nothing. Most people start moving after twenty seconds.
+Guide: Close your eyes and count the sounds. The record is eleven, and it belongs to a girl who was seven years old.
+C What should people do at the lake? | count the seconds | *count the noises they hear | look at the water
+A Close your eyes and count the sounds.
+W "Twenty seconds" là lúc nhiều người bắt đầu cựa quậy. Mắt thì phải nhắm lại, còn việc cần làm là đếm âm thanh.
+P the noises they hear = the sounds
+T words | Most people start moving after twenty seconds ; Close your eyes
+V silence = sự im lặng ; record = kỷ lục ; belong to = thuộc về
+@
+Guide: And here we are, back at the car park. Did you get your owl? You did. You lucky people.
+Guide: Before you go, there's hot chocolate in the little hut. It's free, but there's a box for money, and all of it goes to the bird hospital.
+Guide: Drive slowly on the way home, please. The hedgehogs are out.
+C What happens to the money in the box? | It pays for the hot chocolate. | It goes to the guides. | *It helps sick birds.
+A all of it goes to the bird hospital
+W Sô-cô-la nóng miễn phí. Tiền trong hộp gửi cho bệnh viện chim, đề viết lại thành "helps sick birds".
+P helps sick birds = goes to the bird hospital
+T words | there's hot chocolate in the little hut
+V hut = túp lều gỗ ; hedgehog = con nhím ; on the way home = trên đường về
+
+# p4-boxes | 4 | The box that changed trade | Bài giảng logistics: chiếc container đã thay đổi việc vận chuyển hàng hóa ra sao. | You will hear part of a lecture about the history of the shipping container. | Lecturer=bf_emma
+== notes | The shipping container | ONE WORD AND/OR A NUMBER
+h What it is
+@
+Lecturer: Good afternoon. Today's lecture is about a metal box.
+Lecturer: You've seen thousands of them, on ships, on trains, on lorries, and you've probably never thought about them.
+Lecturer: But I'd like to show you that the shipping container changed the world more than most computers did. And it has no engine, no screen and no moving parts except a door.
+G A metal box with no engine. Its only moving part is a [door].
+A no moving parts except a door
+W "No moving parts except a door" nghĩa là không có bộ phận chuyển động nào ngoài cánh cửa.
+P Its only moving part = no moving parts except
+T not | it has no engine, no screen
+V shipping container = thùng hàng ; lorry = xe tải ; except = ngoại trừ
+h Before the container
+@
+Lecturer: Let's go back to the nineteen fifties. Imagine a ship full of coffee, shoes and glass.
+Lecturer: Every bag and every box was carried by hand. It took about a week to empty one ship, and another week to fill it.
+Lecturer: So a ship spent half its life in the port. And a ship in a port, remember, earns nothing.
+G It took about a [week] to unload one ship.
+A It took about a week to empty one ship
+W Mọi thứ bốc bằng tay, nên dỡ hết một tàu mất khoảng một tuần, chất hàng lại mất thêm một tuần nữa.
+P unload = empty
+T words | a ship spent half its life in the port
+V by hand = bằng tay ; port = cảng ; earn = kiếm tiền
+@
+Lecturer: There was another problem, and nobody liked to talk about it. Things disappeared.
+Lecturer: A bottle of whisky here, a pair of shoes there. The companies knew, and they simply added it to the price.
+Lecturer: With a locked box, that stopped almost at once. You can't put your hand into something you can't open.
+G Goods were stolen, and companies added this to the [price].
+A they simply added it to the price
+W "Disappeared" ở đây là bị lấy cắp. Các công ty biết và cộng luôn phần mất vào giá bán.
+P Goods were stolen = Things disappeared
+T words | A bottle of whisky here, a pair of shoes there
+V disappear = biến mất ; almost at once = gần như ngay lập tức ; goods = hàng hóa
+h Malcolm McLean
+@
+Lecturer: So who had the idea? Not a scientist, and not a sailor. He was a lorry driver from America called Malcolm McLean.
+Lecturer: The story is that he sat in his lorry at a port, waiting all day, and thought: why don't they just lift the whole lorry?
+Lecturer: It was a good question. And because he was impatient, he bought a ship and tried it.
+G He worked as a lorry [driver].
+A He was a lorry driver from America
+W "Not a scientist, and not a sailor" loại hai nghề kia. McLean là tài xế xe tải, phải chờ cả ngày ở cảng.
+P He worked as = He was
+T not | Not a scientist, and not a sailor
+V sailor = thủy thủ ; lift = nhấc lên ; impatient = thiếu kiên nhẫn
+@
+Lecturer: His first trip was in nineteen fifty-six, with fifty-eight boxes on an old oil ship.
+Lecturer: When they counted the money, they didn't believe it. The old way cost almost six dollars for every ton. The new way cost sixteen cents.
+Lecturer: Now, that's not a small improvement. That's a different world.
+G He cut the cost of each ton from almost $6 to [sixteen/16] cents.
+A The new way cost sixteen cents.
+W Cách cũ gần 6 đô la mỗi tấn, cách mới 16 xu. 58 là số thùng hàng của chuyến đầu.
+P each ton = every ton
+T number | with fifty-eight boxes ; almost six dollars
+V ton = tấn ; improvement = sự cải thiện
+== notes | How containers changed the world | ONE WORD ONLY
+h A slow start
+@
+Lecturer: You'd think everybody copied him the next day. They didn't. It took more than ten years.
+Lecturer: Why? Because every company built its own box. Some were long, some were short, and one company's box didn't fit another company's crane.
+Lecturer: The world needed one size. It's a boring word, but the word is standard.
+G For ten years, companies could not agree on one [size/standard].
+A The world needed one size.
+W Mỗi công ty làm một cỡ thùng nên không khớp cần cẩu của nhau. Thế giới cần một kích thước chung.
+P companies could not agree = every company built its own box
+T words | Some were long, some were short
+V fit = vừa, khớp ; crane = cần cẩu ; standard = tiêu chuẩn
+h New ports
+@
+Lecturer: Once the size was agreed, something interesting happened to cities.
+Lecturer: The old ports, in the middle of London or New York, had narrow streets and no space. The new boxes needed huge flat areas.
+Lecturer: So the ports moved out, to places with cheap land. And the old buildings by the river? Today, they're expensive flats.
+G Ports left the city centres and went where [land] was cheap.
+A to places with cheap land
+W Cảng cũ giữa thành phố không đủ chỗ. Thùng hàng cần bãi phẳng rộng, nên cảng chuyển đến nơi đất rẻ.
+P left the city centres = the ports moved out
+T past | in the middle of London or New York
+V narrow = hẹp ; flat area = khu đất phẳng ; flats = căn hộ
+@
+Lecturer: There was a human cost too. In some ports, nine out of ten jobs were lost.
+Lecturer: These were hard jobs, but whole families had done them for a hundred years.
+Lecturer: There were long strikes. In the end, the companies paid the older workers to stop, and they never hired young ones. When we talk about progress, we should count those people as well.
+G In some places, 90% of the [jobs] disappeared.
+A nine out of ten jobs were lost
+W "Nine out of ten" là chín phần mười, đề viết lại thành 90%. Các cuộc đình công chỉ là hệ quả.
+P 90% = nine out of ten ; disappeared = were lost
+T words | There were long strikes
+V strike = cuộc đình công ; hire = tuyển ; progress = sự tiến bộ
+h Today
+@
+Lecturer: Now look at what you're wearing. How far did your shirt travel? Perhaps ten thousand kilometres.
+Lecturer: And what did that journey cost? A few cents. Often it costs more to drive the shirt from the port to the shop.
+Lecturer: That's why a factory can be anywhere. Distance, for the first time in history, almost stopped mattering.
+G The [distance] between factory and shop is no longer important.
+A Distance, for the first time in history, almost stopped mattering.
+W Áo đi 10.000 km chỉ tốn vài xu. "Almost stopped mattering" nghĩa là gần như không còn quan trọng.
+P is no longer important = almost stopped mattering
+T words | Often it costs more to drive the shirt
+V journey = chuyến đi ; factory = nhà máy ; matter = quan trọng
+@
+Lecturer: Let me end with a question for next week. The biggest ships today carry more than twenty thousand boxes.
+Lecturer: If one of them gets stuck, as one did in the Suez Canal, half the world waits.
+Lecturer: So, have we made the system too big? I don't want facts. I want your opinion, on one page. See you next Tuesday.
+G Next week's work: one page giving your own [opinion]
+A I want your opinion, on one page.
+W "I don't want facts" loại việc liệt kê dữ kiện. Bài phải nộp là ý kiến cá nhân, dài một trang.
+P Next week's work = a question for next week
+T not | I don't want facts
+V get stuck = bị mắc kẹt ; canal = kênh đào ; opinion = ý kiến
