@@ -2,13 +2,13 @@ import grammarJson from '../../../content/zh/grammar.json';
 
 /**
  * Grammar points and sentence building (排列词语成句, as in the HSK writing paper). Written in content/zh/arrange.txt;
- * scripts/build-zh-arrange.ts checks them: only HSK 1–3 words and the learner's HSK4 list.
+ * scripts/build-zh-arrange.ts checks them: only words the learner knew before and words of the road (hsk3–5.json).
  */
 interface Written {
   zh: string;
   py: string;
   vi: string;
-  /** words of the sheet (ids) the learner must have learnt before seeing this sentence */
+  /** words of the road (ids) the learner must have learnt before seeing this sentence */
   need?: string[];
 }
 export interface GrammarSentence extends Written {
@@ -42,7 +42,7 @@ export const sentenceById = (id: string) => sentenceOf.get(id);
 export const usable = (s: Pick<Written, 'need'>, learnt: Set<string>) => (s.need ?? []).every((id) => learnt.has(id));
 export const usableOf = (p: GrammarPoint, learnt: Set<string>) => p.sentences.filter((s) => usable(s, learnt));
 
-/** The first word of the sheet still to be learnt before more sentences of this point open. */
+/** The first word of the road still to be learnt before more sentences of this point open. */
 export function nextWordFor(p: GrammarPoint, learnt: Set<string>): string | null {
   const waiting = p.sentences.filter((s) => !usable(s, learnt)).map((s) => [...(s.need ?? [])].filter((id) => !learnt.has(id)).sort().at(-1)!);
   return waiting.sort()[0] ?? null;

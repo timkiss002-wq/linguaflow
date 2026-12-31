@@ -1,40 +1,45 @@
 /**
- * Which words of the learner's sheet a Chinese sentence needs. Used to build the `need` field of the grammar
- * sentences (scripts/build-zh-arrange.ts) and to check the content in tests; the site never loads the big word list.
+ * Which words of the road (content/zh/hsk3–5.json) a Chinese sentence needs. Used to build the `need` field of the gap-fill and
+ * grammar sentences (scripts/) and to check the content in tests; the site never loads the big word lists.
  *
- * HSK 1–3 words count as known. A sentence with a word outside both lists is `off`: it is never shown.
+ * Words the learner knew before (content/zh/base.json) are free to use. A sentence with a word that is neither known nor in the
+ * road is `off`: it is never shown.
  */
 export interface Lexicon {
   words: Set<string>;
-  /** listed words above HSK 3 */
+  /** words of the exam list that are neither known nor in the road (HSK6 and up): never split into known parts */
   higher: Set<string>;
-  /** words taken as known without being in the sheet (HSK 1–3) */
+  /** words taken as known */
   basic: Set<string>;
-  /** the learner's sheet: word → id */
-  sheet: Map<string, string>;
+  /** the road: word → id */
+  road: Map<string, string>;
   maxLen: number;
 }
 
-/** HSK 1–3 words the source list files elsewhere because of a second use (对, the particle 过, 时 in …时, 不但…而且). */
-const ALSO_BASIC = ['对', '过', '时', '不但'];
-/** Listed "words" that are only their parts in a sentence (一个人 = 一个 + 人, not 个人 "individual"). */
-const NOT_WORDS = ['个人', '做生意'];
+/** Listed "words" that are only their parts in the sentences here (一个人 = 一个 + 人, not 个人 "individual"; 把手机 = 把 + 手机). */
+const NOT_WORDS = '个人 做生意 才能 次要 穿着 看好 天下 着手 穿过 不下 学会 都会 一面 也好 一身 一道 流血 别看 要好 真是 好说 不当 把手 机关 得了 上下 月光 别说'.split(' ');
 
-/**
- * general: [word, pinyin, HSK 2.0 level, HSK 3.0 level]. Basic = HSK 2.0 levels 1–3, or, for the words HSK 2.0 does
- * not list (说, 天, 吃饭 …), HSK 3.0 levels 1–2. A word of the learner's sheet is never basic: the sheet decides.
- */
-export function makeLexicon(general: [string, string, number | null, number | null, ...unknown[]][], sheet: { id: string; hz: string }[]): Lexicon {
-  const ids = new Map<string, string>();
-  for (const w of sheet) if (!ids.has(w.hz)) ids.set(w.hz, w.id);
-  const words = new Set([...general.map((w) => w[0]), ...ids.keys()].filter((w) => !NOT_WORDS.includes(w)));
-  const basic = new Set(ALSO_BASIC);
-  for (const [w, , v2, v3] of general) if (v2 !== null ? v2 <= 3 : v3 !== null && v3 <= 2) basic.add(w);
-  for (const w of ids.keys()) basic.delete(w);
-  const higher = new Set(general.filter((w) => w[2] !== null && w[2] > 3 && !basic.has(w[0])).map((w) => w[0]));
+/** Word lists used to find the word borders: any list, the exam's own list, the known words and the road. */
+export interface WordLists {
+  /** content/hsk-words.json: [word, …] */
+  general: [string, ...unknown[]][];
+  /** content/zh/syllabus.json: level → words of the exam, separated by spaces */
+  syllabus: Record<string, string>;
+  /** content/zh/base.json */
+  base: { words: string };
+  road: { id: string; hz: string }[];
+}
+
+export function makeLexicon({ general, syllabus, base, road }: WordLists): Lexicon {
+  const ids = new Map(road.map((w) => [w.hz, w.id]));
+  const exam = Object.entries(syllabus).flatMap(([level, list]) => (level.startsWith('$') ? [] : list.split(' ')));
+  const basic = new Set(base.words.split(' '));
+  // 上下 is in the road, but 晚上下雨 is not about it
+  const words = new Set([...general.map((w) => w[0]), ...exam, ...ids.keys(), ...basic].filter((w) => !NOT_WORDS.includes(w)));
+  const higher = new Set(exam.filter((w) => words.has(w) && !basic.has(w) && !ids.has(w)));
   let maxLen = 1;
   for (const w of words) maxLen = Math.max(maxLen, w.length);
-  return { words, higher, basic, sheet: ids, maxLen };
+  return { words, higher, basic, road: ids, maxLen };
 }
 
 /** Split a run of Han characters into as few known words as possible; on a tie, the split with more basic words. */
@@ -54,14 +59,14 @@ export function segment(lex: Lexicon, run: string): string[] {
   return best[run.length]?.words ?? [];
 }
 
-/** A word that is not listed by itself, built only of basic and sheet words (他 + 们). */
+/** A word that is not in the exam list by itself, built only of known words and words of the road (他 + 们). */
 function parts(lex: Lexicon, t: string): string[] | null {
   const ways: (string[] | undefined)[] = [[]];
   for (let i = 0; i < t.length; i++) {
     if (!ways[i]) continue;
     for (let j = i + 1; j <= t.length; j++) {
       const s = t.slice(i, j);
-      if (s !== t && (lex.basic.has(s) || lex.sheet.has(s))) ways[j] ??= [...ways[i]!, s];
+      if (s !== t && (lex.basic.has(s) || lex.road.has(s))) ways[j] ??= [...ways[i]!, s];
     }
   }
   return ways[t.length] ?? null;
@@ -72,7 +77,7 @@ export function needOf(lex: Lexicon, sentence: string): { need: string[]; off: s
   const off: string[] = [];
   const use = (t: string) => {
     if (lex.basic.has(t)) return;
-    const id = lex.sheet.get(t);
+    const id = lex.road.get(t);
     if (id) return void need.add(id);
     // a compound of known words (天上, 他们) is known; a listed word of a higher level is not
     const split = !lex.higher.has(t) ? parts(lex, t) : null;
@@ -82,6 +87,3 @@ export function needOf(lex: Lexicon, sentence: string): { need: string[]; off: s
   for (const run of sentence.match(/\p{Script=Han}+/gu) ?? []) segment(lex, run).forEach(use);
   return { need: [...need].sort(), off };
 }
-
-/** Words are learnt in the sheet's order: the first 100 HSK4 words, then 20 at a time. The last word before a word's group. */
-export const groupStart = (index: number) => (index <= 100 ? 100 : 100 + 20 * Math.floor((index - 101) / 20));

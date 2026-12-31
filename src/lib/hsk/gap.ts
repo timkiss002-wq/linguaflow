@@ -1,20 +1,21 @@
 import { nextCard, type Card } from '@/lib/gapfill';
 import { shuffle } from './session';
+import type { HskBook, HskWord } from './words';
 
 /**
- * "Đục lỗ" (/zh/duc-lo): Chinese sentences with 2–3 words of the learner's HSK4 list taken out, to be dragged back in.
+ * "Đục lỗ" (/zh/duc-lo): Chinese sentences with 2–3 words taken out, to be dragged back in.
  *
- * The 600 words are learnt in 6 groups ("mảng") of 100, in the sheet's order. A sentence of group k is made only of HSK 1–3
- * words and words of groups 1…k, and its gaps are words of group k. It opens once every word of it and of its box has been
- * learnt (`need`), so the learner never meets a word they do not know. The sentences are written in content/zh/gap.txt;
- * scripts/build-zh-gap.ts and gap.test.ts check these rules.
+ * A sentence and its box use only words the learner knew before and words of the road (content/zh/hsk3–5.json). It opens once
+ * every word of the road in it has been learnt (`need`), so the learner never meets a word they do not know. Sentences are shown
+ * by the stage of the road that opens them. They are written in content/zh/gap.txt; scripts/build-zh-gap.ts and gap.test.ts check
+ * these rules.
  *
  * A day has 3 sentences, fixed when it is first opened: those that were wrong come back the next day, at most one that was
  * right and is due again (after 2, 4, 7, 15, 30 days, as in the English exercise), and new ones, the words learnt last first.
  */
 
 export interface GapItem {
-  /** g2-014: group 2, sentence 14 */
+  /** g2-014: block 2 of gap.txt, sentence 14. The learner's results refer to it */
   id: string;
   /** the sentence; the words in brackets are the gaps */
   zh: string;
@@ -22,14 +23,11 @@ export interface GapItem {
   vi: string;
   /** other learnt words in the box; none of them fits a gap */
   more: string[];
-  /** ids of the HSK4 words that must be learnt first, in order */
+  /** ids of the words of the road that must be learnt first, in order; none: open from the start */
   need: string[];
 }
 
 export const PER_DAY = 3;
-export const PARTS = [1, 2, 3, 4, 5, 6];
-export const PART_SIZE = 100;
-export const partOf = (id: string) => Number(id[1]);
 
 let items: Promise<GapItem[]> | null = null;
 /** The sentences (≈ 270 KB of JSON, loaded only on the pages that show them). */
@@ -156,13 +154,35 @@ export function gapToday(date: string, s = readGap()) {
   return { done, total: ids.length || PER_DAY, finished: ids.length > 0 && done === ids.length };
 }
 
-/** Numbers of each group for the overview. */
-export function partStats(all: GapItem[], learnt: Set<string>, s: GapStore, date: string) {
-  return PARTS.map((part) => {
-    const list = all.filter((it) => partOf(it.id) === part);
+/** The sentences opened by one stage of the road; stage 0: those made only of words known before. */
+export interface GapGroup {
+  stage: number;
+  title: string;
+  words: HskWord[];
+}
+export const groupsOf = (book: HskBook): GapGroup[] => [
+  { stage: 0, title: 'Từ đã biết', words: [] },
+  ...book.stages.map((s) => ({ stage: s.n, title: s.title, words: s.lessons.flatMap((l) => l.words) })),
+];
+/** The stage of the last word a sentence needs. */
+export function stageOf(it: Pick<GapItem, 'need'>, book: HskBook): number {
+  const lesson = book.byId.get(it.need.at(-1) ?? '')?.lesson;
+  return lesson ? book.stages.find((s) => s.lessons.at(-1)!.n >= lesson)!.n : 0;
+}
+
+/** Numbers of each group that has sentences, for the overview. */
+export function groupStats(all: GapItem[], book: HskBook, learnt: Set<string>, s: GapStore, date: string) {
+  const byStage = new Map<number, GapItem[]>();
+  for (const it of all) {
+    const stage = stageOf(it, book);
+    byStage.set(stage, [...(byStage.get(stage) ?? []), it]);
+  }
+  return groupsOf(book).flatMap((group) => {
+    const list = byStage.get(group.stage);
+    if (!list) return [];
     const open = list.filter((it) => isOpen(it, learnt));
     const cards = list.flatMap((it) => s.cards[it.id] ?? []);
     const right = cards.filter((c) => c.box > 0).length;
-    return { part, total: list.length, open: open.length, seen: cards.length, right, wrong: cards.length - right, due: open.filter((it) => (s.cards[it.id]?.due ?? '9') <= date).length };
+    return [{ ...group, items: list, total: list.length, open: open.length, seen: cards.length, right, wrong: cards.length - right, due: open.filter((it) => (s.cards[it.id]?.due ?? '9') <= date).length }];
   });
 }

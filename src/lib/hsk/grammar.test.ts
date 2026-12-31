@@ -1,20 +1,20 @@
 import { describe, expect, it } from 'vitest';
 import { nextWordFor, POINTS, usable, usableOf } from './grammar';
+import { book, TAUGHT, upTo } from './testing';
 
-const first = (n: number) => new Set(Array.from({ length: n }, (_, i) => `h4-${String(i + 1).padStart(4, '0')}`));
 const all = POINTS.flatMap((p) => p.sentences);
 
 describe('grammar sentences', () => {
   it('open only when their words are learnt', () => {
-    const zhiyao = POINTS.find((p) => p.id === 'zhiyao')!;
-    expect(usableOf(zhiyao, first(100))).toEqual([]);
-    expect(nextWordFor(zhiyao, first(100))).toBe('h4-0571');
-    expect(usableOf(zhiyao, first(600))).toHaveLength(zhiyao.sentences.length);
+    const suizhe = POINTS.find((p) => p.id === 'suizhe')!;
+    expect(usableOf(suizhe, upTo(100))).toEqual([]);
+    expect(nextWordFor(suizhe, upTo(100))).toBe(book.idOf.get('随着'));
+    expect(usableOf(suizhe, upTo(TAUGHT.length))).toHaveLength(suizhe.sentences.length);
   });
 
-  it('give weeks of new points already with the first 100 words, and all of them open with the whole list', () => {
-    expect(POINTS.filter((p) => usableOf(p, first(100)).length >= 3).length).toBeGreaterThanOrEqual(40);
-    expect(all.every((s) => usable(s, first(600)))).toBe(true);
+  it('give weeks of new points from the start, and all of them open with the HSK4 words', () => {
+    expect(POINTS.filter((p) => usableOf(p, new Set()).length >= 3).length).toBeGreaterThanOrEqual(40);
+    expect(all.every((s) => usable(s, upTo(TAUGHT.length)))).toBe(true);
   });
 
   it('are in 4–6 pieces that spell the sentence; every point has a note and examples that are not exercises', () => {

@@ -6,7 +6,7 @@ import { SpeechErrorNotice } from '@/features/audio/SpeechErrorNotice';
 import { useSpeech } from '@/features/audio/useSpeech';
 import { useWordBox } from '@/features/vocab-context/useWordBox';
 import { DropGap, MarkedGap, WordBoxHelp, WordBoxKeys, WordChips } from '@/features/vocab-context/wordBox';
-import { answersOf, boxOf, partOf, piecesOf, textOf, type GapItem } from '@/lib/hsk/gap';
+import { answersOf, boxOf, groupsOf, piecesOf, stageOf, textOf, type GapItem } from '@/lib/hsk/gap';
 import type { HskBook } from '@/lib/hsk/words';
 import { cn } from '@/lib/utils';
 
@@ -75,13 +75,13 @@ export function GapSentence({ item, date, isNew, book, onChecked, onDone }: { it
     else if (allRight) next.current?.focus({ preventScroll: true });
   }, [full, allRight]);
 
-  const meaning = (hz: string) => book.byId.get(book.idsOf.get(hz)?.[0] ?? '');
+  const meaning = (hz: string) => book.glosses.get(hz);
   const wrong = first ? gaps.filter((n) => !first[n - 1]) : [];
 
   return (
     <section className="space-y-5 rounded-2xl border bg-card p-5 shadow-soft sm:p-6" data-testid="zh-gap" data-item={item.id}>
       <div className="flex flex-wrap items-center gap-2">
-        <Badge variant="outline">Mảng {partOf(item.id)}</Badge>
+        <Badge variant="outline">{groupsOf(book)[stageOf(item, book)]!.title}</Badge>
         <Badge variant={asNew ? 'warning' : 'secondary'}>{asNew ? 'Câu mới' : 'Ôn lại'}</Badge>
       </div>
 

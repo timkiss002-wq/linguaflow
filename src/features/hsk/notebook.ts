@@ -1,55 +1,61 @@
 import { buildReviewQueue, isNewCard } from '@/features/review/queue';
 import type { VocabWord } from '@/features/vocabulary/api';
 import { allowedToday, localDay, type HskCard, type HskSettings, type LearntWord } from '@/lib/hsk/plan';
-import { levelOf, seededIds, type HskBook, type HskWord } from '@/lib/hsk/words';
+import { levelOf, type HskBook, type HskLevel, type HskWord, type KnownWord } from '@/lib/hsk/words';
 import { SRS } from '@/lib/srs/config';
+import type { Pos } from '@/lib/vocab/pos';
 import type { VocabRow } from '@/lib/vocab/csv';
 import type { TablesInsert } from '@/types/database';
 
 /**
- * The HSK list (content/zh) and the learner's Chinese notebook. The notebook is the same table as the English one
- * (`vocabulary`, language zh): the words taken from the list plus any word the learner added, with all their progress.
+ * The road to HSK5 (content/zh) and the learner's Chinese notebook. The notebook is the same table as the English one
+ * (`vocabulary`, language zh): the words taken from the road plus any word the learner added, with all their progress.
  * Everything on the Chinese site that needs to know "which words are learnt" reads it from there. Pure functions.
  */
 
-/** A word of the list as a row of the notebook: its level is the topic, its first example the context sentence. */
+/** A word of the road as a row of the notebook: its level is the topic, its first example the context sentence. */
 export const toNotebookRow = (w: HskWord): Omit<VocabRow, 'created_at'> => ({
   term: w.hz,
   meaning_vi: w.vi,
   topic: `HSK${levelOf(w.id)}`,
-  part_of_speech: w.pos ?? null,
+  part_of_speech: w.pos,
   reading: w.py,
   context_sentence: w.ex[0]?.zh ?? null,
   examples: w.ex.slice(1, 6).map((e) => e.zh),
 });
 
-/** Rows added together, a millisecond apart: "newest first" and "oldest new word first" then follow the list. */
+/** Rows added together, a millisecond apart: "newest first" and "oldest new word first" then follow the road. */
 export const toNotebookRows = (words: HskWord[], now = new Date()) => words.map((w, i) => ({ ...toNotebookRow(w), created_at: new Date(now.getTime() + i).toISOString() }));
+
+/** Words known before the road that the learner wants to learn again. */
+export const knownRows = (words: KnownWord[], level: HskLevel): VocabRow[] =>
+  words.map((w) => ({ term: w.hz, meaning_vi: w.vi, topic: `HSK${level}`, part_of_speech: null, reading: w.py, context_sentence: null, examples: [] }));
 
 export const zhTerms = (words: VocabWord[]) => new Set(words.filter((w) => w.language === 'zh').map((w) => w.term.trim()));
 
-/** The next words of the list that are not in the notebook yet, in the sheet's order. */
+/** The next words of the road that are not in the notebook yet. */
 export function nextWords(book: HskBook, have: Set<string>, n: number): HskWord[] {
   const out: HskWord[] = [];
-  const seen = new Set(have);
   for (const w of book.all) {
     if (out.length >= n) break;
-    if (seen.has(w.hz)) continue;
-    seen.add(w.hz);
-    out.push(w);
+    if (!have.has(w.hz)) out.push(w);
   }
   return out;
 }
 
-/** Progress on the list: a word counts as learnt once it has been answered in review, not when it is only added. */
+/** The Chinese words of the notebook that have been answered in review at least once, on the road or not. */
+export const answeredWords = (words: VocabWord[]) => words.filter((w) => w.language === 'zh' && !isNewCard(w));
+
+/** Progress on the road: a word counts as learnt once it has been answered in review, not when it is only added. */
 export function learntWords(book: HskBook, words: VocabWord[]): LearntWord[] {
-  return words
-    .filter((w) => w.language === 'zh' && !isNewCard(w))
-    .flatMap((w) => (book.idsOf.get(w.term.trim()) ?? []).map((word_id) => ({ word_id, status: w.status, lapses: w.lapses })));
+  return answeredWords(words).flatMap((w) => {
+    const word_id = book.idOf.get(w.term.trim());
+    return word_id ? [{ word_id, status: w.status, lapses: w.lapses }] : [];
+  });
 }
 
-/** The ids that open sentences; before "Bắt đầu" the first 100 words already count as learnt. */
-export const knownIds = (book: HskBook, learnt: LearntWord[]) => new Set(learnt.length ? learnt.map((w) => w.word_id) : seededIds(book));
+/** The ids that open sentences. */
+export const learntIds = (learnt: LearntWord[]) => new Set(learnt.map((w) => w.word_id));
 
 export interface ZhToday {
   /** cards due now, words the learner added themselves included */
@@ -58,12 +64,12 @@ export interface ZhToday {
   newAllowed: number;
   newDone: number;
   newLeft: number;
-  /** the new words left for today: those already waiting in the notebook, then the next of the list */
+  /** the new words left for today: those already waiting in the notebook, then the next of the road */
   next: string[];
   /** the ones among them that still have to be put into the notebook */
   toAdd: HskWord[];
   reviewedToday: number;
-  /** every word of the list is in the notebook */
+  /** every word of the road is in the notebook */
   listDone: boolean;
 }
 
@@ -93,6 +99,8 @@ export function zhToday(book: HskBook, words: VocabWord[], newToday: Set<string>
 
 export type NotebookInsert = Omit<TablesInsert<'vocabulary'>, 'user_id' | 'language'>;
 
+/** The list of that time (content/zh/old.json): [characters, pinyin, meaning, type], the n-th of level 4 being h4-000n. */
+export type OldList = Record<'4' | '5' | '6', [hz: string, py: string, vi: string, pos: Pos][]>;
 /** Until December 2026 the Chinese site kept its own progress: a row per word in hsk_cards … */
 export type OldCard = HskCard;
 /** … and the "Ôn từ vựng" cell with the typing level in hsk_review_inputs. */
@@ -106,8 +114,8 @@ export interface OldInput {
 }
 
 /**
- * The first 100 words start in review without ever having been answered. A day's interval keeps them apart from new
- * words, whose first answer (from interval 0) counts against the day's new words. It does not move their next review.
+ * The first 100 words of the old list started in review without ever having been answered. A day's interval keeps them apart
+ * from new words, whose first answer (from interval 0) counts against the day's new words. It does not move their next review.
  */
 const KNOWN = { interval_days: 1 };
 
@@ -126,13 +134,14 @@ export interface Move {
  * typing level and Check; a word already there only takes what was done later on the old pages. Nothing newer is ever
  * overwritten, so running it again is harmless.
  */
-export function planMove(book: HskBook, cards: OldCard[], inputs: OldInput[], notebook: VocabWord[], now = new Date()): Move {
+export function planMove(old: OldList, cards: OldCard[], inputs: OldInput[], notebook: VocabWord[], now = new Date()): Move {
+  const wordOf = (id: string) => old[id[1] as keyof OldList]?.[Number(id.slice(3)) - 1];
   const mine = new Map(notebook.filter((w) => w.language === 'zh').map((w) => [w.term.trim(), w]));
   const inputOf = new Map(inputs.map((r) => [r.word_id, r]));
   // a word listed at two levels has one row in the notebook: the card reviewed last
   const best = new Map<string, OldCard>();
   for (const c of [...cards].sort((a, b) => a.word_id.localeCompare(b.word_id))) {
-    const hz = book.byId.get(c.word_id)?.hz;
+    const hz = wordOf(c.word_id)?.[0];
     if (hz && (!best.has(hz) || later(c.last_reviewed_at, best.get(hz)!.last_reviewed_at))) best.set(hz, c);
   }
 
@@ -140,7 +149,7 @@ export function planMove(book: HskBook, cards: OldCard[], inputs: OldInput[], no
   const update = new Map<string, Partial<NotebookInsert>>();
   const learntToday: Move['learntToday'] = new Map();
   for (const [hz, c] of best) {
-    const w = book.byId.get(c.word_id)!;
+    const [term, reading, meaning_vi, part_of_speech] = wordOf(c.word_id)!;
     const progress = {
       status: c.status,
       interval_days: c.interval_days,
@@ -162,19 +171,25 @@ export function planMove(book: HskBook, cards: OldCard[], inputs: OldInput[], no
     }
     const t = inputOf.get(c.word_id);
     insert.push({
-      ...toNotebookRow(w),
+      term,
+      reading,
+      meaning_vi,
+      part_of_speech,
+      topic: `HSK${c.word_id[1]}`,
+      context_sentence: null,
+      examples: [],
       ...progress,
       typing_level: t?.typing_level ?? 0,
       typing_streak: t?.typing_streak ?? 0,
       last_typed_at: t?.last_typed_at ?? null,
       review_input: t?.input ?? '',
       review_correct: t?.correct ?? false,
-      // the day it was learnt, in the order of the sheet
+      // the day it was learnt, in the order of the list
       created_at: new Date(Date.parse(noon(c.learned_on)) + insert.length).toISOString(),
     });
   }
   for (const t of inputs) {
-    const row = mine.get(book.byId.get(t.word_id)?.hz ?? '');
+    const row = mine.get(wordOf(t.word_id)?.[0] ?? '');
     if (!row) continue;
     const patch = {
       ...(later(t.last_typed_at, row.last_typed_at) ? { typing_level: t.typing_level, typing_streak: t.typing_streak, last_typed_at: t.last_typed_at } : {}),
@@ -183,17 +198,4 @@ export function planMove(book: HskBook, cards: OldCard[], inputs: OldInput[], no
     if (Object.keys(patch).length) update.set(row.id, { ...update.get(row.id), ...patch });
   }
   return { insert, update: [...update].map(([id, patch]) => ({ id, patch })), learntToday };
-}
-
-/** First visit: the first 100 HSK4 words were known before the site existed. They start in review, 20 due a day. */
-export function seedNotebook(seeded: HskWord[], now = new Date(), perDay = 20): NotebookInsert[] {
-  const start = new Date(now);
-  start.setHours(0, 0, 0, 0);
-  return toNotebookRows(seeded, now).map((r, i) => ({
-    ...r,
-    ...KNOWN,
-    status: 'learning' as const,
-    due_at: new Date(start.getTime() + Math.floor(i / perDay) * 86_400_000).toISOString(),
-    last_reviewed_at: new Date(start.getTime() - 43_200_000).toISOString(),
-  }));
 }

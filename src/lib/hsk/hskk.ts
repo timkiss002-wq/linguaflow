@@ -1,5 +1,5 @@
 import promptsJson from '../../../content/zh/hskk.json';
-import type { ExampleNote, HskLevel } from './words';
+import type { ExampleNote } from './words';
 
 /**
  * HSKK speaking practice without a microphone. A prompt at the learner's HSK level, 8 minutes in all:
@@ -14,9 +14,13 @@ export interface HskkWord {
   level: number;
 }
 
+/** The levels with prompts to practise. A few HSK6 ones stay in the file: answers saved to them still show their question. */
+export type HskkLevel = 4 | 5;
+export const HSKK_LEVELS: HskkLevel[] = [4, 5];
+
 export interface HskkPrompt {
   id: string;
-  level: HskLevel;
+  level: HskkLevel | 6;
   topic: string;
   q: string;
   qNotes?: ExampleNote[];
@@ -57,7 +61,7 @@ export const hanCount = (s: string) => (s.match(/\p{Script=Han}/gu) ?? []).lengt
  * Today's suggested prompt at a level: one not done yet, with the most of its words already learnt
  * (so the topic fits what is being studied); ties keep the list order.
  */
-export function suggest(level: HskLevel, learned: Set<string>, done: Set<string>): HskkPrompt | undefined {
+export function suggest(level: HskkLevel, learned: Set<string>, done: Set<string>): HskkPrompt | undefined {
   const list = PROMPTS.filter((p) => p.level === level);
   const pool = list.filter((p) => !done.has(p.id));
   const score = (p: HskkPrompt) => p.words.filter((w) => learned.has(w.hz)).length / Math.max(1, p.words.length);

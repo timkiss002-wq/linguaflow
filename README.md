@@ -66,28 +66,36 @@ và cùng trang Từ vựng với tiếng Anh.
 - Mỗi lượt ôn 10 từ, 3 bước: nhìn chữ Hán chọn nghĩa → điền chữ Hán vào câu (từ có câu ví dụ) → nhìn nghĩa gõ lại chữ Hán.
   Pinyin và tiếng chỉ hiện sau khi trả lời. Gõ một từ khác trong sổ có nghĩa y hệt (大概 / 大约 = khoảng) không tính là sai.
   Có thêm Lật thẻ nhanh. Lịch ôn dùng cùng cài đặt với phần tiếng Anh.
-- Danh sách học: HSK4 (600), HSK5 (1.295), HSK6 (2.513) lấy từ sheet `HSK_练习.xlsx` của người học, đúng thứ tự
-  (`content/zh/hsk{4,5,6}.json`; loại từ ở `content/zh/pos.json`). Mỗi từ HSK4 có 2 câu ví dụ mới, chỉ dùng từ HSK1–4 trong
-  sheet + từ HSK1–3 cơ bản. HSK5/6 chưa có câu ví dụ nên bỏ qua bước điền câu.
+- **Lộ trình theo đề thi HSK 3.0** (đề cương 11/2025, thi từ 12/2026), tới HSK5. `content/zh/hsk3.json` là 130 từ HSK1–3 còn
+  thiếu, `hsk4.json` 550 từ, `hsk5.json` 1.480 từ, xếp thành bài 10 từ theo chủ đề (13 + 55 + 148 bài, 2 bài một ngày). Từ cùng
+  cấp mà người học đã biết từ trước (`known` trong mỗi file: HSK1–3 bản cũ và từ đã tích trong sheet) không dạy lại, chỉ đếm vào
+  tiến độ; ở **Lộ trình** xem được danh sách này và đưa từ đã quên vào Sổ từ. Mã từ (`h4-0001`) tính từ chỗ đứng khi nạp
+  (`makeBook`), không lưu ở đâu: Sổ từ nhận từ theo chữ Hán, nên đổi thứ tự hay danh sách không mất tiến độ.
+- Mỗi từ HSK3–4 có 2 câu ví dụ, 1 câu đọc hiểu (`choice.txt`) và ít nhất 1 câu đục lỗ, chỉ dùng từ đã biết (`base.json`), từ đứng
+  trước nó trong lộ trình và chính nó: `src/lib/hsk/need.ts` tách câu thành từ, script và test kiểm tra. HSK5 mới có danh sách, thứ
+  tự, nghĩa và một phần câu đọc hiểu (`choice5.txt`), chưa có câu ví dụ nên bỏ qua bước điền câu. `syllabus.json` (từ của đề thi
+  theo cấp) và `base.json` chỉ dùng cho script và test.
+- Từ học trước khi đổi sang HSK 3.0 vẫn ở Sổ từ và vẫn ôn như cũ: `extra.json` giữ nghĩa các câu ví dụ cũ, `choice-old.txt` giữ câu
+  đọc hiểu của chúng.
 - Mỗi ngày 20 từ mới (đổi được). Bấm "Học N từ mới" ở **Hôm nay** (hoặc một phần từ mới ở **Lộ trình**) thì các từ tiếp theo
-  trong danh sách vào Sổ từ (topic HSK4/5/6) rồi học ở Ôn tập; "Mở khóa thêm" lấy 20 từ của ngày hôm sau. 100 từ HSK4 đầu
-  tiên coi như đã biết: vào ôn ngay, 20 từ/ngày trong 5 ngày.
+  của lộ trình vào Sổ từ (topic HSK3/4/5) rồi học ở Ôn tập; "Mở khóa thêm" lấy 20 từ của ngày hôm sau.
 - **Chuyển tiến độ cũ**: bản đầu của trang tiếng Trung lưu tiến độ ở `hsk_cards` và `hsk_review_inputs`. Lần đầu mở trang, app
   chép sang Sổ từ (lịch ôn, số lần quên, mức gõ, Check); hai bảng cũ giữ nguyên. Những lần sau chỉ lấy phần làm thêm trên
   trang cũ, nên từ đã xoá khỏi sổ không quay lại (`planMove` trong `src/features/hsk/notebook.ts`, có test).
-- **Đục lỗ** (`/zh/duc-lo`, bài mỗi ngày ở `/zh/duc-lo/hom-nay`): như câu đục lỗ bên tiếng Anh nhưng kéo thả. 600 từ HSK4
-  chia 6 mảng 100 từ theo thứ tự trong sheet; câu của mảng k (cả khung từ) chỉ dùng HSK1–3 và từ của mảng 1…k, ô trống là từ của
-  chính mảng k, và câu chỉ mở khi mọi từ trong câu đã học. Mỗi ngày 3 câu: câu sai quay lại hôm sau, tối đa một câu đúng đến hạn
-  (2, 4, 7, 15, 30 ngày), còn lại là câu mới của từ vừa học. Câu viết ở `content/zh/gap.txt`; sửa xong chạy
-  `npx vite-node scripts/build-zh-gap.ts` (kiểm tra luật trên rồi ghi `gap.json` kèm pinyin). Tiến độ ở `zh-gap:v1`, đồng bộ theo
-  tài khoản. Logic: `src/lib/hsk/gap.ts`; phần kéo thả dùng chung với IELTS (`src/features/vocab-context/wordBox.tsx`).
+- **Đục lỗ** (`/zh/duc-lo`, bài mỗi ngày ở `/zh/duc-lo/hom-nay`): như câu đục lỗ bên tiếng Anh nhưng kéo thả. 1.125 câu; câu và khung
+  từ chỉ dùng từ đã biết và từ của lộ trình, và câu chỉ mở khi mọi từ của lộ trình trong đó đã học. Trang tổng hợp chia theo chặng
+  của lộ trình (HSK3, HSK4 phần 1–5, HSK5). Mỗi ngày 3 câu: câu sai quay lại hôm sau, tối đa một câu đúng đến hạn (2, 4, 7, 15, 30
+  ngày), còn lại là câu mới của từ vừa học. Câu viết ở `content/zh/gap.txt`; sửa xong chạy `npx vite-node scripts/build-zh-gap.ts`
+  (kiểm tra luật trên rồi ghi `gap.json` kèm pinyin). Mã câu là khối + thứ tự trong khối, kết quả ghi theo mã đó nên đừng đổi chỗ
+  câu. Tiến độ ở `zh-gap:v1`, đồng bộ theo tài khoản. Logic: `src/lib/hsk/gap.ts`; phần kéo thả dùng chung với IELTS
+  (`src/features/vocab-context/wordBox.tsx`).
 - **Ngữ pháp · Sắp xếp câu** (`/zh/ngu-phap`, bài mỗi ngày ở `/zh/ngu-phap/hom-nay`): 54 điểm ngữ pháp, 339 câu xếp bằng kéo thả
   (排列词语成句). Mỗi ngày đọc 1 điểm mới rồi xếp 5 câu: câu của điểm đó và tối đa 2 câu ôn (sai → hôm sau; đúng → 2, 4, 7, 15, 30
-  ngày). Dồn từ 3 câu sai thì hôm đó chỉ ôn. Câu chỉ dùng HSK1–3 và từ HSK4 đã học; điểm mở khi có ít nhất 3 câu mở. Nội dung ở
+  ngày). Dồn từ 3 câu sai thì hôm đó chỉ ôn. Câu chỉ dùng từ đã biết và từ của lộ trình đã học; điểm mở khi có ít nhất 3 câu mở. Nội dung ở
   `content/zh/arrange.txt` (kèm các thứ tự khác cũng đúng); sửa xong chạy `npx vite-node scripts/build-zh-arrange.ts`, câu mới thêm vào
   cuối mỗi điểm vì số thứ tự là mã câu. Tiến độ ở `zh-arrange:v1`, đồng bộ theo tài khoản. Logic: `src/lib/hsk/arrange.ts`.
-- **Ôn luyện HSKK** (`/zh/hskk`): 55 đề nói theo cấp HSK (HSK4: 30, HSK5: 15, HSK6: 10, `content/zh/hskk.json`), không AI,
-  không micro. 8 phút: 1 phút xem gợi ý (cách triển khai, ý tưởng, từ trong sheet nên dùng) → gợi ý ẩn → 7 phút gõ bài.
+- **Ôn luyện HSKK** (`/zh/hskk`): 45 đề nói theo cấp HSK (HSK4: 30, HSK5: 15, `content/zh/hskk.json`; 10 đề HSK6 cũ chỉ còn để hiện bài đã lưu), không AI,
+  không micro. 8 phút: 1 phút xem gợi ý (cách triển khai, ý tưởng, từ nên dùng) → gợi ý ẩn → 7 phút gõ bài.
   Hết giờ (hoặc nộp sớm) bài tự lưu vào bảng `hskk_answers`, không chấm điểm. Đề gợi ý hôm nay ưu tiên đề có nhiều từ đã học.
 - Logic: `src/lib/hsk/` (danh sách, mục tiêu ngày, lộ trình, ngữ pháp, HSKK) và `src/features/hsk/notebook.ts` (danh sách ↔
   Sổ từ), đều có test. Mục tiêu ngày lưu ở bảng `hsk_settings`.

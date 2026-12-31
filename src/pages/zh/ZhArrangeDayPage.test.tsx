@@ -2,16 +2,15 @@ import { fireEvent, render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { MemoryRouter } from 'react-router-dom';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import hsk4 from '../../../content/zh/hsk4.json';
 import { readArrange } from '@/lib/hsk/arrange';
 import { POINTS, sentenceById } from '@/lib/hsk/grammar';
-import { makeBook, type HskWord } from '@/lib/hsk/words';
+import { book, upTo } from '@/lib/hsk/testing';
 import ZhArrangeDayPage from './ZhArrangeDayPage';
 import ZhGrammarPage from './ZhGrammarPage';
 
-const learnt = hsk4.words.slice(0, 140).map((w) => ({ word_id: w.id, status: 'reviewing', lapses: 0 }));
+const learnt = [...upTo(140)].map((word_id) => ({ word_id, status: 'reviewing', lapses: 0 }));
 vi.mock('@/features/hsk/api', () => ({
-  useHskBook: () => ({ data: makeBook(hsk4.words as HskWord[]) }),
+  useHskBook: () => ({ data: book }),
   useLearntWords: () => ({ data: learnt, error: null }),
 }));
 vi.mock('@/features/audio/useSpeech', () => ({ useSpeech: () => ({ play: vi.fn(), error: null }) }));
