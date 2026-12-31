@@ -6,7 +6,7 @@ import syllabus from '../../../content/zh/syllabus.json';
 import general from '../../../content/hsk-words.json';
 import { loadChoices, optionsOf, type Choice } from './choice';
 import { makeLexicon, needOf, type WordLists } from './need';
-import { book, TAUGHT } from './testing';
+import { book } from './testing';
 
 const questions = Object.entries(choiceJson.items as Record<string, Choice>);
 
@@ -32,8 +32,8 @@ describe('the reading questions', () => {
     expect(questions.map(([, c]) => [c.zh, c.vi, c.ask, c.right, ...c.wrong, c.why].join(' | '))).toEqual(lines);
   });
 
-  it('there is one for each HSK3–4 word of the road, with three answers', async () => {
+  it('there is one for each word of the road, with three answers', async () => {
     const bank = await loadChoices();
-    for (const w of TAUGHT) expect(new Set(optionsOf(bank.get(w.hz)!)).size, w.hz).toBe(3);
+    for (const w of book.all) expect(new Set(optionsOf(bank.get(w.hz)!)).size, w.hz).toBe(3);
   });
 });

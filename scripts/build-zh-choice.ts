@@ -48,8 +48,8 @@ for (const file of FILES) {
     items[hz] = { zh, py: pinyinOf([...split(before), hz, ...split(after)]), vi, ask, right, wrong: [a, b], why };
   }
 }
-const without = book.all.slice(0, HSK4_END).filter((w) => !items[w.hz]);
-if (without.length) errors.push(`từ HSK3–4 chưa có câu: ${without.map((w) => w.hz).join(' ')}`);
+const without = book.all.filter((w) => !items[w.hz]);
+if (without.length) errors.push(`từ của lộ trình chưa có câu: ${without.map((w) => w.hz).join(' ')}`);
 if (errors.length) {
   console.error(errors.join('\n'));
   process.exitCode = 1;

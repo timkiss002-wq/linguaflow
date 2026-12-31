@@ -2,8 +2,8 @@ import { shuffle } from './session';
 
 /**
  * Reading questions in the style of the HSK 4 paper: a short passage, a ★ question and three answers. Used by "In context" of
- * the Chinese typing practice and by step 2 of "Ôn tập". Every HSK3–4 word of the road has one (content/zh/choice.txt), 162 HSK5
- * words have theirs already (choice5.txt), and so have words learnt from the list before HSK 3.0 (choice-old.txt). The right answer
+ * the Chinese typing practice and by step 2 of "Ôn tập". Every word of the road has one (content/zh/choice.txt for HSK3–4,
+ * choice5.txt for HSK5), and so have words learnt from the list before HSK 3.0 (choice-old.txt). The right answer
  * says it in other words, and nothing in it is beyond the words learnt by the time the word is learnt.
  */
 export interface Choice {

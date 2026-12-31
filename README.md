@@ -71,10 +71,9 @@ và cùng trang Từ vựng với tiếng Anh.
   cấp mà người học đã biết từ trước (`known` trong mỗi file: HSK1–3 bản cũ và từ đã tích trong sheet) không dạy lại, chỉ đếm vào
   tiến độ; ở **Lộ trình** xem được danh sách này và đưa từ đã quên vào Sổ từ. Mã từ (`h4-0001`) tính từ chỗ đứng khi nạp
   (`makeBook`), không lưu ở đâu: Sổ từ nhận từ theo chữ Hán, nên đổi thứ tự hay danh sách không mất tiến độ.
-- Mỗi từ có 2 câu ví dụ và ít nhất 1 câu đục lỗ, từ HSK3–4 thêm 1 câu đọc hiểu (`choice.txt`); mọi câu chỉ dùng từ đã biết (`base.json`), từ đứng
-  trước nó trong lộ trình và chính nó: `src/lib/hsk/need.ts` tách câu thành từ, script và test kiểm tra. HSK5 mới có
-  một phần câu đọc hiểu (`choice5.txt`, 162 từ); từ chưa có thì bước 2 của Ôn tập là gõ từ vào câu ví dụ. `syllabus.json` (từ của đề thi
-  theo cấp) và `base.json` chỉ dùng cho script và test.
+- Mỗi từ có 2 câu ví dụ, ít nhất 1 câu đục lỗ và 1 câu đọc hiểu (`choice.txt` cho HSK3–4, `choice5.txt` cho HSK5); mọi câu chỉ
+  dùng từ đã biết (`base.json`), từ đứng trước nó trong lộ trình và chính nó: `src/lib/hsk/need.ts` tách câu thành từ, script và
+  test kiểm tra. `syllabus.json` (từ của đề thi theo cấp) và `base.json` chỉ dùng cho script và test.
 - Từ học trước khi đổi sang HSK 3.0 vẫn ở Sổ từ và vẫn ôn như cũ: `extra.json` giữ nghĩa các câu ví dụ cũ, `choice-old.txt` giữ câu
   đọc hiểu của chúng.
 - Mỗi ngày 20 từ mới (đổi được). Bấm "Học N từ mới" ở **Hôm nay** (hoặc một phần từ mới ở **Lộ trình**) thì các từ tiếp theo
