@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds content/ko/topik1.json from content/ko/topik1/*.txt.
+"""Builds content/ko/topik1.json from content/ko/topik1/*.txt, examples/*.txt and replies.txt, and tests.json from tests.txt.
 
 Source format (one file holds several sessions):
   === 3 | 이게 뭐예요? | Đồ vật quanh ta
@@ -13,7 +13,7 @@ The blank's options are the 2nd field of the G line; the marked part must be one
 """
 import glob, json, re, sys, collections
 
-PER_SESSION_WORDS = (18, 30)
+PER_SESSION_WORDS = (18, 32)
 errors, lessons = [], []
 
 def err(n, msg):
@@ -84,10 +84,57 @@ for l in lessons:
         if w['ko'] in seen_word:
             err(n, f"word {w['ko']} repeated from session {seen_word[w['ko']]}")
         seen_word[w['ko']] = n
+
+# content/ko/examples/*.txt: after "# session", one line "sentence|nghĩa" per word, in the order of the session's words
+ex, cur = collections.defaultdict(list), 0
+for path in sorted(glob.glob('content/ko/examples/*.txt')):
+    for line in open(path, encoding='utf-8'):
+        line = line.strip()
+        if line.startswith('#'):
+            cur = int(line[1:])
+        elif line:
+            ex[cur].append([x.strip() for x in line.split('|')])
+# content/ko/replies.txt: after "# session", one line per reply of the learner, "câu sai | câu sai": replies that do not fit
+wrong, cur = collections.defaultdict(list), 0
+for line in open('content/ko/replies.txt', encoding='utf-8'):
+    line = line.strip()
+    if line.startswith('#'):
+        cur = int(line[1:])
+    elif line:
+        wrong[cur].append([x.strip() for x in line.split('|')])
+for l in lessons:
+    n = l['n']
+    if len(ex[n]) != len(l['words']) or any(len(e) != 2 or not all(e) for e in ex[n]):
+        err(n, f"{len(ex[n])} examples for {len(l['words'])} words")
+    for w, e in zip(l['words'], ex[n]):
+        w['ex'], w['exVi'] = e
+    me = l['dialogue'][1]['who']  # the learner answers, so speaks second
+    mine = [d for d in l['dialogue'] if d['who'] == me]
+    if len(mine) != len(wrong[n]) or any(len(w) != 2 or not all(w) for w in wrong[n]):
+        err(n, f"{len(wrong[n])} lines of replies for {len(mine)} lines of {me}")
+    for d, w in zip(mine, wrong[n]):
+        d['wrong'] = w
+        if d['ko'] in w:
+            err(n, f"wrong reply is the right one: {d['ko']}")
 ns = [l['n'] for l in lessons]
 if ns != list(range(1, len(ns) + 1)):
     err(0, f'sessions not consecutive from 1: {ns}')
+# content/ko/tests.txt: practice papers; "L|R | kind | text (lines split by " / ") | *right | wrong | wrong | wrong | vì sao"
+tests = []
+for line in open('content/ko/tests.txt', encoding='utf-8'):
+    line = line.strip()
+    if line.startswith('#'):
+        tests.append({'n': int(line[1:]), 'items': []})
+    elif line:
+        c = line.split('|')
+        right = [o[1:] for o in c[3:7] if o.startswith('*')]
+        if len(c) != 8 or not all(c) or len(right) != 1 or len(set(c[3:7])) != 4 or c[0] not in 'LR':
+            err(0, f'bad test line: {line[:60]}'); continue
+        tests[-1]['items'].append({'part': 'listen' if c[0] == 'L' else 'read', 'kind': c[1], 'text': c[2].split(' / '), 'options': right + [o for o in c[3:7] if not o.startswith('*')], 'why': c[7]})
+if [t['n'] for t in tests] != list(range(1, 7)) or any(len(t['items']) != 20 for t in tests):
+    err(0, 'tests: 6 papers of 20 questions expected')
 if errors:
     print('\n'.join(errors)); sys.exit(1)
+json.dump({'tests': tests}, open('content/ko/tests.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 json.dump({'lessons': lessons}, open('content/ko/topik1.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(f"{len(lessons)} sessions, {sum(len(l['words']) for l in lessons)} words, {sum(len(l['grammar']) for l in lessons)} patterns")

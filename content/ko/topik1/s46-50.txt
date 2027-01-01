@@ -20,6 +20,10 @@ W:
 설명하다 | giải thích
 소개하다 | giới thiệu
 약속하다 | hứa hẹn
+연예인 | nghệ sĩ
+최근 | gần đây (thời gian)
+초대 | lời mời
+소개 | sự giới thiệu
 G: N(이)라고 하다 | 라고 해요,이라고 해요,라고 합니다,이라고 합니다 | "Gọi là N, tên là N": giới thiệu tên hoặc cách gọi. N có patchim → 이라고 하다; không có patchim → 라고 하다.
 저는 민수[라고 해요].|Tôi tên là Min-su.
 이 음식은 비빔밥[이라고 해요].|Món này gọi là bibimbap.
@@ -59,6 +63,10 @@ W:
 돌려주다 | trả lại
 빌려주다 | cho mượn
 메시지 | tin nhắn
+환영하다 | chào đón
+칭찬하다 | khen
+떠들다 | làm ồn
+마치다 | hoàn thành
 G: V-(으)라고 하다 | 가라고 해요,앉으라고 해요,하라고 해요,오라고 해요 | Lời nói gián tiếp (mệnh lệnh): "bảo là hãy…". Gốc + (으)라고 하다. Phủ định: V-지 말라고 하다.
 선생님이 학생들에게 빨리 [가라고 해요].|Thầy bảo học sinh đi nhanh lên.
 의사가 여기에 [앉으라고 해요].|Bác sĩ bảo ngồi ở đây.
@@ -98,6 +106,12 @@ W:
 평균 | trung bình
 정도 | khoảng
 전부 | toàn bộ
+남다 | còn lại
+날마다 | ngày ngày
+언제나 | lúc nào cũng
+첫 | đầu tiên
+번째 | lần thứ
+전체 | toàn thể
 G: N밖에 + 부정 | 밖에,조금밖에,만,도 | "Chỉ có N" nhấn mạnh sự thiếu: N밖에 + vị ngữ phủ định (없다, 안, 못, -지 않다). Khác với N만 (chỉ), 밖에 luôn đi với phủ định.
 지갑에 천 원[밖에] 없어요.|Trong ví chỉ có một nghìn won.
 수업이 시작하기까지 오 분[밖에] 안 남았어요.|Chỉ còn năm phút nữa là vào học.
@@ -112,7 +126,7 @@ D:
 가: 한국어를 얼마나 자주 공부해요?|Bạn học tiếng Hàn thường xuyên đến đâu?
 나: 날마다 한 시간씩 공부해요.|Ngày nào tôi cũng học một tiếng.
 가: 저는 시간이 없어서 일주일에 한 번밖에 못 해요.|Tôi không có thời gian nên một tuần chỉ học được một lần.
-나: 그래도 괜찮아요. 꾸준히 하는 게 중요해요.|Vẫn ổn thôi. Quan trọng là kiên trì.
+나: 그래도 괜찮아요. 매일 하는 게 중요해요.|Vẫn ổn thôi. Quan trọng là ngày nào cũng làm.
 가: 가끔 한국 친구를 만나요?|Bạn có thỉnh thoảng gặp bạn Hàn không?
 나: 네, 주말마다 만나서 같이 이야기해요.|Có, cuối tuần nào tôi cũng gặp và cùng trò chuyện.
 
@@ -136,6 +150,13 @@ W:
 그때 | lúc đó
 동안 | trong suốt
 출신 | xuất thân
+다이어트 | giảm cân
+지나다 | trôi qua
+지내다 | sống, trải qua
+지난번 | lần trước
+평일 | ngày thường
+옛날 | thời xưa
+점심시간 | giờ nghỉ trưa
 G: N부터 N까지 | 부터,까지,에서,에 | "Từ N đến N": khoảng thời gian hoặc phạm vi. 부터 là điểm bắt đầu, 까지 là điểm kết thúc. Dùng riêng 부터 hoặc 까지 cũng được.
 회사는 아홉 시[부터] 여섯 시까지예요.|Công ty từ chín giờ đến sáu giờ.
 월요일부터 금요일[까지] 일해요.|Tôi làm việc từ thứ Hai đến thứ Sáu.
@@ -163,20 +184,24 @@ W:
 얼른 | nhanh lên
 곧바로 | ngay lập tức
 바로 | ngay
-금방 | ngay lập tức
+금방 | nhanh thôi, loáng cái
 갑자기 | đột nhiên
 드디어 | cuối cùng thì
 결국 | rốt cuộc
 이미 | đã
-아직 | vẫn chưa
-벌써 | đã (sớm hơn dự kiến)
 방금 | vừa mới
 예전에 | ngày xưa
 순서 | thứ tự
 단계 | giai đoạn
 과정 | quá trình
+들어오다 | vào (trong này)
+다녀오다 | đi rồi về
+넘어지다 | ngã
+뛰다 | chạy, nhảy
+잠 | giấc ngủ
+오랜만 | lâu rồi mới
 G: V-고 나서 | 먹고 나서,끝나고 나서,일어나고 나서,씻고 나서 | "Sau khi V xong": nhấn mạnh hành động trước đã hoàn tất rồi mới đến hành động sau. Gốc + 고 나서.
-밥을 [먹고 나서] 이를 닦아요.|Ăn cơm xong tôi đánh răng.
+밥을 [먹고 나서] 손을 씻어요.|Ăn cơm xong tôi rửa tay.
 수업이 [끝나고 나서] 친구를 만나요.|Tan học xong tôi gặp bạn.
 아침에 [일어나고 나서] 물을 마셔요.|Sáng ngủ dậy tôi uống nước.
 손을 [씻고 나서] 식사해요.|Rửa tay xong tôi dùng bữa.

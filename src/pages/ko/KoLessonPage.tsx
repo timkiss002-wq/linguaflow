@@ -1,4 +1,4 @@
-import { ArrowRight, CheckCircle2, Eye, EyeOff, Play, Volume2 } from 'lucide-react';
+import { ArrowRight, CheckCircle2, Volume2 } from 'lucide-react';
 import { useState } from 'react';
 import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom';
 import { toast } from 'sonner';
@@ -9,11 +9,15 @@ import { Skeleton } from '@/components/ui/skeleton';
 import { SpeechErrorNotice } from '@/features/audio/SpeechErrorNotice';
 import { useSpeech } from '@/features/audio/useSpeech';
 import { useSrsMode } from '@/features/hsk/api';
-import { useKoCards, useKoParts, useSaveKoBatch, useSaveKoPart } from '@/features/ko/api';
+import { useKoCards, useKoParts, useSaveKoBatch, useSaveKoPart, type KoPartRow } from '@/features/ko/api';
+import { GrammarNotes } from '@/features/ko/course/GrammarNotes';
 import { KoQuiz, type QuizResult } from '@/features/ko/course/KoQuiz';
+import { KoTalk } from '@/features/ko/course/KoTalk';
 import { wordCards } from '@/features/ko/course/save';
+import { useSaveKoExtra } from '@/features/ko/extra';
 import { toUserMessage } from '@/lib/errors';
 import { COURSE, grammarQuestions, lessonByN, PART_MINUTES, PARTS, reviewQuestions, sessionDate, talkQuestions, wordQuestions, type KoLesson, type KoPart } from '@/lib/ko/course';
+import { withFixes } from '@/lib/ko/extra';
 import { cn } from '@/lib/utils';
 
 /** /ko/so-cap/buoi-:n?phan=words|grammar|talk|review — one session of the TOPIK I course. */
@@ -21,13 +25,19 @@ const dateLabel = (d: Date) => `${['Chủ nhật', 'Thứ 2', 'Thứ 3', 'Thứ 
 export default function KoLessonPage() {
   const { lesson: slug = '' } = useParams();
   const lesson = lessonByN(Number(/^(?:buoi|bai)-(\d+)$/.exec(slug)?.[1] ?? NaN));
-  const [search, setSearch] = useSearchParams();
   const parts = useKoParts();
   if (!lesson) return <Navigate to="/ko/so-cap" replace />;
   if (parts.error) return <ErrorState error={parts.error} onRetry={() => void parts.refetch()} />;
   if (!parts.data) return <Skeleton className="mx-auto h-96 max-w-3xl" />;
-  const done = new Map(parts.data.filter((p) => p.lesson === lesson.n).map((p) => [p.part, p]));
-  const part = (search.get('phan') as KoPart | null) ?? PARTS.find((p) => !done.has(p.id))?.id ?? 'words';
+  return <Session key={lesson.n} lesson={lesson} rows={parts.data} />;
+}
+
+function Session({ lesson, rows }: { lesson: KoLesson; rows: KoPartRow[] }) {
+  const [search, setSearch] = useSearchParams();
+  const done = new Map(rows.filter((p) => p.lesson === lesson.n).map((p) => [p.part, p]));
+  // where to start is decided once: finishing a part must not move the learner off its result
+  const [first] = useState(() => PARTS.find((p) => !done.has(p.id))?.id ?? 'words');
+  const part = PARTS.find((p) => p.id === search.get('phan'))?.id ?? first;
 
   return (
     <div className="mx-auto max-w-3xl space-y-5">
@@ -62,6 +72,7 @@ function PartView({ lesson, part, doneBefore, onNext }: { lesson: KoLesson; part
   const cards = useKoCards();
   const saveCards = useSaveKoBatch();
   const savePart = useSaveKoPart();
+  const saveExtra = useSaveKoExtra();
   const mode = useSrsMode();
   const speech = useSpeech('ko');
   const say = (t: string, rate = 0.8) => void speech.play(`ko:${t}`, t, rate);
@@ -76,6 +87,7 @@ function PartView({ lesson, part, doneBefore, onNext }: { lesson: KoLesson; part
     setResult(r);
     setStage('done');
     savePart.mutate({ lesson: lesson.n, part, score: r.firstTry, total: r.total }, { onError: (e) => toast.error(toUserMessage(e)) });
+    if (part === 'grammar') saveExtra((x) => withFixes(x, r.asked.map((k) => `${lesson.n}:${k}`), Object.fromEntries(Object.entries(r.misses).map(([k, v]) => [`${lesson.n}:${k}`, v])), new Date().toISOString()));
     if (part === 'words' && cards.data)
       saveCards.mutate(
         wordCards(
@@ -98,6 +110,7 @@ function PartView({ lesson, part, doneBefore, onNext }: { lesson: KoLesson; part
         <p className="text-sm text-muted-foreground">
           Đúng ngay lần đầu {result.firstTry}/{result.total}
           {part === 'words' && ' · các từ đã vào lịch ôn tập'}
+          {part === 'grammar' && Object.keys(result.misses).length > 0 && ' · câu sai sẽ gặp lại khi ôn tập'}
         </p>
         <div className="flex flex-wrap justify-center gap-2">
           <Button variant="outline" onClick={() => setStage('learn')}>
@@ -122,13 +135,20 @@ function PartView({ lesson, part, doneBefore, onNext }: { lesson: KoLesson; part
       </Card>
     );
 
+  if (part === 'talk')
+    return (
+      <div className="space-y-4">
+        <p className="text-sm text-muted-foreground">{info.help}</p>
+        <KoTalk lesson={lesson} onDone={() => setStage('quiz')} />
+      </div>
+    );
+
   return (
     <div className="space-y-4">
       <p className="text-sm text-muted-foreground">{info.help}</p>
       {speech.error && <SpeechErrorNotice error={speech.error} language="ko" />}
       {part === 'words' && <WordList lesson={lesson} say={say} />}
       {part === 'grammar' && <GrammarNotes lesson={lesson} say={say} />}
-      {part === 'talk' && <Dialogue lesson={lesson} say={say} />}
       {part === 'review' && <ReviewIntro lesson={lesson} />}
       <div className="flex justify-end">
         <Button size="lg" onClick={() => setStage('quiz')}>
@@ -141,85 +161,29 @@ function PartView({ lesson, part, doneBefore, onNext }: { lesson: KoLesson; part
 
 function WordList({ lesson, say }: { lesson: KoLesson; say: (t: string) => void }) {
   return (
-    <Card className="p-0">
-      <ul className="grid divide-y sm:grid-cols-2 sm:divide-y-0">
-        {lesson.words.map((w) => (
-          <li key={w.id} className="flex items-center gap-3 border-b px-4 py-2">
-            <button type="button" onClick={() => say(w.ko)} className="text-muted-foreground hover:text-primary" aria-label={`Nghe ${w.ko}`}>
-              <Volume2 className="size-4" />
-            </button>
-            <span className="text-lg font-medium" lang="ko">
-              {w.ko}
-            </span>
-            <span className="ml-auto text-right text-sm text-muted-foreground">{w.vi}</span>
-          </li>
-        ))}
-      </ul>
-    </Card>
-  );
-}
-
-function GrammarNotes({ lesson, say }: { lesson: KoLesson; say: (t: string) => void }) {
-  return (
-    <div className="space-y-3">
-      {lesson.grammar.map((g) => (
-        <Card key={g.pattern} className="space-y-3 p-5">
-          <h2 className="text-xl font-semibold" lang="ko">
-            {g.pattern}
-          </h2>
-          <p className="text-sm leading-relaxed">{g.explain}</p>
-          <ul className="space-y-2">
-            {g.examples.map((e) => (
-              <li key={e.ko} className="flex items-start gap-2">
-                <button type="button" onClick={() => say(e.ko)} className="mt-1 text-muted-foreground hover:text-primary" aria-label="Nghe câu">
-                  <Volume2 className="size-4" />
-                </button>
-                <span>
-                  <span className="block text-lg" lang="ko">
-                    {e.ko}
-                  </span>
-                  <span className="block text-sm text-muted-foreground">{e.vi}</span>
-                </span>
-              </li>
-            ))}
-          </ul>
-        </Card>
-      ))}
-    </div>
-  );
-}
-
-function Dialogue({ lesson, say }: { lesson: KoLesson; say: (t: string, rate?: number) => void }) {
-  const [vi, setVi] = useState(false);
-  return (
-    <Card className="space-y-3 p-5">
-      <div className="flex flex-wrap gap-2">
-        <Button size="sm" variant="outline" onClick={() => say(lesson.dialogue.map((d) => d.ko).join(' '), 0.8)}>
-          <Play /> Nghe cả hội thoại
-        </Button>
-        <Button size="sm" variant="ghost" onClick={() => setVi((v) => !v)}>
-          {vi ? <EyeOff /> : <Eye />} {vi ? 'Ẩn' : 'Hiện'} nghĩa
-        </Button>
-      </div>
-      <ul className="space-y-3">
-        {lesson.dialogue.map((d, i) => (
-          <li key={i} className="flex items-start gap-3">
-            <span className="w-14 shrink-0 pt-1 text-sm font-medium text-muted-foreground" lang="ko">
-              {d.who}
-            </span>
-            <button type="button" onClick={() => say(d.ko)} className="mt-1.5 text-muted-foreground hover:text-primary" aria-label="Nghe câu">
-              <Volume2 className="size-4" />
-            </button>
-            <span>
-              <span className="block text-lg" lang="ko">
-                {d.ko}
+    <ul className="grid gap-2 sm:grid-cols-2">
+      {lesson.words.map((w) => (
+        <li key={w.id} className="flex items-start gap-3 rounded-xl border bg-card px-3 py-2">
+          <button type="button" onClick={() => say(w.ko)} className="mt-1 text-muted-foreground hover:text-primary" aria-label={`Nghe ${w.ko}`}>
+            <Volume2 className="size-4" />
+          </button>
+          <span className="min-w-0 flex-1">
+            <span className="flex flex-wrap items-baseline justify-between gap-x-3">
+              <span className="text-lg font-medium" lang="ko">
+                {w.ko}
               </span>
-              {vi && <span className="block text-sm text-muted-foreground">{d.vi}</span>}
+              <span className="text-sm">{w.vi}</span>
             </span>
-          </li>
-        ))}
-      </ul>
-    </Card>
+            <button type="button" onClick={() => say(w.ex)} className="text-left text-sm text-muted-foreground hover:text-foreground" aria-label={`Nghe câu ${w.ex}`}>
+              <span className="font-medium" lang="ko">
+                {w.ex}
+              </span>{' '}
+              {w.exVi}
+            </button>
+          </span>
+        </li>
+      ))}
+    </ul>
   );
 }
 

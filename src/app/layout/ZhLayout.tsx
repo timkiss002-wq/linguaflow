@@ -1,4 +1,4 @@
-import { AudioLines, BookA, GraduationCap, Languages, type LucideIcon, MessagesSquare, Route, Sun, X } from 'lucide-react';
+import { AudioLines, BookA, BookOpen, ClipboardCheck, GraduationCap, Languages, type LucideIcon, MessagesSquare, Route, Sun, X } from 'lucide-react';
 import type { ReactNode } from 'react';
 import { Link, Outlet, useLocation } from 'react-router-dom';
 import { ErrorState } from '@/components/ErrorState';
@@ -32,7 +32,7 @@ interface SiteConfig {
   badge: string;
   lang: string;
   name: string;
-  items: { to: string; label: string; hint: string; icon: LucideIcon; end: boolean; /** its pages, as tabs above the content */ tabs?: SectionTab[] }[];
+  items: { to: string; label: string; /** on the phone's bottom bar */ short?: string; hint: string; icon: LucideIcon; end: boolean; /** its pages, as tabs above the content */ tabs?: SectionTab[] }[];
   /** focus pages (no menu) and where their exit goes */
   focus: { prefix: string; exit: string }[];
 }
@@ -74,11 +74,16 @@ const KO: SiteConfig = {
   items: [
     { to: '/ko', label: 'Hôm nay', hint: 'Bài học Hangul và ôn tập', icon: Sun, end: true },
     { to: '/ko/so-cap', label: 'TOPIK I', hint: '60 buổi: từ vựng, ngữ pháp, hội thoại', icon: GraduationCap, end: false },
-    { to: '/ko/bang-chu-cai', label: 'Bảng chữ', hint: 'Bảng chữ cái Hangul, cách đọc, ghép khối', icon: BookA, end: false },
+    { to: '/ko/tu-vung', label: 'Sổ từ', hint: 'Các từ đã học, câu ví dụ và lịch ôn', icon: BookOpen, end: false },
+    { to: '/ko/ngu-phap', label: 'Ngữ pháp', hint: '120 mẫu câu TOPIK I', icon: Languages, end: false },
+    { to: '/ko/hoi-thoai', label: 'Hội thoại', hint: '60 tình huống, tự chọn câu trả lời', icon: MessagesSquare, end: false },
+    { to: '/ko/de-thi', label: 'Luyện đề', short: 'Đề', hint: '6 đề nghe và đọc theo dạng TOPIK I', icon: ClipboardCheck, end: false },
+    { to: '/ko/bang-chu-cai', label: 'Bảng chữ', short: 'Chữ', hint: 'Bảng chữ cái Hangul, cách đọc, ghép khối', icon: BookA, end: false },
   ],
   focus: [
     { prefix: '/ko/hoc', exit: '/ko' },
     { prefix: '/ko/so-cap/', exit: '/ko/so-cap' },
+    { prefix: '/ko/de-thi/', exit: '/ko/de-thi' },
   ],
 };
 
@@ -188,7 +193,7 @@ function SiteLayout({ site, due, children }: { site: SiteConfig; /** cards to re
     <div className="min-h-screen" data-site={site.lang}>
       <RailFrame home={site.home} items={items} label={`Menu ${site.name}`} testId={`${site.lang}-rail`} />
       <header className="flex h-14 items-center gap-3 border-b bg-card px-4 sm:px-6 lg:hidden">
-        <Logo to={site.home} />
+        <Logo to={site.home} className="max-[389px]:[&>span:last-child]:hidden" />
         <div className="ml-auto">
           <SiteSwitch />
         </div>
@@ -216,7 +221,7 @@ function SiteLayout({ site, due, children }: { site: SiteConfig; /** cards to re
           <div className="mx-auto w-full max-w-7xl px-4 py-6 sm:px-6 lg:px-8">{children}</div>
         </main>
       </div>
-      <BottomTabs label={`Menu ${site.name}`} items={items} />
+      <BottomTabs label={`Menu ${site.name}`} items={items.map((i) => ({ ...i, label: i.short ?? i.label }))} />
     </div>
   );
 }

@@ -7,7 +7,6 @@ W:
 충전기 | cục sạc
 카메라 | máy ảnh
 전자레인지 | lò vi sóng
-텔레비전 | tivi
 리모컨 | điều khiển từ xa
 모니터 | màn hình
 키보드 | bàn phím
@@ -23,6 +22,12 @@ W:
 후기 | đánh giá, nhận xét
 주문 | đơn đặt hàng
 배송 | giao hàng
+고치다 | sửa
+고장 | sự hỏng hóc
+선풍기 | quạt máy
+크기 | kích thước
+무게 | trọng lượng
+품질 | chất lượng
 G: V-아/어야 해요 | 일어나야 해요,가야 해요,사야 해요,해야 해요,먹어야 해요 | Nghĩa vụ, sự cần thiết: "phải làm V". Gốc có ㅏ/ㅗ + 아야 해요, nguyên âm khác + 어야 해요, 하다 → 해야 해요. Có thể dùng 돼요 thay 해요 (-아/어야 돼요).
 내일 일찍 [일어나야 해요].|Ngày mai tôi phải dậy sớm.
 지금 집에 [가야 해요].|Bây giờ tôi phải về nhà.
@@ -66,6 +71,12 @@ W:
 쌍둥이 | cặp sinh đôi
 똑같다 | giống hệt
 비슷하다 | tương tự
+이마 | trán
+손가락 | ngón tay
+발가락 | ngón chân
+모양 | hình dạng
+아저씨 | chú, bác (đàn ông)
+아주머니 | cô, bác (phụ nữ)
 G: A-게 | 짧게,맛있게,크게,예쁘게,재미있게 | Biến tính từ thành trạng từ: gốc tính từ + 게 ("một cách…"). Dùng để bổ nghĩa cho động từ.
 머리를 [짧게] 잘라 주세요.|Hãy cắt tóc ngắn giúp tôi.
 소리를 [크게] 말해 주세요.|Hãy nói to lên.
@@ -109,6 +120,11 @@ W:
 켜지다 | được bật
 꺼지다 | bị tắt
 서다 | đứng; dừng
+세수하다 | rửa mặt
+목욕 | việc tắm
+면도하다 | cạo râu
+휴지 | giấy vệ sinh
+깎다 | cắt, gọt
 G: V-아/어 있다 | 열려 있어요,닫혀 있어요,앉아 있어요,서 있어요,켜져 있어요 | Trạng thái kết quả của hành động còn kéo dài ("đang ở trạng thái…"), chủ yếu với động từ bị động/nội động: 열려 있다, 닫혀 있다, 앉아 있다, 서 있다, 켜져 있다.
 문이 [열려 있어요].|Cửa đang mở.
 창문이 [닫혀 있어요].|Cửa sổ đang đóng.
@@ -148,6 +164,14 @@ W:
 전기 | điện
 버리다 | vứt bỏ
 사용하다 | sử dụng
+오래 | lâu
+노력하다 | nỗ lực
+생기다 | xuất hiện, có
+자라다 | lớn lên
+옮기다 | chuyển (chỗ)
+땅 | đất
+활동 | hoạt động
+실력 | trình độ
 G: V-아/어지다 | 추워져요,나빠져요,좋아져요,많아져요 | Biến đổi trạng thái ("trở nên, dần dần…"): tính từ + 아/어지다.
 날씨가 [추워져요].|Thời tiết trở lạnh.
 공기가 [나빠져요].|Không khí trở nên xấu.
@@ -164,7 +188,7 @@ D:
 가: 에너지를 아끼려면 어떻게 해야 해요?|Muốn tiết kiệm năng lượng thì phải làm thế nào?
 나: 쓰지 않는 전기를 끄고 물건을 오래 쓰세요.|Hãy tắt điện không dùng và dùng đồ lâu bền.
 가: 환경을 위해서 쓰레기도 줄여야 해요.|Vì môi trường, cũng phải giảm rác.
-나: 맞아요. 우리 모두 노력해야 해요.|Đúng vậy. Tất cả chúng ta phải cố gắng.
+나: 네, 우리 모두 노력해야 해요.|Đúng vậy. Tất cả chúng ta phải cố gắng.
 
 === 40 | 인터넷과 정보 | Internet và thông tin
 W:
@@ -186,6 +210,15 @@ W:
 공유하다 | chia sẻ
 정보 | thông tin
 파일 | tập tin
+글 | bài viết
+홈페이지 | trang chủ
+이용하다 | dùng, tận dụng
+편리하다 | tiện lợi
+지우다 | xóa đi, lau
+세계 | thế giới
+알아보다 | tìm hiểu
+나누다 | chia
+즐기다 | tận hưởng
 G: V-는 중이다 | 먹는 중이에요,공부하는 중이에요,검색하는 중이에요,운전하는 중이에요 | Đang trong lúc làm V (nhấn mạnh quá trình): gốc động từ + 는 중이다; danh từ: N 중이다 (회의 중이에요).
 지금 점심을 [먹는 중이에요].|Bây giờ tôi đang ăn trưa.
 지금 인터넷에서 정보를 [검색하는 중이에요].|Bây giờ tôi đang tìm thông tin trên mạng.

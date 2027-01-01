@@ -30,6 +30,8 @@ W:
 젓가락 | đũa
 같이 | cùng nhau
 맛있게 드세요 | chúc ăn ngon
+많이 | nhiều
+소금 | muối
 G: V-(으)세요 | 세요,으세요 | Đuôi kính ngữ lịch sự: dùng để hỏi, mời hoặc yêu cầu nhẹ người trên/người lạ ("xin hãy…", "ngài có… không?"). Gốc động từ không có patchim + 세요, có patchim + 으세요.
 어서 오[세요].|Xin mời vào.
 여기 앉[으세요].|Xin mời ngồi đây.
@@ -67,7 +69,6 @@ W:
 배부르다 | no (배불러요)
 목마르다 | khát (목말라요)
 더 | thêm, hơn
-많이 | nhiều
 천천히 | từ từ, chậm rãi
 빨리 | nhanh, mau
 포장하다 | gói mang về
@@ -75,6 +76,14 @@ W:
 추천하다 | giới thiệu, đề cử
 먼저 | trước
 맛집 | quán ngon
+그럼 | vậy thì
+음료수 | đồ uống
+피자 | pizza
+국수 | mì, bún
+갈비 | sườn nướng
+접시 | đĩa
+식사하다 | dùng bữa
+그래서 | vì vậy
 G: V-고 싶어요 | 고 싶어요,고 싶지 않아요,지 않아요 | "Muốn làm V": gốc động từ + 고 싶어요. Phủ định: -고 싶지 않아요. Chủ ngữ thường là ngôi thứ nhất (hoặc ngôi thứ hai trong câu hỏi).
 저는 불고기를 먹[고 싶어요].|Tôi muốn ăn bulgogi.
 오늘은 일하[고 싶지 않아요].|Hôm nay tôi không muốn làm việc.
@@ -121,6 +130,10 @@ W:
 닫다 | đóng
 찾다 | tìm
 놓다 | đặt, để
+과자 | bánh kẹo
+콜라 | cola
+사탕 | kẹo
+잠시 | giây lát
 G: V-(으)ㄹ게요 | 할게요,갈게요,먹을게요,마실게요,기다릴게요 | Nói ý định/lời hứa của mình ngay lúc nói ("để tôi…", "tôi sẽ…"), có cảm giác báo cho người nghe. Chủ ngữ luôn là "tôi". Gốc không patchim + ㄹ게요, có patchim + 을게요.
 제가 [할게요].|Để tôi làm.
 저는 아메리카노를 [마실게요].|Tôi sẽ uống americano.
@@ -168,6 +181,10 @@ W:
 닭고기 | thịt gà
 오징어 | mực
 새우 | tôm
+쌀 | gạo
+값 | giá tiền
+점원 | nhân viên bán hàng
+다 | hết, tất cả
 G: N(으)로 | 으로,로 | Tiểu từ chỉ phương tiện/công cụ/ngôn ngữ ("bằng"). Danh từ có patchim + 으로; không có patchim hoặc patchim ㄹ + 로.
 카드[로] 계산해요.|Tôi thanh toán bằng thẻ.
 현금[으로] 계산해요.|Tôi thanh toán bằng tiền mặt.
@@ -217,6 +234,9 @@ W:
 짧다 | ngắn
 어때요 | thế nào
 키 | chiều cao
+색 | màu
+장갑 | găng tay
+양복 | com lê
 G: A-(으)ㄴ N | 예쁜,큰,작은,비싼,긴 | Tính từ bổ nghĩa cho danh từ đứng sau: gốc không patchim + ㄴ (예쁘다 → 예쁜), có patchim + 은 (작다 → 작은). 있다/없다 đi cùng 는 (맛있는, 재미없는).
 저는 [예쁜] 옷을 사요.|Tôi mua bộ đồ đẹp.
 저는 [큰] 가방이 있어요.|Tôi có một cái cặp to.

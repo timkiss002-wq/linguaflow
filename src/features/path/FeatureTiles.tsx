@@ -32,10 +32,9 @@ export function FeatureTiles({ tiles = TILES }: { tiles?: Tile[] }) {
         <li key={t.to}>
           <Link
             to={t.to}
+            // the mark on top, so no label has to wrap beside it
             className={cn(
-              'group flex min-h-28 justify-between gap-2 overflow-hidden rounded-xl border bg-card p-3 shadow-soft transition-colors hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2',
-              // five narrow tiles: the mark on top, so no label has to wrap beside it
-              site === 'ko' ? 'items-stretch' : 'h-full flex-col-reverse p-4',
+              'group flex h-full min-h-28 flex-col-reverse justify-between gap-2 overflow-hidden rounded-xl border bg-card p-4 shadow-soft transition-colors hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2',
             )}
           >
             <span className="flex min-w-0 flex-col justify-between">
@@ -48,7 +47,7 @@ export function FeatureTiles({ tiles = TILES }: { tiles?: Tile[] }) {
                 'flex shrink-0 items-center justify-center font-bold leading-none',
                 // the tick is the same red pen everywhere, not a character of the language
                 SITE_GLYPH[t.glyph === '✓' ? 'en' : site].font,
-                site === 'ko' ? 'size-12 self-center rounded-xl bg-accent text-2xl' : 'h-8 self-start text-2xl tracking-tight',
+                site === 'ko' ? 'size-12 self-start rounded-xl bg-accent text-2xl' : 'h-8 self-start text-2xl tracking-tight',
                 t.warm ? 'text-warm' : 'text-primary',
               )}
             >

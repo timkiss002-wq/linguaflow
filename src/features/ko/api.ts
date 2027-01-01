@@ -3,18 +3,27 @@ import { useUser } from '@/features/auth/useAuth';
 import type { HskCard } from '@/lib/hsk/plan';
 import { getSupabase } from '@/lib/supabase';
 
+const PAGE = 1000;
+
 /** Progress of each Hangul letter / word (same shape as the Chinese cards, so the same scheduler applies). */
 export function useKoCards() {
   const user = useUser();
   return useQuery({
     queryKey: ['ko-cards', user.id],
     queryFn: async (): Promise<HskCard[]> => {
-      const { data, error } = await getSupabase()
-        .from('ko_cards')
-        .select('word_id,status,interval_days,ease_factor,repetitions,lapses,due_at,learned_on,source,last_reviewed_at')
-        .order('word_id');
-      if (error) throw error;
-      return (data as HskCard[]).map((c) => ({ ...c, interval_days: Number(c.interval_days), ease_factor: Number(c.ease_factor) }));
+      // the whole course is more than the 1,000 rows the server gives at once
+      const all: HskCard[] = [];
+      for (;;) {
+        const { data, error } = await getSupabase()
+          .from('ko_cards')
+          .select('word_id,status,interval_days,ease_factor,repetitions,lapses,due_at,learned_on,source,last_reviewed_at')
+          .order('word_id')
+          .range(all.length, all.length + PAGE - 1);
+        if (error) throw error;
+        all.push(...(data as HskCard[]));
+        if (data.length < PAGE) break;
+      }
+      return all.map((c) => ({ ...c, interval_days: Number(c.interval_days), ease_factor: Number(c.ease_factor) }));
     },
   });
 }

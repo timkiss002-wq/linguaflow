@@ -5,23 +5,30 @@ import { LessonMap, type MapNode } from '@/components/LessonMap';
 import { Button } from '@/components/ui/button';
 import { Skeleton } from '@/components/ui/skeleton';
 import { Bar, ContinueHero, HubHeader, TaskRow } from '@/features/hub/Hub';
-import { useKoCards } from '@/features/ko/api';
+import { useKoCards, useKoParts } from '@/features/ko/api';
+import { useKoExtra } from '@/features/ko/extra';
 import { FeatureTiles, type Tile } from '@/features/path/FeatureTiles';
 import { localDay } from '@/lib/hsk/plan';
-import { COURSE_WORDS, isCourseId, wordById } from '@/lib/ko/course';
+import { COURSE, COURSE_WORDS, isCourseId, PART_MINUTES, PARTS, sessionDate, wordById } from '@/lib/ko/course';
+import { openFixes } from '@/lib/ko/extra';
 import { ITEMS, LESSONS, lessonItems } from '@/lib/ko/hangul';
 
 const TILES: Tile[] = [
   { to: '/ko/so-cap', label: 'TOPIK I', note: '60 buổi', glyph: '한' },
-  { to: '/ko/bang-chu-cai', label: 'Bảng chữ', note: 'Hangul và cách đọc', glyph: 'ㄱ' },
-  { to: '/ko/so-cap/on', label: 'Ôn từ TOPIK I', note: 'Từ đã học trong buổi', glyph: '복', warm: true },
+  { to: '/ko/tu-vung', label: 'Sổ từ', note: 'Từ đã học', glyph: '말' },
+  { to: '/ko/ngu-phap', label: 'Ngữ pháp', note: '120 mẫu', glyph: '을' },
+  { to: '/ko/hoi-thoai', label: 'Hội thoại', note: '60 tình huống', glyph: '네' },
+  { to: '/ko/de-thi', label: 'Luyện đề', note: '6 đề TOPIK I', glyph: '답', warm: true },
 ];
 
-/** Korean "Hôm nay": review what is due, then the next Hangul lesson (each lesson opens when the one before is learnt). */
+/** Korean "Hôm nay": review what is due (letters and course words), then the next Hangul lesson or the next TOPIK I session. */
 export default function KoHomePage() {
   const cards = useKoCards();
-  if (cards.error) return <ErrorState error={cards.error} onRetry={() => void cards.refetch()} />;
-  if (!cards.data) return <Skeleton className="h-96" />;
+  const parts = useKoParts();
+  const extra = useKoExtra();
+  const error = cards.error ?? parts.error;
+  if (error) return <ErrorState error={error} onRetry={() => void Promise.all([cards.refetch(), parts.refetch()])} />;
+  if (!cards.data || !parts.data) return <Skeleton className="h-96" />;
 
   const hangul = cards.data.filter((c) => !isCourseId(c.word_id));
   const now = new Date();
@@ -33,7 +40,19 @@ export default function KoHomePage() {
   const nextLesson = LESSONS.find((l) => !lessonDone(l.n));
   const mastered = hangul.filter((c) => c.status === 'mastered').length;
 
-  const reviewDone = due.length === 0;
+  const course = cards.data.filter((c) => wordById(c.word_id));
+  const wordsDue = course.filter((c) => new Date(c.due_at) <= now).length;
+  const fixes = openFixes(extra, localDay(now)).length;
+  const courseReview = wordsDue + fixes > 0;
+  const partDone = new Set(parts.data.map((p) => `${p.lesson}:${p.part}`));
+  const session = COURSE.find((l) => PARTS.some((p) => !partDone.has(`${l.n}:${p.id}`)));
+  const part = session && PARTS.find((p) => !partDone.has(`${session.n}:${p.id}`));
+  const sessionDay = session && sessionDate(session.n);
+  const sessionsDone = COURSE.filter((l) => PARTS.every((p) => partDone.has(`${l.n}:${p.id}`))).length;
+
+  const lettersDone = due.length === 0;
+  const reviewDone = lettersDone && !courseReview;
+  const courseReviewText = [wordsDue && `${wordsDue} từ`, fixes && `${fixes} câu ngữ pháp từng sai`].filter(Boolean).join(' và ');
   const hangulNodes: MapNode[] = LESSONS.map((l) => {
     const items = lessonItems(l.n);
     const learnt = items.filter((i) => byId.has(i.id)).length;
@@ -50,21 +69,25 @@ export default function KoHomePage() {
       progress: { done: learnt, total: items.length },
     };
   });
-  const words = cards.data.filter((c) => wordById(c.word_id)).length;
+  const words = course.length;
 
   return (
     <div className="grid grid-cols-[minmax(0,1fr)] items-start gap-5 xl:grid-cols-[minmax(0,1fr)_340px]">
       <div className="min-w-0 space-y-5">
         <HubHeader chip={<><GraduationCap className="size-4" aria-hidden /> {hangul.length}/{ITEMS.length} chữ Hangul</>} />
         <ContinueHero
-          done={Number(reviewDone && hangul.length > 0)}
+          done={Number(reviewDone && cards.data.length > 0)}
           total={2}
           next={
-            !reviewDone
+            courseReview
+              ? { title: `Ôn ${courseReviewText}`, detail: 'Từ và ngữ pháp TOPIK I', to: '/ko/so-cap/on' }
+              : !lettersDone
               ? { title: `Ôn ${due.length} chữ đến hạn`, to: '/ko/hoc/on' }
               : nextLesson
                 ? { title: `Bài ${nextLesson.n}: ${nextLesson.title}`, detail: 'Bài bảng chữ cái tiếp theo', to: `/ko/hoc/bai-${nextLesson.n}` }
-                : { title: 'Học tiếp TOPIK I', detail: 'Thứ 3 và thứ 7, mỗi buổi 4 phần × 15 phút', to: '/ko/so-cap' }
+                : session && part
+                  ? { title: `Buổi ${session.n}: ${session.vi}`, detail: `Phần tiếp theo: ${part.name.toLowerCase()} (${PART_MINUTES} phút)`, to: `/ko/so-cap/buoi-${session.n}?phan=${part.id}` }
+                  : undefined
           }
         />
         <FeatureTiles tiles={TILES} />
@@ -74,12 +97,25 @@ export default function KoHomePage() {
             Kế hoạch hôm nay
           </h2>
 
-          <TaskRow testId="ko-review" icon={RotateCcw} tone="amber" area="Ôn tập · làm trước" title="Ôn chữ đến hạn" done={reviewDone && hangul.length > 0} next={!reviewDone}>
+          {course.length > 0 && (
+            <TaskRow testId="ko-words" icon={RotateCcw} tone="amber" area="Ôn tập · làm trước" title="Ôn từ TOPIK I" done={!courseReview} next={courseReview}>
+              <p className="mt-1 text-sm text-muted-foreground">{courseReview ? courseReviewText : 'Hôm nay không còn gì đến hạn.'}</p>
+              {courseReview && (
+                <Button asChild size="sm" className="mt-3">
+                  <Link to="/ko/so-cap/on">
+                    Ôn ngay <ArrowRight />
+                  </Link>
+                </Button>
+              )}
+            </TaskRow>
+          )}
+
+          <TaskRow testId="ko-review" icon={RotateCcw} tone="amber" area="Ôn tập · làm trước" title="Ôn chữ đến hạn" done={lettersDone && hangul.length > 0} next={!lettersDone && !courseReview}>
             <p className="mt-1 text-sm text-muted-foreground">
               {due.length ? `${due.length} chữ đến hạn ôn` : hangul.length ? 'Không còn chữ nào đến hạn.' : 'Học bài 1 để bắt đầu.'}
               {reviewedToday ? ` · đã ôn ${reviewedToday} hôm nay` : ''}
             </p>
-            {!reviewDone && (
+            {!lettersDone && (
               <Button asChild size="sm" className="mt-3">
                 <Link to="/ko/hoc/on">
                   Ôn {due.length} chữ <ArrowRight />
@@ -88,7 +124,7 @@ export default function KoHomePage() {
             )}
           </TaskRow>
 
-          {nextLesson ? (
+          {nextLesson && (
             <TaskRow testId="ko-next" icon={BookA} tone="teal" area="Bảng chữ cái · bài mới" title={`Bài ${nextLesson.n}: ${nextLesson.title}`} done={false} next={reviewDone}>
               <p className="mt-1 text-sm text-muted-foreground">{nextLesson.intro}</p>
               <p className="mt-2 rounded-lg bg-muted/60 px-3 py-2 text-2xl tracking-wide" lang="ko">
@@ -102,12 +138,15 @@ export default function KoHomePage() {
                 </Link>
               </Button>
             </TaskRow>
-          ) : (
-            <TaskRow testId="ko-next" icon={GraduationCap} tone="violet" area="Sơ cấp 1" title="Đã học xong 8 bài Hangul" done={false} next={reviewDone}>
-              <p className="mt-1 text-sm text-muted-foreground">Học tiếp TOPIK I: thứ 3 và thứ 7, mỗi buổi 4 phần × 15 phút.</p>
-              <Button asChild size="sm" className="mt-3" variant={reviewDone ? 'default' : 'outline'}>
-                <Link to="/ko/so-cap">
-                  Mở TOPIK I <ArrowRight />
+          )}
+          {session && part && sessionDay && (
+            <TaskRow testId="ko-session" icon={GraduationCap} tone="violet" area={`TOPIK I · thứ ${sessionDay.getUTCDay() + 1}, ${sessionDay.getUTCDate()}/${sessionDay.getUTCMonth() + 1}`} title={`Buổi ${session.n}: ${session.vi}`} done={false} next={reviewDone && !nextLesson}>
+              <p className="mt-1 text-sm text-muted-foreground">
+                Phần tiếp theo: {part.name.toLowerCase()} ({PART_MINUTES} phút){nextLesson && ' · nên học xong bảng chữ trước'}
+              </p>
+              <Button asChild size="sm" className="mt-3" variant={reviewDone && !nextLesson ? 'default' : 'outline'}>
+                <Link to={`/ko/so-cap/buoi-${session.n}?phan=${part.id}`}>
+                  Học <ArrowRight />
                 </Link>
               </Button>
             </TaskRow>
@@ -131,6 +170,7 @@ export default function KoHomePage() {
           <div className="mt-4 space-y-3">
             <Bar label="Chữ Hangul" note={`${hangul.length}/${ITEMS.length}`} value={hangul.length} max={ITEMS.length} />
             <Bar label="Đã thuộc chắc" note={`${mastered}/${ITEMS.length}`} value={mastered} max={ITEMS.length} bar="bg-warm" />
+            <Bar label="Buổi TOPIK I" note={`${sessionsDone}/${COURSE.length}`} value={sessionsDone} max={COURSE.length} bar="bg-sky-600" />
             <Bar label="Từ vựng TOPIK I" note={`${words}/${COURSE_WORDS.length}`} value={words} max={COURSE_WORDS.length} bar="bg-violet-500" />
           </div>
         </section>

@@ -17,6 +17,7 @@ export const SYNCED_KEYS = [
   'zh-gap:v1',
   'zh-arrange:v1',
   'de:v1',
+  'ko:v1',
   'lf.daily.v1',
   'lf.p3daily.v1',
   'lf.p3skills.v1',

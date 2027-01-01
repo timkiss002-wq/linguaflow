@@ -13,6 +13,8 @@ import { HangulKeyboard } from '../HangulKeyboard';
 export interface QuizResult {
   /** wrong answers per question key (a key can repeat, e.g. a word asked three ways) */
   misses: Record<string, number>;
+  /** every key that was asked */
+  asked: string[];
   /** questions right on the first try */
   firstTry: number;
   total: number;
@@ -41,17 +43,19 @@ export function KoQuiz({ questions, onFinish }: { questions: Question[]; onFinis
   const q = item?.q;
   const finished = pos >= queue.length;
 
+  const quiet = !!q && !state && (q.kind === 'tiles' || (q.kind === 'type' && !!q.quiet));
+
   const say = (text?: string, rate = 0.8) => text && void speech.play(`ko:${text}`, text, rate);
 
   useEffect(() => {
     if (!q) return;
-    if (q.kind !== 'tiles' && q.say) say(q.say);
+    if (!quiet) say(q.say);
     setTimeout(() => input.current?.focus(), 30);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [pos]);
 
   useEffect(() => {
-    if (finished) onFinish({ misses, firstTry: questions.length - missed.size, total: questions.length });
+    if (finished) onFinish({ misses, asked: [...new Set(questions.map((x) => x.key))], firstTry: questions.length - missed.size, total: questions.length });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [finished]);
 
@@ -81,7 +85,7 @@ export function KoQuiz({ questions, onFinish }: { questions: Question[]; onFinis
       if (q.kind === 'choice' && !state && /^[1-4]$/.test(e.key)) {
         const k = Number(e.key) - 1;
         if (k < q.options.length) judge(k === q.answer, k);
-      } else if ((e.key === 'r' || e.key === 'R') && 'say' in q && q.say) say(q.say);
+      } else if ((e.key === 'r' || e.key === 'R') && !quiet) say(q.say);
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
@@ -107,6 +111,7 @@ export function KoQuiz({ questions, onFinish }: { questions: Question[]; onFinis
             </p>
           )}
           {q.kind === 'choice' && q.hideText && <p className="text-sm text-muted-foreground">{q.prompt}</p>}
+          {q.kind === 'choice' && q.hideText && speech.error && <p className="text-2xl font-semibold">{q.optionsLang === 'ko' ? q.reveal?.split(' — ')[1] : q.reveal?.split(' — ')[0]}</p>}
           {q.kind === 'choice' && q.note && <p className="text-sm text-muted-foreground">{q.note}</p>}
           {q.kind === 'type' && (
             <>
@@ -120,7 +125,7 @@ export function KoQuiz({ questions, onFinish }: { questions: Question[]; onFinis
               <p className="text-xl font-semibold">{q.prompt}</p>
             </>
           )}
-          {'say' in q && q.say && (q.kind !== 'tiles' || state) && (
+          {q.say && !quiet && (
             <Button variant="outline" size="sm" onClick={() => say(q.say)}>
               <Volume2 /> Nghe lại (R)
             </Button>
@@ -233,6 +238,15 @@ export function KoQuiz({ questions, onFinish }: { questions: Question[]; onFinis
               <p className="text-lg" lang="ko">
                 {reveal}
               </p>
+            )}
+            {'example' in q && q.example && (
+              <button type="button" onClick={() => say(q.example!.ko)} className="block text-left text-sm" aria-label={`Nghe câu ${q.example.ko}`}>
+                <span className="block text-base" lang="ko">
+                  <Volume2 className="mr-1 inline size-3.5 text-muted-foreground" aria-hidden />
+                  {q.example.ko}
+                </span>
+                <span className="text-muted-foreground">{q.example.vi}</span>
+              </button>
             )}
             {ready && (
               <Button ref={nextBtn} onClick={next} className="w-full">

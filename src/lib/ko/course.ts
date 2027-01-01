@@ -11,6 +11,9 @@ export interface KoWord {
   id: string;
   ko: string;
   vi: string;
+  /** an example sentence made of words taught up to this session */
+  ex: string;
+  exVi: string;
 }
 export interface KoGrammar {
   pattern: string;
@@ -24,7 +27,8 @@ export interface KoLesson {
   vi: string;
   words: KoWord[];
   grammar: KoGrammar[];
-  dialogue: { who: string; ko: string; vi: string }[];
+  /** the learner speaks second; their lines carry two replies that do not fit */
+  dialogue: { who: string; ko: string; vi: string; wrong?: string[] }[];
 }
 export const COURSE: KoLesson[] = (courseJson as { lessons: KoLesson[] }).lessons;
 export const COURSE_WORDS: KoWord[] = COURSE.flatMap((l) => l.words);
@@ -45,7 +49,7 @@ export type KoPart = 'words' | 'grammar' | 'talk' | 'review';
 export const PARTS: { id: KoPart; name: string; help: string }[] = [
   { id: 'words', name: 'Từ vựng', help: 'Nghe và chọn nghĩa, nghe và chọn chữ, gõ từ ngắn. Từ học xong được đưa vào ôn tập.' },
   { id: 'grammar', name: 'Ngữ pháp', help: 'Đọc giải thích và ví dụ, rồi chọn dạng đúng.' },
-  { id: 'talk', name: 'Hội thoại & câu', help: 'Nghe hội thoại, rồi nghe câu → chọn nghĩa và ghép câu từ các thẻ từ.' },
+  { id: 'talk', name: 'Hội thoại & câu', help: 'Nghe và chọn câu trả lời như đang nói chuyện thật, rồi nghe câu → chọn nghĩa và ghép câu.' },
   { id: 'review', name: 'Ôn & luyện', help: 'Trộn từ vựng, ngữ pháp và câu của các buổi trước để nhớ lâu hơn.' },
 ];
 /** each part is meant to take about this long */
@@ -53,9 +57,16 @@ export const PART_MINUTES = 15;
 
 /* ---------- questions ---------- */
 
+/** a sentence shown with the answer */
+export interface Example {
+  ko: string;
+  vi: string;
+}
+
 export type Question =
-  | { kind: 'choice'; key: string; prompt: string; promptLang: 'ko' | 'vi'; say?: string; hideText?: boolean; note?: string; options: string[]; optionsLang: 'ko' | 'vi'; answer: number; reveal?: string }
-  | { kind: 'type'; key: string; prompt: string; say: string; answer: string; reveal: string }
+  | { kind: 'choice'; key: string; prompt: string; promptLang: 'ko' | 'vi'; say?: string; hideText?: boolean; note?: string; options: string[]; optionsLang: 'ko' | 'vi'; answer: number; reveal?: string; example?: Example }
+  /** quiet: recall from the meaning, the word is only heard after answering */
+  | { kind: 'type'; key: string; prompt: string; say: string; quiet?: boolean; answer: string; reveal: string; example?: Example }
   | { kind: 'tiles'; key: string; prompt: string; say: string; tiles: string[]; answer: string[] };
 
 /** a word short enough to type: one block of Hangul, at most 3 syllables */
@@ -85,18 +96,40 @@ export function wordQuestions(words: KoWord[], seed: number, pool: KoWord[] = CO
   };
   const r1 = words.map((w, i): Question => {
     const c = choice4(w.vi, near(w).filter((x) => x.ko !== w.ko).map((x) => x.vi), seed + i);
-    return { kind: 'choice', key: w.id, prompt: w.ko, promptLang: 'ko', say: w.ko, options: c.options, optionsLang: 'vi', answer: c.answer };
+    return { kind: 'choice', key: w.id, prompt: w.ko, promptLang: 'ko', say: w.ko, options: c.options, optionsLang: 'vi', answer: c.answer, example: exampleOf(w) };
   });
   const r2 = shuffle(words, seed + 1).map((w, i): Question => {
     const c = choice4(w.ko, near(w).filter((x) => x.vi !== w.vi).map((x) => x.ko), seed + 100 + i);
     return { kind: 'choice', key: w.id, prompt: 'Nghe rồi chọn từ', promptLang: 'vi', say: w.ko, hideText: true, options: c.options, optionsLang: 'ko', answer: c.answer, reveal: `${w.ko} — ${w.vi}` };
   });
   const r3 = shuffle(words, seed + 2).map((w, i): Question => {
-    if (typeable(w.ko)) return { kind: 'type', key: w.id, prompt: w.vi, say: w.ko, answer: w.ko, reveal: w.ko };
+    if (typeable(w.ko)) return { kind: 'type', key: w.id, prompt: w.vi, say: w.ko, answer: w.ko, reveal: w.ko, example: exampleOf(w) };
     const c = choice4(w.ko, near(w).filter((x) => x.vi !== w.vi).map((x) => x.ko), seed + 200 + i);
-    return { kind: 'choice', key: w.id, prompt: w.vi, promptLang: 'vi', options: c.options, optionsLang: 'ko', answer: c.answer, reveal: w.ko };
+    return { kind: 'choice', key: w.id, prompt: w.vi, promptLang: 'vi', options: c.options, optionsLang: 'ko', answer: c.answer, reveal: w.ko, example: exampleOf(w) };
   });
   return [...r1, ...r2, ...r3];
+}
+
+const exampleOf = (w: KoWord): Example => ({ ko: w.ex, vi: w.exVi });
+/** The example with the word left out, when the sentence has the word as it is in the dictionary (verbs change their ending). */
+export function gapOf(w: KoWord): string | null {
+  const at = w.ex.indexOf(w.ko);
+  return w.ko.length > 1 && !w.ko.endsWith('다') && at >= 0 && w.ex.indexOf(w.ko, at + 1) < 0 && (at === 0 || w.ex[at - 1] === ' ') ? `${w.ex.slice(0, at)}( )${w.ex.slice(at + w.ko.length)}` : null;
+}
+
+/** Review in three steps: the word → its meaning; the word in its sentence (or, for verbs, hear → choose); the meaning → the word. */
+export function reviewWordQuestions(words: KoWord[], seed: number): Question[] {
+  const [n, all] = [words.length, wordQuestions(words, seed)];
+  const byId = new Map(words.map((w) => [w.id, w]));
+  const middle = all.slice(n, 2 * n).map((q, i): Question => {
+    const w = byId.get(q.key)!;
+    const gap = gapOf(w);
+    if (!gap) return q.kind === 'choice' ? { ...q, example: exampleOf(w) } : q;
+    const c = choice4(w.ko, COURSE_WORDS.filter((x) => x.vi !== w.vi && gapOf(x) && !w.ex.includes(x.ko)).map((x) => x.ko), seed + 300 + i);
+    return { kind: 'choice', key: w.id, prompt: gap, promptLang: 'ko', note: w.exVi, options: c.options, optionsLang: 'ko', answer: c.answer, reveal: `${w.ko} — ${w.vi}`, example: exampleOf(w) };
+  });
+  const recall = all.slice(2 * n).map((q): Question => (q.kind === 'type' ? { ...q, quiet: true } : q));
+  return [...all.slice(0, n), ...middle, ...recall];
 }
 
 export function grammarQuestions(lesson: KoLesson, seed: number): Question[] {
@@ -116,6 +149,14 @@ export function grammarQuestions(lesson: KoLesson, seed: number): Question[] {
     ),
   );
   return shuffle(qs, seed);
+}
+
+/** A grammar question of any session by the key it is remembered under ("12:g0-3"). */
+export function grammarByKey(key: string, seed: number): Question | undefined {
+  const [n, k] = key.split(':');
+  const l = lessonByN(Number(n));
+  const q = l && grammarQuestions(l, seed).find((x) => x.key === k);
+  return q && { ...q, key };
 }
 
 /** The sentences practised in "talk": the grammar examples and the shorter dialogue lines. */
