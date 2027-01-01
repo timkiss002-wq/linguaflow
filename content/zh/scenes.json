@@ -1,0 +1,4790 @@
+{
+ "$comment": "Ghi từ content/zh/scenes.txt bằng scripts/build-zh-scenes.ts, đừng sửa tay.",
+ "scenes": [
+  {
+   "id": "lau-khong-gap",
+   "place": "cafe",
+   "title": "Lâu rồi mới gặp",
+   "who": "小林",
+   "about": "bạn cũ",
+   "intro": "Lâu rồi bạn mới gặp lại 小林. Hai người hẹn nhau ở quán cà phê.",
+   "turns": [
+    {
+     "point": "shiliang",
+     "name": "Bổ ngữ thời lượng",
+     "rule": "S + V + 了 + bao lâu (+ 的) + O",
+     "say": "好久不见！你最近在忙什么？",
+     "sayPy": "Hǎo jiǔ bú jiàn! Nǐ zuì jìn zài máng shén me?",
+     "sayVi": "Lâu quá không gặp! Dạo này cậu bận gì thế?",
+     "before": "好久不见！我最近在学汉语，已经",
+     "right": "学了一年多了",
+     "wrong": "一年多学了",
+     "after": "。",
+     "py": "Hǎo jiǔ bú jiàn! Wǒ zuì jìn zài xué Hàn yǔ, yǐ jīng xué le yì nián duō le.",
+     "vi": "Lâu quá không gặp! Dạo này mình học tiếng Trung, học được hơn một năm rồi.",
+     "recast": "哇，已经学了一年多了，真不错！",
+     "recastPy": "Wā, yǐ jīng xué le yì nián duō le, zhēn bú cuò!",
+     "phrases": [
+      [
+       "好久不见",
+       "lâu rồi không gặp"
+      ],
+      [
+       "在忙什么",
+       "đang bận gì"
+      ]
+     ]
+    },
+    {
+     "point": "de",
+     "name": "Bổ ngữ trạng thái 得",
+     "rule": "S + V + 得 + tính từ",
+     "say": "真的吗？你现在说得怎么样？",
+     "sayPy": "Zhēn de ma? Nǐ xiàn zài shuō de zěn me yàng?",
+     "sayVi": "Thật à? Giờ cậu nói thế nào rồi?",
+     "before": "还可以吧。我听得懂，可是",
+     "right": "说得不太流利",
+     "wrong": "不太说得流利",
+     "after": "。",
+     "py": "Hái kě yǐ ba. Wǒ tīng de dǒng, kě shì shuō de bú tài liú lì.",
+     "vi": "Cũng tạm. Mình nghe hiểu, nhưng nói chưa được trôi chảy lắm.",
+     "recast": "说得不太流利没关系，慢慢来。",
+     "recastPy": "Shuō de bú tài liú lì méi guān xi, màn màn lái.",
+     "phrases": [
+      [
+       "还可以",
+       "cũng tạm"
+      ],
+      [
+       "听得懂",
+       "nghe hiểu được"
+      ]
+     ]
+    },
+    {
+     "point": "yibian",
+     "name": "Vừa… vừa… 一边…一边…",
+     "rule": "一边 + V1，一边 + V2",
+     "say": "你平时工作那么忙，什么时候学习？",
+     "sayPy": "Nǐ píng shí gōng zuò nà me máng, shén me shí hòu xué xí?",
+     "sayVi": "Bình thường cậu đi làm bận thế, học lúc nào?",
+     "before": "我早上坐地铁的时候，",
+     "right": "一边听音乐，一边记生词",
+     "wrong": "听音乐一边，记生词一边",
+     "after": "。",
+     "py": "Wǒ zǎo shang zuò dì tiě de shí hou, yì biān tīng yīn yuè, yì biān jì shēng cí.",
+     "vi": "Sáng đi tàu điện ngầm, mình vừa nghe nhạc vừa nhớ từ mới.",
+     "recast": "一边听音乐，一边记生词，这个办法真好。",
+     "recastPy": "Yì biān tīng yīn yuè, yì biān jì shēng cí, zhè ge bàn fǎ zhēn hǎo.",
+     "phrases": [
+      [
+       "坐地铁的时候",
+       "lúc đi tàu điện ngầm"
+      ],
+      [
+       "记生词",
+       "nhớ từ mới"
+      ]
+     ]
+    },
+    {
+     "point": "guo",
+     "name": "Đã từng 过",
+     "rule": "S + (没) + V + 过 + O",
+     "say": "你去过中国吗？",
+     "sayPy": "Nǐ qù guò Zhōng guó ma?",
+     "sayVi": "Cậu đi Trung Quốc chưa?",
+     "before": "",
+     "right": "还没去过",
+     "wrong": "还没去了",
+     "after": "。不过我打算明年去北京看看。",
+     "py": "Hái méi qù guò. Bú guò wǒ dǎ suàn míng nián qù Běi jīng kàn kan.",
+     "vi": "Chưa đi bao giờ. Nhưng sang năm mình định đi Bắc Kinh một chuyến.",
+     "recast": "还没去过啊？北京很好玩儿，你一定会喜欢的。",
+     "recastPy": "Hái méi qù guò a? Běi jīng hěn hǎo wánr, nǐ yí dìng huì xǐ huan de.",
+     "phrases": [
+      [
+       "还没…过",
+       "chưa từng"
+      ],
+      [
+       "打算",
+       "dự định"
+      ]
+     ]
+    },
+    {
+     "point": "ruguo",
+     "name": "Nếu… thì… 如果…就…",
+     "rule": "如果 A，(chủ ngữ) 就 B",
+     "say": "太好了！我有个同学在北京，可以帮你。",
+     "sayPy": "Tài hǎo le! Wǒ yǒu gè tóng xué zài Běi jīng, kě yǐ bāng nǐ.",
+     "sayVi": "Hay quá! Mình có bạn học ở Bắc Kinh, có thể giúp cậu.",
+     "before": "真的？",
+     "right": "如果他有时间",
+     "wrong": "虽然他有时间",
+     "after": "，我就请他吃饭。",
+     "py": "Zhēn de? Rú guǒ tā yǒu shí jiān, wǒ jiù qǐng tā chī fàn.",
+     "vi": "Thật à? Nếu cậu ấy có thời gian thì mình mời cậu ấy đi ăn.",
+     "recast": "如果他有时间，你们就一起吃烤鸭吧！",
+     "recastPy": "Rú guǒ tā yǒu shí jiān, nǐ men jiù yì qǐ chī kǎo yā ba!",
+     "phrases": [
+      [
+       "请…吃饭",
+       "mời ai đi ăn"
+      ],
+      [
+       "有时间",
+       "có thời gian"
+      ]
+     ]
+    },
+    {
+     "point": "budan",
+     "name": "Không những… mà còn… 不但…而且…",
+     "rule": "不但 / 不仅 A，而且 B",
+     "say": "你现在跟以前不一样了，很有信心。",
+     "sayPy": "Nǐ xiàn zài gēn yǐ qián bù yí yàng le, hěn yǒu xìn xīn.",
+     "sayVi": "Giờ cậu khác trước rồi, tự tin lắm.",
+     "before": "谢谢！学汉语以后，我",
+     "right": "不但认识了很多新朋友",
+     "wrong": "虽然认识了很多新朋友",
+     "after": "，而且每天都很开心。",
+     "py": "Xiè xie! Xué Hàn yǔ yǐ hòu, wǒ bú dàn rèn shi le hěn duō xīn péng you, ér qiě měi tiān dōu hěn kāi xīn.",
+     "vi": "Cảm ơn nhé! Từ khi học tiếng Trung, mình không những quen nhiều bạn mới mà ngày nào cũng vui.",
+     "recast": "不但认识了新朋友，而且很开心，真让人羡慕！",
+     "recastPy": "Bú dàn rèn shi le xīn péng you, ér qiě hěn kāi xīn, zhēn ràng rén xiàn mù!",
+     "phrases": [
+      [
+       "认识新朋友",
+       "quen bạn mới"
+      ],
+      [
+       "跟以前不一样",
+       "khác trước"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "我最近在 + V",
+     "use": "kể dạo này mình đang làm gì",
+     "said": "我最近在学汉语",
+     "more": "我最近在准备考试。",
+     "saidPy": "Wǒ zuì jìn zài xué Hàn yǔ",
+     "morePy": "Wǒ zuì jìn zài zhǔn bèi kǎo shì."
+    },
+    {
+     "form": "我打算 + thời gian + V",
+     "use": "nói dự định",
+     "said": "我打算明年去北京看看",
+     "more": "我打算周末去看电影。",
+     "saidPy": "Wǒ dǎ suàn míng nián qù Běi jīng kàn kan",
+     "morePy": "Wǒ dǎ suàn zhōu mò qù kàn diàn yǐng."
+    },
+    {
+     "form": "不但…，而且…",
+     "use": "nêu hai điểm, điểm sau mạnh hơn",
+     "said": "我不但认识了很多新朋友，而且每天都很开心",
+     "more": "这家店不但便宜，而且很好吃。",
+     "saidPy": "Wǒ bú dàn rèn shi le hěn duō xīn péng you, ér qiě měi tiān dōu hěn kāi xīn",
+     "morePy": "Zhè jiā diàn bú dàn pián yi, ér qiě hěn hǎo chī."
+    }
+   ],
+   "end": "下次见面，我们都说汉语吧！",
+   "endVi": "Lần sau gặp, mình cùng nói tiếng Trung nhé!",
+   "endPy": "Xià cì jiàn miàn, wǒ men dōu shuō Hàn yǔ ba!",
+   "need": []
+  },
+  {
+   "id": "mua-ao-khoac",
+   "place": "shop",
+   "title": "Mua áo khoác",
+   "who": "小美",
+   "about": "bạn thân",
+   "intro": "Trời trở lạnh. 小美 đi cùng bạn đến cửa hàng quần áo.",
+   "turns": [
+    {
+     "point": "youdianr",
+     "name": "有点儿 và 一点儿",
+     "rule": "有点儿 + tính từ；tính từ + 一点儿",
+     "say": "你看，这件黑色的大衣怎么样？",
+     "sayPy": "Nǐ kàn, zhè jiàn hēi sè de dà yī zěn me yàng?",
+     "sayVi": "Cậu xem, chiếc áo khoác đen này thế nào?",
+     "before": "挺好看的，不过",
+     "right": "有点儿贵",
+     "wrong": "一点儿贵",
+     "after": "。",
+     "py": "Tǐng hǎo kàn de, bú guò yǒu diǎnr guì.",
+     "vi": "Đẹp đấy, chỉ là hơi đắt.",
+     "recast": "是有点儿贵，可是今天打折。",
+     "recastPy": "Shì yǒu diǎnr guì, kě shì jīn tiān dǎ zhé.",
+     "phrases": [
+      [
+       "挺好看的",
+       "khá đẹp"
+      ],
+      [
+       "不过",
+       "nhưng, có điều"
+      ]
+     ]
+    },
+    {
+     "point": "bi",
+     "name": "So sánh 比",
+     "rule": "A + 比 + B + tính từ (+ mức chênh)",
+     "say": "那这件蓝色的呢？",
+     "sayPy": "Nà zhè jiàn lán sè de ne?",
+     "sayVi": "Thế chiếc màu xanh này thì sao?",
+     "before": "这件",
+     "right": "比那件便宜多了",
+     "wrong": "比那件很便宜",
+     "after": "，颜色也很漂亮。我可以试试吗？",
+     "py": "Zhè jiàn bǐ nà jiàn pián yi duō le, yán sè yě hěn piào liang. Wǒ kě yǐ shì shi ma?",
+     "vi": "Chiếc này rẻ hơn chiếc kia nhiều, màu cũng đẹp. Mình thử được không?",
+     "recast": "对，比那件便宜多了。你去试试吧。",
+     "recastPy": "Duì, bǐ nà jiàn pián yi duō le. Nǐ qù shì shi ba.",
+     "phrases": [
+      [
+       "便宜多了",
+       "rẻ hơn nhiều"
+      ],
+      [
+       "试试",
+       "thử xem"
+      ]
+     ]
+    },
+    {
+     "point": "de",
+     "name": "Bổ ngữ trạng thái 得",
+     "rule": "S + V + 得 + tính từ",
+     "say": "当然可以。哇，你穿很合适！",
+     "sayPy": "Dāng rán kě yǐ. Wā, nǐ chuān hěn hé shì!",
+     "sayVi": "Được chứ. Ôi, hợp với cậu thật!",
+     "before": "真的吗？可是我觉得，我",
+     "right": "穿得有点儿胖",
+     "wrong": "穿有点儿得胖",
+     "after": "。",
+     "py": "Zhēn de ma? Kě shì wǒ jué de, wǒ chuān de yǒu diǎnr pàng.",
+     "vi": "Thật à? Nhưng mình thấy mặc vào trông hơi béo.",
+     "recast": "哪里穿得胖？我觉得很好看！",
+     "recastPy": "Nǎ lǐ chuān de pàng? Wǒ jué de hěn hǎo kàn!",
+     "phrases": [
+      [
+       "我觉得",
+       "mình thấy"
+      ],
+      [
+       "真的吗",
+       "thật à"
+      ]
+     ]
+    },
+    {
+     "point": "meiyou",
+     "name": "Không bằng 没有",
+     "rule": "A + 没有 + B + (这么 / 那么) + tính từ",
+     "say": "没有啊，你很瘦。你想买大一点儿的吗？",
+     "sayPy": "Méi yǒu a, nǐ hěn shòu. Nǐ xiǎng mǎi dà yì diǎnr de ma?",
+     "sayVi": "Đâu có, cậu gầy mà. Cậu muốn mua cái rộng hơn à?",
+     "before": "大的",
+     "right": "没有这件好看",
+     "wrong": "没有这件很好看",
+     "after": "。我还是买这件吧。",
+     "py": "Dà de méi yǒu zhè jiàn hǎo kàn. Wǒ hái shi mǎi zhè jiàn ba.",
+     "vi": "Chiếc rộng không đẹp bằng chiếc này. Thôi mình mua chiếc này.",
+     "recast": "我也觉得，大的没有这件好看。",
+     "recastPy": "Wǒ yě jué de, dà de méi yǒu zhè jiàn hǎo kàn.",
+     "phrases": [
+      [
+       "还是…吧",
+       "thôi thì… (chọn sau khi cân nhắc)"
+      ],
+      [
+       "大一点儿",
+       "rộng hơn một chút"
+      ]
+     ]
+    },
+    {
+     "point": "haishi",
+     "name": "Lựa chọn 还是 / 或者",
+     "rule": "A 还是 B？ · A 或者 B",
+     "say": "好。你用手机付款还是用现金？",
+     "sayPy": "Hǎo. Nǐ yòng shǒu jī fù kuǎn hái shi yòng xiàn jīn?",
+     "sayVi": "Được. Cậu trả bằng điện thoại hay tiền mặt?",
+     "before": "我忘了带钱包，",
+     "right": "用手机付款",
+     "wrong": "用手机还是付款",
+     "after": "吧。",
+     "py": "Wǒ wàng le dài qián bāo, yòng shǒu jī fù kuǎn ba.",
+     "vi": "Mình quên mang ví, trả bằng điện thoại nhé.",
+     "recast": "用手机付款很方便，你看，这么快就好了。",
+     "recastPy": "Yòng shǒu jī fù kuǎn hěn fāng biàn, nǐ kàn, zhè me kuài jiù hǎo le.",
+     "phrases": [
+      [
+       "忘了带",
+       "quên mang"
+      ],
+      [
+       "用手机付款",
+       "trả bằng điện thoại"
+      ]
+     ]
+    },
+    {
+     "point": "lianzi",
+     "name": "Câu khiến 让 / 使 / 叫",
+     "rule": "A + 让 + B + V / tính từ",
+     "say": "买好了！还想去哪儿？",
+     "sayPy": "Mǎi hǎo le! Hái xiǎng qù nǎr?",
+     "sayVi": "Mua xong rồi! Còn muốn đi đâu nữa không?",
+     "before": "谢谢你陪我。我请你喝咖啡吧，",
+     "right": "让你等了这么久",
+     "wrong": "让等了你这么久",
+     "after": "，真不好意思。",
+     "py": "Xiè xie nǐ péi wǒ. Wǒ qǐng nǐ hē kā fēi ba, ràng nǐ děng le zhè me jiǔ, zhēn bù hǎo yì si.",
+     "vi": "Cảm ơn cậu đi cùng mình. Để mình mời cà phê nhé, bắt cậu đợi lâu thế, ngại quá.",
+     "recast": "没关系，让我等一会儿算什么！",
+     "recastPy": "Méi guān xi, ràng wǒ děng yí huìr suàn shén me!",
+     "phrases": [
+      [
+       "陪我",
+       "đi cùng mình"
+      ],
+      [
+       "真不好意思",
+       "ngại quá, xin lỗi nhé"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "挺…的，不过…",
+     "use": "khen rồi nói một điểm chưa ưng",
+     "said": "挺好看的，不过有点儿贵",
+     "more": "这个房子挺大的，不过离公司太远。",
+     "saidPy": "Tǐng hǎo kàn de, bú guò yǒu diǎnr guì",
+     "morePy": "Zhè ge fáng zi tǐng dà de, bú guò lí gōng sī tài yuǎn."
+    },
+    {
+     "form": "A 比 B + tính từ + 多了",
+     "use": "so sánh, hơn hẳn",
+     "said": "这件比那件便宜多了",
+     "more": "今天比昨天冷多了。",
+     "saidPy": "Zhè jiàn bǐ nà jiàn pián yi duō le",
+     "morePy": "Jīn tiān bǐ zuó tiān lěng duō le."
+    },
+    {
+     "form": "我请你 + V + 吧",
+     "use": "mời bạn một cách tự nhiên",
+     "said": "我请你喝咖啡吧",
+     "more": "我请你看电影吧。",
+     "saidPy": "Wǒ qǐng nǐ hē kā fēi ba",
+     "morePy": "Wǒ qǐng nǐ kàn diàn yǐng ba."
+    }
+   ],
+   "end": "好啊，楼下就有一家咖啡店，走吧！",
+   "endVi": "Được đấy, ngay dưới lầu có quán cà phê, đi thôi!",
+   "endPy": "Hǎo a, lóu xià jiù yǒu yì jiā kā fēi diàn, zǒu ba!",
+   "need": []
+  },
+  {
+   "id": "di-kham-benh",
+   "place": "clinic",
+   "title": "Đi khám bệnh",
+   "who": "李大夫",
+   "about": "bác sĩ",
+   "intro": "Bạn thấy khó chịu từ hôm qua nên đi khám. Bác sĩ hôm nay là 李大夫 (bác sĩ Lý).",
+   "turns": [
+    {
+     "point": "jieci",
+     "name": "Giới từ 离 / 从…到 / 向 / 对 / 给",
+     "rule": "S + giới từ + O + V / tính từ",
+     "say": "你好，你哪儿不舒服？",
+     "sayPy": "Nǐ hǎo, nǐ nǎr bù shū fu?",
+     "sayVi": "Chào bạn, bạn khó chịu ở đâu?",
+     "before": "大夫，我从昨天晚上",
+     "right": "开始咳嗽",
+     "wrong": "咳嗽开始",
+     "after": "，头也很疼。",
+     "py": "Dài fu, wǒ cóng zuó tiān wǎn shang kāi shǐ ké sou, tóu yě hěn téng.",
+     "vi": "Bác sĩ ơi, từ tối qua tôi bắt đầu ho, đầu cũng đau lắm.",
+     "recast": "从昨天晚上开始咳嗽，是吗？我看看。",
+     "recastPy": "Cóng zuó tiān wǎn shang kāi shǐ ké sou, shì ma? Wǒ kàn kan.",
+     "phrases": [
+      [
+       "哪儿不舒服",
+       "khó chịu ở đâu"
+      ],
+      [
+       "从…开始",
+       "bắt đầu từ"
+      ]
+     ]
+    },
+    {
+     "point": "di-kham-benh-2",
+     "name": "Hỏi mà không hỏi 什么都",
+     "rule": "什么 / 谁 / 哪儿 + 都 + (不) + V",
+     "say": "发烧吗？吃东西怎么样？",
+     "sayPy": "Fā shāo ma? Chī dōng xi zěn me yàng?",
+     "sayVi": "Có sốt không? Ăn uống thế nào?",
+     "before": "有点儿发烧。我",
+     "right": "什么都不想吃",
+     "wrong": "什么不都想吃",
+     "after": "，就想睡觉。",
+     "py": "Yǒu diǎnr fā shāo. Wǒ shén me dōu bù xiǎng chī, jiù xiǎng shuì jiào.",
+     "vi": "Hơi sốt ạ. Tôi chẳng muốn ăn gì, chỉ muốn ngủ.",
+     "recast": "什么都不想吃？那也要喝点儿水。",
+     "recastPy": "Shén me dōu bù xiǎng chī? Nà yě yào hē diǎnr shuǐ.",
+     "phrases": [
+      [
+       "有点儿发烧",
+       "hơi sốt"
+      ],
+      [
+       "什么都不 + V",
+       "không… gì cả"
+      ]
+     ]
+    },
+    {
+     "point": "jieguo",
+     "name": "Bổ ngữ kết quả",
+     "rule": "V + 完 / 好 / 到 / 见 / 懂 / 错 (+ O) + 了",
+     "say": "昨天你做什么了？",
+     "sayPy": "Zuó tiān nǐ zuò shén me le?",
+     "sayVi": "Hôm qua bạn đã làm gì?",
+     "before": "昨天下雨，我没带伞。",
+     "right": "回到家的时候",
+     "wrong": "回家到的时候",
+     "after": "，衣服都是水。",
+     "py": "Zuó tiān xià yǔ, wǒ méi dài sǎn. Huí dào jiā de shí hou, yī fu dōu shì shuǐ.",
+     "vi": "Hôm qua mưa, tôi không mang ô. Lúc về đến nhà, quần áo toàn là nước.",
+     "recast": "回到家的时候，应该马上换衣服。",
+     "recastPy": "Huí dào jiā de shí hou, yīng gāi mǎ shàng huàn yī fu.",
+     "phrases": [
+      [
+       "没带伞",
+       "không mang ô"
+      ],
+      [
+       "回到家",
+       "về đến nhà"
+      ]
+     ]
+    },
+    {
+     "point": "duoshao",
+     "name": "Nên nhiều, nên ít 多 / 少 + V",
+     "rule": "(应该 / 要) + 多 / 少 + V + O",
+     "say": "你感冒了，没什么大问题。我给你开点儿药。",
+     "sayPy": "Nǐ gǎn mào le, méi shén me dà wèn tí. Wǒ gěi nǐ kāi diǎnr yào.",
+     "sayVi": "Bạn bị cảm, không có gì nghiêm trọng. Tôi kê cho bạn ít thuốc.",
+     "before": "谢谢大夫。那我",
+     "right": "应该多休息",
+     "wrong": "应该休息多",
+     "after": "，对吗？",
+     "py": "Xiè xie dài fu. Nà wǒ yīng gāi duō xiū xi, duì ma?",
+     "vi": "Cảm ơn bác sĩ. Vậy tôi nên nghỉ ngơi nhiều, đúng không ạ?",
+     "recast": "对，应该多休息，多喝水。",
+     "recastPy": "Duì, yīng gāi duō xiū xi, duō hē shuǐ.",
+     "phrases": [
+      [
+       "感冒了",
+       "bị cảm rồi"
+      ],
+      [
+       "多休息",
+       "nghỉ ngơi nhiều"
+      ]
+     ]
+    },
+    {
+     "point": "mei",
+     "name": "Mỗi… đều… 每…都…",
+     "rule": "每 + lượng từ + danh từ + 都 + V",
+     "say": "对。这个药一天吃三次，饭后吃。",
+     "sayPy": "Duì. Zhè ge yào yì tiān chī sān cì, fàn hòu chī.",
+     "sayVi": "Đúng vậy. Thuốc này uống ngày ba lần, sau khi ăn.",
+     "before": "好的。",
+     "right": "每次吃几片",
+     "wrong": "几片每次吃",
+     "after": "？",
+     "py": "Hǎo de. Měi cì chī jǐ piàn?",
+     "vi": "Vâng. Mỗi lần uống mấy viên ạ?",
+     "recast": "每次吃两片就可以了。",
+     "recastPy": "Měi cì chī liǎng piàn jiù kě yǐ le.",
+     "phrases": [
+      [
+       "一天三次",
+       "một ngày ba lần"
+      ],
+      [
+       "饭后",
+       "sau khi ăn"
+      ]
+     ]
+    },
+    {
+     "point": "ruguo",
+     "name": "Nếu… thì… 如果…就…",
+     "rule": "如果 A，(chủ ngữ) 就 B",
+     "say": "两片。还有别的问题吗？",
+     "sayPy": "Liǎng piàn. Hái yǒu bié de wèn tí ma?",
+     "sayVi": "Hai viên. Còn câu hỏi nào khác không?",
+     "before": "如果三天以后还咳嗽，",
+     "right": "我就再来检查",
+     "wrong": "就我再来检查",
+     "after": "，可以吗？",
+     "py": "Rú guǒ sān tiān yǐ hòu hái ké sou, wǒ jiù zài lái jiǎn chá, kě yǐ ma?",
+     "vi": "Nếu ba hôm nữa vẫn ho thì tôi lại đến kiểm tra, được không ạ?",
+     "recast": "可以，你就再来检查一下。",
+     "recastPy": "Kě yǐ, nǐ jiù zài lái jiǎn chá yí xià.",
+     "phrases": [
+      [
+       "还有别的问题吗",
+       "còn câu hỏi nào khác không"
+      ],
+      [
+       "再来检查",
+       "đến kiểm tra lại"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "从…开始 + V",
+     "use": "nói việc gì bắt đầu từ lúc nào",
+     "said": "我从昨天晚上开始咳嗽",
+     "more": "我从去年开始学汉语。",
+     "saidPy": "Wǒ cóng zuó tiān wǎn shang kāi shǐ ké sou",
+     "morePy": "Wǒ cóng qù nián kāi shǐ xué Hàn yǔ."
+    },
+    {
+     "form": "什么都不想 + V",
+     "use": "chẳng muốn làm gì cả",
+     "said": "我什么都不想吃",
+     "more": "今天太累了，我什么都不想做。",
+     "saidPy": "Wǒ shén me dōu bù xiǎng chī",
+     "morePy": "Jīn tiān tài lèi le, wǒ shén me dōu bù xiǎng zuò."
+    },
+    {
+     "form": "应该多 + V",
+     "use": "khuyên nên làm nhiều hơn",
+     "said": "我应该多休息",
+     "more": "学外语应该多说多听。",
+     "saidPy": "Wǒ yīng gāi duō xiū xi",
+     "morePy": "Xué wài yǔ yīng gāi duō shuō duō tīng."
+    }
+   ],
+   "end": "当然可以。回家多休息吧！",
+   "endVi": "Tất nhiên rồi. Về nhà nghỉ ngơi cho khỏe nhé!",
+   "endPy": "Dāng rán kě yǐ. Huí jiā duō xiū xi ba!",
+   "need": []
+  },
+  {
+   "id": "goi-mon",
+   "place": "cafe",
+   "title": "Đi ăn nhà hàng",
+   "who": "大卫",
+   "about": "đồng nghiệp",
+   "intro": "Tan làm, bạn và 大卫 đi ăn ở một quán mới mở gần công ty.",
+   "turns": [
+    {
+     "point": "guo",
+     "name": "Đã từng 过",
+     "rule": "S + (没) + V + 过 + O",
+     "say": "这家饭馆你来过吗？",
+     "sayPy": "Zhè jiā fàn guǎn nǐ lái guò ma?",
+     "sayVi": "Quán này cậu đến bao giờ chưa?",
+     "before": "",
+     "right": "来过两次",
+     "wrong": "来两次过",
+     "after": "。这里的菜又便宜又好吃。",
+     "py": "Lái guò liǎng cì. Zhè lǐ de cài yòu pián yi yòu hǎo chī.",
+     "vi": "Đến hai lần rồi. Món ở đây vừa rẻ vừa ngon.",
+     "recast": "来过两次？那你来点菜吧！",
+     "recastPy": "Lái guò liǎng cì? Nà nǐ lái diǎn cài ba!",
+     "phrases": [
+      [
+       "又便宜又好吃",
+       "vừa rẻ vừa ngon"
+      ],
+      [
+       "点菜",
+       "gọi món"
+      ]
+     ]
+    },
+    {
+     "point": "haishi",
+     "name": "Lựa chọn 还是 / 或者",
+     "rule": "A 还是 B？ · A 或者 B",
+     "say": "好。你想吃米饭还是面条？",
+     "sayPy": "Hǎo. Nǐ xiǎng chī mǐ fàn hái shi miàn tiáo?",
+     "sayVi": "Được. Cậu muốn ăn cơm hay mì?",
+     "before": "我都可以。",
+     "right": "你喜欢吃辣的吗",
+     "wrong": "你喜欢吃辣的还是",
+     "after": "？",
+     "py": "Wǒ dōu kě yǐ. Nǐ xǐ huan chī là de ma?",
+     "vi": "Mình ăn gì cũng được. Cậu có thích ăn cay không?",
+     "recast": "我喜欢吃辣的，越辣越好！",
+     "recastPy": "Wǒ xǐ huan chī là de, yuè là yuè hǎo!",
+     "phrases": [
+      [
+       "都可以",
+       "gì cũng được"
+      ],
+      [
+       "吃辣的",
+       "ăn cay"
+      ]
+     ]
+    },
+    {
+     "point": "jieci",
+     "name": "Giới từ 离 / 从…到 / 向 / 对 / 给",
+     "rule": "S + giới từ + O + V / tính từ",
+     "say": "还可以，不过太辣的不行。",
+     "sayPy": "Hái kě yǐ, bú guò tài là de bù xíng.",
+     "sayVi": "Cũng được, nhưng cay quá thì không được.",
+     "before": "那我们要一条鱼，两碗米饭。鱼",
+     "right": "对身体很好",
+     "wrong": "很好对身体",
+     "after": "。",
+     "py": "Nà wǒ men yào yì tiáo yú, liǎng wǎn mǐ fàn. Yú duì shēn tǐ hěn hǎo.",
+     "vi": "Vậy mình gọi một con cá, hai bát cơm. Cá rất tốt cho sức khỏe.",
+     "recast": "对，鱼对身体很好，我也爱吃。",
+     "recastPy": "Duì, yú duì shēn tǐ hěn hǎo, wǒ yě ài chī.",
+     "phrases": [
+      [
+       "对身体很好",
+       "tốt cho sức khỏe"
+      ],
+      [
+       "不行",
+       "không được"
+      ]
+     ]
+    },
+    {
+     "point": "lianzi",
+     "name": "Câu khiến 让 / 使 / 叫",
+     "rule": "A + 让 + B + V / tính từ",
+     "say": "好。喝点儿什么？啤酒怎么样？",
+     "sayPy": "Hǎo. Hē diǎnr shén me? Pí jiǔ zěn me yàng?",
+     "sayVi": "Được. Uống gì nhé? Bia thì sao?",
+     "before": "不了，我今天开车。我",
+     "right": "让服务员拿两瓶水",
+     "wrong": "服务员让拿两瓶水",
+     "after": "吧。",
+     "py": "Bù le, wǒ jīn tiān kāi chē. Wǒ ràng fú wù yuán ná liǎng píng shuǐ ba.",
+     "vi": "Thôi, hôm nay mình lái xe. Để mình bảo phục vụ lấy hai chai nước.",
+     "recast": "开车不能喝酒。好，让服务员拿两瓶水。",
+     "recastPy": "Kāi chē bù néng hē jiǔ. Hǎo, ràng fú wù yuán ná liǎng píng shuǐ.",
+     "phrases": [
+      [
+       "不了",
+       "thôi (từ chối nhẹ)"
+      ],
+      [
+       "服务员",
+       "người phục vụ"
+      ]
+     ]
+    },
+    {
+     "point": "jiucai",
+     "name": "Sớm 就, muộn 才",
+     "rule": "S + thời gian + 就 / 才 + V",
+     "say": "这条鱼真好吃！你是怎么找到这个地方的？",
+     "sayPy": "Zhè tiáo yú zhēn hǎo chī! Nǐ shì zěn me zhǎo dào zhè ge dì fāng de?",
+     "sayVi": "Cá ngon thật! Sao cậu tìm ra chỗ này?",
+     "before": "是我同事告诉我的。她",
+     "right": "上个月才知道",
+     "wrong": "才上个月知道",
+     "after": "这家店。",
+     "py": "Shì wǒ tóng shì gào sù wǒ de. Tā shàng gè yuè cái zhī dào zhè jiā diàn.",
+     "vi": "Đồng nghiệp mình mách đấy. Tháng trước cô ấy mới biết quán này.",
+     "recast": "上个月才知道，现在已经是老顾客了吧？",
+     "recastPy": "Shàng gè yuè cái zhī dào, xiàn zài yǐ jīng shì lǎo gù kè le ba?",
+     "phrases": [
+      [
+       "是…告诉我的",
+       "là do… nói cho mình"
+      ],
+      [
+       "上个月",
+       "tháng trước"
+      ]
+     ]
+    },
+    {
+     "point": "ba",
+     "name": "Câu chữ 把",
+     "rule": "S + 把 + O + V + phần kết quả",
+     "say": "吃饱了！今天我来付钱吧。",
+     "sayPy": "Chī bǎo le! Jīn tiān wǒ lái fù qián ba.",
+     "sayVi": "No rồi! Hôm nay để mình trả tiền.",
+     "before": "不行不行，这次我请客。我已经",
+     "right": "把钱付了",
+     "wrong": "付把钱了",
+     "after": "。",
+     "py": "Bù xíng bù xíng, zhè cì wǒ qǐng kè. Wǒ yǐ jīng bǎ qián fù le.",
+     "vi": "Không được, lần này mình mời. Mình trả tiền rồi.",
+     "recast": "你已经把钱付了？那下次一定是我请！",
+     "recastPy": "Nǐ yǐ jīng bǎ qián fù le? Nà xià cì yí dìng shì wǒ qǐng!",
+     "phrases": [
+      [
+       "请客",
+       "mời khách, bao"
+      ],
+      [
+       "吃饱了",
+       "ăn no rồi"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "又 A 又 B",
+     "use": "khen hai điểm cùng lúc",
+     "said": "这里的菜又便宜又好吃",
+     "more": "她的房间又大又干净。",
+     "saidPy": "Zhè lǐ de cài yòu pián yi yòu hǎo chī",
+     "morePy": "Tā de fáng jiān yòu dà yòu gān jìng."
+    },
+    {
+     "form": "对…很好",
+     "use": "nói cái gì tốt cho ai, cho việc gì",
+     "said": "鱼对身体很好",
+     "more": "早睡早起对身体很好。",
+     "saidPy": "Yú duì shēn tǐ hěn hǎo",
+     "morePy": "Zǎo shuì zǎo qǐ duì shēn tǐ hěn hǎo."
+    },
+    {
+     "form": "不行，这次我…",
+     "use": "giành trả tiền, giành làm",
+     "said": "这次我请客",
+     "more": "这次我来开车吧。",
+     "saidPy": "Zhè cì wǒ qǐng kè",
+     "morePy": "Zhè cì wǒ lái kāi chē ba."
+    }
+   ],
+   "end": "谢谢你！下次我请你吃我们国家的菜。",
+   "endVi": "Cảm ơn nhé! Lần sau mình mời cậu ăn món nước mình.",
+   "endPy": "Xiè xie nǐ! Xià cì wǒ qǐng nǐ chī wǒ men guó jiā de cài.",
+   "need": []
+  },
+  {
+   "id": "hoi-bai",
+   "place": "class",
+   "title": "Hỏi bài trước giờ thi",
+   "who": "小明",
+   "about": "bạn cùng lớp",
+   "intro": "Tuần sau thi. Bạn ở lại lớp và hỏi bài 小明.",
+   "turns": [
+    {
+     "point": "ba",
+     "name": "Câu chữ 把",
+     "rule": "S + 把 + O + V + phần kết quả",
+     "say": "你怎么还没回家？",
+     "sayPy": "Nǐ zěn me hái méi huí jiā?",
+     "sayVi": "Sao cậu vẫn chưa về?",
+     "before": "我想",
+     "right": "把作业写完",
+     "wrong": "写完把作业",
+     "after": "再走。这道题太难了，我不会做。",
+     "py": "Wǒ xiǎng bǎ zuò yè xiě wán zài zǒu. Zhè dào tí tài nán le, wǒ bú huì zuò.",
+     "vi": "Mình muốn làm xong bài tập rồi mới về. Câu này khó quá, mình không biết làm.",
+     "recast": "把作业写完再走？那我陪你。",
+     "recastPy": "Bǎ zuò yè xiě wán zài zǒu? Nà wǒ péi nǐ.",
+     "phrases": [
+      [
+       "…完再走",
+       "làm xong… rồi mới về"
+      ],
+      [
+       "这道题",
+       "câu (bài) này"
+      ]
+     ]
+    },
+    {
+     "point": "buyu",
+     "name": "Bổ ngữ khả năng",
+     "rule": "V + 得 / 不 + kết quả",
+     "say": "哪道题？给我看看。",
+     "sayPy": "Nǎ dào tí? Gěi wǒ kàn kan.",
+     "sayVi": "Câu nào? Đưa mình xem.",
+     "before": "这道。老师讲的时候，我",
+     "right": "没听懂",
+     "wrong": "不听得懂",
+     "after": "。",
+     "py": "Zhè dào. Lǎo shī jiǎng de shí hou, wǒ méi tīng dǒng.",
+     "vi": "Câu này này. Lúc thầy giảng mình nghe không hiểu.",
+     "recast": "没听懂没关系，我给你讲一遍。",
+     "recastPy": "Méi tīng dǒng méi guān xi, wǒ gěi nǐ jiǎng yí biàn.",
+     "phrases": [
+      [
+       "老师讲的时候",
+       "lúc thầy cô giảng"
+      ],
+      [
+       "听懂",
+       "nghe hiểu"
+      ]
+     ]
+    },
+    {
+     "point": "xianzai",
+     "name": "Trước… rồi… 先…再 / 然后…",
+     "rule": "先 + V1，再 / 然后 + V2",
+     "say": "你先看这个词，再看后面的句子，明白了吗？",
+     "sayPy": "Nǐ xiān kàn zhè ge cí, zài kàn hòu miàn de jù zi, míng bai le ma?",
+     "sayVi": "Cậu xem từ này trước, rồi xem câu phía sau, hiểu chưa?",
+     "before": "啊，我明白了！",
+     "right": "先看词，再看句子",
+     "wrong": "再看词，先看句子",
+     "after": "，就容易多了。",
+     "py": "A, wǒ míng bai le! Xiān kàn cí, zài kàn jù zi, jiù róng yì duō le.",
+     "vi": "À, mình hiểu rồi! Xem từ trước, rồi xem câu, thế là dễ hơn nhiều.",
+     "recast": "对，先看词，再看句子。你真聪明！",
+     "recastPy": "Duì, xiān kàn cí, zài kàn jù zi. Nǐ zhēn cōng ming!",
+     "phrases": [
+      [
+       "明白了",
+       "hiểu rồi"
+      ],
+      [
+       "容易多了",
+       "dễ hơn nhiều"
+      ]
+     ]
+    },
+    {
+     "point": "yijiu",
+     "name": "Vừa… là… 一…就…",
+     "rule": "一 + V1 + 就 + V2",
+     "say": "你看，不难吧？考试以前你打算怎么复习？",
+     "sayPy": "Nǐ kàn, bù nán ba? Kǎo shì yǐ qián nǐ dǎ suàn zěn me fù xí?",
+     "sayVi": "Thấy chưa, có khó đâu? Trước khi thi cậu định ôn thế nào?",
+     "before": "我打算每天",
+     "right": "一下课就去图书馆",
+     "wrong": "就下课一去图书馆",
+     "after": "，复习两个小时。",
+     "py": "Wǒ dǎ suàn měi tiān yí xià kè jiù qù tú shū guǎn, fù xí liǎng gè xiǎo shí.",
+     "vi": "Mình định ngày nào cũng vừa tan học là lên thư viện, ôn hai tiếng.",
+     "recast": "一下课就去图书馆？好，我也去！",
+     "recastPy": "Yí xià kè jiù qù tú shū guǎn? Hǎo, wǒ yě qù!",
+     "phrases": [
+      [
+       "去图书馆",
+       "đến thư viện"
+      ],
+      [
+       "两个小时",
+       "hai tiếng"
+      ]
+     ]
+    },
+    {
+     "point": "zhiyao",
+     "name": "Chỉ cần… là… 只要…就…",
+     "rule": "只要 A，(chủ ngữ) 就 B",
+     "say": "我有点儿担心这次考试。",
+     "sayPy": "Wǒ yǒu diǎnr dān xīn zhè cì kǎo shì.",
+     "sayVi": "Mình hơi lo cho kỳ thi này.",
+     "before": "别担心！",
+     "right": "只要我们认真准备",
+     "wrong": "只有我们认真准备",
+     "after": "，就一定能考好。",
+     "py": "Bié dān xīn! Zhǐ yào wǒ men rèn zhēn zhǔn bèi, jiù yí dìng néng kǎo hǎo.",
+     "vi": "Đừng lo! Chỉ cần mình chuẩn bị kỹ thì nhất định sẽ thi tốt.",
+     "recast": "你说得对，只要认真准备，就没问题。",
+     "recastPy": "Nǐ shuō de duì, zhǐ yào rèn zhēn zhǔn bèi, jiù méi wèn tí.",
+     "phrases": [
+      [
+       "考好",
+       "thi tốt"
+      ],
+      [
+       "认真准备",
+       "chuẩn bị nghiêm túc"
+      ]
+     ]
+    },
+    {
+     "point": "suiran",
+     "name": "Tuy… nhưng… 虽然…但是…",
+     "rule": "虽然 A，但是 / 可是 B",
+     "say": "谢谢你。你的汉语越来越好了。",
+     "sayPy": "Xiè xie nǐ. Nǐ de Hàn yǔ yuè lái yuè hǎo le.",
+     "sayVi": "Cảm ơn cậu. Tiếng Trung của cậu ngày càng tốt đấy.",
+     "before": "哪里哪里。",
+     "right": "虽然汉语很难",
+     "wrong": "因为汉语很难",
+     "after": "，但是我觉得很有意思。",
+     "py": "Nǎ lǐ nǎ lǐ. Suī rán Hàn yǔ hěn nán, dàn shì wǒ jué de hěn yǒu yì si.",
+     "vi": "Đâu có. Tuy tiếng Trung khó nhưng mình thấy rất thú vị.",
+     "recast": "虽然很难，但是很有意思，我也这么想！",
+     "recastPy": "Suī rán hěn nán, dàn shì hěn yǒu yì si, wǒ yě zhè me xiǎng!",
+     "phrases": [
+      [
+       "哪里哪里",
+       "đâu có (khiêm tốn khi được khen)"
+      ],
+      [
+       "有意思",
+       "thú vị"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "先…，再…",
+     "use": "kể thứ tự các bước",
+     "said": "先看词，再看句子",
+     "more": "我先洗澡，再吃饭。",
+     "saidPy": "Xiān kàn cí, zài kàn jù zi",
+     "morePy": "Wǒ xiān xǐ zǎo, zài chī fàn."
+    },
+    {
+     "form": "一…就…",
+     "use": "việc này xong là tới việc kia ngay",
+     "said": "我打算每天一下课就去图书馆",
+     "more": "我一到家就给妈妈打电话。",
+     "saidPy": "Wǒ dǎ suàn měi tiān yí xià kè jiù qù tú shū guǎn",
+     "morePy": "Wǒ yí dào jiā jiù gěi mā ma dǎ diàn huà."
+    },
+    {
+     "form": "只要…，就…",
+     "use": "động viên, nêu điều kiện đủ",
+     "said": "只要我们认真准备，就一定能考好",
+     "more": "只要每天练习，你的汉语就会越来越好。",
+     "saidPy": "Zhǐ yào wǒ men rèn zhēn zhǔn bèi, jiù yí dìng néng kǎo hǎo",
+     "morePy": "Zhǐ yào měi tiān liàn xí, nǐ de Hàn yǔ jiù huì yuè lái yuè hǎo."
+    }
+   ],
+   "end": "走吧，我们一起去吃饭，然后再看书！",
+   "endVi": "Đi thôi, mình cùng đi ăn rồi học tiếp!",
+   "endPy": "Zǒu ba, wǒ men yì qǐ qù chī fàn, rán hòu zài kàn shū!",
+   "need": []
+  },
+  {
+   "id": "di-bo-cong-vien",
+   "place": "park",
+   "title": "Đi dạo trong công viên",
+   "who": "小明",
+   "about": "hàng xóm",
+   "intro": "Buổi sáng chủ nhật, bạn gặp 小明 đang đi bộ trong công viên.",
+   "turns": [
+    {
+     "point": "mei",
+     "name": "Mỗi… đều… 每…都…",
+     "rule": "每 + lượng từ + danh từ + 都 + V",
+     "say": "早啊！你也来运动？",
+     "sayPy": "Zǎo a! Nǐ yě lái yùn dòng?",
+     "sayVi": "Chào buổi sáng! Cậu cũng đi tập à?",
+     "before": "早！我",
+     "right": "每天早上都来",
+     "wrong": "每天早上来都",
+     "after": "，走半个小时再去上班。",
+     "py": "Zǎo! Wǒ měi tiān zǎo shang dōu lái, zǒu bàn gè xiǎo shí zài qù shàng bān.",
+     "vi": "Chào cậu! Sáng nào mình cũng đến, đi bộ nửa tiếng rồi mới đi làm.",
+     "recast": "每天早上都来？你真能坚持！",
+     "recastPy": "Měi tiān zǎo shang dōu lái? Nǐ zhēn néng jiān chí!",
+     "phrases": [
+      [
+       "半个小时",
+       "nửa tiếng"
+      ],
+      [
+       "去上班",
+       "đi làm"
+      ]
+     ]
+    },
+    {
+     "point": "yuelaiyue",
+     "name": "Ngày càng 越来越 / 越…越…",
+     "rule": "越来越 + tính từ；越 A 越 B",
+     "say": "你看起来比去年瘦了。",
+     "sayPy": "Nǐ kàn qǐ lai bǐ qù nián shòu le.",
+     "sayVi": "Trông cậu gầy hơn năm ngoái đấy.",
+     "before": "是吗？以前我太胖了，现在",
+     "right": "身体越来越好",
+     "wrong": "身体越来越很好",
+     "after": "。",
+     "py": "Shì ma? Yǐ qián wǒ tài pàng le, xiàn zài shēn tǐ yuè lái yuè hǎo.",
+     "vi": "Thế à? Trước mình béo quá, giờ sức khỏe ngày càng tốt.",
+     "recast": "身体越来越好，真让人羡慕！",
+     "recastPy": "Shēn tǐ yuè lái yuè hǎo, zhēn ràng rén xiàn mù!",
+     "phrases": [
+      [
+       "看起来",
+       "trông có vẻ"
+      ],
+      [
+       "越来越好",
+       "ngày càng tốt"
+      ]
+     ]
+    },
+    {
+     "point": "zhengzai",
+     "name": "Đang làm 正在…呢",
+     "rule": "S + 正在 (+ nơi chốn) + V + O (+ 呢)",
+     "say": "我也想减肥，可是我太懒了。",
+     "sayPy": "Wǒ yě xiǎng jiǎn féi, kě shì wǒ tài lǎn le.",
+     "sayVi": "Mình cũng muốn giảm cân mà lười quá.",
+     "before": "那你跟我一起走吧！你看，那边的老人",
+     "right": "正在打球呢",
+     "wrong": "正在打球了",
+     "after": "，多开心！",
+     "py": "Nà nǐ gēn wǒ yì qǐ zǒu ba! Nǐ kàn, nà biān de lǎo rén zhèng zài dǎ qiú ne, duō kāi xīn!",
+     "vi": "Vậy đi bộ cùng mình đi! Nhìn kìa, mấy cụ bên kia đang chơi bóng, vui chưa!",
+     "recast": "是啊，他们正在打球呢，比我还有力气！",
+     "recastPy": "Shì a, tā men zhèng zài dǎ qiú ne, bǐ wǒ hái yǒu lì qi!",
+     "phrases": [
+      [
+       "跟我一起",
+       "cùng với mình"
+      ],
+      [
+       "有力气",
+       "có sức"
+      ]
+     ]
+    },
+    {
+     "point": "shiliang",
+     "name": "Bổ ngữ thời lượng",
+     "rule": "S + V + 了 + bao lâu (+ 的) + O",
+     "say": "好吧，从今天开始！你一般走多久？",
+     "sayPy": "Hǎo ba, cóng jīn tiān kāi shǐ! Nǐ yì bān zǒu duō jiǔ?",
+     "sayVi": "Được, bắt đầu từ hôm nay! Cậu thường đi bao lâu?",
+     "before": "平时走三十分钟，",
+     "right": "周末走一个小时",
+     "wrong": "周末一个小时走",
+     "after": "。",
+     "py": "Píng shí zǒu sān shí fēn zhōng, zhōu mò zǒu yí gè xiǎo shí.",
+     "vi": "Ngày thường đi 30 phút, cuối tuần đi một tiếng.",
+     "recast": "周末走一个小时？我可能走不动！",
+     "recastPy": "Zhōu mò zǒu yí gè xiǎo shí? Wǒ kě néng zǒu bú dòng!",
+     "phrases": [
+      [
+       "从今天开始",
+       "bắt đầu từ hôm nay"
+      ],
+      [
+       "走不动",
+       "đi không nổi"
+      ]
+     ]
+    },
+    {
+     "point": "liandong",
+     "name": "Câu liên động",
+     "rule": "S + V1 + O1 + V2 + O2",
+     "say": "走完以后你做什么？",
+     "sayPy": "Zǒu wán yǐ hòu nǐ zuò shén me?",
+     "sayVi": "Đi xong cậu làm gì?",
+     "before": "我",
+     "right": "去超市买菜",
+     "wrong": "买菜去超市",
+     "after": "，然后回家做早饭。你要不要一起去？",
+     "py": "Wǒ qù chāo shì mǎi cài, rán hòu huí jiā zuò zǎo fàn. Nǐ yào bu yào yì qǐ qù?",
+     "vi": "Mình đi siêu thị mua đồ ăn rồi về nấu bữa sáng. Cậu đi cùng không?",
+     "recast": "去超市买菜？好，我也想买点儿水果。",
+     "recastPy": "Qù chāo shì mǎi cài? Hǎo, wǒ yě xiǎng mǎi diǎnr shuǐ guǒ.",
+     "phrases": [
+      [
+       "要不要",
+       "có muốn… không"
+      ],
+      [
+       "做早饭",
+       "nấu bữa sáng"
+      ]
+     ]
+    },
+    {
+     "point": "jiucai",
+     "name": "Sớm 就, muộn 才",
+     "rule": "S + thời gian + 就 / 才 + V",
+     "say": "好啊！明天早上我们几点见？",
+     "sayPy": "Hǎo a! Míng tiān zǎo shang wǒ men jǐ diǎn jiàn?",
+     "sayVi": "Được! Sáng mai mấy giờ gặp?",
+     "before": "六点半吧。我",
+     "right": "六点就起床了",
+     "wrong": "六点才就起床了",
+     "after": "，在门口等你。",
+     "py": "Liù diǎn bàn ba. Wǒ liù diǎn jiù qǐ chuáng le, zài mén kǒu děng nǐ.",
+     "vi": "Sáu rưỡi nhé. Sáu giờ mình đã dậy rồi, mình đợi cậu ở cổng.",
+     "recast": "六点就起床？那我得早点儿睡了。",
+     "recastPy": "Liù diǎn jiù qǐ chuáng? Nà wǒ děi zǎo diǎnr shuì le.",
+     "phrases": [
+      [
+       "在门口等你",
+       "đợi cậu ở cổng"
+      ],
+      [
+       "几点见",
+       "mấy giờ gặp"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "每天…都…",
+     "use": "kể thói quen",
+     "said": "我每天早上都来",
+     "more": "我每天晚上都看半个小时的书。",
+     "saidPy": "Wǒ měi tiān zǎo shang dōu lái",
+     "morePy": "Wǒ měi tiān wǎn shang dōu kàn bàn gè xiǎo shí de shū."
+    },
+    {
+     "form": "越来越 + tính từ",
+     "use": "nói sự thay đổi dần",
+     "said": "现在身体越来越好",
+     "more": "天气越来越冷了。",
+     "saidPy": "Xiàn zài shēn tǐ yuè lái yuè hǎo",
+     "morePy": "Tiān qì yuè lái yuè lěng le."
+    },
+    {
+     "form": "去 + nơi + V",
+     "use": "đi đâu để làm gì",
+     "said": "我去超市买菜",
+     "more": "我去图书馆借书。",
+     "saidPy": "Wǒ qù chāo shì mǎi cài",
+     "morePy": "Wǒ qù tú shū guǎn jiè shū."
+    }
+   ],
+   "end": "说好了，明天见！我一定来！",
+   "endVi": "Chốt nhé, mai gặp! Mình nhất định đến!",
+   "endPy": "Shuō hǎo le, míng tiān jiàn! Wǒ yí dìng lái!",
+   "need": []
+  },
+  {
+   "id": "sinh-nhat-ban",
+   "place": "friends",
+   "title": "Bàn chuyện sinh nhật bạn",
+   "who": "小林",
+   "about": "bạn thân",
+   "intro": "Thứ bảy này là sinh nhật 小美. Bạn và 小林 bàn kế hoạch gây bất ngờ.",
+   "turns": [
+    {
+     "point": "kuaiyao",
+     "name": "Sắp… 快要 / 就要…了",
+     "rule": "S + 快要 / 就要 + V + 了",
+     "say": "你记得吗？小美的生日是星期六！",
+     "sayPy": "Nǐ jì de ma? Xiǎo Měi de shēng rì shì xīng qī liù!",
+     "sayVi": "Cậu nhớ không? Thứ bảy là sinh nhật 小美 đấy!",
+     "before": "记得！",
+     "right": "她的生日快要到了",
+     "wrong": "她的生日要快到了",
+     "after": "，我们送她什么礼物呢？",
+     "py": "Jì de! Tā de shēng rì kuài yào dào le, wǒ men sòng tā shén me lǐ wù ne?",
+     "vi": "Nhớ chứ! Sắp đến sinh nhật cậu ấy rồi, mình tặng quà gì đây?",
+     "recast": "是啊，快要到了，得快点儿准备。",
+     "recastPy": "Shì a, kuài yào dào le, děi kuài diǎnr zhǔn bèi.",
+     "phrases": [
+      [
+       "送她礼物",
+       "tặng quà cho cô ấy"
+      ],
+      [
+       "记得",
+       "nhớ"
+      ]
+     ]
+    },
+    {
+     "point": "jieci",
+     "name": "Giới từ 离 / 从…到 / 向 / 对 / 给",
+     "rule": "S + giới từ + O + V / tính từ",
+     "say": "她喜欢画画儿，也喜欢看书。",
+     "sayPy": "Tā xǐ huan huà huàr, yě xǐ huan kàn shū.",
+     "sayVi": "Cậu ấy thích vẽ, cũng thích đọc sách.",
+     "before": "那我们",
+     "right": "给她买一本书",
+     "wrong": "买一本书她",
+     "after": "吧，她一直想看那本小说。",
+     "py": "Nà wǒ men gěi tā mǎi yì běn shū ba, tā yì zhí xiǎng kàn nà běn xiǎo shuō.",
+     "vi": "Vậy mình mua cho cậu ấy một cuốn sách đi, cậu ấy vẫn muốn đọc cuốn tiểu thuyết đó.",
+     "recast": "给她买那本小说？她一定很高兴！",
+     "recastPy": "Gěi tā mǎi nà běn xiǎo shuō? Tā yí dìng hěn gāo xìng!",
+     "phrases": [
+      [
+       "一直想",
+       "vẫn luôn muốn"
+      ],
+      [
+       "一本书",
+       "một cuốn sách"
+      ]
+     ]
+    },
+    {
+     "point": "bei",
+     "name": "Câu bị động 被",
+     "rule": "S (chịu tác động) + 被 + (người làm) + V + kết quả",
+     "say": "好主意！可是别让她知道。",
+     "sayPy": "Hǎo zhǔ yi! Kě shì bié ràng tā zhī dào.",
+     "sayVi": "Ý hay đấy! Nhưng đừng để cậu ấy biết.",
+     "before": "放心吧，",
+     "right": "不会被她发现的",
+     "wrong": "被她不会发现的",
+     "after": "。礼物先放在我家。",
+     "py": "Fàng xīn ba, bú huì bèi tā fā xiàn de. Lǐ wù xiān fàng zài wǒ jiā.",
+     "vi": "Yên tâm, không để cậu ấy phát hiện đâu. Quà cứ để ở nhà mình trước.",
+     "recast": "对，放在你家就不会被她发现了。",
+     "recastPy": "Duì, fàng zài nǐ jiā jiù bú huì bèi tā fā xiàn le.",
+     "phrases": [
+      [
+       "放心吧",
+       "yên tâm đi"
+      ],
+      [
+       "好主意",
+       "ý hay"
+      ]
+     ]
+    },
+    {
+     "point": "chule",
+     "name": "Ngoài… ra 除了…以外",
+     "rule": "除了 A 以外，都 B / 还 B",
+     "say": "你打算请谁来？",
+     "sayPy": "Nǐ dǎ suàn qǐng shéi lái?",
+     "sayVi": "Cậu định mời những ai?",
+     "before": "",
+     "right": "除了我们班的同学以外",
+     "wrong": "我们班的同学以外除了",
+     "after": "，我还想请她姐姐。",
+     "py": "Chú le wǒ men bān de tóng xué yǐ wài, wǒ hái xiǎng qǐng tā jiě jie.",
+     "vi": "Ngoài các bạn lớp mình, mình còn muốn mời chị gái cậu ấy.",
+     "recast": "除了同学，还请她姐姐？太好了！",
+     "recastPy": "Chú le tóng xué, hái qǐng tā jiě jie? Tài hǎo le!",
+     "phrases": [
+      [
+       "我们班",
+       "lớp mình"
+      ],
+      [
+       "请她来",
+       "mời cô ấy đến"
+      ]
+     ]
+    },
+    {
+     "point": "budan",
+     "name": "Không những… mà còn… 不但…而且…",
+     "rule": "不但 / 不仅 A，而且 B",
+     "say": "一共十个人。蛋糕怎么办？",
+     "sayPy": "Yí gòng shí gè rén. Dàn gāo zěn me bàn?",
+     "sayVi": "Tổng cộng mười người. Còn bánh kem thì sao?",
+     "before": "我来做吧！自己做的蛋糕",
+     "right": "不但好吃，而且很便宜",
+     "wrong": "不但好吃，但是很便宜",
+     "after": "。",
+     "py": "Wǒ lái zuò ba! Zì jǐ zuò de dàn gāo bú dàn hǎo chī, ér qiě hěn pián yi.",
+     "vi": "Để mình làm! Bánh tự làm không những ngon mà còn rẻ.",
+     "recast": "不但好吃，而且很便宜，你真厉害！",
+     "recastPy": "Bú dàn hǎo chī, ér qiě hěn pián yi, nǐ zhēn lì hai!",
+     "phrases": [
+      [
+       "我来做吧",
+       "để mình làm cho"
+      ],
+      [
+       "自己做的",
+       "tự làm"
+      ]
+     ]
+    },
+    {
+     "point": "xianzai",
+     "name": "Trước… rồi… 先…再 / 然后…",
+     "rule": "先 + V1，再 / 然后 + V2",
+     "say": "那天我们怎么做？",
+     "sayPy": "Nà tiān wǒ men zěn me zuò?",
+     "sayVi": "Hôm đó mình làm thế nào?",
+     "before": "你",
+     "right": "先陪她去看电影",
+     "wrong": "再陪她去看电影",
+     "after": "，然后带她来我家。门一开，我们就一起唱歌！",
+     "py": "Nǐ xiān péi tā qù kàn diàn yǐng, rán hòu dài tā lái wǒ jiā. Mén yì kāi, wǒ men jiù yì qǐ chàng gē!",
+     "vi": "Cậu đưa cậu ấy đi xem phim trước, rồi dẫn đến nhà mình. Cửa vừa mở là cả bọn cùng hát!",
+     "recast": "好，我先陪她看电影，然后去你家。",
+     "recastPy": "Hǎo, wǒ xiān péi tā kàn diàn yǐng, rán hòu qù nǐ jiā.",
+     "phrases": [
+      [
+       "陪她",
+       "đi cùng cô ấy"
+      ],
+      [
+       "带她来",
+       "dẫn cô ấy đến"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "快要…了",
+     "use": "nói việc sắp xảy ra",
+     "said": "她的生日快要到了",
+     "more": "快要下雨了，我们回家吧。",
+     "saidPy": "Tā de shēng rì kuài yào dào le",
+     "morePy": "Kuài yào xià yǔ le, wǒ men huí jiā ba."
+    },
+    {
+     "form": "我来 + V + 吧",
+     "use": "xung phong làm việc gì",
+     "said": "我来做吧",
+     "more": "我来开门吧。",
+     "saidPy": "Wǒ lái zuò ba",
+     "morePy": "Wǒ lái kāi mén ba."
+    },
+    {
+     "form": "除了…以外，还…",
+     "use": "kể thêm",
+     "said": "除了我们班的同学以外，我还想请她姐姐",
+     "more": "除了汉语以外，我还会说英语。",
+     "saidPy": "Chú le wǒ men bān de tóng xué yǐ wài, wǒ hái xiǎng qǐng tā jiě jie",
+     "morePy": "Chú le Hàn yǔ yǐ wài, wǒ hái huì shuō Yīng yǔ."
+    }
+   ],
+   "end": "太棒了！她一定会很感动的。",
+   "endVi": "Tuyệt quá! Chắc chắn cậu ấy sẽ cảm động lắm.",
+   "endPy": "Tài bàng le! Tā yí dìng huì hěn gǎn dòng de.",
+   "need": []
+  },
+  {
+   "id": "di-sieu-thi",
+   "place": "supermarket",
+   "title": "Đi siêu thị",
+   "who": "小美",
+   "about": "bạn cùng phòng",
+   "intro": "Tối nay có bạn đến ăn cơm. Bạn và 小美 đi siêu thị mua đồ.",
+   "turns": [
+    {
+     "point": "zhe",
+     "name": "Trạng thái kéo dài 着",
+     "rule": "V + 着；nơi chốn + V + 着 + vật / người",
+     "say": "人真多啊！我们要买什么？",
+     "sayPy": "Rén zhēn duō a! Wǒ men yào mǎi shén me?",
+     "sayVi": "Đông người thật! Mình cần mua gì?",
+     "before": "你看，",
+     "right": "我手里拿着名单呢",
+     "wrong": "我手里拿名单着呢",
+     "after": "：鸡蛋、面条、水果，还有饮料。",
+     "py": "Nǐ kàn, wǒ shǒu lǐ ná zhe míng dān ne: jī dàn, miàn tiáo, shuǐ guǒ, hái yǒu yǐn liào.",
+     "vi": "Cậu xem, mình đang cầm danh sách đây: trứng, mì, hoa quả, còn cả đồ uống nữa.",
+     "recast": "你拿着名单，那我来拿东西。",
+     "recastPy": "Nǐ ná zhe míng dān, nà wǒ lái ná dōng xi.",
+     "phrases": [
+      [
+       "手里",
+       "trong tay"
+      ],
+      [
+       "还有",
+       "còn có"
+      ]
+     ]
+    },
+    {
+     "point": "duoshao",
+     "name": "Nên nhiều, nên ít 多 / 少 + V",
+     "rule": "(应该 / 要) + 多 / 少 + V + O",
+     "say": "晚上有几个人来吃饭？",
+     "sayPy": "Wǎn shang yǒu jǐ gè rén lái chī fàn?",
+     "sayVi": "Tối nay mấy người đến ăn?",
+     "before": "六个人。我们",
+     "right": "多买一点儿水果",
+     "wrong": "买多一点儿水果",
+     "after": "吧，大家都爱吃。",
+     "py": "Liù gè rén. Wǒ men duō mǎi yì diǎnr shuǐ guǒ ba, dà jiā dōu ài chī.",
+     "vi": "Sáu người. Mình mua nhiều hoa quả một chút nhé, ai cũng thích ăn.",
+     "recast": "好，多买一点儿。葡萄怎么样？",
+     "recastPy": "Hǎo, duō mǎi yì diǎnr. Pú tao zěn me yàng?",
+     "phrases": [
+      [
+       "大家都",
+       "mọi người đều"
+      ],
+      [
+       "爱吃",
+       "thích ăn"
+      ]
+     ]
+    },
+    {
+     "point": "bi",
+     "name": "So sánh 比",
+     "rule": "A + 比 + B + tính từ (+ mức chênh)",
+     "say": "葡萄今天十块一斤，比上个星期便宜。",
+     "sayPy": "Pú tao jīn tiān shí kuài yì jīn, bǐ shàng gè xīng qī pián yi.",
+     "sayVi": "Nho hôm nay 10 tệ một cân, rẻ hơn tuần trước.",
+     "before": "西瓜更便宜，",
+     "right": "比葡萄便宜八块",
+     "wrong": "便宜比葡萄八块",
+     "after": "！买一个大的吧。",
+     "py": "Xī guā gèng pián yi, bǐ pú tao pián yi bā kuài! Mǎi yí gè dà de ba.",
+     "vi": "Dưa hấu còn rẻ hơn, rẻ hơn nho tám tệ! Mua một quả to đi.",
+     "recast": "便宜八块？那我们买西瓜！",
+     "recastPy": "Pián yi bā kuài? Nà wǒ men mǎi xī guā!",
+     "phrases": [
+      [
+       "一斤",
+       "một cân Trung Quốc (nửa ki-lô)"
+      ],
+      [
+       "更便宜",
+       "rẻ hơn nữa"
+      ]
+     ]
+    },
+    {
+     "point": "jieguo",
+     "name": "Bổ ngữ kết quả",
+     "rule": "V + 完 / 好 / 到 / 见 / 懂 / 错 (+ O) + 了",
+     "say": "西瓜太重了，我拿不动。",
+     "sayPy": "Xī guā tài zhòng le, wǒ ná bú dòng.",
+     "sayVi": "Dưa nặng quá, mình không nhấc nổi.",
+     "before": "没事，我来拿。对了，",
+     "right": "鸡蛋买到了吗",
+     "wrong": "鸡蛋买着到了吗",
+     "after": "？",
+     "py": "Méi shì, wǒ lái ná. Duì le, jī dàn mǎi dào le ma?",
+     "vi": "Không sao, để mình cầm. À, mua được trứng chưa?",
+     "recast": "鸡蛋买到了，在这儿呢。",
+     "recastPy": "Jī dàn mǎi dào le, zài zhèr ne.",
+     "phrases": [
+      [
+       "拿不动",
+       "không nhấc nổi"
+      ],
+      [
+       "对了",
+       "à này (chợt nhớ ra)"
+      ]
+     ]
+    },
+    {
+     "point": "yiye",
+     "name": "Một… cũng không 一…也 / 都 + 不 / 没",
+     "rule": "S + 一 + lượng từ + (danh từ) + 也 / 都 + 不 / 没 + V",
+     "say": "买到了。饮料呢？家里还有吗？",
+     "sayPy": "Mǎi dào le. Yǐn liào ne? Jiā lǐ hái yǒu ma?",
+     "sayVi": "Mua được rồi. Còn đồ uống? Ở nhà còn không?",
+     "before": "家里",
+     "right": "一瓶也没有了",
+     "wrong": "也一瓶没有了",
+     "after": "，都被我们喝完了。",
+     "py": "Jiā lǐ yì píng yě méi yǒu le, dōu bèi wǒ men hē wán le.",
+     "vi": "Ở nhà không còn chai nào, bọn mình uống hết rồi.",
+     "recast": "一瓶也没有了？那多拿几瓶。",
+     "recastPy": "Yì píng yě méi yǒu le? Nà duō ná jǐ píng.",
+     "phrases": [
+      [
+       "喝完了",
+       "uống hết rồi"
+      ],
+      [
+       "几瓶",
+       "mấy chai"
+      ]
+     ]
+    },
+    {
+     "point": "haishi",
+     "name": "Lựa chọn 还是 / 或者",
+     "rule": "A 还是 B？ · A 或者 B",
+     "say": "好了，都买完了。怎么回家？",
+     "sayPy": "Hǎo le, dōu mǎi wán le. Zěn me huí jiā?",
+     "sayVi": "Xong, mua hết rồi. Về bằng gì đây?",
+     "before": "东西这么多，",
+     "right": "还是打车吧",
+     "wrong": "还是打车吗",
+     "after": "，别坐公交车了。",
+     "py": "Dōng xi zhè me duō, hái shi dǎ chē ba, bié zuò gōng jiāo chē le.",
+     "vi": "Nhiều đồ thế này, thôi đi taxi, đừng đi xe buýt nữa.",
+     "recast": "对，还是打车方便。",
+     "recastPy": "Duì, hái shi dǎ chē fāng biàn.",
+     "phrases": [
+      [
+       "别…了",
+       "đừng… nữa"
+      ],
+      [
+       "打车",
+       "bắt taxi"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "多 / 少 + V + 一点儿",
+     "use": "làm nhiều, làm ít hơn một chút",
+     "said": "我们多买一点儿水果吧",
+     "more": "你少喝一点儿咖啡吧。",
+     "saidPy": "Wǒ men duō mǎi yì diǎnr shuǐ guǒ ba",
+     "morePy": "Nǐ shǎo hē yì diǎnr kā fēi ba."
+    },
+    {
+     "form": "对了，…",
+     "use": "chợt nhớ ra, chuyển ý",
+     "said": "对了，鸡蛋买到了吗",
+     "more": "对了，你明天有时间吗？",
+     "saidPy": "Duì le, jī dàn mǎi dào le ma",
+     "morePy": "Duì le, nǐ míng tiān yǒu shí jiān ma?"
+    },
+    {
+     "form": "还是…吧",
+     "use": "chốt lại cách tốt hơn",
+     "said": "还是打车吧",
+     "more": "外边很冷，我们还是在家吧。",
+     "saidPy": "Hái shi dǎ chē ba",
+     "morePy": "Wài bian hěn lěng, wǒ men hái shi zài jiā ba."
+    }
+   ],
+   "end": "快走吧，客人马上就要来了！",
+   "endVi": "Đi nhanh thôi, khách sắp đến rồi!",
+   "endPy": "Kuài zǒu ba, kè rén mǎ shàng jiù yào lái le!",
+   "need": []
+  },
+  {
+   "id": "cong-viec-moi",
+   "place": "cafe",
+   "title": "Kể về công việc mới",
+   "who": "大卫",
+   "about": "bạn học cũ",
+   "intro": "大卫 nghe nói bạn vừa đổi việc nên hẹn bạn đi uống cà phê.",
+   "turns": [
+    {
+     "point": "shide",
+     "name": "Nhấn mạnh 是…的",
+     "rule": "S + 是 + thời gian / nơi / cách / người + V + 的",
+     "say": "听说你换工作了！是什么时候换的？",
+     "sayPy": "Tīng shuō nǐ huàn gōng zuò le! Shì shén me shí hòu huàn de?",
+     "sayVi": "Nghe nói cậu đổi việc rồi! Đổi từ bao giờ thế?",
+     "before": "",
+     "right": "是上个月换的",
+     "wrong": "上个月是换",
+     "after": "。现在我在一家旅游公司上班。",
+     "py": "Shì shàng gè yuè huàn de. Xiàn zài wǒ zài yì jiā lǚ yóu gōng sī shàng bān.",
+     "vi": "Đổi từ tháng trước. Giờ mình làm ở một công ty du lịch.",
+     "recast": "是上个月换的啊，太好了！",
+     "recastPy": "Shì shàng gè yuè huàn de a, tài hǎo le!",
+     "phrases": [
+      [
+       "换工作",
+       "đổi việc"
+      ],
+      [
+       "在…上班",
+       "làm việc ở…"
+      ]
+     ]
+    },
+    {
+     "point": "meiyou",
+     "name": "Không bằng 没有",
+     "rule": "A + 没有 + B + (这么 / 那么) + tính từ",
+     "say": "新工作怎么样？比以前忙吗？",
+     "sayPy": "Xīn gōng zuò zěn me yàng? Bǐ yǐ qián máng ma?",
+     "sayVi": "Việc mới thế nào? Có bận hơn trước không?",
+     "before": "",
+     "right": "没有以前那么忙",
+     "wrong": "没有以前忙很多",
+     "after": "，也很少加班，我觉得很满意。",
+     "py": "Méi yǒu yǐ qián nà me máng, yě hěn shǎo jiā bān, wǒ jué de hěn mǎn yì.",
+     "vi": "Không bận như trước, cũng ít khi làm thêm giờ, mình thấy rất hài lòng.",
+     "recast": "没有以前那么忙，那太好了！",
+     "recastPy": "Méi yǒu yǐ qián nà me máng, nà tài hǎo le!",
+     "phrases": [
+      [
+       "很少加班",
+       "ít khi làm thêm giờ"
+      ],
+      [
+       "满意",
+       "hài lòng"
+      ]
+     ]
+    },
+    {
+     "point": "guanyu",
+     "name": "Về, đối với 关于 / 对于",
+     "rule": "关于 + chủ đề + 的 + danh từ；对于 + ai / việc gì，…",
+     "say": "你每天主要做什么？",
+     "sayPy": "Nǐ měi tiān zhǔ yào zuò shén me?",
+     "sayVi": "Hằng ngày cậu chủ yếu làm gì?",
+     "before": "我主要给客人介绍",
+     "right": "关于旅游的知识",
+     "wrong": "旅游的关于知识",
+     "after": "，有时候也写写广告。",
+     "py": "Wǒ zhǔ yào gěi kè rén jiè shào guān yú lǚ yóu de zhī shi, yǒu shí hou yě xiě xiě guǎng gào.",
+     "vi": "Chủ yếu mình giới thiệu kiến thức du lịch cho khách, thỉnh thoảng viết quảng cáo.",
+     "recast": "介绍关于旅游的知识？很有意思！",
+     "recastPy": "Jiè shào guān yú lǚ yóu de zhī shi? Hěn yǒu yì si!",
+     "phrases": [
+      [
+       "有时候",
+       "đôi khi"
+      ],
+      [
+       "给客人介绍",
+       "giới thiệu cho khách"
+      ]
+     ]
+    },
+    {
+     "point": "buguan",
+     "name": "Bất kể… đều… 不管 / 无论…都…",
+     "rule": "不管 / 无论 A (dạng hỏi)，(chủ ngữ) 都 B",
+     "say": "听起来很有意思。遇到过麻烦的客人吗？",
+     "sayPy": "Tīng qǐ lái hěn yǒu yì si. Yù dào guò má fan de kè rén ma?",
+     "sayVi": "Nghe thú vị đấy. Cậu gặp khách khó tính bao giờ chưa?",
+     "before": "遇到过。不过",
+     "right": "不管客人说什么",
+     "wrong": "虽然客人说什么",
+     "after": "，我们都要有耐心。",
+     "py": "Yù dào guò. Bú guò bù guǎn kè rén shuō shén me, wǒ men dōu yào yǒu nài xīn.",
+     "vi": "Gặp rồi. Nhưng dù khách nói gì, bọn mình cũng phải kiên nhẫn.",
+     "recast": "不管说什么都有耐心，真不容易！",
+     "recastPy": "Bù guǎn shuō shén me dōu yǒu nài xīn, zhēn bù róng yì!",
+     "phrases": [
+      [
+       "听起来",
+       "nghe có vẻ"
+      ],
+      [
+       "有耐心",
+       "kiên nhẫn"
+      ]
+     ]
+    },
+    {
+     "point": "zhengzai",
+     "name": "Đang làm 正在…呢",
+     "rule": "S + 正在 (+ nơi chốn) + V + O (+ 呢)",
+     "say": "同事们对你怎么样？",
+     "sayPy": "Tóng shì men duì nǐ zěn me yàng?",
+     "sayVi": "Đồng nghiệp đối với cậu thế nào?",
+     "before": "都很热情。昨天我",
+     "right": "正在想怎么写广告",
+     "wrong": "在正想怎么写广告",
+     "after": "，经理就来帮我了。",
+     "py": "Dōu hěn rè qíng. Zuó tiān wǒ zhèng zài xiǎng zěn me xiě guǎng gào, jīng lǐ jiù lái bāng wǒ le.",
+     "vi": "Ai cũng nhiệt tình. Hôm qua mình đang nghĩ viết quảng cáo thế nào thì sếp đến giúp.",
+     "recast": "你正在想，经理就来了？真是个好经理！",
+     "recastPy": "Nǐ zhèng zài xiǎng, jīng lǐ jiù lái le? Zhēn shì gè hǎo jīng lǐ!",
+     "phrases": [
+      [
+       "对你怎么样",
+       "đối với cậu thế nào"
+      ],
+      [
+       "来帮我",
+       "đến giúp mình"
+      ]
+     ]
+    },
+    {
+     "point": "buyu",
+     "name": "Bổ ngữ khả năng",
+     "rule": "V + 得 / 不 + kết quả",
+     "say": "以后你还想学什么吗？",
+     "sayPy": "Yǐ hòu nǐ hái xiǎng xué shén me ma?",
+     "sayVi": "Sau này cậu còn muốn học gì nữa không?",
+     "before": "我想学好汉语。有时候中国客人说得太快，我",
+     "right": "听不懂",
+     "wrong": "不听懂",
+     "after": "。",
+     "py": "Wǒ xiǎng xué hǎo Hàn yǔ. Yǒu shí hou Zhōng guó kè rén shuō de tài kuài, wǒ tīng bù dǒng.",
+     "vi": "Mình muốn học tốt tiếng Trung. Có lúc khách Trung Quốc nói nhanh quá, mình nghe không hiểu.",
+     "recast": "听不懂没关系，我可以陪你练习！",
+     "recastPy": "Tīng bù dǒng méi guān xi, wǒ kě yǐ péi nǐ liàn xí!",
+     "phrases": [
+      [
+       "学好",
+       "học cho tốt"
+      ],
+      [
+       "说得太快",
+       "nói nhanh quá"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "我在…上班",
+     "use": "nói nơi làm việc",
+     "said": "我在一家旅游公司上班",
+     "more": "我姐姐在医院上班。",
+     "saidPy": "Wǒ zài yì jiā lǚ yóu gōng sī shàng bān",
+     "morePy": "Wǒ jiě jie zài yī yuàn shàng bān."
+    },
+    {
+     "form": "没有…那么…",
+     "use": "nói không bằng, nhẹ hơn",
+     "said": "没有以前那么忙",
+     "more": "这次考试没有上次那么难。",
+     "saidPy": "Méi yǒu yǐ qián nà me máng",
+     "morePy": "Zhè cì kǎo shì méi yǒu shàng cì nà me nán."
+    },
+    {
+     "form": "不管…，都…",
+     "use": "dù thế nào cũng vậy",
+     "said": "不管客人说什么，我们都要有耐心",
+     "more": "不管天气怎么样，我都去跑步。",
+     "saidPy": "Bù guǎn kè rén shuō shén me, wǒ men dōu yào yǒu nài xīn",
+     "morePy": "Bù guǎn tiān qì zěn me yàng, wǒ dōu qù pǎo bù."
+    }
+   ],
+   "end": "加油！你一定会越做越好！",
+   "endVi": "Cố lên! Nhất định cậu sẽ làm ngày càng tốt!",
+   "endPy": "Jiā yóu! Nǐ yí dìng huì yuè zuò yuè hǎo!",
+   "need": []
+  },
+  {
+   "id": "hoi-duong",
+   "place": "park",
+   "title": "Hỏi đường đến nhà ga",
+   "who": "小林",
+   "about": "người đi đường",
+   "intro": "Bạn đang ở một thành phố lạ và cần đến ga tàu. Bạn hỏi một người ngồi trong công viên.",
+   "turns": [
+    {
+     "point": "jieci",
+     "name": "Giới từ 离 / 从…到 / 向 / 对 / 给",
+     "rule": "S + giới từ + O + V / tính từ",
+     "say": "你好，你需要帮忙吗？",
+     "sayPy": "Nǐ hǎo, nǐ xū yào bāng máng ma?",
+     "sayVi": "Chào bạn, bạn cần giúp gì không?",
+     "before": "你好，我迷路了。请问，",
+     "right": "火车站离这儿远吗",
+     "wrong": "火车站远离这儿吗",
+     "after": "？",
+     "py": "Nǐ hǎo, wǒ mí lù le. Qǐng wèn, huǒ chē zhàn lí zhèr yuǎn ma?",
+     "vi": "Chào bạn, mình bị lạc đường. Cho hỏi, ga tàu cách đây xa không?",
+     "recast": "火车站离这儿不太远。",
+     "recastPy": "Huǒ chē zhàn lí zhèr bú tài yuǎn.",
+     "phrases": [
+      [
+       "请问",
+       "cho hỏi"
+      ],
+      [
+       "迷路了",
+       "bị lạc đường"
+      ]
+     ]
+    },
+    {
+     "point": "hoi-duong-2",
+     "name": "Hỏi cách làm 怎么 + V",
+     "rule": "怎么 + V？",
+     "say": "不太远，走路二十分钟就能到。",
+     "sayPy": "Bú tài yuǎn, zǒu lù èr shí fēn zhōng jiù néng dào.",
+     "sayVi": "Không xa lắm, đi bộ 20 phút là tới.",
+     "before": "太好了！那我应该",
+     "right": "怎么走",
+     "wrong": "怎么样走",
+     "after": "？",
+     "py": "Tài hǎo le! Nà wǒ yīng gāi zěn me zǒu?",
+     "vi": "Hay quá! Vậy mình nên đi thế nào?",
+     "recast": "怎么走？你听我说。",
+     "recastPy": "Zěn me zǒu? Nǐ tīng wǒ shuō.",
+     "phrases": [
+      [
+       "走路",
+       "đi bộ"
+      ],
+      [
+       "二十分钟就能到",
+       "20 phút là tới"
+      ]
+     ]
+    },
+    {
+     "point": "hoi-duong-3",
+     "name": "Chỉ đường 往",
+     "rule": "往 + hướng + 走",
+     "say": "你先一直走，到银行再往左走。",
+     "sayPy": "Nǐ xiān yì zhí zǒu, dào yín háng zài wǎng zuǒ zǒu.",
+     "sayVi": "Bạn đi thẳng trước, đến ngân hàng thì rẽ trái.",
+     "before": "一直走，",
+     "right": "到银行往左走",
+     "wrong": "往左到银行走",
+     "after": "，对吗？",
+     "py": "Yì zhí zǒu, dào yín háng wǎng zuǒ zǒu, duì ma?",
+     "vi": "Đi thẳng, đến ngân hàng rẽ trái, đúng không?",
+     "recast": "对，到银行往左走，很容易找到。",
+     "recastPy": "Duì, dào yín háng wǎng zuǒ zǒu, hěn róng yì zhǎo dào.",
+     "phrases": [
+      [
+       "一直走",
+       "đi thẳng"
+      ],
+      [
+       "往左走",
+       "đi về bên trái"
+      ]
+     ]
+    },
+    {
+     "point": "zhe",
+     "name": "Trạng thái kéo dài 着",
+     "rule": "V + 着；nơi chốn + V + 着 + vật / người",
+     "say": "对。那儿有一条河，过了桥就到火车站了。",
+     "sayPy": "Duì. Nàr yǒu yì tiáo hé, guò le qiáo jiù dào huǒ chē zhàn le.",
+     "sayVi": "Đúng. Ở đó có một con sông, qua cầu là tới ga tàu.",
+     "before": "我的手机地图上",
+     "right": "写着还要坐地铁",
+     "wrong": "写还要坐着地铁",
+     "after": "，是不是错了？",
+     "py": "Wǒ de shǒu jī dì tú shàng xiě zhe hái yào zuò dì tiě, shì bu shì cuò le?",
+     "vi": "Bản đồ điện thoại của mình ghi là còn phải đi tàu điện ngầm, sai rồi phải không?",
+     "recast": "写着坐地铁？也可以，不过走路更方便。",
+     "recastPy": "Xiě zhe zuò dì tiě? Yě kě yǐ, bú guò zǒu lù gèng fāng biàn.",
+     "phrases": [
+      [
+       "手机地图",
+       "bản đồ trên điện thoại"
+      ],
+      [
+       "是不是",
+       "có phải không"
+      ]
+     ]
+    },
+    {
+     "point": "laideji",
+     "name": "Kịp / không kịp 来得及 / 来不及",
+     "rule": "(S) + 来得及 / 来不及 + V",
+     "say": "坐地铁也可以。你的火车几点开？",
+     "sayPy": "Zuò dì tiě yě kě yǐ. Nǐ de huǒ chē jǐ diǎn kāi?",
+     "sayVi": "Đi tàu điện ngầm cũng được. Tàu của bạn mấy giờ chạy?",
+     "before": "三点半。现在两点四十，",
+     "right": "还来得及吧",
+     "wrong": "还来不得及吧",
+     "after": "？",
+     "py": "Sān diǎn bàn. Xiàn zài liǎng diǎn sì shí, hái lái de jí ba?",
+     "vi": "Ba rưỡi. Giờ là hai giờ bốn mươi, còn kịp chứ?",
+     "recast": "来得及，别着急。",
+     "recastPy": "Lái de jí, bié zháo jí.",
+     "phrases": [
+      [
+       "几点开",
+       "mấy giờ chạy"
+      ],
+      [
+       "来得及",
+       "còn kịp"
+      ]
+     ]
+    },
+    {
+     "point": "shiliang",
+     "name": "Bổ ngữ thời lượng",
+     "rule": "S + V + 了 + bao lâu (+ 的) + O",
+     "say": "来得及。你是来这儿旅游的吗？",
+     "sayPy": "Lái de jí. Nǐ shì lái zhèr lǚ yóu de ma?",
+     "sayVi": "Kịp mà. Bạn đến đây du lịch à?",
+     "before": "是的，我",
+     "right": "在这儿玩儿了三天",
+     "wrong": "三天在这儿玩儿了",
+     "after": "。这个城市又漂亮又干净。",
+     "py": "Shì de, wǒ zài zhèr wánr le sān tiān. Zhè ge chéng shì yòu piào liang yòu gān jìng.",
+     "vi": "Vâng, mình chơi ở đây ba ngày rồi. Thành phố này vừa đẹp vừa sạch.",
+     "recast": "玩儿了三天？欢迎你下次再来！",
+     "recastPy": "Wánr le sān tiān? Huān yíng nǐ xià cì zài lái!",
+     "phrases": [
+      [
+       "来旅游",
+       "đến du lịch"
+      ],
+      [
+       "下次再来",
+       "lần sau lại đến"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "请问，…",
+     "use": "mở đầu câu hỏi người lạ",
+     "said": "请问，火车站离这儿远吗",
+     "more": "请问，洗手间在哪儿？",
+     "saidPy": "Qǐng wèn, huǒ chē zhàn lí zhèr yuǎn ma",
+     "morePy": "Qǐng wèn, xǐ shǒu jiān zài nǎr?"
+    },
+    {
+     "form": "怎么 + V",
+     "use": "hỏi cách làm",
+     "said": "那我应该怎么走",
+     "more": "这个词怎么读？",
+     "saidPy": "Nà wǒ yīng gāi zěn me zǒu",
+     "morePy": "Zhè ge cí zěn me dú?"
+    },
+    {
+     "form": "来得及 / 来不及",
+     "use": "còn kịp, không kịp",
+     "said": "还来得及吧",
+     "more": "现在去来不及了。",
+     "saidPy": "Hái lái de jí ba",
+     "morePy": "Xiàn zài qù lái bù jí le."
+    }
+   ],
+   "end": "不客气，路上小心！",
+   "endVi": "Không có gì, đi đường cẩn thận nhé!",
+   "endPy": "Bù kè qi, lù shang xiǎo xīn!",
+   "need": []
+  },
+  {
+   "id": "ban-cung-phong",
+   "place": "home",
+   "title": "Tìm nhà thuê",
+   "who": "小美",
+   "about": "bạn cùng phòng",
+   "intro": "Bạn và 小美 đang ở chung, hợp đồng nhà sắp hết. Hai người bàn chuyện chuyển nhà.",
+   "turns": [
+    {
+     "point": "kuaiyao",
+     "name": "Sắp… 快要 / 就要…了",
+     "rule": "S + 快要 / 就要 + V + 了",
+     "say": "房东刚才给我打电话了，有什么事吗？",
+     "sayPy": "Fáng dōng gāng cái gěi wǒ dǎ diàn huà le, yǒu shén me shì ma?",
+     "sayVi": "Chủ nhà vừa gọi cho mình, có việc gì thế?",
+     "before": "下个月我们租的房子",
+     "right": "就要到时间了",
+     "wrong": "要就到时间了",
+     "after": "，他问我们还住不住。",
+     "py": "Xià gè yuè wǒ men zū de fáng zi jiù yào dào shí jiān le, tā wèn wǒ men hái zhù bu zhù.",
+     "vi": "Tháng sau nhà mình thuê sắp hết hạn, ông ấy hỏi mình có ở tiếp không.",
+     "recast": "就要到时间了？真快啊！",
+     "recastPy": "Jiù yào dào shí jiān le? Zhēn kuài a!",
+     "phrases": [
+      [
+       "下个月",
+       "tháng sau"
+      ],
+      [
+       "还住不住",
+       "có ở nữa không"
+      ]
+     ]
+    },
+    {
+     "point": "jieci",
+     "name": "Giới từ 离 / 从…到 / 向 / 对 / 给",
+     "rule": "S + giới từ + O + V / tính từ",
+     "say": "你觉得呢？还想住在这儿吗？",
+     "sayPy": "Nǐ jué de ne? Hái xiǎng zhù zài zhèr ma?",
+     "sayVi": "Cậu thấy sao? Còn muốn ở đây không?",
+     "before": "这个房子不错，可是",
+     "right": "离公司太远了",
+     "wrong": "太远了离公司",
+     "after": "，我每天要坐一个小时的车。",
+     "py": "Zhè ge fáng zi bú cuò, kě shì lí gōng sī tài yuǎn le, wǒ měi tiān yào zuò yí gè xiǎo shí de chē.",
+     "vi": "Nhà này được, nhưng xa công ty quá, ngày nào mình cũng phải đi xe một tiếng.",
+     "recast": "是啊，离公司太远了，你太辛苦了。",
+     "recastPy": "Shì a, lí gōng sī tài yuǎn le, nǐ tài xīn kǔ le.",
+     "phrases": [
+      [
+       "坐一个小时的车",
+       "đi xe một tiếng"
+      ],
+      [
+       "不错",
+       "khá tốt"
+      ]
+     ]
+    },
+    {
+     "point": "dingngu",
+     "name": "Định ngữ dài với 的",
+     "rule": "(cụm bổ nghĩa) + 的 + danh từ",
+     "say": "那我们找新房子吧。你想要什么样的？",
+     "sayPy": "Nà wǒ men zhǎo xīn fáng zi ba. Nǐ xiǎng yào shén me yàng de?",
+     "sayVi": "Vậy mình tìm nhà mới đi. Cậu muốn nhà thế nào?",
+     "before": "我想找",
+     "right": "一个离地铁站近的房子",
+     "wrong": "一个房子离地铁站近的",
+     "after": "，最好安静一点儿。",
+     "py": "Wǒ xiǎng zhǎo yí gè lí dì tiě zhàn jìn de fáng zi, zuì hǎo ān jìng yì diǎnr.",
+     "vi": "Mình muốn tìm nhà gần ga tàu điện ngầm, tốt nhất là yên tĩnh một chút.",
+     "recast": "离地铁站近的房子，可能贵一点儿。",
+     "recastPy": "Lí dì tiě zhàn jìn de fáng zi, kě néng guì yì diǎnr.",
+     "phrases": [
+      [
+       "什么样的",
+       "loại thế nào"
+      ],
+      [
+       "离…近",
+       "gần…"
+      ]
+     ]
+    },
+    {
+     "point": "yiyang",
+     "name": "Giống nhau 跟…一样",
+     "rule": "A + 跟 + B + 一样 (+ tính từ)",
+     "say": "我在网上看到一个，有两个房间，还有厨房。你看照片。",
+     "sayPy": "Wǒ zài wǎng shàng kàn dào yí gè, yǒu liǎng gè fáng jiān, hái yǒu chú fáng. Nǐ kàn zhào piàn.",
+     "sayVi": "Mình thấy một căn trên mạng, hai phòng, có cả bếp. Cậu xem ảnh này.",
+     "before": "很漂亮！价格",
+     "right": "跟现在一样",
+     "wrong": "一样跟现在",
+     "after": "吗？",
+     "py": "Hěn piào liang! Jià gé gēn xiàn zài yí yàng ma?",
+     "vi": "Đẹp quá! Tiền nhà có bằng bây giờ không?",
+     "recast": "差不多，跟现在一样。",
+     "recastPy": "Chà bù duō, gēn xiàn zài yí yàng.",
+     "phrases": [
+      [
+       "在网上看到",
+       "thấy trên mạng"
+      ],
+      [
+       "差不多",
+       "gần như nhau"
+      ]
+     ]
+    },
+    {
+     "point": "yinwei",
+     "name": "Vì… nên… 因为…所以…",
+     "rule": "因为 A，所以 B",
+     "say": "差不多。我们什么时候去看看？",
+     "sayPy": "Chà bù duō. Wǒ men shén me shí hòu qù kàn kan?",
+     "sayVi": "Gần như vậy. Bao giờ mình đi xem?",
+     "before": "明天晚上吧。",
+     "right": "因为周末人太多",
+     "wrong": "虽然周末人太多",
+     "after": "，所以我们早点儿去。",
+     "py": "Míng tiān wǎn shang ba. Yīn wèi zhōu mò rén tài duō, suǒ yǐ wǒ men zǎo diǎnr qù.",
+     "vi": "Tối mai đi. Vì cuối tuần đông người quá nên mình đi sớm.",
+     "recast": "好，因为周末人多，我们明天就去。",
+     "recastPy": "Hǎo, yīn wèi zhōu mò rén duō, wǒ men míng tiān jiù qù.",
+     "phrases": [
+      [
+       "早点儿去",
+       "đi sớm một chút"
+      ],
+      [
+       "去看看",
+       "đi xem thử"
+      ]
+     ]
+    },
+    {
+     "point": "mei",
+     "name": "Mỗi… đều… 每…都…",
+     "rule": "每 + lượng từ + danh từ + 都 + V",
+     "say": "要是搬到那儿，你还会做饭给我吃吗？",
+     "sayPy": "Yào shi bān dào nàr, nǐ hái huì zuò fàn gěi wǒ chī ma?",
+     "sayVi": "Nếu chuyển đến đó, cậu vẫn nấu cơm cho mình ăn chứ?",
+     "before": "当然！那时候",
+     "right": "每个周末我都做",
+     "wrong": "每个周末都我做",
+     "after": "你爱吃的菜。",
+     "py": "Dāng rán! Nà shí hou měi gè zhōu mò wǒ dōu zuò nǐ ài chī de cài.",
+     "vi": "Tất nhiên! Lúc đó cuối tuần nào mình cũng nấu món cậu thích.",
+     "recast": "每个周末都做？太幸福了！",
+     "recastPy": "Měi gè zhōu mò dōu zuò? Tài xìng fú le!",
+     "phrases": [
+      [
+       "你爱吃的菜",
+       "món cậu thích ăn"
+      ],
+      [
+       "那时候",
+       "lúc đó"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "A 离 B + 很 / 太 + 远 / 近",
+     "use": "nói khoảng cách",
+     "said": "这个房子不错，可是离公司太远了",
+     "more": "我家离学校很近。",
+     "saidPy": "Zhè ge fáng zi bú cuò, kě shì lí gōng sī tài yuǎn le",
+     "morePy": "Wǒ jiā lí xué xiào hěn jìn."
+    },
+    {
+     "form": "我想找一个…的 + danh từ",
+     "use": "tả thứ mình cần tìm",
+     "said": "我想找一个离地铁站近的房子",
+     "more": "我想找一个可以练习汉语的朋友。",
+     "saidPy": "Wǒ xiǎng zhǎo yí gè lí dì tiě zhàn jìn de fáng zi",
+     "morePy": "Wǒ xiǎng zhǎo yí gè kě yǐ liàn xí Hàn yǔ de péng you."
+    },
+    {
+     "form": "最好 + tính từ / V",
+     "use": "nêu mong muốn",
+     "said": "最好安静一点儿",
+     "more": "你最好早点儿来。",
+     "saidPy": "Zuì hǎo ān jìng yì diǎnr",
+     "morePy": "Nǐ zuì hǎo zǎo diǎnr lái."
+    }
+   ],
+   "end": "说好了！我现在就给房东打电话。",
+   "endVi": "Hứa rồi nhé! Mình gọi cho chủ nhà ngay đây.",
+   "endPy": "Shuō hǎo le! Wǒ xiàn zài jiù gěi fáng dōng dǎ diàn huà.",
+   "need": [
+    "h3-0020"
+   ]
+  },
+  {
+   "id": "chuan-bi-di-tau",
+   "place": "home",
+   "title": "Chuẩn bị đi tàu cao tốc",
+   "who": "小美",
+   "about": "bạn cùng phòng",
+   "intro": "Sáng mai hai người đi chơi xa bằng tàu cao tốc. Tối nay xếp đồ.",
+   "turns": [
+    {
+     "point": "chuan-bi-di-tau-1",
+     "name": "Chưa… đâu 还没…呢",
+     "rule": "还没 + V + 呢",
+     "say": "行李你都准备好了吗？",
+     "sayPy": "Xíng li nǐ dōu zhǔn bèi hǎo le ma?",
+     "sayVi": "Hành lý cậu chuẩn bị xong chưa?",
+     "before": "",
+     "right": "还没准备好呢",
+     "wrong": "还没准备好了",
+     "after": "。我的箱子太小，很多东西放不进去。",
+     "py": "Hái méi zhǔn bèi hǎo ne. Wǒ de xiāng zi tài xiǎo, hěn duō dōng xi fàng bú jìn qù.",
+     "vi": "Chưa xong đâu. Vali mình nhỏ quá, nhiều thứ không nhét vừa.",
+     "recast": "还没准备好啊？我来帮你吧。",
+     "recastPy": "Hái méi zhǔn bèi hǎo a? Wǒ lái bāng nǐ ba.",
+     "phrases": [
+      [
+       "行李",
+       "hành lý"
+      ],
+      [
+       "放不进去",
+       "không nhét vào được"
+      ]
+     ]
+    },
+    {
+     "point": "ba",
+     "name": "Câu chữ 把",
+     "rule": "S + 把 + O + V + phần kết quả",
+     "say": "你可以用我的箱子。外面冷吗？",
+     "sayPy": "Nǐ kě yǐ yòng wǒ de xiāng zi. Wài miàn lěng ma?",
+     "sayVi": "Cậu dùng vali của mình cũng được. Ngoài trời lạnh không?",
+     "before": "早上比较冷，",
+     "right": "把大衣放在外面",
+     "wrong": "放大衣把在外面",
+     "after": "，明天要穿。",
+     "py": "Zǎo shang bǐ jiào lěng, bǎ dà yī fàng zài wài miàn, míng tiān yào chuān.",
+     "vi": "Sáng hơi lạnh, để áo khoác ra ngoài, mai còn mặc.",
+     "recast": "好，把大衣放在外面，别放进箱子。",
+     "recastPy": "Hǎo, bǎ dà yī fàng zài wài miàn, bié fàng jìn xiāng zi.",
+     "phrases": [
+      [
+       "比较冷",
+       "tương đối lạnh"
+      ],
+      [
+       "放在外面",
+       "để ở ngoài"
+      ]
+     ]
+    },
+    {
+     "point": "bi",
+     "name": "So sánh 比",
+     "rule": "A + 比 + B + tính từ (+ mức chênh)",
+     "say": "我们为什么不坐飞机？",
+     "sayPy": "Wǒ men wèi shén me bú zuò fēi jī?",
+     "sayVi": "Sao mình không đi máy bay?",
+     "before": "坐高铁",
+     "right": "比坐飞机方便得多",
+     "wrong": "比坐飞机很方便",
+     "after": "，火车站离我们这儿也近。",
+     "py": "Zuò gāo tiě bǐ zuò fēi jī fāng biàn de duō, huǒ chē zhàn lí wǒ men zhèr yě jìn.",
+     "vi": "Đi tàu cao tốc tiện hơn máy bay nhiều, ga tàu cũng gần chỗ mình.",
+     "recast": "对，比坐飞机方便得多，也便宜。",
+     "recastPy": "Duì, bǐ zuò fēi jī fāng biàn de duō, yě pián yi.",
+     "phrases": [
+      [
+       "坐高铁",
+       "đi tàu cao tốc"
+      ],
+      [
+       "方便得多",
+       "tiện hơn nhiều"
+      ]
+     ]
+    },
+    {
+     "point": "jiucai",
+     "name": "Sớm 就, muộn 才",
+     "rule": "S + thời gian + 就 / 才 + V",
+     "say": "明天几点的车？",
+     "sayPy": "Míng tiān jǐ diǎn de chē?",
+     "sayVi": "Tàu mai mấy giờ?",
+     "before": "八点的。七点半",
+     "right": "就开始检票了",
+     "wrong": "才就开始检票",
+     "after": "，我们要早点儿到。",
+     "py": "Bā diǎn de. Qī diǎn bàn jiù kāi shǐ jiǎn piào le, wǒ men yào zǎo diǎnr dào.",
+     "vi": "Tám giờ. Bảy rưỡi đã bắt đầu soát vé rồi, mình phải đến sớm.",
+     "recast": "七点半就检票？那我们六点半出门。",
+     "recastPy": "Qī diǎn bàn jiù jiǎn piào? Nà wǒ men liù diǎn bàn chū mén.",
+     "phrases": [
+      [
+       "几点的车",
+       "chuyến mấy giờ"
+      ],
+      [
+       "开始检票",
+       "bắt đầu soát vé"
+      ]
+     ]
+    },
+    {
+     "point": "ruguo",
+     "name": "Nếu… thì… 如果…就…",
+     "rule": "如果 A，(chủ ngữ) 就 B",
+     "say": "车会不会晚点？",
+     "sayPy": "Chē huì bu huì wǎn diǎn?",
+     "sayVi": "Tàu có bị trễ không nhỉ?",
+     "before": "高铁很少晚点。",
+     "right": "如果晚点",
+     "wrong": "虽然晚点",
+     "after": "，我们就在车站吃早饭。",
+     "py": "Gāo tiě hěn shǎo wǎn diǎn. Rú guǒ wǎn diǎn, wǒ men jiù zài chē zhàn chī zǎo fàn.",
+     "vi": "Tàu cao tốc ít khi trễ. Nếu trễ thì mình ăn sáng ở ga.",
+     "recast": "如果晚点就吃早饭？你真会安排！",
+     "recastPy": "Rú guǒ wǎn diǎn jiù chī zǎo fàn? Nǐ zhēn huì ān pái!",
+     "phrases": [
+      [
+       "晚点",
+       "trễ giờ"
+      ],
+      [
+       "会不会",
+       "liệu có… không"
+      ]
+     ]
+    },
+    {
+     "point": "bei",
+     "name": "Câu bị động 被",
+     "rule": "S (chịu tác động) + 被 + (người làm) + V + kết quả",
+     "say": "对了，你的手机和票呢？",
+     "sayPy": "Duì le, nǐ de shǒu jī hé piào ne?",
+     "sayVi": "À, điện thoại với vé của cậu đâu?",
+     "before": "票在手机里。啊，我的手机呢？",
+     "right": "是不是被你拿走了",
+     "wrong": "是不是你被拿走了",
+     "after": "？",
+     "py": "Piào zài shǒu jī lǐ. A, wǒ de shǒu jī ne? Shì bu shì bèi nǐ ná zǒu le?",
+     "vi": "Vé ở trong điện thoại. Ơ, điện thoại mình đâu? Có phải cậu cầm đi rồi không?",
+     "recast": "没有啊，不是被我拿走的。你看，在冰箱上面！",
+     "recastPy": "Méi yǒu a, bú shì bèi wǒ ná zǒu de. Nǐ kàn, zài bīng xiāng shàng miàn!",
+     "phrases": [
+      [
+       "拿走",
+       "cầm đi"
+      ],
+      [
+       "是不是",
+       "có phải… không"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "还没…呢",
+     "use": "nói việc chưa xong",
+     "said": "还没准备好呢",
+     "more": "作业我还没写完呢。",
+     "saidPy": "Hái méi zhǔn bèi hǎo ne",
+     "morePy": "Zuò yè wǒ hái méi xiě wán ne."
+    },
+    {
+     "form": "比…方便得多",
+     "use": "so sánh, hơn hẳn",
+     "said": "坐高铁比坐飞机方便得多",
+     "more": "用手机付款比用现金方便得多。",
+     "saidPy": "Zuò gāo tiě bǐ zuò fēi jī fāng biàn de duō",
+     "morePy": "Yòng shǒu jī fù kuǎn bǐ yòng xiàn jīn fāng biàn de duō."
+    },
+    {
+     "form": "很少 + V",
+     "use": "nói ít khi xảy ra",
+     "said": "高铁很少晚点",
+     "more": "我很少喝咖啡。",
+     "saidPy": "Gāo tiě hěn shǎo wǎn diǎn",
+     "morePy": "Wǒ hěn shǎo hē kā fēi."
+    }
+   ],
+   "end": "快睡吧，明天还要早起呢！",
+   "endVi": "Ngủ nhanh đi, mai còn phải dậy sớm!",
+   "endPy": "Kuài shuì ba, míng tiān hái yào zǎo qǐ ne!",
+   "need": [
+    "h3-0028",
+    "h3-0035",
+    "h3-0036",
+    "h3-0037",
+    "h3-0038"
+   ]
+  },
+  {
+   "id": "cho-va-gau-truc",
+   "place": "park",
+   "title": "Chuyện chó và gấu trúc",
+   "who": "小林",
+   "about": "hàng xóm",
+   "intro": "小林 dắt chó ra công viên. Bạn rất thích con chó này.",
+   "turns": [
+    {
+     "point": "cho-va-gau-truc-1",
+     "name": "Khen thật là 真…啊",
+     "rule": "真 + tính từ + 啊",
+     "say": "你好！这是我家的狗，它叫“糖糖”。",
+     "sayPy": "Nǐ hǎo! Zhè shì wǒ jiā de gǒu, tā jiào \"táng táng\".",
+     "sayVi": "Chào cậu! Đây là chó nhà mình, nó tên là Đường Đường.",
+     "before": "",
+     "right": "它真可爱啊",
+     "wrong": "它很真可爱",
+     "after": "！你养了多久了？",
+     "py": "Tā zhēn kě ài a! Nǐ yǎng le duō jiǔ le?",
+     "vi": "Nó đáng yêu thật! Cậu nuôi bao lâu rồi?",
+     "recast": "大家都说它真可爱！",
+     "recastPy": "Dà jiā dōu shuō tā zhēn kě ài!",
+     "phrases": [
+      [
+       "养狗",
+       "nuôi chó"
+      ],
+      [
+       "多久了",
+       "bao lâu rồi"
+      ]
+     ]
+    },
+    {
+     "point": "guo",
+     "name": "Đã từng 过",
+     "rule": "S + (没) + V + 过 + O",
+     "say": "养了两年了。你家有小动物吗？",
+     "sayPy": "Yǎng le liǎng nián le. Nǐ jiā yǒu xiǎo dòng wù ma?",
+     "sayVi": "Nuôi hai năm rồi. Nhà cậu có nuôi con gì không?",
+     "before": "没有。我小时候",
+     "right": "养过一只猫",
+     "wrong": "一只猫养过",
+     "after": "，后来没时间了。",
+     "py": "Méi yǒu. Wǒ xiǎo shí hou yǎng guò yì zhī māo, hòu lái méi shí jiān le.",
+     "vi": "Không. Hồi nhỏ mình từng nuôi một con mèo, sau này không có thời gian nữa.",
+     "recast": "你养过猫啊？猫也很可爱。",
+     "recastPy": "Nǐ yǎng guò māo a? Māo yě hěn kě ài.",
+     "phrases": [
+      [
+       "小时候",
+       "hồi nhỏ"
+      ],
+      [
+       "一只猫",
+       "một con mèo"
+      ]
+     ]
+    },
+    {
+     "point": "zhe",
+     "name": "Trạng thái kéo dài 着",
+     "rule": "V + 着；nơi chốn + V + 着 + vật / người",
+     "say": "你看，它喜欢你！它一直看着你。",
+     "sayPy": "Nǐ kàn, tā xǐ huan nǐ! Tā yì zhí kàn zhe nǐ.",
+     "sayVi": "Cậu xem, nó thích cậu kìa! Nó cứ nhìn cậu suốt.",
+     "before": "哈哈，它",
+     "right": "在草地上躺着呢",
+     "wrong": "躺着草地上在呢",
+     "after": "，真舒服！",
+     "py": "Hā hā, tā zài cǎo dì shang tǎng zhe ne, zhēn shū fu!",
+     "vi": "Haha, nó đang nằm trên bãi cỏ, sướng thật!",
+     "recast": "它最喜欢在草地上躺着了。",
+     "recastPy": "Tā zuì xǐ huan zài cǎo dì shang tǎng zhe le.",
+     "phrases": [
+      [
+       "草地",
+       "bãi cỏ"
+      ],
+      [
+       "看着你",
+       "đang nhìn cậu"
+      ]
+     ]
+    },
+    {
+     "point": "mei",
+     "name": "Mỗi… đều… 每…都…",
+     "rule": "每 + lượng từ + danh từ + 都 + V",
+     "say": "我每天都带它出来走走。",
+     "sayPy": "Wǒ měi tiān dōu dài tā chū lái zǒu zǒu.",
+     "sayVi": "Ngày nào mình cũng dắt nó ra đi dạo.",
+     "before": "这里的树都开花了，",
+     "right": "每次来都很漂亮",
+     "wrong": "每次来很都漂亮",
+     "after": "。",
+     "py": "Zhè lǐ de shù dōu kāi huā le, měi cì lái dōu hěn piào liang.",
+     "vi": "Cây ở đây nở hoa hết rồi, lần nào đến cũng đẹp.",
+     "recast": "对，春天每次来都很漂亮。",
+     "recastPy": "Duì, chūn tiān měi cì lái dōu hěn piào liang.",
+     "phrases": [
+      [
+       "开花",
+       "nở hoa"
+      ],
+      [
+       "每次",
+       "mỗi lần"
+      ]
+     ]
+    },
+    {
+     "point": "chule",
+     "name": "Ngoài… ra 除了…以外",
+     "rule": "除了 A 以外，都 B / 还 B",
+     "say": "除了猫和狗，你还喜欢什么动物？",
+     "sayPy": "Chú le māo hé gǒu, nǐ hái xǐ huan shén me dòng wù?",
+     "sayVi": "Ngoài mèo và chó, cậu còn thích con gì?",
+     "before": "",
+     "right": "我最喜欢大熊猫",
+     "wrong": "我喜欢最大熊猫",
+     "after": "。它们胖胖的，吃东西的样子特别好玩儿。",
+     "py": "Wǒ zuì xǐ huan dà xióng māo. Tā men pàng pàng de, chī dōng xi de yàng zi tè bié hǎo wánr.",
+     "vi": "Mình thích gấu trúc nhất. Chúng tròn vo, lúc ăn trông buồn cười lắm.",
+     "recast": "我也最喜欢大熊猫！",
+     "recastPy": "Wǒ yě zuì xǐ huan dà xióng māo!",
+     "phrases": [
+      [
+       "胖胖的",
+       "tròn vo"
+      ],
+      [
+       "吃东西的样子",
+       "dáng vẻ lúc ăn"
+      ]
+     ]
+    },
+    {
+     "point": "trangngu",
+     "name": "Trật tự câu cơ bản",
+     "rule": "S + khi nào + ở đâu / với ai + V + O",
+     "say": "你看过真的大熊猫吗？",
+     "sayPy": "Nǐ kàn guò zhēn de dà xióng māo ma?",
+     "sayVi": "Cậu xem gấu trúc thật bao giờ chưa?",
+     "before": "",
+     "right": "只在电视上看过",
+     "wrong": "只看过在电视上",
+     "after": "。我希望以后能去中国看它们。",
+     "py": "Zhǐ zài diàn shì shàng kàn guò. Wǒ xī wàng yǐ hòu néng qù Zhōng guó kàn tā men.",
+     "vi": "Mới chỉ xem trên ti vi. Mình hy vọng sau này được sang Trung Quốc xem chúng.",
+     "recast": "只在电视上看过？那你一定要去看看！",
+     "recastPy": "Zhǐ zài diàn shì shàng kàn guò? Nà nǐ yí dìng yào qù kàn kan!",
+     "phrases": [
+      [
+       "在电视上",
+       "trên ti vi"
+      ],
+      [
+       "希望",
+       "hy vọng"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "真 + tính từ + 啊",
+     "use": "khen một cách tự nhiên",
+     "said": "它真可爱啊",
+     "more": "今天真热啊！",
+     "saidPy": "Tā zhēn kě ài a",
+     "morePy": "Jīn tiān zhēn rè a!"
+    },
+    {
+     "form": "我小时候…",
+     "use": "kể chuyện hồi nhỏ",
+     "said": "我小时候养过一只猫",
+     "more": "我小时候住在河内，很快乐。",
+     "saidPy": "Wǒ xiǎo shí hou yǎng guò yì zhī māo",
+     "morePy": "Wǒ xiǎo shí hou zhù zài Hé nèi, hěn kuài lè."
+    },
+    {
+     "form": "我希望…能…",
+     "use": "nói điều mong ước",
+     "said": "我希望以后能去中国看它们",
+     "more": "我希望明年能考上大学。",
+     "saidPy": "Wǒ xī wàng yǐ hòu néng qù Zhōng guó kàn tā men",
+     "morePy": "Wǒ xī wàng míng nián néng kǎo shàng dà xué."
+    }
+   ],
+   "end": "糖糖，我们回家了！下次再一起玩儿！",
+   "endVi": "Đường Đường, về nhà thôi! Lần sau lại chơi cùng nhau nhé!",
+   "endPy": "Táng táng, wǒ men huí jiā le! Xià cì zài yì qǐ wánr!",
+   "need": [
+    "h3-0084",
+    "h3-0085",
+    "h3-0089"
+   ]
+  },
+  {
+   "id": "ban-chuyen-du-lich",
+   "place": "home",
+   "title": "Lên kế hoạch đi Bắc Kinh",
+   "who": "小明",
+   "about": "bạn cùng nhà",
+   "intro": "Sắp được nghỉ. Bạn và 小明 ngồi ở nhà bàn chuyện đi Bắc Kinh.",
+   "turns": [
+    {
+     "point": "yiye",
+     "name": "Một… cũng không 一…也 / 都 + 不 / 没",
+     "rule": "S + 一 + lượng từ + (danh từ) + 也 / 都 + 不 / 没 + V",
+     "say": "放假你想去哪儿玩儿？",
+     "sayPy": "Fàng jià nǐ xiǎng qù nǎr wánr?",
+     "sayVi": "Nghỉ lễ cậu muốn đi đâu chơi?",
+     "before": "我想去北京。北京我",
+     "right": "一次也没去过",
+     "wrong": "一次没也去过",
+     "after": "。",
+     "py": "Wǒ xiǎng qù Běi jīng. Běi jīng wǒ yí cì yě méi qù guò.",
+     "vi": "Mình muốn đi Bắc Kinh. Mình chưa đến đó lần nào.",
+     "recast": "一次也没去过？那我们就去北京！",
+     "recastPy": "Yí cì yě méi qù guò? Nà wǒ men jiù qù Běi jīng!",
+     "phrases": [
+      [
+       "放假",
+       "nghỉ lễ, nghỉ học"
+      ],
+      [
+       "一次也没",
+       "chưa lần nào"
+      ]
+     ]
+    },
+    {
+     "point": "jishi",
+     "name": "Cho dù… cũng… 即使…也…",
+     "rule": "即使 A，(chủ ngữ) 也 B",
+     "say": "可是冬天的北京很冷啊，你不怕冷吗？",
+     "sayPy": "Kě shì dōng tiān de Běi jīng hěn lěng a, nǐ bú pà lěng ma?",
+     "sayVi": "Nhưng mùa đông Bắc Kinh lạnh lắm, cậu không sợ lạnh à?",
+     "before": "",
+     "right": "即使很冷",
+     "wrong": "如果即使很冷",
+     "after": "，我也想去。我还没见过雪呢！",
+     "py": "Jí shǐ hěn lěng, wǒ yě xiǎng qù. Wǒ hái méi jiàn guò xuě ne!",
+     "vi": "Dù lạnh mình cũng muốn đi. Mình còn chưa thấy tuyết bao giờ!",
+     "recast": "即使很冷也要去？你真勇敢！",
+     "recastPy": "Jí shǐ hěn lěng yě yào qù? Nǐ zhēn yǒng gǎn!",
+     "phrases": [
+      [
+       "怕冷",
+       "sợ lạnh"
+      ],
+      [
+       "还没见过",
+       "chưa từng thấy"
+      ]
+     ]
+    },
+    {
+     "point": "haishi",
+     "name": "Lựa chọn 还是 / 或者",
+     "rule": "A 还是 B？ · A 或者 B",
+     "say": "好，那多带几件衣服。坐飞机还是坐火车？",
+     "sayPy": "Hǎo, nà duō dài jǐ jiàn yī fu. Zuò fēi jī hái shi zuò huǒ chē?",
+     "sayVi": "Được, vậy mang thêm mấy bộ quần áo. Đi máy bay hay tàu hỏa?",
+     "before": "飞机票现在打折，",
+     "right": "坐飞机更快",
+     "wrong": "坐飞机更很快",
+     "after": "，我们坐飞机吧。",
+     "py": "Fēi jī piào xiàn zài dǎ zhé, zuò fēi jī gèng kuài, wǒ men zuò fēi jī ba.",
+     "vi": "Vé máy bay đang giảm giá, đi máy bay nhanh hơn, mình đi máy bay nhé.",
+     "recast": "坐飞机更快，也不太贵，好！",
+     "recastPy": "Zuò fēi jī gèng kuài, yě bú tài guì, hǎo!",
+     "phrases": [
+      [
+       "多带几件衣服",
+       "mang thêm mấy bộ quần áo"
+      ],
+      [
+       "飞机票",
+       "vé máy bay"
+      ]
+     ]
+    },
+    {
+     "point": "xianzai",
+     "name": "Trước… rồi… 先…再 / 然后…",
+     "rule": "先 + V1，再 / 然后 + V2",
+     "say": "到了北京，第一天去哪儿？",
+     "sayPy": "Dào le Běi jīng, dì yī tiān qù nǎr?",
+     "sayVi": "Đến Bắc Kinh, ngày đầu đi đâu?",
+     "before": "第一天",
+     "right": "先去长城，然后去吃烤鸭",
+     "wrong": "先然后去长城，去吃烤鸭",
+     "after": "，怎么样？",
+     "py": "Dì yī tiān xiān qù Cháng chéng, rán hòu qù chī kǎo yā, zěn me yàng?",
+     "vi": "Ngày đầu đi Vạn Lý Trường Thành trước, sau đó đi ăn vịt quay, được không?",
+     "recast": "先去长城，然后吃烤鸭，我喜欢！",
+     "recastPy": "Xiān qù Cháng chéng, rán hòu chī kǎo yā, wǒ xǐ huan!",
+     "phrases": [
+      [
+       "第一天",
+       "ngày đầu tiên"
+      ],
+      [
+       "怎么样",
+       "thế nào, được không"
+      ]
+     ]
+    },
+    {
+     "point": "lianzi",
+     "name": "Câu khiến 让 / 使 / 叫",
+     "rule": "A + 让 + B + V / tính từ",
+     "say": "听说长城很长，爬上去很累。",
+     "sayPy": "Tīng shuō Cháng chéng hěn cháng, pá shàng qù hěn lèi.",
+     "sayVi": "Nghe nói Trường Thành dài lắm, leo lên rất mệt.",
+     "before": "没关系，",
+     "right": "累了就让我帮你",
+     "wrong": "累了就我让帮你",
+     "after": "拿包。",
+     "py": "Méi guān xi, lèi le jiù ràng wǒ bāng nǐ ná bāo.",
+     "vi": "Không sao, mệt thì để mình cầm túi giúp cậu.",
+     "recast": "让你帮我拿包？你真好！",
+     "recastPy": "Ràng nǐ bāng wǒ ná bāo? Nǐ zhēn hǎo!",
+     "phrases": [
+      [
+       "爬上去",
+       "leo lên"
+      ],
+      [
+       "帮你拿包",
+       "cầm túi giúp cậu"
+      ]
+     ]
+    },
+    {
+     "point": "zhiyao",
+     "name": "Chỉ cần… là… 只要…就…",
+     "rule": "只要 A，(chủ ngữ) 就 B",
+     "say": "住的地方呢？我们先找宾馆吧。",
+     "sayPy": "Zhù de dì fāng ne? Wǒ men xiān zhǎo bīn guǎn ba.",
+     "sayVi": "Còn chỗ ở? Mình tìm khách sạn trước đi.",
+     "before": "好。",
+     "right": "只要干净就行",
+     "wrong": "只有干净就行",
+     "after": "，不用太贵的。",
+     "py": "Hǎo. Zhǐ yào gān jìng jiù xíng, bú yòng tài guì de.",
+     "vi": "Được. Chỉ cần sạch là được, không cần đắt quá.",
+     "recast": "只要干净就行，这样也能省钱。",
+     "recastPy": "Zhǐ yào gān jìng jiù xíng, zhè yàng yě néng shěng qián.",
+     "phrases": [
+      [
+       "…就行",
+       "là được"
+      ],
+      [
+       "不用",
+       "không cần"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "一次也没 + V + 过",
+     "use": "nhấn mạnh chưa lần nào",
+     "said": "北京我一次也没去过",
+     "more": "中国菜我一次也没吃过。",
+     "saidPy": "Běi jīng wǒ yí cì yě méi qù guò",
+     "morePy": "Zhōng guó cài wǒ yí cì yě méi chī guò."
+    },
+    {
+     "form": "即使…，也…",
+     "use": "dù thế nào vẫn làm",
+     "said": "即使很冷，我也想去",
+     "more": "即使很忙，我也每天学习。",
+     "saidPy": "Jí shǐ hěn lěng, wǒ yě xiǎng qù",
+     "morePy": "Jí shǐ hěn máng, wǒ yě měi tiān xué xí."
+    },
+    {
+     "form": "只要…就行",
+     "use": "nói điều kiện duy nhất",
+     "said": "只要干净就行",
+     "more": "你只要来就行，不用带礼物。",
+     "saidPy": "Zhǐ yào gān jìng jiù xíng",
+     "morePy": "Nǐ zhǐ yào lái jiù xíng, bú yòng dài lǐ wù."
+    }
+   ],
+   "end": "那我现在就上网看机票！",
+   "endVi": "Vậy mình lên mạng xem vé máy bay ngay đây!",
+   "endPy": "Nà wǒ xiàn zài jiù shàng wǎng kàn jī piào!",
+   "need": [
+    "h3-0111"
+   ]
+  },
+  {
+   "id": "muon-di-du-hoc",
+   "place": "class",
+   "title": "Nói chuyện du học",
+   "who": "王老师",
+   "about": "cô giáo tiếng Trung",
+   "intro": "Sau giờ học, 王老师 (cô Vương) hỏi bạn về dự định sau này.",
+   "turns": [
+    {
+     "point": "jiran",
+     "name": "Đã… thì… 既然…就…",
+     "rule": "既然 A，(chủ ngữ) 就 B",
+     "say": "你最近学得很努力。以后有什么计划？",
+     "sayPy": "Nǐ zuì jìn xué de hěn nǔ lì. Yǐ hòu yǒu shén me jì huà?",
+     "sayVi": "Dạo này em học chăm lắm. Sau này có kế hoạch gì?",
+     "before": "老师，我想去中国留学。",
+     "right": "既然选了汉语",
+     "wrong": "即使选了汉语",
+     "after": "，就要学好。",
+     "py": "Lǎo shī, wǒ xiǎng qù Zhōng guó liú xué. Jì rán xuǎn le Hàn yǔ, jiù yào xué hǎo.",
+     "vi": "Cô ơi, em muốn đi du học Trung Quốc. Đã chọn tiếng Trung thì phải học cho tốt.",
+     "recast": "说得好！既然选了，就要坚持。",
+     "recastPy": "Shuō de hǎo! Jì rán xuǎn le, jiù yào jiān chí.",
+     "phrases": [
+      [
+       "去中国留学",
+       "đi du học Trung Quốc"
+      ],
+      [
+       "学得很努力",
+       "học rất chăm"
+      ]
+     ]
+    },
+    {
+     "point": "muon-di-du-hoc-2",
+     "name": "Mục đích 为了",
+     "rule": "为了 + mục đích，S + V",
+     "say": "太好了！你为什么想去中国？",
+     "sayPy": "Tài hǎo le! Nǐ wèi shén me xiǎng qù Zhōng guó?",
+     "sayVi": "Tốt quá! Vì sao em muốn đi Trung Quốc?",
+     "before": "",
+     "right": "为了提高汉语水平",
+     "wrong": "因为提高汉语水平为了",
+     "after": "，也为了了解中国文化。",
+     "py": "Wèi le tí gāo Hàn yǔ shuǐ píng, yě wèi le liǎo jiě Zhōng guó wén huà.",
+     "vi": "Để nâng cao trình độ tiếng Trung, cũng để hiểu văn hóa Trung Quốc.",
+     "recast": "为了提高水平，也为了了解文化，真好。",
+     "recastPy": "Wèi le tí gāo shuǐ píng, yě wèi le liǎo jiě wén huà, zhēn hǎo.",
+     "phrases": [
+      [
+       "提高水平",
+       "nâng cao trình độ"
+      ],
+      [
+       "了解文化",
+       "hiểu về văn hóa"
+      ]
+     ]
+    },
+    {
+     "point": "zhiyao",
+     "name": "Chỉ cần… là… 只要…就…",
+     "rule": "只要 A，(chủ ngữ) 就 B",
+     "say": "你爸妈同意吗？",
+     "sayPy": "Nǐ bà mā tóng yì ma?",
+     "sayVi": "Bố mẹ em có đồng ý không?",
+     "before": "他们说，",
+     "right": "只要我自己愿意",
+     "wrong": "只要我愿意自己",
+     "after": "，他们就同意。",
+     "py": "Tā men shuō, zhǐ yào wǒ zì jǐ yuàn yì, tā men jiù tóng yì.",
+     "vi": "Bố mẹ nói, chỉ cần em tự muốn thì họ đồng ý.",
+     "recast": "只要你愿意，他们就同意，真好！",
+     "recastPy": "Zhǐ yào nǐ yuàn yì, tā men jiù tóng yì, zhēn hǎo!",
+     "phrases": [
+      [
+       "自己愿意",
+       "tự mình muốn"
+      ],
+      [
+       "同意",
+       "đồng ý"
+      ]
+     ]
+    },
+    {
+     "point": "nandao",
+     "name": "Chẳng lẽ 难道…吗",
+     "rule": "难道 + câu phủ định / khẳng định + 吗",
+     "say": "一个人在国外，你不担心吗？",
+     "sayPy": "Yí gè rén zài guó wài, nǐ bù dān xīn ma?",
+     "sayVi": "Một mình ở nước ngoài, em không lo à?",
+     "before": "有点儿担心。不过",
+     "right": "难道因为怕，就不去了吗",
+     "wrong": "难道因为怕，就不去了吧",
+     "after": "？",
+     "py": "Yǒu diǎnr dān xīn. Bú guò nán dào yīn wèi pà, jiù bú qù le ma?",
+     "vi": "Hơi lo ạ. Nhưng chẳng lẽ vì sợ mà không đi?",
+     "recast": "对，难道因为怕就不去了？要相信自己！",
+     "recastPy": "Duì, nán dào yīn wèi pà jiù bú qù le? Yào xiāng xìn zì jǐ!",
+     "phrases": [
+      [
+       "一个人",
+       "một mình"
+      ],
+      [
+       "在国外",
+       "ở nước ngoài"
+      ]
+     ]
+    },
+    {
+     "point": "jieguo",
+     "name": "Bổ ngữ kết quả",
+     "rule": "V + 完 / 好 / 到 / 见 / 懂 / 错 (+ O) + 了",
+     "say": "准备得怎么样了？",
+     "sayPy": "Zhǔn bèi de zěn me yàng le?",
+     "sayVi": "Em chuẩn bị đến đâu rồi?",
+     "before": "我已经",
+     "right": "选好了学校",
+     "wrong": "选学校好了",
+     "after": "，下个月还要参加考试。",
+     "py": "Wǒ yǐ jīng xuǎn hǎo le xué xiào, xià gè yuè hái yào cān jiā kǎo shì.",
+     "vi": "Em chọn được trường rồi, tháng sau còn phải thi.",
+     "recast": "选好了学校？那就认真准备考试吧。",
+     "recastPy": "Xuǎn hǎo le xué xiào? Nà jiù rèn zhēn zhǔn bèi kǎo shì ba.",
+     "phrases": [
+      [
+       "选好了",
+       "chọn xong rồi"
+      ],
+      [
+       "参加考试",
+       "dự thi"
+      ]
+     ]
+    },
+    {
+     "point": "jieci",
+     "name": "Giới từ 离 / 从…到 / 向 / 对 / 给",
+     "rule": "S + giới từ + O + V / tính từ",
+     "say": "有问题可以来问我。",
+     "sayPy": "Yǒu wèn tí kě yǐ lái wèn wǒ.",
+     "sayVi": "Có gì cứ đến hỏi cô.",
+     "before": "谢谢老师！您一直",
+     "right": "对我这么好",
+     "wrong": "这么好对我",
+     "after": "，我不会让您失望的。",
+     "py": "Xiè xie lǎo shī! Nín yì zhí duì wǒ zhè me hǎo, wǒ bú huì ràng nín shī wàng de.",
+     "vi": "Em cảm ơn cô! Cô luôn tốt với em như vậy, em sẽ không làm cô thất vọng.",
+     "recast": "老师对你好，是因为你很努力。",
+     "recastPy": "Lǎo shī duì nǐ hǎo, shì yīn wèi nǐ hěn nǔ lì.",
+     "phrases": [
+      [
+       "对我好",
+       "tốt với em"
+      ],
+      [
+       "让…失望",
+       "làm ai thất vọng"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "既然…，就…",
+     "use": "đã vậy thì…",
+     "said": "既然选了汉语，就要学好",
+     "more": "既然你累了，就早点儿睡吧。",
+     "saidPy": "Jì rán xuǎn le Hàn yǔ, jiù yào xué hǎo",
+     "morePy": "Jì rán nǐ lèi le, jiù zǎo diǎnr shuì ba."
+    },
+    {
+     "form": "为了…，…",
+     "use": "nêu mục đích",
+     "said": "为了提高汉语水平，也为了了解中国文化",
+     "more": "为了健康，我每天跑步。",
+     "saidPy": "Wèi le tí gāo Hàn yǔ shuǐ píng, yě wèi le liǎo jiě Zhōng guó wén huà",
+     "morePy": "Wèi le jiàn kāng, wǒ měi tiān pǎo bù."
+    },
+    {
+     "form": "不会让…的",
+     "use": "hứa sẽ không để xảy ra",
+     "said": "我不会让您失望的",
+     "more": "我不会让你等很久的。",
+     "saidPy": "Wǒ bú huì ràng nín shī wàng de",
+     "morePy": "Wǒ bú huì ràng nǐ děng hěn jiǔ de."
+    }
+   ],
+   "end": "加油！我相信你一定能成功！",
+   "endVi": "Cố lên! Cô tin nhất định em sẽ thành công!",
+   "endPy": "Jiā yóu! Wǒ xiāng xìn nǐ yí dìng néng chéng gōng!",
+   "need": [
+    "h3-0111"
+   ]
+  },
+  {
+   "id": "hieu-lam",
+   "place": "cafe",
+   "title": "Làm lành sau hiểu lầm",
+   "who": "小林",
+   "about": "bạn thân",
+   "intro": "Hôm qua bạn lỡ lời làm 小林 buồn. Bạn hẹn cô ấy ra quán cà phê để xin lỗi.",
+   "turns": [
+    {
+     "point": "jieci",
+     "name": "Giới từ 离 / 从…到 / 向 / 对 / 给",
+     "rule": "S + giới từ + O + V / tính từ",
+     "say": "你找我有什么事？",
+     "sayPy": "Nǐ zhǎo wǒ yǒu shén me shì?",
+     "sayVi": "Cậu tìm mình có việc gì?",
+     "before": "小林，我想",
+     "right": "跟你说对不起",
+     "wrong": "说对不起跟你",
+     "after": "。昨天我心情不好，说错话了。",
+     "py": "Xiǎo Lín, wǒ xiǎng gēn nǐ shuō duì bù qǐ. Zuó tiān wǒ xīn qíng bù hǎo, shuō cuò huà le.",
+     "vi": "小林, mình muốn xin lỗi cậu. Hôm qua mình không vui nên lỡ lời.",
+     "recast": "你是来跟我说对不起的啊。",
+     "recastPy": "Nǐ shì lái gēn wǒ shuō duì bù qǐ de a.",
+     "phrases": [
+      [
+       "心情不好",
+       "tâm trạng không tốt"
+      ],
+      [
+       "说错话",
+       "lỡ lời"
+      ]
+     ]
+    },
+    {
+     "point": "lianzi",
+     "name": "Câu khiến 让 / 使 / 叫",
+     "rule": "A + 让 + B + V / tính từ",
+     "say": "你昨天的话真的让我很伤心。",
+     "sayPy": "Nǐ zuó tiān de huà zhēn de ràng wǒ hěn shāng xīn.",
+     "sayVi": "Lời cậu hôm qua làm mình buồn thật đấy.",
+     "before": "我知道，",
+     "right": "让你伤心了",
+     "wrong": "让伤心你了",
+     "after": "，是我不对。你能原谅我吗？",
+     "py": "Wǒ zhī dào, ràng nǐ shāng xīn le, shì wǒ bú duì. Nǐ néng yuán liàng wǒ ma?",
+     "vi": "Mình biết, mình làm cậu buồn, là mình sai. Cậu tha lỗi cho mình được không?",
+     "recast": "你是让我伤心了，不过我也想听听你怎么说。",
+     "recastPy": "Nǐ shì ràng wǒ shāng xīn le, bú guò wǒ yě xiǎng tīng tīng nǐ zěn me shuō.",
+     "phrases": [
+      [
+       "是我不对",
+       "là mình sai"
+      ],
+      [
+       "原谅我",
+       "tha lỗi cho mình"
+      ]
+     ]
+    },
+    {
+     "point": "hieu-lam-3",
+     "name": "Cứ tưởng 以为",
+     "rule": "以为 + điều hóa ra không đúng",
+     "say": "你为什么说我不关心你？",
+     "sayPy": "Nǐ wèi shén me shuō wǒ bù guān xīn nǐ?",
+     "sayVi": "Sao cậu lại nói mình không quan tâm cậu?",
+     "before": "我给你打了三次电话，你都没接，",
+     "right": "我以为你生气了",
+     "wrong": "我认为你生气了吗",
+     "after": "。",
+     "py": "Wǒ gěi nǐ dǎ le sān cì diàn huà, nǐ dōu méi jiē, wǒ yǐ wéi nǐ shēng qì le.",
+     "vi": "Mình gọi cho cậu ba lần cậu đều không nghe, mình cứ tưởng cậu giận.",
+     "recast": "你以为我生气了？我那时候在开会！",
+     "recastPy": "Nǐ yǐ wéi wǒ shēng qì le? Wǒ nà shí hou zài kāi huì!",
+     "phrases": [
+      [
+       "没接电话",
+       "không nghe máy"
+      ],
+      [
+       "关心",
+       "quan tâm"
+      ]
+     ]
+    },
+    {
+     "point": "zhengzai",
+     "name": "Đang làm 正在…呢",
+     "rule": "S + 正在 (+ nơi chốn) + V + O (+ 呢)",
+     "say": "其实我在开会，手机没有声音。",
+     "sayPy": "Qí shí wǒ zài kāi huì, shǒu jī méi yǒu shēng yīn.",
+     "sayVi": "Thật ra lúc đó mình đang họp, điện thoại không có tiếng.",
+     "before": "原来是误会！我不知道",
+     "right": "你正在开会",
+     "wrong": "你开会正在",
+     "after": "，真不好意思。",
+     "py": "Yuán lái shì wù huì! Wǒ bù zhī dào nǐ zhèng zài kāi huì, zhēn bù hǎo yì si.",
+     "vi": "Hóa ra là hiểu lầm! Mình không biết cậu đang họp, ngại quá.",
+     "recast": "对，那时候我正在开会。",
+     "recastPy": "Duì, nà shí hou wǒ zhèng zài kāi huì.",
+     "phrases": [
+      [
+       "原来",
+       "hóa ra"
+      ],
+      [
+       "误会",
+       "hiểu lầm"
+      ]
+     ]
+    },
+    {
+     "point": "yijiu",
+     "name": "Vừa… là… 一…就…",
+     "rule": "一 + V1 + 就 + V2",
+     "say": "没事了。你的脾气啊，有时候太急。",
+     "sayPy": "Méi shì le. Nǐ de pí qi a, yǒu shí hou tài jí.",
+     "sayVi": "Không sao nữa rồi. Tính cậu ấy, nhiều lúc nóng quá.",
+     "before": "你说得对。我",
+     "right": "一着急就说错话",
+     "wrong": "就着急一说错话",
+     "after": "，以后我会改的。",
+     "py": "Nǐ shuō de duì. Wǒ yì zháo jí jiù shuō cuò huà, yǐ hòu wǒ huì gǎi de.",
+     "vi": "Cậu nói đúng. Mình cứ cuống lên là lỡ lời, sau này mình sẽ sửa.",
+     "recast": "一着急就说错话，我也有这样的时候。",
+     "recastPy": "Yì zháo jí jiù shuō cuò huà, wǒ yě yǒu zhè yàng de shí hou.",
+     "phrases": [
+      [
+       "脾气",
+       "tính nết"
+      ],
+      [
+       "我会改的",
+       "mình sẽ sửa"
+      ]
+     ]
+    },
+    {
+     "point": "duoshao",
+     "name": "Nên nhiều, nên ít 多 / 少 + V",
+     "rule": "(应该 / 要) + 多 / 少 + V + O",
+     "say": "我们是好朋友，有话就说，好吗？",
+     "sayPy": "Wǒ men shì hǎo péng you, yǒu huà jiù shuō, hǎo ma?",
+     "sayVi": "Mình là bạn thân, có gì cứ nói, được không?",
+     "before": "好！以后我们",
+     "right": "多聊天，少生气",
+     "wrong": "多聊天，生气少",
+     "after": "。今天的咖啡我请客！",
+     "py": "Hǎo! Yǐ hòu wǒ men duō liáo tiān, shǎo shēng qì. Jīn tiān de kā fēi wǒ qǐng kè!",
+     "vi": "Được! Sau này mình nói chuyện nhiều hơn, giận dỗi ít thôi. Hôm nay mình mời cà phê!",
+     "recast": "多聊天，少生气，这句话真好！",
+     "recastPy": "Duō liáo tiān, shǎo shēng qì, zhè jù huà zhēn hǎo!",
+     "phrases": [
+      [
+       "我请客",
+       "mình mời"
+      ],
+      [
+       "聊天",
+       "trò chuyện"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "我想跟你说…",
+     "use": "mở đầu một chuyện khó nói",
+     "said": "我想跟你说对不起",
+     "more": "我想跟你说一件重要的事。",
+     "saidPy": "Wǒ xiǎng gēn nǐ shuō duì bù qǐ",
+     "morePy": "Wǒ xiǎng gēn nǐ shuō yí jiàn zhòng yào de shì."
+    },
+    {
+     "form": "我以为…",
+     "use": "nói điều mình đã hiểu lầm",
+     "said": "我以为你生气了",
+     "more": "我以为今天是星期六。",
+     "saidPy": "Wǒ yǐ wéi nǐ shēng qì le",
+     "morePy": "Wǒ yǐ wéi jīn tiān shì xīng qī liù."
+    },
+    {
+     "form": "是我不对，你能原谅我吗？",
+     "use": "xin lỗi chân thành",
+     "said": "是我不对",
+     "more": "是我不对，我来晚了。",
+     "saidPy": "Shì wǒ bú duì",
+     "morePy": "Shì wǒ bú duì, wǒ lái wǎn le."
+    }
+   ],
+   "end": "那我要一块最大的蛋糕！",
+   "endVi": "Vậy mình lấy miếng bánh to nhất!",
+   "endPy": "Nà wǒ yào yí kuài zuì dà de dàn gāo!",
+   "need": [
+    "h3-0065",
+    "h4-0022",
+    "h4-0032",
+    "h4-0035",
+    "h4-0044",
+    "h4-0045"
+   ]
+  },
+  {
+   "id": "don-nha",
+   "place": "home",
+   "title": "Dọn nhà đón khách",
+   "who": "小明",
+   "about": "bạn cùng phòng",
+   "intro": "Chiều nay bố mẹ 小明 đến chơi mà nhà vẫn bừa bộn.",
+   "turns": [
+    {
+     "point": "ba",
+     "name": "Câu chữ 把",
+     "rule": "S + 把 + O + V + phần kết quả",
+     "say": "我爸妈下午就来了，房间这么乱，怎么办？",
+     "sayPy": "Wǒ bà mā xià wǔ jiù lái le, fáng jiān zhè me luàn, zěn me bàn?",
+     "sayVi": "Chiều nay bố mẹ mình đến rồi mà phòng bừa thế này, làm sao đây?",
+     "before": "别急！我们",
+     "right": "先把客厅收拾一下",
+     "wrong": "先收拾把客厅一下",
+     "after": "，再整理你的房间。",
+     "py": "Bié jí! Wǒ men xiān bǎ kè tīng shōu shi yí xià, zài zhěng lǐ nǐ de fáng jiān.",
+     "vi": "Đừng cuống! Mình dọn phòng khách trước, rồi xếp lại phòng cậu.",
+     "recast": "好，先把客厅收拾一下！",
+     "recastPy": "Hǎo, xiān bǎ kè tīng shōu shi yí xià!",
+     "phrases": [
+      [
+       "收拾客厅",
+       "dọn phòng khách"
+      ],
+      [
+       "别急",
+       "đừng cuống"
+      ]
+     ]
+    },
+    {
+     "point": "quxiang",
+     "name": "Bổ ngữ xu hướng",
+     "rule": "V + 来 / 去；V + 出来 / 起来 / 进去…",
+     "say": "垃圾太多了，我都不知道从哪儿开始。",
+     "sayPy": "Lā jī tài duō le, wǒ dōu bù zhī dào cóng nǎr kāi shǐ.",
+     "sayVi": "Nhiều rác quá, mình chẳng biết bắt đầu từ đâu.",
+     "before": "你把垃圾放进袋子里，我",
+     "right": "拿出去扔",
+     "wrong": "出去拿扔",
+     "after": "。",
+     "py": "Nǐ bǎ lā jī fàng jìn dài zi lǐ, wǒ ná chū qù rēng.",
+     "vi": "Cậu cho rác vào túi, mình mang ra ngoài vứt.",
+     "recast": "你拿出去扔？太好了，谢谢！",
+     "recastPy": "Nǐ ná chū qù rēng? Tài hǎo le, xiè xie!",
+     "phrases": [
+      [
+       "扔垃圾",
+       "vứt rác"
+      ],
+      [
+       "袋子",
+       "túi"
+      ]
+     ]
+    },
+    {
+     "point": "yibian",
+     "name": "Vừa… vừa… 一边…一边…",
+     "rule": "一边 + V1，一边 + V2",
+     "say": "好。沙发上的衣服呢？",
+     "sayPy": "Hǎo. Shā fā shàng de yī fu ne?",
+     "sayVi": "Được. Còn quần áo trên sofa?",
+     "before": "那些是你的！你",
+     "right": "一边听音乐一边整理",
+     "wrong": "听音乐一边整理一边",
+     "after": "，就不会觉得累了。",
+     "py": "Nà xiē shì nǐ de! Nǐ yì biān tīng yīn yuè yì biān zhěng lǐ, jiù bú huì jué de lèi le.",
+     "vi": "Chỗ đó là của cậu! Cậu vừa nghe nhạc vừa xếp thì sẽ không thấy mệt.",
+     "recast": "一边听音乐一边整理，好办法！",
+     "recastPy": "Yì biān tīng yīn yuè yì biān zhěng lǐ, hǎo bàn fǎ!",
+     "phrases": [
+      [
+       "整理衣服",
+       "xếp quần áo"
+      ],
+      [
+       "就不会",
+       "sẽ không"
+      ]
+     ]
+    },
+    {
+     "point": "jieguo",
+     "name": "Bổ ngữ kết quả",
+     "rule": "V + 完 / 好 / 到 / 见 / 懂 / 错 (+ O) + 了",
+     "say": "我这边好了！你那边呢？",
+     "sayPy": "Wǒ zhè biān hǎo le! Nǐ nà biān ne?",
+     "sayVi": "Bên mình xong rồi! Bên cậu sao?",
+     "before": "",
+     "right": "桌子擦干净了",
+     "wrong": "桌子干净擦了",
+     "after": "，地也扫完了。窗户打开一会儿吧。",
+     "py": "Zhuō zi cā gān jìng le, de yě sǎo wán le. Chuāng hu dǎ kāi yí huìr ba.",
+     "vi": "Bàn lau sạch rồi, nhà cũng quét xong. Mở cửa sổ một lúc đi.",
+     "recast": "擦干净了？真快！我来开窗户。",
+     "recastPy": "Cā gān jìng le? Zhēn kuài! Wǒ lái kāi chuāng hu.",
+     "phrases": [
+      [
+       "擦干净",
+       "lau sạch"
+      ],
+      [
+       "打开",
+       "mở ra"
+      ]
+     ]
+    },
+    {
+     "point": "zhe",
+     "name": "Trạng thái kéo dài 着",
+     "rule": "V + 着；nơi chốn + V + 着 + vật / người",
+     "say": "客厅里还少点儿什么。",
+     "sayPy": "Kè tīng lǐ hái shǎo diǎnr shén me.",
+     "sayVi": "Phòng khách vẫn thiếu cái gì đó.",
+     "before": "我有一张画儿，",
+     "right": "挂在沙发上边",
+     "wrong": "在沙发上边挂着在",
+     "after": "，客人来了就能看见。",
+     "py": "Wǒ yǒu yì zhāng huàr, guà zài shā fā shàng bian, kè rén lái le jiù néng kàn jiàn.",
+     "vi": "Mình có một bức tranh, treo phía trên sofa, khách đến là thấy ngay.",
+     "recast": "挂在沙发上边？好，你去拿吧。",
+     "recastPy": "Guà zài shā fā shàng bian? Hǎo, nǐ qù ná ba.",
+     "phrases": [
+      [
+       "一张画儿",
+       "một bức tranh"
+      ],
+      [
+       "挂",
+       "treo"
+      ]
+     ]
+    },
+    {
+     "point": "shiliang",
+     "name": "Bổ ngữ thời lượng",
+     "rule": "S + V + 了 + bao lâu (+ 的) + O",
+     "say": "哇，像新房子一样！我们一共收拾了多久？",
+     "sayPy": "Wā, xiàng xīn fáng zi yí yàng! Wǒ men yí gòng shōu shi le duō jiǔ?",
+     "sayVi": "Ôi, như nhà mới! Mình dọn tổng cộng bao lâu thế?",
+     "before": "",
+     "right": "收拾了两个小时",
+     "wrong": "两个小时收拾了",
+     "after": "。太累了，该休息一下了！",
+     "py": "Shōu shi le liǎng gè xiǎo shí. Tài lèi le, gāi xiū xi yí xià le!",
+     "vi": "Dọn hai tiếng đấy. Mệt quá, phải nghỉ một chút thôi!",
+     "recast": "收拾了两个小时？真的辛苦你了！",
+     "recastPy": "Shōu shi le liǎng gè xiǎo shí? Zhēn de xīn kǔ nǐ le!",
+     "phrases": [
+      [
+       "像…一样",
+       "giống như…"
+      ],
+      [
+       "该…了",
+       "đến lúc phải…"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "先把…，再…",
+     "use": "sắp thứ tự việc nhà",
+     "said": "我们先把客厅收拾一下，再整理你的房间",
+     "more": "先把作业写完，再玩儿游戏。",
+     "saidPy": "Wǒ men xiān bǎ kè tīng shōu shi yí xià, zài zhěng lǐ nǐ de fáng jiān",
+     "morePy": "Xiān bǎ zuò yè xiě wán, zài wánr yóu xì."
+    },
+    {
+     "form": "该…了",
+     "use": "đến lúc phải làm gì",
+     "said": "该休息一下了",
+     "more": "十一点了，该睡觉了。",
+     "saidPy": "Gāi xiū xi yí xià le",
+     "morePy": "Shí yī diǎn le, gāi shuì jiào le."
+    },
+    {
+     "form": "V + 干净 / 完 / 好",
+     "use": "làm xong, có kết quả",
+     "said": "桌子擦干净了",
+     "more": "衣服洗干净了。",
+     "saidPy": "Zhuō zi cā gān jìng le",
+     "morePy": "Yī fu xǐ gān jìng le."
+    }
+   ],
+   "end": "谢谢你！晚上我妈妈做饭，你一定要来吃。",
+   "endVi": "Cảm ơn cậu! Tối mẹ mình nấu, cậu nhất định phải sang ăn.",
+   "endPy": "Xiè xie nǐ! Wǎn shang wǒ mā ma zuò fàn, nǐ yí dìng yào lái chī.",
+   "need": [
+    "h3-0123",
+    "h4-0051",
+    "h4-0055",
+    "h4-0056",
+    "h4-0057",
+    "h4-0061",
+    "h4-0062",
+    "h4-0063"
+   ]
+  },
+  {
+   "id": "mua-hang-mang",
+   "place": "home",
+   "title": "Mua hàng trên mạng",
+   "who": "小美",
+   "about": "bạn cùng phòng",
+   "intro": "小美 lại nhận được một đống đồ mua trên mạng.",
+   "turns": [
+    {
+     "point": "yijiu",
+     "name": "Vừa… là… 一…就…",
+     "rule": "一 + V1 + 就 + V2",
+     "say": "我的快递到了！你猜我买了什么？",
+     "sayPy": "Wǒ de kuài dì dào le! Nǐ cāi wǒ mǎi le shén me?",
+     "sayVi": "Hàng của mình đến rồi! Đoán xem mình mua gì?",
+     "before": "又是衣服吧？你",
+     "right": "一看到打折就想买",
+     "wrong": "看到打折一就想买",
+     "after": "。",
+     "py": "Yòu shì yī fu ba? Nǐ yí kàn dào dǎ zhé jiù xiǎng mǎi.",
+     "vi": "Lại quần áo chứ gì? Cậu cứ thấy giảm giá là muốn mua.",
+     "recast": "哈哈，我一看到打折就想买，你太了解我了！",
+     "recastPy": "Hā hā, wǒ yí kàn dào dǎ zhé jiù xiǎng mǎi, nǐ tài liǎo jiě wǒ le!",
+     "phrases": [
+      [
+       "快递",
+       "hàng chuyển phát"
+      ],
+      [
+       "你猜",
+       "đoán xem"
+      ]
+     ]
+    },
+    {
+     "point": "bei",
+     "name": "Câu bị động 被",
+     "rule": "S (chịu tác động) + 被 + (người làm) + V + kết quả",
+     "say": "这次是三件毛衣，降价了，才一百块！",
+     "sayPy": "Zhè cì shì sān jiàn máo yī, jiàng jià le, cái yì bǎi kuài!",
+     "sayVi": "Lần này là ba cái áo len, giảm giá, có 100 tệ thôi!",
+     "before": "你啊，",
+     "right": "又被便宜骗了",
+     "wrong": "又便宜被骗了",
+     "after": "。你穿得了这么多吗？",
+     "py": "Nǐ a, yòu bèi pián yi piàn le. Nǐ chuān dé le zhè me duō ma?",
+     "vi": "Cậu này, lại bị hàng rẻ lừa rồi. Cậu mặc hết được ngần ấy à?",
+     "recast": "哪里被骗了？质量真的很好！",
+     "recastPy": "Nǎ lǐ bèi piàn le? Zhì liàng zhēn de hěn hǎo!",
+     "phrases": [
+      [
+       "降价",
+       "giảm giá"
+      ],
+      [
+       "才一百块",
+       "chỉ có 100 tệ"
+      ]
+     ]
+    },
+    {
+     "point": "jinguan",
+     "name": "Mặc dù 尽管…还是 / 但是…",
+     "rule": "尽管 A，(chủ ngữ) 还是 B",
+     "say": "你看，颜色也很漂亮吧？",
+     "sayPy": "Nǐ kàn, yán sè yě hěn piào liang ba?",
+     "sayVi": "Cậu xem, màu cũng đẹp chứ?",
+     "before": "是不错。不过",
+     "right": "尽管很便宜",
+     "wrong": "既然很便宜",
+     "after": "，不需要的东西还是别买。",
+     "py": "Shì bú cuò. Bú guò jǐn guǎn hěn pián yi, bù xū yào de dōng xi hái shi bié mǎi.",
+     "vi": "Cũng đẹp. Nhưng dù rẻ thì đồ không cần vẫn đừng nên mua.",
+     "recast": "你说得对，尽管便宜，也是钱啊。",
+     "recastPy": "Nǐ shuō de duì, jǐn guǎn pián yi, yě shì qián a.",
+     "phrases": [
+      [
+       "不需要的东西",
+       "đồ không cần"
+      ],
+      [
+       "还是别买",
+       "tốt hơn là đừng mua"
+      ]
+     ]
+    },
+    {
+     "point": "fouze",
+     "name": "Nếu không thì… 否则",
+     "rule": "A，否则 B",
+     "say": "好吧，那你说我应该怎么办？",
+     "sayPy": "Hǎo ba, nà nǐ shuō wǒ yīng gāi zěn me bàn?",
+     "sayVi": "Thôi được, vậy theo cậu mình nên làm gì?",
+     "before": "买以前先想一天，",
+     "right": "否则太浪费了",
+     "wrong": "即使太浪费了",
+     "after": "。",
+     "py": "Mǎi yǐ qián xiān xiǎng yì tiān, fǒu zé tài làng fèi le.",
+     "vi": "Trước khi mua hãy nghĩ một ngày, nếu không thì lãng phí lắm.",
+     "recast": "先想一天，否则会浪费，这个办法不错。",
+     "recastPy": "Xiān xiǎng yì tiān, fǒu zé huì làng fèi, zhè ge bàn fǎ bú cuò.",
+     "phrases": [
+      [
+       "怎么办",
+       "làm thế nào"
+      ],
+      [
+       "浪费",
+       "lãng phí"
+      ]
+     ]
+    },
+    {
+     "point": "zhide",
+     "name": "Đáng 值得",
+     "rule": "A + 值得 + (ai) + V",
+     "say": "那什么东西值得买呢？",
+     "sayPy": "Nà shén me dōng xi zhí dé mǎi ne?",
+     "sayVi": "Vậy thứ gì mới đáng mua?",
+     "before": "我觉得，",
+     "right": "每天都用的东西最值得买",
+     "wrong": "每天都用的东西最买值得",
+     "after": "，比如一双好鞋。",
+     "py": "Wǒ jué de, měi tiān dōu yòng de dōng xi zuì zhí dé mǎi, bǐ rú yì shuāng hǎo xié.",
+     "vi": "Mình thấy đồ ngày nào cũng dùng là đáng mua nhất, ví dụ một đôi giày tốt.",
+     "recast": "有道理，每天都用的才值得买。",
+     "recastPy": "Yǒu dào lǐ, měi tiān dōu yòng de cái zhí dé mǎi.",
+     "phrases": [
+      [
+       "比如",
+       "ví dụ"
+      ],
+      [
+       "一双鞋",
+       "một đôi giày"
+      ]
+     ]
+    },
+    {
+     "point": "haishi",
+     "name": "Lựa chọn 还是 / 或者",
+     "rule": "A 还是 B？ · A 或者 B",
+     "say": "对啊！我真的需要一双鞋，再看一会儿手机……",
+     "sayPy": "Duì a! Wǒ zhēn de xū yào yì shuāng xié, zài kàn yí huìr shǒu jī……",
+     "sayVi": "Đúng nhỉ! Mình cần một đôi giày thật, xem điện thoại thêm chút…",
+     "before": "别看了！",
+     "right": "你是想买鞋还是想玩儿手机",
+     "wrong": "你是想买鞋或者想玩儿手机",
+     "after": "？",
+     "py": "Bié kàn le! Nǐ shì xiǎng mǎi xié hái shi xiǎng wánr shǒu jī?",
+     "vi": "Đừng xem nữa! Cậu muốn mua giày hay muốn nghịch điện thoại đấy?",
+     "recast": "哈哈，还是先吃饭吧！",
+     "recastPy": "Hā hā, hái shi xiān chī fàn ba!",
+     "phrases": [
+      [
+       "别看了",
+       "đừng xem nữa"
+      ],
+      [
+       "玩儿手机",
+       "nghịch điện thoại"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "一…就想…",
+     "use": "nói thói quen khó bỏ",
+     "said": "你一看到打折就想买",
+     "more": "我一看到蛋糕就想吃。",
+     "saidPy": "Nǐ yí kàn dào dǎ zhé jiù xiǎng mǎi",
+     "morePy": "Wǒ yí kàn dào dàn gāo jiù xiǎng chī."
+    },
+    {
+     "form": "值得 + V",
+     "use": "nói cái gì đáng làm",
+     "said": "每天都用的东西最值得买",
+     "more": "这本书很值得看。",
+     "saidPy": "Měi tiān dōu yòng de dōng xi zuì zhí dé mǎi",
+     "morePy": "Zhè běn shū hěn zhí dé kàn."
+    },
+    {
+     "form": "…，否则…",
+     "use": "cảnh báo điều sẽ xảy ra",
+     "said": "买以前先想一天，否则太浪费了",
+     "more": "快走吧，否则会迟到的。",
+     "saidPy": "Mǎi yǐ qián xiān xiǎng yì tiān, fǒu zé tài làng fèi le",
+     "morePy": "Kuài zǒu ba, fǒu zé huì chí dào de."
+    }
+   ],
+   "end": "好吧，好吧，我听你的，今天不买了！",
+   "endVi": "Được được, nghe cậu, hôm nay không mua nữa!",
+   "endPy": "Hǎo ba, hǎo ba, wǒ tīng nǐ de, jīn tiān bù mǎi le!",
+   "need": [
+    "h4-0118",
+    "h4-0120",
+    "h4-0128",
+    "h4-0132",
+    "h4-0141"
+   ]
+  },
+  {
+   "id": "ky-nghi-he",
+   "place": "friends",
+   "title": "Kể chuyện kỳ nghỉ",
+   "who": "大卫",
+   "about": "bạn học",
+   "intro": "Hết hè, bạn và 大卫 ngồi kể cho nhau nghe chuyện đi chơi.",
+   "turns": [
+    {
+     "point": "shide",
+     "name": "Nhấn mạnh 是…的",
+     "rule": "S + 是 + thời gian / nơi / cách / người + V + 的",
+     "say": "暑假过得怎么样？听说你去旅游了。",
+     "sayPy": "Shǔ jià guò de zěn me yàng? Tīng shuō nǐ qù lǚ yóu le.",
+     "sayVi": "Nghỉ hè thế nào? Nghe nói cậu đi du lịch.",
+     "before": "过得很愉快！",
+     "right": "我是跟家人一起去的",
+     "wrong": "我是去跟家人一起的",
+     "after": "，去了一个海边的小城市。",
+     "py": "Guò de hěn yú kuài! Wǒ shì gēn jiā rén yì qǐ qù de, qù le yí gè hǎi biān de xiǎo chéng shì.",
+     "vi": "Vui lắm! Mình đi cùng gia đình, đến một thành phố nhỏ ven biển.",
+     "recast": "是跟家人一起去的啊，真幸福！",
+     "recastPy": "Shì gēn jiā rén yì qǐ qù de a, zhēn xìng fú!",
+     "phrases": [
+      [
+       "过得很愉快",
+       "trải qua rất vui"
+      ],
+      [
+       "海边",
+       "bờ biển"
+      ]
+     ]
+    },
+    {
+     "point": "dingngu",
+     "name": "Định ngữ dài với 的",
+     "rule": "(cụm bổ nghĩa) + 的 + danh từ",
+     "say": "那儿的风景怎么样？",
+     "sayPy": "Nàr de fēng jǐng zěn me yàng?",
+     "sayVi": "Phong cảnh ở đó thế nào?",
+     "before": "美极了！那是",
+     "right": "我见过的最漂亮的海",
+     "wrong": "最漂亮的海我见过的",
+     "after": "。早上可以在海边看太阳出来。",
+     "py": "Měi jí le! Nà shì wǒ jiàn guò de zuì piào liang de hǎi. Zǎo shang kě yǐ zài hǎi biān kàn tài yáng chū lái.",
+     "vi": "Đẹp tuyệt! Đó là biển đẹp nhất mình từng thấy. Buổi sáng có thể ngắm mặt trời mọc bên bờ biển.",
+     "recast": "你见过的最漂亮的海？我也想去看看！",
+     "recastPy": "Nǐ jiàn guò de zuì piào liang de hǎi? Wǒ yě xiǎng qù kàn kan!",
+     "phrases": [
+      [
+       "美极了",
+       "đẹp tuyệt"
+      ],
+      [
+       "风景",
+       "phong cảnh"
+      ]
+     ]
+    },
+    {
+     "point": "budan",
+     "name": "Không những… mà còn… 不但…而且…",
+     "rule": "不但 / 不仅 A，而且 B",
+     "say": "你们住在哪儿？贵不贵？",
+     "sayPy": "Nǐ men zhù zài nǎr? Guì bu guì?",
+     "sayVi": "Nhà cậu ở đâu? Có đắt không?",
+     "before": "住在海边的旅馆。",
+     "right": "不但不贵，而且早餐免费",
+     "wrong": "不但不贵，但是早餐免费",
+     "after": "。",
+     "py": "Zhù zài hǎi biān de lǚ guǎn. Bú dàn bú guì, ér qiě zǎo cān miǎn fèi.",
+     "vi": "Ở khách sạn nhỏ ven biển. Không những không đắt mà bữa sáng còn miễn phí.",
+     "recast": "不但不贵，而且早餐免费？太好了！",
+     "recastPy": "Bú dàn bú guì, ér qiě zǎo cān miǎn fèi? Tài hǎo le!",
+     "phrases": [
+      [
+       "贵不贵",
+       "có đắt không"
+      ],
+      [
+       "免费",
+       "miễn phí"
+      ]
+     ]
+    },
+    {
+     "point": "chule",
+     "name": "Ngoài… ra 除了…以外",
+     "rule": "除了 A 以外，都 B / 还 B",
+     "say": "除了看海，你们还玩儿了什么？",
+     "sayPy": "Chú le kàn hǎi, nǐ men hái wánr le shén me?",
+     "sayVi": "Ngoài ngắm biển, cả nhà còn chơi gì?",
+     "before": "",
+     "right": "除了游泳，还去了几个景点",
+     "wrong": "除了游泳，都去了几个景点",
+     "after": "。我拍了很多照片，你看！",
+     "py": "Chú le yóu yǒng, hái qù le jǐ gè jǐng diǎn. Wǒ pāi le hěn duō zhào piàn, nǐ kàn!",
+     "vi": "Ngoài bơi, còn đi mấy điểm tham quan. Mình chụp nhiều ảnh lắm, cậu xem này!",
+     "recast": "还去了景点啊，照片拍得真好！",
+     "recastPy": "Hái qù le jǐng diǎn a, zhào piàn pāi de zhēn hǎo!",
+     "phrases": [
+      [
+       "景点",
+       "điểm tham quan"
+      ],
+      [
+       "拍照片",
+       "chụp ảnh"
+      ]
+     ]
+    },
+    {
+     "point": "que",
+     "name": "Lại, thế mà 却",
+     "rule": "A，(chủ ngữ) + 却 + V / tính từ",
+     "say": "这张照片里，你怎么在哭啊？",
+     "sayPy": "Zhè zhāng zhào piàn lǐ, nǐ zěn me zài kū a?",
+     "sayVi": "Trong tấm ảnh này sao cậu lại khóc thế?",
+     "before": "哈哈，那天我丢了钱包，",
+     "right": "大家都很着急，我弟弟却在笑",
+     "wrong": "大家都很着急，却我弟弟在笑",
+     "after": "！",
+     "py": "Hā hā, nà tiān wǒ diū le qián bāo, dà jiā dōu hěn zháo jí, wǒ dì di què zài xiào!",
+     "vi": "Haha, hôm đó mình mất ví, mọi người đều cuống, thế mà em trai mình lại cười!",
+     "recast": "大家那么着急，他却在笑？哈哈！",
+     "recastPy": "Dà jiā nà me zháo jí, tā què zài xiào? Hā hā!",
+     "phrases": [
+      [
+       "丢了钱包",
+       "mất ví"
+      ],
+      [
+       "着急",
+       "sốt ruột, cuống"
+      ]
+     ]
+    },
+    {
+     "point": "jieguo",
+     "name": "Bổ ngữ kết quả",
+     "rule": "V + 完 / 好 / 到 / 见 / 懂 / 错 (+ O) + 了",
+     "say": "后来找到了吗？",
+     "sayPy": "Hòu lái zhǎo dào le ma?",
+     "sayVi": "Sau đó có tìm thấy không?",
+     "before": "",
+     "right": "找到了",
+     "wrong": "找着到了",
+     "after": "！钱包就在我弟弟的包里。这次旅行真难忘！",
+     "py": "Zhǎo dào le! Qián bāo jiù zài wǒ dì di de bāo lǐ. Zhè cì lǚ xíng zhēn nán wàng!",
+     "vi": "Tìm thấy rồi! Ví ở ngay trong túi em trai mình. Chuyến đi này đúng là khó quên!",
+     "recast": "找到了就好！原来在你弟弟那儿！",
+     "recastPy": "Zhǎo dào le jiù hǎo! Yuán lái zài nǐ dì di nàr!",
+     "phrases": [
+      [
+       "后来",
+       "sau đó"
+      ],
+      [
+       "难忘",
+       "khó quên"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "…过得怎么样？ / 过得很…",
+     "use": "hỏi và kể một khoảng thời gian",
+     "said": "过得很愉快",
+     "more": "这个周末你过得怎么样？",
+     "saidPy": "Guò de hěn yú kuài",
+     "morePy": "Zhè ge zhōu mò nǐ guò de zěn me yàng?"
+    },
+    {
+     "form": "我 + V + 过的最…的",
+     "use": "nói điều nhất từng trải qua",
+     "said": "那是我见过的最漂亮的海",
+     "more": "这是我吃过的最好吃的面条。",
+     "saidPy": "Nà shì wǒ jiàn guò de zuì piào liang de hǎi",
+     "morePy": "Zhè shì wǒ chī guò de zuì hǎo chī de miàn tiáo."
+    },
+    {
+     "form": "除了…，还…",
+     "use": "kể thêm việc đã làm",
+     "said": "除了游泳，还去了几个景点",
+     "more": "除了看书，我还喜欢听音乐。",
+     "saidPy": "Chú le yóu yǒng, hái qù le jǐ gè jǐng diǎn",
+     "morePy": "Chú le kàn shū, wǒ hái xǐ huan tīng yīn yuè."
+    }
+   ],
+   "end": "太有意思了！明年暑假我们一起去吧！",
+   "endVi": "Vui quá! Hè năm sau mình đi cùng nhau nhé!",
+   "endPy": "Tài yǒu yì si le! Míng nián shǔ jià wǒ men yì qǐ qù ba!",
+   "need": [
+    "h4-0033",
+    "h4-0181",
+    "h4-0184",
+    "h4-0188",
+    "h4-0189",
+    "h4-0191",
+    "h4-0196"
+   ]
+  },
+  {
+   "id": "den-muon",
+   "place": "cafe",
+   "title": "Đến muộn buổi hẹn",
+   "who": "小明",
+   "about": "bạn thân",
+   "intro": "Bạn hẹn 小明 lúc ba giờ, nhưng ba rưỡi mới tới quán.",
+   "turns": [
+    {
+     "point": "jiucai",
+     "name": "Sớm 就, muộn 才",
+     "rule": "S + thời gian + 就 / 才 + V",
+     "say": "你终于来了！我们不是约好三点吗？",
+     "sayPy": "Nǐ zhōng yú lái le! Wǒ men bú shì yuē hǎo sān diǎn ma?",
+     "sayVi": "Cuối cùng cậu cũng đến! Mình hẹn ba giờ cơ mà?",
+     "before": "对不起，对不起！我两点就出门了，可是",
+     "right": "三点半才到",
+     "wrong": "三点半就到",
+     "after": "。",
+     "py": "Duì bù qǐ, duì bù qǐ! Wǒ liǎng diǎn jiù chū mén le, kě shì sān diǎn bàn cái dào.",
+     "vi": "Xin lỗi, xin lỗi! Hai giờ mình đã ra khỏi nhà mà ba rưỡi mới tới.",
+     "recast": "两点出门，三点半才到？路上怎么了？",
+     "recastPy": "Liǎng diǎn chū mén, sān diǎn bàn cái dào? Lù shang zěn me le?",
+     "phrases": [
+      [
+       "约好",
+       "hẹn nhau rồi"
+      ],
+      [
+       "终于",
+       "cuối cùng"
+      ]
+     ]
+    },
+    {
+     "point": "budebu",
+     "name": "Đành phải 不得不",
+     "rule": "S + 不得不 + V",
+     "say": "路上堵车了吗？",
+     "sayPy": "Lù shang dǔ chē le ma?",
+     "sayVi": "Đường tắc à?",
+     "before": "堵得厉害。公共汽车一动也不动，我",
+     "right": "不得不下车走路",
+     "wrong": "得不下车走路",
+     "after": "。",
+     "py": "Dǔ de lì hai. Gōng gòng qì chē yí dòng yě bú dòng, wǒ bù dé bú xià chē zǒu lù.",
+     "vi": "Tắc kinh khủng. Xe buýt không nhúc nhích, mình đành phải xuống xe đi bộ.",
+     "recast": "不得不走路啊？那你一定累坏了。",
+     "recastPy": "Bù dé bù zǒu lù a? Nà nǐ yí dìng lèi huài le.",
+     "phrases": [
+      [
+       "堵得厉害",
+       "tắc ghê lắm"
+      ],
+      [
+       "不得不",
+       "đành phải"
+      ]
+     ]
+    },
+    {
+     "point": "yiye",
+     "name": "Một… cũng không 一…也 / 都 + 不 / 没",
+     "rule": "S + 一 + lượng từ + (danh từ) + 也 / 都 + 不 / 没 + V",
+     "say": "那你怎么不给我打电话？",
+     "sayPy": "Nà nǐ zěn me bù gěi wǒ dǎ diàn huà?",
+     "sayVi": "Thế sao không gọi cho mình?",
+     "before": "我的手机没电了，",
+     "right": "一个电话也打不了",
+     "wrong": "也一个电话打不了",
+     "after": "。我差点儿就回家了！",
+     "py": "Wǒ de shǒu jī méi diàn le, yí gè diàn huà yě dǎ bù liǎo. Wǒ chà diǎnr jiù huí jiā le!",
+     "vi": "Điện thoại mình hết pin, chẳng gọi được cuộc nào. Suýt nữa mình quay về rồi!",
+     "recast": "一个电话也打不了，所以我找不到你。",
+     "recastPy": "Yí gè diàn huà yě dǎ bù liǎo, suǒ yǐ wǒ zhǎo bú dào nǐ.",
+     "phrases": [
+      [
+       "没电了",
+       "hết pin"
+      ],
+      [
+       "差点儿",
+       "suýt nữa"
+      ]
+     ]
+    },
+    {
+     "point": "laideji",
+     "name": "Kịp / không kịp 来得及 / 来不及",
+     "rule": "(S) + 来得及 / 来不及 + V",
+     "say": "我还以为你忘了呢。我买了四点的电影票。",
+     "sayPy": "Wǒ hái yǐ wéi nǐ wàng le ne. Wǒ mǎi le sì diǎn de diàn yǐng piào.",
+     "sayVi": "Mình cứ tưởng cậu quên. Mình mua vé phim bốn giờ rồi.",
+     "before": "四点？现在才三点四十，",
+     "right": "还来得及",
+     "wrong": "还来得不及",
+     "after": "！我们赶快走吧！",
+     "py": "Sì diǎn? Xiàn zài cái sān diǎn sì shí, hái lái de jí! Wǒ men gǎn kuài zǒu ba!",
+     "vi": "Bốn giờ? Giờ mới ba giờ bốn mươi, còn kịp! Mình đi nhanh thôi!",
+     "recast": "来得及，别着急。",
+     "recastPy": "Lái de jí, bié zháo jí.",
+     "phrases": [
+      [
+       "电影票",
+       "vé xem phim"
+      ],
+      [
+       "赶快",
+       "mau, nhanh"
+      ]
+     ]
+    },
+    {
+     "point": "ruguo",
+     "name": "Nếu… thì… 如果…就…",
+     "rule": "如果 A，(chủ ngữ) 就 B",
+     "say": "不急，电影院就在对面，先喝点儿水吧。",
+     "sayPy": "Bù jí, diàn yǐng yuàn jiù zài duì miàn, xiān hē diǎnr shuǐ ba.",
+     "sayVi": "Không vội, rạp ngay đối diện, uống chút nước đã.",
+     "before": "谢谢！",
+     "right": "要是再有这样的事",
+     "wrong": "尽管再有这样的事",
+     "after": "，我一定早点儿告诉你。",
+     "py": "Xiè xie! Yào shi zài yǒu zhè yàng de shì, wǒ yí dìng zǎo diǎnr gào sù nǐ.",
+     "vi": "Cảm ơn cậu! Nếu lại có chuyện thế này, mình nhất định báo cậu sớm.",
+     "recast": "要是再有这样的事，就坐地铁来吧！",
+     "recastPy": "Yào shi zài yǒu zhè yàng de shì, jiù zuò dì tiě lái ba!",
+     "phrases": [
+      [
+       "要是",
+       "nếu"
+      ],
+      [
+       "早点儿告诉你",
+       "báo cậu sớm hơn"
+      ]
+     ]
+    },
+    {
+     "point": "bi",
+     "name": "So sánh 比",
+     "rule": "A + 比 + B + tính từ (+ mức chênh)",
+     "say": "下次我们坐地铁吧，不会堵车。",
+     "sayPy": "Xià cì wǒ men zuò dì tiě ba, bú huì dǔ chē.",
+     "sayVi": "Lần sau mình đi tàu điện ngầm đi, không bị tắc.",
+     "before": "好主意，",
+     "right": "地铁比公共汽车快多了",
+     "wrong": "地铁比公共汽车很快",
+     "after": "。电影我请你看！",
+     "py": "Hǎo zhǔ yi, dì tiě bǐ gōng gòng qì chē kuài duō le. Diàn yǐng wǒ qǐng nǐ kàn!",
+     "vi": "Ý hay, tàu điện ngầm nhanh hơn xe buýt nhiều. Phim này mình mời!",
+     "recast": "对，快多了！那我请你喝奶茶！",
+     "recastPy": "Duì, kuài duō le! Nà wǒ qǐng nǐ hē nǎi chá!",
+     "phrases": [
+      [
+       "好主意",
+       "ý hay"
+      ],
+      [
+       "快多了",
+       "nhanh hơn nhiều"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "不得不 + V",
+     "use": "nói việc buộc phải làm",
+     "said": "我不得不下车走路",
+     "more": "下大雨了，我们不得不回家。",
+     "saidPy": "Wǒ bù dé bú xià chē zǒu lù",
+     "morePy": "Xià dà yǔ le, wǒ men bù dé bù huí jiā."
+    },
+    {
+     "form": "差点儿就 + V + 了",
+     "use": "nói việc suýt xảy ra",
+     "said": "我差点儿就回家了",
+     "more": "我今天差点儿就迟到了。",
+     "saidPy": "Wǒ chà diǎnr jiù huí jiā le",
+     "morePy": "Wǒ jīn tiān chà diǎnr jiù chí dào le."
+    },
+    {
+     "form": "要是…，一定…",
+     "use": "hứa, nêu điều kiện",
+     "said": "要是再有这样的事，我一定早点儿告诉你",
+     "more": "要是有时间，我一定去看你。",
+     "saidPy": "Yào shi zài yǒu zhè yàng de shì, wǒ yí dìng zǎo diǎnr gào sù nǐ",
+     "morePy": "Yào shi yǒu shí jiān, wǒ yí dìng qù kàn nǐ."
+    }
+   ],
+   "end": "走吧，电影快要开始了！",
+   "endVi": "Đi thôi, phim sắp chiếu rồi!",
+   "endPy": "Zǒu ba, diàn yǐng kuài yào kāi shǐ le!",
+   "need": [
+    "h3-0003",
+    "h4-0224",
+    "h4-0228",
+    "h4-0242"
+   ]
+  },
+  {
+   "id": "kham-suc-khoe",
+   "place": "clinic",
+   "title": "Kết quả khám sức khỏe",
+   "who": "李大夫",
+   "about": "bác sĩ",
+   "intro": "Bạn đến nghe kết quả khám sức khỏe. Dạo này bạn thức khuya nhiều.",
+   "turns": [
+    {
+     "point": "buyu",
+     "name": "Bổ ngữ khả năng",
+     "rule": "V + 得 / 不 + kết quả",
+     "say": "你的体检结果没什么大问题。最近睡得好吗？",
+     "sayPy": "Nǐ de tǐ jiǎn jié guǒ méi shén me dà wèn tí. Zuì jìn shuì de hǎo ma?",
+     "sayVi": "Kết quả khám của bạn không có gì đáng lo. Dạo này ngủ có ngon không?",
+     "before": "不太好。我每天很晚才睡，有时候还",
+     "right": "睡不着",
+     "wrong": "不睡着",
+     "after": "。",
+     "py": "Bú tài hǎo. Wǒ měi tiān hěn wǎn cái shuì, yǒu shí hou hái shuì bu zháo.",
+     "vi": "Không tốt lắm ạ. Hôm nào tôi cũng ngủ rất muộn, có lúc còn không ngủ được.",
+     "recast": "睡不着的时候，别看手机。",
+     "recastPy": "Shuì bu zháo de shí hou, bié kàn shǒu jī.",
+     "phrases": [
+      [
+       "体检",
+       "khám sức khỏe"
+      ],
+      [
+       "睡不着",
+       "không ngủ được"
+      ]
+     ]
+    },
+    {
+     "point": "yinwei",
+     "name": "Vì… nên… 因为…所以…",
+     "rule": "因为 A，所以 B",
+     "say": "为什么睡得那么晚？",
+     "sayPy": "Wèi shén me shuì de nà me wǎn?",
+     "sayVi": "Sao ngủ muộn thế?",
+     "before": "",
+     "right": "因为工作太多，所以常常加班",
+     "wrong": "因为工作太多，但是常常加班",
+     "after": "，十二点才能睡。",
+     "py": "Yīn wèi gōng zuò tài duō, suǒ yǐ cháng cháng jiā bān, shí èr diǎn cái néng shuì.",
+     "vi": "Vì nhiều việc quá nên tôi hay làm thêm giờ, mười hai giờ mới ngủ được.",
+     "recast": "因为工作多，所以睡得晚。这样对身体不好。",
+     "recastPy": "Yīn wèi gōng zuò duō, suǒ yǐ shuì de wǎn. Zhè yàng duì shēn tǐ bù hǎo.",
+     "phrases": [
+      [
+       "工作太多",
+       "quá nhiều việc"
+      ],
+      [
+       "加班",
+       "làm thêm giờ"
+      ]
+     ]
+    },
+    {
+     "point": "lianzi",
+     "name": "Câu khiến 让 / 使 / 叫",
+     "rule": "A + 让 + B + V / tính từ",
+     "say": "白天你觉得困吗？",
+     "sayPy": "Bái tiān nǐ jué de kùn ma?",
+     "sayVi": "Ban ngày bạn có buồn ngủ không?",
+     "before": "很困，所以我一天喝三杯咖啡。咖啡能",
+     "right": "让我清楚一点儿",
+     "wrong": "让清楚我一点儿",
+     "after": "。",
+     "py": "Hěn kùn, suǒ yǐ wǒ yì tiān hē sān bēi kā fēi. Kā fēi néng ràng wǒ qīng chu yì diǎnr.",
+     "vi": "Buồn ngủ lắm, nên mỗi ngày tôi uống ba cốc cà phê. Cà phê giúp tôi tỉnh táo hơn.",
+     "recast": "咖啡让你清楚，可是也让你睡不着！",
+     "recastPy": "Kā fēi ràng nǐ qīng chu, kě shì yě ràng nǐ shuì bu zháo!",
+     "phrases": [
+      [
+       "很困",
+       "buồn ngủ lắm"
+      ],
+      [
+       "一天三杯",
+       "một ngày ba cốc"
+      ]
+     ]
+    },
+    {
+     "point": "duoshao",
+     "name": "Nên nhiều, nên ít 多 / 少 + V",
+     "rule": "(应该 / 要) + 多 / 少 + V + O",
+     "say": "三杯太多了。你平时锻炼吗？",
+     "sayPy": "Sān bēi tài duō le. Nǐ píng shí duàn liàn ma?",
+     "sayVi": "Ba cốc là quá nhiều. Bình thường bạn có tập thể dục không?",
+     "before": "很少。那我以后",
+     "right": "少喝咖啡，多运动",
+     "wrong": "喝少咖啡，运动多",
+     "after": "吧。",
+     "py": "Hěn shǎo. Nà wǒ yǐ hòu shǎo hē kā fēi, duō yùn dòng ba.",
+     "vi": "Ít lắm ạ. Vậy từ giờ tôi uống ít cà phê, vận động nhiều hơn.",
+     "recast": "对，少喝咖啡，多运动，就会睡得好。",
+     "recastPy": "Duì, shǎo hē kā fēi, duō yùn dòng, jiù huì shuì de hǎo.",
+     "phrases": [
+      [
+       "锻炼",
+       "rèn luyện, tập thể dục"
+      ],
+      [
+       "以后",
+       "từ nay về sau"
+      ]
+     ]
+    },
+    {
+     "point": "zuihao",
+     "name": "Tốt nhất nên 最好 / đành 只好",
+     "rule": "S + 最好 / 只好 + V",
+     "say": "附近有健身房吗？也可以去走走路。",
+     "sayPy": "Fù jìn yǒu jiàn shēn fáng ma? Yě kě yǐ qù zǒu zǒu lù.",
+     "sayVi": "Gần nhà có phòng tập không? Đi bộ cũng được.",
+     "before": "有，离我家不远。大夫，我",
+     "right": "最好什么时候去",
+     "wrong": "什么时候去最好的",
+     "after": "？",
+     "py": "Yǒu, lí wǒ jiā bù yuǎn. Dài fu, wǒ zuì hǎo shén me shí hòu qù?",
+     "vi": "Có ạ, cách nhà tôi không xa. Bác sĩ ơi, tôi nên đi lúc nào là tốt nhất?",
+     "recast": "最好下班以后就去，睡觉以前别运动。",
+     "recastPy": "Zuì hǎo xià bān yǐ hòu jiù qù, shuì jiào yǐ qián bié yùn dòng.",
+     "phrases": [
+      [
+       "健身房",
+       "phòng tập"
+      ],
+      [
+       "附近",
+       "gần đây"
+      ]
+     ]
+    },
+    {
+     "point": "zhiyao",
+     "name": "Chỉ cần… là… 只要…就…",
+     "rule": "只要 A，(chủ ngữ) 就 B",
+     "say": "下班以后去就可以，每次三十分钟。",
+     "sayPy": "Xià bān yǐ hòu qù jiù kě yǐ, měi cì sān shí fēn zhōng.",
+     "sayVi": "Tan làm đi là được, mỗi lần 30 phút.",
+     "before": "好，我试试。",
+     "right": "只要养成习惯",
+     "wrong": "不管养成习惯",
+     "after": "，就不难了，对吧？",
+     "py": "Hǎo, wǒ shì shi. Zhǐ yào yǎng chéng xí guàn, jiù bù nán le, duì ba?",
+     "vi": "Vâng, tôi sẽ thử. Chỉ cần thành thói quen thì không khó nữa, đúng không ạ?",
+     "recast": "对！只要养成好习惯，身体就会越来越好。",
+     "recastPy": "Duì! Zhǐ yào yǎng chéng hǎo xí guàn, shēn tǐ jiù huì yuè lái yuè hǎo.",
+     "phrases": [
+      [
+       "养成习惯",
+       "tạo thành thói quen"
+      ],
+      [
+       "试试",
+       "thử xem"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "因为…，所以…",
+     "use": "nêu lý do",
+     "said": "因为工作太多，所以常常加班",
+     "more": "因为下雨，所以我没去跑步。",
+     "saidPy": "Yīn wèi gōng zuò tài duō, suǒ yǐ cháng cháng jiā bān",
+     "morePy": "Yīn wèi xià yǔ, suǒ yǐ wǒ méi qù pǎo bù."
+    },
+    {
+     "form": "少…，多…",
+     "use": "quyết tâm thay đổi",
+     "said": "我以后少喝咖啡，多运动",
+     "more": "少看手机，多看书。",
+     "saidPy": "Wǒ yǐ hòu shǎo hē kā fēi, duō yùn dòng",
+     "morePy": "Shǎo kàn shǒu jī, duō kàn shū."
+    },
+    {
+     "form": "只要养成习惯，就…",
+     "use": "nói về thói quen tốt",
+     "said": "只要养成习惯，就不难了",
+     "more": "只要养成早起的习惯，就不会迟到了。",
+     "saidPy": "Zhǐ yào yǎng chéng xí guàn, jiù bù nán le",
+     "morePy": "Zhǐ yào yǎng chéng zǎo qǐ de xí guàn, jiù bú huì chí dào le."
+    }
+   ],
+   "end": "说得好！一个月以后再来看我。",
+   "endVi": "Nói hay lắm! Một tháng nữa quay lại gặp tôi.",
+   "endPy": "Shuō de hǎo! Yí gè yuè yǐ hòu zài lái kàn wǒ.",
+   "need": [
+    "h3-0020",
+    "h4-0260",
+    "h4-0262",
+    "h4-0270",
+    "h4-0278"
+   ]
+  },
+  {
+   "id": "xin-hoc-bong",
+   "place": "class",
+   "title": "Xin học bổng",
+   "who": "王老师",
+   "about": "cô giáo tiếng Trung",
+   "intro": "Bạn muốn xin học bổng đi Trung Quốc và đến hỏi 王老师.",
+   "turns": [
+    {
+     "point": "ba",
+     "name": "Câu chữ 把",
+     "rule": "S + 把 + O + V + phần kết quả",
+     "say": "你来了！申请奖学金的材料准备得怎么样了？",
+     "sayPy": "Nǐ lái le! Shēn qǐng jiǎng xué jīn de cái liào zhǔn bèi de zěn me yàng le?",
+     "sayVi": "Em đến rồi à! Hồ sơ xin học bổng chuẩn bị đến đâu rồi?",
+     "before": "老师，我",
+     "right": "把申请表填写好了",
+     "wrong": "把填写好了申请表",
+     "after": "，您能帮我看看吗？",
+     "py": "Lǎo shī, wǒ bǎ shēn qǐng biǎo tián xiě hǎo le, nín néng bāng wǒ kàn kan ma?",
+     "vi": "Cô ơi, em điền xong đơn rồi, cô xem giúp em được không ạ?",
+     "recast": "把申请表写好了？真快，我看看。",
+     "recastPy": "Bǎ shēn qǐng biǎo xiě hǎo le? Zhēn kuài, wǒ kàn kan.",
+     "phrases": [
+      [
+       "申请奖学金",
+       "xin học bổng"
+      ],
+      [
+       "填写",
+       "điền (đơn)"
+      ]
+     ]
+    },
+    {
+     "point": "anzhao",
+     "name": "Theo 按照",
+     "rule": "S + 按照 + quy định / yêu cầu / kế hoạch + V",
+     "say": "写得很清楚。不过这里还缺少一张照片。",
+     "sayPy": "Xiě de hěn qīng chu. Bú guò zhè lǐ hái quē shǎo yì zhāng zhào piàn.",
+     "sayVi": "Viết rõ ràng lắm. Nhưng chỗ này còn thiếu một tấm ảnh.",
+     "before": "好的，我会",
+     "right": "按照学校的要求",
+     "wrong": "学校的要求按照",
+     "after": "准备照片。",
+     "py": "Hǎo de, wǒ huì àn zhào xué xiào de yāo qiú zhǔn bèi zhào piàn.",
+     "vi": "Vâng, em sẽ chuẩn bị ảnh theo yêu cầu của trường.",
+     "recast": "对，按照要求准备，不能错。",
+     "recastPy": "Duì, àn zhào yāo qiú zhǔn bèi, bù néng cuò.",
+     "phrases": [
+      [
+       "缺少",
+       "thiếu"
+      ],
+      [
+       "学校的要求",
+       "yêu cầu của trường"
+      ]
+     ]
+    },
+    {
+     "point": "zhiyou",
+     "name": "Chỉ có… mới… 只有…才…",
+     "rule": "只有 A，(chủ ngữ) 才 B",
+     "say": "你知道申请的条件吗？",
+     "sayPy": "Nǐ zhī dào shēn qǐng de tiáo jiàn ma?",
+     "sayVi": "Em biết điều kiện xin chưa?",
+     "before": "知道。",
+     "right": "只有通过汉语考试，才能申请",
+     "wrong": "只有通过汉语考试，就能申请",
+     "after": "。我下个月就去考。",
+     "py": "Zhī dào. Zhǐ yǒu tōng guò Hàn yǔ kǎo shì, cái néng shēn qǐng. Wǒ xià gè yuè jiù qù kǎo.",
+     "vi": "Em biết ạ. Chỉ khi đỗ kỳ thi tiếng Trung mới được xin. Tháng sau em đi thi.",
+     "recast": "对，只有通过考试才能申请，加油！",
+     "recastPy": "Duì, zhǐ yǒu tōng guò kǎo shì cái néng shēn qǐng, jiā yóu!",
+     "phrases": [
+      [
+       "条件",
+       "điều kiện"
+      ],
+      [
+       "通过考试",
+       "thi đỗ"
+      ]
+     ]
+    },
+    {
+     "point": "shiliang",
+     "name": "Bổ ngữ thời lượng",
+     "rule": "S + V + 了 + bao lâu (+ 的) + O",
+     "say": "你想读什么专业？",
+     "sayPy": "Nǐ xiǎng dú shén me zhuān yè?",
+     "sayVi": "Em muốn học ngành gì?",
+     "before": "我想读汉语教育。本科",
+     "right": "要读四年",
+     "wrong": "四年要读",
+     "after": "，毕业以后我想当老师。",
+     "py": "Wǒ xiǎng dú Hàn yǔ jiào yù. Běn kē yào dú sì nián, bì yè yǐ hòu wǒ xiǎng dāng lǎo shī.",
+     "vi": "Em muốn học ngành giáo dục tiếng Trung. Đại học phải học bốn năm, tốt nghiệp xong em muốn làm giáo viên.",
+     "recast": "读四年，然后当老师，这个计划很好！",
+     "recastPy": "Dú sì nián, rán hòu dāng lǎo shī, zhè ge jì huà hěn hǎo!",
+     "phrases": [
+      [
+       "读专业",
+       "học ngành"
+      ],
+      [
+       "当老师",
+       "làm giáo viên"
+      ]
+     ]
+    },
+    {
+     "point": "jishi",
+     "name": "Cho dù… cũng… 即使…也…",
+     "rule": "即使 A，(chủ ngữ) 也 B",
+     "say": "要是这次没申请到呢？",
+     "sayPy": "Yào shi zhè cì méi shēn qǐng dào ne?",
+     "sayVi": "Nếu lần này không xin được thì sao?",
+     "before": "",
+     "right": "即使这次没成功",
+     "wrong": "因为这次没成功",
+     "after": "，我明年也会再试一次。",
+     "py": "Jí shǐ zhè cì méi chéng gōng, wǒ míng nián yě huì zài shì yí cì.",
+     "vi": "Dù lần này không thành công, sang năm em vẫn sẽ thử lại.",
+     "recast": "即使没成功也要再试，老师喜欢你这样的态度！",
+     "recastPy": "Jí shǐ méi chéng gōng yě yào zài shì, lǎo shī xǐ huan nǐ zhè yàng de tài dù!",
+     "phrases": [
+      [
+       "没申请到",
+       "không xin được"
+      ],
+      [
+       "再试一次",
+       "thử lại lần nữa"
+      ]
+     ]
+    },
+    {
+     "point": "guanyu",
+     "name": "Về, đối với 关于 / 对于",
+     "rule": "关于 + chủ đề + 的 + danh từ；对于 + ai / việc gì，…",
+     "say": "还有什么想问的吗？",
+     "sayPy": "Hái yǒu shén me xiǎng wèn de ma?",
+     "sayVi": "Còn gì muốn hỏi nữa không?",
+     "before": "有。",
+     "right": "关于面试",
+     "wrong": "面试关于",
+     "after": "，老师能给我一些建议吗？我有点儿紧张。",
+     "py": "Yǒu. Guān yú miàn shì, lǎo shī néng gěi wǒ yì xiē jiàn yì ma? Wǒ yǒu diǎnr jǐn zhāng.",
+     "vi": "Có ạ. Về buổi phỏng vấn, cô cho em vài lời khuyên được không? Em hơi hồi hộp.",
+     "recast": "关于面试，你先介绍自己，然后说说为什么想去中国。",
+     "recastPy": "Guān yú miàn shì, nǐ xiān jiè shào zì jǐ, rán hòu shuō shuō wèi shén me xiǎng qù Zhōng guó.",
+     "phrases": [
+      [
+       "面试",
+       "phỏng vấn"
+      ],
+      [
+       "建议",
+       "lời khuyên"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "只有…，才…",
+     "use": "nêu điều kiện bắt buộc",
+     "said": "只有通过汉语考试，才能申请",
+     "more": "只有多练习，才能说得流利。",
+     "saidPy": "Zhǐ yǒu tōng guò Hàn yǔ kǎo shì, cái néng shēn qǐng",
+     "morePy": "Zhǐ yǒu duō liàn xí, cái néng shuō de liú lì."
+    },
+    {
+     "form": "关于…，…",
+     "use": "nêu chủ đề muốn nói",
+     "said": "关于面试，老师能给我一些建议吗",
+     "more": "关于这个问题，我想了很久。",
+     "saidPy": "Guān yú miàn shì, lǎo shī néng gěi wǒ yì xiē jiàn yì ma",
+     "morePy": "Guān yú zhè ge wèn tí, wǒ xiǎng le hěn jiǔ."
+    },
+    {
+     "form": "我想当…",
+     "use": "nói nghề muốn làm",
+     "said": "毕业以后我想当老师",
+     "more": "我弟弟想当医生。",
+     "saidPy": "Bì yè yǐ hòu wǒ xiǎng dāng lǎo shī",
+     "morePy": "Wǒ dì di xiǎng dāng yī shēng."
+    }
+   ],
+   "end": "别紧张，下个星期我们一起练习面试！",
+   "endVi": "Đừng lo, tuần sau cô trò mình cùng luyện phỏng vấn!",
+   "endPy": "Bié jǐn zhāng, xià gè xīng qī wǒ men yì qǐ liàn xí miàn shì!",
+   "need": [
+    "h3-0099",
+    "h4-0343",
+    "h4-0348",
+    "h4-0350",
+    "h4-0351",
+    "h4-0352",
+    "h4-0400",
+    "h4-0431"
+   ]
+  },
+  {
+   "id": "xem-phim-bo",
+   "place": "home",
+   "title": "Mê phim truyền hình",
+   "who": "小美",
+   "about": "bạn thân",
+   "intro": "小美 sang nhà chơi, hai người nói về bộ phim đang xem.",
+   "turns": [
+    {
+     "point": "jieguo",
+     "name": "Bổ ngữ kết quả",
+     "rule": "V + 完 / 好 / 到 / 见 / 懂 / 错 (+ O) + 了",
+     "say": "昨天晚上的电视剧你看了吗？",
+     "sayPy": "Zuó tiān wǎn shang de diàn shì jù nǐ kàn le ma?",
+     "sayVi": "Phim tối qua cậu xem chưa?",
+     "before": "看了！我",
+     "right": "看完以后都睡不着了",
+     "wrong": "看以后完都睡不着了",
+     "after": "，太精彩了！",
+     "py": "Kàn le! Wǒ kàn wán yǐ hòu dōu shuì bu zháo le, tài jīng cǎi le!",
+     "vi": "Xem rồi! Xem xong mình không ngủ được luôn, hay quá!",
+     "recast": "我看完以后也睡不着！",
+     "recastPy": "Wǒ kàn wán yǐ hòu yě shuì bu zháo!",
+     "phrases": [
+      [
+       "电视剧",
+       "phim truyền hình"
+      ],
+      [
+       "精彩",
+       "hay, đặc sắc"
+      ]
+     ]
+    },
+    {
+     "point": "yuelaiyue",
+     "name": "Ngày càng 越来越 / 越…越…",
+     "rule": "越来越 + tính từ；越 A 越 B",
+     "say": "对啊，越看越想看。你最喜欢哪个演员？",
+     "sayPy": "Duì a, yuè kàn yuè xiǎng kàn. Nǐ zuì xǐ huan nǎ ge yǎn yuán?",
+     "sayVi": "Đúng rồi, càng xem càng cuốn. Cậu thích diễn viên nào nhất?",
+     "before": "我喜欢演姐姐的那个。她",
+     "right": "演得越来越好了",
+     "wrong": "越来越演得很好了",
+     "after": "。",
+     "py": "Wǒ xǐ huan yǎn jiě jie de nà ge. Tā yǎn de yuè lái yuè hǎo le.",
+     "vi": "Mình thích người đóng vai chị gái. Cô ấy diễn ngày càng hay.",
+     "recast": "是啊，她演得越来越好，我也喜欢她。",
+     "recastPy": "Shì a, tā yǎn de yuè lái yuè hǎo, wǒ yě xǐ huan tā.",
+     "phrases": [
+      [
+       "越看越想看",
+       "càng xem càng muốn xem"
+      ],
+      [
+       "演员",
+       "diễn viên"
+      ]
+     ]
+    },
+    {
+     "point": "nandao",
+     "name": "Chẳng lẽ 难道…吗",
+     "rule": "难道 + câu phủ định / khẳng định + 吗",
+     "say": "你说，姐姐最后会离开家吗？",
+     "sayPy": "Nǐ shuō, jiě jie zuì hòu huì lí kāi jiā ma?",
+     "sayVi": "Theo cậu, cuối cùng cô chị có bỏ nhà đi không?",
+     "before": "不会吧！",
+     "right": "难道她不爱她的家人了吗",
+     "wrong": "难道她爱不她的家人了吗",
+     "after": "？",
+     "py": "Bú huì ba! Nán dào tā bú ài tā de jiā rén le ma?",
+     "vi": "Không đâu! Chẳng lẽ cô ấy không còn yêu gia đình nữa sao?",
+     "recast": "难道她真的不爱家人了？我也不相信。",
+     "recastPy": "Nán dào tā zhēn de bú ài jiā rén le? Wǒ yě bù xiāng xìn.",
+     "phrases": [
+      [
+       "不会吧",
+       "không đâu, không thể nào"
+      ],
+      [
+       "离开家",
+       "rời nhà"
+      ]
+     ]
+    },
+    {
+     "point": "budan",
+     "name": "Không những… mà còn… 不但…而且…",
+     "rule": "不但 / 不仅 A，而且 B",
+     "say": "我也希望她留下。这个电视剧的歌也很好听。",
+     "sayPy": "Wǒ yě xī wàng tā liú xià. Zhè ge diàn shì jù de gē yě hěn hǎo tīng.",
+     "sayVi": "Mình cũng mong cô ấy ở lại. Nhạc phim cũng hay.",
+     "before": "对！",
+     "right": "不但好听，而且对学汉语有帮助",
+     "wrong": "不但好听，可是对学汉语有帮助",
+     "after": "。我每天都听。",
+     "py": "Duì! Bú dàn hǎo tīng, ér qiě duì xué Hàn yǔ yǒu bāng zhù. Wǒ měi tiān dōu tīng.",
+     "vi": "Đúng! Không những hay mà còn có ích cho việc học tiếng Trung. Ngày nào mình cũng nghe.",
+     "recast": "不但好听，而且能学汉语，太好了！",
+     "recastPy": "Bú dàn hǎo tīng, ér qiě néng xué Hàn yǔ, tài hǎo le!",
+     "phrases": [
+      [
+       "对…有帮助",
+       "có ích cho…"
+      ],
+      [
+       "留下",
+       "ở lại"
+      ]
+     ]
+    },
+    {
+     "point": "suiran",
+     "name": "Tuy… nhưng… 虽然…但是…",
+     "rule": "虽然 A，但是 / 可是 B",
+     "say": "他们说得那么快，你都听得懂吗？",
+     "sayPy": "Tā men shuō de nà me kuài, nǐ dōu tīng de dǒng ma?",
+     "sayVi": "Họ nói nhanh thế, cậu nghe hiểu hết không?",
+     "before": "",
+     "right": "虽然不能全听懂",
+     "wrong": "因为不能全听懂",
+     "after": "，但是我能猜到大概的意思。",
+     "py": "Suī rán bù néng quán tīng dǒng, dàn shì wǒ néng cāi dào dà gài de yì si.",
+     "vi": "Tuy không nghe hiểu hết nhưng mình đoán được ý chính.",
+     "recast": "虽然不能全听懂，但是能猜到，已经很厉害了！",
+     "recastPy": "Suī rán bù néng quán tīng dǒng, dàn shì néng cāi dào, yǐ jīng hěn lì hai le!",
+     "phrases": [
+      [
+       "听得懂",
+       "nghe hiểu được"
+      ],
+      [
+       "大概的意思",
+       "ý chính, đại ý"
+      ]
+     ]
+    },
+    {
+     "point": "yibian",
+     "name": "Vừa… vừa… 一边…一边…",
+     "rule": "一边 + V1，一边 + V2",
+     "say": "今天晚上八点还有！来我家看吧？",
+     "sayPy": "Jīn tiān wǎn shang bā diǎn hái yǒu! Lái wǒ jiā kàn ba?",
+     "sayVi": "Tối nay tám giờ còn chiếu tiếp! Sang nhà mình xem nhé?",
+     "before": "好啊！我带点儿水果，我们",
+     "right": "一边吃一边看",
+     "wrong": "一边吃看一边",
+     "after": "。",
+     "py": "Hǎo a! Wǒ dài diǎnr shuǐ guǒ, wǒ men yì biān chī yì biān kàn.",
+     "vi": "Được! Mình mang ít hoa quả, mình vừa ăn vừa xem.",
+     "recast": "一边吃一边看，太舒服了！",
+     "recastPy": "Yì biān chī yì biān kàn, tài shū fu le!",
+     "phrases": [
+      [
+       "来我家",
+       "sang nhà mình"
+      ],
+      [
+       "带点儿水果",
+       "mang ít hoa quả"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "越…越…",
+     "use": "càng… càng…",
+     "said": "她演得越来越好了",
+     "more": "汉语越学越有意思。",
+     "saidPy": "Tā yǎn de yuè lái yuè hǎo le",
+     "morePy": "Hàn yǔ yuè xué yuè yǒu yì si."
+    },
+    {
+     "form": "难道…吗？",
+     "use": "hỏi lại khi khó tin",
+     "said": "难道她不爱她的家人了吗",
+     "more": "难道你忘了今天是我的生日吗？",
+     "saidPy": "Nán dào tā bú ài tā de jiā rén le ma",
+     "morePy": "Nán dào nǐ wàng le jīn tiān shì wǒ de shēng rì ma?"
+    },
+    {
+     "form": "对…有帮助",
+     "use": "nói cái gì có ích",
+     "said": "对学汉语有帮助",
+     "more": "多看书对写作很有帮助。",
+     "saidPy": "Duì xué Hàn yǔ yǒu bāng zhù",
+     "morePy": "Duō kàn shū duì xiě zuò hěn yǒu bāng zhù."
+    }
+   ],
+   "end": "说好了！今天晚上谁都不能哭！",
+   "endVi": "Hứa nhé! Tối nay không ai được khóc đâu đấy!",
+   "endPy": "Shuō hǎo le! Jīn tiān wǎn shang shéi dōu bù néng kū!",
+   "need": [
+    "h4-0477",
+    "h4-0479",
+    "h4-0491",
+    "h4-0493"
+   ]
+  },
+  {
+   "id": "sau-tran-dau",
+   "place": "park",
+   "title": "Sau trận bóng",
+   "who": "大卫",
+   "about": "đồng đội",
+   "intro": "Đội của bạn vừa thua một trận bóng rổ. Bạn và 大卫 ngồi nghỉ ở công viên.",
+   "turns": [
+    {
+     "point": "meiyou",
+     "name": "Không bằng 没有",
+     "rule": "A + 没有 + B + (这么 / 那么) + tính từ",
+     "say": "太可惜了！我们只输了两分！",
+     "sayPy": "Tài kě xī le! Wǒ men zhǐ shū le liǎng fēn!",
+     "sayVi": "Tiếc quá! Mình chỉ thua có hai điểm!",
+     "before": "别难过，",
+     "right": "他们没有我们努力",
+     "wrong": "他们没有我们很努力",
+     "after": "，只是比我们高一点儿。",
+     "py": "Bié nán guò, tā men méi yǒu wǒ men nǔ lì, zhǐ shì bǐ wǒ men gāo yì diǎnr.",
+     "vi": "Đừng buồn, họ không cố gắng bằng mình, chỉ là cao hơn mình một chút thôi.",
+     "recast": "是啊，他们没有我们努力，下次一定能赢！",
+     "recastPy": "Shì a, tā men méi yǒu wǒ men nǔ lì, xià cì yí dìng néng yíng!",
+     "phrases": [
+      [
+       "可惜",
+       "đáng tiếc"
+      ],
+      [
+       "输了两分",
+       "thua hai điểm"
+      ]
+     ]
+    },
+    {
+     "point": "de",
+     "name": "Bổ ngữ trạng thái 得",
+     "rule": "S + V + 得 + tính từ",
+     "say": "最后那个球，我没打好，都是因为我。",
+     "sayPy": "Zuì hòu nà ge qiú, wǒ méi dǎ hǎo, dōu shì yīn wèi wǒ.",
+     "sayVi": "Quả cuối mình đánh hỏng, tại mình cả.",
+     "before": "不是因为你。你今天",
+     "right": "跑得比谁都快",
+     "wrong": "比谁都跑快得",
+     "after": "，大家都看到了。",
+     "py": "Bú shì yīn wèi nǐ. Nǐ jīn tiān pǎo de bǐ shéi dōu kuài, dà jiā dōu kàn dào le.",
+     "vi": "Không phải tại cậu. Hôm nay cậu chạy nhanh hơn ai hết, mọi người đều thấy.",
+     "recast": "真的吗？我跑得有那么快？",
+     "recastPy": "Zhēn de ma? Wǒ pǎo de yǒu nà me kuài?",
+     "phrases": [
+      [
+       "都是因为我",
+       "tại mình cả"
+      ],
+      [
+       "比谁都快",
+       "nhanh hơn bất kỳ ai"
+      ]
+     ]
+    },
+    {
+     "point": "jiran",
+     "name": "Đã… thì… 既然…就…",
+     "rule": "既然 A，(chủ ngữ) 就 B",
+     "say": "谢谢你。教练会不会生气？",
+     "sayPy": "Xiè xie nǐ. Jiào liàn huì bu huì shēng qì?",
+     "sayVi": "Cảm ơn cậu. Huấn luyện viên có giận không nhỉ?",
+     "before": "不会的。他说，",
+     "right": "既然已经输了",
+     "wrong": "虽然已经输了",
+     "after": "，就别想了，从中学点儿东西。",
+     "py": "Bú huì de. Tā shuō, jì rán yǐ jīng shū le, jiù bié xiǎng le, cóng zhōng xué diǎnr dōng xi.",
+     "vi": "Không đâu. Thầy bảo, đã thua rồi thì đừng nghĩ nữa, hãy học được gì từ đó.",
+     "recast": "既然输了，就认真练习吧。",
+     "recastPy": "Jì rán shū le, jiù rèn zhēn liàn xí ba.",
+     "phrases": [
+      [
+       "教练",
+       "huấn luyện viên"
+      ],
+      [
+       "从中",
+       "từ trong đó"
+      ]
+     ]
+    },
+    {
+     "point": "yinwei",
+     "name": "Vì… nên… 因为…所以…",
+     "rule": "因为 A，所以 B",
+     "say": "我们的问题在哪儿？",
+     "sayPy": "Wǒ men de wèn tí zài nǎr?",
+     "sayVi": "Vấn đề của mình nằm ở đâu?",
+     "before": "我觉得，",
+     "right": "因为练习的时间太少",
+     "wrong": "虽然练习的时间太少",
+     "after": "，所以我们还不够了解对方。",
+     "py": "Wǒ jué de, yīn wèi liàn xí de shí jiān tài shǎo, suǒ yǐ wǒ men hái bú gòu liǎo jiě duì fāng.",
+     "vi": "Mình thấy, vì thời gian luyện tập quá ít nên bọn mình chưa đủ hiểu nhau.",
+     "recast": "因为练习太少，是啊，我们一个星期才练一次。",
+     "recastPy": "Yīn wèi liàn xí tài shǎo, shì a, wǒ men yí gè xīng qī cái liàn yí cì.",
+     "phrases": [
+      [
+       "练习的时间",
+       "thời gian luyện tập"
+      ],
+      [
+       "不够了解",
+       "chưa đủ hiểu"
+      ]
+     ]
+    },
+    {
+     "point": "jieci",
+     "name": "Giới từ 离 / 从…到 / 向 / 对 / 给",
+     "rule": "S + giới từ + O + V / tính từ",
+     "say": "那我们从明天开始，每天练一个小时！",
+     "sayPy": "Nà wǒ men cóng míng tiān kāi shǐ, měi tiān liàn yí gè xiǎo shí!",
+     "sayVi": "Vậy từ mai, ngày nào mình cũng tập một tiếng!",
+     "before": "好！",
+     "right": "对我来说",
+     "wrong": "来说对我",
+     "after": "，打球不但是运动，也能让人轻松。",
+     "py": "Hǎo! Duì wǒ lái shuō, dǎ qiú bú dàn shì yùn dòng, yě néng ràng rén qīng sōng.",
+     "vi": "Được! Với mình, chơi bóng không chỉ là vận động mà còn giúp thư giãn.",
+     "recast": "对我来说也是，打完球压力就没了。",
+     "recastPy": "Duì wǒ lái shuō yě shì, dǎ wán qiú yā lì jiù méi le.",
+     "phrases": [
+      [
+       "对我来说",
+       "đối với mình"
+      ],
+      [
+       "轻松",
+       "nhẹ nhõm, thư giãn"
+      ]
+     ]
+    },
+    {
+     "point": "buguan",
+     "name": "Bất kể… đều… 不管 / 无论…都…",
+     "rule": "不管 / 无论 A (dạng hỏi)，(chủ ngữ) 都 B",
+     "say": "下个月的比赛，你觉得我们能赢吗？",
+     "sayPy": "Xià gè yuè de bǐ sài, nǐ jué de wǒ men néng yíng ma?",
+     "sayVi": "Trận tháng sau, cậu nghĩ mình thắng được không?",
+     "before": "",
+     "right": "不管是赢还是输",
+     "wrong": "即使是赢还是输",
+     "after": "，我们都要打得开心！",
+     "py": "Bù guǎn shì yíng hái shi shū, wǒ men dōu yào dǎ de kāi xīn!",
+     "vi": "Dù thắng hay thua, mình cũng phải chơi cho vui!",
+     "recast": "说得对，不管赢还是输，开心最重要！",
+     "recastPy": "Shuō de duì, bù guǎn yíng hái shi shū, kāi xīn zuì zhòng yào!",
+     "phrases": [
+      [
+       "赢",
+       "thắng"
+      ],
+      [
+       "打得开心",
+       "chơi cho vui"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "既然已经…，就别…",
+     "use": "khuyên bạn đừng nghĩ nữa",
+     "said": "既然已经输了，就别想了",
+     "more": "既然已经买了，就别后悔了。",
+     "saidPy": "Jì rán yǐ jīng shū le, jiù bié xiǎng le",
+     "morePy": "Jì rán yǐ jīng mǎi le, jiù bié hòu huǐ le."
+    },
+    {
+     "form": "对我来说，…",
+     "use": "nêu ý kiến của riêng mình",
+     "said": "对我来说，打球不但是运动，也能让人轻松",
+     "more": "对我来说，家人最重要。",
+     "saidPy": "Duì wǒ lái shuō, dǎ qiú bú dàn shì yùn dòng, yě néng ràng rén qīng sōng",
+     "morePy": "Duì wǒ lái shuō, jiā rén zuì zhòng yào."
+    },
+    {
+     "form": "不管…还是…，都…",
+     "use": "thế nào cũng vậy",
+     "said": "不管是赢还是输，我们都要打得开心",
+     "more": "不管下雨还是晴天，他都去上班。",
+     "saidPy": "Bù guǎn shì yíng hái shi shū, wǒ men dōu yào dǎ de kāi xīn",
+     "morePy": "Bù guǎn xià yǔ hái shi qíng tiān, tā dōu qù shàng bān."
+    }
+   ],
+   "end": "走，我请你喝水，明天见！",
+   "endVi": "Đi, mình mời cậu uống nước, mai gặp nhé!",
+   "endPy": "Zǒu, wǒ qǐng nǐ hē shuǐ, míng tiān jiàn!",
+   "need": [
+    "h3-0043",
+    "h3-0058",
+    "h4-0048",
+    "h4-0505",
+    "h4-0513",
+    "h4-0515",
+    "h4-0520",
+    "h4-0525",
+    "h4-0530"
+   ]
+  }
+ ]
+}

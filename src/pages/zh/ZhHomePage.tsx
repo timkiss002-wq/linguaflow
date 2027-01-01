@@ -27,6 +27,7 @@ const TILES: Tile[] = [
   { to: '/zh/tu-vung', label: 'Từ vựng', note: 'Sổ từ của bạn', glyph: '词' },
   { to: '/zh/on-tap', label: 'Ôn tập', note: 'Thẻ đến hạn', glyph: '✓', warm: true },
   { to: '/zh/ngu-phap', label: 'Ngữ pháp', note: 'Sắp xếp câu', glyph: '句' },
+  { to: '/zh/hoi-thoai', label: 'Hội thoại', note: '24 tình huống', glyph: '话' },
   { to: '/zh/hskk', label: 'HSKK', note: 'Luyện nói bằng gõ', glyph: '说' },
 ];
 

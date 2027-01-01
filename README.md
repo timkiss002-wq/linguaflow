@@ -120,6 +120,11 @@ và cùng trang Từ vựng với tiếng Anh.
   ngày). Dồn từ 3 câu sai thì hôm đó chỉ ôn. Câu chỉ dùng từ đã biết và từ của lộ trình đã học; điểm mở khi có ít nhất 3 câu mở. Nội dung ở
   `content/zh/arrange.txt` (kèm các thứ tự khác cũng đúng); sửa xong chạy `npx vite-node scripts/build-zh-arrange.ts`, câu mới thêm vào
   cuối mỗi điểm vì số thứ tự là mã câu. Tiến độ ở `zh-arrange:v1`, đồng bộ theo tài khoản. Logic: `src/lib/hsk/arrange.ts`.
+- **Hội thoại** (`/zh/hoi-thoai`): như hội thoại tiếng Anh (chung `src/features/scenes`): nghe, chọn cách nói, nghe lại rồi nói theo;
+  không chấm điểm, không thu âm. 24 tình huống × 6 lượt, mỗi tình huống mở khi đã học hết từ của lộ trình trong đó (`need`). Nội dung ở
+  `content/zh/scenes.txt`; sửa xong chạy `npx vite-node scripts/build-zh-scenes.ts` (kiểm tra từ, ghi pinyin), rồi
+  `scripts/build-voices-zh.py` để thu câu mới (giọng Kokoro, `public/sounds/talks-zh`); câu chưa thu thì máy đọc. Tiến độ ở `zh-talk:v1`,
+  đồng bộ theo tài khoản. Logic: `src/lib/hsk/talks.ts`.
 - **Ôn luyện HSKK** (`/zh/hskk`): 45 đề nói theo cấp HSK (HSK4: 30, HSK5: 15, `content/zh/hskk.json`; 10 đề HSK6 cũ chỉ còn để hiện bài đã lưu), không AI,
   không micro. 8 phút: 1 phút xem gợi ý (cách triển khai, ý tưởng, từ nên dùng) → gợi ý ẩn → 7 phút gõ bài.
   Hết giờ (hoặc nộp sớm) bài tự lưu vào bảng `hskk_answers`, không chấm điểm. Đề gợi ý hôm nay ưu tiên đề có nhiều từ đã học.

@@ -2,12 +2,13 @@ import { Volume2 } from 'lucide-react';
 import type { ReactNode } from 'react';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
+import { cn } from '@/lib/utils';
 import { pointById, type Scene, type Turn } from '@/lib/grammar-ways';
 
 /** Only the sentence of an answer that holds the grammar, with that part in bold. */
 function sentenceAround(t: Turn) {
-  const before = /[^.!?]*$/.exec(t.before)![0].trimStart();
-  const after = /^[^.!?]*[.!?]?/.exec(t.after)![0];
+  const before = /[^.!?。！？]*$/.exec(t.before)![0].trimStart();
+  const after = /^[^.!?。！？]*[.!?。！？]?/.exec(t.after)![0];
   return { before, after };
 }
 
@@ -16,13 +17,14 @@ function sentenceAround(t: Turn) {
  * come first with a quiet mark; there are no numbers.
  */
 export function SceneSummary({ scene, slips, onPlay }: { scene: Scene; slips: string[]; onPlay: (text: string) => void }) {
+  const lang = scene.lang ?? 'en';
   const turns = [...scene.turns].sort((a, b) => Number(slips.includes(b.point)) - Number(slips.includes(a.point)));
   return (
     <div className="space-y-7">
       <Block title="Ngữ pháp vừa dùng">
         <ul className="divide-y rounded-xl border">
           {turns.map((t) => {
-            const point = pointById(t.point)!;
+            const point = t.name ? { name: t.name, rule: t.rule } : pointById(t.point)!;
             const { before, after } = sentenceAround(t);
             return (
               <li key={t.point} className="space-y-1 px-4 py-3">
@@ -30,7 +32,7 @@ export function SceneSummary({ scene, slips, onPlay }: { scene: Scene; slips: st
                   {point.name}
                   {slips.includes(t.point) && <Badge variant="warning">Nên xem lại</Badge>}
                 </p>
-                <p lang="en">
+                <p lang={lang} className={cn(lang === 'zh' && 'text-lg')}>
                   {before}
                   <b className="font-semibold text-primary">{t.right}</b>
                   {after}
@@ -54,7 +56,8 @@ export function SceneSummary({ scene, slips, onPlay }: { scene: Scene; slips: st
                 <div key={text} className="flex items-start justify-between gap-2 text-sm">
                   <p>
                     <span className="text-muted-foreground">{i ? 'Dùng cho chủ đề khác: ' : 'Trong đoạn vừa rồi: '}</span>
-                    <span lang="en">{text[0]!.toUpperCase() + text.slice(1)}</span>
+                    <span lang={lang}>{text[0]!.toUpperCase() + text.slice(1)}</span>
+                    {p.morePy && <span className="block text-xs text-muted-foreground">{i ? p.morePy : p.saidPy}</span>}
                   </p>
                   <Button size="icon" variant="ghost" className="-my-2 shrink-0" onClick={() => onPlay(text)} aria-label={`Nghe: ${text}`}>
                     <Volume2 />
@@ -70,7 +73,7 @@ export function SceneSummary({ scene, slips, onPlay }: { scene: Scene; slips: st
         <ul className="grid gap-x-6 gap-y-1.5 text-sm sm:grid-cols-2">
           {scene.turns.flatMap((t) => t.phrases).map(([en, m]) => (
             <li key={en}>
-              <b lang="en">{en}</b> <span className="text-muted-foreground">· {m}</span>
+              <b lang={lang}>{en}</b> <span className="text-muted-foreground">· {m}</span>
             </li>
           ))}
         </ul>

@@ -1,4 +1,4 @@
-import { AudioLines, BookA, BookOpen, ClipboardCheck, GraduationCap, Languages, type LucideIcon, MessagesSquare, Route, Sun, X } from 'lucide-react';
+import { AudioLines, BookA, BookOpen, ClipboardCheck, GraduationCap, Languages, type LucideIcon, MessageCircle, MessagesSquare, Route, Sun, X } from 'lucide-react';
 import type { ReactNode } from 'react';
 import { Link, Outlet, useLocation } from 'react-router-dom';
 import { ErrorState } from '@/components/ErrorState';
@@ -58,6 +58,7 @@ const ZH: SiteConfig = {
       ],
     },
     { to: '/zh/ngu-phap', label: 'Ngữ pháp', hint: 'Ngữ pháp và sắp xếp câu', icon: Languages, end: false },
+    { to: '/zh/hoi-thoai', label: 'Hội thoại', hint: 'Trò chuyện theo tình huống, có giọng đọc', icon: MessageCircle, end: false },
     { to: '/zh/hskk', label: 'HSKK', hint: 'Ôn luyện nói HSKK: 1 phút gợi ý + 7 phút gõ bài', icon: MessagesSquare, end: false },
   ],
   focus: [

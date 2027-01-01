@@ -1,8 +1,9 @@
 import { LOOKS, ME, Person, ScenePicture } from '@/features/scenes/ScenePicture';
 import type { Speaker } from '@/features/scenes/useConversation';
+import type { Place } from '@/lib/grammar-ways';
 import { cn } from '@/lib/utils';
 
-export type Place = 'cafe' | 'supermarket' | 'park' | 'home' | 'class' | 'clinic' | 'friends' | 'shop';
+export type { Place };
 
 const ROOM: Record<Exclude<Place, 'cafe' | 'supermarket' | 'park' | 'friends' | 'shop'>, { name: string; wall: string; floor: string; things: [string, number, number, number][] }> = {
   home: { name: 'nhà', wall: '#fbe9d2', floor: '#d9a877', things: [['🪟', 320, 175, 92], ['🖼️', 85, 175, 68], ['🪴', 560, 270, 92]] },
@@ -24,8 +25,8 @@ export function PlacePicture({ place, who, look, speaker, className }: { place: 
           {t}
         </text>
       ))}
-      <Person x={200} y={222} dir={1} look={LOOKS[look] ?? LOOKS.Linh!} talking={speaker === 'them'} />
-      <Person x={440} y={222} dir={-1} look={ME} talking={speaker === 'me'} />
+      <Person x={200} y={272} dir={1} look={LOOKS[look] ?? LOOKS.Linh!} talking={speaker === 'them'} />
+      <Person x={440} y={272} dir={-1} look={ME} talking={speaker === 'me'} />
     </svg>
   );
 }

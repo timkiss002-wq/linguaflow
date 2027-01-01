@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 import { PageHeader } from '@/components/PageHeader';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
-import { ScenePicture } from '@/features/scenes/ScenePicture';
+import { PlacePicture } from '@/features/talk/PlacePicture';
 import { TOPICS } from '@/lib/grammar/drills';
 import { POINTS, SCENES, heardScenes, isWrong, lessonDone, pointStates, readWays, wayById, wayOf, wayStats, wrongPoints, type PlaceId, type PointState } from '@/lib/grammar-ways';
 import { formatDay, todayKey } from '@/lib/roadmap/plan';
@@ -111,7 +111,7 @@ export default function GrammarPage() {
               return (
                 <li key={scene.id} className="overflow-hidden rounded-2xl border bg-card shadow-soft">
                   <Link to={`/hoi-thoai/${scene.id}`} className="group block hover:bg-accent/50">
-                    <ScenePicture place={scene.place} who={scene.who} speaker={null} />
+                    <PlacePicture place={scene.place} who={scene.who} look={scene.who} speaker={null} />
                     <span className="block px-4 pb-3 pt-3">
                       <span className="block font-medium group-hover:text-primary">{scene.title}</span>
                       <span className="block text-sm text-muted-foreground">
