@@ -117,7 +117,7 @@ export function SceneRun({ scene, date, done, onFirst, onDone }: { scene: Scene;
             )}
           </div>
         </div>
-        {sound.silent && <p className="text-xs text-muted-foreground">Máy này chưa phát được giọng tiếng {lang === 'zh' ? 'Trung' : 'Anh'}, nên bạn đọc chữ nhé.</p>}
+        {sound.silent && <p className="text-xs text-muted-foreground">Máy này chưa phát được giọng tiếng {{ en: 'Anh', zh: 'Trung', ko: 'Hàn', de: 'Đức' }[lang]}, nên bạn đọc chữ nhé.</p>}
       </div>
 
       <div className="space-y-4">
@@ -145,7 +145,7 @@ export function SceneRun({ scene, date, done, onFirst, onDone }: { scene: Scene;
                   <p className="text-sm">
                     <span className="font-semibold">Bạn muốn nói:</span> <span className="text-muted-foreground">{turn.vi}</span>
                   </p>
-                  <p className={cn('leading-relaxed', lang === 'zh' ? 'text-xl' : 'text-lg')} lang={lang}>
+                  <p className={cn('leading-relaxed', big(lang) ? 'text-xl' : 'text-lg')} lang={lang}>
                     {turn.before}
                     <span className="mx-1 inline-block w-24 border-b-2 border-dashed border-primary/60" aria-label="phần cần chọn" />
                     {turn.after}
@@ -159,7 +159,7 @@ export function SceneRun({ scene, date, done, onFirst, onDone }: { scene: Scene;
                         className="flex min-h-12 items-center gap-3 rounded-xl border bg-background px-4 py-2 text-left font-medium hover:border-primary/50 hover:bg-accent/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                       >
                         <span className="flex size-7 shrink-0 items-center justify-center rounded-md bg-muted text-xs font-bold text-muted-foreground">{k + 1}</span>
-                        <span lang={lang} className={cn(lang === 'zh' && 'text-lg')}>{o}</span>
+                        <span lang={lang} className={cn(big(lang) && 'text-lg')}>{o}</span>
                       </button>
                     ))}
                   </div>
@@ -197,7 +197,9 @@ export function SceneRun({ scene, date, done, onFirst, onDone }: { scene: Scene;
   );
 }
 
-type Lang = 'en' | 'zh';
+type Lang = 'en' | 'zh' | 'ko' | 'de';
+/** these scripts need a larger size to read well */
+const big = (l: Lang) => l === 'zh' || l === 'ko';
 
 function Theirs({ lang, who, text, py, vi, onPlay }: { lang: Lang; who: string; text: string; py?: string; vi?: string; onPlay?: () => void }) {
   return (
@@ -206,7 +208,7 @@ function Theirs({ lang, who, text, py, vi, onPlay }: { lang: Lang; who: string; 
         {lang === 'zh' ? who.at(who.endsWith('老师') || who.endsWith('大夫') ? 0 : -1) : who[0]}
       </span>
       <div className="max-w-[85%] rounded-2xl rounded-bl-sm bg-muted px-4 py-2.5">
-        <p lang={lang} className={cn(lang === 'zh' && 'text-lg')}>
+        <p lang={lang} className={cn(big(lang) && 'text-lg')}>
           {text}
         </p>
         {py && <p className="text-sm text-muted-foreground">{py}</p>}
@@ -224,7 +226,7 @@ function Theirs({ lang, who, text, py, vi, onPlay }: { lang: Lang; who: string; 
 function Mine({ lang, turn, py, vi, now }: { lang: Lang; turn: Turn; py: boolean; vi: boolean; now?: boolean }) {
   return (
     <div className={cn('ml-auto w-fit max-w-[88%] rounded-2xl rounded-br-sm border border-primary/20 bg-accent px-4 py-2.5', now && 'text-lg leading-relaxed')}>
-      <p lang={lang} className={cn(lang === 'zh' && 'text-xl')}>
+      <p lang={lang} className={cn(big(lang) && 'text-xl')}>
         {turn.before}
         <b className="font-semibold text-primary">{turn.right}</b>
         {turn.after}

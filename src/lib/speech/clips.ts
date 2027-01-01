@@ -1,6 +1,9 @@
 /** Recorded lines of the conversations (public/sounds/talks, made by scripts/build-voices.py). */
 
-/** Recordings of the Chinese conversations: public/sounds/talks-zh, made by scripts/build-voices-zh.py. */
+/** Recordings of the Chinese conversations: public/sounds/talks-zh (scripts/build-voices-zh.py); Korean and German: talks-ko, talks-de (scripts/build-voices-ko-de.py). */
+type Lang = 'en' | 'zh' | 'ko' | 'de';
+/** who reads the words and sentences outside a conversation */
+export const NARRATOR = 'Linh';
 
 /** File name from the speaker and the text: when a line is changed its old recording is no longer found, and the device's voice reads it. */
 const hash = (who: string, text: string): string => {
@@ -8,8 +11,8 @@ const hash = (who: string, text: string): string => {
   for (const c of `${who}|${text}`) h = Math.imul(h ^ c.codePointAt(0)!, 0x01000193) >>> 0;
   return h.toString(16).padStart(8, '0');
 };
-export const clipName = (who: string, text: string, lang: 'en' | 'zh' = 'en') => (lang === 'zh' ? hash(who, text) : `${who.toLowerCase()}-${hash(who, text)}`);
-export const clipUrl = (who: string, text: string, lang: 'en' | 'zh' = 'en') => `/sounds/${lang === 'zh' ? 'talks-zh' : 'talks'}/${clipName(who, text, lang)}.mp3`;
+export const clipName = (who: string, text: string, lang: Lang = 'en') => (lang !== 'en' ? hash(who, text) : `${who.toLowerCase()}-${hash(who, text)}`);
+export const clipUrl = (who: string, text: string, lang: Lang = 'en') => `/sounds/${lang === 'en' ? 'talks' : `talks-${lang}`}/${clipName(who, text, lang)}.mp3`;
 
 /** Plays a recording on `el`; 'missing' when there is none or it can't be played. Starting another one ends it as 'cancelled'. */
 export function playClip(el: HTMLAudioElement, url: string, opts: { rate: number; volume: number }): Promise<'ended' | 'cancelled' | 'missing'> {

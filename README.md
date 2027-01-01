@@ -60,7 +60,10 @@ Từ vựng (Sổ từ | Ôn tập), Ngữ pháp, Hội thoại; cùng giao di�
 - **Ôn tập**: từ theo lặp lại ngắt quãng, 3 bước (chọn nghĩa → der/die/das hoặc nghe chọn từ → gõ lại); câu ngữ pháp làm sai quay lại
   từ hôm sau cho tới khi đúng ngay lần đầu.
 - Tiến độ ở `de:v1` trong trình duyệt, đồng bộ theo tài khoản qua `progress_sync` nên không cần migration mới (`src/lib/de/progress.ts`).
-- Đọc bằng giọng tiếng Đức của máy; máy không có giọng thì câu nghe hiện bằng chữ.
+- Từ, câu và hội thoại tiếng Đức có giọng thu sẵn (`public/sounds/talks-de`); tên chữ cái do máy đọc. Hội thoại tiếng Hàn cũng có (`talks-ko`).
+  Thu thêm bằng `scripts/build-voices-ko-de.py` (Supertonic 3); câu chưa thu thì máy đọc, máy không có giọng thì hiện bằng chữ.
+- **Hội thoại tình huống** tiếng Đức (13) và tiếng Hàn (16) như bên tiếng Anh: `content/de|ko/scenes.txt`, sửa xong chạy
+  `npx vite-node scripts/build-scenes-ko-de.ts`. Mở khi học xong từ vựng và ngữ pháp tới bài ghi ở đầu tình huống. Tiến độ: `de-talk:v1`, `ko-talk:v1`.
 
 ## Trang tiếng Hàn (`/ko`, 12/2026)
 
@@ -124,7 +127,7 @@ và cùng trang Từ vựng với tiếng Anh.
   không chấm điểm, không thu âm. 24 tình huống × 6 lượt, mỗi tình huống mở khi đã học hết từ của lộ trình trong đó (`need`). Nội dung ở
   `content/zh/scenes.txt`; sửa xong chạy `npx vite-node scripts/build-zh-scenes.ts` (kiểm tra từ, ghi pinyin), rồi
   `scripts/build-voices-zh.py` để thu câu mới (giọng Kokoro, `public/sounds/talks-zh`); câu chưa thu thì máy đọc. Tiến độ ở `zh-talk:v1`,
-  đồng bộ theo tài khoản. Logic: `src/lib/hsk/talks.ts`.
+  đồng bộ theo tài khoản. Logic: `src/lib/hsk/talks.ts`, phần chung `src/lib/talks`, `src/features/scenes`.
 - **Ôn luyện HSKK** (`/zh/hskk`): 45 đề nói theo cấp HSK (HSK4: 30, HSK5: 15, `content/zh/hskk.json`; 10 đề HSK6 cũ chỉ còn để hiện bài đã lưu), không AI,
   không micro. 8 phút: 1 phút xem gợi ý (cách triển khai, ý tưởng, từ nên dùng) → gợi ý ẩn → 7 phút gõ bài.
   Hết giờ (hoặc nộp sớm) bài tự lưu vào bảng `hskk_answers`, không chấm điểm. Đề gợi ý hôm nay ưu tiên đề có nhiều từ đã học.

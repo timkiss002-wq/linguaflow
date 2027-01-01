@@ -85,15 +85,26 @@ def trim(a):
     return a[max(0, loud[0] - 600) : loud[-1] + 1800]
 
 
-def say(k, reader, who, text, py, key):
+def parts_of(text):
+    """Sentences; one of a word or two is read together with the next one (alone, the model adds a sound to it)."""
+    out = []
+    for p in re.findall(r"[^。！？]+[。！？]*", text):
+        if out and len(HAN.findall(out[-1])) < 4:
+            out[-1] += p
+        else:
+            out.append(p)
+    return out
+
+
+def say(k, reader, who, text, py, key, faster=0):
     """Sentence by sentence, a little slower than natives talk, the sentence to learn slower still, a breath in between."""
     out = []
     readings = syllables(text, py)
-    for part in re.findall(r"[^。！？]+[。！？]*", text):
+    for part in parts_of(text):
         n = len(HAN.findall(part))
         mine, readings = readings[:n], readings[n:]
         speed = 0.82 if key and key in part else 0.95 if n <= 4 else 0.88
-        a, _ = k.create(reader(part, mine), voice=VOICES[who], speed=speed, is_phonemes=True)
+        a, _ = k.create(reader(part, mine), voice=VOICES[who], speed=speed + faster, is_phonemes=True)
         a = trim(np.asarray(a, dtype=np.float64))
         edge = int(0.012 * SR)
         a[:edge] *= np.linspace(0, 1, edge)

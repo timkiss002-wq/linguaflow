@@ -32,7 +32,7 @@ export function SceneSummary({ scene, slips, onPlay }: { scene: Scene; slips: st
                   {point.name}
                   {slips.includes(t.point) && <Badge variant="warning">Nên xem lại</Badge>}
                 </p>
-                <p lang={lang} className={cn(lang === 'zh' && 'text-lg')}>
+                <p lang={lang} className={cn((lang === 'zh' || lang === 'ko') && 'text-lg')}>
                   {before}
                   <b className="font-semibold text-primary">{t.right}</b>
                   {after}

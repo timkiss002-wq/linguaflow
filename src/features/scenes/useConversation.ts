@@ -48,11 +48,13 @@ export type Speaker = 'them' | 'me' | null;
  * one of those the conversation simply goes on in writing.
  */
 export function useConversation(scene: Scene) {
-  const { place, voice: gender, who: name, lang = 'en' } = scene;
+  const { place, voice: gender, lang = 'en' } = scene;
+  // the Korean and German recordings are named after the drawn person, like those of the lessons
+  const name = lang === 'ko' || lang === 'de' ? scene.look! : scene.who;
   const settings = useProfile().data?.settings ?? DEFAULT_SETTINGS;
   const { voices: installed } = useVoices();
   const voices = useMemo(() => installed.filter((v) => matchesLanguage(v, lang)), [installed, lang]);
-  const chosen = lang === 'zh' ? settings.voiceZh : settings.voiceEn;
+  const chosen = lang === 'zh' ? settings.voiceZh : lang === 'en' ? settings.voiceEn : null;
   const [speaker, setSpeaker] = useState<Speaker>(null);
   const [silent, setSilent] = useState(false);
   const [on, setOn] = useState({ noise: isOn('noise'), music: isOn('music') });

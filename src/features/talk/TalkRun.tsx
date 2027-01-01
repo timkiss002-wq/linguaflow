@@ -6,33 +6,21 @@ import { SpeechErrorNotice } from '@/features/audio/SpeechErrorNotice';
 import { useSpeech } from '@/features/audio/useSpeech';
 import { shuffle } from '@/lib/hsk/session';
 import { cn } from '@/lib/utils';
-import { PlacePicture, type Place } from './PlacePicture';
+import type { TalkData } from './data';
+import { PlacePicture } from './PlacePicture';
 
 /**
  * A conversation the learner takes part in: the other person speaks, the learner picks the reply that fits, hears it and says it
  * aloud. No score: a reply that does not fit gets a hint and another go. Keys: 1–3 pick, Enter goes on, R listens again.
  */
-export interface TalkData {
-  lang: 'de' | 'ko';
-  place: Place;
-  /** the other person: name as shown, a word about them, their looks and how high their voice is */
-  who: string;
-  about?: string;
-  look: string;
-  pitch: number;
-  seed: number;
-  /** `wrong`: replies that do not fit, for the learner's lines */
-  lines: { me: boolean; text: string; vi: string; wrong?: string[] }[];
-}
-
 export function TalkRun({ talk, onDone }: { talk: TalkData; onDone: () => void }) {
   const { lang, lines } = talk;
   const [at, setAt] = useState(0);
   const [answered, setAnswered] = useState(false);
   const [tried, setTried] = useState<string[]>([]);
   const [vi, setVi] = useState(false);
-  const theirs = useSpeech(lang, { pitch: talk.pitch });
-  const mine = useSpeech(lang);
+  const theirs = useSpeech(lang, { pitch: talk.pitch, clip: talk.look });
+  const mine = useSpeech(lang, { clip: 'me' });
   const nextBtn = useRef<HTMLButtonElement>(null);
   const end = useRef<HTMLDivElement>(null);
   const line = lines[at]!;

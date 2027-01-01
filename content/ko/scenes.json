@@ -1,0 +1,2373 @@
+{
+ "$comment": "Ghi từ content/ko/scenes.txt bằng scripts/build-scenes-ko-de.ts, đừng sửa tay.",
+ "scenes": [
+  {
+   "id": "ban-moi",
+   "after": 2,
+   "place": "class",
+   "title": "Làm quen bạn cùng lớp",
+   "who": "지수",
+   "about": "bạn cùng lớp",
+   "intro": "Ngày đầu tiên đi học tiếng Hàn. 지수 ngồi cạnh bạn.",
+   "turns": [
+    {
+     "point": "1.1",
+     "name": "은/는",
+     "rule": "Tiểu từ chủ đề, nghĩa \"còn…, thì…\".",
+     "say": "안녕하세요? 저는 지수예요.",
+     "sayVi": "Xin chào. Mình là Jisu.",
+     "before": "안녕하세요? ",
+     "right": "저는 학생이에요",
+     "wrong": "저를 학생이에요",
+     "after": ". 만나서 반갑습니다.",
+     "vi": "Xin chào. Mình là học sinh. Rất vui được gặp bạn.",
+     "recast": "네, 학생이에요? 저는 대학생이에요.",
+     "phrases": [
+      [
+       "만나서 반갑습니다",
+       "rất vui được gặp"
+      ],
+      [
+       "저는",
+       "mình thì, tôi thì"
+      ]
+     ]
+    },
+    {
+     "point": "1.2",
+     "name": "N이에요/예요",
+     "rule": "\"Là N\" (lịch sự).",
+     "say": "중국 사람이에요?",
+     "sayVi": "Bạn là người Trung Quốc à?",
+     "before": "아니요, 저는 ",
+     "right": "베트남 사람이에요",
+     "wrong": "베트남 사람예요",
+     "after": ".",
+     "vi": "Không, mình là người Việt Nam.",
+     "recast": "베트남 사람이에요? 반갑습니다!",
+     "phrases": [
+      [
+       "베트남 사람",
+       "người Việt Nam"
+      ],
+      [
+       "중국 사람",
+       "người Trung Quốc"
+      ]
+     ]
+    },
+    {
+     "point": "2.2",
+     "name": "N이/가 아니에요",
+     "rule": "\"Không phải là N\".",
+     "say": "민수 씨도 베트남 사람이에요?",
+     "sayVi": "Minsu cũng là người Việt Nam à?",
+     "before": "아니요, 민수 씨는 ",
+     "right": "베트남 사람이 아니에요",
+     "wrong": "베트남 사람을 아니에요",
+     "after": ". 한국 사람이에요.",
+     "vi": "Không, Minsu không phải người Việt Nam. Cậu ấy là người Hàn Quốc.",
+     "recast": "민수 씨는 베트남 사람이 아니에요? 네!",
+     "phrases": [
+      [
+       "아니요",
+       "không"
+      ],
+      [
+       "한국 사람",
+       "người Hàn Quốc"
+      ]
+     ]
+    },
+    {
+     "point": "2.1",
+     "name": "이/가",
+     "rule": "Tiểu từ chủ ngữ: đánh dấu người/vật làm chủ ngữ, thường dùng khi nêu thông tin mới hoặc sau từ hỏi như 누구.",
+     "say": "저 사람은 누구예요?",
+     "sayVi": "Người kia là ai?",
+     "before": "제 친구예요. ",
+     "right": "이름이 마이예요",
+     "wrong": "이름을 마이예요",
+     "after": ".",
+     "vi": "Bạn mình đấy. Tên là Mai.",
+     "recast": "이름이 마이예요? 마이 씨, 안녕하세요?",
+     "phrases": [
+      [
+       "제 친구",
+       "bạn của mình"
+      ],
+      [
+       "이름",
+       "tên"
+      ]
+     ]
+    },
+    {
+     "point": "ban-moi-5",
+     "name": "Hỏi nghề nghiệp 직업이 뭐예요?",
+     "rule": "직업이 + 뭐예요?",
+     "say": "마이 씨는 가수예요?",
+     "sayVi": "Mai là ca sĩ à?",
+     "before": "아니요, 요리사예요. 지수 씨 친구는 ",
+     "right": "직업이 뭐예요",
+     "wrong": "직업이 누구예요",
+     "after": "?",
+     "vi": "Không, cậu ấy là đầu bếp. Bạn của Jisu làm nghề gì?",
+     "recast": "직업이 뭐예요? 제 친구는 간호사예요.",
+     "phrases": [
+      [
+       "직업",
+       "nghề nghiệp"
+      ],
+      [
+       "뭐예요",
+       "là gì"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "저는 + N이에요/예요",
+     "use": "giới thiệu bản thân",
+     "said": "저는 학생이에요",
+     "more": "저는 회사원이에요."
+    },
+    {
+     "form": "N이/가 아니에요",
+     "use": "nói không phải",
+     "said": "베트남 사람이 아니에요",
+     "more": "저는 의사가 아니에요."
+    },
+    {
+     "form": "직업이 뭐예요?",
+     "use": "hỏi nghề nghiệp",
+     "said": "직업이 뭐예요",
+     "more": "민수 씨는 직업이 뭐예요?"
+    }
+   ],
+   "end": "잘 부탁드립니다!",
+   "endVi": "Mong được giúp đỡ nhé!"
+  },
+  {
+   "id": "mua-trai-cay",
+   "after": 5,
+   "place": "shop",
+   "title": "Mua hoa quả ở chợ",
+   "who": "민수",
+   "about": "người bán",
+   "intro": "Bạn ghé hàng hoa quả của 민수.",
+   "turns": [
+    {
+     "point": "mua-trai-cay-1",
+     "name": "Gọi món, mua đồ N 주세요",
+     "rule": "N + 주세요",
+     "say": "어서 오세요!",
+     "sayVi": "Xin mời vào!",
+     "before": "안녕하세요? ",
+     "right": "사과 주세요",
+     "wrong": "사과는 이에요",
+     "after": ".",
+     "vi": "Xin chào. Cho tôi táo.",
+     "recast": "사과 주세요? 네!",
+     "phrases": [
+      [
+       "주세요",
+       "cho tôi"
+      ],
+      [
+       "어서 오세요",
+       "xin mời vào"
+      ]
+     ]
+    },
+    {
+     "point": "4.2",
+     "name": "수 + 단위명사",
+     "rule": "Số thuần Hàn (한, 두, 세, 네…) + đơn vị đếm: 개 (vật), 명 (người), 마리 (con vật), 권 (sách), 잔 (ly).",
+     "say": "네, 사과 몇 개요?",
+     "sayVi": "Vâng, mấy quả táo ạ?",
+     "before": "",
+     "right": "다섯 개 주세요",
+     "wrong": "오 개 주세요",
+     "after": ".",
+     "vi": "Cho tôi năm quả.",
+     "recast": "다섯 개요? 네, 여기 있어요.",
+     "phrases": [
+      [
+       "다섯 개",
+       "năm cái, năm quả"
+      ],
+      [
+       "몇 개",
+       "mấy cái"
+      ]
+     ]
+    },
+    {
+     "point": "5.2",
+     "name": "얼마 / 몇",
+     "rule": "얼마 hỏi giá tiền hoặc lượng không đếm rõ; 몇 hỏi số đếm được và đi với đơn vị (몇 개, 몇 월, 몇 명).",
+     "say": "여기 있어요.",
+     "sayVi": "Của bạn đây.",
+     "before": "감사합니다. ",
+     "right": "얼마예요",
+     "wrong": "며칠이에요",
+     "after": "?",
+     "vi": "Cảm ơn. Bao nhiêu tiền vậy?",
+     "recast": "얼마예요? 오천 원이에요.",
+     "phrases": [
+      [
+       "얼마예요",
+       "bao nhiêu tiền"
+      ],
+      [
+       "여기 있어요",
+       "đây ạ"
+      ]
+     ]
+    },
+    {
+     "point": "3.2",
+     "name": "있어요/없어요",
+     "rule": "\"Có\" / \"không có\".",
+     "say": "오천 원이에요. 빵도 있어요.",
+     "sayVi": "5.000 won. Có cả bánh mì nữa.",
+     "before": "",
+     "right": "물도 있어요",
+     "wrong": "물도 이에요",
+     "after": "? 물 한 병 주세요.",
+     "vi": "Có nước không? Cho tôi một chai nước.",
+     "recast": "네, 물도 있어요.",
+     "phrases": [
+      [
+       "물 한 병",
+       "một chai nước"
+      ],
+      [
+       "있어요",
+       "có"
+      ]
+     ]
+    },
+    {
+     "point": "4.1",
+     "name": "N도",
+     "rule": "\"Cũng\".",
+     "say": "네, 물은 천 원이에요.",
+     "sayVi": "Có, nước 1.000 won.",
+     "before": "네. 빵도 한 개 주세요. 커피",
+     "right": "도 있어요",
+     "wrong": "가도 있어요",
+     "after": "?",
+     "vi": "Vâng. Cho tôi cả một cái bánh mì. Cà phê cũng có chứ?",
+     "recast": "아니요, 커피는 없어요. 죄송합니다.",
+     "phrases": [
+      [
+       "커피도",
+       "cả cà phê"
+      ],
+      [
+       "없어요",
+       "không có"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "N 주세요",
+     "use": "mua đồ, gọi món",
+     "said": "사과 주세요",
+     "more": "커피 두 잔 주세요."
+    },
+    {
+     "form": "얼마예요?",
+     "use": "hỏi giá",
+     "said": "얼마예요",
+     "more": "이 가방은 얼마예요?"
+    },
+    {
+     "form": "N도 있어요?",
+     "use": "hỏi còn có thêm gì",
+     "said": "물도 있어요",
+     "more": "우산도 있어요?"
+    }
+   ],
+   "end": "감사합니다. 안녕히 가세요!",
+   "endVi": "Cảm ơn. Tạm biệt ạ!"
+  },
+  {
+   "id": "tim-dien-thoai",
+   "after": 7,
+   "place": "home",
+   "title": "Tìm điện thoại",
+   "who": "지수",
+   "about": "bạn cùng phòng",
+   "intro": "Sắp đi học mà bạn không thấy điện thoại đâu.",
+   "turns": [
+    {
+     "point": "7.1",
+     "name": "위/아래/앞/뒤/옆/안 에 있어요",
+     "rule": "N1 + vị trí + 에 있어요: \"N2 ở trên/dưới/trước/sau/cạnh/trong N1\".",
+     "say": "뭐가 없어요?",
+     "sayVi": "Bạn mất gì à?",
+     "before": "제 휴대폰이 없어요. ",
+     "right": "휴대폰이 어디에 있어요",
+     "wrong": "휴대폰이 어디예요 있어요",
+     "after": "?",
+     "vi": "Điện thoại của mình không thấy đâu. Điện thoại ở đâu nhỉ?",
+     "recast": "네, 휴대폰이 어디에 있어요?",
+     "phrases": [
+      [
+       "어디에 있어요",
+       "ở đâu"
+      ],
+      [
+       "제 휴대폰",
+       "điện thoại của mình"
+      ]
+     ]
+    },
+    {
+     "point": "tim-dien-thoai-2",
+     "name": "Vị trí 위에 있어요",
+     "rule": "N + 위 / 아래 / 옆 + 에 있어요",
+     "say": "책상 위에 없어요?",
+     "sayVi": "Không có trên bàn à?",
+     "before": "네, 없어요. ",
+     "right": "책상 위에",
+     "wrong": "위에 책상",
+     "after": " 책과 안경이 있어요.",
+     "vi": "Ừ, không có. Trên bàn chỉ có sách và kính.",
+     "recast": "책상 위에 책과 안경이 있어요?",
+     "phrases": [
+      [
+       "책상 위",
+       "trên bàn học"
+      ],
+      [
+       "안경",
+       "kính"
+      ]
+     ]
+    },
+    {
+     "point": "7.2",
+     "name": "N와/과",
+     "rule": "\"Và, cùng với\".",
+     "say": "가방 안은요?",
+     "sayVi": "Thế trong cặp thì sao?",
+     "before": "가방 안에 ",
+     "right": "지갑과 열쇠가 있어요",
+     "wrong": "지갑를 열쇠가 있어요",
+     "after": ". 휴대폰은 없어요.",
+     "vi": "Trong cặp có ví và chìa khóa. Không có điện thoại.",
+     "recast": "지갑과 열쇠가 있어요? 휴대폰은 없어요?",
+     "phrases": [
+      [
+       "가방 안",
+       "trong cặp"
+      ],
+      [
+       "지갑",
+       "ví"
+      ]
+     ]
+    },
+    {
+     "point": "2.2",
+     "name": "N이/가 아니에요",
+     "rule": "\"Không phải là N\".",
+     "say": "저기 소파 옆에 휴대폰이 있어요!",
+     "sayVi": "Kia kìa, có cái điện thoại cạnh sofa!",
+     "before": "아니요, 그것은 ",
+     "right": "제 휴대폰이 아니에요",
+     "wrong": "제 휴대폰을 아니에요",
+     "after": ". 지수 씨 휴대폰이에요.",
+     "vi": "Không, cái đó không phải của mình. Đó là điện thoại của Jisu.",
+     "recast": "네? 제 휴대폰이에요?",
+     "phrases": [
+      [
+       "소파 옆",
+       "cạnh sofa"
+      ],
+      [
+       "그것",
+       "cái đó"
+      ]
+     ]
+    },
+    {
+     "point": "6.2",
+     "name": "N에 (thời điểm)",
+     "rule": "Gắn sau từ chỉ thời điểm cụ thể (giờ, thứ, buổi) với nghĩa \"vào lúc\".",
+     "say": "아, 제 휴대폰이에요! 지금 몇 시예요?",
+     "sayVi": "À, điện thoại của mình! Bây giờ mấy giờ rồi?",
+     "before": "아홉 시예요! ",
+     "right": "아홉 시 반에 수업이 있어요",
+     "wrong": "아홉 시 반이 수업에 있어요",
+     "after": ".",
+     "vi": "Chín giờ rồi! Chín rưỡi mình có tiết học.",
+     "recast": "아홉 시 반에 수업이 있어요? 네!",
+     "phrases": [
+      [
+       "몇 시예요",
+       "mấy giờ rồi"
+      ],
+      [
+       "수업이 있어요",
+       "có tiết học"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "N이/가 어디에 있어요?",
+     "use": "hỏi vị trí",
+     "said": "휴대폰이 어디에 있어요",
+     "more": "화장실이 어디에 있어요?"
+    },
+    {
+     "form": "N 위 / 옆 / 안에 있어요",
+     "use": "chỉ vị trí",
+     "said": "책상 위에 책과 안경이 있어요",
+     "more": "은행 옆에 편의점이 있어요."
+    },
+    {
+     "form": "N시에 + N이/가 있어요",
+     "use": "nói lịch",
+     "said": "아홉 시 반에 수업이 있어요",
+     "more": "세 시에 약속이 있어요."
+    }
+   ],
+   "end": "휴대폰이 냉장고 위에 있어요! 여기요!",
+   "endVi": "Điện thoại ở trên tủ lạnh! Đây này!"
+  },
+  {
+   "id": "ngay-thuong",
+   "after": 9,
+   "place": "cafe",
+   "title": "Một ngày của bạn",
+   "who": "민수",
+   "about": "đồng nghiệp",
+   "intro": "Giờ nghỉ, bạn và 민수 uống cà phê, nói chuyện thường ngày.",
+   "turns": [
+    {
+     "point": "6.2",
+     "name": "N에 (thời điểm)",
+     "rule": "Gắn sau từ chỉ thời điểm cụ thể (giờ, thứ, buổi) với nghĩa \"vào lúc\".",
+     "say": "매일 몇 시에 일어나요?",
+     "sayVi": "Hằng ngày bạn dậy lúc mấy giờ?",
+     "before": "저는 ",
+     "right": "일곱 시에 일어나요",
+     "wrong": "일곱 시를 일어나요",
+     "after": ". 그리고 운동해요.",
+     "vi": "Mình dậy lúc bảy giờ. Rồi tập thể dục.",
+     "recast": "일곱 시에 일어나요? 저는 여덟 시에 일어나요.",
+     "phrases": [
+      [
+       "몇 시에",
+       "lúc mấy giờ"
+      ],
+      [
+       "일어나요",
+       "thức dậy"
+      ]
+     ]
+    },
+    {
+     "point": "9.1",
+     "name": "안 + V/A",
+     "rule": "Đặt 안 trước động từ hoặc tính từ để phủ định (\"không\").",
+     "say": "아침을 먹어요?",
+     "sayVi": "Bạn có ăn sáng không?",
+     "before": "아니요, 아침은 ",
+     "right": "안 먹어요",
+     "wrong": "먹어 안 해요",
+     "after": ". 커피를 마셔요.",
+     "vi": "Không, mình không ăn sáng. Mình uống cà phê.",
+     "recast": "안 먹어요? 아, 커피는 마셔요!",
+     "phrases": [
+      [
+       "아침",
+       "bữa sáng, buổi sáng"
+      ],
+      [
+       "안 먹어요",
+       "không ăn"
+      ]
+     ]
+    },
+    {
+     "point": "8.2",
+     "name": "N을/를",
+     "rule": "Tiểu từ tân ngữ, đứng sau danh từ chịu tác động của động từ.",
+     "say": "저녁에 뭐 해요?",
+     "sayVi": "Buổi tối bạn làm gì?",
+     "before": "저녁에 집에서 ",
+     "right": "한국어를 공부해요",
+     "wrong": "한국어에 공부해요",
+     "after": ". 아주 재미있어요.",
+     "vi": "Buổi tối mình học tiếng Hàn ở nhà. Rất thú vị.",
+     "recast": "한국어를 공부해요? 와, 좋아요!",
+     "phrases": [
+      [
+       "집에서",
+       "ở nhà"
+      ],
+      [
+       "재미있어요",
+       "thú vị"
+      ]
+     ]
+    },
+    {
+     "point": "9.2",
+     "name": "V/A-지 않아요",
+     "rule": "Phủ định dạng dài, nghĩa giống 안: gốc động từ/tính từ + 지 않아요.",
+     "say": "한국어는 아주 복잡해요?",
+     "sayVi": "Tiếng Hàn phức tạp lắm à?",
+     "before": "아니요, ",
+     "right": "별로 복잡하지 않아요",
+     "wrong": "별로 복잡해요",
+     "after": ". 그런데 책이 조금 비싸요.",
+     "vi": "Không, không phức tạp lắm. Nhưng sách hơi đắt.",
+     "recast": "별로 복잡하지 않아요? 네, 좋아요!",
+     "phrases": [
+      [
+       "별로 …지 않아요",
+       "không… lắm"
+      ],
+      [
+       "그런데",
+       "nhưng"
+      ]
+     ]
+    },
+    {
+     "point": "8.1",
+     "name": "V-아요/어요",
+     "rule": "Đuôi câu lịch sự ở hiện tại.",
+     "say": "주말에는 뭐 해요?",
+     "sayVi": "Cuối tuần thì làm gì?",
+     "before": "친구를 만나요. 그리고 친구와 ",
+     "right": "밥을 먹어요",
+     "wrong": "밥을 먹다요",
+     "after": ".",
+     "vi": "Mình gặp bạn bè. Rồi cùng ăn cơm.",
+     "recast": "친구를 만나요? 저도 주말에 친구를 만나요.",
+     "phrases": [
+      [
+       "친구를 만나요",
+       "gặp bạn"
+      ],
+      [
+       "밥을 먹어요",
+       "ăn cơm"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "N시에 일어나요",
+     "use": "kể giờ giấc",
+     "said": "일곱 시에 일어나요",
+     "more": "저는 열한 시에 자요."
+    },
+    {
+     "form": "안 + V",
+     "use": "nói không làm",
+     "said": "아침은 안 먹어요",
+     "more": "저는 커피를 안 마셔요."
+    },
+    {
+     "form": "별로 + V-지 않아요",
+     "use": "không… lắm",
+     "said": "별로 복잡하지 않아요",
+     "more": "이 가방은 별로 비싸지 않아요."
+    }
+   ],
+   "end": "토요일에 시간이 있어요? 우리 커피 마셔요!",
+   "endVi": "Thứ bảy bạn rảnh không? Cùng uống cà phê nhé!"
+  },
+  {
+   "id": "anh-gia-dinh",
+   "after": 10,
+   "place": "home",
+   "title": "Xem ảnh gia đình",
+   "who": "지수",
+   "about": "bạn thân",
+   "intro": "지수 đến nhà chơi và thấy tấm ảnh gia đình bạn.",
+   "turns": [
+    {
+     "point": "10.1",
+     "name": "N의",
+     "rule": "Tiểu từ sở hữu \"của\": N1의 N2 = N2 của N1.",
+     "say": "이 사람들은 누구예요?",
+     "sayVi": "Những người này là ai?",
+     "before": "",
+     "right": "제 가족이에요",
+     "wrong": "저 가족이에요",
+     "after": ". 이분은 우리 어머니예요.",
+     "vi": "Gia đình mình đấy. Đây là mẹ mình.",
+     "recast": "네, 가족이에요? 어머니가 아주 예뻐요!",
+     "phrases": [
+      [
+       "제 가족",
+       "gia đình mình"
+      ],
+      [
+       "우리 어머니",
+       "mẹ mình"
+      ]
+     ]
+    },
+    {
+     "point": "2.1",
+     "name": "이/가",
+     "rule": "Tiểu từ chủ ngữ: đánh dấu người/vật làm chủ ngữ, thường dùng khi nêu thông tin mới hoặc sau từ hỏi như 누구.",
+     "say": "이 아이는 동생이에요?",
+     "sayVi": "Em bé này là em bạn à?",
+     "before": "네, 여동생이에요. ",
+     "right": "여동생이 여섯 살이에요",
+     "wrong": "여동생을 여섯 살이에요",
+     "after": ".",
+     "vi": "Ừ, em gái mình. Em sáu tuổi.",
+     "recast": "여섯 살이에요? 아주 예뻐요!",
+     "phrases": [
+      [
+       "여동생",
+       "em gái"
+      ],
+      [
+       "여섯 살",
+       "sáu tuổi"
+      ]
+     ]
+    },
+    {
+     "point": "3.2",
+     "name": "있어요/없어요",
+     "rule": "\"Có\" / \"không có\".",
+     "say": "형도 있어요?",
+     "sayVi": "Bạn có anh trai không?",
+     "before": "",
+     "right": "형은 없어요",
+     "wrong": "형은 아니에요",
+     "after": ". 누나가 한 명 있어요. 누나는 은행원이에요.",
+     "vi": "Mình không có anh trai. Mình có một chị gái. Chị là nhân viên ngân hàng.",
+     "recast": "형은 없어요? 누나가 있어요!",
+     "phrases": [
+      [
+       "한 명",
+       "một người"
+      ],
+      [
+       "누나",
+       "chị gái (con trai gọi)"
+      ]
+     ]
+    },
+    {
+     "point": "10.2",
+     "name": "N에게/한테/께",
+     "rule": "Tiểu từ chỉ người nhận hành động, \"cho/với N\".",
+     "say": "오늘은 어머니 생일이에요?",
+     "sayVi": "Hôm nay là sinh nhật mẹ bạn à?",
+     "before": "네! ",
+     "right": "어머니께 선물을 드려요",
+     "wrong": "어머니께 선물을 줘요",
+     "after": ". 가방이에요.",
+     "vi": "Đúng rồi! Mình tặng quà cho mẹ. Là cái túi xách.",
+     "recast": "어머니께 선물을 드려요? 아주 좋아요!",
+     "phrases": [
+      [
+       "선물",
+       "quà"
+      ],
+      [
+       "드려요",
+       "biếu, tặng (kính trọng)"
+      ]
+     ]
+    },
+    {
+     "point": "anh-gia-dinh-5",
+     "name": "Không có 없어요",
+     "rule": "N이/가 + 없어요",
+     "say": "아버지도 지금 집에 있어요?",
+     "sayVi": "Bố bạn bây giờ cũng ở nhà à?",
+     "before": "아니요, 아버지는 ",
+     "right": "집에 없어요",
+     "wrong": "집에 안 있어요",
+     "after": ". 오늘도 일해요.",
+     "vi": "Không, bố mình không ở nhà. Hôm nay bố vẫn đi làm.",
+     "recast": "아버지는 오늘도 일해요? 아주 바빠요!",
+     "phrases": [
+      [
+       "오늘도",
+       "hôm nay cũng"
+      ],
+      [
+       "일해요",
+       "làm việc"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "이분은 우리 + N예요",
+     "use": "giới thiệu người trong nhà",
+     "said": "이분은 우리 어머니예요",
+     "more": "이분은 우리 선생님이에요."
+    },
+    {
+     "form": "N이/가 N살이에요",
+     "use": "nói tuổi",
+     "said": "여동생이 여섯 살이에요",
+     "more": "제 동생은 열 살이에요."
+    },
+    {
+     "form": "N께 N을/를 드려요",
+     "use": "tặng, biếu người lớn",
+     "said": "어머니께 선물을 드려요",
+     "more": "할머니께 커피를 드려요."
+    }
+   ],
+   "end": "가족이 모두 좋아요!",
+   "endVi": "Cả nhà bạn ai cũng dễ thương!"
+  },
+  {
+   "id": "goi-mon",
+   "after": 12,
+   "place": "cafe",
+   "title": "Đi ăn quán Hàn",
+   "who": "지수",
+   "about": "bạn thân",
+   "intro": "Tan học, bạn và 지수 vào một quán ăn Hàn Quốc.",
+   "turns": [
+    {
+     "point": "12.1",
+     "name": "V-고 싶어요",
+     "rule": "\"Muốn làm V\": gốc động từ + 고 싶어요.",
+     "say": "배고파요! 뭐 먹을까요?",
+     "sayVi": "Đói quá! Mình ăn gì nhỉ?",
+     "before": "저는 ",
+     "right": "비빔밥을 먹고 싶어요",
+     "wrong": "비빔밥을 먹어 싶어요",
+     "after": ". 지수 씨는요?",
+     "vi": "Mình muốn ăn cơm trộn. Còn Jisu?",
+     "recast": "비빔밥을 먹고 싶어요? 저는 냉면요!",
+     "phrases": [
+      [
+       "배고파요",
+       "đói bụng"
+      ],
+      [
+       "먹고 싶어요",
+       "muốn ăn"
+      ]
+     ]
+    },
+    {
+     "point": "12.2",
+     "name": "V-(으)ㄹ까요?",
+     "rule": "Hỏi ý người nghe hoặc rủ làm cùng: \"chúng ta… nhé?\".",
+     "say": "저는 냉면을 먹고 싶어요. 삼겹살도 시킬까요?",
+     "sayVi": "Mình muốn ăn mì lạnh. Gọi cả thịt ba chỉ nướng nhé?",
+     "before": "네, 좋아요! ",
+     "right": "삼겹살 이 인분 시킬까요",
+     "wrong": "삼겹살 이 인분 시키까요",
+     "after": "?",
+     "vi": "Được đấy! Gọi hai suất ba chỉ nhé?",
+     "recast": "네, 삼겹살 이 인분 시킬까요? 좋아요!",
+     "phrases": [
+      [
+       "이 인분",
+       "hai suất"
+      ],
+      [
+       "시키다",
+       "gọi món"
+      ]
+     ]
+    },
+    {
+     "point": "11.1",
+     "name": "V-(으)세요",
+     "rule": "Đuôi kính ngữ lịch sự: dùng để hỏi, mời hoặc yêu cầu nhẹ người trên/người lạ (\"xin hãy…\", \"ngài có… không?\").",
+     "say": "여기 비빔밥이 있어요. 맛있게 드세요!",
+     "sayVi": "Cơm trộn đây rồi. Chúc ngon miệng!",
+     "before": "네, 감사합니다. 지수 씨도 ",
+     "right": "많이 드세요",
+     "wrong": "많이 먹으요",
+     "after": ".",
+     "vi": "Cảm ơn nhé. Jisu cũng ăn nhiều vào.",
+     "recast": "네, 많이 드세요! 아주 맛있어요.",
+     "phrases": [
+      [
+       "맛있게 드세요",
+       "chúc ngon miệng"
+      ],
+      [
+       "많이 드세요",
+       "ăn nhiều nhé"
+      ]
+     ]
+    },
+    {
+     "point": "9.2",
+     "name": "V/A-지 않아요",
+     "rule": "Phủ định dạng dài, nghĩa giống 안: gốc động từ/tính từ + 지 않아요.",
+     "say": "이 김치는 너무 맵지 않아요?",
+     "sayVi": "Kim chi này có cay quá không?",
+     "before": "아니요, ",
+     "right": "맵지 않아요",
+     "wrong": "맵 않아요",
+     "after": ". 아주 맛있어요!",
+     "vi": "Không, không cay. Ngon lắm!",
+     "recast": "맵지 않아요? 저는 너무 매워요!",
+     "phrases": [
+      [
+       "맵지 않아요",
+       "không cay"
+      ],
+      [
+       "너무",
+       "quá"
+      ]
+     ]
+    },
+    {
+     "point": "goi-mon-5",
+     "name": "Trả bằng gì N(으)로",
+     "rule": "N(으)로 + 계산해요",
+     "say": "아, 배불러요! 우리 계산할까요?",
+     "sayVi": "Ôi, no quá! Mình tính tiền nhé?",
+     "before": "네. ",
+     "right": "카드로 계산해요",
+     "wrong": "카드를로 계산해요",
+     "after": ". 오늘은 제가 사요!",
+     "vi": "Ừ. Trả bằng thẻ. Hôm nay mình đãi!",
+     "recast": "카드로 계산해요? 감사합니다!",
+     "phrases": [
+      [
+       "계산해요",
+       "tính tiền"
+      ],
+      [
+       "제가 사요",
+       "mình đãi"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "V-고 싶어요",
+     "use": "nói điều mình muốn",
+     "said": "저는 비빔밥을 먹고 싶어요",
+     "more": "저는 영화를 보고 싶어요."
+    },
+    {
+     "form": "V-(으)ㄹ까요?",
+     "use": "rủ, hỏi ý bạn",
+     "said": "삼겹살 이 인분 시킬까요",
+     "more": "같이 커피를 마실까요?"
+    },
+    {
+     "form": "오늘은 제가 사요",
+     "use": "mời, đãi bạn",
+     "said": "오늘은 제가 사요",
+     "more": "커피는 제가 사요."
+    }
+   ],
+   "end": "내일은 제가 살게요!",
+   "endVi": "Mai để mình đãi!"
+  },
+  {
+   "id": "mua-ao",
+   "after": 15,
+   "place": "shop",
+   "title": "Mua áo khoác",
+   "who": "지수",
+   "about": "nhân viên cửa hàng",
+   "intro": "Trời lạnh dần. Bạn vào cửa hàng quần áo của 지수.",
+   "turns": [
+    {
+     "point": "12.1",
+     "name": "V-고 싶어요",
+     "rule": "\"Muốn làm V\": gốc động từ + 고 싶어요.",
+     "say": "어서 오세요! 뭐 찾으세요?",
+     "sayVi": "Xin mời vào! Anh tìm gì ạ?",
+     "before": "코트를 ",
+     "right": "사고 싶어요",
+     "wrong": "사 싶어요",
+     "after": ". 검은색 코트가 있어요?",
+     "vi": "Tôi muốn mua áo khoác dài. Có áo màu đen không?",
+     "recast": "네, 코트를 사고 싶어요? 여기 많이 있어요.",
+     "phrases": [
+      [
+       "코트",
+       "áo khoác dài"
+      ],
+      [
+       "검은색",
+       "màu đen"
+      ]
+     ]
+    },
+    {
+     "point": "15.1",
+     "name": "A-(으)ㄴ N",
+     "rule": "Tính từ bổ nghĩa cho danh từ đứng sau: gốc không patchim + ㄴ (예쁘다 → 예쁜), có patchim + 은 (작다 → 작은).",
+     "say": "네, 이 코트는 어때요?",
+     "sayVi": "Có, áo này thế nào ạ?",
+     "before": "좋아요. 그런데 ",
+     "right": "더 긴 코트는",
+     "wrong": "더 길은 코트는",
+     "after": " 없어요?",
+     "vi": "Được đấy. Nhưng không có áo nào dài hơn à?",
+     "recast": "더 긴 코트요? 네, 잠시 기다리세요.",
+     "phrases": [
+      [
+       "더 긴 코트",
+       "áo dài hơn"
+      ],
+      [
+       "어때요",
+       "thế nào"
+      ]
+     ]
+    },
+    {
+     "point": "15.2",
+     "name": "V-고",
+     "rule": "Nối hai động từ/tính từ: \"và, rồi\", theo thứ tự thời gian hoặc liệt kê.",
+     "say": "여기 회색 코트가 있어요. 손님에게 잘 어울려요.",
+     "sayVi": "Có áo màu xám đây. Hợp với anh lắm.",
+     "before": "네, ",
+     "right": "길고 예뻐요",
+     "wrong": "길어고 예뻐요",
+     "after": ". 큰 사이즈예요?",
+     "vi": "Vâng, vừa dài vừa đẹp. Cỡ lớn phải không?",
+     "recast": "네, 길고 예뻐요! 큰 사이즈예요.",
+     "phrases": [
+      [
+       "길고 예뻐요",
+       "dài và đẹp"
+      ],
+      [
+       "큰 사이즈",
+       "cỡ lớn"
+      ]
+     ]
+    },
+    {
+     "point": "13.1",
+     "name": "V-(으)ㄹ게요",
+     "rule": "Nói ý định/lời hứa của mình ngay lúc nói (\"để tôi…\", \"tôi sẽ…\"), có cảm giác báo cho người nghe.",
+     "say": "이 코트는 지금 할인해요. 팔만 원이에요.",
+     "sayVi": "Áo này đang giảm giá. 80.000 won ạ.",
+     "before": "좋아요! ",
+     "right": "이 코트로 할게요",
+     "wrong": "이 코트로 하게요",
+     "after": ".",
+     "vi": "Được! Tôi lấy chiếc này.",
+     "recast": "이 코트로 할게요? 네, 감사합니다!",
+     "phrases": [
+      [
+       "할인해요",
+       "giảm giá"
+      ],
+      [
+       "이 코트로 할게요",
+       "tôi lấy chiếc này"
+      ]
+     ]
+    },
+    {
+     "point": "14.2",
+     "name": "N만",
+     "rule": "Tiểu từ \"chỉ\": nhấn mạnh chỉ N mà không phải cái khác.",
+     "say": "바지도 세일해요. 바지도 살래요?",
+     "sayVi": "Quần cũng đang giảm giá. Anh mua quần luôn không?",
+     "before": "아니요, 오늘은 ",
+     "right": "코트만 살게요",
+     "wrong": "만 코트 살게요",
+     "after": ". 카드로 계산할게요.",
+     "vi": "Không, hôm nay tôi chỉ mua áo khoác. Tôi trả bằng thẻ.",
+     "recast": "코트만요? 네, 카드 주세요.",
+     "phrases": [
+      [
+       "코트만",
+       "chỉ áo khoác"
+      ],
+      [
+       "카드로",
+       "bằng thẻ"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "더 + A-(으)ㄴ N은 없어요?",
+     "use": "hỏi đồ khác hợp hơn",
+     "said": "더 긴 코트는 없어요",
+     "more": "더 싼 가방은 없어요?"
+    },
+    {
+     "form": "N(으)로 할게요",
+     "use": "chốt món, chốt đồ",
+     "said": "이 코트로 할게요",
+     "more": "저는 냉면으로 할게요."
+    },
+    {
+     "form": "N만 + V",
+     "use": "chỉ… thôi",
+     "said": "오늘은 코트만 살게요",
+     "more": "저는 물만 마실게요."
+    }
+   ],
+   "end": "감사합니다. 안녕히 가세요!",
+   "endVi": "Cảm ơn anh. Tạm biệt ạ!"
+  },
+  {
+   "id": "hoi-duong",
+   "after": 16,
+   "place": "park",
+   "title": "Hỏi đường đến ga",
+   "who": "지수",
+   "about": "người đi đường",
+   "intro": "Bạn đang ở Seoul, loay hoay với tấm bản đồ. Một người ngồi trong công viên hỏi thăm.",
+   "turns": [
+    {
+     "point": "12.1",
+     "name": "V-고 싶어요",
+     "rule": "\"Muốn làm V\": gốc động từ + 고 싶어요.",
+     "say": "실례합니다. 길을 찾으세요?",
+     "sayVi": "Xin lỗi, bạn đang tìm đường à?",
+     "before": "네, 지하철역에 ",
+     "right": "가고 싶어요",
+     "wrong": "가 싶어요",
+     "after": ".",
+     "vi": "Vâng, tôi muốn đến ga tàu điện ngầm.",
+     "recast": "지하철역에 가고 싶어요? 여기에서 가까워요.",
+     "phrases": [
+      [
+       "길을 찾다",
+       "tìm đường"
+      ],
+      [
+       "지하철역",
+       "ga tàu điện ngầm"
+      ]
+     ]
+    },
+    {
+     "point": "16.2",
+     "name": "N에서 N까지",
+     "rule": "N1에서 N2까지 = \"từ N1 đến N2\" (địa điểm).",
+     "say": "지하철역은 여기에서 가까워요.",
+     "sayVi": "Ga tàu điện ngầm gần đây thôi.",
+     "before": "",
+     "right": "여기에서 지하철역까지",
+     "wrong": "여기까지 지하철역에서",
+     "after": " 몇 분 걸려요?",
+     "vi": "Từ đây đến ga mất mấy phút?",
+     "recast": "여기에서 지하철역까지 오 분 걸려요.",
+     "phrases": [
+      [
+       "몇 분 걸려요",
+       "mất mấy phút"
+      ],
+      [
+       "가까워요",
+       "gần"
+      ]
+     ]
+    },
+    {
+     "point": "14.1",
+     "name": "N(으)로",
+     "rule": "Tiểu từ chỉ phương tiện/công cụ/ngôn ngữ (\"bằng\").",
+     "say": "오 분 걸려요. 똑바로 가세요. 그리고 신호등에서 오른쪽으로 가세요.",
+     "sayVi": "Mất năm phút. Bạn đi thẳng. Rồi đến đèn giao thông thì rẽ phải.",
+     "before": "신호등에서 ",
+     "right": "오른쪽으로 가요",
+     "wrong": "오른쪽로 가요",
+     "after": "? 은행 옆이에요?",
+     "vi": "Đến đèn giao thông rẽ phải ạ? Cạnh ngân hàng phải không?",
+     "recast": "네, 오른쪽으로 가요. 은행 옆에 있어요.",
+     "phrases": [
+      [
+       "똑바로",
+       "thẳng"
+      ],
+      [
+       "오른쪽으로",
+       "về bên phải"
+      ]
+     ]
+    },
+    {
+     "point": "16.1",
+     "name": "V-아/어서 (tuần tự)",
+     "rule": "Nối hai hành động nối tiếp có liên quan: làm V1 rồi (ở đó/với kết quả đó) làm V2.",
+     "say": "네, 은행 옆에 있어요. 어디에 가세요?",
+     "sayVi": "Vâng, ở cạnh ngân hàng. Bạn đi đâu thế?",
+     "before": "지하철역에서 ",
+     "right": "친구를 만나서",
+     "wrong": "친구를 만나어서",
+     "after": " 박물관에 가요.",
+     "vi": "Tôi gặp bạn ở ga rồi đi bảo tàng.",
+     "recast": "친구를 만나서 박물관에 가요? 좋아요!",
+     "phrases": [
+      [
+       "어디에 가세요",
+       "bạn đi đâu"
+      ],
+      [
+       "박물관",
+       "bảo tàng"
+      ]
+     ]
+    },
+    {
+     "point": "13.1",
+     "name": "V-(으)ㄹ게요",
+     "rule": "Nói ý định/lời hứa của mình ngay lúc nói (\"để tôi…\", \"tôi sẽ…\"), có cảm giác báo cho người nghe.",
+     "say": "박물관은 버스도 가요. 버스를 탈래요?",
+     "sayVi": "Bảo tàng có cả xe buýt tới. Bạn đi xe buýt không?",
+     "before": "아니요, ",
+     "right": "지하철을 탈게요",
+     "wrong": "지하철을 타게요",
+     "after": ". 감사합니다!",
+     "vi": "Không, tôi đi tàu điện ngầm. Cảm ơn nhé!",
+     "recast": "지하철을 탈게요? 네, 지하철이 빨라요.",
+     "phrases": [
+      [
+       "지하철을 타다",
+       "đi tàu điện ngầm"
+      ],
+      [
+       "빨라요",
+       "nhanh"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "N에 가고 싶어요",
+     "use": "nói nơi muốn đến",
+     "said": "지하철역에 가고 싶어요",
+     "more": "저는 한국에 가고 싶어요."
+    },
+    {
+     "form": "N에서 N까지",
+     "use": "từ đâu đến đâu",
+     "said": "여기에서 지하철역까지 몇 분 걸려요",
+     "more": "집에서 학교까지 한 시간 걸려요."
+    },
+    {
+     "form": "N(으)로 가다",
+     "use": "chỉ hướng",
+     "said": "신호등에서 오른쪽으로 가요",
+     "more": "왼쪽으로 가세요."
+    }
+   ],
+   "end": "네, 안녕히 가세요!",
+   "endVi": "Vâng, bạn đi nhé!"
+  },
+  {
+   "id": "cuoi-tuan",
+   "after": 18,
+   "place": "class",
+   "title": "Kể chuyện cuối tuần",
+   "who": "민수",
+   "about": "bạn cùng lớp",
+   "intro": "Sáng thứ hai, 민수 hỏi bạn cuối tuần thế nào.",
+   "turns": [
+    {
+     "point": "18.1",
+     "name": "V-았/었어요",
+     "rule": "Thì quá khứ lịch sự: gốc có ㅏ/ㅗ + 았어요, nguyên âm khác + 었어요, 하다 → 했어요.",
+     "say": "주말 잘 보냈어요? 뭐 했어요?",
+     "sayVi": "Cuối tuần vui không? Bạn làm gì?",
+     "before": "네, 친구와 ",
+     "right": "영화를 봤어요",
+     "wrong": "영화를 보었어요",
+     "after": ". 아주 재미있었어요.",
+     "vi": "Ừ, mình xem phim với bạn. Hay lắm.",
+     "recast": "영화를 봤어요? 저도 보고 싶어요!",
+     "phrases": [
+      [
+       "주말",
+       "cuối tuần"
+      ],
+      [
+       "영화를 보다",
+       "xem phim"
+      ]
+     ]
+    },
+    {
+     "point": "17.2",
+     "name": "N보다",
+     "rule": "\"Hơn N\" (so sánh): N2은/는 N1보다 + tính từ.",
+     "say": "영화관에 사람이 많았어요?",
+     "sayVi": "Rạp có đông không?",
+     "before": "네, ",
+     "right": "지난주보다 많았어요",
+     "wrong": "보다 지난주 많았어요",
+     "after": ".",
+     "vi": "Có, đông hơn tuần trước.",
+     "recast": "지난주보다 많았어요? 주말은 항상 복잡해요.",
+     "phrases": [
+      [
+       "지난주보다",
+       "hơn tuần trước"
+      ],
+      [
+       "영화관",
+       "rạp phim"
+      ]
+     ]
+    },
+    {
+     "point": "16.1",
+     "name": "V-아/어서 (tuần tự)",
+     "rule": "Nối hai hành động nối tiếp có liên quan: làm V1 rồi (ở đó/với kết quả đó) làm V2.",
+     "say": "영화를 보고 뭐 했어요?",
+     "sayVi": "Xem phim xong làm gì nữa?",
+     "before": "시장에 ",
+     "right": "가서 떡볶이를 먹었어요",
+     "wrong": "갔어서 떡볶이를 먹었어요",
+     "after": ".",
+     "vi": "Mình ra chợ ăn tteokbokki.",
+     "recast": "시장에 가서 떡볶이를 먹었어요? 맛있었어요?",
+     "phrases": [
+      [
+       "시장",
+       "chợ"
+      ],
+      [
+       "떡볶이",
+       "bánh gạo cay"
+      ]
+     ]
+    },
+    {
+     "point": "18.2",
+     "name": "N(이)나",
+     "rule": "Nối hai danh từ để chọn một: \"hoặc\".",
+     "say": "이번 주 토요일에 저와 같이 놀래요?",
+     "sayVi": "Thứ bảy tuần này chơi với mình không?",
+     "before": "좋아요! ",
+     "right": "영화나 드라마를 볼까요",
+     "wrong": "영화이나 드라마를 볼까요",
+     "after": "? 우리 집에 오세요.",
+     "vi": "Được đấy! Xem phim hay phim bộ nhé? Đến nhà mình đi.",
+     "recast": "영화나 드라마요? 네, 좋아요!",
+     "phrases": [
+      [
+       "영화나 드라마",
+       "phim hoặc phim bộ"
+      ],
+      [
+       "우리 집",
+       "nhà mình"
+      ]
+     ]
+    },
+    {
+     "point": "17.1",
+     "name": "A/V-(으)ㄴ/는데",
+     "rule": "Nối hai vế: nêu bối cảnh rồi mới nói tiếp (\"…mà/…nên…\", \"…nhưng…\").",
+     "say": "네, 좋아요! 몇 시에 갈까요?",
+     "sayVi": "Ừ, được! Mấy giờ mình đến?",
+     "before": "",
+     "right": "오전에는 바쁜데",
+     "wrong": "오전에는 바쁘는데",
+     "after": " 오후에는 시간이 있어요. 두 시 어때요?",
+     "vi": "Buổi sáng mình bận nhưng chiều thì rảnh. Hai giờ được không?",
+     "recast": "오전에는 바쁜데 오후에는 괜찮아요? 네, 두 시에 갈게요!",
+     "phrases": [
+      [
+       "시간이 있어요",
+       "rảnh, có thời gian"
+      ],
+      [
+       "두 시 어때요",
+       "hai giờ thế nào"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "V-아/어서 + V",
+     "use": "làm việc này rồi làm việc kia",
+     "said": "시장에 가서 떡볶이를 먹었어요",
+     "more": "도서관에 가서 책을 읽었어요."
+    },
+    {
+     "form": "N(이)나 N",
+     "use": "cái này hoặc cái kia",
+     "said": "영화나 드라마를 볼까요",
+     "more": "저는 아침에 빵이나 과일을 먹어요."
+    },
+    {
+     "form": "A-(으)ㄴ데",
+     "use": "nhưng, mà",
+     "said": "오전에는 바쁜데 오후에는 시간이 있어요",
+     "more": "이 옷은 예쁜데 비싸요."
+    }
+   ],
+   "end": "토요일에 만나요!",
+   "endVi": "Thứ bảy gặp nhé!"
+  },
+  {
+   "id": "so-thich",
+   "after": 20,
+   "place": "park",
+   "title": "Nói về sở thích",
+   "who": "민수",
+   "about": "bạn cùng lớp",
+   "intro": "Giờ ra chơi, bạn và 민수 ngồi ngoài công viên xem mọi người đá bóng.",
+   "turns": [
+    {
+     "point": "20.1",
+     "name": "N을/를 좋아해요/싫어해요",
+     "rule": "Nói thích/ghét N: N을/를 + 좋아해요 / 싫어해요.",
+     "say": "취미가 뭐예요?",
+     "sayVi": "Sở thích của bạn là gì?",
+     "before": "저는 ",
+     "right": "운동을 좋아해요",
+     "wrong": "운동이 좋아해요",
+     "after": ". 축구를 자주 봐요.",
+     "vi": "Mình thích thể thao. Mình hay xem bóng đá.",
+     "recast": "운동을 좋아해요? 저도요!",
+     "phrases": [
+      [
+       "취미",
+       "sở thích"
+      ],
+      [
+       "자주",
+       "thường xuyên"
+      ]
+     ]
+    },
+    {
+     "point": "20.2",
+     "name": "V-는 것",
+     "rule": "Biến động từ thành danh từ: \"việc làm V\".",
+     "say": "축구를 잘해요?",
+     "sayVi": "Bạn đá bóng giỏi không?",
+     "before": "아니요, 잘 못해요. 그런데 ",
+     "right": "축구를 보는 것을",
+     "wrong": "축구를 보다 것을",
+     "after": " 아주 좋아해요.",
+     "vi": "Không, mình đá không giỏi. Nhưng mình rất thích xem bóng đá.",
+     "recast": "축구를 보는 것을 좋아해요? 저는 하는 것을 좋아해요!",
+     "phrases": [
+      [
+       "잘해요",
+       "giỏi"
+      ],
+      [
+       "잘 못해요",
+       "không giỏi"
+      ]
+     ]
+    },
+    {
+     "point": "18.1",
+     "name": "V-았/었어요",
+     "rule": "Thì quá khứ lịch sự: gốc có ㅏ/ㅗ + 았어요, nguyên âm khác + 었어요, 하다 → 했어요.",
+     "say": "어제 축구 경기도 봤어요?",
+     "sayVi": "Trận hôm qua bạn có xem không?",
+     "before": "네, 친구와 ",
+     "right": "같이 봤어요",
+     "wrong": "같이 보아었어요",
+     "after": ". 정말 재미있었어요.",
+     "vi": "Có, mình xem cùng bạn. Hay thật sự.",
+     "recast": "친구와 같이 봤어요? 저는 집에서 봤어요.",
+     "phrases": [
+      [
+       "경기",
+       "trận đấu"
+      ],
+      [
+       "정말",
+       "thật sự"
+      ]
+     ]
+    },
+    {
+     "point": "19.1",
+     "name": "V-(으)ㄹ 거예요",
+     "rule": "Diễn đạt dự định, kế hoạch trong tương lai (\"sẽ…\"): gốc không patchim + ㄹ 거예요, có patchim + 을 거예요.",
+     "say": "이번 토요일에도 경기가 있어요.",
+     "sayVi": "Thứ bảy này cũng có trận đấy.",
+     "before": "그래요? 그럼 저도 ",
+     "right": "경기를 볼 거예요",
+     "wrong": "경기를 봤 거예요",
+     "after": ". 어디에서 해요?",
+     "vi": "Thế à? Vậy mình cũng sẽ xem. Đá ở đâu vậy?",
+     "recast": "볼 거예요? 이 공원 옆에서 해요.",
+     "phrases": [
+      [
+       "그래요",
+       "thế à"
+      ],
+      [
+       "어디에서",
+       "ở đâu"
+      ]
+     ]
+    },
+    {
+     "point": "12.2",
+     "name": "V-(으)ㄹ까요?",
+     "rule": "Hỏi ý người nghe hoặc rủ làm cùng: \"chúng ta… nhé?\".",
+     "say": "이 공원 옆에서 해요. 두 시에 시작해요.",
+     "sayVi": "Ngay cạnh công viên này. Hai giờ bắt đầu.",
+     "before": "그럼 ",
+     "right": "한 시에 만날까요",
+     "wrong": "한 시를 만날까요",
+     "after": "? 먼저 김밥을 먹고 싶어요.",
+     "vi": "Vậy một giờ gặp nhau nhé? Mình muốn ăn kimbap trước.",
+     "recast": "네, 한 시에 만날까요? 좋아요!",
+     "phrases": [
+      [
+       "시작해요",
+       "bắt đầu"
+      ],
+      [
+       "먼저",
+       "trước, trước tiên"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "N을/를 좋아해요",
+     "use": "nói sở thích",
+     "said": "저는 운동을 좋아해요",
+     "more": "저는 한국 음악을 좋아해요."
+    },
+    {
+     "form": "V-는 것을 좋아해요",
+     "use": "thích làm gì",
+     "said": "축구를 보는 것을 아주 좋아해요",
+     "more": "저는 요리하는 것을 좋아해요."
+    },
+    {
+     "form": "V-(으)ㄹ 거예요",
+     "use": "nói điều sẽ làm",
+     "said": "저도 경기를 볼 거예요",
+     "more": "내일 친구를 만날 거예요."
+    }
+   ],
+   "end": "좋아요! 토요일에 만나요!",
+   "endVi": "Hay lắm! Thứ bảy gặp nhé!"
+  },
+  {
+   "id": "kham-benh",
+   "after": 22,
+   "place": "clinic",
+   "title": "Đi khám bệnh",
+   "who": "김 선생님",
+   "about": "bác sĩ",
+   "intro": "Mấy hôm nay bạn bị ho nên đi khám. Bác sĩ là 김 선생님 (bác sĩ Kim).",
+   "turns": [
+    {
+     "point": "kham-benh-1",
+     "name": "Nói chỗ đau N이/가 아파요",
+     "rule": "N이/가 + 아파요",
+     "say": "안녕하세요. 어디가 아프세요?",
+     "sayVi": "Chào bạn. Bạn đau ở đâu?",
+     "before": "요즘 ",
+     "right": "목이 아파요",
+     "wrong": "목이 아프어요",
+     "after": ". 그리고 기침도 해요.",
+     "vi": "Dạo này tôi đau họng. Và cũng ho nữa.",
+     "recast": "목이 아파요? 기침도 해요? 네.",
+     "phrases": [
+      [
+       "어디가 아프세요",
+       "đau ở đâu ạ"
+      ],
+      [
+       "기침",
+       "ho"
+      ]
+     ]
+    },
+    {
+     "point": "21.1",
+     "name": "A/V-아/어서 (lý do)",
+     "rule": "Nối vế nguyên nhân với vế kết quả: \"vì… nên…\".",
+     "say": "머리도 아파요?",
+     "sayVi": "Có đau đầu không?",
+     "before": "네, ",
+     "right": "머리가 아파서",
+     "wrong": "머리가 아프서",
+     "after": " 많이 힘들어요.",
+     "vi": "Có ạ, đau đầu nên mệt lắm.",
+     "recast": "머리가 아파서 힘들어요? 체온을 볼게요.",
+     "phrases": [
+      [
+       "힘들어요",
+       "mệt, vất vả"
+      ],
+      [
+       "머리",
+       "đầu"
+      ]
+     ]
+    },
+    {
+     "point": "22.2",
+     "name": "V-아/어도 돼요",
+     "rule": "Xin phép/cho phép, \"làm V cũng được\".",
+     "say": "감기예요. 약을 드릴게요.",
+     "sayVi": "Cảm rồi. Tôi cho thuốc nhé.",
+     "before": "감사합니다. 커피를 ",
+     "right": "마셔도 돼요",
+     "wrong": "마시도 돼요",
+     "after": "?",
+     "vi": "Cảm ơn bác sĩ. Tôi uống cà phê được không?",
+     "recast": "네, 커피는 조금 마셔도 돼요.",
+     "phrases": [
+      [
+       "감기",
+       "cảm"
+      ],
+      [
+       "마셔도 돼요",
+       "uống được"
+      ]
+     ]
+    },
+    {
+     "point": "22.1",
+     "name": "V-(으)면 안 돼요",
+     "rule": "Cấm đoán, \"không được làm V\".",
+     "say": "커피는 조금 마셔도 돼요.",
+     "sayVi": "Cà phê thì uống một chút được.",
+     "before": "술은요? ",
+     "right": "술을 마시면 안 돼요",
+     "wrong": "술을 마시어면 안 돼요",
+     "after": "?",
+     "vi": "Còn rượu ạ? Không được uống rượu ạ?",
+     "recast": "네, 술을 마시면 안 돼요!",
+     "phrases": [
+      [
+       "술",
+       "rượu"
+      ],
+      [
+       "안 돼요",
+       "không được"
+      ]
+     ]
+    },
+    {
+     "point": "21.2",
+     "name": "V/A-(으)니까",
+     "rule": "Nêu lý do để dẫn tới đề nghị, mệnh lệnh hoặc rủ rê ở vế sau (\"vì… nên hãy…\").",
+     "say": "네, 안 돼요! 그리고 푹 쉬세요.",
+     "sayVi": "Đúng, không được! Và nghỉ ngơi cho khỏe nhé.",
+     "before": "네, 내일은 ",
+     "right": "일요일이니까",
+     "wrong": "일요일니까",
+     "after": " 집에서 푹 쉴게요.",
+     "vi": "Vâng, mai là chủ nhật nên tôi sẽ ở nhà nghỉ.",
+     "recast": "일요일이니까 푹 쉬세요. 물도 많이 드세요.",
+     "phrases": [
+      [
+       "푹 쉬세요",
+       "nghỉ ngơi cho khỏe"
+      ],
+      [
+       "집에서",
+       "ở nhà"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "N이/가 아파요",
+     "use": "nói chỗ đau",
+     "said": "요즘 목이 아파요",
+     "more": "저는 다리가 아파요."
+    },
+    {
+     "form": "V-아/어도 돼요?",
+     "use": "hỏi có được phép không",
+     "said": "커피를 마셔도 돼요",
+     "more": "여기에서 사진을 찍어도 돼요?"
+    },
+    {
+     "form": "V-(으)면 안 돼요",
+     "use": "nói không được làm",
+     "said": "술을 마시면 안 돼요",
+     "more": "늦으면 안 돼요."
+    }
+   ],
+   "end": "약은 식후에 드세요. 안녕히 가세요!",
+   "endVi": "Thuốc uống sau bữa ăn nhé. Chào bạn!"
+  },
+  {
+   "id": "di-jeju",
+   "after": 26,
+   "place": "home",
+   "title": "Rủ nhau đi Jeju",
+   "who": "지수",
+   "about": "bạn thân",
+   "intro": "Sắp nghỉ hè. Bạn và 지수 ngồi ở nhà xem ảnh đảo Jeju.",
+   "turns": [
+    {
+     "point": "26.1",
+     "name": "V-아/어 보다",
+     "rule": "Thử làm điều gì: gốc + 아/어 보다.",
+     "say": "제주도에 가 봤어요?",
+     "sayVi": "Bạn đi Jeju bao giờ chưa?",
+     "before": "아니요, 안 가 봤어요. 그래서 ",
+     "right": "꼭 가 보고 싶어요",
+     "wrong": "꼭 가다 보고 싶어요",
+     "after": ".",
+     "vi": "Chưa, mình chưa đi. Nên nhất định muốn đi một lần.",
+     "recast": "꼭 가 보고 싶어요? 그럼 같이 가요!",
+     "phrases": [
+      [
+       "가 봤어요",
+       "đã từng đi"
+      ],
+      [
+       "꼭",
+       "nhất định"
+      ]
+     ]
+    },
+    {
+     "point": "26.2",
+     "name": "V-(으)러 가다/오다",
+     "rule": "Đi/đến một nơi để làm gì: gốc không patchim + 러, có patchim + 으러, sau đó là 가다/오다/다니다.",
+     "say": "방학에 같이 가요! 제주도에서 뭐 하고 싶어요?",
+     "sayVi": "Nghỉ hè mình cùng đi đi! Đến Jeju bạn muốn làm gì?",
+     "before": "",
+     "right": "바다를 보러 가고 싶어요",
+     "wrong": "바다를 봐러 가고 싶어요",
+     "after": ". 사진도 많이 찍을 거예요.",
+     "vi": "Mình muốn đi ngắm biển. Sẽ chụp thật nhiều ảnh.",
+     "recast": "바다를 보러 가요! 저도 바다를 좋아해요.",
+     "phrases": [
+      [
+       "바다",
+       "biển"
+      ],
+      [
+       "사진을 찍다",
+       "chụp ảnh"
+      ]
+     ]
+    },
+    {
+     "point": "25.2",
+     "name": "V/A-(으)면",
+     "rule": "\"Nếu… thì…\": gốc không patchim + 면, có patchim + 으면.",
+     "say": "비가 오면 뭐 할까요?",
+     "sayVi": "Nếu mưa thì làm gì?",
+     "before": "",
+     "right": "비가 오면",
+     "wrong": "비가 오으면",
+     "after": " 미술관에 갈까요? 맛집도 찾아요!",
+     "vi": "Nếu mưa thì đi bảo tàng mỹ thuật nhé? Tìm cả quán ngon nữa!",
+     "recast": "비가 오면 미술관에 가요. 좋은 생각이에요!",
+     "phrases": [
+      [
+       "비가 오다",
+       "mưa"
+      ],
+      [
+       "맛집",
+       "quán ngon"
+      ]
+     ]
+    },
+    {
+     "point": "24.1",
+     "name": "V-(으)ㄹ 수 있어요/없어요",
+     "rule": "Khả năng hoặc sự cho phép: \"có thể / không thể làm V\".",
+     "say": "제주도에는 지하철이 없어요. 운전할 수 있어요?",
+     "sayVi": "Jeju không có tàu điện ngầm. Bạn lái xe được không?",
+     "before": "네, ",
+     "right": "운전할 수 있어요",
+     "wrong": "운전하 수 있어요",
+     "after": ". 제가 운전할게요.",
+     "vi": "Được, mình biết lái. Để mình lái cho.",
+     "recast": "운전할 수 있어요? 정말 좋아요!",
+     "phrases": [
+      [
+       "운전하다",
+       "lái xe"
+      ],
+      [
+       "제가 할게요",
+       "để mình làm"
+      ]
+     ]
+    },
+    {
+     "point": "21.2",
+     "name": "V/A-(으)니까",
+     "rule": "Nêu lý do để dẫn tới đề nghị, mệnh lệnh hoặc rủ rê ở vế sau (\"vì… nên hãy…\").",
+     "say": "그럼 저는 호텔을 예약할게요.",
+     "sayVi": "Vậy mình đặt khách sạn.",
+     "before": "네, ",
+     "right": "방학이니까",
+     "wrong": "방학니까",
+     "after": " 사람이 많을 거예요. 빨리 예약하세요!",
+     "vi": "Ừ, đang kỳ nghỉ nên chắc đông lắm. Đặt nhanh đi!",
+     "recast": "네, 방학이니까 오늘 예약할게요.",
+     "phrases": [
+      [
+       "호텔을 예약하다",
+       "đặt khách sạn"
+      ],
+      [
+       "빨리",
+       "nhanh"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "V-아/어 보고 싶어요",
+     "use": "muốn thử một lần",
+     "said": "꼭 가 보고 싶어요",
+     "more": "저는 그 음식을 먹어 보고 싶어요."
+    },
+    {
+     "form": "V-(으)러 가다",
+     "use": "đi để làm gì",
+     "said": "바다를 보러 가고 싶어요",
+     "more": "친구를 만나러 가요."
+    },
+    {
+     "form": "V-(으)면",
+     "use": "nếu…",
+     "said": "비가 오면 미술관에 갈까요",
+     "more": "시간이 있으면 같이 가요."
+    }
+   ],
+   "end": "와, 빨리 가고 싶어요!",
+   "endVi": "Ôi, mong đi quá!"
+  },
+  {
+   "id": "tham-ban-om",
+   "after": 31,
+   "place": "cafe",
+   "title": "Lo cho bạn ốm",
+   "who": "지수",
+   "about": "bạn cùng lớp",
+   "intro": "Hôm nay 민수 không đi học. Bạn và 지수 ngồi ở quán cà phê lo lắng.",
+   "turns": [
+    {
+     "point": "31.1",
+     "name": "A-(으)ㄴ/V-는 것 같아요",
+     "rule": "Phỏng đoán dựa trên điều quan sát được (\"hình như, có vẻ…\").",
+     "say": "민수 씨가 오늘 안 왔어요. 왜 안 왔어요?",
+     "sayVi": "Hôm nay Minsu không đến. Sao cậu ấy không đến nhỉ?",
+     "before": "민수 씨는 ",
+     "right": "아픈 것 같아요",
+     "wrong": "아프는 것 같아요",
+     "after": ". 어제도 기침했어요.",
+     "vi": "Hình như Minsu ốm. Hôm qua cậu ấy cũng ho.",
+     "recast": "아픈 것 같아요? 저도 걱정했어요.",
+     "phrases": [
+      [
+       "…것 같아요",
+       "hình như"
+      ],
+      [
+       "어제도",
+       "hôm qua cũng"
+      ]
+     ]
+    },
+    {
+     "point": "23.2",
+     "name": "V-아/어 주세요",
+     "rule": "Nhờ người khác làm gì giúp mình: gốc + 아/어 주세요 (\"làm ơn… giúp tôi\").",
+     "say": "그럼 전화할까요?",
+     "sayVi": "Vậy gọi điện nhé?",
+     "before": "네, 지수 씨가 ",
+     "right": "전화해 주세요",
+     "wrong": "전화하 주세요",
+     "after": ". 제 휴대폰은 배터리가 없어요.",
+     "vi": "Ừ, Jisu gọi giúp nhé. Điện thoại mình hết pin.",
+     "recast": "네, 제가 전화할게요. 잠깐 기다리세요.",
+     "phrases": [
+      [
+       "전화하다",
+       "gọi điện"
+      ],
+      [
+       "배터리가 없어요",
+       "hết pin"
+      ]
+     ]
+    },
+    {
+     "point": "31.2",
+     "name": "V-군요/네요",
+     "rule": "Cảm thán khi mới nhận ra, thấy, nghe điều gì: -군요 (vừa biết ra), -네요 (cảm nhận trực tiếp).",
+     "say": "민수 씨가 집에서 자고 있어요. 약도 안 먹었어요.",
+     "sayVi": "Minsu đang ngủ ở nhà. Cậu ấy còn chưa uống thuốc.",
+     "before": "",
+     "right": "많이 아프군요",
+     "wrong": "많이 아픈군요",
+     "after": "! 병원에도 안 갔어요?",
+     "vi": "Ốm nặng rồi! Cũng chưa đi bệnh viện à?",
+     "recast": "네, 많이 아프네요. 병원에도 안 갔어요.",
+     "phrases": [
+      [
+       "약을 먹다",
+       "uống thuốc"
+      ],
+      [
+       "자고 있어요",
+       "đang ngủ"
+      ]
+     ]
+    },
+    {
+     "point": "30.1",
+     "name": "V-(으)려고 하다",
+     "rule": "Ý định làm điều gì (\"định…, dự định…\"): gốc không patchim + 려고 하다, có patchim + 으려고 하다.",
+     "say": "네, 안 갔어요. 우리가 뭐 할까요?",
+     "sayVi": "Chưa. Mình làm gì được nhỉ?",
+     "before": "저는 ",
+     "right": "약을 사려고 해요",
+     "wrong": "약을 사러고 해요",
+     "after": ". 과일도 살 거예요.",
+     "vi": "Mình định mua thuốc. Mình mua cả hoa quả nữa.",
+     "recast": "약을 사려고 해요? 그럼 저는 주스를 살게요.",
+     "phrases": [
+      [
+       "약국",
+       "hiệu thuốc"
+      ],
+      [
+       "과일",
+       "hoa quả"
+      ]
+     ]
+    },
+    {
+     "point": "29.2",
+     "name": "V-(으)ㄴ 후에",
+     "rule": "\"Sau khi làm V\": gốc không patchim + ㄴ 후에, có patchim + 은 후에.",
+     "say": "그럼 언제 갈까요?",
+     "sayVi": "Thế bao giờ mình đi?",
+     "before": "",
+     "right": "수업이 끝난 후에",
+     "wrong": "수업이 끝나는 후에",
+     "after": " 같이 가요. 네 시에 끝나요.",
+     "vi": "Tan học xong mình cùng đi. Bốn giờ tan.",
+     "recast": "수업이 끝난 후에 가요? 네, 네 시에 만나요.",
+     "phrases": [
+      [
+       "수업이 끝나다",
+       "tan học"
+      ],
+      [
+       "같이 가요",
+       "cùng đi nhé"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "A-(으)ㄴ 것 같아요",
+     "use": "đoán, nói nhẹ nhàng",
+     "said": "민수 씨는 아픈 것 같아요",
+     "more": "이 옷은 조금 작은 것 같아요."
+    },
+    {
+     "form": "V-아/어 주세요",
+     "use": "nhờ ai làm giúp",
+     "said": "지수 씨가 전화해 주세요",
+     "more": "사진을 찍어 주세요."
+    },
+    {
+     "form": "V-(으)ㄴ 후에",
+     "use": "sau khi",
+     "said": "수업이 끝난 후에 같이 가요",
+     "more": "밥을 먹은 후에 산책해요."
+    }
+   ],
+   "end": "민수 씨가 정말 기쁘겠어요!",
+   "endVi": "Minsu chắc vui lắm đây!"
+  },
+  {
+   "id": "sua-dien-thoai",
+   "after": 36,
+   "place": "shop",
+   "title": "Sửa điện thoại",
+   "who": "민수",
+   "about": "thợ sửa",
+   "intro": "Điện thoại của bạn bỗng không có tiếng. Bạn mang ra cửa hàng của 민수.",
+   "turns": [
+    {
+     "point": "sua-dien-thoai-1",
+     "name": "Bị hỏng 고장 나다",
+     "rule": "N이/가 + 고장 났어요",
+     "say": "어서 오세요. 무슨 문제가 있어요?",
+     "sayVi": "Mời vào. Có vấn đề gì ạ?",
+     "before": "제 스마트폰이 ",
+     "right": "고장 났어요",
+     "wrong": "고장 했어요",
+     "after": ". 소리가 안 나와요.",
+     "vi": "Điện thoại của tôi bị hỏng. Không ra tiếng.",
+     "recast": "고장 났어요? 제가 볼게요.",
+     "phrases": [
+      [
+       "고장 나다",
+       "bị hỏng"
+      ],
+      [
+       "소리가 안 나와요",
+       "không ra tiếng"
+      ]
+     ]
+    },
+    {
+     "point": "36.2",
+     "name": "A/V-(으)ㄴ/는데요",
+     "rule": "Cuối câu mềm mỏng: nêu hoàn cảnh để chờ người nghe phản hồi, hoặc từ chối/phản bác nhẹ nhàng (\"…ạ\", \"…đấy ạ\").",
+     "say": "언제 샀어요?",
+     "sayVi": "Anh mua khi nào?",
+     "before": "",
+     "right": "작년에 샀는데요",
+     "wrong": "작년에 살는데요",
+     "after": ". 보증서도 있어요.",
+     "vi": "Tôi mua năm ngoái. Có cả giấy bảo hành.",
+     "recast": "작년에 샀어요? 그럼 무료예요.",
+     "phrases": [
+      [
+       "작년",
+       "năm ngoái"
+      ],
+      [
+       "보증서",
+       "giấy bảo hành"
+      ]
+     ]
+    },
+    {
+     "point": "36.1",
+     "name": "V-아/어야 해요",
+     "rule": "Nghĩa vụ, sự cần thiết: \"phải làm V\".",
+     "say": "그럼 무료로 수리할 수 있어요.",
+     "sayVi": "Vậy sửa miễn phí được.",
+     "before": "좋네요! ",
+     "right": "며칠 기다려야 해요",
+     "wrong": "며칠 기다리야 해요",
+     "after": "?",
+     "vi": "Tốt quá! Phải chờ mấy ngày ạ?",
+     "recast": "삼 일 기다려야 해요.",
+     "phrases": [
+      [
+       "무료로",
+       "miễn phí"
+      ],
+      [
+       "며칠",
+       "mấy ngày"
+      ]
+     ]
+    },
+    {
+     "point": "29.1",
+     "name": "V-기 전에",
+     "rule": "\"Trước khi làm V\": gốc động từ + 기 전에 (không chia thì).",
+     "say": "삼 일 기다려야 해요. 괜찮아요?",
+     "sayVi": "Phải chờ ba ngày. Có sao không ạ?",
+     "before": "네. 그런데 ",
+     "right": "여행을 가기 전에",
+     "wrong": "여행을 가는 전에",
+     "after": " 꼭 받고 싶어요. 금요일에 출발해요.",
+     "vi": "Vâng. Nhưng tôi muốn nhận trước khi đi du lịch. Thứ sáu tôi khởi hành.",
+     "recast": "여행을 가기 전에요? 네, 목요일에 드릴게요.",
+     "phrases": [
+      [
+       "출발하다",
+       "khởi hành"
+      ],
+      [
+       "꼭 받고 싶어요",
+       "nhất định muốn nhận"
+      ]
+     ]
+    },
+    {
+     "point": "25.2",
+     "name": "V/A-(으)면",
+     "rule": "\"Nếu… thì…\": gốc không patchim + 면, có patchim + 으면.",
+     "say": "네, 목요일에 드릴게요.",
+     "sayVi": "Vâng, thứ năm tôi trả anh.",
+     "before": "감사합니다. ",
+     "right": "수리가 끝나면",
+     "wrong": "수리가 끝나으면",
+     "after": " 전화해 주세요.",
+     "vi": "Cảm ơn. Sửa xong thì gọi cho tôi nhé.",
+     "recast": "네, 수리가 끝나면 전화할게요.",
+     "phrases": [
+      [
+       "수리",
+       "việc sửa chữa"
+      ],
+      [
+       "전화해 주세요",
+       "gọi cho tôi nhé"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "N이/가 고장 났어요",
+     "use": "báo đồ bị hỏng",
+     "said": "스마트폰이 고장 났어요",
+     "more": "에어컨이 고장 났어요."
+    },
+    {
+     "form": "V-아/어야 해요",
+     "use": "phải làm gì",
+     "said": "며칠 기다려야 해요",
+     "more": "내일 일찍 일어나야 해요."
+    },
+    {
+     "form": "V-기 전에",
+     "use": "trước khi",
+     "said": "여행을 가기 전에 꼭 받고 싶어요",
+     "more": "저는 자기 전에 책을 읽어요."
+    }
+   ],
+   "end": "네, 목요일에 오세요. 안녕히 가세요!",
+   "endVi": "Vâng, thứ năm anh ghé nhé. Chào anh!"
+  },
+  {
+   "id": "tin-vui",
+   "after": 46,
+   "place": "class",
+   "title": "Nghe tin vui",
+   "who": "지수",
+   "about": "bạn cùng lớp",
+   "intro": "Giờ nghỉ, 지수 chạy vào lớp báo tin.",
+   "turns": [
+    {
+     "point": "46.2",
+     "name": "A/V-(ㄴ/는)다고 하다",
+     "rule": "Lời nói gián tiếp (câu kể): \"nói rằng…\".",
+     "say": "소식 들었어요? 민수 씨가 시험에 합격했어요!",
+     "sayVi": "Nghe tin gì chưa? Minsu thi đỗ rồi!",
+     "before": "정말요? 민수 씨는 ",
+     "right": "시험이 어려웠다고 했어요",
+     "wrong": "시험이 어려웠어라고 했어요",
+     "after": ".",
+     "vi": "Thật à? Minsu bảo đề khó mà.",
+     "recast": "네, 어려웠다고 했어요. 그런데 합격했어요!",
+     "phrases": [
+      [
+       "소식",
+       "tin tức"
+      ],
+      [
+       "합격하다",
+       "thi đỗ"
+      ]
+     ]
+    },
+    {
+     "point": "39.2",
+     "name": "V-기 때문에",
+     "rule": "\"Vì…\" (nguyên nhân khá cứng, thường dùng trong văn viết, báo cáo).",
+     "say": "어떻게 합격했을까요?",
+     "sayVi": "Sao cậu ấy đỗ được nhỉ?",
+     "before": "매일 ",
+     "right": "연습했기 때문에",
+     "wrong": "연습했는 때문에",
+     "after": " 합격한 것 같아요.",
+     "vi": "Chắc vì ngày nào cũng luyện tập nên đỗ.",
+     "recast": "네, 매일 연습했기 때문에 합격했어요.",
+     "phrases": [
+      [
+       "매일",
+       "mỗi ngày"
+      ],
+      [
+       "연습하다",
+       "luyện tập"
+      ]
+     ]
+    },
+    {
+     "point": "44.2",
+     "name": "A/V-지만",
+     "rule": "\"Nhưng, tuy\": nối hai vế đối lập.",
+     "say": "우리도 내년에 시험을 볼까요?",
+     "sayVi": "Sang năm mình cũng thi nhé?",
+     "before": "네! ",
+     "right": "시험은 어렵지만",
+     "wrong": "시험은 어려워지만",
+     "after": " 도전하고 싶어요.",
+     "vi": "Ừ! Đề khó nhưng mình muốn thử sức.",
+     "recast": "어렵지만 도전하고 싶어요? 저도요!",
+     "phrases": [
+      [
+       "시험을 보다",
+       "đi thi"
+      ],
+      [
+       "도전하다",
+       "thử thách"
+      ]
+     ]
+    },
+    {
+     "point": "43.1",
+     "name": "V-(으)려면",
+     "rule": "\"Nếu muốn V thì…\": nêu điều kiện cần cho mục đích.",
+     "say": "그럼 뭘 준비해야 해요?",
+     "sayVi": "Thế phải chuẩn bị gì?",
+     "before": "",
+     "right": "합격하려면",
+     "wrong": "합격하러면",
+     "after": " 단어를 많이 외워야 해요.",
+     "vi": "Muốn đỗ thì phải học thuộc nhiều từ.",
+     "recast": "합격하려면 단어가 중요하지요.",
+     "phrases": [
+      [
+       "단어를 외우다",
+       "học thuộc từ"
+      ],
+      [
+       "준비하다",
+       "chuẩn bị"
+      ]
+     ]
+    },
+    {
+     "point": "30.1",
+     "name": "V-(으)려고 하다",
+     "rule": "Ý định làm điều gì (\"định…, dự định…\"): gốc không patchim + 려고 하다, có patchim + 으려고 하다.",
+     "say": "좋아요! 그런데 민수 씨에게 선물을 줄까요?",
+     "sayVi": "Được! Mà mình tặng quà Minsu nhé?",
+     "before": "좋은 생각이에요! 저는 ",
+     "right": "케이크를 만들려고 해요",
+     "wrong": "케이크를 만들으려고 해요",
+     "after": ". 같이 만들어요!",
+     "vi": "Ý hay! Mình định làm bánh kem. Cùng làm đi!",
+     "recast": "케이크를 만들려고 해요? 저도 도와줄게요!",
+     "phrases": [
+      [
+       "좋은 생각이에요",
+       "ý hay đấy"
+      ],
+      [
+       "케이크를 만들다",
+       "làm bánh kem"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "V-다고 했어요",
+     "use": "kể lại lời người khác",
+     "said": "시험이 어려웠다고 했어요",
+     "more": "지수 씨가 바쁘다고 했어요."
+    },
+    {
+     "form": "A-지만",
+     "use": "tuy… nhưng",
+     "said": "시험은 어렵지만 도전하고 싶어요",
+     "more": "한국어는 어렵지만 재미있어요."
+    },
+    {
+     "form": "V-(으)려면 + V-아/어야 해요",
+     "use": "muốn… thì phải",
+     "said": "합격하려면 단어를 많이 외워야 해요",
+     "more": "건강하려면 운동해야 해요."
+    }
+   ],
+   "end": "네! 그리고 우리도 열심히 공부해요!",
+   "endVi": "Ừ! Và mình cũng học chăm nhé!"
+  },
+  {
+   "id": "ngay-tot-nghiep",
+   "after": 60,
+   "place": "friends",
+   "title": "Ngày tốt nghiệp",
+   "who": "지수",
+   "about": "bạn thân",
+   "intro": "Lễ tốt nghiệp vừa xong. Bạn và 지수 ngồi lại công viên trường.",
+   "turns": [
+    {
+     "point": "60.1",
+     "name": "V-(으)ㄹ 만하다",
+     "rule": "\"Đáng để V, khá đáng V\": đánh giá việc gì đó có giá trị để làm.",
+     "say": "드디어 졸업이에요! 학교생활은 어땠어요?",
+     "sayVi": "Cuối cùng cũng tốt nghiệp! Đời học sinh thế nào?",
+     "before": "힘들었지만 ",
+     "right": "해 볼 만했어요",
+     "wrong": "해 보는 만했어요",
+     "after": ". 좋은 친구도 만났어요.",
+     "vi": "Vất vả nhưng đáng lắm. Mình còn gặp được bạn tốt.",
+     "recast": "네, 정말 해 볼 만했어요!",
+     "phrases": [
+      [
+       "드디어",
+       "cuối cùng thì"
+      ],
+      [
+       "해 볼 만하다",
+       "đáng để thử"
+      ]
+     ]
+    },
+    {
+     "point": "57.1",
+     "name": "A/V-잖아요",
+     "rule": "Nhắc lại điều người nghe đã biết hoặc đương nhiên (\"…mà\", \"…còn gì\"): gốc + 잖아요, dùng để giải thích lý do một cách thân mật.",
+     "say": "처음에는 한국어를 전혀 못했는데 지금은 정말 잘해요.",
+     "sayVi": "Hồi đầu bạn chẳng biết tiếng Hàn mà giờ giỏi thật đấy.",
+     "before": "",
+     "right": "지수 씨가 도와줬잖아요",
+     "wrong": "지수 씨가 도와줘잖아요",
+     "after": ". 정말 고마워요.",
+     "vi": "Thì có Jisu giúp mà. Cảm ơn bạn thật nhiều.",
+     "recast": "제가 도와줬어요? 아니에요, 열심히 공부했잖아요!",
+     "phrases": [
+      [
+       "처음에는",
+       "lúc đầu"
+      ],
+      [
+       "전혀",
+       "hoàn toàn (không)"
+      ]
+     ]
+    },
+    {
+     "point": "45.2",
+     "name": "V-(으)ㄴ 지 N이/가 되다",
+     "rule": "\"Từ khi V đến nay đã được N (thời gian)\": -(으)ㄴ 지 + khoảng thời gian + 이/가 되다/지나다.",
+     "say": "한국에 온 지 얼마나 됐어요?",
+     "sayVi": "Bạn sang Hàn bao lâu rồi?",
+     "before": "",
+     "right": "한국에 온 지",
+     "wrong": "한국에 오는 지",
+     "after": " 삼 년이 됐어요. 시간이 정말 빠르네요.",
+     "vi": "Mình sang Hàn được ba năm rồi. Thời gian nhanh thật.",
+     "recast": "온 지 삼 년이 됐어요? 정말 빠르네요!",
+     "phrases": [
+      [
+       "얼마나",
+       "bao lâu, bao nhiêu"
+      ],
+      [
+       "시간이 빠르다",
+       "thời gian trôi nhanh"
+      ]
+     ]
+    },
+    {
+     "point": "60.2",
+     "name": "V-(으)ㄹ 뿐만 아니라",
+     "rule": "\"Không những… mà còn…\": thêm một ý nữa đồng hướng.",
+     "say": "앞으로 뭐 하고 싶어요?",
+     "sayVi": "Sau này bạn muốn làm gì?",
+     "before": "회사에서 ",
+     "right": "일할 뿐만 아니라",
+     "wrong": "일하는 뿐만 아니라",
+     "after": " 한국어도 계속 배우고 싶어요.",
+     "vi": "Không chỉ đi làm, mình còn muốn học tiếp tiếng Hàn.",
+     "recast": "일할 뿐만 아니라 공부도 할 거예요? 멋있어요!",
+     "phrases": [
+      [
+       "앞으로",
+       "từ nay về sau"
+      ],
+      [
+       "계속",
+       "tiếp tục"
+      ]
+     ]
+    },
+    {
+     "point": "47.2",
+     "name": "V-자고 하다",
+     "rule": "Lời nói gián tiếp (rủ rê): \"rủ là…, đề nghị là…\".",
+     "say": "아까 민수 씨가 뭐라고 했어요?",
+     "sayVi": "Vừa nãy Minsu nói gì thế?",
+     "before": "저녁에 ",
+     "right": "같이 파티하자고 했어요",
+     "wrong": "같이 파티하다고 했어요",
+     "after": ". 지수 씨도 올 거지요?",
+     "vi": "Cậu ấy rủ tối nay cùng tiệc. Jisu cũng đến chứ?",
+     "recast": "같이 파티하자고 했어요? 물론이지요!",
+     "phrases": [
+      [
+       "아까",
+       "vừa nãy"
+      ],
+      [
+       "뭐라고 했어요",
+       "nói gì thế"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "V-(으)ㄹ 만하다",
+     "use": "đáng để làm",
+     "said": "해 볼 만했어요",
+     "more": "이 영화는 정말 볼 만해요."
+    },
+    {
+     "form": "V-(으)ㄴ 지 N이/가 됐어요",
+     "use": "làm gì được bao lâu",
+     "said": "한국에 온 지 삼 년이 됐어요",
+     "more": "한국어를 배운 지 일 년이 됐어요."
+    },
+    {
+     "form": "V-자고 했어요",
+     "use": "kể lại lời rủ",
+     "said": "같이 파티하자고 했어요",
+     "more": "민수 씨가 같이 밥을 먹자고 했어요."
+    }
+   ],
+   "end": "물론이지요! 졸업 축하해요!",
+   "endVi": "Tất nhiên rồi! Chúc mừng tốt nghiệp!"
+  }
+ ]
+}

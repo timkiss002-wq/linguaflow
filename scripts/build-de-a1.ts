@@ -112,5 +112,11 @@ for (const [k, l] of lessons.entries()) {
 if (errors.length) {
   console.error(errors.join('\n'));
   process.exitCode = 1;
-} else fs.writeFileSync('content/de/a1.json', `${JSON.stringify({ $comment: 'Ghi từ content/de/a1-*.txt bằng scripts/build-de-a1.ts, đừng sửa tay.', lessons }, null, 1)}\n`);
+} else {
+  fs.writeFileSync('content/de/a1.json', `${JSON.stringify({ $comment: 'Ghi từ content/de/a1-*.txt bằng scripts/build-de-a1.ts, đừng sửa tay.', lessons }, null, 1)}\n`);
+  // every word form and the lesson that teaches it, for scripts/build-scenes-ko-de.ts
+  const first: Record<string, number> = Object.fromEntries(NAMES.map((n) => [n, 0]));
+  teach.forEach((t, k) => t.forEach((w) => (first[w] ??= k + 1)));
+  fs.writeFileSync('content/de/taught.json', `${JSON.stringify(first)}\n`);
+}
 console.log(`${lessons.length} bài, ${seen.size} từ, ${errors.length} lỗi`);

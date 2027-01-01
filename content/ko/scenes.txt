@@ -1,0 +1,661 @@
+// Hội thoại tình huống tiếng Hàn (/ko/hoi-thoai). Sửa ở đây rồi chạy: npx vite-node scripts/build-scenes-ko-de.ts
+// # mã | buổi | nơi (cafe, supermarket, park, home, class, clinic, friends, shop) | tên | người nói chuyện | giới thiệu | mở đầu
+//   buổi: mở khi đã học xong phần từ vựng và ngữ pháp tới buổi đó; câu chỉ dùng từ đã học tới đó
+// T buổi.mẫu (mẫu 1 hoặc 2 của buổi), hoặc * tên | công thức; rồi P, PV, M [đúng>sai], MV, R, K; E câu kết; S cấu trúc
+//   (ý nghĩa từng dòng: xem content/zh/scenes.txt)
+
+# ban-moi | 2 | class | Làm quen bạn cùng lớp | 지수 | bạn cùng lớp | Ngày đầu tiên đi học tiếng Hàn. 지수 ngồi cạnh bạn.
+T 1.1
+P 안녕하세요? 저는 지수예요.
+PV Xin chào. Mình là Jisu.
+M 안녕하세요? [저는 학생이에요>저를 학생이에요]. 만나서 반갑습니다.
+MV Xin chào. Mình là học sinh. Rất vui được gặp bạn.
+R 네, 학생이에요? 저는 대학생이에요.
+K 만나서 반갑습니다 = rất vui được gặp ; 저는 = mình thì, tôi thì
+T 1.2
+P 중국 사람이에요?
+PV Bạn là người Trung Quốc à?
+M 아니요, 저는 [베트남 사람이에요>베트남 사람예요].
+MV Không, mình là người Việt Nam.
+R 베트남 사람이에요? 반갑습니다!
+K 베트남 사람 = người Việt Nam ; 중국 사람 = người Trung Quốc
+T 2.2
+P 민수 씨도 베트남 사람이에요?
+PV Minsu cũng là người Việt Nam à?
+M 아니요, 민수 씨는 [베트남 사람이 아니에요>베트남 사람을 아니에요]. 한국 사람이에요.
+MV Không, Minsu không phải người Việt Nam. Cậu ấy là người Hàn Quốc.
+R 민수 씨는 베트남 사람이 아니에요? 네!
+K 아니요 = không ; 한국 사람 = người Hàn Quốc
+T 2.1
+P 저 사람은 누구예요?
+PV Người kia là ai?
+M 제 친구예요. [이름이 마이예요>이름을 마이예요].
+MV Bạn mình đấy. Tên là Mai.
+R 이름이 마이예요? 마이 씨, 안녕하세요?
+K 제 친구 = bạn của mình ; 이름 = tên
+T * Hỏi nghề nghiệp 직업이 뭐예요? | 직업이 + 뭐예요?
+P 마이 씨는 가수예요?
+PV Mai là ca sĩ à?
+M 아니요, 요리사예요. 지수 씨 친구는 [직업이 뭐예요>직업이 누구예요]?
+MV Không, cậu ấy là đầu bếp. Bạn của Jisu làm nghề gì?
+R 직업이 뭐예요? 제 친구는 간호사예요.
+K 직업 = nghề nghiệp ; 뭐예요 = là gì
+E 잘 부탁드립니다! | Mong được giúp đỡ nhé!
+S 저는 + N이에요/예요 | giới thiệu bản thân | 저는 학생이에요 | 저는 회사원이에요.
+S N이/가 아니에요 | nói không phải | 베트남 사람이 아니에요 | 저는 의사가 아니에요.
+S 직업이 뭐예요? | hỏi nghề nghiệp | 직업이 뭐예요 | 민수 씨는 직업이 뭐예요?
+
+# mua-trai-cay | 5 | shop | Mua hoa quả ở chợ | 민수 | người bán | Bạn ghé hàng hoa quả của 민수.
+T * Gọi món, mua đồ N 주세요 | N + 주세요
+P 어서 오세요!
+PV Xin mời vào!
+M 안녕하세요? [사과 주세요>사과는 이에요].
+MV Xin chào. Cho tôi táo.
+R 사과 주세요? 네!
+K 주세요 = cho tôi ; 어서 오세요 = xin mời vào
+T 4.2
+P 네, 사과 몇 개요?
+PV Vâng, mấy quả táo ạ?
+M [다섯 개 주세요>오 개 주세요].
+MV Cho tôi năm quả.
+R 다섯 개요? 네, 여기 있어요.
+K 다섯 개 = năm cái, năm quả ; 몇 개 = mấy cái
+T 5.2
+P 여기 있어요.
+PV Của bạn đây.
+M 감사합니다. [얼마예요>며칠이에요]?
+MV Cảm ơn. Bao nhiêu tiền vậy?
+R 얼마예요? 오천 원이에요.
+K 얼마예요 = bao nhiêu tiền ; 여기 있어요 = đây ạ
+T 3.2
+P 오천 원이에요. 빵도 있어요.
+PV 5.000 won. Có cả bánh mì nữa.
+M [물도 있어요>물도 이에요]? 물 한 병 주세요.
+MV Có nước không? Cho tôi một chai nước.
+R 네, 물도 있어요.
+K 물 한 병 = một chai nước ; 있어요 = có
+T 4.1
+P 네, 물은 천 원이에요.
+PV Có, nước 1.000 won.
+M 네. 빵도 한 개 주세요. 커피[도 있어요>가도 있어요]?
+MV Vâng. Cho tôi cả một cái bánh mì. Cà phê cũng có chứ?
+R 아니요, 커피는 없어요. 죄송합니다.
+K 커피도 = cả cà phê ; 없어요 = không có
+E 감사합니다. 안녕히 가세요! | Cảm ơn. Tạm biệt ạ!
+S N 주세요 | mua đồ, gọi món | 사과 주세요 | 커피 두 잔 주세요.
+S 얼마예요? | hỏi giá | 얼마예요 | 이 가방은 얼마예요?
+S N도 있어요? | hỏi còn có thêm gì | 물도 있어요 | 우산도 있어요?
+
+# tim-dien-thoai | 7 | home | Tìm điện thoại | 지수 | bạn cùng phòng | Sắp đi học mà bạn không thấy điện thoại đâu.
+T 7.1
+P 뭐가 없어요?
+PV Bạn mất gì à?
+M 제 휴대폰이 없어요. [휴대폰이 어디에 있어요>휴대폰이 어디예요 있어요]?
+MV Điện thoại của mình không thấy đâu. Điện thoại ở đâu nhỉ?
+R 네, 휴대폰이 어디에 있어요?
+K 어디에 있어요 = ở đâu ; 제 휴대폰 = điện thoại của mình
+T * Vị trí 위에 있어요 | N + 위 / 아래 / 옆 + 에 있어요
+P 책상 위에 없어요?
+PV Không có trên bàn à?
+M 네, 없어요. [책상 위에>위에 책상] 책과 안경이 있어요.
+MV Ừ, không có. Trên bàn chỉ có sách và kính.
+R 책상 위에 책과 안경이 있어요?
+K 책상 위 = trên bàn học ; 안경 = kính
+T 7.2
+P 가방 안은요?
+PV Thế trong cặp thì sao?
+M 가방 안에 [지갑과 열쇠가 있어요>지갑를 열쇠가 있어요]. 휴대폰은 없어요.
+MV Trong cặp có ví và chìa khóa. Không có điện thoại.
+R 지갑과 열쇠가 있어요? 휴대폰은 없어요?
+K 가방 안 = trong cặp ; 지갑 = ví
+T 2.2
+P 저기 소파 옆에 휴대폰이 있어요!
+PV Kia kìa, có cái điện thoại cạnh sofa!
+M 아니요, 그것은 [제 휴대폰이 아니에요>제 휴대폰을 아니에요]. 지수 씨 휴대폰이에요.
+MV Không, cái đó không phải của mình. Đó là điện thoại của Jisu.
+R 네? 제 휴대폰이에요?
+K 소파 옆 = cạnh sofa ; 그것 = cái đó
+T 6.2
+P 아, 제 휴대폰이에요! 지금 몇 시예요?
+PV À, điện thoại của mình! Bây giờ mấy giờ rồi?
+M 아홉 시예요! [아홉 시 반에 수업이 있어요>아홉 시 반이 수업에 있어요].
+MV Chín giờ rồi! Chín rưỡi mình có tiết học.
+R 아홉 시 반에 수업이 있어요? 네!
+K 몇 시예요 = mấy giờ rồi ; 수업이 있어요 = có tiết học
+E 휴대폰이 냉장고 위에 있어요! 여기요! | Điện thoại ở trên tủ lạnh! Đây này!
+S N이/가 어디에 있어요? | hỏi vị trí | 휴대폰이 어디에 있어요 | 화장실이 어디에 있어요?
+S N 위 / 옆 / 안에 있어요 | chỉ vị trí | 책상 위에 책과 안경이 있어요 | 은행 옆에 편의점이 있어요.
+S N시에 + N이/가 있어요 | nói lịch | 아홉 시 반에 수업이 있어요 | 세 시에 약속이 있어요.
+
+# ngay-thuong | 9 | cafe | Một ngày của bạn | 민수 | đồng nghiệp | Giờ nghỉ, bạn và 민수 uống cà phê, nói chuyện thường ngày.
+T 6.2
+P 매일 몇 시에 일어나요?
+PV Hằng ngày bạn dậy lúc mấy giờ?
+M 저는 [일곱 시에 일어나요>일곱 시를 일어나요]. 그리고 운동해요.
+MV Mình dậy lúc bảy giờ. Rồi tập thể dục.
+R 일곱 시에 일어나요? 저는 여덟 시에 일어나요.
+K 몇 시에 = lúc mấy giờ ; 일어나요 = thức dậy
+T 9.1
+P 아침을 먹어요?
+PV Bạn có ăn sáng không?
+M 아니요, 아침은 [안 먹어요>먹어 안 해요]. 커피를 마셔요.
+MV Không, mình không ăn sáng. Mình uống cà phê.
+R 안 먹어요? 아, 커피는 마셔요!
+K 아침 = bữa sáng, buổi sáng ; 안 먹어요 = không ăn
+T 8.2
+P 저녁에 뭐 해요?
+PV Buổi tối bạn làm gì?
+M 저녁에 집에서 [한국어를 공부해요>한국어에 공부해요]. 아주 재미있어요.
+MV Buổi tối mình học tiếng Hàn ở nhà. Rất thú vị.
+R 한국어를 공부해요? 와, 좋아요!
+K 집에서 = ở nhà ; 재미있어요 = thú vị
+T 9.2
+P 한국어는 아주 복잡해요?
+PV Tiếng Hàn phức tạp lắm à?
+M 아니요, [별로 복잡하지 않아요>별로 복잡해요]. 그런데 책이 조금 비싸요.
+MV Không, không phức tạp lắm. Nhưng sách hơi đắt.
+R 별로 복잡하지 않아요? 네, 좋아요!
+K 별로 …지 않아요 = không… lắm ; 그런데 = nhưng
+T 8.1
+P 주말에는 뭐 해요?
+PV Cuối tuần thì làm gì?
+M 친구를 만나요. 그리고 친구와 [밥을 먹어요>밥을 먹다요].
+MV Mình gặp bạn bè. Rồi cùng ăn cơm.
+R 친구를 만나요? 저도 주말에 친구를 만나요.
+K 친구를 만나요 = gặp bạn ; 밥을 먹어요 = ăn cơm
+E 토요일에 시간이 있어요? 우리 커피 마셔요! | Thứ bảy bạn rảnh không? Cùng uống cà phê nhé!
+S N시에 일어나요 | kể giờ giấc | 일곱 시에 일어나요 | 저는 열한 시에 자요.
+S 안 + V | nói không làm | 아침은 안 먹어요 | 저는 커피를 안 마셔요.
+S 별로 + V-지 않아요 | không… lắm | 별로 복잡하지 않아요 | 이 가방은 별로 비싸지 않아요.
+
+# anh-gia-dinh | 10 | home | Xem ảnh gia đình | 지수 | bạn thân | 지수 đến nhà chơi và thấy tấm ảnh gia đình bạn.
+T 10.1
+P 이 사람들은 누구예요?
+PV Những người này là ai?
+M [제 가족이에요>저 가족이에요]. 이분은 우리 어머니예요.
+MV Gia đình mình đấy. Đây là mẹ mình.
+R 네, 가족이에요? 어머니가 아주 예뻐요!
+K 제 가족 = gia đình mình ; 우리 어머니 = mẹ mình
+T 2.1
+P 이 아이는 동생이에요?
+PV Em bé này là em bạn à?
+M 네, 여동생이에요. [여동생이 여섯 살이에요>여동생을 여섯 살이에요].
+MV Ừ, em gái mình. Em sáu tuổi.
+R 여섯 살이에요? 아주 예뻐요!
+K 여동생 = em gái ; 여섯 살 = sáu tuổi
+T 3.2
+P 형도 있어요?
+PV Bạn có anh trai không?
+M [형은 없어요>형은 아니에요]. 누나가 한 명 있어요. 누나는 은행원이에요.
+MV Mình không có anh trai. Mình có một chị gái. Chị là nhân viên ngân hàng.
+R 형은 없어요? 누나가 있어요!
+K 한 명 = một người ; 누나 = chị gái (con trai gọi)
+T 10.2
+P 오늘은 어머니 생일이에요?
+PV Hôm nay là sinh nhật mẹ bạn à?
+M 네! [어머니께 선물을 드려요>어머니께 선물을 줘요]. 가방이에요.
+MV Đúng rồi! Mình tặng quà cho mẹ. Là cái túi xách.
+R 어머니께 선물을 드려요? 아주 좋아요!
+K 선물 = quà ; 드려요 = biếu, tặng (kính trọng)
+T * Không có 없어요 | N이/가 + 없어요
+P 아버지도 지금 집에 있어요?
+PV Bố bạn bây giờ cũng ở nhà à?
+M 아니요, 아버지는 [집에 없어요>집에 안 있어요]. 오늘도 일해요.
+MV Không, bố mình không ở nhà. Hôm nay bố vẫn đi làm.
+R 아버지는 오늘도 일해요? 아주 바빠요!
+K 오늘도 = hôm nay cũng ; 일해요 = làm việc
+E 가족이 모두 좋아요! | Cả nhà bạn ai cũng dễ thương!
+S 이분은 우리 + N예요 | giới thiệu người trong nhà | 이분은 우리 어머니예요 | 이분은 우리 선생님이에요.
+S N이/가 N살이에요 | nói tuổi | 여동생이 여섯 살이에요 | 제 동생은 열 살이에요.
+S N께 N을/를 드려요 | tặng, biếu người lớn | 어머니께 선물을 드려요 | 할머니께 커피를 드려요.
+
+# goi-mon | 12 | cafe | Đi ăn quán Hàn | 지수 | bạn thân | Tan học, bạn và 지수 vào một quán ăn Hàn Quốc.
+T 12.1
+P 배고파요! 뭐 먹을까요?
+PV Đói quá! Mình ăn gì nhỉ?
+M 저는 [비빔밥을 먹고 싶어요>비빔밥을 먹어 싶어요]. 지수 씨는요?
+MV Mình muốn ăn cơm trộn. Còn Jisu?
+R 비빔밥을 먹고 싶어요? 저는 냉면요!
+K 배고파요 = đói bụng ; 먹고 싶어요 = muốn ăn
+T 12.2
+P 저는 냉면을 먹고 싶어요. 삼겹살도 시킬까요?
+PV Mình muốn ăn mì lạnh. Gọi cả thịt ba chỉ nướng nhé?
+M 네, 좋아요! [삼겹살 이 인분 시킬까요>삼겹살 이 인분 시키까요]?
+MV Được đấy! Gọi hai suất ba chỉ nhé?
+R 네, 삼겹살 이 인분 시킬까요? 좋아요!
+K 이 인분 = hai suất ; 시키다 = gọi món
+T 11.1
+P 여기 비빔밥이 있어요. 맛있게 드세요!
+PV Cơm trộn đây rồi. Chúc ngon miệng!
+M 네, 감사합니다. 지수 씨도 [많이 드세요>많이 먹으요].
+MV Cảm ơn nhé. Jisu cũng ăn nhiều vào.
+R 네, 많이 드세요! 아주 맛있어요.
+K 맛있게 드세요 = chúc ngon miệng ; 많이 드세요 = ăn nhiều nhé
+T 9.2
+P 이 김치는 너무 맵지 않아요?
+PV Kim chi này có cay quá không?
+M 아니요, [맵지 않아요>맵 않아요]. 아주 맛있어요!
+MV Không, không cay. Ngon lắm!
+R 맵지 않아요? 저는 너무 매워요!
+K 맵지 않아요 = không cay ; 너무 = quá
+T * Trả bằng gì N(으)로 | N(으)로 + 계산해요
+P 아, 배불러요! 우리 계산할까요?
+PV Ôi, no quá! Mình tính tiền nhé?
+M 네. [카드로 계산해요>카드를로 계산해요]. 오늘은 제가 사요!
+MV Ừ. Trả bằng thẻ. Hôm nay mình đãi!
+R 카드로 계산해요? 감사합니다!
+K 계산해요 = tính tiền ; 제가 사요 = mình đãi
+E 내일은 제가 살게요! | Mai để mình đãi!
+S V-고 싶어요 | nói điều mình muốn | 저는 비빔밥을 먹고 싶어요 | 저는 영화를 보고 싶어요.
+S V-(으)ㄹ까요? | rủ, hỏi ý bạn | 삼겹살 이 인분 시킬까요 | 같이 커피를 마실까요?
+S 오늘은 제가 사요 | mời, đãi bạn | 오늘은 제가 사요 | 커피는 제가 사요.
+
+# mua-ao | 15 | shop | Mua áo khoác | 지수 | nhân viên cửa hàng | Trời lạnh dần. Bạn vào cửa hàng quần áo của 지수.
+T 12.1
+P 어서 오세요! 뭐 찾으세요?
+PV Xin mời vào! Anh tìm gì ạ?
+M 코트를 [사고 싶어요>사 싶어요]. 검은색 코트가 있어요?
+MV Tôi muốn mua áo khoác dài. Có áo màu đen không?
+R 네, 코트를 사고 싶어요? 여기 많이 있어요.
+K 코트 = áo khoác dài ; 검은색 = màu đen
+T 15.1
+P 네, 이 코트는 어때요?
+PV Có, áo này thế nào ạ?
+M 좋아요. 그런데 [더 긴 코트는>더 길은 코트는] 없어요?
+MV Được đấy. Nhưng không có áo nào dài hơn à?
+R 더 긴 코트요? 네, 잠시 기다리세요.
+K 더 긴 코트 = áo dài hơn ; 어때요 = thế nào
+T 15.2
+P 여기 회색 코트가 있어요. 손님에게 잘 어울려요.
+PV Có áo màu xám đây. Hợp với anh lắm.
+M 네, [길고 예뻐요>길어고 예뻐요]. 큰 사이즈예요?
+MV Vâng, vừa dài vừa đẹp. Cỡ lớn phải không?
+R 네, 길고 예뻐요! 큰 사이즈예요.
+K 길고 예뻐요 = dài và đẹp ; 큰 사이즈 = cỡ lớn
+T 13.1
+P 이 코트는 지금 할인해요. 팔만 원이에요.
+PV Áo này đang giảm giá. 80.000 won ạ.
+M 좋아요! [이 코트로 할게요>이 코트로 하게요].
+MV Được! Tôi lấy chiếc này.
+R 이 코트로 할게요? 네, 감사합니다!
+K 할인해요 = giảm giá ; 이 코트로 할게요 = tôi lấy chiếc này
+T 14.2
+P 바지도 세일해요. 바지도 살래요?
+PV Quần cũng đang giảm giá. Anh mua quần luôn không?
+M 아니요, 오늘은 [코트만 살게요>만 코트 살게요]. 카드로 계산할게요.
+MV Không, hôm nay tôi chỉ mua áo khoác. Tôi trả bằng thẻ.
+R 코트만요? 네, 카드 주세요.
+K 코트만 = chỉ áo khoác ; 카드로 = bằng thẻ
+E 감사합니다. 안녕히 가세요! | Cảm ơn anh. Tạm biệt ạ!
+S 더 + A-(으)ㄴ N은 없어요? | hỏi đồ khác hợp hơn | 더 긴 코트는 없어요 | 더 싼 가방은 없어요?
+S N(으)로 할게요 | chốt món, chốt đồ | 이 코트로 할게요 | 저는 냉면으로 할게요.
+S N만 + V | chỉ… thôi | 오늘은 코트만 살게요 | 저는 물만 마실게요.
+
+# hoi-duong | 16 | park | Hỏi đường đến ga | 지수 | người đi đường | Bạn đang ở Seoul, loay hoay với tấm bản đồ. Một người ngồi trong công viên hỏi thăm.
+T 12.1
+P 실례합니다. 길을 찾으세요?
+PV Xin lỗi, bạn đang tìm đường à?
+M 네, 지하철역에 [가고 싶어요>가 싶어요].
+MV Vâng, tôi muốn đến ga tàu điện ngầm.
+R 지하철역에 가고 싶어요? 여기에서 가까워요.
+K 길을 찾다 = tìm đường ; 지하철역 = ga tàu điện ngầm
+T 16.2
+P 지하철역은 여기에서 가까워요.
+PV Ga tàu điện ngầm gần đây thôi.
+M [여기에서 지하철역까지>여기까지 지하철역에서] 몇 분 걸려요?
+MV Từ đây đến ga mất mấy phút?
+R 여기에서 지하철역까지 오 분 걸려요.
+K 몇 분 걸려요 = mất mấy phút ; 가까워요 = gần
+T 14.1
+P 오 분 걸려요. 똑바로 가세요. 그리고 신호등에서 오른쪽으로 가세요.
+PV Mất năm phút. Bạn đi thẳng. Rồi đến đèn giao thông thì rẽ phải.
+M 신호등에서 [오른쪽으로 가요>오른쪽로 가요]? 은행 옆이에요?
+MV Đến đèn giao thông rẽ phải ạ? Cạnh ngân hàng phải không?
+R 네, 오른쪽으로 가요. 은행 옆에 있어요.
+K 똑바로 = thẳng ; 오른쪽으로 = về bên phải
+T 16.1
+P 네, 은행 옆에 있어요. 어디에 가세요?
+PV Vâng, ở cạnh ngân hàng. Bạn đi đâu thế?
+M 지하철역에서 [친구를 만나서>친구를 만나어서] 박물관에 가요.
+MV Tôi gặp bạn ở ga rồi đi bảo tàng.
+R 친구를 만나서 박물관에 가요? 좋아요!
+K 어디에 가세요 = bạn đi đâu ; 박물관 = bảo tàng
+T 13.1
+P 박물관은 버스도 가요. 버스를 탈래요?
+PV Bảo tàng có cả xe buýt tới. Bạn đi xe buýt không?
+M 아니요, [지하철을 탈게요>지하철을 타게요]. 감사합니다!
+MV Không, tôi đi tàu điện ngầm. Cảm ơn nhé!
+R 지하철을 탈게요? 네, 지하철이 빨라요.
+K 지하철을 타다 = đi tàu điện ngầm ; 빨라요 = nhanh
+E 네, 안녕히 가세요! | Vâng, bạn đi nhé!
+S N에 가고 싶어요 | nói nơi muốn đến | 지하철역에 가고 싶어요 | 저는 한국에 가고 싶어요.
+S N에서 N까지 | từ đâu đến đâu | 여기에서 지하철역까지 몇 분 걸려요 | 집에서 학교까지 한 시간 걸려요.
+S N(으)로 가다 | chỉ hướng | 신호등에서 오른쪽으로 가요 | 왼쪽으로 가세요.
+
+# cuoi-tuan | 18 | class | Kể chuyện cuối tuần | 민수 | bạn cùng lớp | Sáng thứ hai, 민수 hỏi bạn cuối tuần thế nào.
+T 18.1
+P 주말 잘 보냈어요? 뭐 했어요?
+PV Cuối tuần vui không? Bạn làm gì?
+M 네, 친구와 [영화를 봤어요>영화를 보었어요]. 아주 재미있었어요.
+MV Ừ, mình xem phim với bạn. Hay lắm.
+R 영화를 봤어요? 저도 보고 싶어요!
+K 주말 = cuối tuần ; 영화를 보다 = xem phim
+T 17.2
+P 영화관에 사람이 많았어요?
+PV Rạp có đông không?
+M 네, [지난주보다 많았어요>보다 지난주 많았어요].
+MV Có, đông hơn tuần trước.
+R 지난주보다 많았어요? 주말은 항상 복잡해요.
+K 지난주보다 = hơn tuần trước ; 영화관 = rạp phim
+T 16.1
+P 영화를 보고 뭐 했어요?
+PV Xem phim xong làm gì nữa?
+M 시장에 [가서 떡볶이를 먹었어요>갔어서 떡볶이를 먹었어요].
+MV Mình ra chợ ăn tteokbokki.
+R 시장에 가서 떡볶이를 먹었어요? 맛있었어요?
+K 시장 = chợ ; 떡볶이 = bánh gạo cay
+T 18.2
+P 이번 주 토요일에 저와 같이 놀래요?
+PV Thứ bảy tuần này chơi với mình không?
+M 좋아요! [영화나 드라마를 볼까요>영화이나 드라마를 볼까요]? 우리 집에 오세요.
+MV Được đấy! Xem phim hay phim bộ nhé? Đến nhà mình đi.
+R 영화나 드라마요? 네, 좋아요!
+K 영화나 드라마 = phim hoặc phim bộ ; 우리 집 = nhà mình
+T 17.1
+P 네, 좋아요! 몇 시에 갈까요?
+PV Ừ, được! Mấy giờ mình đến?
+M [오전에는 바쁜데>오전에는 바쁘는데] 오후에는 시간이 있어요. 두 시 어때요?
+MV Buổi sáng mình bận nhưng chiều thì rảnh. Hai giờ được không?
+R 오전에는 바쁜데 오후에는 괜찮아요? 네, 두 시에 갈게요!
+K 시간이 있어요 = rảnh, có thời gian ; 두 시 어때요 = hai giờ thế nào
+E 토요일에 만나요! | Thứ bảy gặp nhé!
+S V-아/어서 + V | làm việc này rồi làm việc kia | 시장에 가서 떡볶이를 먹었어요 | 도서관에 가서 책을 읽었어요.
+S N(이)나 N | cái này hoặc cái kia | 영화나 드라마를 볼까요 | 저는 아침에 빵이나 과일을 먹어요.
+S A-(으)ㄴ데 | nhưng, mà | 오전에는 바쁜데 오후에는 시간이 있어요 | 이 옷은 예쁜데 비싸요.
+
+# so-thich | 20 | park | Nói về sở thích | 민수 | bạn cùng lớp | Giờ ra chơi, bạn và 민수 ngồi ngoài công viên xem mọi người đá bóng.
+T 20.1
+P 취미가 뭐예요?
+PV Sở thích của bạn là gì?
+M 저는 [운동을 좋아해요>운동이 좋아해요]. 축구를 자주 봐요.
+MV Mình thích thể thao. Mình hay xem bóng đá.
+R 운동을 좋아해요? 저도요!
+K 취미 = sở thích ; 자주 = thường xuyên
+T 20.2
+P 축구를 잘해요?
+PV Bạn đá bóng giỏi không?
+M 아니요, 잘 못해요. 그런데 [축구를 보는 것을>축구를 보다 것을] 아주 좋아해요.
+MV Không, mình đá không giỏi. Nhưng mình rất thích xem bóng đá.
+R 축구를 보는 것을 좋아해요? 저는 하는 것을 좋아해요!
+K 잘해요 = giỏi ; 잘 못해요 = không giỏi
+T 18.1
+P 어제 축구 경기도 봤어요?
+PV Trận hôm qua bạn có xem không?
+M 네, 친구와 [같이 봤어요>같이 보아었어요]. 정말 재미있었어요.
+MV Có, mình xem cùng bạn. Hay thật sự.
+R 친구와 같이 봤어요? 저는 집에서 봤어요.
+K 경기 = trận đấu ; 정말 = thật sự
+T 19.1
+P 이번 토요일에도 경기가 있어요.
+PV Thứ bảy này cũng có trận đấy.
+M 그래요? 그럼 저도 [경기를 볼 거예요>경기를 봤 거예요]. 어디에서 해요?
+MV Thế à? Vậy mình cũng sẽ xem. Đá ở đâu vậy?
+R 볼 거예요? 이 공원 옆에서 해요.
+K 그래요 = thế à ; 어디에서 = ở đâu
+T 12.2
+P 이 공원 옆에서 해요. 두 시에 시작해요.
+PV Ngay cạnh công viên này. Hai giờ bắt đầu.
+M 그럼 [한 시에 만날까요>한 시를 만날까요]? 먼저 김밥을 먹고 싶어요.
+MV Vậy một giờ gặp nhau nhé? Mình muốn ăn kimbap trước.
+R 네, 한 시에 만날까요? 좋아요!
+K 시작해요 = bắt đầu ; 먼저 = trước, trước tiên
+E 좋아요! 토요일에 만나요! | Hay lắm! Thứ bảy gặp nhé!
+S N을/를 좋아해요 | nói sở thích | 저는 운동을 좋아해요 | 저는 한국 음악을 좋아해요.
+S V-는 것을 좋아해요 | thích làm gì | 축구를 보는 것을 아주 좋아해요 | 저는 요리하는 것을 좋아해요.
+S V-(으)ㄹ 거예요 | nói điều sẽ làm | 저도 경기를 볼 거예요 | 내일 친구를 만날 거예요.
+
+# kham-benh | 22 | clinic | Đi khám bệnh | 김 선생님 | bác sĩ | Mấy hôm nay bạn bị ho nên đi khám. Bác sĩ là 김 선생님 (bác sĩ Kim).
+T * Nói chỗ đau N이/가 아파요 | N이/가 + 아파요
+P 안녕하세요. 어디가 아프세요?
+PV Chào bạn. Bạn đau ở đâu?
+M 요즘 [목이 아파요>목이 아프어요]. 그리고 기침도 해요.
+MV Dạo này tôi đau họng. Và cũng ho nữa.
+R 목이 아파요? 기침도 해요? 네.
+K 어디가 아프세요 = đau ở đâu ạ ; 기침 = ho
+T 21.1
+P 머리도 아파요?
+PV Có đau đầu không?
+M 네, [머리가 아파서>머리가 아프서] 많이 힘들어요.
+MV Có ạ, đau đầu nên mệt lắm.
+R 머리가 아파서 힘들어요? 체온을 볼게요.
+K 힘들어요 = mệt, vất vả ; 머리 = đầu
+T 22.2
+P 감기예요. 약을 드릴게요.
+PV Cảm rồi. Tôi cho thuốc nhé.
+M 감사합니다. 커피를 [마셔도 돼요>마시도 돼요]?
+MV Cảm ơn bác sĩ. Tôi uống cà phê được không?
+R 네, 커피는 조금 마셔도 돼요.
+K 감기 = cảm ; 마셔도 돼요 = uống được
+T 22.1
+P 커피는 조금 마셔도 돼요.
+PV Cà phê thì uống một chút được.
+M 술은요? [술을 마시면 안 돼요>술을 마시어면 안 돼요]?
+MV Còn rượu ạ? Không được uống rượu ạ?
+R 네, 술을 마시면 안 돼요!
+K 술 = rượu ; 안 돼요 = không được
+T 21.2
+P 네, 안 돼요! 그리고 푹 쉬세요.
+PV Đúng, không được! Và nghỉ ngơi cho khỏe nhé.
+M 네, 내일은 [일요일이니까>일요일니까] 집에서 푹 쉴게요.
+MV Vâng, mai là chủ nhật nên tôi sẽ ở nhà nghỉ.
+R 일요일이니까 푹 쉬세요. 물도 많이 드세요.
+K 푹 쉬세요 = nghỉ ngơi cho khỏe ; 집에서 = ở nhà
+E 약은 식후에 드세요. 안녕히 가세요! | Thuốc uống sau bữa ăn nhé. Chào bạn!
+S N이/가 아파요 | nói chỗ đau | 요즘 목이 아파요 | 저는 다리가 아파요.
+S V-아/어도 돼요? | hỏi có được phép không | 커피를 마셔도 돼요 | 여기에서 사진을 찍어도 돼요?
+S V-(으)면 안 돼요 | nói không được làm | 술을 마시면 안 돼요 | 늦으면 안 돼요.
+
+# di-jeju | 26 | home | Rủ nhau đi Jeju | 지수 | bạn thân | Sắp nghỉ hè. Bạn và 지수 ngồi ở nhà xem ảnh đảo Jeju.
+T 26.1
+P 제주도에 가 봤어요?
+PV Bạn đi Jeju bao giờ chưa?
+M 아니요, 안 가 봤어요. 그래서 [꼭 가 보고 싶어요>꼭 가다 보고 싶어요].
+MV Chưa, mình chưa đi. Nên nhất định muốn đi một lần.
+R 꼭 가 보고 싶어요? 그럼 같이 가요!
+K 가 봤어요 = đã từng đi ; 꼭 = nhất định
+T 26.2
+P 방학에 같이 가요! 제주도에서 뭐 하고 싶어요?
+PV Nghỉ hè mình cùng đi đi! Đến Jeju bạn muốn làm gì?
+M [바다를 보러 가고 싶어요>바다를 봐러 가고 싶어요]. 사진도 많이 찍을 거예요.
+MV Mình muốn đi ngắm biển. Sẽ chụp thật nhiều ảnh.
+R 바다를 보러 가요! 저도 바다를 좋아해요.
+K 바다 = biển ; 사진을 찍다 = chụp ảnh
+T 25.2
+P 비가 오면 뭐 할까요?
+PV Nếu mưa thì làm gì?
+M [비가 오면>비가 오으면] 미술관에 갈까요? 맛집도 찾아요!
+MV Nếu mưa thì đi bảo tàng mỹ thuật nhé? Tìm cả quán ngon nữa!
+R 비가 오면 미술관에 가요. 좋은 생각이에요!
+K 비가 오다 = mưa ; 맛집 = quán ngon
+T 24.1
+P 제주도에는 지하철이 없어요. 운전할 수 있어요?
+PV Jeju không có tàu điện ngầm. Bạn lái xe được không?
+M 네, [운전할 수 있어요>운전하 수 있어요]. 제가 운전할게요.
+MV Được, mình biết lái. Để mình lái cho.
+R 운전할 수 있어요? 정말 좋아요!
+K 운전하다 = lái xe ; 제가 할게요 = để mình làm
+T 21.2
+P 그럼 저는 호텔을 예약할게요.
+PV Vậy mình đặt khách sạn.
+M 네, [방학이니까>방학니까] 사람이 많을 거예요. 빨리 예약하세요!
+MV Ừ, đang kỳ nghỉ nên chắc đông lắm. Đặt nhanh đi!
+R 네, 방학이니까 오늘 예약할게요.
+K 호텔을 예약하다 = đặt khách sạn ; 빨리 = nhanh
+E 와, 빨리 가고 싶어요! | Ôi, mong đi quá!
+S V-아/어 보고 싶어요 | muốn thử một lần | 꼭 가 보고 싶어요 | 저는 그 음식을 먹어 보고 싶어요.
+S V-(으)러 가다 | đi để làm gì | 바다를 보러 가고 싶어요 | 친구를 만나러 가요.
+S V-(으)면 | nếu… | 비가 오면 미술관에 갈까요 | 시간이 있으면 같이 가요.
+
+# tham-ban-om | 31 | cafe | Lo cho bạn ốm | 지수 | bạn cùng lớp | Hôm nay 민수 không đi học. Bạn và 지수 ngồi ở quán cà phê lo lắng.
+T 31.1
+P 민수 씨가 오늘 안 왔어요. 왜 안 왔어요?
+PV Hôm nay Minsu không đến. Sao cậu ấy không đến nhỉ?
+M 민수 씨는 [아픈 것 같아요>아프는 것 같아요]. 어제도 기침했어요.
+MV Hình như Minsu ốm. Hôm qua cậu ấy cũng ho.
+R 아픈 것 같아요? 저도 걱정했어요.
+K …것 같아요 = hình như ; 어제도 = hôm qua cũng
+T 23.2
+P 그럼 전화할까요?
+PV Vậy gọi điện nhé?
+M 네, 지수 씨가 [전화해 주세요>전화하 주세요]. 제 휴대폰은 배터리가 없어요.
+MV Ừ, Jisu gọi giúp nhé. Điện thoại mình hết pin.
+R 네, 제가 전화할게요. 잠깐 기다리세요.
+K 전화하다 = gọi điện ; 배터리가 없어요 = hết pin
+T 31.2
+P 민수 씨가 집에서 자고 있어요. 약도 안 먹었어요.
+PV Minsu đang ngủ ở nhà. Cậu ấy còn chưa uống thuốc.
+M [많이 아프군요>많이 아픈군요]! 병원에도 안 갔어요?
+MV Ốm nặng rồi! Cũng chưa đi bệnh viện à?
+R 네, 많이 아프네요. 병원에도 안 갔어요.
+K 약을 먹다 = uống thuốc ; 자고 있어요 = đang ngủ
+T 30.1
+P 네, 안 갔어요. 우리가 뭐 할까요?
+PV Chưa. Mình làm gì được nhỉ?
+M 저는 [약을 사려고 해요>약을 사러고 해요]. 과일도 살 거예요.
+MV Mình định mua thuốc. Mình mua cả hoa quả nữa.
+R 약을 사려고 해요? 그럼 저는 주스를 살게요.
+K 약국 = hiệu thuốc ; 과일 = hoa quả
+T 29.2
+P 그럼 언제 갈까요?
+PV Thế bao giờ mình đi?
+M [수업이 끝난 후에>수업이 끝나는 후에] 같이 가요. 네 시에 끝나요.
+MV Tan học xong mình cùng đi. Bốn giờ tan.
+R 수업이 끝난 후에 가요? 네, 네 시에 만나요.
+K 수업이 끝나다 = tan học ; 같이 가요 = cùng đi nhé
+E 민수 씨가 정말 기쁘겠어요! | Minsu chắc vui lắm đây!
+S A-(으)ㄴ 것 같아요 | đoán, nói nhẹ nhàng | 민수 씨는 아픈 것 같아요 | 이 옷은 조금 작은 것 같아요.
+S V-아/어 주세요 | nhờ ai làm giúp | 지수 씨가 전화해 주세요 | 사진을 찍어 주세요.
+S V-(으)ㄴ 후에 | sau khi | 수업이 끝난 후에 같이 가요 | 밥을 먹은 후에 산책해요.
+
+# sua-dien-thoai | 36 | shop | Sửa điện thoại | 민수 | thợ sửa | Điện thoại của bạn bỗng không có tiếng. Bạn mang ra cửa hàng của 민수.
+T * Bị hỏng 고장 나다 | N이/가 + 고장 났어요
+P 어서 오세요. 무슨 문제가 있어요?
+PV Mời vào. Có vấn đề gì ạ?
+M 제 스마트폰이 [고장 났어요>고장 했어요]. 소리가 안 나와요.
+MV Điện thoại của tôi bị hỏng. Không ra tiếng.
+R 고장 났어요? 제가 볼게요.
+K 고장 나다 = bị hỏng ; 소리가 안 나와요 = không ra tiếng
+T 36.2
+P 언제 샀어요?
+PV Anh mua khi nào?
+M [작년에 샀는데요>작년에 살는데요]. 보증서도 있어요.
+MV Tôi mua năm ngoái. Có cả giấy bảo hành.
+R 작년에 샀어요? 그럼 무료예요.
+K 작년 = năm ngoái ; 보증서 = giấy bảo hành
+T 36.1
+P 그럼 무료로 수리할 수 있어요.
+PV Vậy sửa miễn phí được.
+M 좋네요! [며칠 기다려야 해요>며칠 기다리야 해요]?
+MV Tốt quá! Phải chờ mấy ngày ạ?
+R 삼 일 기다려야 해요.
+K 무료로 = miễn phí ; 며칠 = mấy ngày
+T 29.1
+P 삼 일 기다려야 해요. 괜찮아요?
+PV Phải chờ ba ngày. Có sao không ạ?
+M 네. 그런데 [여행을 가기 전에>여행을 가는 전에] 꼭 받고 싶어요. 금요일에 출발해요.
+MV Vâng. Nhưng tôi muốn nhận trước khi đi du lịch. Thứ sáu tôi khởi hành.
+R 여행을 가기 전에요? 네, 목요일에 드릴게요.
+K 출발하다 = khởi hành ; 꼭 받고 싶어요 = nhất định muốn nhận
+T 25.2
+P 네, 목요일에 드릴게요.
+PV Vâng, thứ năm tôi trả anh.
+M 감사합니다. [수리가 끝나면>수리가 끝나으면] 전화해 주세요.
+MV Cảm ơn. Sửa xong thì gọi cho tôi nhé.
+R 네, 수리가 끝나면 전화할게요.
+K 수리 = việc sửa chữa ; 전화해 주세요 = gọi cho tôi nhé
+E 네, 목요일에 오세요. 안녕히 가세요! | Vâng, thứ năm anh ghé nhé. Chào anh!
+S N이/가 고장 났어요 | báo đồ bị hỏng | 스마트폰이 고장 났어요 | 에어컨이 고장 났어요.
+S V-아/어야 해요 | phải làm gì | 며칠 기다려야 해요 | 내일 일찍 일어나야 해요.
+S V-기 전에 | trước khi | 여행을 가기 전에 꼭 받고 싶어요 | 저는 자기 전에 책을 읽어요.
+
+# tin-vui | 46 | class | Nghe tin vui | 지수 | bạn cùng lớp | Giờ nghỉ, 지수 chạy vào lớp báo tin.
+T 46.2
+P 소식 들었어요? 민수 씨가 시험에 합격했어요!
+PV Nghe tin gì chưa? Minsu thi đỗ rồi!
+M 정말요? 민수 씨는 [시험이 어려웠다고 했어요>시험이 어려웠어라고 했어요].
+MV Thật à? Minsu bảo đề khó mà.
+R 네, 어려웠다고 했어요. 그런데 합격했어요!
+K 소식 = tin tức ; 합격하다 = thi đỗ
+T 39.2
+P 어떻게 합격했을까요?
+PV Sao cậu ấy đỗ được nhỉ?
+M 매일 [연습했기 때문에>연습했는 때문에] 합격한 것 같아요.
+MV Chắc vì ngày nào cũng luyện tập nên đỗ.
+R 네, 매일 연습했기 때문에 합격했어요.
+K 매일 = mỗi ngày ; 연습하다 = luyện tập
+T 44.2
+P 우리도 내년에 시험을 볼까요?
+PV Sang năm mình cũng thi nhé?
+M 네! [시험은 어렵지만>시험은 어려워지만] 도전하고 싶어요.
+MV Ừ! Đề khó nhưng mình muốn thử sức.
+R 어렵지만 도전하고 싶어요? 저도요!
+K 시험을 보다 = đi thi ; 도전하다 = thử thách
+T 43.1
+P 그럼 뭘 준비해야 해요?
+PV Thế phải chuẩn bị gì?
+M [합격하려면>합격하러면] 단어를 많이 외워야 해요.
+MV Muốn đỗ thì phải học thuộc nhiều từ.
+R 합격하려면 단어가 중요하지요.
+K 단어를 외우다 = học thuộc từ ; 준비하다 = chuẩn bị
+T 30.1
+P 좋아요! 그런데 민수 씨에게 선물을 줄까요?
+PV Được! Mà mình tặng quà Minsu nhé?
+M 좋은 생각이에요! 저는 [케이크를 만들려고 해요>케이크를 만들으려고 해요]. 같이 만들어요!
+MV Ý hay! Mình định làm bánh kem. Cùng làm đi!
+R 케이크를 만들려고 해요? 저도 도와줄게요!
+K 좋은 생각이에요 = ý hay đấy ; 케이크를 만들다 = làm bánh kem
+E 네! 그리고 우리도 열심히 공부해요! | Ừ! Và mình cũng học chăm nhé!
+S V-다고 했어요 | kể lại lời người khác | 시험이 어려웠다고 했어요 | 지수 씨가 바쁘다고 했어요.
+S A-지만 | tuy… nhưng | 시험은 어렵지만 도전하고 싶어요 | 한국어는 어렵지만 재미있어요.
+S V-(으)려면 + V-아/어야 해요 | muốn… thì phải | 합격하려면 단어를 많이 외워야 해요 | 건강하려면 운동해야 해요.
+
+# ngay-tot-nghiep | 60 | friends | Ngày tốt nghiệp | 지수 | bạn thân | Lễ tốt nghiệp vừa xong. Bạn và 지수 ngồi lại công viên trường.
+T 60.1
+P 드디어 졸업이에요! 학교생활은 어땠어요?
+PV Cuối cùng cũng tốt nghiệp! Đời học sinh thế nào?
+M 힘들었지만 [해 볼 만했어요>해 보는 만했어요]. 좋은 친구도 만났어요.
+MV Vất vả nhưng đáng lắm. Mình còn gặp được bạn tốt.
+R 네, 정말 해 볼 만했어요!
+K 드디어 = cuối cùng thì ; 해 볼 만하다 = đáng để thử
+T 57.1
+P 처음에는 한국어를 전혀 못했는데 지금은 정말 잘해요.
+PV Hồi đầu bạn chẳng biết tiếng Hàn mà giờ giỏi thật đấy.
+M [지수 씨가 도와줬잖아요>지수 씨가 도와줘잖아요]. 정말 고마워요.
+MV Thì có Jisu giúp mà. Cảm ơn bạn thật nhiều.
+R 제가 도와줬어요? 아니에요, 열심히 공부했잖아요!
+K 처음에는 = lúc đầu ; 전혀 = hoàn toàn (không)
+T 45.2
+P 한국에 온 지 얼마나 됐어요?
+PV Bạn sang Hàn bao lâu rồi?
+M [한국에 온 지>한국에 오는 지] 삼 년이 됐어요. 시간이 정말 빠르네요.
+MV Mình sang Hàn được ba năm rồi. Thời gian nhanh thật.
+R 온 지 삼 년이 됐어요? 정말 빠르네요!
+K 얼마나 = bao lâu, bao nhiêu ; 시간이 빠르다 = thời gian trôi nhanh
+T 60.2
+P 앞으로 뭐 하고 싶어요?
+PV Sau này bạn muốn làm gì?
+M 회사에서 [일할 뿐만 아니라>일하는 뿐만 아니라] 한국어도 계속 배우고 싶어요.
+MV Không chỉ đi làm, mình còn muốn học tiếp tiếng Hàn.
+R 일할 뿐만 아니라 공부도 할 거예요? 멋있어요!
+K 앞으로 = từ nay về sau ; 계속 = tiếp tục
+T 47.2
+P 아까 민수 씨가 뭐라고 했어요?
+PV Vừa nãy Minsu nói gì thế?
+M 저녁에 [같이 파티하자고 했어요>같이 파티하다고 했어요]. 지수 씨도 올 거지요?
+MV Cậu ấy rủ tối nay cùng tiệc. Jisu cũng đến chứ?
+R 같이 파티하자고 했어요? 물론이지요!
+K 아까 = vừa nãy ; 뭐라고 했어요 = nói gì thế
+E 물론이지요! 졸업 축하해요! | Tất nhiên rồi! Chúc mừng tốt nghiệp!
+S V-(으)ㄹ 만하다 | đáng để làm | 해 볼 만했어요 | 이 영화는 정말 볼 만해요.
+S V-(으)ㄴ 지 N이/가 됐어요 | làm gì được bao lâu | 한국에 온 지 삼 년이 됐어요 | 한국어를 배운 지 일 년이 됐어요.
+S V-자고 했어요 | kể lại lời rủ | 같이 파티하자고 했어요 | 민수 씨가 같이 밥을 먹자고 했어요.
