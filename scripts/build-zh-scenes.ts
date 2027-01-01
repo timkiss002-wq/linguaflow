@@ -46,7 +46,7 @@ for (const [i, raw] of fs.readFileSync('content/zh/scenes.txt', 'utf8').split('\
   }
   const scene = scenes.at(-1)!;
   const turn = scene.turns.at(-1)!;
-  const use = (zh: string) => {
+  const check = (zh: string) => {
     const { need, off } = needOf(lex, zh.replace(FREE, '，'));
     if (off.length) bad(`từ ngoài danh sách: ${off.join(' ')}`);
     need.forEach((n) => needs.get(scene)!.add(n));
@@ -68,25 +68,25 @@ for (const [i, raw] of fs.readFileSync('content/zh/scenes.txt', 'utf8').split('\
     }
     const full = `${m[1]}${m[2]}${m[4]}`;
     if (!/[。？！]$/.test(full)) bad('thiếu dấu cuối câu');
-    use(full);
+    check(full);
     Object.assign(turn, { before: m[1], right: m[2], wrong: m[3], after: m[4], py: pinyin(full) });
   } else if (tag === 'K') {
     turn.phrases = text.split(' ; ').map((k) => k.split(' = '));
     if ((turn.phrases as string[][]).some((k) => k.length !== 2)) bad('cụm từ cần “cụm = nghĩa”');
   } else if (tag === 'E') {
     [scene.end, scene.endVi] = text.split(' | ') as [string, string];
-    use(scene.end);
+    check(scene.end);
     scene.endPy = pinyin(scene.end);
   } else if (tag === 'S') {
     const [form = '', why = '', said = '', more = ''] = text.split(' | ');
     if (!more) bad('cấu trúc cần: cấu trúc | khi nào dùng | câu trong đoạn | ví dụ khác');
     if (!scene.turns.some((t) => `${t.before}${t.right}${t.after}`.includes(said))) bad('câu này không có trong lời của bạn');
-    use(more);
+    check(more);
     scene.patterns.push({ form, use: why, said, more, saidPy: pinyin(said), morePy: pinyin(more) });
   } else if (FIELD[tag]) {
     turn[FIELD[tag]!] = text;
     if (tag === 'P' || tag === 'R') {
-      use(text);
+      check(text);
       turn[tag === 'P' ? 'sayPy' : 'recastPy'] = pinyin(text);
     }
   } else bad('không hiểu dòng này');
