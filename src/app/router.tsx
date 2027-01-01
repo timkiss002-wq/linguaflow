@@ -72,6 +72,11 @@ const KoStudyPage = lazy(() => import('@/pages/ko/KoStudyPage'));
 const KoAlphabetPage = lazy(() => import('@/pages/ko/KoAlphabetPage'));
 const KoCoursePage = lazy(() => import('@/pages/ko/KoCoursePage'));
 const KoLessonPage = lazy(() => import('@/pages/ko/KoLessonPage'));
+const KoWordsPage = lazy(() => import('@/pages/ko/KoWordsPage'));
+const KoGrammarPage = lazy(() => import('@/pages/ko/KoGrammarPage'));
+const KoTalksPage = lazy(() => import('@/pages/ko/KoTalksPage'));
+const KoTestsPage = lazy(() => import('@/pages/ko/KoTestsPage'));
+const KoTestPage = lazy(() => import('@/pages/ko/KoTestPage'));
 const KoCourseReviewPage = lazy(() => import('@/pages/ko/KoCourseReviewPage'));
 const HskkRoomPage = lazy(() => import('@/pages/zh/HskkRoomPage'));
 
@@ -99,6 +104,11 @@ export const router = createBrowserRouter([
           { path: '/ko', element: page(<KoHomePage />) },
           { path: '/ko/bang-chu-cai', element: page(<KoAlphabetPage />) },
           { path: '/ko/hoc/:kind', element: page(<KoStudyPage />) },
+          { path: '/ko/tu-vung', element: page(<KoWordsPage />) },
+          { path: '/ko/ngu-phap', element: page(<KoGrammarPage />) },
+          { path: '/ko/hoi-thoai', element: page(<KoTalksPage />) },
+          { path: '/ko/de-thi', element: page(<KoTestsPage />) },
+          { path: '/ko/de-thi/:n', element: page(<KoTestPage />) },
           { path: '/ko/so-cap', element: page(<KoCoursePage />) },
           { path: '/ko/so-cap/on', element: page(<KoCourseReviewPage />) },
           { path: '/ko/so-cap/:lesson', element: page(<KoLessonPage />) },

@@ -20,6 +20,11 @@ W:
 모시다 | đưa, phụng dưỡng
 여쭙다 | hỏi (khiêm nhường)
 인사드리다 | chào hỏi (khiêm nhường)
+아까 | lúc nãy
+여러분 | các bạn (kính trọng)
+부부 | vợ chồng
+이분 | vị này
+예의 | phép lịch sự
 G: N께서 + V-(으)시- | 드세요,계세요,주무세요,읽으세요 | Kính ngữ chủ thể: chủ ngữ là người trên → N께서 (hoặc 께서는) và vị ngữ thêm -(으)시-. Một số động từ có dạng riêng: 먹다/마시다 → 드시다, 자다 → 주무시다, 있다 → 계시다.
 할아버지께서 진지를 [드세요].|Ông đang dùng bữa.
 부모님은 지금 집에 [계세요].|Bố mẹ tôi hiện đang ở nhà.
@@ -61,6 +66,11 @@ W:
 몰라 | không biết (thân mật)
 뭐라고 | cái gì cơ
 왜냐하면 | bởi vì
+다른 | khác
+서로 | lẫn nhau
+모이다 | tụ họp
+자꾸 | cứ, hoài
+아무도 | không ai cả
 G: -아/어 (반말) | 먹어,가,와,해,좋아 | Dạng nói trống không giữa người thân hoặc người nhỏ hơn: bỏ 요 khỏi -아/어요. 먹어요 → 먹어, 가요 → 가, 해요 → 해. Câu hỏi chỉ đổi giọng lên cuối câu.
 밥 [먹어]?|Cậu ăn cơm chưa?
 나 지금 학교에 [가].|Tớ đang đi đến trường.
@@ -103,6 +113,13 @@ W:
 도전하다 | thử thách
 이루다 | đạt được
 자격증 | chứng chỉ
+열심히 | chăm chỉ
+힘내다 | cố lên
+밀가루 | bột mì
+따다 | lấy (chứng chỉ), hái
+이기다 | thắng
+지다 | thua
+훌륭하다 | xuất sắc
 G: V-(으)려면 | 가려면,사려면,만들려면,되려면 | "Nếu muốn V thì…": nêu điều kiện cần cho mục đích. Vế sau thường là lời khuyên hoặc điều kiện cần thiết (-아/어야 해요, -세요, 필요해요).
 한국에 [가려면] 비자가 필요해요.|Muốn đi Hàn Quốc thì cần visa.
 싸게 [사려면] 인터넷에서 사세요.|Muốn mua rẻ thì hãy mua trên mạng.
@@ -139,11 +156,17 @@ W:
 반대 | ngược lại
 같다 | giống
 그렇지만 | nhưng mà
-하지만 | tuy nhiên
 그래도 | dù vậy
 그러면 | nếu vậy thì
 정말로 | thật sự
 확인하다 | xác nhận
+튼튼하다 | vững chắc
+심심하다 | buồn chán
+만약 | nếu, giả sử
+종류 | loại
+원하다 | muốn, mong muốn
+충분하다 | đủ
+관심 | sự quan tâm
 G: V-거나 | 읽거나,먹거나,만나거나,듣거나,보거나 | "Hoặc, hay là": lựa chọn giữa hai hành động/trạng thái. Gốc + 거나, không phân biệt patchim. N(이)나 dùng cho danh từ (đã học).
 주말에 책을 [읽거나] 영화를 봐요.|Cuối tuần tôi đọc sách hoặc xem phim.
 저는 밥을 [먹거나] 빵을 먹어요.|Tôi ăn cơm hoặc ăn bánh mì.
@@ -178,10 +201,18 @@ W:
 서투르다 | vụng về (서툴러요)
 유창하다 | lưu loát
 자신감 | sự tự tin
-실력 | trình độ
 발전 | sự phát triển
 통역 | phiên dịch
 번역 | biên dịch
+잃다 | mất
+이틀 | hai ngày
+한자 | chữ Hán
+읽기 | kỹ năng đọc
+말하기 | kỹ năng nói
+중국어 | tiếng Trung
+중간 | giữa chừng, ở giữa
+실수하다 | mắc lỗi
+잊다 | quên
 G: V-기 쉽다/어렵다 | 읽기 쉬워요,외우기 어려워요,말하기 어려워요,듣기 좋아요 | "Dễ/khó làm V": gốc động từ + 기 + 쉽다/어렵다/좋다/나쁘다/편하다. Danh từ làm chủ ngữ dùng 이/가.
 이 책은 [읽기 쉬워요].|Cuốn sách này dễ đọc.
 한자는 [외우기 어려워요].|Chữ Hán khó thuộc.

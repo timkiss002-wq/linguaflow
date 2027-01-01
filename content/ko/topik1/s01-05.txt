@@ -191,7 +191,7 @@ W:
 이 | hai
 삼 | ba
 사 | bốn
-오 | năm
+오 | năm (số 5)
 육 | sáu
 칠 | bảy
 팔 | tám; cánh tay
@@ -200,7 +200,7 @@ W:
 백 | trăm
 천 | nghìn
 만 | mười nghìn
-년 | năm
+년 | năm (thời gian)
 월 | tháng
 오늘 | hôm nay
 어제 | hôm qua
@@ -230,6 +230,6 @@ D:
 가: 오늘은 며칠이에요?|Hôm nay là ngày mấy?
 나: 십이 월 이십육 일이에요. 토요일이에요.|Là ngày 26 tháng 12. Thứ bảy.
 가: 내일은 일요일이에요?|Ngày mai là chủ nhật à?
-나: 네, 맞아요.|Vâng, đúng rồi.
+나: 네, 일요일이에요.|Vâng, chủ nhật.
 가: 이 책은 얼마예요?|Quyển sách này bao nhiêu?
 나: 만 이천 원이에요.|12.000 won.

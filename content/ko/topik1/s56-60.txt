@@ -19,6 +19,13 @@ W:
 과외 | học kèm
 대신 | thay thế
 방식 | cách thức
+어리다 | nhỏ tuổi
+대단하다 | giỏi, đáng nể
+운전 | việc lái xe
+배구 | bóng chuyền
+공 | quả bóng
+차다 | đá (bóng)
+던지다 | ném
 G: V-(으)ㄹ 줄 알다/모르다 | 칠 줄 알아요,탈 줄 몰라요,말할 줄 알아요,만들 줄 알아요 | "Biết/không biết làm V (bằng kỹ năng đã học)": gốc + -(으)ㄹ 줄 알다/모르다. Khác với -(으)ㄹ 수 있다 (có khả năng/được phép nói chung).
 저는 피아노를 [칠 줄 알아요].|Tôi biết chơi piano.
 저는 자전거를 [탈 줄 몰라요].|Tôi không biết đi xe đạp.
@@ -57,9 +64,11 @@ W:
 탓 | lỗi tại
 덕분 | nhờ vào
 때문 | vì
-그래서 | vì vậy
 그러니까 | vì thế nên
 따라서 | do đó
+우연히 | tình cờ
+잘못하다 | làm sai
+거짓말 | lời nói dối
 G: A/V-잖아요 | 잖아요,비싸잖아요,막히잖아요,늦었잖아요 | Nhắc lại điều người nghe đã biết hoặc đương nhiên ("…mà", "…còn gì"): gốc + 잖아요, dùng để giải thích lý do một cách thân mật.
 오늘은 휴일이[잖아요].|Hôm nay là ngày nghỉ mà.
 이 가방은 너무 [비싸잖아요].|Cái túi này đắt quá mà.
@@ -90,7 +99,6 @@ W:
 매력 | sức hấp dẫn
 멋있다 | ngầu, phong độ
 멋지다 | tuyệt
-튼튼하다 | vững chắc
 약하다 | yếu
 강하다 | mạnh
 바르다 | đúng, ngay ngắn
@@ -98,6 +106,11 @@ W:
 그대로 | nguyên như vậy
 채 | nguyên trạng
 벗다 | cởi
+보이다 | trông có vẻ, nhìn thấy
+어젯밤 | đêm qua
+졸다 | ngủ gật
+편안하다 | dễ chịu
+자신 | bản thân
 G: A-아/어 보이다 | 맛있어 보여요,피곤해 보여요,행복해 보여요,어려 보여요 | "Trông có vẻ…": nhận xét dựa vào vẻ bề ngoài. Tính từ + 아/어 보이다. Khác với -(으)ㄴ 것 같아요 (phỏng đoán), 보이다 nhấn vào vẻ nhìn thấy.
 이 음식이 정말 [맛있어 보여요].|Món này trông rất ngon.
 오늘 많이 [피곤해 보여요].|Hôm nay bạn trông rất mệt.
@@ -136,6 +149,11 @@ W:
 알람 | báo thức
 출근 | đi làm
 퇴근 | tan làm
+궁금하다 | tò mò, thắc mắc
+마음대로 | tùy ý
+외출하다 | ra ngoài
+생각나다 | chợt nhớ ra
+화장 | việc trang điểm
 G: V-느라고 | 준비하느라고,하느라고,기다리느라고,일하느라고 | "Vì mải V nên…": nguyên nhân là hành động đang chiếm hết thời gian, kết quả thường tiêu cực. Gốc động từ + 느라고; chủ ngữ hai vế phải giống nhau.
 시험을 [준비하느라고] 못 잤어요.|Vì mải chuẩn bị thi nên tôi không ngủ được.
 일을 [하느라고] 점심도 못 먹었어요.|Vì mải làm việc nên bữa trưa tôi cũng chưa ăn.
@@ -177,6 +195,11 @@ W:
 믿다 | tin
 행운 | may mắn
 건강히 | khỏe mạnh
+최고 | tuyệt nhất
+한번 | thử một lần
+자유 | sự tự do
+결혼 | hôn nhân
+초대장 | thiệp mời
 G: V-(으)ㄹ 만하다 | 볼 만해요,먹을 만해요,읽을 만해요,배울 만해요 | "Đáng để V, khá đáng V": đánh giá việc gì đó có giá trị để làm. Gốc + -(으)ㄹ 만하다.
 이 영화는 [볼 만해요].|Bộ phim này đáng xem.
 이 식당 음식은 [먹을 만해요].|Đồ ăn quán này cũng đáng ăn.

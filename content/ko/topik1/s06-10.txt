@@ -24,6 +24,8 @@ W:
 수업 | giờ học
 약속 | cuộc hẹn
 주말 | cuối tuần
+교회 | nhà thờ
+박물관 | bảo tàng
 G: N시 N분 | 시,분 | Giờ dùng số thuần Hàn + 시 (한 시, 두 시…); phút dùng số Hán-Hàn + 분 (오 분, 십 분…). 반 là "rưỡi". Hỏi giờ: 몇 시예요?
 지금 두 [시]예요.|Bây giờ là hai giờ.
 지금 세 시 십 [분]이에요.|Bây giờ là ba giờ mười phút.
@@ -69,6 +71,10 @@ W:
 편의점 | cửa hàng tiện lợi
 우체국 | bưu điện
 서울 | Seoul
+창문 | cửa sổ
+문 | cửa
+식탁 | bàn ăn
+텔레비전 | tivi
 G: 위/아래/앞/뒤/옆/안 에 있어요 | 위,아래,앞,뒤,옆,안 | N1 + vị trí + 에 있어요: "N2 ở trên/dưới/trước/sau/cạnh/trong N1". Hỏi vị trí: 어디에 있어요?
 책이 책상 [위]에 있어요.|Sách ở trên bàn.
 신발이 침대 [아래]에 있어요.|Giày ở dưới giường.
@@ -116,10 +122,14 @@ W:
 밥 | cơm, bữa ăn
 신문 | báo
 그리고 | và, rồi
+다니다 | đi học, đi làm (thường xuyên)
+또 | lại, nữa
+일기 | nhật ký
+손 | bàn tay
 G: V-아요/어요 | 아요,어요,해요 | Đuôi câu lịch sự ở hiện tại. Gốc động từ có nguyên âm cuối ㅏ/ㅗ + 아요; nguyên âm khác + 어요; 하다 → 해요. Gốc không có patchim thường rút gọn: 가+아요 = 가요, 만나+아요 = 만나요, 마시+어요 = 마셔요, 보+아요 = 봐요.
 밥을 먹[어요].|Tôi ăn cơm.
 의자에 앉[아요].|Tôi ngồi xuống ghế.
-저는 매일 운동[해요].|Tôi tập thể dục mỗi ngày.
+저는 저녁에 운동[해요].|Tôi tập thể dục buổi tối.
 손을 씻[어요].|Tôi rửa tay.
 저는 한국어를 공부[해요].|Tôi học tiếng Hàn.
 G: N을/를 | 을,를 | Tiểu từ tân ngữ, đứng sau danh từ chịu tác động của động từ. Có patchim + 을, không có patchim + 를.
@@ -166,6 +176,9 @@ W:
 그런데 | nhưng, mà
 조금 | một chút
 그래요 | vậy à, đúng vậy
+적다 | ít
+높다 | cao
+낮다 | thấp
 G: 안 + V/A | 안,아주,너무 | Đặt 안 trước động từ hoặc tính từ để phủ định ("không"). Với động từ dạng N하다, đặt 안 trước 하다: 공부 안 해요. 아주 (rất) và 너무 (quá) đặt trước tính từ để chỉ mức độ.
 오늘은 [안] 바빠요.|Hôm nay tôi không bận.
 이 가방은 [아주] 비싸요.|Cái cặp này rất đắt.
@@ -214,6 +227,10 @@ W:
 말하다 | nói
 선물 | quà
 드리다 | biếu, dâng (kính ngữ của 주다)
+엄마 | mẹ (thân mật)
+아빠 | bố (thân mật)
+형제 | anh em
+아기 | em bé
 G: N의 | 의,가 | Tiểu từ sở hữu "của": N1의 N2 = N2 của N1. Trong lời nói hay lược bỏ 의; 저의 thường nói thành 제, 나의 thành 내.
 이것은 선생님[의] 책이에요.|Đây là sách của thầy giáo.
 이 사람은 마이 씨[의] 언니예요.|Người này là chị của Mai.

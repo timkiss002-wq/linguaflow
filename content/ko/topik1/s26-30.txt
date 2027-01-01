@@ -22,6 +22,15 @@ W:
 안내하다 | hướng dẫn
 극장 | rạp chiếu phim
 아름답다 | đẹp (아름다워요)
+동쪽 | phía đông
+서쪽 | phía tây
+남쪽 | phía nam
+북쪽 | phía bắc
+바닷가 | bờ biển
+호수 | hồ
+도시 | thành phố
+시골 | nông thôn
+여러 | nhiều, vài
 G: V-아/어 보다 | 먹어 보세요,가 보세요,입어 보세요,해 보세요,읽어 보세요 | Thử làm điều gì: gốc + 아/어 보다. Hay gặp: 먹어 보세요 (hãy thử ăn), 해 보세요 (hãy thử làm), 입어 봐도 돼요? (tôi mặc thử được không?).
 이 음식을 [먹어 보세요].|Hãy thử ăn món này.
 제주도에 [가 보세요].|Hãy thử đến đảo Jeju.
@@ -38,7 +47,7 @@ D:
 가: 이번 방학에 어디에 갈 거예요?|Kỳ nghỉ này bạn sẽ đi đâu?
 나: 제주도에 갈 거예요. 바다를 보러 가요.|Tôi sẽ đi đảo Jeju. Tôi đi để ngắm biển.
 가: 제주도는 경치가 아름다워요.|Đảo Jeju phong cảnh đẹp.
-나: 맞아요. 한라산에도 가 보고 싶어요.|Đúng vậy. Tôi cũng muốn thử leo núi Halla.
+나: 네. 한라산에도 가 보고 싶어요.|Vâng. Tôi cũng muốn thử leo núi Halla.
 가: 숙소는 예약했어요?|Bạn đã đặt chỗ ở chưa?
 나: 네, 호텔을 예약했어요.|Rồi, tôi đã đặt khách sạn.
 
@@ -66,6 +75,13 @@ W:
 취소하다 | hủy
 변경하다 | thay đổi
 한 번 | một lần
+보여 주다 | cho xem
+대사관 | đại sứ quán
+국적 | quốc tịch
+마중 | việc ra đón
+위치 | vị trí
+미리 | trước, sẵn
+외국어 | ngoại ngữ
 G: V-(으)ㄴ 적이 있어요 | 간 적이 있어요,먹은 적이 있어요,탄 적이 없어요,만난 적이 없어요 | Kinh nghiệm đã từng làm: gốc không patchim + ㄴ 적이 있다, có patchim + 은 적이 있다. Phủ định: 적이 없다.
 저는 한국에 [간 적이 있어요].|Tôi đã từng đến Hàn Quốc.
 저는 비빔밥을 [먹은 적이 있어요].|Tôi đã từng ăn bibimbap.
@@ -110,6 +126,13 @@ W:
 끄다 | tắt
 넓다 | rộng
 좁다 | chật
+주인 | chủ nhà, chủ
+지하 | tầng hầm
+욕실 | phòng tắm
+벽 | tường
+바닥 | sàn
+동네 | khu phố
+칼 | dao
 G: V-는 N | 사는,먹는,일하는,공부하는,읽는 | Mệnh đề động từ bổ nghĩa cho danh từ ở hiện tại: gốc động từ + 는 + N ("N mà (ai) đang làm V"). Khác với tính từ (-(으)ㄴ).
 제가 [사는] 집은 작아요.|Nhà tôi đang ở thì nhỏ.
 제가 [먹는] 음식은 한국 음식이에요.|Món tôi đang ăn là món Hàn.
@@ -145,13 +168,20 @@ W:
 소포 | bưu kiện
 우표 | tem
 주소 | địa chỉ
-택배 | giao hàng
+택배 | dịch vụ giao hàng
 배달하다 | giao hàng
 샤워하다 | tắm
 이자 | lãi suất
 저축하다 | tiết kiệm
 일주일 | một tuần
 작성하다 | điền, viết (giấy tờ)
+엽서 | bưu thiếp
+부치다 | gửi (thư, đồ)
+동전 | tiền xu
+종이 | giấy
+수첩 | sổ tay
+경찰서 | đồn cảnh sát
+가위 | kéo
 G: V-기 전에 | 먹기 전에,자기 전에,가기 전에,출근하기 전에 | "Trước khi làm V": gốc động từ + 기 전에 (không chia thì). Danh từ: N 전에 (ví dụ: 식사 전에, 세 시 전에).
 밥을 [먹기 전에] 손을 씻어요.|Trước khi ăn cơm tôi rửa tay.
 [자기 전에] 책을 읽어요.|Trước khi ngủ tôi đọc sách.
@@ -193,6 +223,15 @@ W:
 달력 | lịch
 공휴일 | ngày lễ nghỉ
 행사 | sự kiện
+크리스마스 | Giáng sinh
+한글 | chữ Hangul
+노인 | người già
+어른 | người lớn
+어린이 | trẻ em
+역사 | lịch sử
+문화 | văn hóa
+인형 | búp bê
+태어나다 | được sinh ra
 G: V-(으)려고 하다 | 가려고 해요,먹으려고 해요,보내려고 해요,만나려고 해요,준비하려고 해요 | Ý định làm điều gì ("định…, dự định…"): gốc không patchim + 려고 하다, có patchim + 으려고 하다. Gần nghĩa -(으)ㄹ 거예요 nhưng nhấn mạnh ý định.
 이번 설날에 고향에 [가려고 해요].|Tết này tôi định về quê.
 저녁에 떡국을 [먹으려고 해요].|Buổi tối tôi định ăn canh bánh gạo.

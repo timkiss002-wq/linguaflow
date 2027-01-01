@@ -7,7 +7,6 @@ W:
 귀 | tai
 목 | cổ
 어깨 | vai
-손 | bàn tay
 다리 | chân
 발 | bàn chân
 허리 | eo, thắt lưng
@@ -26,6 +25,12 @@ W:
 일찍 | sớm
 늦다 | muộn, trễ
 가져가다 | mang đi
+몸 | cơ thể
+요즘 | dạo này
+입술 | môi
+땀 | mồ hôi
+다치다 | bị thương
+이상하다 | lạ, kỳ lạ
 G: A/V-아/어서 (lý do) | 아파서,피곤해서,바빠서,늦어서 | Nối vế nguyên nhân với vế kết quả: "vì… nên…". Vế sau có thể là câu thường, không dùng được -(으)세요 hay -(으)ㄹ까요. Gốc có ㅏ/ㅗ + 아서, còn lại + 어서, 하다 → 해서.
 머리가 [아파서] 병원에 가요.|Vì đau đầu nên tôi đến bệnh viện.
 오늘은 [피곤해서] 일찍 자요.|Hôm nay tôi mệt nên ngủ sớm.
@@ -72,6 +77,11 @@ W:
 세우다 | dựng, đỗ (xe)
 식후 | sau bữa ăn
 낫다 | khỏi bệnh (나아요)
+독감 | cúm nặng
+소화제 | thuốc tiêu hóa
+치료하다 | điều trị
+피 | máu
+죽다 | chết
 G: V-(으)면 안 돼요 | 피우면 안 돼요,마시면 안 돼요,전화하면 안 돼요,세우면 안 돼요 | Cấm đoán, "không được làm V". Gốc không patchim + 면 안 돼요, có patchim + 으면 안 돼요.
 여기에서 담배를 [피우면 안 돼요].|Ở đây không được hút thuốc.
 약을 먹고 술을 [마시면 안 돼요].|Uống thuốc xong không được uống rượu.
@@ -115,6 +125,13 @@ W:
 계시다 | ở (kính ngữ của 있다)
 이따가 | lát nữa
 회의 중 | đang họp
+목소리 | giọng nói
+잘못 | nhầm, sai
+얼마나 | bao lâu, bao nhiêu
+글쎄요 | để tôi xem
+전화 | điện thoại
+좀 | một chút, làm ơn
+직접 | trực tiếp
 G: V-고 있어요 | 먹고 있어요,공부하고 있어요,통화하고 있어요,기다리고 있어요,보고 있어요 | Hành động đang diễn ra ("đang làm V"): gốc động từ + 고 있어요. Quá khứ: 고 있었어요.
 지금 밥을 [먹고 있어요].|Bây giờ tôi đang ăn cơm.
 지금 친구하고 [통화하고 있어요].|Bây giờ tôi đang nói chuyện điện thoại với bạn.
@@ -158,6 +175,12 @@ W:
 왜 | tại sao
 끝내다 | kết thúc, làm xong
 죄송하다 | xin lỗi, có lỗi
+아르바이트 | việc làm thêm
+직원 | nhân viên
+중 | đang, trong khi
+변호사 | luật sư
+수고하다 | vất vả
+연습하다 | luyện tập
 G: V-(으)ㄹ 수 있어요/없어요 | 할 수 있어요,할 수 없어요,갈 수 없어요,먹을 수 있어요 | Khả năng hoặc sự cho phép: "có thể / không thể làm V". Gốc không patchim + ㄹ 수 있어요, có patchim + 을 수 있어요.
 저는 한국어를 [할 수 있어요].|Tôi có thể nói tiếng Hàn.
 내일 회의에 [갈 수 없어요].|Ngày mai tôi không thể đến họp.
@@ -204,6 +227,12 @@ W:
 물어보다 | hỏi thử, hỏi
 어렵다 | khó (어려워요)
 중요하다 | quan trọng
+초등학교 | trường tiểu học
+중학교 | trường cấp hai
+고등학교 | trường cấp ba
+학년 | năm thứ, lớp
+수학 | toán
+혼자 | một mình
 G: V-(으)ㄹ 때 | 갈 때,올 때,읽을 때,바쁠 때 | "Khi, lúc làm V/ở trạng thái A": gốc không patchim + ㄹ 때, có patchim + 을 때. Vế sau là hành động xảy ra cùng thời điểm đó.
 학교에 [갈 때] 버스를 타요.|Khi đến trường tôi đi xe buýt.
 집에 [올 때] 편의점에 가요.|Khi về nhà tôi ghé cửa hàng tiện lợi.

@@ -1,73 +1,96 @@
-import { CheckCircle2 } from 'lucide-react';
-import { useRef, useState } from 'react';
+import { CheckCircle2, RotateCcw } from 'lucide-react';
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { toast } from 'sonner';
 import { EmptyState } from '@/components/EmptyState';
 import { ErrorState } from '@/components/ErrorState';
 import { Button } from '@/components/ui/button';
+import { Card } from '@/components/ui/card';
 import { Skeleton } from '@/components/ui/skeleton';
 import { useSrsMode } from '@/features/hsk/api';
 import { useKoCards, useSaveKoBatch } from '@/features/ko/api';
 import { KoQuiz, type QuizResult } from '@/features/ko/course/KoQuiz';
 import { wordCards } from '@/features/ko/course/save';
+import { useKoExtra, useSaveKoExtra } from '@/features/ko/extra';
 import { toUserMessage } from '@/lib/errors';
-import { isCourseId, wordById, wordQuestions, type KoWord } from '@/lib/ko/course';
+import { localDay } from '@/lib/hsk/plan';
+import { grammarByKey, reviewWordQuestions, wordById, type KoWord, type Question } from '@/lib/ko/course';
+import { openFixes, withFixes } from '@/lib/ko/extra';
 
-const MAX = 30;
+const MAX = 20;
+const FIX_MAX = 5;
 
-/** /ko/so-cap/on — the course words due for review (up to 30): choose the meaning, then type or choose the word. */
+/** /ko/so-cap/on — the course words due, each in three steps, and grammar questions missed on an earlier day. */
 export default function KoCourseReviewPage() {
   const cards = useKoCards();
   const save = useSaveKoBatch();
   const mode = useSrsMode();
-  const words = useRef<KoWord[] | null>(null);
+  const extra = useKoExtra();
+  const saveExtra = useSaveKoExtra();
+  const [run, setRun] = useState<{ words: KoWord[]; questions: Question[] } | null>(null);
   const [result, setResult] = useState<QuizResult | null>(null);
+  const [opened] = useState(() => Date.now());
   if (cards.error) return <ErrorState error={cards.error} onRetry={() => void cards.refetch()} />;
   if (!cards.data) return <Skeleton className="mx-auto h-96 max-w-2xl" />;
-  if (!words.current) {
-    const now = Date.now();
-    words.current = cards.data
-      .filter((c) => isCourseId(c.word_id) && Date.parse(c.due_at) <= now)
-      .sort((a, b) => a.due_at.localeCompare(b.due_at))
-      .slice(0, MAX)
-      .map((c) => wordById(c.word_id))
-      .filter((w): w is KoWord => !!w);
-  }
-  const list = words.current;
-  if (!list.length || result)
+  const due = cards.data
+    .filter((c) => Date.parse(c.due_at) <= opened)
+    .sort((a, b) => a.due_at.localeCompare(b.due_at))
+    .map((c) => wordById(c.word_id))
+    .filter((w): w is KoWord => !!w);
+  const fixes = openFixes(extra, localDay());
+
+  const start = () => {
+    const seed = Date.now() % 100_000;
+    const words = due.slice(0, MAX);
+    const grammar = fixes.slice(0, FIX_MAX).map((k) => grammarByKey(k, seed)).filter((q): q is Question => !!q);
+    setResult(null);
+    setRun({ words, questions: [...grammar, ...reviewWordQuestions(words, seed)] });
+  };
+  const finish = (r: QuizResult) => {
+    saveExtra((x) => withFixes(x, r.asked.filter((k) => k.includes(':')), r.misses, new Date().toISOString()));
+    if (run!.words.length)
+      save.mutate(
+        wordCards(
+          run!.words.map((w) => w.id),
+          r.misses,
+          cards.data!,
+          mode,
+        ),
+        { onError: (e) => toast.error(toUserMessage(e)) },
+      );
+    setResult(r);
+    setRun(null);
+  };
+
+  if (run)
+    return (
+      <div className="mx-auto max-w-2xl">
+        <KoQuiz questions={run.questions} onFinish={finish} />
+      </div>
+    );
+  if (!due.length && !fixes.length)
     return (
       <EmptyState
         icon={CheckCircle2}
-        title={result ? `Ôn xong ${list.length} từ · đúng ngay lần đầu ${result.firstTry}/${result.total}` : 'Không còn từ nào đến hạn ôn'}
-        description="Quay lại vào ngày mai, hoặc học phần tiếp theo."
+        title={result ? `Ôn xong · đúng ngay lần đầu ${result.firstTry}/${result.total}` : 'Không còn gì đến hạn ôn'}
+        description="Từ sẽ quay lại đúng lúc bạn sắp quên."
         action={
           <Button asChild variant="outline" size="sm">
-            <Link to="/ko/so-cap">Về lộ trình TOPIK I</Link>
+            <Link to="/ko">Về Hôm nay</Link>
           </Button>
         }
       />
     );
-  // review: choose the meaning, then recall the word (round 2 of the lesson practice is skipped)
-  const all = wordQuestions(list, Date.now() % 100_000);
-  const qs = [...all.slice(0, list.length), ...all.slice(list.length * 2)];
   return (
-    <div className="mx-auto max-w-2xl space-y-4">
-      <h1 className="text-xl font-bold">Ôn từ vựng TOPIK I · {list.length} từ</h1>
-      <KoQuiz
-        questions={qs}
-        onFinish={(r) => {
-          setResult(r);
-          save.mutate(
-            wordCards(
-              list.map((w) => w.id),
-              r.misses,
-              cards.data!,
-              mode,
-            ),
-            { onError: (e) => toast.error(toUserMessage(e)) },
-          );
-        }}
-      />
-    </div>
+    <Card className="mx-auto max-w-xl space-y-4 rounded-2xl p-6 text-center">
+      <RotateCcw className="mx-auto size-9 text-primary" aria-hidden />
+      <h1 className="text-xl font-bold">{result ? 'Xong một lượt, còn lượt nữa' : 'Ôn từ vựng TOPIK I'}</h1>
+      <p className="text-muted-foreground">
+        {due.length} từ đến hạn{fixes.length > 0 && ` · ${fixes.length} câu ngữ pháp từng sai`}. Mỗi từ 3 bước: chọn nghĩa → điền vào câu (hoặc nghe chọn từ) → nhìn nghĩa nhớ lại từ.
+      </p>
+      <Button size="lg" autoFocus onClick={start}>
+        Bắt đầu ôn {due.length > 0 ? `${Math.min(due.length, MAX)} từ` : ''}
+      </Button>
+    </Card>
   );
 }

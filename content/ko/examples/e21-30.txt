@@ -1,0 +1,307 @@
+# 21
+머리가 아파서 집에 있었어요.|Vì đau đầu nên tôi ở nhà.
+아이 얼굴이 아주 작아요.|Mặt đứa trẻ rất nhỏ.
+추워서 코가 빨간색이에요.|Vì lạnh nên mũi đỏ.
+입이 커서 많이 먹어요.|Miệng to nên ăn nhiều.
+강아지 귀가 커요.|Tai chú chó to.
+목이 아파서 말을 안 해요.|Vì đau cổ họng nên tôi không nói.
+가방이 커서 어깨가 아파요.|Vì túi to nên đau vai.
+많이 걸어서 다리가 아파요.|Vì đi bộ nhiều nên đau chân.
+신발이 작아서 발이 아파요.|Vì giày chật nên đau bàn chân.
+허리가 아프니까 앉으세요.|Đau lưng thì ngồi xuống đi.
+할머니는 등이 아프세요.|Bà bị đau lưng.
+가슴이 아파서 병원에 갔어요.|Vì đau ngực nên tôi đã đi bệnh viện.
+배가 아파서 밥을 안 먹었어요.|Vì đau bụng nên tôi không ăn cơm được.
+감기에 걸려서 학교에 안 갔어요.|Vì bị cảm nên tôi không đến trường.
+기침을 하니까 따뜻한 물을 드세요.|Bị ho thì uống nước ấm nhé.
+두통이 있어서 쉬고 싶어요.|Vì đau đầu nên tôi muốn nghỉ.
+운동은 건강에 좋아요.|Thể dục tốt cho sức khỏe.
+할아버지는 아주 건강하세요.|Ông tôi rất khỏe.
+약을 먹고 잤어요.|Tôi uống thuốc rồi ngủ.
+피곤하니까 푹 쉬세요.|Mệt thì nghỉ cho khỏe đi.
+어머니가 많이 걱정하세요.|Mẹ lo lắng nhiều.
+일이 많아서 힘들어요.|Vì nhiều việc nên vất vả.
+오늘은 일찍 잘 거예요.|Hôm nay tôi sẽ ngủ sớm.
+버스가 안 와서 늦었어요.|Vì xe buýt không đến nên tôi muộn.
+비가 오니까 우산을 가져가세요.|Trời mưa nên hãy mang ô đi.
+아침 운동은 몸에 좋아요.|Tập buổi sáng tốt cho cơ thể.
+요즘 일이 너무 많아요.|Dạo này nhiều việc quá.
+추워서 입술이 아파요.|Vì lạnh nên môi đau.
+더워서 땀이 많이 나요.|Vì nóng nên ra nhiều mồ hôi.
+축구를 하고 다리를 다쳤어요.|Đá bóng xong tôi bị thương ở chân.
+이 우유는 맛이 이상해요.|Sữa này vị lạ.
+# 22
+병원에 환자가 많아요.|Ở bệnh viện đông bệnh nhân.
+진료는 아홉 시에 시작해요.|Khám bệnh bắt đầu lúc chín giờ.
+먼저 접수를 하세요.|Trước hết hãy đăng ký.
+약국에 처방전을 가져가세요.|Hãy mang đơn thuốc đến hiệu thuốc.
+약국에서 약을 샀어요.|Tôi đã mua thuốc ở hiệu thuốc.
+아이들은 주사를 싫어해요.|Trẻ con ghét tiêm.
+할머니가 어제 수술을 받으셨어요.|Hôm qua bà đã phẫu thuật.
+친구가 아파서 입원했어요.|Bạn tôi ốm nên đã nhập viện.
+내일 퇴원해도 돼요.|Mai được xuất viện.
+증상이 언제 시작했어요?|Triệu chứng bắt đầu khi nào?
+저는 우유 알레르기가 있어요.|Tôi bị dị ứng sữa.
+설사를 하니까 커피를 마시면 안 돼요.|Đang tiêu chảy nên không được uống cà phê.
+많이 먹어서 배탈이 났어요.|Vì ăn nhiều nên tôi bị đau bụng.
+이가 아파서 치과에 가요.|Vì đau răng nên tôi đi nha khoa.
+눈이 아프니까 안과에 가세요.|Đau mắt thì đi khoa mắt nhé.
+감기에 걸려서 내과에 갔어요.|Vì bị cảm nên tôi đã đến khoa nội.
+다리를 다쳐서 외과에 갔어요.|Vì bị thương ở chân nên tôi đến khoa ngoại.
+체온이 삼십구 도예요.|Thân nhiệt ba mươi chín độ.
+아버지는 혈압이 높으세요.|Bố tôi huyết áp cao.
+여기에서 담배를 피우면 안 돼요.|Không được hút thuốc ở đây.
+약을 먹고 술을 마시면 안 돼요.|Uống thuốc rồi thì không được uống rượu.
+건물 밖에서 피워도 돼요.|Được hút ở ngoài tòa nhà.
+여기에 차를 세우면 안 돼요.|Không được đỗ xe ở đây.
+이 약은 식후에 드세요.|Thuốc này uống sau bữa ăn.
+감기가 다 나았어요.|Tôi đã khỏi cảm hẳn.
+겨울에는 독감 환자가 많아요.|Mùa đông nhiều bệnh nhân cúm.
+배가 아파서 소화제를 먹었어요.|Vì đau bụng nên tôi uống thuốc tiêu hóa.
+의사가 환자를 치료해요.|Bác sĩ điều trị cho bệnh nhân.
+손에서 피가 나요.|Tay chảy máu.
+우리 강아지가 작년에 죽었어요.|Chú chó của tôi chết năm ngoái.
+# 23
+전화번호를 가르쳐 주세요.|Cho tôi số điện thoại nhé.
+친구에게 문자를 보내고 있어요.|Tôi đang nhắn tin cho bạn.
+이메일을 보내 주세요.|Hãy gửi email cho tôi.
+언니는 지금 통화하고 있어요.|Chị tôi đang nói chuyện điện thoại.
+나중에 다시 걸어 주세요.|Lát nữa gọi lại giúp tôi.
+친구가 먼저 전화를 끊었어요.|Bạn tôi cúp máy trước.
+이 옷을 작은 사이즈로 바꿔 주세요.|Đổi áo này sang cỡ nhỏ giúp tôi.
+내일 꼭 연락해 주세요.|Mai nhớ liên lạc với tôi nhé.
+여기에 연락처를 써 주세요.|Viết thông tin liên lạc vào đây giúp tôi.
+여보세요? 누구세요?|Alo? Ai đấy ạ?
+잠깐만 기다려 주세요.|Chờ một lát giúp tôi.
+번호를 메모하고 있어요.|Tôi đang ghi lại số.
+이 번호로 전화해 주세요.|Hãy gọi vào số này.
+인터넷으로 옷을 사고 있어요.|Tôi đang mua quần áo qua mạng.
+이 앱이 아주 좋아요.|Ứng dụng này rất tốt.
+와이파이 비밀번호가 뭐예요?|Mật khẩu wifi là gì?
+휴대폰 배터리가 없어요.|Điện thoại hết pin.
+휴대폰을 충전하고 있어요.|Tôi đang sạc điện thoại.
+선생님은 지금 학교에 계세요.|Thầy hiện ở trường.
+이따가 다시 걸게요.|Lát nữa tôi gọi lại.
+지금은 회의 중이에요.|Giờ đang họp.
+목소리가 아주 좋으세요.|Giọng của anh hay lắm.
+전화를 잘못 걸었어요.|Tôi gọi nhầm số rồi.
+공항까지 얼마나 걸려요?|Đến sân bay mất bao lâu?
+글쎄요, 저도 잘 몰라요.|Để xem, tôi cũng không rõ.
+어머니에게 전화가 왔어요.|Mẹ gọi điện đến.
+문 좀 열어 주세요.|Mở cửa giúp tôi với.
+제가 직접 만들었어요.|Tôi tự tay làm đấy.
+# 24
+직장이 집에서 멀어요.|Nơi làm việc xa nhà.
+사무실에서 커피를 마실 수 있어요.|Có thể uống cà phê trong văn phòng.
+오늘 월급을 받았어요.|Hôm nay tôi nhận lương.
+저는 여덟 시에 출근해요.|Tôi đi làm lúc tám giờ.
+저는 여섯 시에 퇴근해요.|Tôi tan làm lúc sáu giờ.
+어제 밤 열 시까지 야근했어요.|Hôm qua tôi làm thêm đến mười giờ đêm.
+사장님은 지금 회의 중이에요.|Giám đốc đang họp.
+부장님께 이메일을 보냈어요.|Tôi đã gửi email cho trưởng phòng.
+동료와 점심을 먹어요.|Tôi ăn trưa với đồng nghiệp.
+내일 면접이 있어서 못 놀아요.|Mai có phỏng vấn nên tôi không đi chơi được.
+이력서를 쓰고 있어요.|Tôi đang viết sơ yếu lý lịch.
+이 서류를 부장님께 드리세요.|Hãy đưa giấy tờ này cho trưởng phòng.
+오늘 보고서를 다 쓸 수 있어요?|Hôm nay bạn viết xong báo cáo được không?
+저는 한국어로 발표할 수 있어요.|Tôi có thể thuyết trình bằng tiếng Hàn.
+다음 주에 부산으로 출장을 가요.|Tuần sau tôi đi công tác Busan.
+이 서류를 두 장 복사해 주세요.|Photo giấy tờ này hai bản giúp tôi.
+저는 경력이 삼 년 있어요.|Tôi có ba năm kinh nghiệm.
+저는 운전할 수 없어요.|Tôi không biết lái xe.
+어제 왜 못 왔어요?|Hôm qua sao bạn không đến được?
+오늘 일을 다 못 끝냈어요.|Hôm nay tôi không làm xong việc.
+늦어서 죄송해요.|Xin lỗi vì đến muộn.
+주말에 카페에서 아르바이트를 해요.|Cuối tuần tôi làm thêm ở quán cà phê.
+직원에게 영수증을 받았어요.|Tôi đã nhận hóa đơn từ nhân viên.
+수업 중에는 전화를 못 받아요.|Trong giờ học tôi không nghe máy được.
+삼촌은 변호사예요.|Chú tôi là luật sư.
+오늘도 수고하셨어요.|Hôm nay anh cũng vất vả rồi.
+매일 피아노를 연습해요.|Tôi luyện piano mỗi ngày.
+# 25
+교실에 학생이 세 명 있어요.|Trong lớp có ba học sinh.
+선생님이 칠판에 이름을 쓰세요.|Cô giáo viết tên lên bảng.
+교과서를 집에 놓고 왔어요.|Tôi để quên sách giáo khoa ở nhà.
+성적이 좋으면 선물을 줄게요.|Nếu điểm tốt tôi sẽ tặng quà.
+제 전공은 한국어예요.|Chuyên ngành của tôi là tiếng Hàn.
+대학교에 다닐 때 친구가 많았어요.|Hồi học đại học tôi có nhiều bạn.
+대학원에서 계속 공부하고 싶어요.|Tôi muốn học tiếp cao học.
+한국에 베트남 유학생이 많아요.|Ở Hàn Quốc có nhiều du học sinh Việt Nam.
+기숙사는 학교 안에 있어요.|Ký túc xá ở trong trường.
+이번 학기에는 수업이 많아요.|Học kỳ này nhiều môn.
+동생이 대학교에 입학했어요.|Em tôi đã vào đại học.
+성적이 좋으면 장학금을 받을 수 있어요.|Điểm tốt thì có thể nhận học bổng.
+질문이 있으면 말하세요.|Nếu có câu hỏi thì cứ nói.
+모르면 선생님께 질문하세요.|Không biết thì hãy hỏi thầy.
+학생이 질문에 대답했어요.|Học sinh đã trả lời câu hỏi.
+한국어 발음이 어려워요.|Phát âm tiếng Hàn khó.
+문법을 모르면 책을 보세요.|Nếu không biết ngữ pháp thì xem sách.
+버스를 탈 때 단어를 공부해요.|Khi đi xe buýt tôi học từ vựng.
+단어를 매일 열 개 외워요.|Mỗi ngày tôi học thuộc mười từ.
+저녁에 오늘 수업을 복습해요.|Buổi tối tôi ôn bài hôm nay.
+집에서 내일 수업을 예습해요.|Ở nhà tôi chuẩn bị bài ngày mai.
+사진 동아리에서 친구를 만났어요.|Tôi gặp bạn ở câu lạc bộ nhiếp ảnh.
+우리는 정말 친해요.|Chúng tôi rất thân.
+길을 모르면 경찰에게 물어보세요.|Không biết đường thì hỏi cảnh sát.
+시험이 너무 어려웠어요.|Bài thi khó quá.
+시험 볼 때 문법이 중요해요.|Khi thi thì ngữ pháp quan trọng.
+제 아들은 초등학교에 다녀요.|Con trai tôi học tiểu học.
+중학교 때 영어를 배웠어요.|Hồi cấp hai tôi đã học tiếng Anh.
+동생은 고등학교에 다녀요.|Em tôi học cấp ba.
+저는 대학교 삼 학년이에요.|Tôi là sinh viên năm thứ ba.
+저는 수학을 못해요.|Tôi kém toán.
+혼자 공부하면 재미없어요.|Học một mình thì chán.
+# 26
+가족과 서울 관광을 했어요.|Tôi đã tham quan Seoul với gia đình.
+명동은 유명한 관광지예요.|Myeongdong là điểm tham quan nổi tiếng.
+호텔에서 수영을 해 봤어요.|Tôi đã thử bơi ở khách sạn.
+숙소는 역 근처에 있어요.|Chỗ ở gần ga.
+공항에 여권을 꼭 가져가세요.|Nhất định phải mang hộ chiếu đến sân bay.
+비자를 받으러 가요.|Tôi đi lấy visa.
+짐이 많아서 택시를 탔어요.|Vì nhiều hành lý nên tôi đã đi taxi.
+지도를 보고 길을 찾았어요.|Tôi xem bản đồ rồi tìm đường.
+산 위에서 보면 경치가 정말 좋아요.|Nhìn từ trên núi cảnh rất đẹp.
+여름에 바다를 보러 갔어요.|Mùa hè tôi đã đi ngắm biển.
+주말에 산에 가 볼까요?|Cuối tuần mình thử đi núi nhé?
+강 옆에서 산책했어요.|Tôi đi dạo bên sông.
+그 섬은 아주 작아요.|Hòn đảo đó rất nhỏ.
+제주도에 가 봤어요?|Bạn đã đến đảo Jeju chưa?
+경복궁에 사진을 찍으러 가요.|Tôi đến cung Gyeongbokgung để chụp ảnh.
+명동에 쇼핑하러 갔어요.|Tôi đã đến Myeongdong mua sắm.
+한강에서 자전거를 타 보세요.|Hãy thử đạp xe ở sông Hàn.
+기념품을 사러 시장에 가요.|Tôi đi chợ mua quà lưu niệm.
+시장을 구경하러 왔어요.|Tôi đến xem chợ.
+제가 서울을 안내할게요.|Tôi sẽ hướng dẫn bạn quanh Seoul.
+극장에 영화를 보러 가요.|Tôi đến rạp xem phim.
+가을 산이 정말 아름다워요.|Núi mùa thu thật đẹp.
+동쪽 하늘이 아름다워요.|Trời phía đông thật đẹp.
+서쪽 하늘이 빨간색이에요.|Trời phía tây màu đỏ.
+남쪽은 겨울에도 따뜻해요.|Phía nam mùa đông cũng ấm.
+북쪽은 아주 추워요.|Phía bắc rất lạnh.
+바닷가에서 사진을 찍었어요.|Tôi đã chụp ảnh ở bờ biển.
+호수 근처에 카페가 있어요.|Gần hồ có quán cà phê.
+저는 큰 도시를 좋아해요.|Tôi thích thành phố lớn.
+할머니는 시골에 계세요.|Bà tôi ở quê.
+여러 나라를 여행해 보고 싶어요.|Tôi muốn thử du lịch nhiều nước.
+# 27
+탑승은 몇 시에 시작해요?|Mấy giờ bắt đầu lên máy bay?
+비행기가 세 시에 출발해요.|Máy bay khởi hành lúc ba giờ.
+공항에 일찍 도착했어요.|Tôi đã đến sân bay sớm.
+항공권을 인터넷으로 샀어요.|Tôi đã mua vé máy bay qua mạng.
+왕복 표를 사기로 했어요.|Tôi quyết định mua vé khứ hồi.
+편도는 얼마예요?|Một chiều bao nhiêu tiền?
+창가 자리로 주세요.|Cho tôi chỗ cạnh cửa sổ.
+공항에서 수속을 하고 있어요.|Tôi đang làm thủ tục ở sân bay.
+체크인은 오후 두 시예요.|Nhận phòng lúc hai giờ chiều.
+체크아웃은 몇 시까지예요?|Trả phòng đến mấy giờ?
+면세점에서 선물을 샀어요.|Tôi đã mua quà ở cửa hàng miễn thuế.
+은행에서 환전하기로 했어요.|Tôi quyết định đổi tiền ở ngân hàng.
+요즘 환율이 높아요.|Dạo này tỷ giá cao.
+세관에서 가방을 열었어요.|Tôi đã mở túi ở hải quan.
+입국할 때 여권이 중요해요.|Khi nhập cảnh hộ chiếu quan trọng.
+출국은 내일이에요.|Ngày xuất cảnh là mai.
+눈이 와서 비행기가 지연됐어요.|Vì tuyết rơi nên máy bay bị hoãn.
+로비에서 만나기로 했어요.|Chúng tôi hẹn gặp ở sảnh.
+호텔 예약을 했어요?|Bạn đã đặt khách sạn chưa?
+비가 와서 여행을 취소했어요.|Vì trời mưa nên tôi đã hủy chuyến đi.
+비행기 시간을 변경하고 싶어요.|Tôi muốn đổi giờ bay.
+제주도에 한 번 간 적이 있어요.|Tôi đã từng đi Jeju một lần.
+여권을 보여 주세요.|Cho tôi xem hộ chiếu.
+비자를 받으러 대사관에 갔어요.|Tôi đã đến đại sứ quán lấy visa.
+제 국적은 베트남이에요.|Quốc tịch của tôi là Việt Nam.
+친구가 공항에 마중을 나왔어요.|Bạn tôi ra sân bay đón.
+호텔 위치가 아주 좋아요.|Vị trí khách sạn rất tốt.
+표를 미리 사기로 했어요.|Tôi quyết định mua vé trước.
+외국어를 두 개 할 수 있어요.|Tôi biết hai ngoại ngữ.
+# 28
+제가 사는 아파트는 조용해요.|Chung cư tôi ở yên tĩnh.
+역 근처에 있는 원룸을 찾아요.|Tôi tìm phòng đơn gần ga.
+이웃에게 과일을 드렸어요.|Tôi biếu hàng xóm trái cây.
+이 방은 월세가 얼마예요?|Phòng này tiền thuê tháng bao nhiêu?
+보증금이 너무 비싸요.|Tiền đặt cọc đắt quá.
+어제 집을 계약했어요.|Hôm qua tôi đã ký hợp đồng nhà.
+부동산에 집을 보러 갔어요.|Tôi đến văn phòng môi giới xem nhà.
+우리 집은 삼 층에 있어요.|Nhà tôi ở tầng ba.
+엘리베이터를 기다리는 사람이 많아요.|Nhiều người chờ thang máy.
+엘리베이터가 없어서 계단으로 가요.|Không có thang máy nên tôi đi cầu thang.
+현관에 신발을 놓으세요.|Hãy để giày ở cửa ra vào.
+베란다에서 커피를 마셔요.|Tôi uống cà phê ở ban công.
+더우니까 에어컨을 켤까요?|Nóng nên mình bật điều hòa nhé?
+세탁기를 켜고 방을 청소했어요.|Tôi bật máy giặt rồi dọn phòng.
+청소기로 방을 청소했어요.|Tôi dọn phòng bằng máy hút bụi.
+이사할 때 가구를 샀어요.|Khi chuyển nhà tôi đã mua đồ nội thất.
+옷장에 겨울 옷이 있어요.|Trong tủ có quần áo mùa đông.
+책장에 한국어 책이 많아요.|Trên giá có nhiều sách tiếng Hàn.
+아침에 커튼을 열어요.|Buổi sáng tôi mở rèm.
+밤에 불을 켜요.|Buổi tối tôi bật đèn.
+텔레비전을 켜 주세요.|Bật ti-vi giúp tôi.
+나갈 때 불을 끄세요.|Khi ra ngoài hãy tắt đèn.
+저는 넓은 방이 좋아요.|Tôi thích phòng rộng.
+부엌이 좁아서 식탁이 없어요.|Bếp chật nên không có bàn ăn.
+집 주인이 오늘 와요.|Hôm nay chủ nhà đến.
+지하에 가게가 있어요.|Dưới tầng hầm có cửa hàng.
+욕실을 청소하는 동안 기다리세요.|Chờ trong lúc tôi dọn phòng tắm nhé.
+벽에 그림이 있어요.|Trên tường có tranh.
+바닥에 앉는 사람이 많아요.|Nhiều người ngồi dưới sàn.
+우리 동네는 아주 조용해요.|Khu phố tôi rất yên tĩnh.
+칼이 어디에 있어요?|Dao ở đâu?
+# 29
+은행에서 계좌를 만들었어요.|Tôi đã mở tài khoản ở ngân hàng.
+통장에 돈이 별로 없어요.|Trong sổ không có nhiều tiền.
+돈을 찾은 후에 시장에 갔어요.|Sau khi rút tiền tôi đi chợ.
+월급을 받은 후에 입금했어요.|Sau khi nhận lương tôi gửi tiền vào tài khoản.
+여행하기 전에 돈을 출금했어요.|Trước khi đi du lịch tôi đã rút tiền.
+부모님께 돈을 송금했어요.|Tôi đã chuyển tiền cho bố mẹ.
+송금 수수료가 비싸요.|Phí chuyển tiền đắt.
+신분증을 보여 주세요.|Cho tôi xem giấy tờ tùy thân.
+번호표를 받고 기다리세요.|Lấy số rồi chờ nhé.
+삼 번 창구로 가세요.|Hãy đến quầy số ba.
+할머니께 편지를 썼어요.|Tôi đã viết thư cho bà.
+소포를 보내러 우체국에 가요.|Tôi đến bưu điện gửi bưu kiện.
+우표 두 장 주세요.|Cho tôi hai con tem.
+주소를 여기에 써 주세요.|Viết địa chỉ vào đây giúp tôi.
+어제 택배를 받았어요.|Hôm qua tôi nhận được hàng.
+이 식당은 집까지 배달해요.|Quán này giao hàng tận nhà.
+자기 전에 샤워해요.|Tôi tắm trước khi ngủ.
+이자가 높은 은행을 찾아요.|Tôi tìm ngân hàng lãi suất cao.
+월급을 받으면 먼저 저축해요.|Nhận lương xong tôi tiết kiệm trước.
+일주일 후에 다시 오세요.|Một tuần sau hãy quay lại.
+서류를 작성한 후에 기다리세요.|Điền giấy tờ xong thì chờ nhé.
+여행할 때 엽서를 샀어요.|Khi đi du lịch tôi đã mua bưu thiếp.
+우체국에서 소포를 부쳤어요.|Tôi đã gửi bưu kiện ở bưu điện.
+동전이 하나도 없어요.|Tôi không có đồng xu nào.
+종이에 이름을 쓰세요.|Hãy viết tên lên giấy.
+수첩에 전화번호를 썼어요.|Tôi đã ghi số điện thoại vào sổ tay.
+지갑을 찾으러 경찰서에 갔어요.|Tôi đến đồn cảnh sát tìm ví.
+가위 좀 빌려 주세요.|Cho tôi mượn kéo với.
+# 30
+명절에는 길이 복잡해요.|Dịp lễ tết đường đông.
+설날에 고향에 가려고 해요.|Tết tôi định về quê.
+추석에 송편을 먹어요.|Trung thu ăn bánh songpyeon.
+토요일에 친구 결혼식이 있어요.|Thứ bảy có đám cưới bạn tôi.
+돌잔치에 가면서 선물을 샀어요.|Trên đường đi tiệc thôi nôi tôi đã mua quà.
+생일 파티를 하려고 해요.|Tôi định tổ chức tiệc sinh nhật.
+친구들을 집에 초대하려고 해요.|Tôi định mời bạn bè về nhà.
+생일을 축하해요!|Chúc mừng sinh nhật!
+아이들이 할아버지께 세배를 해요.|Bọn trẻ lạy chào Tết ông.
+세뱃돈으로 책을 사려고 해요.|Tôi định mua sách bằng tiền mừng tuổi.
+설날 아침에 떡국을 먹어요.|Sáng mùng một Tết ăn canh bánh gạo.
+가족과 송편을 만들었어요.|Tôi làm bánh songpyeon với gia đình.
+한복을 입으면 정말 예뻐요.|Mặc hanbok rất đẹp.
+제 고향은 하노이예요.|Quê tôi là Hà Nội.
+명절에 친척들을 만나요.|Dịp lễ tôi gặp họ hàng.
+선생님께 인사했어요.|Tôi đã chào thầy.
+새해에는 꼭 운동하려고 해요.|Năm mới nhất định tôi sẽ tập thể dục.
+새해 소원이 뭐예요?|Điều ước năm mới của bạn là gì?
+달력을 보면서 계획을 만들어요.|Tôi vừa xem lịch vừa lập kế hoạch.
+내일은 공휴일이에요. 쉬려고 해요.|Mai là ngày lễ. Tôi định nghỉ.
+학교에서 큰 행사가 있어요.|Ở trường có sự kiện lớn.
+크리스마스에 눈이 왔어요.|Giáng sinh đã có tuyết.
+한글은 어렵지 않아요.|Chữ Hangul không khó.
+버스에서 노인에게 자리를 드렸어요.|Trên xe buýt tôi nhường chỗ cho người già.
+어른에게 먼저 인사하세요.|Hãy chào người lớn trước.
+어린이는 표가 더 싸요.|Trẻ em vé rẻ hơn.
+한국 역사를 배우려고 해요.|Tôi định học lịch sử Hàn Quốc.
+저는 한국 문화를 좋아해요.|Tôi thích văn hóa Hàn Quốc.
+아이가 인형하고 놀아요.|Đứa trẻ chơi với búp bê.
+저는 베트남에서 태어났어요.|Tôi sinh ra ở Việt Nam.

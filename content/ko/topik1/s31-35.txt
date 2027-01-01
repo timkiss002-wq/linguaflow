@@ -24,6 +24,12 @@ W:
 사랑하다 | yêu
 그립다 | nhớ, nhung nhớ
 미안하다 | xin lỗi, có lỗi
+아직 | vẫn chưa
+벌써 | đã (sớm hơn dự kiến)
+합격하다 | thi đỗ
+싸우다 | cãi nhau
+느끼다 | cảm thấy
+부족하다 | thiếu, chưa đủ
 G: A-(으)ㄴ/V-는 것 같아요 | 좋은 것 같아요,기쁜 것 같아요,먹는 것 같아요,한 것 같아요 | Phỏng đoán dựa trên điều quan sát được ("hình như, có vẻ…"). Tính từ: -(으)ㄴ 것 같아요; động từ hiện tại: -는 것 같아요; quá khứ: -(으)ㄴ 것 같아요.
 오늘 기분이 [좋은 것 같아요].|Có vẻ hôm nay tâm trạng bạn tốt.
 민수 씨가 [기쁜 것 같아요].|Hình như Min-su đang vui.
@@ -38,7 +44,7 @@ D:
 가: 오늘 기분이 좋은 것 같아요.|Hôm nay hình như bạn vui.
 나: 네, 시험에 합격했어요.|Vâng, tôi đã đỗ kỳ thi.
 가: 정말 기쁘겠어요! 축하해요.|Chắc bạn vui lắm! Chúc mừng bạn.
-나: 고마워요. 사실 많이 긴장했어요.|Cảm ơn. Thật ra tôi đã rất hồi hộp.
+나: 감사합니다. 정말 많이 긴장했어요.|Cảm ơn. Tôi đã rất hồi hộp.
 가: 한국어를 정말 잘하시네요.|Bạn nói tiếng Hàn giỏi thật đấy.
 나: 아니에요. 아직 부족해요.|Không đâu. Tôi vẫn còn kém.
 
@@ -68,6 +74,11 @@ W:
 필요하다 | cần thiết
 문제 | vấn đề; câu hỏi
 도와주다 | giúp đỡ
+하지만 | tuy nhiên
+간단하다 | đơn giản
+느리다 | chậm
+밝다 | sáng
+특별하다 | đặc biệt
 G: ㅂ 불규칙 | 추워요,더워요,매워요,어려워요,쉬워요 | Nhiều tính từ có gốc kết thúc bằng ㅂ đổi ㅂ thành 우 khi gặp nguyên âm: ㅂ + 어요 → 워요 (춥다 → 추워요, 덥다 → 더워요, 맵다 → 매워요). Ngoại lệ: 돕다/곱다 → 도와요/고와요; 입다, 좁다, 잡다 là động từ/tính từ thường (입어요, 좁아요).
 겨울에는 [추워요].|Mùa đông lạnh.
 여름에는 [더워요].|Mùa hè nóng.
@@ -113,6 +124,11 @@ W:
 조용히 | một cách yên lặng
 유행하다 | thịnh hành
 신나다 | hào hứng
+새 | mới
+이야기 | câu chuyện
+소설 | tiểu thuyết
+연극 | kịch
+영화배우 | diễn viên điện ảnh
 G: ㄷ 불규칙 | 들어요,물어요,걸어요,닫아요 | Một số động từ có gốc kết thúc bằng ㄷ đổi ㄷ thành ㄹ trước nguyên âm: 듣다 → 들어요, 묻다 → 물어요, 걷다 → 걸어요. Nhưng 닫다, 받다, 믿다 là bình thường (닫아요, 받아요).
 저는 매일 라디오를 [들어요].|Tôi nghe radio mỗi ngày.
 모르는 것을 선생님께 [물어요].|Tôi hỏi thầy cô điều chưa biết.
@@ -156,6 +172,11 @@ W:
 꽃 | hoa
 나무 | cây
 화분 | chậu cây
+플라스틱 | nhựa
+고양이 | mèo
+토끼 | thỏ
+올라가다 | đi lên
+내려가다 | đi xuống
 G: 르 불규칙 | 달라요,빨라요,몰라요,불러요,골라요 | Gốc kết thúc bằng 르 khi gặp 아/어: 르 → ㄹ라/ㄹ러 (다르다 → 달라요, 빠르다 → 빨라요, 모르다 → 몰라요, 부르다 → 불러요, 고르다 → 골라요).
 이 옷은 저 옷과 [달라요].|Cái áo này khác cái áo kia.
 지하철은 버스보다 [빨라요].|Tàu điện ngầm nhanh hơn xe buýt.
@@ -189,7 +210,7 @@ W:
 파랗다 | xanh dương (파래요)
 빨갛다 | đỏ (빨개요)
 노랗다 | vàng (노래요)
-하얗다 | trắng (하애요 → 하얘요)
+하얗다 | trắng (하얘요)
 까맣다 | đen (까매요)
 서점 | hiệu sách
 세탁소 | tiệm giặt là
@@ -198,6 +219,13 @@ W:
 꽃집 | tiệm hoa
 슈퍼마켓 | siêu thị
 백화점 | trung tâm bách hóa
+장소 | địa điểm
+문구점 | tiệm văn phòng phẩm
+목걸이 | dây chuyền
+반지 | nhẫn
+손수건 | khăn tay
+달리다 | chạy
+간판 | biển hiệu
 G: ㄹ 탈락 | 삽니다,사세요,팝니다,만드세요 | Gốc có patchim ㄹ bỏ ㄹ trước ㄴ, ㅂ, ㅅ và -(으)오: 살다 → 사세요/삽니다, 팔다 → 파세요/팝니다, 만들다 → 만드세요/만듭니다. Trước 아/어 thì ㄹ vẫn giữ (살아요, 팔아요).
 저는 서울에 [삽니다].|Tôi sống ở Seoul.
 어디에 [사세요]?|Bạn sống ở đâu ạ?

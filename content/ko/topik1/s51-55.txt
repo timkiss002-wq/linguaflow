@@ -21,8 +21,13 @@ W:
 출석 | điểm danh
 지각하다 | đến muộn
 결석하다 | vắng mặt
+평소 | thường ngày
+밤새 | suốt đêm
+이상 | trở lên
+점 | điểm (số)
+풀다 | giải, tháo
 G: V-(으)ㄹ까 봐 | 올까 봐,늦을까 봐,틀릴까 봐,떨어질까 봐 | "Vì sợ rằng/e rằng…": lo lắng về điều có thể xảy ra, kéo theo hành động đối phó. Động từ/tính từ + -(으)ㄹ까 봐 (걱정이다, 미리 …).
-비가 [올까 봐] 우산을 가져왔어요.|Vì sợ trời mưa nên tôi mang ô theo.
+비가 [올까 봐] 우산을 샀어요.|Vì sợ trời mưa nên tôi đã mua ô.
 [늦을까 봐] 택시를 탔어요.|Vì sợ muộn nên tôi đã đi taxi.
 시험에서 [틀릴까 봐] 걱정돼요.|Tôi lo sợ sẽ làm sai trong kỳ thi.
 시험에 [떨어질까 봐] 밤새 공부했어요.|Tôi học thâu đêm vì sợ trượt.
@@ -59,6 +64,14 @@ W:
 지나가다 | đi qua
 돌아가다 | quay về, đi vòng
 잃어버리다 | đánh mất
+따라오다 | đi theo
+잠들다 | ngủ thiếp
+건너편 | phía đối diện
+이쪽 | phía này
+저쪽 | phía kia
+걸어가다 | đi bộ đến
+도로 | đường xá
+줄 | hàng (xếp hàng)
 G: V-다가 | 가다가,보다가,자다가,다가 | "Đang V thì (chuyển sang/xảy ra việc khác)": gián đoạn hành động đang diễn ra bởi việc khác. Gốc + 다가; cũng dùng chuyển đổi liên tục (울다가 웃다).
 길을 [가다가] 친구를 만났어요.|Đang đi trên đường thì gặp bạn.
 영화를 [보다가] 잠들었어요.|Đang xem phim thì ngủ quên.
@@ -82,9 +95,7 @@ W:
 습관 | thói quen
 규칙적 | có quy tắc
 꾸준히 | kiên trì
-열심히 | chăm chỉ
 늦게 | muộn
-혼자 | một mình
 함께 | cùng nhau
 스스로 | tự mình
 점점 | dần dần
@@ -98,6 +109,10 @@ W:
 아무래도 | dù thế nào
 일단 | trước hết
 굳이 | nhất thiết
+들리다 | nghe thấy
+생활 | cuộc sống
+움직이다 | cử động
+따로 | riêng
 G: V-도록 | 않도록,들리도록,도록,하도록 | "Để, sao cho": mục đích hoặc mức độ. Gốc + 도록; vế sau thường là hành động chuẩn bị (읽도록 해 주세요, 잊지 않도록 메모하세요).
 잊지 [않도록] 메모해 두세요.|Hãy ghi chú để không quên.
 모두 [들리도록] 크게 말해 주세요.|Hãy nói to để mọi người nghe thấy.
@@ -105,7 +120,7 @@ G: V-도록 | 않도록,들리도록,도록,하도록 | "Để, sao cho": mục 
 건강하[도록] 매일 운동하세요.|Hãy tập thể dục hàng ngày để khỏe mạnh.
 G: V-(으)ㄹ수록 | 할수록,볼수록,배울수록,먹을수록 | "Càng… càng…": mức độ ở vế sau tăng theo vế trước. Gốc + -(으)ㄹ수록, thường đi cùng 더 hoặc 점점 ở vế sau.
 한국어는 [배울수록] 재미있어요.|Tiếng Hàn càng học càng thú vị.
-[볼수록] 매력이 있는 사람이에요.|Càng nhìn càng thấy có sức hút.
+[볼수록] 예쁜 사람이에요.|Người càng nhìn càng thấy đẹp.
 운동은 [할수록] 건강해져요.|Càng tập thể dục càng khỏe.
 이 음식은 [먹을수록] 맛있어요.|Món này càng ăn càng ngon.
 D:
@@ -136,6 +151,12 @@ W:
 선반 | kệ
 이불 | chăn
 베개 | gối
+비우다 | đổ đi, làm trống
+빨래하다 | giặt đồ
+휴지통 | sọt rác
+청소 | việc dọn dẹp
+휴게실 | phòng nghỉ
+잡다 | nắm, bắt
 G: V-아/어 놓다 | 만들어 놓았어요,열어 놓았어요,사 놓았어요,써 놓았어요 | "Làm sẵn, để sẵn": hoàn thành hành động và giữ nguyên kết quả cho việc sau. Gốc + 아/어 놓다 (두다 cũng được dùng tương tự).
 손님이 오니까 음식을 [만들어 놓았어요].|Khách sắp đến nên tôi đã nấu sẵn món ăn.
 창문을 [열어 놓았어요].|Tôi đã mở sẵn cửa sổ.
@@ -178,11 +199,16 @@ W:
 소방서 | trạm cứu hỏa
 비상구 | lối thoát hiểm
 출입 | ra vào
+안전 | sự an toàn
+참다 | chịu đựng, nhịn
+밀다 | đẩy
+뽑다 | nhổ, rút
+주차하다 | đỗ xe (động từ)
 G: V-지 마세요 | 가지 마세요,먹지 마세요,찍지 마세요,걱정하지 마세요 | "Đừng V": mệnh lệnh phủ định lịch sự. Gốc + 지 마세요. Thân mật: -지 마; trang trọng: -지 마십시오.
 여기서 사진을 [찍지 마세요].|Đừng chụp ảnh ở đây.
 교실에서 음식을 [먹지 마세요].|Đừng ăn trong lớp học.
 너무 [걱정하지 마세요].|Đừng lo lắng quá.
-밤늦게 [가지 마세요].|Đừng đi khuya.
+혼자 [가지 마세요].|Đừng đi một mình.
 G: V-(으)ㄹ 때까지 | 올 때까지,끝날 때까지,도착할 때까지,까지 | "Cho đến khi V": hành động/trạng thái kéo dài đến thời điểm nào. Gốc + -(으)ㄹ 때까지; N(으)로 + 때까지 không dùng.
 제가 [올 때까지] 기다리세요.|Hãy đợi cho đến khi tôi đến.
 수업이 [끝날 때까지] 조용히 하세요.|Hãy giữ yên lặng đến khi tan học.

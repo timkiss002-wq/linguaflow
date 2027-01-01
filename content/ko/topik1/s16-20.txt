@@ -30,6 +30,8 @@ W:
 부산 | Busan
 왼쪽 | bên trái
 오른쪽 | bên phải
+지하철역 | ga tàu điện ngầm
+똑바로 | thẳng
 G: V-아/어서 (tuần tự) | 가서,와서,만나서,앉아서,사서 | Nối hai hành động nối tiếp có liên quan: làm V1 rồi (ở đó/với kết quả đó) làm V2. Không dùng -았/었 ở vế trước. Gốc có ㅏ/ㅗ + 아서, còn lại + 어서, 하다 → 해서.
 학교에 [가서] 공부해요.|Tôi đến trường rồi học bài.
 친구를 [만나서] 영화를 봐요.|Tôi gặp bạn rồi xem phim.
@@ -75,6 +77,13 @@ W:
 태풍 | bão
 정말 | thật sự
 나중에 | sau này
+안개 | sương mù
+새벽 | rạng sáng
+낮 | ban ngày
+일기예보 | dự báo thời tiết
+젖다 | ướt
+제일 | nhất
+얼다 | đóng băng
 G: A/V-(으)ㄴ/는데 | 좋은데,추운데,오는데,바쁜데,더운데 | Nối hai vế: nêu bối cảnh rồi mới nói tiếp ("…mà/…nên…", "…nhưng…"). Tính từ: -(으)ㄴ데 (có patchim + 은데); động từ: -는데; danh từ: N인데.
 날씨가 [좋은데] 공원에 갈까요?|Thời tiết đẹp, mình đi công viên nhé?
 오늘은 [추운데] 코트를 입으세요.|Hôm nay lạnh, hãy mặc áo khoác.
@@ -122,6 +131,12 @@ W:
 빌리다 | mượn
 숙제 | bài tập về nhà
 무슨 | gì, nào
+데이트 | hẹn hò
+모임 | buổi họp mặt
+돌아오다 | trở về
+동물원 | sở thú
+미술관 | bảo tàng mỹ thuật
+어떤 | nào, như thế nào
 G: V-았/었어요 | 만났어요,봤어요,먹었어요,갔어요,했어요 | Thì quá khứ lịch sự: gốc có ㅏ/ㅗ + 았어요, nguyên âm khác + 었어요, 하다 → 했어요. Rút gọn: 가+았 = 갔, 보+았 = 봤, 만나+았 = 만났. Tính từ cũng chia: 재미있었어요.
 어제 친구를 [만났어요].|Hôm qua tôi đã gặp bạn.
 지난주에 영화를 [봤어요].|Tuần trước tôi đã xem phim.
@@ -168,6 +183,12 @@ W:
 알다 | biết, hiểu (알아요)
 모르다 | không biết (몰라요)
 달 | tháng; mặt trăng
+결혼하다 | kết hôn
+일본어 | tiếng Nhật
+떠나다 | rời đi
+생각 | suy nghĩ
+외국 | nước ngoài
+방문하다 | đến thăm
 G: V-(으)ㄹ 거예요 | 갈 거예요,볼 거예요,만날 거예요,먹을 거예요,할 거예요 | Diễn đạt dự định, kế hoạch trong tương lai ("sẽ…"): gốc không patchim + ㄹ 거예요, có patchim + 을 거예요.
 내일 친구를 [만날 거예요].|Ngày mai tôi sẽ gặp bạn.
 주말에 영화를 [볼 거예요].|Cuối tuần tôi sẽ xem phim.
@@ -217,6 +238,11 @@ W:
 못하다 | kém, không giỏi
 치다 | đánh, chơi (đàn, bóng)
 가끔 | thỉnh thoảng
+태권도 | taekwondo
+스키 | trượt tuyết
+탁구 | bóng bàn
+경기 | trận đấu
+선수 | cầu thủ, vận động viên
 G: N을/를 좋아해요/싫어해요 | 좋아해요,싫어해요 | Nói thích/ghét N: N을/를 + 좋아해요 / 싫어해요. Chú ý dùng 을/를 chứ không dùng 이/가 như tiếng Việt. Phủ định: 안 좋아해요.
 저는 한국 음식을 [좋아해요].|Tôi thích đồ ăn Hàn.
 저는 수영을 [좋아해요].|Tôi thích bơi.

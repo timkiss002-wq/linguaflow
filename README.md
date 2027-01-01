@@ -69,6 +69,18 @@ phụ âm căng → phụ âm cuối → 10 từ đầu tiên, `src/lib/ko/hangu
 đọc, nghe → gõ, ghép khối. Có bàn phím Hàn trên màn hình. Ôn theo lặp lại ngắt quãng (bảng `ko_cards`). Trang Bảng chữ:
 cách đọc từng chữ cho người Việt + ô ghép khối thử.
 
+Sau bảng chữ là lộ trình **TOPIK I** (`/ko/so-cap`): 60 buổi, thứ 3 và thứ 7, mỗi buổi 4 phần × 15 phút (từ vựng, ngữ pháp, hội thoại,
+ôn). 1.666 từ, mỗi từ một câu ví dụ chỉ dùng từ đã học tới buổi đó; 120 mẫu ngữ pháp; 60 hội thoại tự chọn câu trả lời.
+
+- **Sổ từ** (`/ko/tu-vung`): từ đã học, câu ví dụ, lịch ôn, từ hay quên. **Ôn tập** (`/ko/so-cap/on`): mỗi từ 3 bước (nghĩa → điền vào
+  câu → nhớ lại từ), thêm tối đa 5 câu ngữ pháp từng sai từ hôm trước.
+- **Ngữ pháp** (`/ko/ngu-phap`), **Hội thoại** (`/ko/hoi-thoai`, chung `src/features/talk` với tiếng Đức).
+- **Luyện đề** (`/ko/de-thi`): 6 đề × 20 câu (8 nghe, 12 đọc) theo dạng câu TOPIK I, đề N mở khi xong buổi N×10; nộp bài mới biết đúng sai.
+- Nội dung: `content/ko/topik1/*.txt` (buổi học), `examples/*.txt` (câu ví dụ theo thứ tự từ), `replies.txt` (câu trả lời sai của hội thoại),
+  `tests.txt` (đề). Sửa xong chạy `python3 scripts/build-ko-topik1.py`. Mã từ theo vị trí (`ko-tNN-MM`): từ mới ở các buổi đã học chỉ
+  thêm vào cuối.
+- Lưu: từ ở `ko_cards`, phần đã học ở `ko_lesson_parts` (buổi + 100), câu ngữ pháp sai và điểm đề ở `ko:v1` (`progress_sync`).
+
 ## Trang tiếng Trung (`/zh`, 12/2026)
 
 Web học chữ Hán riêng, chuyển qua lại với trang tiếng Anh bằng nút **EN / 中文** trên thanh bên trái; cùng màu, cùng menu
