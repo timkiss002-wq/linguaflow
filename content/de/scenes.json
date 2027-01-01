@@ -1,0 +1,1929 @@
+{
+ "$comment": "Ghi từ content/de/scenes.txt bằng scripts/build-scenes-ko-de.ts, đừng sửa tay.",
+ "scenes": [
+  {
+   "id": "ban-moi",
+   "after": 3,
+   "place": "class",
+   "title": "Làm quen trong lớp",
+   "who": "Anna",
+   "about": "bạn cùng lớp",
+   "intro": "Ngày đầu của lớp tiếng Đức. Anna ngồi cạnh bạn và chào trước.",
+   "turns": [
+    {
+     "point": "ban-moi-1",
+     "name": "ich bin …",
+     "rule": "sein: ich bin · du bist · er / sie ist",
+     "say": "Hallo! Ich heiße Anna. Und du?",
+     "sayVi": "Chào bạn! Mình tên là Anna. Còn bạn?",
+     "before": "Hallo, Anna! Ich heiße Minh. ",
+     "right": "Ich bin Student",
+     "wrong": "Ich ist Student",
+     "after": ".",
+     "vi": "Chào Anna! Mình tên là Minh. Mình là sinh viên.",
+     "recast": "Ah, du bist Student. Gut!",
+     "phrases": [
+      [
+       "Ich heiße …",
+       "mình tên là…"
+      ],
+      [
+       "Und du?",
+       "còn bạn?"
+      ]
+     ]
+    },
+    {
+     "point": "ban-moi-2",
+     "name": "Đuôi động từ",
+     "rule": "ich -e · du -st · er / sie -t",
+     "say": "Woher kommst du, Minh?",
+     "sayVi": "Bạn đến từ đâu, Minh?",
+     "before": "",
+     "right": "Ich komme aus Vietnam",
+     "wrong": "Ich kommst aus Vietnam",
+     "after": ". Und du?",
+     "vi": "Mình đến từ Việt Nam. Còn bạn?",
+     "recast": "Du kommst aus Vietnam? Gut! Ich komme aus Deutschland.",
+     "phrases": [
+      [
+       "kommen aus",
+       "đến từ"
+      ],
+      [
+       "woher",
+       "từ đâu"
+      ]
+     ]
+    },
+    {
+     "point": "ban-moi-3",
+     "name": "in + thành phố",
+     "rule": "wohnen in + thành phố",
+     "say": "Ich komme aus Hamburg. Und wo wohnst du?",
+     "sayVi": "Mình đến từ Hamburg. Bạn sống ở đâu?",
+     "before": "",
+     "right": "Ich wohne in Berlin",
+     "wrong": "Ich wohne aus Berlin",
+     "after": ". Und ich lerne Deutsch.",
+     "vi": "Mình sống ở Berlin. Và mình học tiếng Đức.",
+     "recast": "Ah, du wohnst in Berlin! Ich wohne in Berlin und lerne Englisch.",
+     "phrases": [
+      [
+       "wohnen in",
+       "sống ở"
+      ],
+      [
+       "Deutsch lernen",
+       "học tiếng Đức"
+      ]
+     ]
+    },
+    {
+     "point": "ban-moi-4",
+     "name": "Câu hỏi có / không",
+     "rule": "Động từ + chủ ngữ + …?",
+     "say": "Du sprichst gut Deutsch!",
+     "sayVi": "Bạn nói tiếng Đức giỏi đấy!",
+     "before": "Danke! ",
+     "right": "Sprichst du Englisch",
+     "wrong": "Du sprichst Englisch du",
+     "after": "?",
+     "vi": "Cảm ơn! Bạn nói được tiếng Anh không?",
+     "recast": "Sprichst du Englisch? Ja, ich spreche Englisch.",
+     "phrases": [
+      [
+       "gut Deutsch sprechen",
+       "nói tiếng Đức giỏi"
+      ],
+      [
+       "danke",
+       "cảm ơn"
+      ]
+     ]
+    },
+    {
+     "point": "ban-moi-5",
+     "name": "nicht đứng sau động từ sein",
+     "rule": "sein + nicht + …",
+     "say": "Ja! Und wer ist er? Ist er Lehrer?",
+     "sayVi": "Có chứ! Còn anh kia là ai? Là thầy giáo à?",
+     "before": "Nein, ",
+     "right": "er ist nicht Lehrer",
+     "wrong": "er nicht ist Lehrer",
+     "after": ". Er ist ein Freund.",
+     "vi": "Không, anh ấy không phải thầy giáo. Anh ấy là một người bạn.",
+     "recast": "Ah, er ist nicht Lehrer. Er ist ein Freund!",
+     "phrases": [
+      [
+       "ein Freund",
+       "một người bạn"
+      ],
+      [
+       "wer",
+       "ai"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "Ich komme aus …",
+     "use": "nói quê quán",
+     "said": "Ich komme aus Vietnam",
+     "more": "Ich komme aus Hanoi."
+    },
+    {
+     "form": "Ich wohne in …",
+     "use": "nói nơi ở",
+     "said": "Ich wohne in Berlin",
+     "more": "Ich wohne in Hanoi."
+    },
+    {
+     "form": "Sprichst du …?",
+     "use": "hỏi biết tiếng gì",
+     "said": "Sprichst du Englisch",
+     "more": "Sprichst du Vietnamesisch?"
+    }
+   ],
+   "end": "Gut! Tschüss, Minh!",
+   "endVi": "Hay quá! Tạm biệt Minh!"
+  },
+  {
+   "id": "anh-gia-dinh",
+   "after": 5,
+   "place": "home",
+   "title": "Xem ảnh gia đình",
+   "who": "Max",
+   "about": "bạn thân",
+   "intro": "Max đến nhà và nhìn thấy tấm ảnh gia đình bạn.",
+   "turns": [
+    {
+     "point": "anh-gia-dinh-1",
+     "name": "mein / meine",
+     "rule": "der, das → mein · die, số nhiều → meine",
+     "say": "Ist das deine Familie?",
+     "sayVi": "Đây là gia đình bạn à?",
+     "before": "Ja! Das ist meine Mutter und ",
+     "right": "das ist mein Vater",
+     "wrong": "das ist meine Vater",
+     "after": ".",
+     "vi": "Ừ! Đây là mẹ mình và đây là bố mình.",
+     "recast": "Ah, das ist dein Vater! Und deine Mutter!",
+     "phrases": [
+      [
+       "meine Mutter",
+       "mẹ mình"
+      ],
+      [
+       "mein Vater",
+       "bố mình"
+      ]
+     ]
+    },
+    {
+     "point": "anh-gia-dinh-2",
+     "name": "Hỏi và nói tuổi",
+     "rule": "sein + số + Jahre alt",
+     "say": "Und wer ist das Kind?",
+     "sayVi": "Thế đứa bé là ai?",
+     "before": "Das ist meine Schwester. ",
+     "right": "Sie ist acht Jahre alt",
+     "wrong": "Sie hat acht Jahre alt",
+     "after": ".",
+     "vi": "Em gái mình đấy. Em tám tuổi.",
+     "recast": "Ah, sie ist acht Jahre alt. Gut!",
+     "phrases": [
+      [
+       "acht Jahre alt",
+       "tám tuổi"
+      ],
+      [
+       "das Kind",
+       "đứa bé"
+      ]
+     ]
+    },
+    {
+     "point": "anh-gia-dinh-3",
+     "name": "haben",
+     "rule": "ich habe · du hast · er / sie hat",
+     "say": "Und hast du Brüder?",
+     "sayVi": "Thế bạn có anh em trai không?",
+     "before": "Nein. ",
+     "right": "Ich habe eine Schwester",
+     "wrong": "Ich bin eine Schwester",
+     "after": ". Und du?",
+     "vi": "Không. Mình có một em gái. Còn bạn?",
+     "recast": "Ah, du hast eine Schwester. Ich habe zwei Brüder!",
+     "phrases": [
+      [
+       "Ich habe …",
+       "mình có…"
+      ],
+      [
+       "eine Schwester",
+       "một chị / em gái"
+      ]
+     ]
+    },
+    {
+     "point": "anh-gia-dinh-4",
+     "name": "sind với số nhiều",
+     "rule": "meine Eltern sind …",
+     "say": "Ich habe zwei Brüder. Und wo wohnen deine Eltern?",
+     "sayVi": "Mình có hai anh em trai. Bố mẹ bạn sống ở đâu?",
+     "before": "",
+     "right": "Meine Eltern wohnen in Hanoi",
+     "wrong": "Meine Eltern wohnt in Hanoi",
+     "after": ".",
+     "vi": "Bố mẹ mình sống ở Hà Nội.",
+     "recast": "Ah, deine Eltern wohnen in Hanoi. Gut!",
+     "phrases": [
+      [
+       "meine Eltern",
+       "bố mẹ mình"
+      ],
+      [
+       "wo",
+       "ở đâu"
+      ]
+     ]
+    },
+    {
+     "point": "anh-gia-dinh-5",
+     "name": "Nghề nghiệp không có ein",
+     "rule": "sein + nghề",
+     "say": "Was ist dein Vater?",
+     "sayVi": "Bố bạn làm nghề gì?",
+     "before": "",
+     "right": "Mein Vater ist Arzt",
+     "wrong": "Mein Vater ist in Arzt",
+     "after": " und meine Mutter ist Lehrerin.",
+     "vi": "Bố mình là bác sĩ, còn mẹ mình là giáo viên.",
+     "recast": "Dein Vater ist Arzt! Gut!",
+     "phrases": [
+      [
+       "Arzt",
+       "bác sĩ"
+      ],
+      [
+       "Lehrerin",
+       "cô giáo"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "Das ist mein / meine …",
+     "use": "giới thiệu người thân",
+     "said": "Das ist meine Mutter",
+     "more": "Das ist mein Freund Paul."
+    },
+    {
+     "form": "… ist … Jahre alt",
+     "use": "nói tuổi",
+     "said": "Sie ist acht Jahre alt",
+     "more": "Ich bin zwanzig Jahre alt."
+    },
+    {
+     "form": "Ich habe …",
+     "use": "nói mình có gì, có ai",
+     "said": "Ich habe eine Schwester",
+     "more": "Ich habe zwei Kinder."
+    }
+   ],
+   "end": "Gut! Danke, Minh!",
+   "endVi": "Hay quá! Cảm ơn Minh!"
+  },
+  {
+   "id": "mua-do-cu",
+   "after": 8,
+   "place": "shop",
+   "title": "Mua đèn ở cửa hàng",
+   "who": "Frau Berg",
+   "about": "người bán",
+   "intro": "Bạn cần một cái đèn cho phòng mới và ghé cửa hàng nhỏ của bà Berg.",
+   "turns": [
+    {
+     "point": "mua-do-cu-1",
+     "name": "Đồ vật cũng là er / sie / es",
+     "rule": "der → er · die → sie · das → es",
+     "say": "Guten Tag! Die Lampe hier ist sehr schön.",
+     "sayVi": "Xin chào! Cái đèn này rất đẹp.",
+     "before": "Ja, ",
+     "right": "sie ist schön",
+     "wrong": "es ist schön",
+     "after": ". Ist sie neu?",
+     "vi": "Vâng, nó đẹp. Nó có mới không ạ?",
+     "recast": "Ja, sie ist schön und sie ist neu!",
+     "phrases": [
+      [
+       "sehr schön",
+       "rất đẹp"
+      ],
+      [
+       "neu",
+       "mới"
+      ]
+     ]
+    },
+    {
+     "point": "mua-do-cu-2",
+     "name": "zu + tính từ",
+     "rule": "zu teuer = đắt quá",
+     "say": "Ja, sie ist neu. Aber sie ist nicht billig.",
+     "sayVi": "Vâng, nó mới. Nhưng không rẻ.",
+     "before": "Oh! Sie ist ",
+     "right": "zu teuer",
+     "wrong": "teuer zu",
+     "after": ". Ist das eine Lampe?",
+     "vi": "Ồ! Đắt quá. Kia có phải là đèn không ạ?",
+     "recast": "Ja, sie ist zu teuer. Aber das hier ist billig!",
+     "phrases": [
+      [
+       "zu teuer",
+       "đắt quá"
+      ],
+      [
+       "billig",
+       "rẻ"
+      ]
+     ]
+    },
+    {
+     "point": "mua-do-cu-3",
+     "name": "kein / keine",
+     "rule": "phủ định danh từ: kein Hund · keine Lampe",
+     "say": "Nein, das ist eine Uhr.",
+     "sayVi": "Không, đó là đồng hồ.",
+     "before": "Ah, das ist ",
+     "right": "keine Lampe",
+     "wrong": "nicht Lampe",
+     "after": ". Und was ist das?",
+     "vi": "À, đó không phải là đèn. Thế kia là gì ạ?",
+     "recast": "Nein, das ist keine Lampe. Das ist eine Uhr.",
+     "phrases": [
+      [
+       "Was ist das?",
+       "đó là gì"
+      ],
+      [
+       "die Uhr",
+       "đồng hồ"
+      ]
+     ]
+    },
+    {
+     "point": "mua-do-cu-4",
+     "name": "Câu hỏi với oder",
+     "rule": "A oder B?",
+     "say": "Das ist eine Lampe. Sie ist alt, aber sie ist gut.",
+     "sayVi": "Đó là đèn. Nó cũ nhưng tốt.",
+     "before": "Gut! ",
+     "right": "Ist sie groß oder klein",
+     "wrong": "Ist sie groß und oder klein",
+     "after": "?",
+     "vi": "Được đấy! Nó to hay nhỏ ạ?",
+     "recast": "Groß oder klein? Sie ist klein!",
+     "phrases": [
+      [
+       "groß oder klein",
+       "to hay nhỏ"
+      ],
+      [
+       "alt",
+       "cũ"
+      ]
+     ]
+    },
+    {
+     "point": "mua-do-cu-5",
+     "name": "aber",
+     "rule": "mệnh đề, aber mệnh đề",
+     "say": "Sie ist klein.",
+     "sayVi": "Nó nhỏ thôi.",
+     "before": "Sie ist klein, ",
+     "right": "aber sie ist schön",
+     "wrong": "aber sie schön ist",
+     "after": ". Danke, Frau Berg!",
+     "vi": "Nó nhỏ nhưng đẹp. Cảm ơn bà Berg!",
+     "recast": "Ja, aber sie ist schön! Danke!",
+     "phrases": [
+      [
+       "aber",
+       "nhưng"
+      ],
+      [
+       "klein",
+       "nhỏ"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "… ist zu + tính từ",
+     "use": "chê cái gì quá mức",
+     "said": "Sie ist zu teuer",
+     "more": "Der Tisch ist zu groß."
+    },
+    {
+     "form": "Ist … oder …?",
+     "use": "hỏi chọn một trong hai",
+     "said": "Ist sie groß oder klein",
+     "more": "Ist das Handy neu oder alt?"
+    },
+    {
+     "form": "…, aber …",
+     "use": "nói hai mặt",
+     "said": "Sie ist klein, aber sie ist schön",
+     "more": "Das Haus ist alt, aber es ist gut."
+    }
+   ],
+   "end": "Bitte! Tschüss!",
+   "endVi": "Không có gì! Tạm biệt!"
+  },
+  {
+   "id": "quan-ca-phe",
+   "after": 9,
+   "place": "cafe",
+   "title": "Gọi đồ ở quán cà phê",
+   "who": "Anna",
+   "about": "phục vụ quán",
+   "intro": "Trời mưa, bạn vào quán cà phê nơi Anna làm thêm.",
+   "turns": [
+    {
+     "point": "quan-ca-phe-1",
+     "name": "möchten",
+     "rule": "ich möchte · du möchtest · er / sie möchte",
+     "say": "Hallo, Minh! Was möchtest du?",
+     "sayVi": "Chào Minh! Bạn muốn dùng gì?",
+     "before": "Hallo, Anna! ",
+     "right": "Ich möchte einen Kaffee",
+     "wrong": "Ich möchte ein Kaffee",
+     "after": ", bitte.",
+     "vi": "Chào Anna! Cho mình một cà phê.",
+     "recast": "Du möchtest einen Kaffee? Ja, gut!",
+     "phrases": [
+      [
+       "Ich möchte …",
+       "cho mình…, mình muốn…"
+      ],
+      [
+       "bitte",
+       "làm ơn"
+      ]
+     ]
+    },
+    {
+     "point": "quan-ca-phe-2",
+     "name": "mit / ohne",
+     "rule": "mit + danh từ · ohne + danh từ",
+     "say": "Mit Milch und Zucker?",
+     "sayVi": "Có sữa và đường không?",
+     "before": "",
+     "right": "Mit Milch, aber ohne Zucker",
+     "wrong": "Mit Milch, aber nicht Zucker",
+     "after": ", bitte.",
+     "vi": "Có sữa nhưng không đường nhé.",
+     "recast": "Mit Milch, aber ohne Zucker. Gut!",
+     "phrases": [
+      [
+       "mit Milch",
+       "có sữa"
+      ],
+      [
+       "ohne Zucker",
+       "không đường"
+      ]
+     ]
+    },
+    {
+     "point": "quan-ca-phe-3",
+     "name": "einen với danh từ der",
+     "rule": "der Kuchen → einen Kuchen",
+     "say": "Und möchtest du einen Kuchen?",
+     "sayVi": "Bạn có muốn bánh ngọt không?",
+     "before": "Ja, ",
+     "right": "einen Kuchen",
+     "wrong": "eine Kuchen",
+     "after": ", bitte. Ist er gut?",
+     "vi": "Có, cho mình một cái bánh. Bánh có ngon không?",
+     "recast": "Einen Kuchen? Ja! Er ist sehr gut.",
+     "phrases": [
+      [
+       "der Kuchen",
+       "bánh ngọt"
+      ],
+      [
+       "sehr gut",
+       "rất ngon, rất tốt"
+      ]
+     ]
+    },
+    {
+     "point": "quan-ca-phe-4",
+     "name": "Đồ uống đi với trinken",
+     "rule": "trinken + Akkusativ",
+     "say": "Ja, er ist sehr gut! Hier, bitte.",
+     "sayVi": "Có, ngon lắm! Của bạn đây.",
+     "before": "Danke! Und du? ",
+     "right": "Trinkst du einen Tee",
+     "wrong": "Trinkst du ein Tee",
+     "after": "?",
+     "vi": "Cảm ơn! Còn bạn? Bạn uống trà không?",
+     "recast": "Einen Tee? Ja, ich trinke Tee!",
+     "phrases": [
+      [
+       "Hier, bitte",
+       "của bạn đây"
+      ],
+      [
+       "trinken",
+       "uống"
+      ]
+     ]
+    },
+    {
+     "point": "quan-ca-phe-5",
+     "name": "Ist das …?",
+     "rule": "Ist das + ein / eine + danh từ?",
+     "say": "Ja, ich trinke Tee. Und hier ist ein Saft.",
+     "sayVi": "Có, mình uống trà. Còn đây là nước ép.",
+     "before": "",
+     "right": "Ist das dein Saft",
+     "wrong": "Ist das deine Saft",
+     "after": "?",
+     "vi": "Đó là nước ép của bạn à?",
+     "recast": "Ja, das ist mein Saft!",
+     "phrases": [
+      [
+       "dein Saft",
+       "nước ép của bạn"
+      ],
+      [
+       "hier",
+       "đây"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "Ich möchte …, bitte",
+     "use": "gọi đồ lịch sự",
+     "said": "Ich möchte einen Kaffee",
+     "more": "Ich möchte ein Wasser, bitte."
+    },
+    {
+     "form": "mit …, aber ohne …",
+     "use": "có cái này, không cái kia",
+     "said": "Mit Milch, aber ohne Zucker",
+     "more": "Einen Tee mit Zucker, aber ohne Milch, bitte."
+    },
+    {
+     "form": "Ist er / sie gut?",
+     "use": "hỏi món có ngon không",
+     "said": "Ist er gut",
+     "more": "Ist der Saft gut?"
+    }
+   ],
+   "end": "Ja! Der Saft ist gut. Danke, Minh!",
+   "endVi": "Ừ! Nước ép ngon lắm. Cảm ơn Minh!"
+  },
+  {
+   "id": "di-sieu-thi",
+   "after": 11,
+   "place": "supermarket",
+   "title": "Đi siêu thị cùng bạn",
+   "who": "Max",
+   "about": "bạn cùng nhà",
+   "intro": "Tối nay hai người tự nấu. Bạn và Max đi siêu thị.",
+   "turns": [
+    {
+     "point": "di-sieu-thi-1",
+     "name": "brauchen + Akkusativ",
+     "rule": "wir brauchen + einen / eine / ein",
+     "say": "Was brauchen wir?",
+     "sayVi": "Mình cần gì nhỉ?",
+     "before": "",
+     "right": "Wir brauchen Reis und Gemüse",
+     "wrong": "Wir brauchst Reis und Gemüse",
+     "after": ".",
+     "vi": "Mình cần gạo và rau.",
+     "recast": "Ja, wir brauchen Reis und Gemüse. Und Fleisch!",
+     "phrases": [
+      [
+       "Wir brauchen …",
+       "chúng ta cần…"
+      ],
+      [
+       "das Gemüse",
+       "rau"
+      ]
+     ]
+    },
+    {
+     "point": "di-sieu-thi-2",
+     "name": "Số nhiều",
+     "rule": "Tomate → Tomaten · Ei → Eier",
+     "say": "Und Tomaten?",
+     "sayVi": "Còn cà chua?",
+     "before": "Ja, ",
+     "right": "vier Tomaten",
+     "wrong": "vier Tomate",
+     "after": ". Und zwei Flaschen Wasser.",
+     "vi": "Ừ, bốn quả cà chua. Và hai chai nước.",
+     "recast": "Vier Tomaten und zwei Flaschen Wasser. Gut!",
+     "phrases": [
+      [
+       "vier Tomaten",
+       "bốn quả cà chua"
+      ],
+      [
+       "zwei Flaschen Wasser",
+       "hai chai nước"
+      ]
+     ]
+    },
+    {
+     "point": "di-sieu-thi-3",
+     "name": "Hỏi giá",
+     "rule": "Was kostet …? (một) · Was kosten …? (nhiều)",
+     "say": "Die Äpfel hier sind schön!",
+     "sayVi": "Táo ở đây đẹp quá!",
+     "before": "Ja! ",
+     "right": "Was kosten die Äpfel",
+     "wrong": "Was kostet die Äpfel",
+     "after": "?",
+     "vi": "Ừ! Táo bao nhiêu tiền?",
+     "recast": "Was kosten die Äpfel? Drei Euro!",
+     "phrases": [
+      [
+       "Was kosten …?",
+       "… bao nhiêu tiền?"
+      ],
+      [
+       "die Äpfel",
+       "táo"
+      ]
+     ]
+    },
+    {
+     "point": "di-sieu-thi-4",
+     "name": "keinen với danh từ der",
+     "rule": "der Käse → keinen Käse",
+     "say": "Drei Euro. Und der Käse? Er kostet fünf Euro.",
+     "sayVi": "Ba euro. Còn phô mai? Năm euro.",
+     "before": "Nein, ",
+     "right": "wir brauchen keinen Käse",
+     "wrong": "wir brauchen nicht Käse",
+     "after": ". Er ist zu teuer.",
+     "vi": "Không, mình không cần phô mai. Đắt quá.",
+     "recast": "Gut, wir brauchen keinen Käse.",
+     "phrases": [
+      [
+       "keinen Käse",
+       "không… phô mai"
+      ],
+      [
+       "zu teuer",
+       "đắt quá"
+      ]
+     ]
+    },
+    {
+     "point": "di-sieu-thi-5",
+     "name": "essen: du isst",
+     "rule": "ich esse · du isst · er / sie isst",
+     "say": "Und was möchtest du trinken?",
+     "sayVi": "Thế bạn muốn uống gì?",
+     "before": "Ich möchte Saft. Und ",
+     "right": "isst du Obst",
+     "wrong": "esst du Obst",
+     "after": "?",
+     "vi": "Mình muốn nước ép. Bạn có ăn hoa quả không?",
+     "recast": "Ja, ich esse viel Obst!",
+     "phrases": [
+      [
+       "Obst essen",
+       "ăn hoa quả"
+      ],
+      [
+       "viel",
+       "nhiều"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "Wir brauchen …",
+     "use": "nói cần mua gì",
+     "said": "Wir brauchen Reis und Gemüse",
+     "more": "Wir brauchen eine Lampe."
+    },
+    {
+     "form": "Was kostet / kosten …?",
+     "use": "hỏi giá",
+     "said": "Was kosten die Äpfel",
+     "more": "Was kostet die Uhr?"
+    },
+    {
+     "form": "Wir brauchen keinen / keine / kein …",
+     "use": "nói không cần",
+     "said": "wir brauchen keinen Käse",
+     "more": "Wir brauchen keine Milch."
+    }
+   ],
+   "end": "Gut! Wir kaufen die Äpfel. Sie sind lecker!",
+   "endVi": "Được! Mình mua táo nhé. Táo ngon lắm!"
+  },
+  {
+   "id": "hen-ca-phe",
+   "after": 14,
+   "place": "class",
+   "title": "Hẹn đi cà phê",
+   "who": "Anna",
+   "about": "bạn cùng lớp",
+   "intro": "Tan học, Anna muốn rủ bạn đi uống cà phê.",
+   "turns": [
+    {
+     "point": "hen-ca-phe-1",
+     "name": "Động từ đứng thứ 2",
+     "rule": "Heute + động từ + chủ ngữ",
+     "say": "Hallo, Minh! Hast du heute Zeit?",
+     "sayVi": "Chào Minh! Hôm nay bạn rảnh không?",
+     "before": "Nein, ",
+     "right": "heute lerne ich Deutsch",
+     "wrong": "heute ich lerne Deutsch",
+     "after": ".",
+     "vi": "Không, hôm nay mình học tiếng Đức.",
+     "recast": "Ah, heute lernst du Deutsch. Gut!",
+     "phrases": [
+      [
+       "Hast du Zeit?",
+       "bạn rảnh không"
+      ],
+      [
+       "heute",
+       "hôm nay"
+      ]
+     ]
+    },
+    {
+     "point": "hen-ca-phe-2",
+     "name": "am + ngày trong tuần",
+     "rule": "am Montag · am Samstag",
+     "say": "Und am Freitag?",
+     "sayVi": "Còn thứ sáu?",
+     "before": "Am Freitag habe ich Kurs. ",
+     "right": "Am Samstag",
+     "wrong": "In Samstag",
+     "after": " habe ich Zeit.",
+     "vi": "Thứ sáu mình có lớp. Thứ bảy mình rảnh.",
+     "recast": "Am Samstag? Ja, am Samstag habe ich Zeit!",
+     "phrases": [
+      [
+       "am Samstag",
+       "vào thứ bảy"
+      ],
+      [
+       "Zeit haben",
+       "rảnh, có thời gian"
+      ]
+     ]
+    },
+    {
+     "point": "hen-ca-phe-3",
+     "name": "um + giờ",
+     "rule": "um drei Uhr · um halb vier",
+     "say": "Gut! Wann?",
+     "sayVi": "Hay! Mấy giờ?",
+     "before": "",
+     "right": "Um halb vier",
+     "wrong": "Am halb vier",
+     "after": "? Trinken wir einen Kaffee!",
+     "vi": "Ba rưỡi nhé? Mình uống cà phê đi!",
+     "recast": "Um halb vier? Ja, gut!",
+     "phrases": [
+      [
+       "um halb vier",
+       "lúc ba rưỡi"
+      ],
+      [
+       "Trinken wir …!",
+       "mình uống… đi!"
+      ]
+     ]
+    },
+    {
+     "point": "hen-ca-phe-4",
+     "name": "halb = rưỡi (tính lùi)",
+     "rule": "halb vier = 3 giờ 30",
+     "say": "Halb vier ist vier Uhr?",
+     "sayVi": "Halb vier là bốn giờ à?",
+     "before": "Nein! ",
+     "right": "Halb vier ist drei Uhr dreißig",
+     "wrong": "Halb vier ist vier Uhr dreißig",
+     "after": ".",
+     "vi": "Không! Halb vier là ba giờ ba mươi.",
+     "recast": "Ah, halb vier ist drei Uhr dreißig. Danke!",
+     "phrases": [
+      [
+       "halb vier",
+       "ba rưỡi"
+      ],
+      [
+       "drei Uhr dreißig",
+       "ba giờ ba mươi"
+      ]
+     ]
+    },
+    {
+     "point": "hen-ca-phe-5",
+     "name": "Wie findest du …?",
+     "rule": "finden + Akkusativ + tính từ",
+     "say": "Danke! Möchtest du Kaffee oder Tee?",
+     "sayVi": "Cảm ơn! Bạn muốn cà phê hay trà?",
+     "before": "Kaffee! ",
+     "right": "Ich finde den Kaffee hier sehr gut",
+     "wrong": "Ich finde der Kaffee hier sehr gut",
+     "after": ".",
+     "vi": "Cà phê! Mình thấy cà phê ở đây rất ngon.",
+     "recast": "Du findest den Kaffee gut? Schön!",
+     "phrases": [
+      [
+       "Ich finde … gut",
+       "mình thấy… ngon / hay"
+      ],
+      [
+       "sehr gut",
+       "rất ngon"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "Am … habe ich Zeit",
+     "use": "nói hôm nào rảnh",
+     "said": "Am Samstag habe ich Zeit",
+     "more": "Am Mittwoch habe ich Zeit."
+    },
+    {
+     "form": "Trinken wir …!",
+     "use": "rủ bạn",
+     "said": "Trinken wir einen Kaffee",
+     "more": "Trinken wir einen Tee!"
+    },
+    {
+     "form": "Ich finde … + tính từ",
+     "use": "nêu ý kiến",
+     "said": "Ich finde den Kaffee hier sehr gut",
+     "more": "Ich finde die Jacke schön."
+    }
+   ],
+   "end": "Gut! Am Samstag um halb vier! Tschüss!",
+   "endVi": "Chốt nhé! Thứ bảy ba rưỡi! Tạm biệt!"
+  },
+  {
+   "id": "so-thich",
+   "after": 17,
+   "place": "park",
+   "title": "Nói về sở thích",
+   "who": "Max",
+   "about": "bạn thân",
+   "intro": "Chủ nhật, bạn và Max ngồi trong công viên.",
+   "turns": [
+    {
+     "point": "so-thich-1",
+     "name": "gern",
+     "rule": "động từ + gern = thích làm gì",
+     "say": "Was ist dein Hobby, Minh?",
+     "sayVi": "Sở thích của bạn là gì, Minh?",
+     "before": "",
+     "right": "Ich spiele gern Fußball",
+     "wrong": "Ich gern spiele Fußball",
+     "after": ". Und du?",
+     "vi": "Mình thích đá bóng. Còn bạn?",
+     "recast": "Du spielst gern Fußball? Ich auch!",
+     "phrases": [
+      [
+       "Fußball spielen",
+       "đá bóng"
+      ],
+      [
+       "gern",
+       "thích (làm gì)"
+      ]
+     ]
+    },
+    {
+     "point": "so-thich-2",
+     "name": "können: ich kann",
+     "rule": "können + … + động từ nguyên thể ở cuối",
+     "say": "Ich auch! Und ich schwimme gern. Kannst du schwimmen?",
+     "sayVi": "Mình cũng thế! Mình còn thích bơi. Bạn biết bơi không?",
+     "before": "Ja, aber ",
+     "right": "ich kann nicht schnell schwimmen",
+     "wrong": "ich kann nicht schwimmen schnell",
+     "after": ".",
+     "vi": "Có, nhưng mình không bơi nhanh được.",
+     "recast": "Du kannst nicht schnell schwimmen? Ich auch nicht!",
+     "phrases": [
+      [
+       "schnell",
+       "nhanh"
+      ],
+      [
+       "schwimmen",
+       "bơi"
+      ]
+     ]
+    },
+    {
+     "point": "so-thich-3",
+     "name": "mir helfen",
+     "rule": "Kannst du mir helfen?",
+     "say": "Ich schwimme viel. Ich kann auch gut kochen!",
+     "sayVi": "Mình bơi nhiều lắm. Mình nấu ăn cũng giỏi!",
+     "before": "Schön! ",
+     "right": "Kannst du mir helfen",
+     "wrong": "Kannst du mich helfen",
+     "after": "? Ich kann nicht kochen.",
+     "vi": "Hay quá! Bạn giúp mình được không? Mình không biết nấu ăn.",
+     "recast": "Ja, ich kann helfen! Gern!",
+     "phrases": [
+      [
+       "Kannst du mir helfen?",
+       "bạn giúp mình được không?"
+      ],
+      [
+       "kochen",
+       "nấu ăn"
+      ]
+     ]
+    },
+    {
+     "point": "so-thich-4",
+     "name": "Động từ tách",
+     "rule": "einkaufen: wir kaufen … ein",
+     "say": "Ja, gern! Wann hast du Zeit?",
+     "sayVi": "Được chứ! Khi nào bạn rảnh?",
+     "before": "Heute! ",
+     "right": "Wir kaufen jetzt ein",
+     "wrong": "Wir einkaufen jetzt",
+     "after": ", und dann kochen wir.",
+     "vi": "Hôm nay! Bây giờ mình đi mua đồ, rồi mình nấu.",
+     "recast": "Gut, wir kaufen jetzt ein!",
+     "phrases": [
+      [
+       "einkaufen",
+       "đi mua sắm"
+      ],
+      [
+       "dann",
+       "rồi, sau đó"
+      ]
+     ]
+    },
+    {
+     "point": "so-thich-5",
+     "name": "e → i, a → ä",
+     "rule": "ich lese · du liest · er / sie liest",
+     "say": "Gut! Und am Abend hören wir Musik.",
+     "sayVi": "Hay! Tối thì mình nghe nhạc.",
+     "before": "Ja! Und ",
+     "right": "was liest du gern",
+     "wrong": "was lest du gern",
+     "after": "?",
+     "vi": "Ừ! Thế bạn thích đọc gì?",
+     "recast": "Was lese ich gern? Ich lese gern Bücher!",
+     "phrases": [
+      [
+       "Musik hören",
+       "nghe nhạc"
+      ],
+      [
+       "lesen",
+       "đọc"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "Ich + động từ + gern",
+     "use": "nói sở thích",
+     "said": "Ich spiele gern Fußball",
+     "more": "Ich koche gern."
+    },
+    {
+     "form": "Ich kann (nicht) … + động từ",
+     "use": "nói biết, không biết làm gì",
+     "said": "Ich kann nicht kochen",
+     "more": "Ich kann gut tanzen."
+    },
+    {
+     "form": "Kannst du mir helfen?",
+     "use": "nhờ giúp",
+     "said": "Kannst du mir helfen",
+     "more": "Kannst du mir bitte helfen?"
+    }
+   ],
+   "end": "Ich lese nicht gern. Ich höre gern Musik!",
+   "endVi": "Mình không thích đọc. Mình thích nghe nhạc!"
+  },
+  {
+   "id": "hoi-duong",
+   "after": 20,
+   "place": "park",
+   "title": "Hỏi đường đến nhà ga",
+   "who": "Frau Berg",
+   "about": "người đi đường",
+   "intro": "Bạn ở một thành phố lạ và cần tới nhà ga. Bà Berg đang ngồi trong công viên.",
+   "turns": [
+    {
+     "point": "hoi-duong-1",
+     "name": "Wie komme ich zu …?",
+     "rule": "zum (der, das) · zur (die)",
+     "say": "Guten Tag! Suchen Sie etwas?",
+     "sayVi": "Xin chào! Anh tìm gì à?",
+     "before": "Ja, entschuldigung. ",
+     "right": "Wie komme ich zum Bahnhof",
+     "wrong": "Wie komme ich zur Bahnhof",
+     "after": "?",
+     "vi": "Vâng, xin lỗi. Đến nhà ga đi thế nào ạ?",
+     "recast": "Zum Bahnhof? Gehen Sie geradeaus!",
+     "phrases": [
+      [
+       "Wie komme ich zum …?",
+       "đến… đi thế nào?"
+      ],
+      [
+       "der Bahnhof",
+       "nhà ga"
+      ]
+     ]
+    },
+    {
+     "point": "hoi-duong-2",
+     "name": "Câu lệnh lịch sự",
+     "rule": "Động từ + Sie + …!",
+     "say": "Gehen Sie geradeaus und dann nach links.",
+     "sayVi": "Anh đi thẳng rồi rẽ trái.",
+     "before": "",
+     "right": "Können Sie bitte langsam sprechen",
+     "wrong": "Können Sie bitte sprechen langsam",
+     "after": "?",
+     "vi": "Bà nói chậm giúp tôi được không ạ?",
+     "recast": "Langsam sprechen? Ja! Geradeaus und dann links.",
+     "phrases": [
+      [
+       "geradeaus",
+       "đi thẳng"
+      ],
+      [
+       "nach links",
+       "rẽ trái"
+      ]
+     ]
+    },
+    {
+     "point": "hoi-duong-3",
+     "name": "neben + Dativ",
+     "rule": "neben der Bank · neben dem Hotel",
+     "say": "Ja, gern! Geradeaus, dann links. Hier gibt es eine Bank.",
+     "sayVi": "Được chứ! Đi thẳng, rồi rẽ trái. Ở đó có một ngân hàng.",
+     "before": "Ah! ",
+     "right": "Ist der Bahnhof neben der Bank",
+     "wrong": "Ist der Bahnhof neben die Bank",
+     "after": "?",
+     "vi": "À! Nhà ga ở cạnh ngân hàng ạ?",
+     "recast": "Ja, der Bahnhof ist neben der Bank.",
+     "phrases": [
+      [
+       "neben der Bank",
+       "cạnh ngân hàng"
+      ],
+      [
+       "die Bank",
+       "ngân hàng"
+      ]
+     ]
+    },
+    {
+     "point": "hoi-duong-4",
+     "name": "weit",
+     "rule": "Ist es weit?",
+     "say": "Ja, neben der Bank.",
+     "sayVi": "Đúng, cạnh ngân hàng.",
+     "before": "",
+     "right": "Ist es weit",
+     "wrong": "Ist das es weit",
+     "after": "? Ich habe nicht viel Zeit.",
+     "vi": "Có xa không ạ? Tôi không có nhiều thời gian.",
+     "recast": "Ist es weit? Nein, nur zehn Minuten.",
+     "phrases": [
+      [
+       "Ist es weit?",
+       "có xa không"
+      ],
+      [
+       "viel Zeit",
+       "nhiều thời gian"
+      ]
+     ]
+    },
+    {
+     "point": "hoi-duong-5",
+     "name": "es gibt + Akkusativ",
+     "rule": "es gibt einen / eine / ein",
+     "say": "Nein, nur zehn Minuten.",
+     "sayVi": "Không, chỉ mười phút thôi.",
+     "before": "Gut! Und ",
+     "right": "gibt es hier eine Apotheke",
+     "wrong": "ist es hier eine Apotheke",
+     "after": "?",
+     "vi": "Tốt quá! Ở đây có hiệu thuốc không ạ?",
+     "recast": "Eine Apotheke? Ja, es gibt eine Apotheke neben dem Hotel.",
+     "phrases": [
+      [
+       "Gibt es hier …?",
+       "ở đây có… không?"
+      ],
+      [
+       "die Apotheke",
+       "hiệu thuốc"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "Wie komme ich zum / zur …?",
+     "use": "hỏi đường",
+     "said": "Wie komme ich zum Bahnhof",
+     "more": "Wie komme ich zur Apotheke?"
+    },
+    {
+     "form": "Gibt es hier …?",
+     "use": "hỏi quanh đây có gì",
+     "said": "gibt es hier eine Apotheke",
+     "more": "Gibt es hier ein Hotel?"
+    },
+    {
+     "form": "Können Sie bitte langsam sprechen?",
+     "use": "khi nghe không kịp",
+     "said": "Können Sie bitte langsam sprechen",
+     "more": "Können Sie mir bitte helfen?"
+    }
+   ],
+   "end": "Ja, neben dem Hotel. Tschüss!",
+   "endVi": "Có, cạnh khách sạn. Chào anh nhé!"
+  },
+  {
+   "id": "sinh-nhat",
+   "after": 23,
+   "place": "home",
+   "title": "Rủ nhau dự sinh nhật",
+   "who": "Anna",
+   "about": "bạn thân",
+   "intro": "Anna gọi bạn sang nhà và khoe sắp đến sinh nhật.",
+   "turns": [
+    {
+     "point": "sinh-nhat-1",
+     "name": "im + tháng, am + ngày",
+     "rule": "im Mai · am Samstag",
+     "say": "Minh, ich habe am Samstag Geburtstag!",
+     "sayVi": "Minh ơi, thứ bảy là sinh nhật mình!",
+     "before": "Schön! Ich habe ",
+     "right": "im Juli",
+     "wrong": "am Juli",
+     "after": " Geburtstag. Feierst du?",
+     "vi": "Hay quá! Sinh nhật mình vào tháng bảy. Bạn có tổ chức không?",
+     "recast": "Im Juli? Im Sommer! Ja, ich feiere am Samstag.",
+     "phrases": [
+      [
+       "Geburtstag haben",
+       "có sinh nhật"
+      ],
+      [
+       "feiern",
+       "ăn mừng, tổ chức"
+      ]
+     ]
+    },
+    {
+     "point": "sinh-nhat-2",
+     "name": "Động từ tách: einladen",
+     "rule": "ich lade dich ein",
+     "say": "Ja, ich lade dich ein! Die Party ist um sieben Uhr.",
+     "sayVi": "Có, mình mời bạn đấy! Tiệc lúc bảy giờ.",
+     "before": "Danke, ",
+     "right": "ich komme gern",
+     "wrong": "ich gern komme",
+     "after": "! Kommt Max auch?",
+     "vi": "Cảm ơn, mình đến chứ! Max có đến không?",
+     "recast": "Du kommst? Schön! Ja, Max kommt auch.",
+     "phrases": [
+      [
+       "Ich komme gern",
+       "mình rất vui được đến"
+      ],
+      [
+       "einladen",
+       "mời"
+      ]
+     ]
+    },
+    {
+     "point": "sinh-nhat-3",
+     "name": "mit + Dativ",
+     "rule": "mit dem Bus · mit der U-Bahn",
+     "say": "Ja, Max kommt auch. Wie kommst du?",
+     "sayVi": "Có, Max cũng đến. Bạn đến bằng gì?",
+     "before": "",
+     "right": "Mit der U-Bahn",
+     "wrong": "Mit die U-Bahn",
+     "after": ". Der Bus ist nicht pünktlich.",
+     "vi": "Bằng tàu điện ngầm. Xe buýt không đúng giờ.",
+     "recast": "Mit der U-Bahn? Gut, sie ist pünktlich.",
+     "phrases": [
+      [
+       "mit der U-Bahn",
+       "bằng tàu điện ngầm"
+      ],
+      [
+       "pünktlich",
+       "đúng giờ"
+      ]
+     ]
+    },
+    {
+     "point": "sinh-nhat-4",
+     "name": "für + Akkusativ",
+     "rule": "für mich · für dich",
+     "say": "Gut! Ich brauche Kuchen und Saft.",
+     "sayVi": "Tốt! Mình cần bánh và nước ép.",
+     "before": "Ich kaufe ",
+     "right": "einen Kuchen für dich",
+     "wrong": "einen Kuchen für du",
+     "after": "!",
+     "vi": "Mình mua bánh cho bạn!",
+     "recast": "Einen Kuchen für mich? Danke, Minh!",
+     "phrases": [
+      [
+       "für dich",
+       "cho bạn"
+      ],
+      [
+       "der Kuchen",
+       "bánh ngọt"
+      ]
+     ]
+    },
+    {
+     "point": "sinh-nhat-5",
+     "name": "es + thời tiết",
+     "rule": "es regnet · es ist warm",
+     "say": "Danke! Wir feiern im Garten.",
+     "sayVi": "Cảm ơn! Mình tổ chức ngoài vườn.",
+     "before": "Schön! ",
+     "right": "Ist es am Samstag warm",
+     "wrong": "Ist er am Samstag warm",
+     "after": "?",
+     "vi": "Hay quá! Thứ bảy trời có ấm không?",
+     "recast": "Ja, am Samstag ist es warm.",
+     "phrases": [
+      [
+       "Es ist warm",
+       "trời ấm"
+      ],
+      [
+       "im Garten",
+       "trong vườn"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "Ich komme gern",
+     "use": "nhận lời mời",
+     "said": "ich komme gern",
+     "more": "Ja, ich komme gern am Sonntag."
+    },
+    {
+     "form": "mit dem / der …",
+     "use": "nói đi bằng gì",
+     "said": "Mit der U-Bahn",
+     "more": "Ich komme mit dem Fahrrad."
+    },
+    {
+     "form": "… für dich",
+     "use": "nói làm gì cho ai",
+     "said": "Ich kaufe einen Kuchen für dich",
+     "more": "Das Geschenk ist für dich."
+    }
+   ],
+   "end": "Ja, und es regnet nicht! Tschüss, Minh!",
+   "endVi": "Ấm, và không mưa đâu! Chào Minh nhé!"
+  },
+  {
+   "id": "kham-benh",
+   "after": 24,
+   "place": "clinic",
+   "title": "Đi khám bệnh",
+   "who": "Herr Berg",
+   "about": "bác sĩ",
+   "intro": "Bạn thấy khó chịu từ hôm thứ hai nên đi khám. Bác sĩ là ông Berg.",
+   "turns": [
+    {
+     "point": "kham-benh-1",
+     "name": "… tut weh",
+     "rule": "mein Kopf tut weh (một) · meine Beine tun weh (nhiều)",
+     "say": "Guten Tag! Was haben Sie?",
+     "sayVi": "Xin chào! Anh bị sao?",
+     "before": "Guten Tag! ",
+     "right": "Mein Hals tut weh",
+     "wrong": "Mein Hals tue weh",
+     "after": ". Und ich bin müde.",
+     "vi": "Xin chào bác sĩ! Tôi đau họng. Và tôi mệt.",
+     "recast": "Der Hals tut weh? Und Sie sind müde? Gut.",
+     "phrases": [
+      [
+       "Mein Hals tut weh",
+       "tôi đau họng"
+      ],
+      [
+       "müde",
+       "mệt"
+      ]
+     ]
+    },
+    {
+     "point": "kham-benh-2",
+     "name": "seit + thời điểm",
+     "rule": "seit Montag = từ thứ hai tới nay",
+     "say": "Seit wann sind Sie krank?",
+     "sayVi": "Anh ốm từ khi nào?",
+     "before": "",
+     "right": "Seit Montag",
+     "wrong": "Um Montag",
+     "after": ". Ich habe auch Fieber.",
+     "vi": "Từ thứ hai ạ. Tôi cũng bị sốt nữa.",
+     "recast": "Seit Montag? Und Sie haben Fieber?",
+     "phrases": [
+      [
+       "seit Montag",
+       "từ thứ hai"
+      ],
+      [
+       "Fieber haben",
+       "bị sốt"
+      ]
+     ]
+    },
+    {
+     "point": "kham-benh-3",
+     "name": "müssen",
+     "rule": "ich muss + … + động từ nguyên thể",
+     "say": "Sie müssen im Bett bleiben.",
+     "sayVi": "Anh phải nằm nghỉ trên giường.",
+     "before": "",
+     "right": "Muss ich ein Medikament nehmen",
+     "wrong": "Muss ich nehmen ein Medikament",
+     "after": "?",
+     "vi": "Tôi có phải uống thuốc không ạ?",
+     "recast": "Ja, Sie müssen ein Medikament nehmen.",
+     "phrases": [
+      [
+       "im Bett bleiben",
+       "nằm nghỉ"
+      ],
+      [
+       "ein Medikament nehmen",
+       "uống thuốc"
+      ]
+     ]
+    },
+    {
+     "point": "kham-benh-4",
+     "name": "können + động từ ở cuối",
+     "rule": "Kann ich … trinken / essen?",
+     "say": "Ja, nehmen Sie das Medikament am Morgen und am Abend.",
+     "sayVi": "Có, anh uống thuốc vào buổi sáng và buổi tối.",
+     "before": "Gut. ",
+     "right": "Kann ich Kaffee trinken",
+     "wrong": "Kann ich trinke Kaffee",
+     "after": "?",
+     "vi": "Vâng. Tôi uống cà phê được không ạ?",
+     "recast": "Kaffee trinken? Nein! Trinken Sie Tee.",
+     "phrases": [
+      [
+       "am Morgen und am Abend",
+       "sáng và tối"
+      ],
+      [
+       "Kaffee trinken",
+       "uống cà phê"
+      ]
+     ]
+    },
+    {
+     "point": "kham-benh-5",
+     "name": "nicht + động từ nguyên thể",
+     "rule": "ich kann nicht arbeiten",
+     "say": "Nein, trinken Sie viel Wasser und Tee.",
+     "sayVi": "Không, anh uống nhiều nước và trà nhé.",
+     "before": "Und die Arbeit? ",
+     "right": "Ich kann nicht arbeiten",
+     "wrong": "Ich nicht kann arbeiten",
+     "after": ", ich bin zu müde.",
+     "vi": "Còn công việc ạ? Tôi không làm việc được, tôi mệt quá.",
+     "recast": "Nein, Sie können nicht arbeiten. Bleiben Sie im Bett!",
+     "phrases": [
+      [
+       "arbeiten",
+       "làm việc"
+      ],
+      [
+       "zu müde",
+       "mệt quá"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "Mein / Meine … tut weh",
+     "use": "nói chỗ đau",
+     "said": "Mein Hals tut weh",
+     "more": "Mein Kopf tut weh."
+    },
+    {
+     "form": "seit …",
+     "use": "nói kéo dài từ khi nào",
+     "said": "Seit Montag",
+     "more": "Ich lerne seit Januar Deutsch."
+    },
+    {
+     "form": "Muss ich …?",
+     "use": "hỏi có phải làm gì không",
+     "said": "Muss ich ein Medikament nehmen",
+     "more": "Muss ich heute arbeiten?"
+    }
+   ],
+   "end": "Nein, bleiben Sie im Bett! Alles Gute!",
+   "endVi": "Không, anh cứ nằm nghỉ! Chúc mau khỏe!"
+  },
+  {
+   "id": "nha-hang",
+   "after": 26,
+   "place": "cafe",
+   "title": "Ăn tối ở nhà hàng",
+   "who": "Anna",
+   "about": "phục vụ nhà hàng",
+   "intro": "Bạn đi ăn tối một mình. Anna làm phục vụ ở đây.",
+   "turns": [
+    {
+     "point": "nha-hang-1",
+     "name": "Ich hätte gern …",
+     "rule": "lịch sự hơn Ich möchte",
+     "say": "Guten Abend! Hier ist die Speisekarte. Was möchten Sie?",
+     "sayVi": "Xin chào! Thực đơn đây ạ. Anh muốn dùng gì?",
+     "before": "Guten Abend! ",
+     "right": "Ich hätte gern eine Suppe",
+     "wrong": "Ich hätte gern einen Suppe",
+     "after": ", bitte.",
+     "vi": "Xin chào! Cho tôi một bát súp.",
+     "recast": "Eine Suppe? Gern!",
+     "phrases": [
+      [
+       "Ich hätte gern …",
+       "cho tôi… (lịch sự)"
+      ],
+      [
+       "die Suppe",
+       "súp"
+      ]
+     ]
+    },
+    {
+     "point": "nha-hang-2",
+     "name": "Ich nehme …",
+     "rule": "nehmen: ich nehme · du nimmst · Sie nehmen",
+     "say": "Gern! Und dann? Das Hähnchen ist sehr lecker.",
+     "sayVi": "Vâng! Sau đó thì sao ạ? Món gà ngon lắm.",
+     "before": "Gut, ",
+     "right": "ich nehme das Hähnchen",
+     "wrong": "ich nimmt das Hähnchen",
+     "after": " mit Reis.",
+     "vi": "Được, tôi lấy món gà với cơm.",
+     "recast": "Sie nehmen das Hähnchen mit Reis. Gut!",
+     "phrases": [
+      [
+       "Ich nehme …",
+       "tôi lấy món…"
+      ],
+      [
+       "mit Reis",
+       "với cơm"
+      ]
+     ]
+    },
+    {
+     "point": "nha-hang-3",
+     "name": "Durst haben",
+     "rule": "Ich habe Hunger / Durst",
+     "say": "Und was trinken Sie?",
+     "sayVi": "Anh uống gì ạ?",
+     "before": "",
+     "right": "Ich habe Durst",
+     "wrong": "Ich bin Durst",
+     "after": ". Ein Wasser und einen Saft, bitte.",
+     "vi": "Tôi khát lắm. Cho tôi một nước lọc và một nước ép.",
+     "recast": "Sie haben Durst? Ein Wasser und einen Saft!",
+     "phrases": [
+      [
+       "Durst haben",
+       "khát"
+      ],
+      [
+       "was trinken Sie",
+       "anh uống gì"
+      ]
+     ]
+    },
+    {
+     "point": "nha-hang-4",
+     "name": "weil + động từ ở cuối",
+     "rule": "…, weil ich Hunger habe",
+     "say": "Hier, bitte! Ist das Essen gut?",
+     "sayVi": "Của anh đây! Đồ ăn có ngon không ạ?",
+     "before": "Ja, sehr lecker! Ich esse viel, ",
+     "right": "weil ich Hunger habe",
+     "wrong": "weil ich habe Hunger",
+     "after": ".",
+     "vi": "Có, ngon lắm! Tôi ăn nhiều vì tôi đói.",
+     "recast": "Ja, weil Sie Hunger haben! Schön!",
+     "phrases": [
+      [
+       "weil",
+       "bởi vì"
+      ],
+      [
+       "Hunger haben",
+       "đói"
+      ]
+     ]
+    },
+    {
+     "point": "nha-hang-5",
+     "name": "Trả tiền",
+     "rule": "bezahlen · zusammen / getrennt · mit Karte",
+     "say": "Schön! Möchten Sie noch einen Kaffee?",
+     "sayVi": "Hay quá! Anh dùng thêm cà phê không ạ?",
+     "before": "Nein, danke. ",
+     "right": "Ich möchte bezahlen",
+     "wrong": "Ich möchte bezahle",
+     "after": ", bitte. Mit Karte.",
+     "vi": "Không, cảm ơn. Cho tôi tính tiền. Trả bằng thẻ.",
+     "recast": "Sie möchten bezahlen? Ja, mit Karte, gern!",
+     "phrases": [
+      [
+       "bezahlen",
+       "trả tiền"
+      ],
+      [
+       "mit Karte",
+       "bằng thẻ"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "Ich hätte gern …",
+     "use": "gọi món rất lịch sự",
+     "said": "Ich hätte gern eine Suppe",
+     "more": "Ich hätte gern ein Wasser."
+    },
+    {
+     "form": "…, weil ich …",
+     "use": "nêu lý do",
+     "said": "weil ich Hunger habe",
+     "more": "Ich bleibe im Bett, weil ich krank bin."
+    },
+    {
+     "form": "Ich möchte bezahlen",
+     "use": "gọi tính tiền",
+     "said": "Ich möchte bezahlen",
+     "more": "Wir möchten bezahlen, bitte."
+    }
+   ],
+   "end": "Zwanzig Euro, bitte. Vielen Dank!",
+   "endVi": "Hai mươi euro ạ. Cảm ơn anh nhiều!"
+  },
+  {
+   "id": "ke-hoach-du-lich",
+   "after": 28,
+   "place": "home",
+   "title": "Lên kế hoạch đi chơi",
+   "who": "Max",
+   "about": "bạn thân",
+   "intro": "Hè sắp đến. Bạn và Max ngồi ở nhà bàn xem đi đâu.",
+   "turns": [
+    {
+     "point": "ke-hoach-du-lich-1",
+     "name": "nach + nước, thành phố · ans Meer · in die Berge",
+     "rule": "trả lời cho wohin?",
+     "say": "Wohin reisen wir im Sommer?",
+     "sayVi": "Hè này mình đi đâu?",
+     "before": "",
+     "right": "Ans Meer",
+     "wrong": "Im Meer",
+     "after": "! Ich schwimme gern.",
+     "vi": "Ra biển! Mình thích bơi.",
+     "recast": "Ans Meer? Ja, schön!",
+     "phrases": [
+      [
+       "ans Meer",
+       "ra biển"
+      ],
+      [
+       "wohin",
+       "đi đâu"
+      ]
+     ]
+    },
+    {
+     "point": "ke-hoach-du-lich-2",
+     "name": "So sánh hơn",
+     "rule": "-er + als: billiger als · schneller als",
+     "say": "Schön! Fliegen wir oder fahren wir mit dem Zug?",
+     "sayVi": "Hay! Mình đi máy bay hay tàu hỏa?",
+     "before": "Mit dem Zug. ",
+     "right": "Der Zug ist billiger als das Flugzeug",
+     "wrong": "Der Zug ist billig als das Flugzeug",
+     "after": ".",
+     "vi": "Đi tàu. Tàu rẻ hơn máy bay.",
+     "recast": "Ja, der Zug ist billiger als das Flugzeug.",
+     "phrases": [
+      [
+       "billiger als",
+       "rẻ hơn"
+      ],
+      [
+       "das Flugzeug",
+       "máy bay"
+      ]
+     ]
+    },
+    {
+     "point": "ke-hoach-du-lich-3",
+     "name": "lieber",
+     "rule": "lieber = thích hơn",
+     "say": "Ja, aber das Flugzeug ist schneller.",
+     "sayVi": "Ừ, nhưng máy bay nhanh hơn.",
+     "before": "Wir haben Zeit! ",
+     "right": "Ich fahre lieber mit dem Zug",
+     "wrong": "Ich lieber fahre mit dem Zug",
+     "after": ".",
+     "vi": "Mình có thời gian mà! Mình thích đi tàu hơn.",
+     "recast": "Du fährst lieber mit dem Zug? Gut!",
+     "phrases": [
+      [
+       "lieber",
+       "thích… hơn"
+      ],
+      [
+       "Wir haben Zeit",
+       "mình có thời gian"
+      ]
+     ]
+    },
+    {
+     "point": "ke-hoach-du-lich-4",
+     "name": "können + wir",
+     "rule": "Können wir …? = mình… được không?",
+     "say": "Gut, mit dem Zug! Und das Hotel?",
+     "sayVi": "Được, đi tàu! Còn khách sạn?",
+     "before": "",
+     "right": "Wir brauchen ein Zimmer",
+     "wrong": "Wir brauchen einen Zimmer",
+     "after": " mit Balkon. Ich rufe das Hotel an.",
+     "vi": "Mình cần một phòng có ban công. Mình sẽ gọi khách sạn.",
+     "recast": "Ja, wir brauchen ein Zimmer mit Balkon!",
+     "phrases": [
+      [
+       "ein Zimmer mit Balkon",
+       "phòng có ban công"
+      ],
+      [
+       "anrufen",
+       "gọi điện"
+      ]
+     ]
+    },
+    {
+     "point": "ke-hoach-du-lich-5",
+     "name": "vergessen: du vergisst",
+     "rule": "ich vergesse · du vergisst",
+     "say": "Gut! Und ich kaufe die Tickets.",
+     "sayVi": "Được! Còn mình mua vé.",
+     "before": "Schön! Und ",
+     "right": "du vergisst den Koffer nicht",
+     "wrong": "du vergesst den Koffer nicht",
+     "after": "!",
+     "vi": "Hay quá! Và bạn không được quên vali đâu đấy!",
+     "recast": "Nein, ich vergesse den Koffer nicht!",
+     "phrases": [
+      [
+       "der Koffer",
+       "vali"
+      ],
+      [
+       "die Tickets",
+       "vé"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "… ist + tính từ -er + als …",
+     "use": "so sánh",
+     "said": "Der Zug ist billiger als das Flugzeug",
+     "more": "Das Auto ist schneller als der Bus."
+    },
+    {
+     "form": "Ich … lieber …",
+     "use": "nói mình thích cái nào hơn",
+     "said": "Ich fahre lieber mit dem Zug",
+     "more": "Ich trinke lieber Tee."
+    },
+    {
+     "form": "Wir brauchen …",
+     "use": "nói cần gì",
+     "said": "Wir brauchen ein Zimmer",
+     "more": "Wir brauchen zwei Tickets."
+    }
+   ],
+   "end": "Nein! Und der Pass ist auch wichtig!",
+   "endVi": "Không quên đâu! Hộ chiếu cũng quan trọng nhé!"
+  },
+  {
+   "id": "cuoi-tuan",
+   "after": 30,
+   "place": "park",
+   "title": "Kể chuyện cuối tuần",
+   "who": "Anna",
+   "about": "bạn thân",
+   "intro": "Chiều thứ hai, bạn và Anna ngồi ở công viên kể chuyện cuối tuần.",
+   "turns": [
+    {
+     "point": "cuoi-tuan-1",
+     "name": "Perfekt với haben",
+     "rule": "haben + … + ge-…-t / ge-…-en ở cuối",
+     "say": "Hallo, Minh! Was hast du am Wochenende gemacht?",
+     "sayVi": "Chào Minh! Cuối tuần bạn làm gì?",
+     "before": "Am Samstag ",
+     "right": "habe ich mein Zimmer aufgeräumt",
+     "wrong": "habe ich aufgeräumt mein Zimmer",
+     "after": ".",
+     "vi": "Thứ bảy mình dọn phòng.",
+     "recast": "Du hast dein Zimmer aufgeräumt? Gut!",
+     "phrases": [
+      [
+       "am Wochenende",
+       "vào cuối tuần"
+      ],
+      [
+       "das Zimmer aufräumen",
+       "dọn phòng"
+      ]
+     ]
+    },
+    {
+     "point": "cuoi-tuan-2",
+     "name": "Perfekt với sein",
+     "rule": "gehen, fahren, kommen: ich bin gegangen / gefahren",
+     "say": "Und am Sonntag?",
+     "sayVi": "Còn chủ nhật?",
+     "before": "Am Sonntag ",
+     "right": "bin ich ins Museum gegangen",
+     "wrong": "habe ich ins Museum gegangen",
+     "after": ".",
+     "vi": "Chủ nhật mình đi bảo tàng.",
+     "recast": "Ah, du bist ins Museum gegangen! Schön!",
+     "phrases": [
+      [
+       "ins Museum gehen",
+       "đi bảo tàng"
+      ],
+      [
+       "am Sonntag",
+       "vào chủ nhật"
+      ]
+     ]
+    },
+    {
+     "point": "cuoi-tuan-3",
+     "name": "war = đã là, đã ở",
+     "rule": "ich war · du warst · es war",
+     "say": "Ins Museum? Wie war es?",
+     "sayVi": "Bảo tàng à? Thế nào?",
+     "before": "",
+     "right": "Es war sehr interessant",
+     "wrong": "Es ist sehr interessant war",
+     "after": ". Und du? Was hast du gemacht?",
+     "vi": "Rất thú vị. Còn bạn? Bạn đã làm gì?",
+     "recast": "Es war interessant? Schön! Ich war zu Hause.",
+     "phrases": [
+      [
+       "Wie war es?",
+       "thế nào (chuyện đã qua)"
+      ],
+      [
+       "interessant",
+       "thú vị"
+      ]
+     ]
+    },
+    {
+     "point": "cuoi-tuan-4",
+     "name": "weil trong câu kể",
+     "rule": "…, weil ich müde war",
+     "say": "Ich war zu Hause. Ich habe einen Film gesehen.",
+     "sayVi": "Mình ở nhà. Mình xem một bộ phim.",
+     "before": "",
+     "right": "War der Film gut",
+     "wrong": "Ist der Film gut war",
+     "after": "?",
+     "vi": "Phim có hay không?",
+     "recast": "War der Film gut? Nein, er war langweilig!",
+     "phrases": [
+      [
+       "einen Film sehen",
+       "xem phim"
+      ],
+      [
+       "zu Hause",
+       "ở nhà"
+      ]
+     ]
+    },
+    {
+     "point": "cuoi-tuan-5",
+     "name": "Gehen wir …!",
+     "rule": "rủ: động từ + wir",
+     "say": "Nein, er war langweilig!",
+     "sayVi": "Không, chán lắm!",
+     "before": "Am Freitag ",
+     "right": "gehen wir ins Kino",
+     "wrong": "wir gehen ins Kino",
+     "after": "! Ich kenne einen Film, er ist sehr gut.",
+     "vi": "Thứ sáu mình đi rạp xem phim đi! Mình biết một phim hay lắm.",
+     "recast": "Gehen wir am Freitag ins Kino? Ja, gern!",
+     "phrases": [
+      [
+       "ins Kino gehen",
+       "đi xem phim ở rạp"
+      ],
+      [
+       "Ich kenne …",
+       "mình biết…"
+      ]
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "form": "Ich habe … + Partizip",
+     "use": "kể việc đã làm",
+     "said": "habe ich mein Zimmer aufgeräumt",
+     "more": "Ich habe gestern Deutsch gelernt."
+    },
+    {
+     "form": "Ich bin … gegangen / gefahren",
+     "use": "kể đã đi đâu",
+     "said": "bin ich ins Museum gegangen",
+     "more": "Ich bin nach Berlin gefahren."
+    },
+    {
+     "form": "Es war …",
+     "use": "nhận xét chuyện đã qua",
+     "said": "Es war sehr interessant",
+     "more": "Die Reise war sehr schön."
+    }
+   ],
+   "end": "Ja, gern! Und dann essen wir Eis!",
+   "endVi": "Đi chứ! Rồi mình ăn kem nhé!"
+  }
+ ]
+}

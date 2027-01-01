@@ -72,7 +72,7 @@ export type Place = PlaceId | 'home' | 'class' | 'clinic' | 'friends' | 'shop';
 export interface Scene {
   id: string;
   /** English when left out */
-  lang?: 'zh';
+  lang?: 'zh' | 'ko' | 'de';
   /** whose looks the other person has, when not under their own name */
   look?: string;
   place: Place;

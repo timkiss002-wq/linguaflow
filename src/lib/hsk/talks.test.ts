@@ -2,7 +2,8 @@ import { existsSync, readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { answerOf } from '@/lib/grammar-ways';
 import { clipName } from '@/lib/speech/clips';
-import { missingFor, nextTalk, parseTalks, withTalk, ZH_SCENES } from './talks';
+import { nextScene, parseTalks, withTalk } from '@/lib/talks/store';
+import { missingFor, ZH_SCENES } from './talks';
 
 describe('Chinese conversations', () => {
   it('are complete, each with its own points and patterns taken from the learner’s lines', () => {
@@ -24,13 +25,12 @@ describe('Chinese conversations', () => {
     expect(missingFor(last, new Set(last.need))).toEqual([]);
   });
   it('go through the new ones first, then the ones with slips, then the oldest', () => {
-    const none = new Set<string>();
     const open = ZH_SCENES.filter((s) => !s.need.length);
-    expect(nextTalk({}, none)).toBe(open[0]);
+    expect(nextScene({}, open)).toBe(open[0]);
     let x = withTalk({}, open[0]!.id, ['de'], '2027-01-01');
-    expect(nextTalk(x, none)).toBe(open[1]);
+    expect(nextScene(x, open)).toBe(open[1]);
     open.forEach((s, i) => (x = withTalk(x, s.id, i === 2 ? ['bi'] : [], `2027-01-0${i % 9}`)));
-    expect(nextTalk(x, none)).toBe(open[2]);
+    expect(nextScene(x, open)).toBe(open[2]);
     expect(x[open[0]!.id]!.times).toBe(2);
     expect(parseTalks('[oops')).toEqual({});
   });

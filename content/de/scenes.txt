@@ -1,0 +1,537 @@
+// Hội thoại tình huống tiếng Đức (/de/hoi-thoai). Sửa ở đây rồi chạy: npx vite-node scripts/build-scenes-ko-de.ts
+// # mã | bài | nơi (cafe, supermarket, park, home, class, clinic, friends, shop) | tên | người nói chuyện | giới thiệu | mở đầu
+//   bài: mở khi đã học xong phần từ vựng và ngữ pháp tới bài đó; câu chỉ dùng từ đã học tới đó
+// T * tên | công thức; rồi P, PV, M [đúng>sai], MV, R, K; E câu kết; S cấu trúc (ý nghĩa từng dòng: xem content/zh/scenes.txt)
+
+# ban-moi | 3 | class | Làm quen trong lớp | Anna | bạn cùng lớp | Ngày đầu của lớp tiếng Đức. Anna ngồi cạnh bạn và chào trước.
+T * ich bin … | sein: ich bin · du bist · er / sie ist
+P Hallo! Ich heiße Anna. Und du?
+PV Chào bạn! Mình tên là Anna. Còn bạn?
+M Hallo, Anna! Ich heiße Minh. [Ich bin Student>Ich ist Student].
+MV Chào Anna! Mình tên là Minh. Mình là sinh viên.
+R Ah, du bist Student. Gut!
+K Ich heiße … = mình tên là… ; Und du? = còn bạn?
+T * Đuôi động từ | ich -e · du -st · er / sie -t
+P Woher kommst du, Minh?
+PV Bạn đến từ đâu, Minh?
+M [Ich komme aus Vietnam>Ich kommst aus Vietnam]. Und du?
+MV Mình đến từ Việt Nam. Còn bạn?
+R Du kommst aus Vietnam? Gut! Ich komme aus Deutschland.
+K kommen aus = đến từ ; woher = từ đâu
+T * in + thành phố | wohnen in + thành phố
+P Ich komme aus Hamburg. Und wo wohnst du?
+PV Mình đến từ Hamburg. Bạn sống ở đâu?
+M [Ich wohne in Berlin>Ich wohne aus Berlin]. Und ich lerne Deutsch.
+MV Mình sống ở Berlin. Và mình học tiếng Đức.
+R Ah, du wohnst in Berlin! Ich wohne in Berlin und lerne Englisch.
+K wohnen in = sống ở ; Deutsch lernen = học tiếng Đức
+T * Câu hỏi có / không | Động từ + chủ ngữ + …?
+P Du sprichst gut Deutsch!
+PV Bạn nói tiếng Đức giỏi đấy!
+M Danke! [Sprichst du Englisch>Du sprichst Englisch du]?
+MV Cảm ơn! Bạn nói được tiếng Anh không?
+R Sprichst du Englisch? Ja, ich spreche Englisch.
+K gut Deutsch sprechen = nói tiếng Đức giỏi ; danke = cảm ơn
+T * nicht đứng sau động từ sein | sein + nicht + …
+P Ja! Und wer ist er? Ist er Lehrer?
+PV Có chứ! Còn anh kia là ai? Là thầy giáo à?
+M Nein, [er ist nicht Lehrer>er nicht ist Lehrer]. Er ist ein Freund.
+MV Không, anh ấy không phải thầy giáo. Anh ấy là một người bạn.
+R Ah, er ist nicht Lehrer. Er ist ein Freund!
+K ein Freund = một người bạn ; wer = ai
+E Gut! Tschüss, Minh! | Hay quá! Tạm biệt Minh!
+S Ich komme aus … | nói quê quán | Ich komme aus Vietnam | Ich komme aus Hanoi.
+S Ich wohne in … | nói nơi ở | Ich wohne in Berlin | Ich wohne in Hanoi.
+S Sprichst du …? | hỏi biết tiếng gì | Sprichst du Englisch | Sprichst du Vietnamesisch?
+
+# anh-gia-dinh | 5 | home | Xem ảnh gia đình | Max | bạn thân | Max đến nhà và nhìn thấy tấm ảnh gia đình bạn.
+T * mein / meine | der, das → mein · die, số nhiều → meine
+P Ist das deine Familie?
+PV Đây là gia đình bạn à?
+M Ja! Das ist meine Mutter und [das ist mein Vater>das ist meine Vater].
+MV Ừ! Đây là mẹ mình và đây là bố mình.
+R Ah, das ist dein Vater! Und deine Mutter!
+K meine Mutter = mẹ mình ; mein Vater = bố mình
+T * Hỏi và nói tuổi | sein + số + Jahre alt
+P Und wer ist das Kind?
+PV Thế đứa bé là ai?
+M Das ist meine Schwester. [Sie ist acht Jahre alt>Sie hat acht Jahre alt].
+MV Em gái mình đấy. Em tám tuổi.
+R Ah, sie ist acht Jahre alt. Gut!
+K acht Jahre alt = tám tuổi ; das Kind = đứa bé
+T * haben | ich habe · du hast · er / sie hat
+P Und hast du Brüder?
+PV Thế bạn có anh em trai không?
+M Nein. [Ich habe eine Schwester>Ich bin eine Schwester]. Und du?
+MV Không. Mình có một em gái. Còn bạn?
+R Ah, du hast eine Schwester. Ich habe zwei Brüder!
+K Ich habe … = mình có… ; eine Schwester = một chị / em gái
+T * sind với số nhiều | meine Eltern sind …
+P Ich habe zwei Brüder. Und wo wohnen deine Eltern?
+PV Mình có hai anh em trai. Bố mẹ bạn sống ở đâu?
+M [Meine Eltern wohnen in Hanoi>Meine Eltern wohnt in Hanoi].
+MV Bố mẹ mình sống ở Hà Nội.
+R Ah, deine Eltern wohnen in Hanoi. Gut!
+K meine Eltern = bố mẹ mình ; wo = ở đâu
+T * Nghề nghiệp không có ein | sein + nghề
+P Was ist dein Vater?
+PV Bố bạn làm nghề gì?
+M [Mein Vater ist Arzt>Mein Vater ist in Arzt] und meine Mutter ist Lehrerin.
+MV Bố mình là bác sĩ, còn mẹ mình là giáo viên.
+R Dein Vater ist Arzt! Gut!
+K Arzt = bác sĩ ; Lehrerin = cô giáo
+E Gut! Danke, Minh! | Hay quá! Cảm ơn Minh!
+S Das ist mein / meine … | giới thiệu người thân | Das ist meine Mutter | Das ist mein Freund Paul.
+S … ist … Jahre alt | nói tuổi | Sie ist acht Jahre alt | Ich bin zwanzig Jahre alt.
+S Ich habe … | nói mình có gì, có ai | Ich habe eine Schwester | Ich habe zwei Kinder.
+
+# mua-do-cu | 8 | shop | Mua đèn ở cửa hàng | Frau Berg | người bán | Bạn cần một cái đèn cho phòng mới và ghé cửa hàng nhỏ của bà Berg.
+T * Đồ vật cũng là er / sie / es | der → er · die → sie · das → es
+P Guten Tag! Die Lampe hier ist sehr schön.
+PV Xin chào! Cái đèn này rất đẹp.
+M Ja, [sie ist schön>es ist schön]. Ist sie neu?
+MV Vâng, nó đẹp. Nó có mới không ạ?
+R Ja, sie ist schön und sie ist neu!
+K sehr schön = rất đẹp ; neu = mới
+T * zu + tính từ | zu teuer = đắt quá
+P Ja, sie ist neu. Aber sie ist nicht billig.
+PV Vâng, nó mới. Nhưng không rẻ.
+M Oh! Sie ist [zu teuer>teuer zu]. Ist das eine Lampe?
+MV Ồ! Đắt quá. Kia có phải là đèn không ạ?
+R Ja, sie ist zu teuer. Aber das hier ist billig!
+K zu teuer = đắt quá ; billig = rẻ
+T * kein / keine | phủ định danh từ: kein Hund · keine Lampe
+P Nein, das ist eine Uhr.
+PV Không, đó là đồng hồ.
+M Ah, das ist [keine Lampe>nicht Lampe]. Und was ist das?
+MV À, đó không phải là đèn. Thế kia là gì ạ?
+R Nein, das ist keine Lampe. Das ist eine Uhr.
+K Was ist das? = đó là gì ; die Uhr = đồng hồ
+T * Câu hỏi với oder | A oder B?
+P Das ist eine Lampe. Sie ist alt, aber sie ist gut.
+PV Đó là đèn. Nó cũ nhưng tốt.
+M Gut! [Ist sie groß oder klein>Ist sie groß und oder klein]?
+MV Được đấy! Nó to hay nhỏ ạ?
+R Groß oder klein? Sie ist klein!
+K groß oder klein = to hay nhỏ ; alt = cũ
+T * aber | mệnh đề, aber mệnh đề
+P Sie ist klein.
+PV Nó nhỏ thôi.
+M Sie ist klein, [aber sie ist schön>aber sie schön ist]. Danke, Frau Berg!
+MV Nó nhỏ nhưng đẹp. Cảm ơn bà Berg!
+R Ja, aber sie ist schön! Danke!
+K aber = nhưng ; klein = nhỏ
+E Bitte! Tschüss! | Không có gì! Tạm biệt!
+S … ist zu + tính từ | chê cái gì quá mức | Sie ist zu teuer | Der Tisch ist zu groß.
+S Ist … oder …? | hỏi chọn một trong hai | Ist sie groß oder klein | Ist das Handy neu oder alt?
+S …, aber … | nói hai mặt | Sie ist klein, aber sie ist schön | Das Haus ist alt, aber es ist gut.
+
+# quan-ca-phe | 9 | cafe | Gọi đồ ở quán cà phê | Anna | phục vụ quán | Trời mưa, bạn vào quán cà phê nơi Anna làm thêm.
+T * möchten | ich möchte · du möchtest · er / sie möchte
+P Hallo, Minh! Was möchtest du?
+PV Chào Minh! Bạn muốn dùng gì?
+M Hallo, Anna! [Ich möchte einen Kaffee>Ich möchte ein Kaffee], bitte.
+MV Chào Anna! Cho mình một cà phê.
+R Du möchtest einen Kaffee? Ja, gut!
+K Ich möchte … = cho mình…, mình muốn… ; bitte = làm ơn
+T * mit / ohne | mit + danh từ · ohne + danh từ
+P Mit Milch und Zucker?
+PV Có sữa và đường không?
+M [Mit Milch, aber ohne Zucker>Mit Milch, aber nicht Zucker], bitte.
+MV Có sữa nhưng không đường nhé.
+R Mit Milch, aber ohne Zucker. Gut!
+K mit Milch = có sữa ; ohne Zucker = không đường
+T * einen với danh từ der | der Kuchen → einen Kuchen
+P Und möchtest du einen Kuchen?
+PV Bạn có muốn bánh ngọt không?
+M Ja, [einen Kuchen>eine Kuchen], bitte. Ist er gut?
+MV Có, cho mình một cái bánh. Bánh có ngon không?
+R Einen Kuchen? Ja! Er ist sehr gut.
+K der Kuchen = bánh ngọt ; sehr gut = rất ngon, rất tốt
+T * Đồ uống đi với trinken | trinken + Akkusativ
+P Ja, er ist sehr gut! Hier, bitte.
+PV Có, ngon lắm! Của bạn đây.
+M Danke! Und du? [Trinkst du einen Tee>Trinkst du ein Tee]?
+MV Cảm ơn! Còn bạn? Bạn uống trà không?
+R Einen Tee? Ja, ich trinke Tee!
+K Hier, bitte = của bạn đây ; trinken = uống
+T * Ist das …? | Ist das + ein / eine + danh từ?
+P Ja, ich trinke Tee. Und hier ist ein Saft.
+PV Có, mình uống trà. Còn đây là nước ép.
+M [Ist das dein Saft>Ist das deine Saft]?
+MV Đó là nước ép của bạn à?
+R Ja, das ist mein Saft!
+K dein Saft = nước ép của bạn ; hier = đây
+E Ja! Der Saft ist gut. Danke, Minh! | Ừ! Nước ép ngon lắm. Cảm ơn Minh!
+S Ich möchte …, bitte | gọi đồ lịch sự | Ich möchte einen Kaffee | Ich möchte ein Wasser, bitte.
+S mit …, aber ohne … | có cái này, không cái kia | Mit Milch, aber ohne Zucker | Einen Tee mit Zucker, aber ohne Milch, bitte.
+S Ist er / sie gut? | hỏi món có ngon không | Ist er gut | Ist der Saft gut?
+
+# di-sieu-thi | 11 | supermarket | Đi siêu thị cùng bạn | Max | bạn cùng nhà | Tối nay hai người tự nấu. Bạn và Max đi siêu thị.
+T * brauchen + Akkusativ | wir brauchen + einen / eine / ein
+P Was brauchen wir?
+PV Mình cần gì nhỉ?
+M [Wir brauchen Reis und Gemüse>Wir brauchst Reis und Gemüse].
+MV Mình cần gạo và rau.
+R Ja, wir brauchen Reis und Gemüse. Und Fleisch!
+K Wir brauchen … = chúng ta cần… ; das Gemüse = rau
+T * Số nhiều | Tomate → Tomaten · Ei → Eier
+P Und Tomaten?
+PV Còn cà chua?
+M Ja, [vier Tomaten>vier Tomate]. Und zwei Flaschen Wasser.
+MV Ừ, bốn quả cà chua. Và hai chai nước.
+R Vier Tomaten und zwei Flaschen Wasser. Gut!
+K vier Tomaten = bốn quả cà chua ; zwei Flaschen Wasser = hai chai nước
+T * Hỏi giá | Was kostet …? (một) · Was kosten …? (nhiều)
+P Die Äpfel hier sind schön!
+PV Táo ở đây đẹp quá!
+M Ja! [Was kosten die Äpfel>Was kostet die Äpfel]?
+MV Ừ! Táo bao nhiêu tiền?
+R Was kosten die Äpfel? Drei Euro!
+K Was kosten …? = … bao nhiêu tiền? ; die Äpfel = táo
+T * keinen với danh từ der | der Käse → keinen Käse
+P Drei Euro. Und der Käse? Er kostet fünf Euro.
+PV Ba euro. Còn phô mai? Năm euro.
+M Nein, [wir brauchen keinen Käse>wir brauchen nicht Käse]. Er ist zu teuer.
+MV Không, mình không cần phô mai. Đắt quá.
+R Gut, wir brauchen keinen Käse.
+K keinen Käse = không… phô mai ; zu teuer = đắt quá
+T * essen: du isst | ich esse · du isst · er / sie isst
+P Und was möchtest du trinken?
+PV Thế bạn muốn uống gì?
+M Ich möchte Saft. Und [isst du Obst>esst du Obst]?
+MV Mình muốn nước ép. Bạn có ăn hoa quả không?
+R Ja, ich esse viel Obst!
+K Obst essen = ăn hoa quả ; viel = nhiều
+E Gut! Wir kaufen die Äpfel. Sie sind lecker! | Được! Mình mua táo nhé. Táo ngon lắm!
+S Wir brauchen … | nói cần mua gì | Wir brauchen Reis und Gemüse | Wir brauchen eine Lampe.
+S Was kostet / kosten …? | hỏi giá | Was kosten die Äpfel | Was kostet die Uhr?
+S Wir brauchen keinen / keine / kein … | nói không cần | wir brauchen keinen Käse | Wir brauchen keine Milch.
+
+# hen-ca-phe | 14 | class | Hẹn đi cà phê | Anna | bạn cùng lớp | Tan học, Anna muốn rủ bạn đi uống cà phê.
+T * Động từ đứng thứ 2 | Heute + động từ + chủ ngữ
+P Hallo, Minh! Hast du heute Zeit?
+PV Chào Minh! Hôm nay bạn rảnh không?
+M Nein, [heute lerne ich Deutsch>heute ich lerne Deutsch].
+MV Không, hôm nay mình học tiếng Đức.
+R Ah, heute lernst du Deutsch. Gut!
+K Hast du Zeit? = bạn rảnh không ; heute = hôm nay
+T * am + ngày trong tuần | am Montag · am Samstag
+P Und am Freitag?
+PV Còn thứ sáu?
+M Am Freitag habe ich Kurs. [Am Samstag>In Samstag] habe ich Zeit.
+MV Thứ sáu mình có lớp. Thứ bảy mình rảnh.
+R Am Samstag? Ja, am Samstag habe ich Zeit!
+K am Samstag = vào thứ bảy ; Zeit haben = rảnh, có thời gian
+T * um + giờ | um drei Uhr · um halb vier
+P Gut! Wann?
+PV Hay! Mấy giờ?
+M [Um halb vier>Am halb vier]? Trinken wir einen Kaffee!
+MV Ba rưỡi nhé? Mình uống cà phê đi!
+R Um halb vier? Ja, gut!
+K um halb vier = lúc ba rưỡi ; Trinken wir …! = mình uống… đi!
+T * halb = rưỡi (tính lùi) | halb vier = 3 giờ 30
+P Halb vier ist vier Uhr?
+PV Halb vier là bốn giờ à?
+M Nein! [Halb vier ist drei Uhr dreißig>Halb vier ist vier Uhr dreißig].
+MV Không! Halb vier là ba giờ ba mươi.
+R Ah, halb vier ist drei Uhr dreißig. Danke!
+K halb vier = ba rưỡi ; drei Uhr dreißig = ba giờ ba mươi
+T * Wie findest du …? | finden + Akkusativ + tính từ
+P Danke! Möchtest du Kaffee oder Tee?
+PV Cảm ơn! Bạn muốn cà phê hay trà?
+M Kaffee! [Ich finde den Kaffee hier sehr gut>Ich finde der Kaffee hier sehr gut].
+MV Cà phê! Mình thấy cà phê ở đây rất ngon.
+R Du findest den Kaffee gut? Schön!
+K Ich finde … gut = mình thấy… ngon / hay ; sehr gut = rất ngon
+E Gut! Am Samstag um halb vier! Tschüss! | Chốt nhé! Thứ bảy ba rưỡi! Tạm biệt!
+S Am … habe ich Zeit | nói hôm nào rảnh | Am Samstag habe ich Zeit | Am Mittwoch habe ich Zeit.
+S Trinken wir …! | rủ bạn | Trinken wir einen Kaffee | Trinken wir einen Tee!
+S Ich finde … + tính từ | nêu ý kiến | Ich finde den Kaffee hier sehr gut | Ich finde die Jacke schön.
+
+# so-thich | 17 | park | Nói về sở thích | Max | bạn thân | Chủ nhật, bạn và Max ngồi trong công viên.
+T * gern | động từ + gern = thích làm gì
+P Was ist dein Hobby, Minh?
+PV Sở thích của bạn là gì, Minh?
+M [Ich spiele gern Fußball>Ich gern spiele Fußball]. Und du?
+MV Mình thích đá bóng. Còn bạn?
+R Du spielst gern Fußball? Ich auch!
+K Fußball spielen = đá bóng ; gern = thích (làm gì)
+T * können: ich kann | können + … + động từ nguyên thể ở cuối
+P Ich auch! Und ich schwimme gern. Kannst du schwimmen?
+PV Mình cũng thế! Mình còn thích bơi. Bạn biết bơi không?
+M Ja, aber [ich kann nicht schnell schwimmen>ich kann nicht schwimmen schnell].
+MV Có, nhưng mình không bơi nhanh được.
+R Du kannst nicht schnell schwimmen? Ich auch nicht!
+K schnell = nhanh ; schwimmen = bơi
+T * mir helfen | Kannst du mir helfen?
+P Ich schwimme viel. Ich kann auch gut kochen!
+PV Mình bơi nhiều lắm. Mình nấu ăn cũng giỏi!
+M Schön! [Kannst du mir helfen>Kannst du mich helfen]? Ich kann nicht kochen.
+MV Hay quá! Bạn giúp mình được không? Mình không biết nấu ăn.
+R Ja, ich kann helfen! Gern!
+K Kannst du mir helfen? = bạn giúp mình được không? ; kochen = nấu ăn
+T * Động từ tách | einkaufen: wir kaufen … ein
+P Ja, gern! Wann hast du Zeit?
+PV Được chứ! Khi nào bạn rảnh?
+M Heute! [Wir kaufen jetzt ein>Wir einkaufen jetzt], und dann kochen wir.
+MV Hôm nay! Bây giờ mình đi mua đồ, rồi mình nấu.
+R Gut, wir kaufen jetzt ein!
+K einkaufen = đi mua sắm ; dann = rồi, sau đó
+T * e → i, a → ä | ich lese · du liest · er / sie liest
+P Gut! Und am Abend hören wir Musik.
+PV Hay! Tối thì mình nghe nhạc.
+M Ja! Und [was liest du gern>was lest du gern]?
+MV Ừ! Thế bạn thích đọc gì?
+R Was lese ich gern? Ich lese gern Bücher!
+K Musik hören = nghe nhạc ; lesen = đọc
+E Ich lese nicht gern. Ich höre gern Musik! | Mình không thích đọc. Mình thích nghe nhạc!
+S Ich + động từ + gern | nói sở thích | Ich spiele gern Fußball | Ich koche gern.
+S Ich kann (nicht) … + động từ | nói biết, không biết làm gì | Ich kann nicht kochen | Ich kann gut tanzen.
+S Kannst du mir helfen? | nhờ giúp | Kannst du mir helfen | Kannst du mir bitte helfen?
+
+# hoi-duong | 20 | park | Hỏi đường đến nhà ga | Frau Berg | người đi đường | Bạn ở một thành phố lạ và cần tới nhà ga. Bà Berg đang ngồi trong công viên.
+T * Wie komme ich zu …? | zum (der, das) · zur (die)
+P Guten Tag! Suchen Sie etwas?
+PV Xin chào! Anh tìm gì à?
+M Ja, entschuldigung. [Wie komme ich zum Bahnhof>Wie komme ich zur Bahnhof]?
+MV Vâng, xin lỗi. Đến nhà ga đi thế nào ạ?
+R Zum Bahnhof? Gehen Sie geradeaus!
+K Wie komme ich zum …? = đến… đi thế nào? ; der Bahnhof = nhà ga
+T * Câu lệnh lịch sự | Động từ + Sie + …!
+P Gehen Sie geradeaus und dann nach links.
+PV Anh đi thẳng rồi rẽ trái.
+M [Können Sie bitte langsam sprechen>Können Sie bitte sprechen langsam]?
+MV Bà nói chậm giúp tôi được không ạ?
+R Langsam sprechen? Ja! Geradeaus und dann links.
+K geradeaus = đi thẳng ; nach links = rẽ trái
+T * neben + Dativ | neben der Bank · neben dem Hotel
+P Ja, gern! Geradeaus, dann links. Hier gibt es eine Bank.
+PV Được chứ! Đi thẳng, rồi rẽ trái. Ở đó có một ngân hàng.
+M Ah! [Ist der Bahnhof neben der Bank>Ist der Bahnhof neben die Bank]?
+MV À! Nhà ga ở cạnh ngân hàng ạ?
+R Ja, der Bahnhof ist neben der Bank.
+K neben der Bank = cạnh ngân hàng ; die Bank = ngân hàng
+T * weit | Ist es weit?
+P Ja, neben der Bank.
+PV Đúng, cạnh ngân hàng.
+M [Ist es weit>Ist das es weit]? Ich habe nicht viel Zeit.
+MV Có xa không ạ? Tôi không có nhiều thời gian.
+R Ist es weit? Nein, nur zehn Minuten.
+K Ist es weit? = có xa không ; viel Zeit = nhiều thời gian
+T * es gibt + Akkusativ | es gibt einen / eine / ein
+P Nein, nur zehn Minuten.
+PV Không, chỉ mười phút thôi.
+M Gut! Und [gibt es hier eine Apotheke>ist es hier eine Apotheke]?
+MV Tốt quá! Ở đây có hiệu thuốc không ạ?
+R Eine Apotheke? Ja, es gibt eine Apotheke neben dem Hotel.
+K Gibt es hier …? = ở đây có… không? ; die Apotheke = hiệu thuốc
+E Ja, neben dem Hotel. Tschüss! | Có, cạnh khách sạn. Chào anh nhé!
+S Wie komme ich zum / zur …? | hỏi đường | Wie komme ich zum Bahnhof | Wie komme ich zur Apotheke?
+S Gibt es hier …? | hỏi quanh đây có gì | gibt es hier eine Apotheke | Gibt es hier ein Hotel?
+S Können Sie bitte langsam sprechen? | khi nghe không kịp | Können Sie bitte langsam sprechen | Können Sie mir bitte helfen?
+
+# sinh-nhat | 23 | home | Rủ nhau dự sinh nhật | Anna | bạn thân | Anna gọi bạn sang nhà và khoe sắp đến sinh nhật.
+T * im + tháng, am + ngày | im Mai · am Samstag
+P Minh, ich habe am Samstag Geburtstag!
+PV Minh ơi, thứ bảy là sinh nhật mình!
+M Schön! Ich habe [im Juli>am Juli] Geburtstag. Feierst du?
+MV Hay quá! Sinh nhật mình vào tháng bảy. Bạn có tổ chức không?
+R Im Juli? Im Sommer! Ja, ich feiere am Samstag.
+K Geburtstag haben = có sinh nhật ; feiern = ăn mừng, tổ chức
+T * Động từ tách: einladen | ich lade dich ein
+P Ja, ich lade dich ein! Die Party ist um sieben Uhr.
+PV Có, mình mời bạn đấy! Tiệc lúc bảy giờ.
+M Danke, [ich komme gern>ich gern komme]! Kommt Max auch?
+MV Cảm ơn, mình đến chứ! Max có đến không?
+R Du kommst? Schön! Ja, Max kommt auch.
+K Ich komme gern = mình rất vui được đến ; einladen = mời
+T * mit + Dativ | mit dem Bus · mit der U-Bahn
+P Ja, Max kommt auch. Wie kommst du?
+PV Có, Max cũng đến. Bạn đến bằng gì?
+M [Mit der U-Bahn>Mit die U-Bahn]. Der Bus ist nicht pünktlich.
+MV Bằng tàu điện ngầm. Xe buýt không đúng giờ.
+R Mit der U-Bahn? Gut, sie ist pünktlich.
+K mit der U-Bahn = bằng tàu điện ngầm ; pünktlich = đúng giờ
+T * für + Akkusativ | für mich · für dich
+P Gut! Ich brauche Kuchen und Saft.
+PV Tốt! Mình cần bánh và nước ép.
+M Ich kaufe [einen Kuchen für dich>einen Kuchen für du]!
+MV Mình mua bánh cho bạn!
+R Einen Kuchen für mich? Danke, Minh!
+K für dich = cho bạn ; der Kuchen = bánh ngọt
+T * es + thời tiết | es regnet · es ist warm
+P Danke! Wir feiern im Garten.
+PV Cảm ơn! Mình tổ chức ngoài vườn.
+M Schön! [Ist es am Samstag warm>Ist er am Samstag warm]?
+MV Hay quá! Thứ bảy trời có ấm không?
+R Ja, am Samstag ist es warm.
+K Es ist warm = trời ấm ; im Garten = trong vườn
+E Ja, und es regnet nicht! Tschüss, Minh! | Ấm, và không mưa đâu! Chào Minh nhé!
+S Ich komme gern | nhận lời mời | ich komme gern | Ja, ich komme gern am Sonntag.
+S mit dem / der … | nói đi bằng gì | Mit der U-Bahn | Ich komme mit dem Fahrrad.
+S … für dich | nói làm gì cho ai | Ich kaufe einen Kuchen für dich | Das Geschenk ist für dich.
+
+# kham-benh | 24 | clinic | Đi khám bệnh | Herr Berg | bác sĩ | Bạn thấy khó chịu từ hôm thứ hai nên đi khám. Bác sĩ là ông Berg.
+T * … tut weh | mein Kopf tut weh (một) · meine Beine tun weh (nhiều)
+P Guten Tag! Was haben Sie?
+PV Xin chào! Anh bị sao?
+M Guten Tag! [Mein Hals tut weh>Mein Hals tue weh]. Und ich bin müde.
+MV Xin chào bác sĩ! Tôi đau họng. Và tôi mệt.
+R Der Hals tut weh? Und Sie sind müde? Gut.
+K Mein Hals tut weh = tôi đau họng ; müde = mệt
+T * seit + thời điểm | seit Montag = từ thứ hai tới nay
+P Seit wann sind Sie krank?
+PV Anh ốm từ khi nào?
+M [Seit Montag>Um Montag]. Ich habe auch Fieber.
+MV Từ thứ hai ạ. Tôi cũng bị sốt nữa.
+R Seit Montag? Und Sie haben Fieber?
+K seit Montag = từ thứ hai ; Fieber haben = bị sốt
+T * müssen | ich muss + … + động từ nguyên thể
+P Sie müssen im Bett bleiben.
+PV Anh phải nằm nghỉ trên giường.
+M [Muss ich ein Medikament nehmen>Muss ich nehmen ein Medikament]?
+MV Tôi có phải uống thuốc không ạ?
+R Ja, Sie müssen ein Medikament nehmen.
+K im Bett bleiben = nằm nghỉ ; ein Medikament nehmen = uống thuốc
+T * können + động từ ở cuối | Kann ich … trinken / essen?
+P Ja, nehmen Sie das Medikament am Morgen und am Abend.
+PV Có, anh uống thuốc vào buổi sáng và buổi tối.
+M Gut. [Kann ich Kaffee trinken>Kann ich trinke Kaffee]?
+MV Vâng. Tôi uống cà phê được không ạ?
+R Kaffee trinken? Nein! Trinken Sie Tee.
+K am Morgen und am Abend = sáng và tối ; Kaffee trinken = uống cà phê
+T * nicht + động từ nguyên thể | ich kann nicht arbeiten
+P Nein, trinken Sie viel Wasser und Tee.
+PV Không, anh uống nhiều nước và trà nhé.
+M Und die Arbeit? [Ich kann nicht arbeiten>Ich nicht kann arbeiten], ich bin zu müde.
+MV Còn công việc ạ? Tôi không làm việc được, tôi mệt quá.
+R Nein, Sie können nicht arbeiten. Bleiben Sie im Bett!
+K arbeiten = làm việc ; zu müde = mệt quá
+E Nein, bleiben Sie im Bett! Alles Gute! | Không, anh cứ nằm nghỉ! Chúc mau khỏe!
+S Mein / Meine … tut weh | nói chỗ đau | Mein Hals tut weh | Mein Kopf tut weh.
+S seit … | nói kéo dài từ khi nào | Seit Montag | Ich lerne seit Januar Deutsch.
+S Muss ich …? | hỏi có phải làm gì không | Muss ich ein Medikament nehmen | Muss ich heute arbeiten?
+
+# nha-hang | 26 | cafe | Ăn tối ở nhà hàng | Anna | phục vụ nhà hàng | Bạn đi ăn tối một mình. Anna làm phục vụ ở đây.
+T * Ich hätte gern … | lịch sự hơn Ich möchte
+P Guten Abend! Hier ist die Speisekarte. Was möchten Sie?
+PV Xin chào! Thực đơn đây ạ. Anh muốn dùng gì?
+M Guten Abend! [Ich hätte gern eine Suppe>Ich hätte gern einen Suppe], bitte.
+MV Xin chào! Cho tôi một bát súp.
+R Eine Suppe? Gern!
+K Ich hätte gern … = cho tôi… (lịch sự) ; die Suppe = súp
+T * Ich nehme … | nehmen: ich nehme · du nimmst · Sie nehmen
+P Gern! Und dann? Das Hähnchen ist sehr lecker.
+PV Vâng! Sau đó thì sao ạ? Món gà ngon lắm.
+M Gut, [ich nehme das Hähnchen>ich nimmt das Hähnchen] mit Reis.
+MV Được, tôi lấy món gà với cơm.
+R Sie nehmen das Hähnchen mit Reis. Gut!
+K Ich nehme … = tôi lấy món… ; mit Reis = với cơm
+T * Durst haben | Ich habe Hunger / Durst
+P Und was trinken Sie?
+PV Anh uống gì ạ?
+M [Ich habe Durst>Ich bin Durst]. Ein Wasser und einen Saft, bitte.
+MV Tôi khát lắm. Cho tôi một nước lọc và một nước ép.
+R Sie haben Durst? Ein Wasser und einen Saft!
+K Durst haben = khát ; was trinken Sie = anh uống gì
+T * weil + động từ ở cuối | …, weil ich Hunger habe
+P Hier, bitte! Ist das Essen gut?
+PV Của anh đây! Đồ ăn có ngon không ạ?
+M Ja, sehr lecker! Ich esse viel, [weil ich Hunger habe>weil ich habe Hunger].
+MV Có, ngon lắm! Tôi ăn nhiều vì tôi đói.
+R Ja, weil Sie Hunger haben! Schön!
+K weil = bởi vì ; Hunger haben = đói
+T * Trả tiền | bezahlen · zusammen / getrennt · mit Karte
+P Schön! Möchten Sie noch einen Kaffee?
+PV Hay quá! Anh dùng thêm cà phê không ạ?
+M Nein, danke. [Ich möchte bezahlen>Ich möchte bezahle], bitte. Mit Karte.
+MV Không, cảm ơn. Cho tôi tính tiền. Trả bằng thẻ.
+R Sie möchten bezahlen? Ja, mit Karte, gern!
+K bezahlen = trả tiền ; mit Karte = bằng thẻ
+E Zwanzig Euro, bitte. Vielen Dank! | Hai mươi euro ạ. Cảm ơn anh nhiều!
+S Ich hätte gern … | gọi món rất lịch sự | Ich hätte gern eine Suppe | Ich hätte gern ein Wasser.
+S …, weil ich … | nêu lý do | weil ich Hunger habe | Ich bleibe im Bett, weil ich krank bin.
+S Ich möchte bezahlen | gọi tính tiền | Ich möchte bezahlen | Wir möchten bezahlen, bitte.
+
+# ke-hoach-du-lich | 28 | home | Lên kế hoạch đi chơi | Max | bạn thân | Hè sắp đến. Bạn và Max ngồi ở nhà bàn xem đi đâu.
+T * nach + nước, thành phố · ans Meer · in die Berge | trả lời cho wohin?
+P Wohin reisen wir im Sommer?
+PV Hè này mình đi đâu?
+M [Ans Meer>Im Meer]! Ich schwimme gern.
+MV Ra biển! Mình thích bơi.
+R Ans Meer? Ja, schön!
+K ans Meer = ra biển ; wohin = đi đâu
+T * So sánh hơn | -er + als: billiger als · schneller als
+P Schön! Fliegen wir oder fahren wir mit dem Zug?
+PV Hay! Mình đi máy bay hay tàu hỏa?
+M Mit dem Zug. [Der Zug ist billiger als das Flugzeug>Der Zug ist billig als das Flugzeug].
+MV Đi tàu. Tàu rẻ hơn máy bay.
+R Ja, der Zug ist billiger als das Flugzeug.
+K billiger als = rẻ hơn ; das Flugzeug = máy bay
+T * lieber | lieber = thích hơn
+P Ja, aber das Flugzeug ist schneller.
+PV Ừ, nhưng máy bay nhanh hơn.
+M Wir haben Zeit! [Ich fahre lieber mit dem Zug>Ich lieber fahre mit dem Zug].
+MV Mình có thời gian mà! Mình thích đi tàu hơn.
+R Du fährst lieber mit dem Zug? Gut!
+K lieber = thích… hơn ; Wir haben Zeit = mình có thời gian
+T * können + wir | Können wir …? = mình… được không?
+P Gut, mit dem Zug! Und das Hotel?
+PV Được, đi tàu! Còn khách sạn?
+M [Wir brauchen ein Zimmer>Wir brauchen einen Zimmer] mit Balkon. Ich rufe das Hotel an.
+MV Mình cần một phòng có ban công. Mình sẽ gọi khách sạn.
+R Ja, wir brauchen ein Zimmer mit Balkon!
+K ein Zimmer mit Balkon = phòng có ban công ; anrufen = gọi điện
+T * vergessen: du vergisst | ich vergesse · du vergisst
+P Gut! Und ich kaufe die Tickets.
+PV Được! Còn mình mua vé.
+M Schön! Und [du vergisst den Koffer nicht>du vergesst den Koffer nicht]!
+MV Hay quá! Và bạn không được quên vali đâu đấy!
+R Nein, ich vergesse den Koffer nicht!
+K der Koffer = vali ; die Tickets = vé
+E Nein! Und der Pass ist auch wichtig! | Không quên đâu! Hộ chiếu cũng quan trọng nhé!
+S … ist + tính từ -er + als … | so sánh | Der Zug ist billiger als das Flugzeug | Das Auto ist schneller als der Bus.
+S Ich … lieber … | nói mình thích cái nào hơn | Ich fahre lieber mit dem Zug | Ich trinke lieber Tee.
+S Wir brauchen … | nói cần gì | Wir brauchen ein Zimmer | Wir brauchen zwei Tickets.
+
+# cuoi-tuan | 30 | park | Kể chuyện cuối tuần | Anna | bạn thân | Chiều thứ hai, bạn và Anna ngồi ở công viên kể chuyện cuối tuần.
+T * Perfekt với haben | haben + … + ge-…-t / ge-…-en ở cuối
+P Hallo, Minh! Was hast du am Wochenende gemacht?
+PV Chào Minh! Cuối tuần bạn làm gì?
+M Am Samstag [habe ich mein Zimmer aufgeräumt>habe ich aufgeräumt mein Zimmer].
+MV Thứ bảy mình dọn phòng.
+R Du hast dein Zimmer aufgeräumt? Gut!
+K am Wochenende = vào cuối tuần ; das Zimmer aufräumen = dọn phòng
+T * Perfekt với sein | gehen, fahren, kommen: ich bin gegangen / gefahren
+P Und am Sonntag?
+PV Còn chủ nhật?
+M Am Sonntag [bin ich ins Museum gegangen>habe ich ins Museum gegangen].
+MV Chủ nhật mình đi bảo tàng.
+R Ah, du bist ins Museum gegangen! Schön!
+K ins Museum gehen = đi bảo tàng ; am Sonntag = vào chủ nhật
+T * war = đã là, đã ở | ich war · du warst · es war
+P Ins Museum? Wie war es?
+PV Bảo tàng à? Thế nào?
+M [Es war sehr interessant>Es ist sehr interessant war]. Und du? Was hast du gemacht?
+MV Rất thú vị. Còn bạn? Bạn đã làm gì?
+R Es war interessant? Schön! Ich war zu Hause.
+K Wie war es? = thế nào (chuyện đã qua) ; interessant = thú vị
+T * weil trong câu kể | …, weil ich müde war
+P Ich war zu Hause. Ich habe einen Film gesehen.
+PV Mình ở nhà. Mình xem một bộ phim.
+M [War der Film gut>Ist der Film gut war]?
+MV Phim có hay không?
+R War der Film gut? Nein, er war langweilig!
+K einen Film sehen = xem phim ; zu Hause = ở nhà
+T * Gehen wir …! | rủ: động từ + wir
+P Nein, er war langweilig!
+PV Không, chán lắm!
+M Am Freitag [gehen wir ins Kino>wir gehen ins Kino]! Ich kenne einen Film, er ist sehr gut.
+MV Thứ sáu mình đi rạp xem phim đi! Mình biết một phim hay lắm.
+R Gehen wir am Freitag ins Kino? Ja, gern!
+K ins Kino gehen = đi xem phim ở rạp ; Ich kenne … = mình biết…
+E Ja, gern! Und dann essen wir Eis! | Đi chứ! Rồi mình ăn kem nhé!
+S Ich habe … + Partizip | kể việc đã làm | habe ich mein Zimmer aufgeräumt | Ich habe gestern Deutsch gelernt.
+S Ich bin … gegangen / gefahren | kể đã đi đâu | bin ich ins Museum gegangen | Ich bin nach Berlin gefahren.
+S Es war … | nhận xét chuyện đã qua | Es war sehr interessant | Die Reise war sehr schön.

@@ -76,6 +76,8 @@ const KoCoursePage = lazy(() => import('@/pages/ko/KoCoursePage'));
 const KoLessonPage = lazy(() => import('@/pages/ko/KoLessonPage'));
 const KoWordsPage = lazy(() => import('@/pages/ko/KoWordsPage'));
 const KoGrammarPage = lazy(() => import('@/pages/ko/KoGrammarPage'));
+const KoScenePage = lazy(() => import('@/pages/ko/KoScenePage'));
+const DeScenePage = lazy(() => import('@/pages/de/DeScenePage'));
 const KoTalksPage = lazy(() => import('@/pages/ko/KoTalksPage'));
 const KoTestsPage = lazy(() => import('@/pages/ko/KoTestsPage'));
 const KoTestPage = lazy(() => import('@/pages/ko/KoTestPage'));
@@ -109,6 +111,7 @@ export const router = createBrowserRouter([
           { path: '/ko/tu-vung', element: page(<KoWordsPage />) },
           { path: '/ko/ngu-phap', element: page(<KoGrammarPage />) },
           { path: '/ko/hoi-thoai', element: page(<KoTalksPage />) },
+          { path: '/ko/hoi-thoai/:sceneId', element: page(<KoScenePage />) },
           { path: '/ko/de-thi', element: page(<KoTestsPage />) },
           { path: '/ko/de-thi/:n', element: page(<KoTestPage />) },
           { path: '/ko/so-cap', element: page(<KoCoursePage />) },
@@ -132,6 +135,7 @@ export const router = createBrowserRouter([
           { path: '/de/on-tap', element: page(<DeReviewPage />) },
           { path: '/de/ngu-phap', element: page(<DeGrammarPage />) },
           { path: '/de/hoi-thoai', element: page(<DeTalksPage />) },
+          { path: '/de/hoi-thoai/:sceneId', element: page(<DeScenePage />) },
         ],
       },
       // Chinese site: its own menu and pages (HSK 3.0, up to HSK5), switched to with EN / 中文 in the rail.

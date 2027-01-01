@@ -17,6 +17,8 @@ export const SYNCED_KEYS = [
   'zh-gap:v1',
   'zh-arrange:v1',
   'zh-talk:v1',
+  'ko-talk:v1',
+  'de-talk:v1',
   'de:v1',
   'ko:v1',
   'lf.daily.v1',
