@@ -2,10 +2,10 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useVoices } from '@/features/audio/useVoices';
 import { useProfile } from '@/features/profile/api';
 import { DEFAULT_SETTINGS } from '@/features/profile/schemas';
-import type { Scene } from '@/lib/grammar-ways';
+import type { Place, Scene } from '@/lib/grammar-ways';
 import { clipUrl, playClip, stopClip } from '@/lib/speech/clips';
 import { speak, stopSpeaking } from '@/lib/speech/tts';
-import { assignVoices } from '@/lib/speech/voices';
+import { assignVoices, matchesLanguage } from '@/lib/speech/voices';
 
 /** What plays behind the talk, and how loud: by itself, and while somebody speaks. */
 const LAYERS = {
@@ -27,6 +27,8 @@ function nextTune(): string {
   }
   return `cafe-piano-${n + 1}`;
 }
+/** the noise of the place; rooms are quiet */
+const NOISE: Partial<Record<Place, string>> = { cafe: 'cafe', supermarket: 'supermarket', shop: 'supermarket', park: 'park', friends: 'park' };
 const fileUrl = (file: string) => `/sounds/places/${file}.mp3`;
 
 const isOn = (layer: Layer) => {
@@ -46,9 +48,11 @@ export type Speaker = 'them' | 'me' | null;
  * one of those the conversation simply goes on in writing.
  */
 export function useConversation(scene: Scene) {
-  const { place, voice: gender, who: name } = scene;
+  const { place, voice: gender, who: name, lang = 'en' } = scene;
   const settings = useProfile().data?.settings ?? DEFAULT_SETTINGS;
-  const { voices } = useVoices();
+  const { voices: installed } = useVoices();
+  const voices = useMemo(() => installed.filter((v) => matchesLanguage(v, lang)), [installed, lang]);
+  const chosen = lang === 'zh' ? settings.voiceZh : settings.voiceEn;
   const [speaker, setSpeaker] = useState<Speaker>(null);
   const [silent, setSilent] = useState(false);
   const [on, setOn] = useState({ noise: isOn('noise'), music: isOn('music') });
@@ -56,13 +60,13 @@ export function useConversation(scene: Scene) {
   const line = useRef<HTMLAudioElement | null>(null);
   const layers = useRef<Partial<Record<Layer, HTMLAudioElement>>>({});
   const cast = useMemo(() => {
-    const mine = voices.find((v) => v.name === settings.voiceEn);
+    const mine = voices.find((v) => v.name === chosen);
     const them = assignVoices(mine ? voices.filter((v) => v !== mine) : voices, [
       { key: 'them', voice: gender },
       { key: 'me', voice: gender === 'female' ? 'male' : 'female' },
     ]);
     return { them: them.them!, me: mine ? { voice: mine, pitch: 1 } : them.me! };
-  }, [voices, settings.voiceEn, gender]);
+  }, [voices, chosen, gender]);
 
   const volume = settings.volume / 100;
   const level = useCallback(
@@ -82,11 +86,11 @@ export function useConversation(scene: Scene) {
       try {
         if (typeof Audio !== 'undefined') {
           line.current ??= new Audio();
-          const r = await playClip(line.current, clipUrl(who === 'me' ? 'me' : name, text), { rate: slow ? 0.8 : 1, volume });
+          const r = await playClip(line.current, clipUrl(who === 'me' ? 'me' : name, text, lang), { rate: slow ? 0.8 : 1, volume });
           if (r !== 'missing') return r === 'ended';
           if (id !== run.current) return false;
         }
-        return (await speak(text, { language: 'en', voiceName: cast[who].voice?.name, pitch: cast[who].pitch, rate: slow ? 0.7 : 0.95, volume })) === 'ended';
+        return (await speak(text, { language: lang, voiceName: cast[who].voice?.name, pitch: cast[who].pitch, rate: slow ? 0.7 : 0.95, volume })) === 'ended';
       } catch {
         if (id === run.current) setSilent(true);
         return false;
@@ -97,7 +101,7 @@ export function useConversation(scene: Scene) {
         }
       }
     },
-    [cast, volume, level, name],
+    [cast, volume, level, name, lang],
   );
   const hush = useCallback(() => {
     run.current++;
@@ -108,11 +112,12 @@ export function useConversation(scene: Scene) {
   }, [level]);
 
   const hasMusic = place === 'cafe';
+  const noise = NOISE[place];
   /** Called from a click or a key press, so that the browser lets the sound start. */
   const enter = useCallback(() => {
     if (typeof Audio === 'undefined') return;
-    for (const k of (hasMusic ? ['noise', 'music'] : ['noise']) as Layer[]) {
-      const el = (layers.current[k] ??= new Audio(fileUrl(k === 'music' ? nextTune() : place)));
+    for (const k of [...(noise ? ['noise'] : []), ...(hasMusic ? ['music'] : [])] as Layer[]) {
+      const el = (layers.current[k] ??= new Audio(fileUrl(k === 'music' ? nextTune() : noise!)));
       el.loop = k === 'noise';
       if (k === 'music')
         el.onended = () => {
@@ -122,7 +127,7 @@ export function useConversation(scene: Scene) {
       if (on[k]) void el.play()?.catch(() => undefined);
     }
     level('loud');
-  }, [place, hasMusic, on, level]);
+  }, [noise, hasMusic, on, level]);
   /** Another piano piece now. */
   const skipTune = () => {
     const el = layers.current.music;
@@ -152,5 +157,5 @@ export function useConversation(scene: Scene) {
     },
     [],
   );
-  return { say, hush, enter, speaker, silent, on, toggle, hasMusic, skipTune };
+  return { say, hush, enter, speaker, silent, on, toggle, hasNoise: !!noise, hasMusic, skipTune };
 }

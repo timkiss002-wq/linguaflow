@@ -51,6 +51,7 @@ export interface Turn {
   point: string;
   say: string;
   sayVi: string;
+  sayPy?: string;
   before: string;
   right: string;
   wrong: string;
@@ -60,20 +61,31 @@ export interface Turn {
   /** what the other person says when the wrong part was chosen: the right form, said naturally */
   recast: string;
   phrases: [string, string][];
+  /** Chinese only: pinyin of the answer and of `recast`, and the grammar point itself (the English ones are looked up by `point`) */
+  py?: string;
+  recastPy?: string;
+  name?: string;
+  rule?: string;
 }
 export type PlaceId = 'cafe' | 'supermarket' | 'park';
+export type Place = PlaceId | 'home' | 'class' | 'clinic' | 'friends' | 'shop';
 export interface Scene {
   id: string;
-  place: PlaceId;
+  /** English when left out */
+  lang?: 'zh';
+  /** whose looks the other person has, when not under their own name */
+  look?: string;
+  place: Place;
   title: string;
   who: string;
   voice: 'female' | 'male';
   intro: string;
   turns: Turn[];
   /** sentence patterns worth keeping, each with the sentence of the talk and one for another topic */
-  patterns: { form: string; use: string; said: string; more: string }[];
+  patterns: { form: string; use: string; said: string; more: string; saidPy?: string; morePy?: string }[];
   end: string;
   endVi: string;
+  endPy?: string;
 }
 export const SCENES = (sceneData as unknown as { scenes: Scene[] }).scenes;
 export const sceneById = (id: string | undefined) => SCENES.find((s) => s.id === id);

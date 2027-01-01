@@ -17,6 +17,8 @@ export const LOOKS: Record<string, Look> = {
   Linh: { skin: '#f3c9a5', hair: '#3a2a2a', top: '#e8736a', style: 'long' },
   Mai: { skin: '#f0c19a', hair: '#2b2230', top: '#5aa88f', style: 'bun', glasses: true },
   Nam: { skin: '#e8b48c', hair: '#26232b', top: '#4f79c4', style: 'short' },
+  teacher: { skin: '#f2c8a2', hair: '#33282c', top: '#8d6fb8', style: 'bun' },
+  doctor: { skin: '#eebd96', hair: '#3b3a40', top: '#ffffff', style: 'short', glasses: true },
   David: { skin: '#f7d6bf', hair: '#b9773f', top: '#6f8f55', style: 'wavy', beard: true },
 };
 export const ME: Look = { skin: '#efbf98', hair: '#2f2a35', top: '#f2b838', style: 'cap' };

@@ -58,6 +58,8 @@ const ZhArrangeDayPage = lazy(() => import('@/pages/zh/ZhArrangeDayPage'));
 const ZhGapPage = lazy(() => import('@/pages/zh/ZhGapPage'));
 const ZhGapDayPage = lazy(() => import('@/pages/zh/ZhGapDayPage'));
 const ZhRoadPage = lazy(() => import('@/pages/zh/ZhRoadPage'));
+const ZhTalksPage = lazy(() => import('@/pages/zh/ZhTalksPage'));
+const ZhTalkPage = lazy(() => import('@/pages/zh/ZhTalkPage'));
 const HskkPage = lazy(() => import('@/pages/zh/HskkPage'));
 const DeHomePage = lazy(() => import('@/pages/de/DeHomePage'));
 const DeLessonPage = lazy(() => import('@/pages/de/DeLessonPage'));
@@ -151,6 +153,8 @@ export const router = createBrowserRouter([
           { path: '/zh/lo-trinh', element: page(<ZhRoadPage />) },
           { path: '/zh/ngu-phap', element: page(<ZhGrammarPage />) },
           { path: '/zh/ngu-phap/hom-nay', element: page(<ZhArrangeDayPage />) },
+          { path: '/zh/hoi-thoai', element: page(<ZhTalksPage />) },
+          { path: '/zh/hoi-thoai/:sceneId', element: page(<ZhTalkPage />) },
           { path: '/zh/hskk', element: page(<HskkPage />) },
           { path: '/zh/hskk/lam/:promptId', element: page(<HskkRoomPage />) },
         ],

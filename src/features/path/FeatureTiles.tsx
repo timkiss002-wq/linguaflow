@@ -27,7 +27,7 @@ const TILES: Tile[] = [
 export function FeatureTiles({ tiles = TILES }: { tiles?: Tile[] }) {
   const site = useSite();
   return (
-    <ul className={cn('grid grid-cols-2 gap-3 sm:grid-cols-3', tiles.length > 3 && 'lg:grid-cols-5')} aria-label="Học theo kỹ năng">
+    <ul className={cn('grid grid-cols-2 gap-3 sm:grid-cols-3', tiles.length > 3 && tiles.length < 6 && 'lg:grid-cols-5')} aria-label="Học theo kỹ năng">
       {tiles.map((t) => (
         <li key={t.to}>
           <Link
