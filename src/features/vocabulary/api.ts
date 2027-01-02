@@ -4,6 +4,7 @@ import { toPinyin } from '@/lib/chinese/pinyin';
 import { getSupabase } from '@/lib/supabase';
 import { lookupEnglish } from '@/lib/vocab/dictionary';
 import { reviewCheck } from '@/lib/vocab/check';
+import { withExample } from '@/lib/vocab/examples';
 import type { VocabRow } from '@/lib/vocab/csv';
 import type { Pos } from '@/lib/vocab/pos';
 import type { Tables, TablesUpdate } from '@/types/database';
@@ -36,8 +37,12 @@ async function fetchVocabulary(): Promise<VocabWord[]> {
 }
 export const vocabularyQuery = (userId: string) => ({ queryKey: vocabKeys.all(userId), queryFn: fetchVocabulary });
 
+/** Stable, so the list is only rebuilt when the notebook itself changes. */
+const fillExamples = (words: VocabWord[]) => words.map(withExample);
+
+/** English words saved without any sentence come with the ready-made one; what the database holds is not touched. */
 export function useVocabulary() {
-  return useQuery(vocabularyQuery(useUser().id));
+  return useQuery({ ...vocabularyQuery(useUser().id), select: fillExamples });
 }
 
 export class DuplicateWordError extends Error {
