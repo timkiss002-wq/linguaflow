@@ -10,6 +10,7 @@ import { useUpdateWord, type VocabWord } from './api';
 import { ZhGloss } from '@/features/hsk/ZhGloss';
 import { FamilyGrid } from '@/features/wordforms/FamilyGrid';
 import { useWordFamilyIndex } from '@/features/wordforms/api';
+import { readyExample } from '@/lib/vocab/examples';
 import { familyFor } from '@/lib/wordforms';
 
 /** Context sentence + up to 5 example sentences ("Ví dụ 1–5"), editable. */
@@ -19,6 +20,8 @@ export function WordDetails({ word }: { word: VocabWord }) {
   const [draft, setDraft] = useState('');
   const lang = word.language === 'zh' ? 'zh' : 'en';
   const examples = word.examples ?? [];
+  // the ready-made sentence comes back while there is no other one, so it can only be deleted once another is added
+  const onlyReady = word.language === 'en' && !word.context_sentence && examples.length === 1 && examples[0] === readyExample(word.term);
   const familyIndex = useWordFamilyIndex();
   const family = word.language === 'en' && familyIndex ? familyFor(familyIndex, word.term) : null;
 
@@ -65,9 +68,11 @@ export function WordDetails({ word }: { word: VocabWord }) {
                 {ex}
                 {lang === 'zh' && <ZhGloss text={ex} />}
               </p>
-              <Button variant="ghost" size="icon" className="size-7 opacity-60 hover:opacity-100" aria-label={`Delete example ${i + 1}`} onClick={() => saveExamples(examples.filter((_, k) => k !== i))}>
-                <Trash2 />
-              </Button>
+              {!onlyReady && (
+                <Button variant="ghost" size="icon" className="size-7 opacity-60 hover:opacity-100" aria-label={`Delete example ${i + 1}`} onClick={() => saveExamples(examples.filter((_, k) => k !== i))}>
+                  <Trash2 />
+                </Button>
+              )}
             </li>
           ))}
         </ol>
