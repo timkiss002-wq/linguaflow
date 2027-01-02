@@ -61,7 +61,7 @@ export default function ZhRoadPage() {
         icon={Route}
         tone="violet"
         title="Lộ trình HSK 3.0 tới HSK6"
-        description={`${road.length} ngày theo đề thi HSK 3.0 (dùng từ 12/2026): học nốt từ HSK3 còn thiếu, rồi HSK4, HSK5, HSK6. Mỗi ngày ${DAILY_NEW} từ mới = 2 bài theo chủ đề, chia 4 phần ${PART_MINUTES} phút: ôn từ, hai bài từ mới, một điểm ngữ pháp. Câu ví dụ chỉ dùng chữ bạn đã học; từ HSK6 chưa có câu.`}
+        description={`${road.length} ngày theo đề thi HSK 3.0 (dùng từ 12/2026): học nốt từ HSK3 còn thiếu, rồi HSK4, HSK5, HSK6. Mỗi ngày ${DAILY_NEW} từ mới = 2 bài theo chủ đề, chia 4 phần ${PART_MINUTES} phút: ôn từ, hai bài từ mới, một điểm ngữ pháp. Câu ví dụ chỉ dùng chữ bạn đã học.`}
         aside={`Đã học ${started.size}/${book.data.all.length} từ`}
       />
       <div className="grid gap-4 md:grid-cols-[minmax(0,1fr)_260px]">

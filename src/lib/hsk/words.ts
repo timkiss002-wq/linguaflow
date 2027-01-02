@@ -5,8 +5,8 @@ import type { Pos } from '@/lib/vocab/pos';
  * lessons of 10 words about one topic, in the order they are learnt. content/zh/hsk3.json holds what was still missing of
  * HSK 1–3, then hsk4.json, hsk5.json and hsk6.json. Words of a level the learner knew before are only listed (`known`), not taught.
  *
- * Each word up to HSK5 has two example sentences that use only known words, words before it on the road and the word itself — see
- * need.ts and need.test.ts. HSK6 has no sentences yet (`ex` is empty): those words are practised without the sentence steps.
+ * Each word has two example sentences that use only known words, words before it on the road and the word itself — see
+ * need.ts and need.test.ts. HSK6 words have no reading question or gap-fill sentence yet: step 2 of the review uses their examples instead.
  */
 
 export type HskLevel = 3 | 4 | 5 | 6;
@@ -133,7 +133,7 @@ export function makeBook(files: LevelFile[], extra: ExtraFile = { words: [], exa
 
 let book: Promise<HskBook> | null = null;
 
-/** The whole road (≈ 460 KB of JSON, loaded once, only on the Chinese site). */
+/** The whole road (≈ 1.2 MB of JSON, 0.4 MB compressed, loaded once, only on the Chinese site). */
 export function loadBook(): Promise<HskBook> {
   book ??= Promise.all([
     import('../../../content/zh/hsk3.json'),

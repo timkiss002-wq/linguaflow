@@ -50,12 +50,8 @@ describe('the road', () => {
     expect(book.all[130]!.lesson).toBe(14);
   });
 
-  it('gives every word up to HSK5 two examples that contain the word; HSK6 has none yet', () => {
+  it('gives every word two examples that contain the word', () => {
     for (const w of book.all) {
-      if (w.id > 'h6') {
-        expect(w.ex, w.hz).toEqual([]);
-        continue;
-      }
       expect(w.ex, w.hz).toHaveLength(2);
       for (const e of w.ex) {
         expect(e.zh, w.hz).toContain(w.hz);
