@@ -1,0 +1,581 @@
+{
+ "stages": [
+  {
+   "n": 1,
+   "title": "Tập hợp",
+   "zh": "集合",
+   "words": [
+    {"hz": "已知", "py": "yǐzhī", "vi": "cho biết, đã cho", "zh": "已知 $x>0$", "ex": "cho $x>0$"},
+    {"hz": "设", "py": "shè", "vi": "giả sử, đặt, cho", "zh": "设 $U$ 为全集", "ex": "cho $U$ là tập toàn thể"},
+    {"hz": "真子集", "py": "zhēnzijí", "vi": "tập con thực sự", "zh": "$\\{1\\}$ 是 $\\{1,2\\}$ 的真子集", "ex": "$\\{1\\}$ là tập con thực sự của $\\{1,2\\}$"},
+    {"hz": "元素", "py": "yuánsù", "vi": "phần tử", "zh": "$1$ 是 $A$ 的元素", "ex": "$1$ là phần tử của $A$"},
+    {"hz": "子集", "py": "zǐjí", "vi": "tập con", "zh": "$B$ 是 $A$ 的子集", "ex": "$B$ là tập con của $A$"},
+    {"hz": "交集", "py": "jiāojí", "vi": "giao", "zh": "$A$ 与 $B$ 的交集", "ex": "giao của $A$ và $B$"},
+    {"hz": "并集", "py": "bìngjí", "vi": "hợp", "zh": "$A$ 与 $B$ 的并集", "ex": "hợp của $A$ và $B$"},
+    {"hz": "补集", "py": "bǔjí", "vi": "phần bù", "zh": "$A$ 在 $U$ 中的补集", "ex": "phần bù của $A$ trong $U$"},
+    {"hz": "全集", "py": "quánjí", "vi": "tập toàn thể", "zh": "全集 $U=\\{1,2,3\\}$", "ex": "tập toàn thể $U=\\{1,2,3\\}$"},
+    {"hz": "空集", "py": "kōngjí", "vi": "tập rỗng", "zh": "$\\varnothing$ 表示空集", "ex": "$\\varnothing$ chỉ tập rỗng"}
+   ],
+   "formulas": [
+    {"zh": "交集", "vi": "Giao", "tex": "$A\\cap B=\\{x\\mid x\\in A,\\ x\\in B\\}$"},
+    {"zh": "并集", "vi": "Hợp", "tex": "$A\\cup B$ gồm mọi $x$ thuộc $A$ hoặc thuộc $B$"},
+    {"zh": "补集", "vi": "Phần bù", "tex": "$\\complement_U A=\\{x\\mid x\\in U,\\ x\\notin A\\}$"},
+    {"zh": "子集个数", "vi": "Số tập con", "tex": "tập có $n$ phần tử có $2^n$ tập con"},
+    {"zh": "记号", "vi": "Kí hiệu", "tex": "phần tử với tập dùng $\\in$; tập với tập dùng $\\subseteq$"}
+   ],
+   "questions": [
+    {"id": "t1-11", "n": 11, "st": "已知集合 $A=\\{1,3,5\\}$，$B=\\{3,5,7\\}$，则 $A\\cap B=$（　　）。", "op": ["$\\{1,3,5,7\\}$", "$\\{7\\}$", "$\\{1\\}$", "$\\{3,5\\}$"], "a": 3, "vi": "Cho $A,B$. Tìm giao.", "ex": "Giao gồm phần tử thuộc cả hai tập: $3$ và $5$. Đáp án $\\{1,3,5,7\\}$ là hợp.", "gloss": [["集合", "jíhé", "tập hợp"], ["则", "zé", "thì"]]},
+    {"id": "t1-12", "n": 12, "st": "已知集合 $A=\\{0,2\\}$，$B=\\{1,2,4\\}$，则 $A\\cup B=$（　　）。", "op": ["$\\{0,1,2,2,4\\}$", "$\\{2\\}$", "$\\{0,1,2,4\\}$", "$\\{0,1,4\\}$"], "a": 2, "vi": "Cho $A,B$. Tìm hợp.", "ex": "Gộp hai tập, phần tử trùng chỉ viết một lần.", "gloss": [["集合", "jíhé", "tập hợp"], ["则", "zé", "thì"]]},
+    {"id": "t1-13", "n": 13, "st": "设全集 $U=\\{1,2,3,4,5,6\\}$，$A=\\{2,4,6\\}$，则 $\\complement_U A=$（　　）。", "op": ["$\\{1,3,5\\}$", "$\\varnothing$", "$\\{2,4,6\\}$", "$\\{1,2,3\\}$"], "a": 0, "vi": "Cho tập toàn thể $U$ và $A$. Tìm phần bù.", "ex": "Lấy các phần tử của $U$ không thuộc $A$.", "gloss": [["则", "zé", "thì"]]},
+    {
+     "id": "t1-14",
+     "n": 14,
+     "st": "设集合 $A=\\{2,3,4\\}$，则下列表示正确的是（　　）。",
+     "op": ["$3\\subseteq A$", "$3\\in A$", "$\\{3\\}\\in A$", "$\\varnothing\\in A$"],
+     "a": 1,
+     "vi": "Cách viết nào đúng?",
+     "ex": "Phần tử với tập dùng $\\in$. Tập với tập dùng $\\subseteq$, nên $\\{3\\}\\subseteq A$ và $\\varnothing\\subseteq A$ mới đúng.",
+     "gloss": [["集合", "jíhé", "tập hợp"], ["则", "zé", "thì"], ["表示", "biǎoshì", "biểu thị"]]
+    },
+    {"id": "t1-15", "n": 15, "st": "集合 $\\{a,b,c\\}$ 的子集共有（　　）个。", "op": ["$3$", "$8$", "$6$", "$7$"], "a": 1, "vi": "Tập $\\{a,b,c\\}$ có bao nhiêu tập con?", "ex": "$2^3=8$, tính cả tập rỗng và chính nó. Số $7$ là số tập con thực sự.", "gloss": [["集合", "jíhé", "tập hợp"], ["共", "gòng", "cùng; tổng cộng"]]},
+    {"id": "t1-16", "n": 16, "st": "已知集合 $A=\\{x\\mid x>1\\}$，$B=\\{x\\mid x<4\\}$，则 $A\\cap B=$（　　）。", "op": ["$\\{x\\mid x>4\\}$", "$\\{x\\mid x<1\\}$", "$\\{x\\mid 1<x<4\\}$", "$\\mathbb{R}$"], "a": 2, "vi": "Tìm giao của hai tập số.", "ex": "Số phải vừa lớn hơn $1$ vừa nhỏ hơn $4$. Còn $\\mathbb{R}$ là hợp của hai tập.", "gloss": [["集合", "jíhé", "tập hợp"], ["则", "zé", "thì"]]},
+    {
+     "id": "t1-17",
+     "n": 17,
+     "st": "已知集合 $A=\\{1,a\\}$，$B=\\{1,2,3\\}$。若 $A\\subseteq B$，则 $a$ 的值可以是（　　）。",
+     "op": ["$2$", "$0$", "$4$", "$1$"],
+     "a": 0,
+     "vi": "Nếu $A$ là tập con của $B$ thì $a$ có thể bằng bao nhiêu?",
+     "ex": "$a$ phải thuộc $B$ và khác $1$, vì các phần tử của một tập không được trùng nhau.",
+     "gloss": [["集合", "jíhé", "tập hợp"], ["若", "ruò", "nếu"], ["则", "zé", "thì"], ["值", "zhí", "giá trị"]]
+    },
+    {"id": "t1-18", "n": 18, "st": "已知集合 $A=\\{x\\mid x^2=4\\}$，则 $A=$（　　）。", "op": ["$\\{4\\}$", "$\\{-2\\}$", "$\\{2\\}$", "$\\{-2,2\\}$"], "a": 3, "vi": "Tìm $A$, biết $x^2=4$.", "ex": "Phương trình $x^2=4$ có hai nghiệm $x=\\pm2$, đừng bỏ sót nghiệm âm.", "gloss": [["集合", "jíhé", "tập hợp"], ["则", "zé", "thì"]]}
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Bất phương trình",
+   "zh": "不等式",
+   "words": [
+    {"hz": "不等式", "py": "bùděngshì", "vi": "bất phương trình, bất đẳng thức", "zh": "解不等式 $x+1>0$", "ex": "giải bất phương trình $x+1>0$"},
+    {"hz": "解集", "py": "jiějí", "vi": "tập nghiệm", "zh": "不等式的解集", "ex": "tập nghiệm của bất phương trình"},
+    {"hz": "实数", "py": "shíshù", "vi": "số thực", "zh": "$a$ 为实数", "ex": "$a$ là số thực"},
+    {"hz": "区间", "py": "qūjiān", "vi": "khoảng, đoạn", "zh": "区间 $(1,3)$", "ex": "khoảng $(1,3)$"},
+    {"hz": "实数根", "py": "shíshùgēn", "vi": "nghiệm thực", "zh": "方程有两个实数根", "ex": "phương trình có hai nghiệm thực"},
+    {"hz": "绝对值", "py": "juéduìzhí", "vi": "giá trị tuyệt đối", "zh": "$-2$ 的绝对值是 $2$", "ex": "giá trị tuyệt đối của $-2$ là $2$"},
+    {"hz": "正数", "py": "zhèngshù", "vi": "số dương", "zh": "$5$ 是正数", "ex": "$5$ là số dương"},
+    {"hz": "负数", "py": "fùshù", "vi": "số âm", "zh": "$-5$ 是负数", "ex": "$-5$ là số âm"},
+    {"hz": "取值范围", "py": "qǔzhí fànwéi", "vi": "khoảng giá trị", "zh": "求 $a$ 的取值范围", "ex": "tìm khoảng giá trị của $a$"},
+    {"hz": "一元二次方程", "py": "yì yuán èr cì fāngchéng", "vi": "phương trình bậc hai một ẩn", "zh": "一元二次方程的根", "ex": "nghiệm của phương trình bậc hai"}
+   ],
+   "formulas": [
+    {"zh": "判别式", "vi": "Biệt thức", "tex": "$\\Delta=b^2-4ac$; hai nghiệm phân biệt khi $\\Delta>0$"},
+    {"zh": "一元二次不等式", "vi": "BPT bậc hai", "tex": "$(x-p)(x-q)<0\\ (p<q)$ thì $p<x<q$"},
+    {"zh": "分式不等式", "vi": "BPT phân thức", "tex": "$\\dfrac{x-p}{x-q}>0$ tương đương $(x-p)(x-q)>0$"},
+    {"zh": "绝对值", "vi": "Trị tuyệt đối", "tex": "$|x|<a$ thì $-a<x<a$; $|x|>a$ thì $x<-a$ hoặc $x>a$"},
+    {"zh": "基本不等式", "vi": "BĐT Cô-si", "tex": "$a+b\\ge 2\\sqrt{ab}\\ (a,b>0)$"}
+   ],
+   "questions": [
+    {"id": "t2-11", "n": 11, "st": "不等式 $2x-1<5$ 的解集是（　　）。", "op": ["$\\{x\\mid x<2\\}$", "$\\{x\\mid x>3\\}$", "$\\{x\\mid x<6\\}$", "$\\{x\\mid x<3\\}$"], "a": 3, "vi": "Tập nghiệm của $2x-1<5$?", "ex": "$2x<6$ nên $x<3$.", "gloss": []},
+    {"id": "t2-12", "n": 12, "st": "不等式 $x^2-5x+6<0$ 的解集是（　　）。", "op": ["$(1,6)$", "$(-3,-2)$", "$(2,3)$", "$(-\\infty,2)\\cup(3,+\\infty)$"], "a": 2, "vi": "Tập nghiệm của BPT bậc hai?", "ex": "$(x-2)(x-3)<0$: dấu $<$ nên lấy khoảng giữa hai nghiệm.", "gloss": []},
+    {"id": "t2-13", "n": 13, "st": "不等式 $x^2-9\\ge0$ 的解集是（　　）。", "op": ["$[3,+\\infty)$", "$[-3,3]$", "$(-\\infty,-3]\\cup[3,+\\infty)$", "$(-3,3)$"], "a": 2, "vi": "Tập nghiệm của $x^2-9\\ge0$?", "ex": "$(x-3)(x+3)\\ge0$: dấu $\\ge$ nên lấy hai phía ngoài, kể cả hai đầu.", "gloss": []},
+    {"id": "t2-14", "n": 14, "st": "不等式 $|x-1|<2$ 的解集是（　　）。", "op": ["$(-1,3)$", "$(-3,1)$", "$(1,3)$", "$(-\\infty,3)$"], "a": 0, "vi": "Tập nghiệm của BPT có giá trị tuyệt đối?", "ex": "$-2<x-1<2$, cộng $1$ vào cả ba vế.", "gloss": []},
+    {"id": "t2-15", "n": 15, "st": "不等式 $\\dfrac{x-4}{x+2}<0$ 的解集是（　　）。", "op": ["$[-2,4]$", "$(-2,4)$", "$(-\\infty,-2)\\cup(4,+\\infty)$", "$(-4,2)$"], "a": 1, "vi": "Tập nghiệm của BPT phân thức?", "ex": "Tương đương $(x-4)(x+2)<0$ nên $-2<x<4$. Tại $x=-2$ mẫu bằng $0$.", "gloss": []},
+    {"id": "t2-16", "n": 16, "st": "若 $a>b$，则下列不等式一定成立的是（　　）。", "op": ["$a+3>b+3$", "$-a>-b$", "$\\dfrac1a<\\dfrac1b$", "$a^2>b^2$"], "a": 0, "vi": "Nếu $a>b$ thì BĐT nào luôn đúng?", "ex": "Cộng cùng một số thì giữ chiều. Thử $a=1,b=-2$: $a^2<b^2$ và $\\dfrac1a>\\dfrac1b$; nhân với $-1$ phải đổi chiều.", "gloss": [["若", "ruò", "nếu"], ["则", "zé", "thì"], ["成立", "chénglì", "đúng, xảy ra"]]},
+    {"id": "t2-17", "n": 17, "st": "若 $x>0$，则 $x+\\dfrac9x$ 的最小值是（　　）。", "op": ["$3$", "$10$", "$9$", "$6$"], "a": 3, "vi": "Giá trị nhỏ nhất của $x+\\dfrac9x$ với $x>0$?", "ex": "$x+\\dfrac9x\\ge2\\sqrt9=6$, dấu bằng khi $x=3$.", "gloss": [["若", "ruò", "nếu"], ["则", "zé", "thì"], ["最小值", "zuìxiǎozhí", "giá trị nhỏ nhất"]]},
+    {"id": "t2-18", "n": 18, "st": "若一元二次方程 $x^2+4x+m=0$ 有两个不相等的实数根，则 $m$ 的取值范围是（　　）。", "op": ["$m\\le4$", "$m<4$", "$m<16$", "$m>4$"], "a": 1, "vi": "Tìm $m$ để phương trình có hai nghiệm thực phân biệt.", "ex": "$\\Delta=16-4m>0$ nên $m<4$. Nếu $m=4$ thì hai nghiệm bằng nhau.", "gloss": [["若", "ruò", "nếu"], ["相等", "xiāngděng", "bằng nhau"], ["则", "zé", "thì"]]}
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Tọa độ và hàm số",
+   "zh": "坐标与函数",
+   "words": [
+    {"hz": "函数", "py": "hánshù", "vi": "hàm số", "zh": "函数 $f(x)=2x$", "ex": "hàm số $f(x)=2x$"},
+    {"hz": "定义域", "py": "dìngyìyù", "vi": "tập xác định", "zh": "求函数的定义域", "ex": "tìm tập xác định của hàm số"},
+    {"hz": "值域", "py": "zhíyù", "vi": "tập giá trị", "zh": "函数的值域是 $\\mathbb{R}$", "ex": "tập giá trị của hàm số là $\\mathbb{R}$"},
+    {"hz": "自变量", "py": "zìbiànliàng", "vi": "biến số, đối số", "zh": "自变量 $x$", "ex": "biến số $x$"},
+    {"hz": "反函数", "py": "fǎnhánshù", "vi": "hàm số ngược", "zh": "求 $y=2x$ 的反函数", "ex": "tìm hàm ngược của $y=2x$"},
+    {"hz": "坐标", "py": "zuòbiāo", "vi": "tọa độ", "zh": "点 $P$ 的坐标", "ex": "tọa độ của điểm $P$"},
+    {"hz": "原点", "py": "yuándiǎn", "vi": "gốc tọa độ", "zh": "到原点的距离", "ex": "khoảng cách đến gốc tọa độ"},
+    {"hz": "象限", "py": "xiàngxiàn", "vi": "góc phần tư", "zh": "点在第二象限", "ex": "điểm nằm ở góc phần tư thứ hai"},
+    {"hz": "横坐标", "py": "héngzuòbiāo", "vi": "hoành độ", "zh": "横坐标为 $3$", "ex": "hoành độ bằng $3$"},
+    {"hz": "纵坐标", "py": "zòngzuòbiāo", "vi": "tung độ", "zh": "纵坐标为 $-1$", "ex": "tung độ bằng $-1$"}
+   ],
+   "formulas": [{"zh": "象限", "vi": "Góc phần tư", "tex": "一 $(+,+)$; 二 $(-,+)$; 三 $(-,-)$; 四 $(+,-)$"}, {"zh": "定义域", "vi": "Tập xác định", "tex": "mẫu $\\ne 0$; $\\sqrt{u}$ cần $u\\ge 0$; $\\sqrt[3]{u}$ với mọi $u$"}, {"zh": "反函数", "vi": "Hàm ngược", "tex": "đổi chỗ $x,y$ rồi giải theo $y$"}, {"zh": "对称", "vi": "Đối xứng", "tex": "qua trục $x$: $(a,-b)$; qua trục $y$: $(-a,b)$; qua gốc: $(-a,-b)$"}],
+   "questions": [
+    {"id": "t3-11", "n": 11, "st": "点 $(-3,2)$ 位于（　　）。", "op": ["第四象限", "第二象限", "第三象限", "第一象限"], "a": 1, "vi": "Điểm $(-3,2)$ nằm ở góc phần tư nào?", "ex": "Hoành độ âm, tung độ dương: góc phần tư thứ hai.", "gloss": [["位于", "wèiyú", "nằm ở"]]},
+    {"id": "t3-12", "n": 12, "st": "点 $P(3,-4)$ 到原点的距离是（　　）。", "op": ["$1$", "$7$", "$5$", "$25$"], "a": 2, "vi": "Khoảng cách từ $P$ đến gốc tọa độ?", "ex": "$\\sqrt{3^2+(-4)^2}=\\sqrt{25}=5$.", "gloss": []},
+    {"id": "t3-13", "n": 13, "st": "点 $P(2,5)$ 关于 $x$ 轴对称的点的坐标是（　　）。", "op": ["$(-2,-5)$", "$(2,-5)$", "$(-2,5)$", "$(5,2)$"], "a": 1, "vi": "Điểm đối xứng với $P$ qua trục $x$?", "ex": "Qua trục $x$ thì hoành độ giữ nguyên, tung độ đổi dấu.", "gloss": [["关于", "guānyú", "về; qua (đối xứng)"], ["轴", "zhóu", "trục"], ["对称", "duìchèn", "đối xứng"]]},
+    {"id": "t3-14", "n": 14, "st": "已知函数 $f(x)=2x^2-1$，则 $f(-3)=$（　　）。", "op": ["$17$", "$35$", "$11$", "$-19$"], "a": 0, "vi": "Tính $f(-3)$.", "ex": "$2\\cdot(-3)^2-1=18-1=17$. Chú ý $(-3)^2=9$.", "gloss": [["则", "zé", "thì"]]},
+    {"id": "t3-15", "n": 15, "st": "函数 $f(x)=\\sqrt{x-2}$ 的定义域是（　　）。", "op": ["$\\mathbb{R}$", "$(-\\infty,2]$", "$[2,+\\infty)$", "$(2,+\\infty)$"], "a": 2, "vi": "Tập xác định của $\\sqrt{x-2}$?", "ex": "Biểu thức dưới căn phải $\\ge0$: $x\\ge2$.", "gloss": []},
+    {"id": "t3-16", "n": 16, "st": "函数 $f(x)=\\dfrac{1}{x-1}$ 的定义域是（　　）。", "op": ["$\\{x\\mid x>1\\}$", "$\\mathbb{R}$", "$\\{x\\mid x\\ne0\\}$", "$\\{x\\mid x\\ne1\\}$"], "a": 3, "vi": "Tập xác định của $\\dfrac1{x-1}$?", "ex": "Mẫu khác $0$: $x\\ne1$.", "gloss": []},
+    {"id": "t3-17", "n": 17, "st": "函数 $y=3x+1$ 的反函数是（　　）。", "op": ["$y=\\dfrac x3-1$", "$y=1-3x$", "$y=\\dfrac{x+1}{3}$", "$y=\\dfrac{x-1}{3}$"], "a": 3, "vi": "Hàm ngược của $y=3x+1$?", "ex": "Đổi chỗ: $x=3y+1$ nên $y=\\dfrac{x-1}3$.", "gloss": []},
+    {"id": "t3-18", "n": 18, "st": "点 $M$ 的纵坐标为 $2$，且到 $y$ 轴的距离为 $3$，则点 $M$ 的坐标是（　　）。", "op": ["$(3,2)$ 或 $(-3,2)$", "只有 $(3,2)$", "$(2,3)$ 或 $(2,-3)$", "$(3,-2)$ 或 $(-3,-2)$"], "a": 0, "vi": "$M$ có tung độ $2$, cách trục $y$ một khoảng $3$. Tìm $M$.", "ex": "Khoảng cách đến trục $y$ là $|x|=3$ nên $x=\\pm3$.", "gloss": [["且", "qiě", "và"], ["轴", "zhóu", "trục"], ["则", "zé", "thì"]]}
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Tính chất của hàm số",
+   "zh": "函数的性质",
+   "words": [
+    {"hz": "奇函数", "py": "jīhánshù", "vi": "hàm số lẻ", "zh": "$y=x$ 是奇函数", "ex": "$y=x$ là hàm lẻ"},
+    {"hz": "偶函数", "py": "ǒuhánshù", "vi": "hàm số chẵn", "zh": "$y=x^2$ 是偶函数", "ex": "$y=x^2$ là hàm chẵn"},
+    {"hz": "增函数", "py": "zēnghánshù", "vi": "hàm đồng biến", "zh": "在 $\\mathbb{R}$ 上是增函数", "ex": "đồng biến trên $\\mathbb{R}$"},
+    {"hz": "减函数", "py": "jiǎnhánshù", "vi": "hàm nghịch biến", "zh": "在 $\\mathbb{R}$ 上是减函数", "ex": "nghịch biến trên $\\mathbb{R}$"},
+    {"hz": "单调递增", "py": "dāndiào dìzēng", "vi": "đơn điệu tăng", "zh": "函数单调递增", "ex": "hàm số đơn điệu tăng"},
+    {"hz": "单调递减", "py": "dāndiào dìjiǎn", "vi": "đơn điệu giảm", "zh": "函数单调递减", "ex": "hàm số đơn điệu giảm"},
+    {"hz": "最大值", "py": "zuìdàzhí", "vi": "giá trị lớn nhất", "zh": "函数的最大值是 $5$", "ex": "giá trị lớn nhất của hàm số là $5$"},
+    {"hz": "最小值", "py": "zuìxiǎozhí", "vi": "giá trị nhỏ nhất", "zh": "函数的最小值是 $0$", "ex": "giá trị nhỏ nhất của hàm số là $0$"},
+    {"hz": "对称", "py": "duìchèn", "vi": "đối xứng", "zh": "图象关于 $y$ 轴对称", "ex": "đồ thị đối xứng qua trục $y$"},
+    {"hz": "图象", "py": "túxiàng", "vi": "đồ thị", "zh": "函数的图象", "ex": "đồ thị của hàm số"}
+   ],
+   "formulas": [{"zh": "奇函数", "vi": "Hàm lẻ", "tex": "$f(-x)=-f(x)$, đồ thị đối xứng qua gốc tọa độ"}, {"zh": "偶函数", "vi": "Hàm chẵn", "tex": "$f(-x)=f(x)$, đồ thị đối xứng qua trục $y$"}, {"zh": "二次函数", "vi": "Hàm bậc hai", "tex": "đỉnh $x=-\\dfrac{b}{2a}$; $a>0$ có giá trị nhỏ nhất"}, {"zh": "一次函数", "vi": "Hàm bậc nhất", "tex": "$y=kx+b$: $k>0$ đồng biến, $k<0$ nghịch biến"}],
+   "questions": [
+    {"id": "t4-11", "n": 11, "st": "下列函数中，是偶函数的是（　　）。", "op": ["$y=x+1$", "$y=x^3$", "$y=x^2+1$", "$y=\\dfrac1x$"], "a": 2, "vi": "Hàm nào là hàm chẵn?", "ex": "$(-x)^2+1=x^2+1$. Các hàm $x^3$ và $\\dfrac1x$ là lẻ; $x+1$ không chẵn không lẻ.", "gloss": []},
+    {"id": "t4-12", "n": 12, "st": "下列函数中，是奇函数的是（　　）。", "op": ["$y=|x|$", "$y=x^2$", "$y=2x$", "$y=x^3+1$"], "a": 2, "vi": "Hàm nào là hàm lẻ?", "ex": "$2(-x)=-2x$. Hàm $x^3+1$ bị cộng thêm $1$ nên không còn lẻ.", "gloss": []},
+    {"id": "t4-13", "n": 13, "st": "下列函数中，在 $(-\\infty,+\\infty)$ 上是增函数的是（　　）。", "op": ["$y=x^2$", "$y=2x-3$", "$y=-x^3$", "$y=-x+3$"], "a": 1, "vi": "Hàm nào đồng biến trên toàn trục số?", "ex": "Hàm bậc nhất có hệ số góc $2>0$. Hàm $x^2$ giảm khi $x<0$.", "gloss": []},
+    {"id": "t4-14", "n": 14, "st": "函数 $f(x)=x^2-2x+5$ 的最小值是（　　）。", "op": ["$4$", "$6$", "$1$", "$5$"], "a": 0, "vi": "Giá trị nhỏ nhất của $f$?", "ex": "$f(x)=(x-1)^2+4\\ge4$.", "gloss": []},
+    {"id": "t4-15", "n": 15, "st": "若 $f(x)$ 是奇函数，且 $f(2)=5$，则 $f(-2)=$（　　）。", "op": ["$0$", "$5$", "$-2$", "$-5$"], "a": 3, "vi": "$f$ lẻ và $f(2)=5$. Tính $f(-2)$.", "ex": "Hàm lẻ: $f(-2)=-f(2)=-5$. Nếu là hàm chẵn thì mới bằng $5$.", "gloss": []},
+    {"id": "t4-16", "n": 16, "st": "函数 $y=-x^2+4$ 的最大值是（　　）。", "op": ["$-4$", "$4$", "$0$", "$2$"], "a": 1, "vi": "Giá trị lớn nhất của $y=-x^2+4$?", "ex": "$-x^2\\le0$ nên $y\\le4$, đạt tại $x=0$.", "gloss": []},
+    {"id": "t4-17", "n": 17, "st": "偶函数的图象关于（　　）对称。", "op": ["$y$ 轴", "原点", "$x$ 轴", "直线 $y=x$"], "a": 0, "vi": "Đồ thị hàm chẵn đối xứng qua đâu?", "ex": "Hàm chẵn đối xứng qua trục $y$, hàm lẻ đối xứng qua gốc tọa độ.", "gloss": [["关于", "guānyú", "về; qua (đối xứng)"]]},
+    {"id": "t4-18", "n": 18, "st": "函数 $f(x)=x^2-4x$ 的单调递减区间是（　　）。", "op": ["$(0,4)$", "$(-\\infty,4)$", "$(2,+\\infty)$", "$(-\\infty,2)$"], "a": 3, "vi": "Khoảng nghịch biến của $f$?", "ex": "Parabol mở lên, đỉnh tại $x=2$, nên giảm ở bên trái đỉnh.", "gloss": []}
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Mũ và logarit",
+   "zh": "指数与对数",
+   "words": [
+    {"hz": "指数", "py": "zhǐshù", "vi": "số mũ", "zh": "$2^3$ 的指数是 $3$", "ex": "số mũ của $2^3$ là $3$"},
+    {"hz": "对数", "py": "duìshù", "vi": "logarit", "zh": "以 $2$ 为底的对数", "ex": "logarit cơ số $2$"},
+    {"hz": "底数", "py": "dǐshù", "vi": "cơ số", "zh": "$2^3$ 的底数是 $2$", "ex": "cơ số của $2^3$ là $2$"},
+    {"hz": "幂", "py": "mì", "vi": "lũy thừa", "zh": "$2$ 的 $3$ 次幂", "ex": "lũy thừa bậc $3$ của $2$"},
+    {"hz": "指数函数", "py": "zhǐshù hánshù", "vi": "hàm số mũ", "zh": "指数函数 $y=2^x$", "ex": "hàm số mũ $y=2^x$"},
+    {"hz": "对数函数", "py": "duìshù hánshù", "vi": "hàm số logarit", "zh": "对数函数 $y=\\log_2 x$", "ex": "hàm logarit $y=\\log_2 x$"},
+    {"hz": "定点", "py": "dìngdiǎn", "vi": "điểm cố định", "zh": "图象经过定点 $P$", "ex": "đồ thị đi qua điểm cố định $P$"},
+    {"hz": "零点", "py": "língdiǎn", "vi": "nghiệm của hàm số ($f(x)=0$)", "zh": "函数的零点是 $1$", "ex": "nghiệm của hàm số là $1$"},
+    {"hz": "化简", "py": "huàjiǎn", "vi": "rút gọn", "zh": "化简 $a^2\\cdot a^3$", "ex": "rút gọn $a^2\\cdot a^3$"},
+    {"hz": "整数", "py": "zhěngshù", "vi": "số nguyên", "zh": "$n$ 是整数", "ex": "$n$ là số nguyên"}
+   ],
+   "formulas": [
+    {"zh": "幂的运算", "vi": "Lũy thừa", "tex": "$a^m a^n=a^{m+n}$; $(a^m)^n=a^{mn}$; $a^{-n}=\\dfrac{1}{a^n}$; $a^{\\frac{m}{n}}=\\sqrt[n]{a^m}$"},
+    {"zh": "对数运算", "vi": "Logarit", "tex": "$\\log_a M+\\log_a N=\\log_a(MN)$; $\\log_a M^n=n\\log_a M$"},
+    {"zh": "换底公式", "vi": "Đổi cơ số", "tex": "$\\log_a b=\\dfrac{\\log_c b}{\\log_c a}$"},
+    {"zh": "定点", "vi": "Điểm cố định", "tex": "$y=a^x$ qua $(0,1)$; $y=\\log_a x$ qua $(1,0)$"},
+    {"zh": "单调性", "vi": "Tính đơn điệu", "tex": "$a>1$ đồng biến; $0<a<1$ nghịch biến"}
+   ],
+   "questions": [
+    {"id": "t5-11", "n": 11, "st": "化简：$2^3\\cdot2^4=$（　　）。", "op": ["$4^7$", "$2^{12}$", "$4^{12}$", "$2^7$"], "a": 3, "vi": "Rút gọn.", "ex": "Cùng cơ số thì cộng số mũ: $3+4=7$.", "gloss": []},
+    {"id": "t5-12", "n": 12, "st": "$\\log_2 32=$（　　）。", "op": ["$6$", "$4$", "$5$", "$16$"], "a": 2, "vi": "Tính $\\log_2 32$.", "ex": "$2^5=32$.", "gloss": []},
+    {"id": "t5-13", "n": 13, "st": "$27^{\\frac23}=$（　　）。", "op": ["$18$", "$3$", "$9$", "$81$"], "a": 2, "vi": "Tính $27^{\\frac23}$.", "ex": "$27=3^3$ nên $27^{\\frac23}=3^2=9$.", "gloss": []},
+    {"id": "t5-14", "n": 14, "st": "$\\lg 4+\\lg 25=$（　　）。", "op": ["$2$", "$1$", "$\\lg 29$", "$100$"], "a": 0, "vi": "Tính ($\\lg$ là logarit cơ số $10$).", "ex": "$\\lg(4\\cdot25)=\\lg100=2$. Tổng logarit là logarit của tích, không phải của tổng.", "gloss": []},
+    {"id": "t5-15", "n": 15, "st": "函数 $y=\\log_2(x-3)$ 的定义域是（　　）。", "op": ["$(-\\infty,3)$", "$(3,+\\infty)$", "$[3,+\\infty)$", "$(0,+\\infty)$"], "a": 1, "vi": "Tập xác định?", "ex": "Biểu thức trong logarit phải dương: $x-3>0$.", "gloss": []},
+    {"id": "t5-16", "n": 16, "st": "若指数函数 $y=a^x$ 是增函数，则 $a$ 的取值范围是（　　）。", "op": ["$a>1$", "$a>0$", "$0<a<1$", "$a<1$"], "a": 0, "vi": "Tìm $a$ để hàm mũ đồng biến.", "ex": "Cơ số lớn hơn $1$ thì đồng biến, từ $0$ đến $1$ thì nghịch biến.", "gloss": []},
+    {"id": "t5-17", "n": 17, "st": "若 $3^{x-1}=9$，则 $x=$（　　）。", "op": ["$2$", "$3$", "$10$", "$4$"], "a": 1, "vi": "Giải phương trình mũ.", "ex": "$9=3^2$ nên $x-1=2$.", "gloss": []},
+    {"id": "t5-18", "n": 18, "st": "函数 $y=a^x+1$（$a>0$ 且 $a\\ne1$）的图象一定经过定点（　　）。", "op": ["$(1,2)$", "$(1,1)$", "$(0,1)$", "$(0,2)$"], "a": 3, "vi": "Đồ thị luôn đi qua điểm cố định nào?", "ex": "Cho $x=0$: $a^0+1=2$, không phụ thuộc $a$.", "gloss": []}
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Lượng giác (1)",
+   "zh": "三角函数（一）",
+   "words": [
+    {"hz": "三角函数", "py": "sānjiǎo hánshù", "vi": "hàm số lượng giác", "zh": "三角函数的值", "ex": "giá trị lượng giác"},
+    {"hz": "正弦", "py": "zhèngxián", "vi": "sin", "zh": "角 $\\alpha$ 的正弦", "ex": "sin của góc $\\alpha$"},
+    {"hz": "余弦", "py": "yúxián", "vi": "cos", "zh": "角 $\\alpha$ 的余弦", "ex": "cos của góc $\\alpha$"},
+    {"hz": "正切", "py": "zhèngqiē", "vi": "tan", "zh": "角 $\\alpha$ 的正切", "ex": "tan của góc $\\alpha$"},
+    {"hz": "锐角", "py": "ruìjiǎo", "vi": "góc nhọn", "zh": "$\\alpha$ 为锐角", "ex": "$\\alpha$ là góc nhọn"},
+    {"hz": "钝角", "py": "dùnjiǎo", "vi": "góc tù", "zh": "$\\alpha$ 为钝角", "ex": "$\\alpha$ là góc tù"},
+    {"hz": "直角", "py": "zhíjiǎo", "vi": "góc vuông", "zh": "直角是 $90^\\circ$", "ex": "góc vuông là $90^\\circ$"},
+    {"hz": "终边", "py": "zhōngbiān", "vi": "cạnh cuối của góc", "zh": "点 $P$ 在角 $\\alpha$ 的终边上", "ex": "điểm $P$ nằm trên cạnh cuối của góc $\\alpha$"},
+    {"hz": "弧度", "py": "húdù", "vi": "radian", "zh": "$180^\\circ$ 等于 $\\pi$ 弧度", "ex": "$180^\\circ$ bằng $\\pi$ radian"},
+    {"hz": "三角形", "py": "sānjiǎoxíng", "vi": "tam giác", "zh": "三角形 $ABC$", "ex": "tam giác $ABC$"}
+   ],
+   "formulas": [
+    {"zh": "特殊角", "vi": "Góc đặc biệt", "tex": "$\\sin 30^\\circ=\\dfrac12$; $\\sin 45^\\circ=\\dfrac{\\sqrt2}{2}$; $\\sin 60^\\circ=\\dfrac{\\sqrt3}{2}$; $\\cos\\alpha=\\sin(90^\\circ-\\alpha)$"},
+    {"zh": "正切", "vi": "tan", "tex": "$\\tan 30^\\circ=\\dfrac{\\sqrt3}{3}$; $\\tan 45^\\circ=1$; $\\tan 60^\\circ=\\sqrt3$"},
+    {"zh": "终边上的点", "vi": "Điểm $P(x,y)$", "tex": "$r=\\sqrt{x^2+y^2}$; $\\sin\\alpha=\\dfrac{y}{r}$; $\\cos\\alpha=\\dfrac{x}{r}$; $\\tan\\alpha=\\dfrac{y}{x}$"},
+    {"zh": "基本关系", "vi": "Hệ thức cơ bản", "tex": "$\\sin^2\\alpha+\\cos^2\\alpha=1$; $\\tan\\alpha=\\dfrac{\\sin\\alpha}{\\cos\\alpha}$"},
+    {"zh": "符号", "vi": "Dấu", "tex": "sin dương ở 一、二; cos dương ở 一、四; tan dương ở 一、三"}
+   ],
+   "questions": [
+    {"id": "t6-11", "n": 11, "st": "$60^\\circ$ 等于（　　）弧度。", "op": ["$\\dfrac{\\pi}{3}$", "$\\dfrac{\\pi}{6}$", "$\\dfrac{2\\pi}{3}$", "$\\dfrac{\\pi}{4}$"], "a": 0, "vi": "$60^\\circ$ bằng bao nhiêu radian?", "ex": "$60\\cdot\\dfrac{\\pi}{180}=\\dfrac{\\pi}3$.", "gloss": []},
+    {"id": "t6-12", "n": 12, "st": "$\\sin30^\\circ+\\cos60^\\circ=$（　　）。", "op": ["$1$", "$\\dfrac12$", "$\\dfrac{1+\\sqrt3}{2}$", "$\\sqrt3$"], "a": 0, "vi": "Tính tổng.", "ex": "$\\dfrac12+\\dfrac12=1$.", "gloss": []},
+    {"id": "t6-13", "n": 13, "st": "已知 $\\alpha$ 为锐角，且 $\\sin\\alpha=\\dfrac35$，则 $\\cos\\alpha=$（　　）。", "op": ["$\\dfrac25$", "$\\dfrac45$", "$\\dfrac34$", "$-\\dfrac45$"], "a": 1, "vi": "$\\alpha$ nhọn, $\\sin\\alpha=\\dfrac35$. Tính $\\cos\\alpha$.", "ex": "$\\cos\\alpha=\\sqrt{1-\\dfrac9{25}}=\\dfrac45$, góc nhọn nên lấy dấu dương.", "gloss": []},
+    {"id": "t6-14", "n": 14, "st": "已知角 $\\alpha$ 的终边经过点 $P(3,4)$，则 $\\sin\\alpha=$（　　）。", "op": ["$\\dfrac35$", "$\\dfrac43$", "$\\dfrac45$", "$\\dfrac34$"], "a": 2, "vi": "Cạnh cuối của $\\alpha$ đi qua $P(3,4)$. Tính $\\sin\\alpha$.", "ex": "$r=\\sqrt{9+16}=5$, $\\sin\\alpha=\\dfrac yr=\\dfrac45$.", "gloss": [["角", "jiǎo", "góc"]]},
+    {"id": "t6-15", "n": 15, "st": "若 $\\alpha$ 是第二象限角，则下列正确的是（　　）。", "op": ["$\\sin\\alpha>0$，$\\cos\\alpha>0$", "$\\sin\\alpha<0$，$\\cos\\alpha>0$", "$\\sin\\alpha<0$，$\\cos\\alpha<0$", "$\\sin\\alpha>0$，$\\cos\\alpha<0$"], "a": 3, "vi": "$\\alpha$ thuộc góc phần tư thứ hai. Ý nào đúng?", "ex": "Ở góc phần tư thứ hai $y>0$ nên sin dương, $x<0$ nên cos âm.", "gloss": [["角", "jiǎo", "góc"]]},
+    {"id": "t6-16", "n": 16, "st": "已知 $\\alpha$ 为钝角，且 $\\sin\\alpha=\\dfrac{12}{13}$，则 $\\tan\\alpha=$（　　）。", "op": ["$-\\dfrac{5}{12}$", "$\\dfrac{12}{5}$", "$-\\dfrac{12}{5}$", "$\\dfrac{5}{12}$"], "a": 2, "vi": "$\\alpha$ tù, $\\sin\\alpha=\\dfrac{12}{13}$. Tính $\\tan\\alpha$.", "ex": "Góc tù có $\\cos\\alpha=-\\dfrac5{13}$, nên $\\tan\\alpha=\\dfrac{12/13}{-5/13}=-\\dfrac{12}5$.", "gloss": []},
+    {"id": "t6-17", "n": 17, "st": "$\\tan45^\\circ-\\sin90^\\circ=$（　　）。", "op": ["$2$", "$1$", "$-1$", "$0$"], "a": 3, "vi": "Tính hiệu.", "ex": "$1-1=0$.", "gloss": []},
+    {"id": "t6-18", "n": 18, "st": "在直角三角形中，两条直角边分别为 $6$ 和 $8$，则最长边为（　　）。", "op": ["$12$", "$10$", "$14$", "$100$"], "a": 1, "vi": "Tam giác vuông có hai cạnh góc vuông $6$ và $8$. Cạnh dài nhất?", "ex": "$\\sqrt{36+64}=10$ (định lí Pytago).", "gloss": [["直角边", "zhíjiǎo biān", "cạnh góc vuông"], ["分别", "fēnbié", "lần lượt"], ["边", "biān", "cạnh"]]}
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Lượng giác (2)",
+   "zh": "三角函数（二）",
+   "words": [
+    {"hz": "公式", "py": "gōngshì", "vi": "công thức", "zh": "由公式可得", "ex": "theo công thức ta có"},
+    {"hz": "诱导公式", "py": "yòudǎo gōngshì", "vi": "công thức góc liên quan", "zh": "利用诱导公式", "ex": "dùng công thức góc liên quan"},
+    {"hz": "二倍角", "py": "èrbèijiǎo", "vi": "góc nhân đôi", "zh": "二倍角公式", "ex": "công thức nhân đôi"},
+    {"hz": "周期", "py": "zhōuqī", "vi": "chu kì", "zh": "函数的周期", "ex": "chu kì của hàm số"},
+    {"hz": "最小正周期", "py": "zuìxiǎo zhèng zhōuqī", "vi": "chu kì dương nhỏ nhất", "zh": "最小正周期为 $\\pi$", "ex": "chu kì nhỏ nhất là $\\pi$"},
+    {"hz": "周期函数", "py": "zhōuqī hánshù", "vi": "hàm số tuần hoàn", "zh": "$y=\\sin x$ 是周期函数", "ex": "$y=\\sin x$ là hàm tuần hoàn"},
+    {"hz": "求值", "py": "qiúzhí", "vi": "tính giá trị", "zh": "化简并求值", "ex": "rút gọn và tính giá trị"},
+    {"hz": "等式", "py": "děngshì", "vi": "đẳng thức", "zh": "下列等式正确的是", "ex": "đẳng thức nào dưới đây đúng"},
+    {"hz": "边长", "py": "biāncháng", "vi": "độ dài cạnh", "zh": "边长为 $3$", "ex": "độ dài cạnh bằng $3$"},
+    {"hz": "半角", "py": "bànjiǎo", "vi": "góc chia đôi", "zh": "半角公式", "ex": "công thức chia đôi góc"}
+   ],
+   "formulas": [
+    {"zh": "诱导公式", "vi": "Góc liên quan", "tex": "$\\sin(\\pi-\\alpha)=\\sin\\alpha$; $\\cos(\\pi-\\alpha)=-\\cos\\alpha$; $\\cos(-\\alpha)=\\cos\\alpha$; $\\sin(\\dfrac{\\pi}{2}+\\alpha)=\\cos\\alpha$"},
+    {"zh": "倍角与半角", "vi": "Nhân đôi, chia đôi", "tex": "$\\sin2\\alpha=2\\sin\\alpha\\cos\\alpha$; $\\cos2\\alpha=1-2\\sin^2\\alpha=2\\cos^2\\alpha-1$; $\\sin^2\\dfrac\\alpha2=\\dfrac{1-\\cos\\alpha}2$"},
+    {"zh": "和差公式", "vi": "Cộng góc", "tex": "$\\sin(\\alpha\\pm\\beta)=\\sin\\alpha\\cos\\beta\\pm\\cos\\alpha\\sin\\beta$; $\\cos(\\alpha\\pm\\beta)=\\cos\\alpha\\cos\\beta\\mp\\sin\\alpha\\sin\\beta$"},
+    {"zh": "周期", "vi": "Chu kì", "tex": "$\\sin\\omega x,\\cos\\omega x$: $T=\\dfrac{2\\pi}{|\\omega|}$; $\\tan\\omega x$: $T=\\dfrac{\\pi}{|\\omega|}$"},
+    {"zh": "余弦定理", "vi": "Định lí cos", "tex": "$c^2=a^2+b^2-2ab\\cos C$; diện tích $S=\\dfrac12ab\\sin C$"}
+   ],
+   "questions": [
+    {"id": "t7-11", "n": 11, "st": "函数 $y=\\sin2x$ 的最小正周期是（　　）。", "op": ["$\\pi$", "$4\\pi$", "$\\dfrac{\\pi}{2}$", "$2\\pi$"], "a": 0, "vi": "Chu kì nhỏ nhất của $\\sin2x$?", "ex": "$T=\\dfrac{2\\pi}2=\\pi$.", "gloss": []},
+    {"id": "t7-12", "n": 12, "st": "函数 $y=3\\sin x+1$ 的最大值是（　　）。", "op": ["$2$", "$1$", "$3$", "$4$"], "a": 3, "vi": "Giá trị lớn nhất của $3\\sin x+1$?", "ex": "$\\sin x\\le1$ nên $y\\le3+1=4$.", "gloss": []},
+    {"id": "t7-13", "n": 13, "st": "$\\sin120^\\circ=$（　　）。", "op": ["$\\dfrac12$", "$\\dfrac{\\sqrt3}{2}$", "$-\\dfrac12$", "$-\\dfrac{\\sqrt3}{2}$"], "a": 1, "vi": "Tính $\\sin120^\\circ$.", "ex": "$\\sin(180^\\circ-60^\\circ)=\\sin60^\\circ$.", "gloss": []},
+    {"id": "t7-14", "n": 14, "st": "下列等式正确的是（　　）。", "op": ["$\\sin(\\pi+\\alpha)=\\sin\\alpha$", "$\\cos(\\pi-\\alpha)=\\cos\\alpha$", "$\\cos(-\\alpha)=\\cos\\alpha$", "$\\sin(-\\alpha)=\\sin\\alpha$"], "a": 2, "vi": "Đẳng thức nào đúng?", "ex": "cos là hàm chẵn. Ba vế trái còn lại lần lượt bằng $-\\sin\\alpha$, $-\\cos\\alpha$, $-\\sin\\alpha$.", "gloss": []},
+    {"id": "t7-15", "n": 15, "st": "若 $\\sin\\alpha=\\dfrac13$，则 $\\cos2\\alpha=$（　　）。", "op": ["$\\dfrac79$", "$\\dfrac23$", "$\\dfrac89$", "$-\\dfrac79$"], "a": 0, "vi": "Tính $\\cos2\\alpha$.", "ex": "$1-2\\cdot\\dfrac19=\\dfrac79$.", "gloss": []},
+    {"id": "t7-16", "n": 16, "st": "$2\\sin15^\\circ\\cos15^\\circ=$（　　）。", "op": ["$1$", "$\\dfrac{\\sqrt3}{2}$", "$\\dfrac14$", "$\\dfrac12$"], "a": 3, "vi": "Tính giá trị.", "ex": "Đây là $\\sin2\\alpha$ với $\\alpha=15^\\circ$: $\\sin30^\\circ=\\dfrac12$.", "gloss": []},
+    {"id": "t7-17", "n": 17, "st": "函数 $y=\\tan4x$ 的最小正周期是（　　）。", "op": ["$\\pi$", "$4\\pi$", "$\\dfrac{\\pi}{4}$", "$\\dfrac{\\pi}{2}$"], "a": 2, "vi": "Chu kì nhỏ nhất của $\\tan4x$?", "ex": "Hàm tan dùng $T=\\dfrac{\\pi}{|\\omega|}=\\dfrac{\\pi}4$, không phải $\\dfrac{2\\pi}{|\\omega|}$.", "gloss": []},
+    {"id": "t7-18", "n": 18, "st": "三角形的两条边长为 $3$ 和 $4$，它们的夹角为 $60^\\circ$，则第三条边长为（　　）。", "op": ["$13$", "$\\sqrt{13}$", "$\\sqrt{37}$", "$5$"], "a": 1, "vi": "Hai cạnh $3$ và $4$, góc xen giữa $60^\\circ$. Cạnh thứ ba?", "ex": "Định lí cos: $9+16-2\\cdot3\\cdot4\\cdot\\dfrac12=13$.", "gloss": [["夹角", "jiājiǎo", "góc tạo bởi hai vectơ"]]}
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Dãy số",
+   "zh": "数列",
+   "words": [
+    {"hz": "数列", "py": "shùliè", "vi": "dãy số", "zh": "数列 $\\{a_n\\}$", "ex": "dãy số $\\{a_n\\}$"},
+    {"hz": "等差数列", "py": "děngchā shùliè", "vi": "cấp số cộng", "zh": "$1,3,5$ 是等差数列", "ex": "$1,3,5$ là cấp số cộng"},
+    {"hz": "等比数列", "py": "děngbǐ shùliè", "vi": "cấp số nhân", "zh": "$1,2,4$ 是等比数列", "ex": "$1,2,4$ là cấp số nhân"},
+    {"hz": "首项", "py": "shǒuxiàng", "vi": "số hạng đầu", "zh": "首项 $a_1=2$", "ex": "số hạng đầu $a_1=2$"},
+    {"hz": "公差", "py": "gōngchāi", "vi": "công sai", "zh": "公差 $d=3$", "ex": "công sai $d=3$"},
+    {"hz": "公比", "py": "gōngbǐ", "vi": "công bội", "zh": "公比 $q=2$", "ex": "công bội $q=2$"},
+    {"hz": "通项公式", "py": "tōngxiàng gōngshì", "vi": "công thức số hạng tổng quát", "zh": "求数列的通项公式", "ex": "tìm số hạng tổng quát của dãy"},
+    {"hz": "前n项和", "py": "qián n xiàng hé", "vi": "tổng $n$ số hạng đầu", "zh": "前 $n$ 项和为 $S_n$", "ex": "tổng $n$ số hạng đầu là $S_n$"},
+    {"hz": "正整数", "py": "zhèng zhěngshù", "vi": "số nguyên dương", "zh": "$n$ 为正整数", "ex": "$n$ là số nguyên dương"},
+    {"hz": "通项", "py": "tōngxiàng", "vi": "số hạng tổng quát", "zh": "通项为 $a_n=2n$", "ex": "số hạng tổng quát là $a_n=2n$"}
+   ],
+   "formulas": [
+    {"zh": "等差通项", "vi": "Cấp số cộng", "tex": "$a_n=a_1+(n-1)d$; $a,b,c$ lập cấp số cộng thì $2b=a+c$"},
+    {"zh": "等差求和", "vi": "Tổng", "tex": "$S_n=\\dfrac{n(a_1+a_n)}{2}$"},
+    {"zh": "等比通项", "vi": "Cấp số nhân", "tex": "$a_n=a_1q^{n-1}$; $a,b,c$ lập cấp số nhân thì $b^2=ac$"},
+    {"zh": "等比求和", "vi": "Tổng", "tex": "$S_n=\\dfrac{a_1(1-q^n)}{1-q}\\ (q\\ne1)$"},
+    {"zh": "由和求项", "vi": "Từ tổng ra số hạng", "tex": "$a_n=S_n-S_{n-1}\\ (n\\ge2)$"}
+   ],
+   "questions": [
+    {"id": "t8-11", "n": 11, "st": "等差数列 $2,5,8,\\cdots$ 的第 $10$ 项是（　　）。", "op": ["$27$", "$29$", "$30$", "$32$"], "a": 1, "vi": "Số hạng thứ $10$ của cấp số cộng?", "ex": "$a_{10}=2+9\\cdot3=29$. Nhân với $n-1=9$, không phải $10$.", "gloss": [["项", "xiàng", "số hạng"]]},
+    {"id": "t8-12", "n": 12, "st": "若 $4,a,10$ 是等差数列，则 $a=$（　　）。", "op": ["$7$", "$6$", "$8$", "$14$"], "a": 0, "vi": "$4,a,10$ lập cấp số cộng. Tìm $a$.", "ex": "$a=\\dfrac{4+10}2=7$.", "gloss": []},
+    {"id": "t8-13", "n": 13, "st": "已知等比数列的首项为 $3$，公比为 $2$，则第 $4$ 项是（　　）。", "op": ["$12$", "$24$", "$9$", "$48$"], "a": 1, "vi": "Số hạng thứ tư của cấp số nhân?", "ex": "$3\\cdot2^3=24$.", "gloss": [["项", "xiàng", "số hạng"]]},
+    {"id": "t8-14", "n": 14, "st": "已知等差数列 $\\{a_n\\}$ 中，$a_3=7$，$a_7=15$，则公差 $d=$（　　）。", "op": ["$2$", "$4$", "$8$", "$3$"], "a": 0, "vi": "Tìm công sai.", "ex": "$a_7-a_3=4d=8$ nên $d=2$.", "gloss": []},
+    {"id": "t8-15", "n": 15, "st": "已知等差数列的首项为 $1$，公差为 $2$，则前 $10$ 项和为（　　）。", "op": ["$110$", "$90$", "$100$", "$19$"], "a": 2, "vi": "Tổng $10$ số hạng đầu?", "ex": "$a_{10}=19$; $S_{10}=\\dfrac{10(1+19)}2=100$.", "gloss": [["项", "xiàng", "số hạng"]]},
+    {"id": "t8-16", "n": 16, "st": "数列 $1,2,4,8,\\cdots$ 的前 $6$ 项和为（　　）。", "op": ["$31$", "$32$", "$64$", "$63$"], "a": 3, "vi": "Tổng $6$ số hạng đầu?", "ex": "$\\dfrac{1-2^6}{1-2}=63$.", "gloss": [["项", "xiàng", "số hạng"]]},
+    {"id": "t8-17", "n": 17, "st": "已知 $2,x,18$ 是等比数列，且 $x>0$，则 $x=$（　　）。", "op": ["$36$", "$10$", "$6$", "$8$"], "a": 2, "vi": "$2,x,18$ lập cấp số nhân, $x>0$. Tìm $x$.", "ex": "$x^2=2\\cdot18=36$. Còn $10$ là trung bình cộng.", "gloss": []},
+    {"id": "t8-18", "n": 18, "st": "已知数列 $\\{a_n\\}$ 的通项公式为 $a_n=3n-1$，则 $20$ 是它的第（　　）项。", "op": ["$6$", "$8$", "$59$", "$7$"], "a": 3, "vi": "$20$ là số hạng thứ mấy?", "ex": "$3n-1=20$ nên $n=7$. Còn $59$ là $a_{20}$.", "gloss": [["项", "xiàng", "số hạng"]]}
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Đường thẳng",
+   "zh": "直线",
+   "words": [
+    {"hz": "直线", "py": "zhíxiàn", "vi": "đường thẳng", "zh": "直线 $l$ 与 $m$", "ex": "đường thẳng $l$ và $m$"},
+    {"hz": "斜率", "py": "xiélǜ", "vi": "hệ số góc", "zh": "直线的斜率为 $2$", "ex": "hệ số góc của đường thẳng là $2$"},
+    {"hz": "倾斜角", "py": "qīngxiéjiǎo", "vi": "góc nghiêng", "zh": "倾斜角为 $45^\\circ$", "ex": "góc nghiêng là $45^\\circ$"},
+    {"hz": "平行", "py": "píngxíng", "vi": "song song", "zh": "$l$ 与 $m$ 平行", "ex": "$l$ song song với $m$"},
+    {"hz": "垂直", "py": "chuízhí", "vi": "vuông góc", "zh": "$l$ 与 $m$ 垂直", "ex": "$l$ vuông góc với $m$"},
+    {"hz": "交点", "py": "jiāodiǎn", "vi": "giao điểm", "zh": "两条直线的交点", "ex": "giao điểm của hai đường thẳng"},
+    {"hz": "中点", "py": "zhōngdiǎn", "vi": "trung điểm", "zh": "$AB$ 的中点", "ex": "trung điểm của $AB$"},
+    {"hz": "方程", "py": "fāngchéng", "vi": "phương trình", "zh": "直线的方程", "ex": "phương trình đường thẳng"},
+    {"hz": "截距", "py": "jiéjù", "vi": "tung độ gốc, đoạn chắn", "zh": "在 $y$ 轴上的截距", "ex": "đoạn chắn trên trục $y$"},
+    {"hz": "过点", "py": "guòdiǎn", "vi": "đi qua điểm", "zh": "直线过点 $A$", "ex": "đường thẳng đi qua điểm $A$"}
+   ],
+   "formulas": [
+    {"zh": "斜率", "vi": "Hệ số góc", "tex": "$k=\\dfrac{y_2-y_1}{x_2-x_1}=\\tan\\theta$ ($\\theta$ là góc nghiêng)"},
+    {"zh": "点斜式", "vi": "Phương trình", "tex": "$y-y_0=k(x-x_0)$"},
+    {"zh": "平行与垂直", "vi": "Song song, vuông góc", "tex": "song song: $k_1=k_2$; vuông góc: $k_1k_2=-1$"},
+    {"zh": "两点距离", "vi": "Khoảng cách hai điểm", "tex": "$|AB|=\\sqrt{(x_1-x_2)^2+(y_1-y_2)^2}$"},
+    {"zh": "点到直线", "vi": "Điểm đến đường thẳng", "tex": "$d=\\dfrac{|Ax_0+By_0+C|}{\\sqrt{A^2+B^2}}$"}
+   ],
+   "questions": [
+    {"id": "t9-11", "n": 11, "st": "过点 $(1,2)$ 和 $(3,8)$ 的直线的斜率是（　　）。", "op": ["$3$", "$6$", "$-3$", "$\\dfrac13$"], "a": 0, "vi": "Hệ số góc của đường thẳng qua hai điểm?", "ex": "$\\dfrac{8-2}{3-1}=3$.", "gloss": []},
+    {"id": "t9-12", "n": 12, "st": "若直线的倾斜角为 $45^\\circ$，则它的斜率为（　　）。", "op": ["$1$", "$\\dfrac{\\sqrt2}{2}$", "$45$", "$-1$"], "a": 0, "vi": "Góc nghiêng $45^\\circ$ thì hệ số góc bằng bao nhiêu?", "ex": "$\\tan45^\\circ=1$.", "gloss": []},
+    {"id": "t9-13", "n": 13, "st": "过点 $(0,1)$，且斜率为 $3$ 的直线的方程是（　　）。", "op": ["$y=3x-1$", "$y=3x+1$", "$y=3x$", "$y=x+3$"], "a": 1, "vi": "Phương trình đường thẳng qua $(0,1)$, hệ số góc $3$?", "ex": "Cắt trục $y$ tại $1$ nên $b=1$.", "gloss": []},
+    {"id": "t9-14", "n": 14, "st": "与直线 $y=2x+1$ 平行的直线是（　　）。", "op": ["$y=\\dfrac12x+1$", "$y=-\\dfrac12x+1$", "$y=-2x+1$", "$y=2x-3$"], "a": 3, "vi": "Đường thẳng nào song song với $y=2x+1$?", "ex": "Cùng hệ số góc $2$, khác tung độ gốc. Đường có hệ số góc $-\\dfrac12$ thì vuông góc.", "gloss": []},
+    {"id": "t9-15", "n": 15, "st": "若直线 $l$ 与直线 $y=4x$ 垂直，则 $l$ 的斜率为（　　）。", "op": ["$-4$", "$4$", "$\\dfrac14$", "$-\\dfrac14$"], "a": 3, "vi": "$l$ vuông góc với $y=4x$. Hệ số góc của $l$?", "ex": "$k\\cdot4=-1$.", "gloss": []},
+    {"id": "t9-16", "n": 16, "st": "点 $A(1,2)$ 与点 $B(5,6)$ 的中点坐标是（　　）。", "op": ["$(4,4)$", "$(6,8)$", "$(3,4)$", "$(2,2)$"], "a": 2, "vi": "Trung điểm của $AB$?", "ex": "Lấy trung bình từng tọa độ: $\\dfrac{1+5}2=3$, $\\dfrac{2+6}2=4$.", "gloss": []},
+    {"id": "t9-17", "n": 17, "st": "直线 $y=x+1$ 与直线 $y=-x+5$ 的交点坐标是（　　）。", "op": ["$(3,2)$", "$(2,3)$", "$(4,5)$", "$(2,-3)$"], "a": 1, "vi": "Giao điểm của hai đường thẳng?", "ex": "$x+1=-x+5$ nên $x=2$, $y=3$.", "gloss": []},
+    {"id": "t9-18", "n": 18, "st": "原点到直线 $3x+4y-10=0$ 的距离是（　　）。", "op": ["$5$", "$1$", "$2$", "$10$"], "a": 2, "vi": "Khoảng cách từ gốc tọa độ đến đường thẳng?", "ex": "$\\dfrac{|-10|}{\\sqrt{9+16}}=\\dfrac{10}5=2$.", "gloss": []}
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Đường tròn và elip",
+   "zh": "圆与椭圆",
+   "words": [
+    {"hz": "弦长", "py": "xiáncháng", "vi": "độ dài dây cung", "zh": "直线被圆所截的弦长", "ex": "độ dài dây cung đường tròn cắt trên đường thẳng"},
+    {"hz": "圆心", "py": "yuánxīn", "vi": "tâm đường tròn", "zh": "圆心为 $(1,2)$", "ex": "tâm là $(1,2)$"},
+    {"hz": "半径", "py": "bànjìng", "vi": "bán kính", "zh": "半径为 $3$", "ex": "bán kính bằng $3$"},
+    {"hz": "直径", "py": "zhíjìng", "vi": "đường kính", "zh": "$AB$ 是圆的直径", "ex": "$AB$ là đường kính"},
+    {"hz": "椭圆", "py": "tuǒyuán", "vi": "elip", "zh": "椭圆的方程", "ex": "phương trình elip"},
+    {"hz": "焦点", "py": "jiāodiǎn", "vi": "tiêu điểm", "zh": "焦点在 $x$ 轴上", "ex": "tiêu điểm nằm trên trục $x$"},
+    {"hz": "长轴", "py": "chángzhóu", "vi": "trục lớn", "zh": "长轴长为 $10$", "ex": "độ dài trục lớn là $10$"},
+    {"hz": "短轴", "py": "duǎnzhóu", "vi": "trục bé", "zh": "短轴长为 $6$", "ex": "độ dài trục bé là $6$"},
+    {"hz": "焦距", "py": "jiāojù", "vi": "tiêu cự", "zh": "焦距为 $8$", "ex": "tiêu cự là $8$"},
+    {"hz": "离心率", "py": "líxīnlǜ", "vi": "tâm sai", "zh": "椭圆的离心率", "ex": "tâm sai của elip"}
+   ],
+   "formulas": [
+    {"zh": "圆", "vi": "Đường tròn", "tex": "$(x-a)^2+(y-b)^2=r^2$: tâm $(a,b)$, bán kính $r$"},
+    {"zh": "一般方程", "vi": "Dạng khai triển", "tex": "đưa về bình phương, ví dụ $x^2-4x=(x-2)^2-4$"},
+    {"zh": "椭圆", "vi": "Elip", "tex": "$\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\ (a>b)$: $c^2=a^2-b^2$, tiêu điểm $(\\pm c,0)$"},
+    {"zh": "量", "vi": "Các đại lượng", "tex": "trục lớn $2a$; trục bé $2b$; tiêu cự $2c$; $e=\\dfrac ca$"},
+    {"zh": "定义", "vi": "Định nghĩa", "tex": "$|PF_1|+|PF_2|=2a$"}
+   ],
+   "questions": [
+    {"id": "t10-11", "n": 11, "st": "圆 $(x-1)^2+(y+2)^2=9$ 的圆心和半径分别是（　　）。", "op": ["$(-1,2)$，$3$", "$(1,-2)$，$3$", "$(1,-2)$，$9$", "$(-1,2)$，$9$"], "a": 1, "vi": "Tâm và bán kính của đường tròn?", "ex": "$y+2=y-(-2)$ nên tâm là $(1,-2)$; $r=\\sqrt9=3$.", "gloss": [["圆", "yuán", "đường tròn"], ["分别", "fēnbié", "lần lượt"]]},
+    {"id": "t10-12", "n": 12, "st": "圆心为 $(2,0)$，半径为 $5$ 的圆的方程是（　　）。", "op": ["$(x+2)^2+y^2=25$", "$(x-2)^2+y^2=5$", "$x^2+(y-2)^2=25$", "$(x-2)^2+y^2=25$"], "a": 3, "vi": "Phương trình đường tròn tâm $(2,0)$, bán kính $5$?", "ex": "Thay vào công thức, vế phải là $r^2=25$.", "gloss": [["圆", "yuán", "đường tròn"]]},
+    {"id": "t10-13", "n": 13, "st": "圆 $x^2+y^2-6x=0$ 的半径是（　　）。", "op": ["$9$", "$3$", "$6$", "$\\sqrt6$"], "a": 1, "vi": "Bán kính của đường tròn?", "ex": "$(x-3)^2+y^2=9$ nên $r=3$.", "gloss": [["圆", "yuán", "đường tròn"]]},
+    {"id": "t10-14", "n": 14, "st": "椭圆 $\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1$ 的长轴长为（　　）。", "op": ["$10$", "$5$", "$6$", "$25$"], "a": 0, "vi": "Độ dài trục lớn của elip?", "ex": "$a=5$, trục lớn là $2a=10$. Đáp án $5$ chỉ là nửa trục lớn.", "gloss": [["长轴长", "chángzhóu cháng", "độ dài trục lớn"]]},
+    {"id": "t10-15", "n": 15, "st": "椭圆 $\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1$ 的焦点坐标是（　　）。", "op": ["$(\\pm\\sqrt{34},0)$", "$(\\pm5,0)$", "$(\\pm4,0)$", "$(0,\\pm4)$"], "a": 2, "vi": "Tiêu điểm của elip?", "ex": "$c^2=25-9=16$; số lớn nằm dưới $x^2$ nên tiêu điểm ở trục $x$.", "gloss": []},
+    {"id": "t10-16", "n": 16, "st": "椭圆 $\\dfrac{x^2}{4}+\\dfrac{y^2}{3}=1$ 的离心率是（　　）。", "op": ["$\\dfrac14$", "$\\dfrac{\\sqrt3}{2}$", "$\\dfrac12$", "$2$"], "a": 2, "vi": "Tâm sai của elip?", "ex": "$c=\\sqrt{4-3}=1$, $e=\\dfrac ca=\\dfrac12$. Elip luôn có $e<1$.", "gloss": []},
+    {"id": "t10-17", "n": 17, "st": "已知 $A(0,0)$，$B(6,8)$，$AB$ 是圆的直径，则圆的半径是（　　）。", "op": ["$5$", "$25$", "$7$", "$10$"], "a": 0, "vi": "$AB$ là đường kính. Bán kính?", "ex": "$|AB|=\\sqrt{36+64}=10$ nên bán kính là $5$.", "gloss": [["圆", "yuán", "đường tròn"]]},
+    {"id": "t10-18", "n": 18, "st": "点 $P$ 在椭圆 $\\dfrac{x^2}{16}+\\dfrac{y^2}{7}=1$ 上，$F_1,F_2$ 是焦点。若 $|PF_1|=3$，则 $|PF_2|=$（　　）。", "op": ["$13$", "$1$", "$3$", "$5$"], "a": 3, "vi": "$P$ thuộc elip, $|PF_1|=3$. Tính $|PF_2|$.", "ex": "Tổng hai khoảng cách là $2a=8$, nên $8-3=5$.", "gloss": []}
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Hypebol và parabol",
+   "zh": "双曲线与抛物线",
+   "words": [
+    {"hz": "双曲线", "py": "shuāngqūxiàn", "vi": "hypebol", "zh": "双曲线的焦点", "ex": "tiêu điểm của hypebol"},
+    {"hz": "抛物线", "py": "pāowùxiàn", "vi": "parabol", "zh": "抛物线 $y^2=2x$", "ex": "parabol $y^2=2x$"},
+    {"hz": "渐近线", "py": "jiànjìnxiàn", "vi": "đường tiệm cận", "zh": "双曲线的渐近线", "ex": "tiệm cận của hypebol"},
+    {"hz": "准线", "py": "zhǔnxiàn", "vi": "đường chuẩn", "zh": "抛物线的准线", "ex": "đường chuẩn của parabol"},
+    {"hz": "顶点", "py": "dǐngdiǎn", "vi": "đỉnh", "zh": "顶点为原点", "ex": "đỉnh là gốc tọa độ"},
+    {"hz": "实轴", "py": "shízhóu", "vi": "trục thực", "zh": "实轴长为 $6$", "ex": "độ dài trục thực là $6$"},
+    {"hz": "虚轴", "py": "xūzhóu", "vi": "trục ảo", "zh": "虚轴长为 $8$", "ex": "độ dài trục ảo là $8$"},
+    {"hz": "标准方程", "py": "biāozhǔn fāngchéng", "vi": "phương trình chính tắc", "zh": "椭圆的标准方程", "ex": "phương trình chính tắc của elip"},
+    {"hz": "相切", "py": "xiāngqiē", "vi": "tiếp xúc", "zh": "直线与圆相切", "ex": "đường thẳng tiếp xúc với đường tròn"},
+    {"hz": "相交", "py": "xiāngjiāo", "vi": "cắt nhau", "zh": "直线与圆相交", "ex": "đường thẳng cắt đường tròn"}
+   ],
+   "formulas": [
+    {"zh": "双曲线", "vi": "Hypebol", "tex": "$\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1$: $c^2=a^2+b^2$; $e=\\dfrac ca$"},
+    {"zh": "渐近线", "vi": "Tiệm cận", "tex": "$y=\\pm\\dfrac ba x$"},
+    {"zh": "抛物线", "vi": "Parabol", "tex": "$y^2=2px$: tiêu điểm $(\\dfrac p2,0)$, đường chuẩn $x=-\\dfrac p2$"},
+    {"zh": "焦半径", "vi": "Khoảng cách tới tiêu điểm", "tex": "$|PF|=x_P+\\dfrac p2$"},
+    {"zh": "直线与圆", "vi": "Đường thẳng và đường tròn", "tex": "$d<r$ 相交 (cắt); $d=r$ 相切 (tiếp xúc); $d>r$ 相离 (rời nhau); độ dài dây cung $2\\sqrt{r^2-d^2}$"}
+   ],
+   "questions": [
+    {"id": "t11-11", "n": 11, "st": "双曲线 $\\dfrac{x^2}{9}-\\dfrac{y^2}{16}=1$ 的焦距为（　　）。", "op": ["$8$", "$5$", "$10$", "$2\\sqrt7$"], "a": 2, "vi": "Tiêu cự của hypebol?", "ex": "$c^2=9+16=25$, $2c=10$. Hypebol thì cộng, elip mới trừ.", "gloss": []},
+    {"id": "t11-12", "n": 12, "st": "双曲线 $\\dfrac{x^2}{9}-\\dfrac{y^2}{16}=1$ 的渐近线方程是（　　）。", "op": ["$y=\\pm\\dfrac34x$", "$y=\\pm\\dfrac43x$", "$y=\\pm\\dfrac53x$", "$y=\\pm\\dfrac{16}{9}x$"], "a": 1, "vi": "Phương trình tiệm cận?", "ex": "$a=3$, $b=4$, $y=\\pm\\dfrac bax$.", "gloss": []},
+    {"id": "t11-13", "n": 13, "st": "抛物线 $y^2=8x$ 的焦点坐标是（　　）。", "op": ["$(0,2)$", "$(2,0)$", "$(8,0)$", "$(4,0)$"], "a": 1, "vi": "Tiêu điểm của parabol?", "ex": "$2p=8$, $p=4$, tiêu điểm $(\\dfrac p2,0)=(2,0)$.", "gloss": []},
+    {"id": "t11-14", "n": 14, "st": "抛物线 $y^2=12x$ 的准线方程是（　　）。", "op": ["$x=-3$", "$y=-3$", "$x=3$", "$x=-6$"], "a": 0, "vi": "Đường chuẩn của parabol?", "ex": "$p=6$, đường chuẩn $x=-\\dfrac p2=-3$.", "gloss": []},
+    {"id": "t11-15", "n": 15, "st": "点 $P$ 在抛物线 $y^2=8x$ 上，且 $P$ 的横坐标为 $3$，则 $P$ 到焦点的距离是（　　）。", "op": ["$7$", "$3$", "$5$", "$1$"], "a": 2, "vi": "$P$ thuộc parabol, hoành độ $3$. Khoảng cách đến tiêu điểm?", "ex": "$x_P+\\dfrac p2=3+2=5$.", "gloss": []},
+    {"id": "t11-16", "n": 16, "st": "双曲线 $\\dfrac{x^2}{4}-\\dfrac{y^2}{5}=1$ 的离心率是（　　）。", "op": ["$\\dfrac12$", "$\\dfrac94$", "$\\dfrac{\\sqrt5}{2}$", "$\\dfrac32$"], "a": 3, "vi": "Tâm sai của hypebol?", "ex": "$c=\\sqrt{4+5}=3$, $a=2$, $e=\\dfrac32$. Hypebol luôn có $e>1$.", "gloss": []},
+    {"id": "t11-17", "n": 17, "st": "直线 $y=3$ 与圆 $x^2+y^2=9$ 的位置关系是（　　）。", "op": ["相切", "直线过圆心", "相交", "相离"], "a": 0, "vi": "Vị trí tương đối của đường thẳng và đường tròn?", "ex": "Khoảng cách từ tâm đến đường thẳng là $3$, đúng bằng bán kính nên tiếp xúc.", "gloss": [["圆", "yuán", "đường tròn"], ["位置关系", "wèizhì guānxì", "vị trí tương đối"]]},
+    {"id": "t11-18", "n": 18, "st": "以原点为顶点，焦点为 $(0,1)$ 的抛物线的标准方程是（　　）。", "op": ["$x^2=y$", "$x^2=2y$", "$y^2=4x$", "$x^2=4y$"], "a": 3, "vi": "Parabol đỉnh ở gốc, tiêu điểm $(0,1)$?", "ex": "Tiêu điểm trên trục $y$ nên dạng $x^2=2py$, $\\dfrac p2=1$, $2p=4$.", "gloss": [["以", "yǐ", "lấy, dùng, bằng (văn viết); để"]]}
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Vectơ và số phức",
+   "zh": "向量与复数",
+   "words": [
+    {"hz": "向量", "py": "xiàngliàng", "vi": "vectơ", "zh": "向量 $\\vec a=(1,2)$", "ex": "vectơ $\\vec a=(1,2)$"},
+    {"hz": "模", "py": "mó", "vi": "độ dài, môđun", "zh": "向量 $\\vec a$ 的模", "ex": "độ dài của $\\vec a$"},
+    {"hz": "数量积", "py": "shùliàngjī", "vi": "tích vô hướng", "zh": "$\\vec a$ 与 $\\vec b$ 的数量积", "ex": "tích vô hướng của $\\vec a$ và $\\vec b$"},
+    {"hz": "夹角", "py": "jiājiǎo", "vi": "góc tạo bởi hai vectơ", "zh": "夹角为 $60^\\circ$", "ex": "góc giữa hai vectơ là $60^\\circ$"},
+    {"hz": "共线", "py": "gòngxiàn", "vi": "cùng phương, thẳng hàng", "zh": "三点共线", "ex": "ba điểm thẳng hàng"},
+    {"hz": "复数", "py": "fùshù", "vi": "số phức", "zh": "复数 $z=1+i$", "ex": "số phức $z=1+i$"},
+    {"hz": "实部", "py": "shíbù", "vi": "phần thực", "zh": "$z$ 的实部是 $1$", "ex": "phần thực của $z$ là $1$"},
+    {"hz": "虚部", "py": "xūbù", "vi": "phần ảo", "zh": "$z$ 的虚部是 $2$", "ex": "phần ảo của $z$ là $2$"},
+    {"hz": "虚数单位", "py": "xūshù dānwèi", "vi": "đơn vị ảo", "zh": "$i$ 为虚数单位", "ex": "$i$ là đơn vị ảo"},
+    {"hz": "共轭复数", "py": "gòng'è fùshù", "vi": "số phức liên hợp", "zh": "$z$ 的共轭复数", "ex": "số phức liên hợp của $z$"}
+   ],
+   "formulas": [
+    {"zh": "数量积", "vi": "Tích vô hướng", "tex": "$\\vec a\\cdot\\vec b=x_1x_2+y_1y_2=|\\vec a||\\vec b|\\cos\\theta$"},
+    {"zh": "模", "vi": "Độ dài", "tex": "$|\\vec a|=\\sqrt{x^2+y^2}$"},
+    {"zh": "垂直与共线", "vi": "Vuông góc, cùng phương", "tex": "vuông góc: $x_1x_2+y_1y_2=0$; cùng phương: $x_1y_2=x_2y_1$"},
+    {"zh": "复数", "vi": "Số phức", "tex": "$i^2=-1$; $|a+bi|=\\sqrt{a^2+b^2}$; liên hợp $a-bi$"},
+    {"zh": "除法", "vi": "Phép chia", "tex": "nhân cả tử và mẫu với số phức liên hợp của mẫu"}
+   ],
+   "questions": [
+    {"id": "t12-11", "n": 11, "st": "已知向量 $\\vec a=(1,2)$，$\\vec b=(3,-1)$，则 $\\vec a+\\vec b=$（　　）。", "op": ["$(2,-3)$", "$(3,-2)$", "$(4,1)$", "$(4,3)$"], "a": 2, "vi": "Tính tổng hai vectơ.", "ex": "Cộng từng tọa độ. Đáp án $(2,-3)$ là $\\vec b-\\vec a$.", "gloss": []},
+    {"id": "t12-12", "n": 12, "st": "已知向量 $\\vec a=(2,3)$，$\\vec b=(4,-1)$，则 $\\vec a\\cdot\\vec b=$（　　）。", "op": ["$11$", "$5$", "$(8,-3)$", "$-5$"], "a": 1, "vi": "Tính tích vô hướng.", "ex": "$2\\cdot4+3\\cdot(-1)=5$. Kết quả là một số, không phải vectơ.", "gloss": []},
+    {"id": "t12-13", "n": 13, "st": "向量 $\\vec a=(3,-4)$ 的模是（　　）。", "op": ["$25$", "$-1$", "$7$", "$5$"], "a": 3, "vi": "Độ dài của $\\vec a$?", "ex": "$\\sqrt{9+16}=5$.", "gloss": []},
+    {"id": "t12-14", "n": 14, "st": "若向量 $\\vec a=(2,m)$ 与 $\\vec b=(3,-1)$ 垂直，则 $m=$（　　）。", "op": ["$-\\dfrac23$", "$-6$", "$6$", "$\\dfrac23$"], "a": 2, "vi": "Tìm $m$ để hai vectơ vuông góc.", "ex": "$2\\cdot3+m\\cdot(-1)=0$ nên $m=6$. Còn $-\\dfrac23$ là khi cùng phương.", "gloss": []},
+    {"id": "t12-15", "n": 15, "st": "若向量 $\\vec a=(1,2)$ 与 $\\vec b=(x,6)$ 共线，则 $x=$（　　）。", "op": ["$2$", "$-12$", "$12$", "$3$"], "a": 3, "vi": "Tìm $x$ để hai vectơ cùng phương.", "ex": "$1\\cdot6=2x$ nên $x=3$.", "gloss": []},
+    {"id": "t12-16", "n": 16, "st": "复数 $z=5-3i$ 的虚部是（　　）。", "op": ["$3$", "$-3$", "$5$", "$-3i$"], "a": 1, "vi": "Phần ảo của $z$?", "ex": "Phần ảo là hệ số của $i$, tính cả dấu, không kèm $i$.", "gloss": []},
+    {"id": "t12-17", "n": 17, "st": "设 $i$ 为虚数单位，则 $(1+2i)(1-2i)=$（　　）。", "op": ["$5$", "$1-4i$", "$-3$", "$5i$"], "a": 0, "vi": "Nhân hai số phức.", "ex": "$1-(2i)^2=1+4=5$, vì $i^2=-1$.", "gloss": []},
+    {"id": "t12-18", "n": 18, "st": "复数 $\\dfrac{2}{1+i}$ 等于（　　）。", "op": ["$1-i$", "$1+i$", "$-1+i$", "$2-2i$"], "a": 0, "vi": "Tính phép chia.", "ex": "Nhân với $1-i$: $\\dfrac{2(1-i)}{2}=1-i$.", "gloss": []}
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Đạo hàm và hình không gian",
+   "zh": "导数与立体几何",
+   "words": [
+    {"hz": "导数", "py": "dǎoshù", "vi": "đạo hàm", "zh": "求函数的导数", "ex": "tính đạo hàm của hàm số"},
+    {"hz": "切线", "py": "qiēxiàn", "vi": "tiếp tuyến", "zh": "曲线在点 $P$ 处的切线", "ex": "tiếp tuyến của đường cong tại $P$"},
+    {"hz": "极值", "py": "jízhí", "vi": "cực trị", "zh": "函数的极值", "ex": "cực trị của hàm số"},
+    {"hz": "正方体", "py": "zhèngfāngtǐ", "vi": "hình lập phương", "zh": "正方体的棱长为 $2$", "ex": "cạnh hình lập phương là $2$"},
+    {"hz": "长方体", "py": "chángfāngtǐ", "vi": "hình hộp chữ nhật", "zh": "长方体的高", "ex": "chiều cao hình hộp chữ nhật"},
+    {"hz": "圆柱", "py": "yuánzhù", "vi": "hình trụ", "zh": "圆柱的底面", "ex": "đáy hình trụ"},
+    {"hz": "圆锥", "py": "yuánzhuī", "vi": "hình nón", "zh": "圆锥的高", "ex": "chiều cao hình nón"},
+    {"hz": "棱长", "py": "léngcháng", "vi": "độ dài cạnh (khối đa diện)", "zh": "正方体的棱长", "ex": "độ dài cạnh hình lập phương"},
+    {"hz": "体积", "py": "tǐjī", "vi": "thể tích", "zh": "球的体积", "ex": "thể tích hình cầu"},
+    {"hz": "表面积", "py": "biǎomiànjī", "vi": "diện tích toàn phần (bề mặt)", "zh": "正方体的表面积", "ex": "diện tích toàn phần hình lập phương"}
+   ],
+   "formulas": [
+    {"zh": "求导", "vi": "Đạo hàm", "tex": "$(x^n)'=nx^{n-1}$; $(\\sin x)'=\\cos x$; $(e^x)'=e^x$; $(\\ln x)'=\\dfrac1x$"},
+    {"zh": "切线", "vi": "Tiếp tuyến", "tex": "hệ số góc tại $x_0$ là $f'(x_0)$"},
+    {"zh": "单调性", "vi": "Đơn điệu", "tex": "$f'(x)>0$ đồng biến; $f'(x)<0$ nghịch biến"},
+    {"zh": "圆柱与圆锥", "vi": "Trụ và nón", "tex": "$V=\\pi r^2h$; $V=\\dfrac13\\pi r^2h$"},
+    {"zh": "球", "vi": "Cầu", "tex": "$V=\\dfrac43\\pi r^3$; $S=4\\pi r^2$"}
+   ],
+   "questions": [
+    {"id": "t13-11", "n": 11, "st": "函数 $f(x)=x^3+2x$ 的导数是（　　）。", "op": ["$3x^3+2$", "$3x^2+2$", "$3x^2$", "$x^2+2$"], "a": 1, "vi": "Đạo hàm của $f$?", "ex": "$(x^3)'=3x^2$, $(2x)'=2$.", "gloss": []},
+    {"id": "t13-12", "n": 12, "st": "已知 $f(x)=x^2+3x$，则 $f'(1)=$（　　）。", "op": ["$2$", "$4$", "$5$", "$3$"], "a": 2, "vi": "Tính $f'(1)$.", "ex": "$f'(x)=2x+3$, $f'(1)=5$. Còn $4$ là $f(1)$.", "gloss": []},
+    {"id": "t13-13", "n": 13, "st": "曲线 $y=x^2$ 在点 $(1,1)$ 处的切线方程是（　　）。", "op": ["$y=2x$", "$y=2x+1$", "$y=x$", "$y=2x-1$"], "a": 3, "vi": "Tiếp tuyến tại $(1,1)$?", "ex": "Hệ số góc $y'(1)=2$; $y-1=2(x-1)$.", "gloss": [["曲线", "qūxiàn", "đường cong"], ["处", "chù", "nơi, chỗ; (chǔ) ở, đối xử"]]},
+    {"id": "t13-14", "n": 14, "st": "函数 $f(x)=x^3-3x$ 的极大值是（　　）。", "op": ["$2$", "$0$", "$-2$", "$-1$"], "a": 0, "vi": "Giá trị cực đại của $f$?", "ex": "$f'(x)=0$ tại $x=\\pm1$; $f(-1)=2$ là cực đại, $f(1)=-2$ là cực tiểu.", "gloss": [["值", "zhí", "giá trị"]]},
+    {"id": "t13-15", "n": 15, "st": "棱长为 $3$ 的正方体的表面积是（　　）。", "op": ["$36$", "$54$", "$9$", "$27$"], "a": 1, "vi": "Diện tích toàn phần của hình lập phương cạnh $3$?", "ex": "$6\\cdot3^2=54$. Còn $27$ là thể tích.", "gloss": []},
+    {"id": "t13-16", "n": 16, "st": "底面半径为 $2$，高为 $3$ 的圆柱的体积是（　　）。", "op": ["$18\\pi$", "$6\\pi$", "$12\\pi$", "$4\\pi$"], "a": 2, "vi": "Thể tích hình trụ?", "ex": "$\\pi\\cdot2^2\\cdot3=12\\pi$. Nếu là hình nón thì mới được $4\\pi$.", "gloss": [["底面", "dǐmiàn", "mặt đáy"]]},
+    {"id": "t13-17", "n": 17, "st": "半径为 $3$ 的球的体积是（　　）。", "op": ["$36\\pi$", "$12\\pi$", "$108\\pi$", "$27\\pi$"], "a": 0, "vi": "Thể tích hình cầu bán kính $3$?", "ex": "$\\dfrac43\\pi\\cdot27=36\\pi$.", "gloss": []},
+    {"id": "t13-18", "n": 18, "st": "长方体的长、宽、高分别为 $2,3,4$，则它的体积是（　　）。", "op": ["$12$", "$9$", "$52$", "$24$"], "a": 3, "vi": "Thể tích hình hộp chữ nhật?", "ex": "$2\\cdot3\\cdot4=24$. Còn $52$ là diện tích toàn phần.", "gloss": [["宽", "kuān", "rộng (bề ngang)"], ["分别", "fēnbié", "lần lượt"]]}
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Xác suất và thống kê",
+   "zh": "概率与统计",
+   "words": [
+    {"hz": "概率", "py": "gàilǜ", "vi": "xác suất", "zh": "求事件的概率", "ex": "tính xác suất của biến cố"},
+    {"hz": "随机", "py": "suíjī", "vi": "ngẫu nhiên", "zh": "随机选一人", "ex": "chọn ngẫu nhiên một người"},
+    {"hz": "抽取", "py": "chōuqǔ", "vi": "rút ra, lấy ra", "zh": "抽取两个球", "ex": "lấy ra hai quả bóng"},
+    {"hz": "样本", "py": "yàngběn", "vi": "mẫu", "zh": "样本的平均数", "ex": "trung bình của mẫu"},
+    {"hz": "平均数", "py": "píngjūnshù", "vi": "số trung bình", "zh": "这组数据的平均数", "ex": "trung bình của dãy số liệu"},
+    {"hz": "中位数", "py": "zhōngwèishù", "vi": "số trung vị", "zh": "这组数据的中位数", "ex": "trung vị của dãy số liệu"},
+    {"hz": "众数", "py": "zhòngshù", "vi": "mốt (giá trị xuất hiện nhiều nhất)", "zh": "这组数据的众数", "ex": "mốt của dãy số liệu"},
+    {"hz": "方差", "py": "fāngchà", "vi": "phương sai", "zh": "方差越小越稳定", "ex": "phương sai càng nhỏ càng ổn định"},
+    {"hz": "标准差", "py": "biāozhǔnchà", "vi": "độ lệch chuẩn", "zh": "标准差是方差的平方根", "ex": "độ lệch chuẩn là căn bậc hai của phương sai"},
+    {"hz": "正态分布", "py": "zhèngtài fēnbù", "vi": "phân phối chuẩn", "zh": "$X$ 服从正态分布", "ex": "$X$ tuân theo phân phối chuẩn"}
+   ],
+   "formulas": [
+    {"zh": "古典概型", "vi": "Xác suất cổ điển", "tex": "$P(A)=\\dfrac mn$: $m$ số kết quả thuận lợi, $n$ tổng số kết quả"},
+    {"zh": "对立事件", "vi": "Biến cố đối", "tex": "$P(\\bar A)=1-P(A)$"},
+    {"zh": "独立事件", "vi": "Biến cố độc lập", "tex": "$P(AB)=P(A)P(B)$"},
+    {"zh": "组合数", "vi": "Tổ hợp", "tex": "$C_n^2=\\dfrac{n(n-1)}{2}$"},
+    {"zh": "方差", "vi": "Phương sai", "tex": "$s^2=\\dfrac1n\\left[(x_1-\\bar x)^2+\\cdots+(x_n-\\bar x)^2\\right]$"},
+    {"zh": "正态分布", "vi": "Phân phối chuẩn", "tex": "$X\\sim N(\\mu,\\sigma^2)$ đối xứng qua $x=\\mu$"}
+   ],
+   "questions": [
+    {"id": "t14-11", "n": 11, "st": "掷一次骰子，点数大于 $4$ 的概率是（　　）。", "op": ["$\\dfrac23$", "$\\dfrac12$", "$\\dfrac13$", "$\\dfrac16$"], "a": 2, "vi": "Gieo một con xúc xắc. Xác suất ra số lớn hơn $4$?", "ex": "Chỉ có $5$ và $6$: $\\dfrac26=\\dfrac13$.", "gloss": [["掷一次", "zhì yí cì", "gieo một lần"], ["骰子", "tóuzi", "xúc xắc"], ["点数", "diǎnshù", "số chấm"], ["大于", "dàyú", "lớn hơn"]]},
+    {"id": "t14-12", "n": 12, "st": "袋中有 $4$ 个红球和 $6$ 个白球，随机抽取一个，抽到红球的概率是（　　）。", "op": ["$\\dfrac23$", "$\\dfrac25$", "$\\dfrac35$", "$\\dfrac14$"], "a": 1, "vi": "Túi có $4$ bóng đỏ, $6$ bóng trắng. Xác suất lấy được bóng đỏ?", "ex": "$\\dfrac4{10}=\\dfrac25$. Mẫu là tổng số bóng, không phải số bóng trắng.", "gloss": [["袋中", "dài zhōng", "trong túi"], ["抽", "chōu", "rút, hút"]]},
+    {"id": "t14-13", "n": 13, "st": "数据 $2,4,6,8,10$ 的平均数是（　　）。", "op": ["$5$", "$30$", "$8$", "$6$"], "a": 3, "vi": "Trung bình của dãy số?", "ex": "$\\dfrac{30}5=6$.", "gloss": [["数据", "shùjù", "số liệu"]]},
+    {"id": "t14-14", "n": 14, "st": "数据 $7,1,3,9,5$ 的中位数是（　　）。", "op": ["$7$", "$9$", "$5$", "$3$"], "a": 2, "vi": "Trung vị của dãy số?", "ex": "Xếp lại $1,3,5,7,9$ rồi lấy số ở giữa. Chưa xếp thì sẽ chọn nhầm $3$.", "gloss": [["数据", "shùjù", "số liệu"]]},
+    {"id": "t14-15", "n": 15, "st": "数据 $3,5,5,6,8$ 的众数是（　　）。", "op": ["$5$", "$3$", "$8$", "$6$"], "a": 0, "vi": "Mốt của dãy số?", "ex": "Số $5$ xuất hiện nhiều nhất.", "gloss": [["数据", "shùjù", "số liệu"]]},
+    {"id": "t14-16", "n": 16, "st": "样本 $1,2,3$ 的方差是（　　）。", "op": ["$1$", "$\\dfrac13$", "$2$", "$\\dfrac23$"], "a": 3, "vi": "Phương sai của mẫu?", "ex": "Trung bình $2$; $\\dfrac{1+0+1}3=\\dfrac23$.", "gloss": []},
+    {"id": "t14-17", "n": 17, "st": "同时掷两枚硬币，两枚都是正面的概率是（　　）。", "op": ["$\\dfrac14$", "$\\dfrac34$", "$\\dfrac13$", "$\\dfrac12$"], "a": 0, "vi": "Tung hai đồng xu. Xác suất cả hai đều ngửa?", "ex": "$\\dfrac12\\cdot\\dfrac12=\\dfrac14$.", "gloss": [["同时", "tóngshí", "đồng thời"], ["掷", "zhì", "gieo, tung"], ["枚", "méi", "(lượng từ) đồng"], ["硬币", "yìngbì", "đồng xu"], ["正面", "zhèngmiàn", "mặt ngửa"]]},
+    {"id": "t14-18", "n": 18, "st": "若 $X$ 服从正态分布 $N(5,2^2)$，则 $P(X>5)=$（　　）。", "op": ["$\\dfrac15$", "$\\dfrac12$", "$\\dfrac25$", "$\\dfrac14$"], "a": 1, "vi": "$X\\sim N(5,2^2)$. Tính $P(X>5)$.", "ex": "Phân phối đối xứng qua $\\mu=5$ nên mỗi bên chiếm một nửa.", "gloss": [["服从", "fúcóng", "tuân theo"]]}
+   ]
+  }
+ ],
+ "test": {
+  "minutes": 60,
+  "questions": [
+   {"id": "tt-1", "n": 1, "st": "已知集合 $A=\\{x\\mid x^2-3x+2=0\\}$，$B=\\{1,3\\}$，则 $A\\cup B=$（　　）。", "op": ["$\\{1,3\\}$", "$\\{1,2,3\\}$", "$\\{1\\}$", "$\\{2,3\\}$"], "a": 1, "vi": "Tìm $A\\cup B$.", "ex": "$x^2-3x+2=0$ có nghiệm $1,2$ nên $A=\\{1,2\\}$.", "gloss": [["集合", "jíhé", "tập hợp"]]},
+   {"id": "tt-2", "n": 2, "st": "已知集合 $A=\\{x\\mid -1\\le x<3\\}$，$B=\\{x\\mid x>1\\}$，则 $A\\cap B=$（　　）。", "op": ["$\\{x\\mid 1<x<3\\}$", "$\\{x\\mid x\\ge-1\\}$", "$\\{x\\mid -1\\le x<1\\}$", "$\\{x\\mid 1<x\\le3\\}$"], "a": 0, "vi": "Tìm $A\\cap B$.", "ex": "Vừa $x>1$ vừa $x<3$; số $3$ không thuộc $A$.", "gloss": [["集合", "jíhé", "tập hợp"]]},
+   {"id": "tt-3", "n": 3, "st": "下列各点中，位于第四象限的是（　　）。", "op": ["$(-3,-2)$", "$(3,2)$", "$(3,-2)$", "$(-3,2)$"], "a": 2, "vi": "Điểm nào ở góc phần tư thứ tư?", "ex": "Hoành độ dương, tung độ âm.", "gloss": [["位于", "wèiyú", "nằm ở"]]},
+   {"id": "tt-4", "n": 4, "st": "不等式 $x^2-2x-8\\le0$ 的解集是（　　）。", "op": ["$(-2,4)$", "$[-4,2]$", "$(-\\infty,-2]\\cup[4,+\\infty)$", "$[-2,4]$"], "a": 3, "vi": "Giải BPT bậc hai.", "ex": "$(x-4)(x+2)\\le0$, lấy khoảng giữa, kể cả hai đầu.", "gloss": []},
+   {"id": "tt-5", "n": 5, "st": "函数 $f(x)=\\dfrac{1}{\\sqrt{3-x}}$ 的定义域是（　　）。", "op": ["$[3,+\\infty)$", "$(-\\infty,3]$", "$(-\\infty,3)$", "$(3,+\\infty)$"], "a": 2, "vi": "Tìm tập xác định.", "ex": "Căn ở mẫu nên $3-x>0$, không được bằng $0$.", "gloss": []},
+   {"id": "tt-6", "n": 6, "st": "已知等差数列 $\\{a_n\\}$ 的首项 $a_1=5$，公差 $d=4$，则 $a_{50}=$（　　）。", "op": ["$201$", "$205$", "$197$", "$200$"], "a": 0, "vi": "Tính $a_{50}$.", "ex": "$5+49\\cdot4=201$.", "gloss": []},
+   {"id": "tt-7", "n": 7, "st": "$\\cos150^\\circ=$（　　）。", "op": ["$\\dfrac12$", "$-\\dfrac12$", "$\\dfrac{\\sqrt3}{2}$", "$-\\dfrac{\\sqrt3}{2}$"], "a": 3, "vi": "Tính $\\cos150^\\circ$.", "ex": "$\\cos(180^\\circ-30^\\circ)=-\\cos30^\\circ$.", "gloss": []},
+   {"id": "tt-8", "n": 8, "st": "下列函数中，既是奇函数，又在 $\\mathbb{R}$ 上单调递增的是（　　）。", "op": ["$y=x^3$", "$y=-x$", "$y=x+1$", "$y=x^2$"], "a": 0, "vi": "Hàm nào vừa lẻ vừa đồng biến trên $\\mathbb{R}$?", "ex": "$-x$ lẻ nhưng nghịch biến; $x+1$ đồng biến nhưng không lẻ; $x^2$ là chẵn.", "gloss": [["既", "jì", "đã... (lại), vừa... (vừa)"]]},
+   {"id": "tt-9", "n": 9, "st": "过点 $A(-2,1)$ 和 $B(2,9)$ 的直线的斜率是（　　）。", "op": ["$-2$", "$4$", "$2$", "$\\dfrac12$"], "a": 2, "vi": "Tính hệ số góc của $AB$.", "ex": "$\\dfrac{9-1}{2-(-2)}=\\dfrac84=2$.", "gloss": []},
+   {"id": "tt-10", "n": 10, "st": "函数 $y=5x-2$ 的反函数是（　　）。", "op": ["$y=\\dfrac{x+2}{5}$", "$y=2-5x$", "$y=\\dfrac{x-2}{5}$", "$y=\\dfrac x5+2$"], "a": 0, "vi": "Tìm hàm ngược.", "ex": "$x=5y-2$ nên $y=\\dfrac{x+2}5$.", "gloss": []},
+   {"id": "tt-11", "n": 11, "st": "不等式 $\\dfrac{x+1}{x-3}\\le0$ 的解集是（　　）。", "op": ["$(-\\infty,-1]\\cup(3,+\\infty)$", "$(-1,3)$", "$[-1,3)$", "$[-1,3]$"], "a": 2, "vi": "Giải BPT phân thức.", "ex": "Tử được bằng $0$ nên lấy $-1$; mẫu khác $0$ nên bỏ $3$.", "gloss": []},
+   {"id": "tt-12", "n": 12, "st": "若直线 $l$ 的倾斜角为 $30^\\circ$，则 $l$ 的斜率为（　　）。", "op": ["$\\dfrac{\\sqrt3}{2}$", "$\\dfrac{\\sqrt3}{3}$", "$\\sqrt3$", "$\\dfrac12$"], "a": 1, "vi": "Góc nghiêng $30^\\circ$ thì hệ số góc bằng?", "ex": "$\\tan30^\\circ=\\dfrac{\\sqrt3}3$.", "gloss": []},
+   {"id": "tt-13", "n": 13, "st": "已知 $a,b,c$ 为等差数列，且 $a+c=18$，则 $a+b+c=$（　　）。", "op": ["$36$", "$27$", "$18$", "$9$"], "a": 1, "vi": "$a,b,c$ lập cấp số cộng, $a+c=18$. Tính tổng.", "ex": "$2b=18$ nên $b=9$, tổng là $27$.", "gloss": []},
+   {"id": "tt-14", "n": 14, "st": "点 $P(1,-2)$ 到点 $Q(4,2)$ 的距离是（　　）。", "op": ["$\\sqrt7$", "$3$", "$5$", "$25$"], "a": 2, "vi": "Khoảng cách $PQ$?", "ex": "$\\sqrt{3^2+4^2}=5$.", "gloss": []},
+   {"id": "tt-15", "n": 15, "st": "圆 $x^2+y^2-4x+2y-4=0$ 的圆心和半径分别是（　　）。", "op": ["$(4,-2)$，$2$", "$(2,-1)$，$3$", "$(2,-1)$，$9$", "$(-2,1)$，$3$"], "a": 1, "vi": "Tâm và bán kính?", "ex": "$(x-2)^2+(y+1)^2=4+4+1=9$.", "gloss": [["圆", "yuán", "đường tròn"], ["分别", "fēnbié", "lần lượt"]]},
+   {"id": "tt-16", "n": 16, "st": "已知 $\\sin\\alpha=\\dfrac{5}{13}$，且 $\\alpha$ 是第二象限角，则 $\\cos\\alpha=$（　　）。", "op": ["$-\\dfrac{5}{12}$", "$\\dfrac{8}{13}$", "$-\\dfrac{12}{13}$", "$\\dfrac{12}{13}$"], "a": 2, "vi": "Tính $\\cos\\alpha$.", "ex": "$\\sqrt{1-\\dfrac{25}{169}}=\\dfrac{12}{13}$, góc phần tư thứ hai nên cos âm.", "gloss": [["角", "jiǎo", "góc"]]},
+   {"id": "tt-17", "n": 17, "st": "已知等比数列 $\\{a_n\\}$ 中，$a_2=6$，$a_5=48$，则公比 $q=$（　　）。", "op": ["$3$", "$14$", "$8$", "$2$"], "a": 3, "vi": "Tìm công bội.", "ex": "$\\dfrac{a_5}{a_2}=q^3=8$ nên $q=2$.", "gloss": []},
+   {"id": "tt-18", "n": 18, "st": "若 $a>b$，则下列不等式一定成立的是（　　）。", "op": ["$\\dfrac ab>1$", "$2^a>2^b$", "$|a|>|b|$", "$ac^2>bc^2$"], "a": 1, "vi": "Nếu $a>b$ thì BĐT nào luôn đúng?", "ex": "Hàm $2^x$ đồng biến. Khi $c=0$ thì $ac^2=bc^2$; thử $a=1,b=-2$ thấy hai ý còn lại sai.", "gloss": [["成立", "chénglì", "đúng, xảy ra"]]},
+   {"id": "tt-19", "n": 19, "st": "$\\log_3 54-\\log_3 2=$（　　）。", "op": ["$9$", "$27$", "$\\log_3 52$", "$3$"], "a": 3, "vi": "Tính hiệu logarit.", "ex": "$\\log_3\\dfrac{54}2=\\log_3 27=3$.", "gloss": []},
+   {"id": "tt-20", "n": 20, "st": "已知角 $\\alpha$ 的终边经过点 $P(-1,2)$，则 $\\cos\\alpha=$（　　）。", "op": ["$-2$", "$\\dfrac{\\sqrt5}{5}$", "$-\\dfrac{\\sqrt5}{5}$", "$\\dfrac{2\\sqrt5}{5}$"], "a": 2, "vi": "Cạnh cuối của $\\alpha$ qua $P(-1,2)$. Tính $\\cos\\alpha$.", "ex": "$r=\\sqrt5$, $\\cos\\alpha=\\dfrac{-1}{\\sqrt5}=-\\dfrac{\\sqrt5}5$.", "gloss": [["角", "jiǎo", "góc"]]},
+   {
+    "id": "tt-21",
+    "n": 21,
+    "st": "关于函数 $y=\\left(\\dfrac13\\right)^x$，下列说法正确的是（　　）。",
+    "op": ["图象经过点 $(1,0)$", "在 $\\mathbb{R}$ 上单调递增", "值域为 $\\mathbb{R}$", "在 $\\mathbb{R}$ 上单调递减"],
+    "a": 3,
+    "vi": "Ý nào đúng về hàm số này?",
+    "ex": "Cơ số $\\dfrac13<1$ nên nghịch biến. Đồ thị qua $(0,1)$, tập giá trị là $(0,+\\infty)$.",
+    "gloss": [["关于", "guānyú", "về; qua (đối xứng)"], ["说法", "shuōfǎ", "cách nói, ý kiến"]]
+   },
+   {"id": "tt-22", "n": 22, "st": "过点 $(2,-1)$，且与直线 $2x-y+3=0$ 垂直的直线方程是（　　）。", "op": ["$x+2y-4=0$", "$2x-y-5=0$", "$x+2y=0$", "$x-2y-4=0$"], "a": 2, "vi": "Đường thẳng qua $(2,-1)$ và vuông góc với đường đã cho?", "ex": "Hệ số góc đã cho là $2$ nên cần $-\\dfrac12$: $y+1=-\\dfrac12(x-2)$.", "gloss": []},
+   {"id": "tt-23", "n": 23, "st": "若 $\\cos\\alpha=\\dfrac14$，则 $\\cos2\\alpha=$（　　）。", "op": ["$\\dfrac12$", "$-\\dfrac78$", "$\\dfrac78$", "$-\\dfrac{15}{16}$"], "a": 1, "vi": "Tính $\\cos2\\alpha$.", "ex": "$2\\cdot\\dfrac1{16}-1=-\\dfrac78$.", "gloss": []},
+   {"id": "tt-24", "n": 24, "st": "函数 $f(x)=x^2-4x+1$ 在区间 $[0,3]$ 上的最大值是（　　）。", "op": ["$-3$", "$-2$", "$1$", "$4$"], "a": 2, "vi": "Giá trị lớn nhất trên $[0,3]$?", "ex": "$f(0)=1$, $f(3)=-2$, đỉnh $f(2)=-3$.", "gloss": []},
+   {"id": "tt-25", "n": 25, "st": "直线 $x+y-3=0$ 与直线 $2x-y=0$ 的交点坐标是（　　）。", "op": ["$(-1,-2)$", "$(1,2)$", "$(2,1)$", "$(3,6)$"], "a": 1, "vi": "Giao điểm của hai đường thẳng?", "ex": "$y=2x$ nên $3x=3$, $x=1$, $y=2$.", "gloss": []},
+   {"id": "tt-26", "n": 26, "st": "椭圆 $\\dfrac{x^2}{9}+\\dfrac{y^2}{25}=1$ 的焦点坐标是（　　）。", "op": ["$(\\pm3,0)$", "$(0,\\pm5)$", "$(\\pm4,0)$", "$(0,\\pm4)$"], "a": 3, "vi": "Tiêu điểm của elip?", "ex": "$25>9$ nên tiêu điểm ở trục $y$; $c=\\sqrt{25-9}=4$.", "gloss": []},
+   {"id": "tt-27", "n": 27, "st": "函数 $y=2\\sin\\left(3x+\\dfrac{\\pi}{6}\\right)$ 的最小正周期是（　　）。", "op": ["$2\\pi$", "$\\dfrac{2\\pi}{3}$", "$\\dfrac{\\pi}{3}$", "$3\\pi$"], "a": 1, "vi": "Chu kì nhỏ nhất?", "ex": "$T=\\dfrac{2\\pi}3$; số $2$ và $\\dfrac{\\pi}6$ không ảnh hưởng đến chu kì.", "gloss": []},
+   {"id": "tt-28", "n": 28, "st": "下列等式正确的是（　　）。", "op": ["$\\tan(-\\alpha)=\\tan\\alpha$", "$\\sin\\left(\\dfrac{\\pi}{2}-\\alpha\\right)=\\sin\\alpha$", "$\\sin(\\pi-\\alpha)=\\sin\\alpha$", "$\\cos(\\pi+\\alpha)=\\cos\\alpha$"], "a": 2, "vi": "Đẳng thức nào đúng?", "ex": "Các vế trái còn lại lần lượt bằng $-\\cos\\alpha$, $-\\tan\\alpha$, $\\cos\\alpha$.", "gloss": []},
+   {"id": "tt-29", "n": 29, "st": "已知 $f(x)$ 是偶函数，当 $x\\ge0$ 时，$f(x)=x^2-2x$，则 $f(-3)=$（　　）。", "op": ["$-3$", "$3$", "$-15$", "$15$"], "a": 1, "vi": "$f$ chẵn. Tính $f(-3)$.", "ex": "$f(-3)=f(3)=9-6=3$. Không được thay thẳng $-3$ vào công thức.", "gloss": []},
+   {"id": "tt-30", "n": 30, "st": "函数 $y=\\log_a(x-1)+2$（$a>0$ 且 $a\\ne1$）的图象经过定点（　　）。", "op": ["$(2,0)$", "$(1,2)$", "$(1,0)$", "$(2,2)$"], "a": 3, "vi": "Đồ thị luôn qua điểm nào?", "ex": "$x-1=1$ nên $x=2$, khi đó $y=0+2=2$.", "gloss": []},
+   {"id": "tt-31", "n": 31, "st": "双曲线 $\\dfrac{x^2}{16}-\\dfrac{y^2}{9}=1$ 的离心率是（　　）。", "op": ["$\\dfrac54$", "$\\dfrac34$", "$\\dfrac53$", "$\\dfrac{\\sqrt7}{4}$"], "a": 0, "vi": "Tâm sai của hypebol?", "ex": "$c=\\sqrt{16+9}=5$, $a=4$.", "gloss": []},
+   {"id": "tt-32", "n": 32, "st": "抛物线 $x^2=12y$ 的焦点坐标是（　　）。", "op": ["$(3,0)$", "$(0,6)$", "$(0,3)$", "$(0,-3)$"], "a": 2, "vi": "Tiêu điểm của parabol?", "ex": "$2p=12$, $\\dfrac p2=3$, nằm trên trục $y$.", "gloss": []},
+   {"id": "tt-33", "n": 33, "st": "已知数列 $\\{a_n\\}$ 的前 $n$ 项和 $S_n=n^2+2n$，则 $a_5=$（　　）。", "op": ["$11$", "$24$", "$35$", "$13$"], "a": 0, "vi": "Tính $a_5$ từ $S_n$.", "ex": "$S_5-S_4=35-24=11$.", "gloss": [["项", "xiàng", "số hạng"]]},
+   {"id": "tt-34", "n": 34, "st": "若 $a>0$，$b>0$，且 $a+b=10$，则 $ab$ 的最大值是（　　）。", "op": ["$25$", "$50$", "$100$", "$10$"], "a": 0, "vi": "Giá trị lớn nhất của $ab$?", "ex": "$ab\\le\\left(\\dfrac{a+b}2\\right)^2=25$, khi $a=b=5$.", "gloss": []},
+   {"id": "tt-35", "n": 35, "st": "设 $a=0.5^2$，$b=2^{0.5}$，$c=\\log_2 0.5$，则（　　）。", "op": ["$b<a<c$", "$c<a<b$", "$a<b<c$", "$a<c<b$"], "a": 1, "vi": "So sánh $a,b,c$.", "ex": "$c=-1$; $a=0{,}25$; $b=\\sqrt2>1$.", "gloss": []},
+   {"id": "tt-36", "n": 36, "st": "已知 $\\cos\\alpha=\\dfrac{7}{25}$，且 $\\alpha$ 为锐角，则 $\\sin\\dfrac{\\alpha}{2}=$（　　）。", "op": ["$\\dfrac35$", "$\\dfrac{9}{25}$", "$-\\dfrac35$", "$\\dfrac45$"], "a": 0, "vi": "Tính $\\sin\\dfrac\\alpha2$.", "ex": "$\\sin^2\\dfrac\\alpha2=\\dfrac{1-\\dfrac7{25}}2=\\dfrac9{25}$; góc nhọn nên lấy dấu dương.", "gloss": []},
+   {"id": "tt-37", "n": 37, "st": "$\\sin75^\\circ=$（　　）。", "op": ["$\\dfrac{\\sqrt6+\\sqrt2}{4}$", "$\\dfrac{\\sqrt3+\\sqrt2}{2}$", "$\\dfrac{\\sqrt2-\\sqrt6}{4}$", "$\\dfrac{\\sqrt6-\\sqrt2}{4}$"], "a": 0, "vi": "Tính $\\sin75^\\circ$.", "ex": "$\\sin45^\\circ\\cos30^\\circ+\\cos45^\\circ\\sin30^\\circ$.", "gloss": []},
+   {"id": "tt-38", "n": 38, "st": "已知 $\\tan\\alpha=3$，则 $\\dfrac{\\sin\\alpha+\\cos\\alpha}{\\sin\\alpha-\\cos\\alpha}=$（　　）。", "op": ["$-2$", "$4$", "$\\dfrac12$", "$2$"], "a": 3, "vi": "Tính biểu thức khi biết $\\tan\\alpha=3$.", "ex": "Chia cả tử và mẫu cho $\\cos\\alpha$: $\\dfrac{3+1}{3-1}=2$.", "gloss": []},
+   {
+    "id": "tt-39",
+    "n": 39,
+    "st": "椭圆的中心在原点，焦点在 $x$ 轴上，长轴长为 $10$，离心率为 $\\dfrac35$，则椭圆的方程是（　　）。",
+    "op": ["$\\dfrac{x^2}{16}+\\dfrac{y^2}{25}=1$", "$\\dfrac{x^2}{25}+\\dfrac{y^2}{16}=1$", "$\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1$", "$\\dfrac{x^2}{100}+\\dfrac{y^2}{64}=1$"],
+    "a": 1,
+    "vi": "Tìm phương trình elip.",
+    "ex": "$a=5$, $c=3$, $b^2=25-9=16$.",
+    "gloss": [["轴", "zhóu", "trục"], ["长轴长", "chángzhóu cháng", "độ dài trục lớn"]]
+   },
+   {"id": "tt-40", "n": 40, "st": "直线 $3x+4y-5=0$ 被圆 $x^2+y^2=5$ 所截的弦长为（　　）。", "op": ["$4$", "$2\\sqrt5$", "$\\sqrt5$", "$2$"], "a": 0, "vi": "Độ dài dây cung?", "ex": "$d=\\dfrac55=1$, dây cung $2\\sqrt{5-1}=4$.", "gloss": [["圆", "yuán", "đường tròn"], ["所截", "suǒ jié", "cắt ra"]]},
+   {"id": "tt-41", "n": 41, "st": "点 $P$ 在抛物线 $y^2=4x$ 上，$F$ 是焦点。若 $|PF|=6$，则 $P$ 的横坐标是（　　）。", "op": ["$7$", "$6$", "$4$", "$5$"], "a": 3, "vi": "$|PF|=6$. Tìm hoành độ của $P$.", "ex": "$x_P+1=6$ nên $x_P=5$.", "gloss": []},
+   {"id": "tt-42", "n": 42, "st": "若不等式 $x^2+ax+4>0$ 对任意实数 $x$ 都成立，则 $a$ 的取值范围是（　　）。", "op": ["$a>-4$", "$-4<a<4$", "$a<-4$ 或 $a>4$", "$a<4$"], "a": 1, "vi": "Tìm $a$ để BPT đúng với mọi $x$.", "ex": "Cần $\\Delta=a^2-16<0$.", "gloss": [["任意", "rènyì", "bất kỳ"], ["成立", "chénglì", "đúng, xảy ra"]]},
+   {"id": "tt-43", "n": 43, "st": "已知 $|\\vec a|=2$，$|\\vec b|=3$，$\\vec a$ 与 $\\vec b$ 的夹角为 $60^\\circ$，则 $|\\vec a+\\vec b|=$（　　）。", "op": ["$\\sqrt7$", "$\\sqrt{13}$", "$5$", "$\\sqrt{19}$"], "a": 3, "vi": "Tính độ dài của $\\vec a+\\vec b$.", "ex": "$4+9+2\\cdot2\\cdot3\\cdot\\dfrac12=19$.", "gloss": []},
+   {"id": "tt-44", "n": 44, "st": "若复数 $z$ 满足 $z(1-i)=4$，则 $z=$（　　）。", "op": ["$2+2i$", "$2-2i$", "$-2+2i$", "$4+4i$"], "a": 0, "vi": "Tìm $z$.", "ex": "$\\dfrac4{1-i}=\\dfrac{4(1+i)}2=2+2i$.", "gloss": [["满足", "mǎnzú", "thỏa mãn"]]},
+   {"id": "tt-45", "n": 45, "st": "函数 $f(x)=x^3-3x^2+1$ 的单调递减区间是（　　）。", "op": ["$(-2,0)$", "$(2,+\\infty)$", "$(0,2)$", "$(-\\infty,0)$"], "a": 2, "vi": "Khoảng nghịch biến?", "ex": "$f'(x)=3x(x-2)<0$ khi $0<x<2$.", "gloss": []},
+   {"id": "tt-46", "n": 46, "st": "数列 $\\{a_n\\}$ 满足 $a_1=1$，$a_n=2a_{n-1}+1$（$n\\ge2$），则 $a_5=$（　　）。", "op": ["$63$", "$15$", "$33$", "$31$"], "a": 3, "vi": "Tính $a_5$ theo công thức truy hồi.", "ex": "Tính lần lượt: $1,3,7,15,31$.", "gloss": [["满足", "mǎnzú", "thỏa mãn"]]},
+   {"id": "tt-47", "n": 47, "st": "若 $X$ 服从正态分布 $N(10,\\sigma^2)$，且 $P(X<12)=0.8$，则 $P(8<X<12)=$（　　）。", "op": ["$0.8$", "$0.2$", "$0.3$", "$0.6$"], "a": 3, "vi": "Tính $P(8<X<12)$.", "ex": "$P(X>12)=0{,}2$; do đối xứng $P(X<8)=0{,}2$; $1-0{,}4=0{,}6$.", "gloss": [["服从", "fúcóng", "tuân theo"]]},
+   {
+    "id": "tt-48",
+    "n": 48,
+    "st": "某校要从 $3$ 名男生和 $2$ 名女生中随机选出 $2$ 人参加比赛，则选出的 $2$ 人中至少有一名女生的概率是（　　）。",
+    "op": ["$\\dfrac{7}{10}$", "$\\dfrac25$", "$\\dfrac{3}{10}$", "$\\dfrac35$"],
+    "a": 0,
+    "vi": "Chọn $2$ người từ $3$ nam, $2$ nữ. Xác suất có ít nhất một nữ?",
+    "ex": "Tổng $C_5^2=10$ cách, cả hai là nam $C_3^2=3$ cách: $1-\\dfrac3{10}$.",
+    "gloss": [["某校", "mǒu xiào", "một trường"], ["选出", "xuǎnchū", "chọn ra"], ["至少", "zhìshǎo", "ít nhất"]]
+   }
+  ]
+ },
+ "angles": [
+  ["$\\alpha$", "$0^\\circ$", "$30^\\circ$", "$45^\\circ$", "$60^\\circ$", "$90^\\circ$", "$120^\\circ$", "$135^\\circ$", "$150^\\circ$", "$180^\\circ$"],
+  ["rad", "$0$", "$\\dfrac{\\pi}6$", "$\\dfrac{\\pi}4$", "$\\dfrac{\\pi}3$", "$\\dfrac{\\pi}2$", "$\\dfrac{2\\pi}3$", "$\\dfrac{3\\pi}4$", "$\\dfrac{5\\pi}6$", "$\\pi$"],
+  ["$\\sin$", "$0$", "$\\dfrac12$", "$\\dfrac{\\sqrt2}2$", "$\\dfrac{\\sqrt3}2$", "$1$", "$\\dfrac{\\sqrt3}2$", "$\\dfrac{\\sqrt2}2$", "$\\dfrac12$", "$0$"],
+  ["$\\cos$", "$1$", "$\\dfrac{\\sqrt3}2$", "$\\dfrac{\\sqrt2}2$", "$\\dfrac12$", "$0$", "$-\\dfrac12$", "$-\\dfrac{\\sqrt2}2$", "$-\\dfrac{\\sqrt3}2$", "$-1$"],
+  ["$\\tan$", "$0$", "$\\dfrac{\\sqrt3}3$", "$1$", "$\\sqrt3$", "–", "$-\\sqrt3$", "$-1$", "$-\\dfrac{\\sqrt3}3$", "$0$"]
+ ],
+ "numbers": [
+  {"title": "Bình phương", "items": ["$11^2=121$", "$12^2=144$", "$13^2=169$", "$14^2=196$", "$15^2=225$", "$16^2=256$", "$17^2=289$", "$18^2=324$", "$19^2=361$", "$20^2=400$"]},
+  {"title": "Lũy thừa của 2", "items": ["$2^{3}=8$", "$2^{4}=16$", "$2^{5}=32$", "$2^{6}=64$", "$2^{7}=128$", "$2^{8}=256$", "$2^{9}=512$", "$2^{10}=1024$"]},
+  {"title": "Lũy thừa của 3 và 5", "items": ["$3^3=27$", "$3^4=81$", "$3^5=243$", "$5^3=125$", "$5^4=625$"]},
+  {"title": "Căn thường gặp", "items": ["$\\sqrt2\\approx1{,}41$", "$\\sqrt3\\approx1{,}73$", "$\\sqrt5\\approx2{,}24$", "$\\sqrt8=2\\sqrt2$", "$\\sqrt{12}=2\\sqrt3$", "$\\sqrt{20}=2\\sqrt5$", "$\\sqrt{50}=5\\sqrt2$"]},
+  {"title": "Bộ ba Pytago", "items": ["$3,4,5$", "$6,8,10$", "$5,12,13$", "$8,15,17$", "$7,24,25$"]}
+ ]
+}

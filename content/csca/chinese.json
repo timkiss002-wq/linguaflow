@@ -1,0 +1,1365 @@
+{
+ "stages": [
+  {
+   "n": 1,
+   "title": "Câu lệnh đề thi",
+   "groups": [
+    {
+     "title": "Câu lệnh đề thi (1)",
+     "words": [
+      {"hz": "选项", "py": "xuǎnxiàng", "pos": "danh", "vi": "phương án lựa chọn", "zh": "每道题有四个选项。", "ex": "Mỗi câu hỏi có bốn phương án."},
+      {"hz": "下列", "py": "xiàliè", "pos": "tính", "vi": "dưới đây, sau đây", "zh": "下列句子哪个是对的？", "ex": "Câu nào dưới đây là đúng?"},
+      {"hz": "填入", "py": "tiánrù", "pos": "động", "vi": "điền vào", "zh": "请把合适的词填入句子。", "ex": "Hãy điền từ thích hợp vào câu."},
+      {"hz": "划线", "py": "huàxiàn", "pos": "động", "vi": "gạch chân", "zh": "划线的词是什么意思？", "ex": "Từ gạch chân nghĩa là gì?"},
+      {"hz": "段落", "py": "duànluò", "pos": "danh", "vi": "đoạn văn, khổ văn", "zh": "这篇文章有五个段落。", "ex": "Bài văn này có năm đoạn."},
+      {"hz": "文段", "py": "wénduàn", "pos": "danh", "vi": "đoạn trích, ngữ liệu", "zh": "请读文段，回答问题。", "ex": "Hãy đọc đoạn trích và trả lời câu hỏi."},
+      {"hz": "主旨", "py": "zhǔzhǐ", "pos": "danh", "vi": "ý chính, chủ đề chính", "zh": "这篇文章的主旨是保护环境。", "ex": "Ý chính của bài văn là bảo vệ môi trường."},
+      {"hz": "大意", "py": "dàyì", "pos": "danh", "vi": "đại ý, ý khái quát", "zh": "我只看懂了大意。", "ex": "Tôi chỉ đọc hiểu được đại ý."},
+      {"hz": "推断", "py": "tuīduàn", "pos": "động", "vi": "suy ra, suy đoán", "zh": "根据文段可以推断什么？", "ex": "Dựa vào đoạn văn có thể suy ra điều gì?"},
+      {"hz": "含义", "py": "hányì", "pos": "danh", "vi": "hàm ý, ý nghĩa", "zh": "这个词有两个含义。", "ex": "Từ này có hai ý nghĩa."}
+     ],
+     "gaps": [
+      {"w": "填入", "zh": "请把你的名字[填入]这张表。", "vi": "Hãy điền tên của bạn vào bảng này.", "gloss": []},
+      {"w": "段落", "zh": "这篇文章很短，只有两个[段落]。", "vi": "Bài văn này rất ngắn, chỉ có hai đoạn.", "gloss": []},
+      {"w": "划线", "zh": "老师让我们在不认识的词下面[划线]。", "vi": "Giáo viên bảo chúng tôi gạch chân dưới những từ không biết.", "gloss": []},
+      {"w": "下列", "zh": "[下列]四个词中，哪一个的意思和“高兴”一样？", "vi": "Trong bốn từ dưới đây, từ nào cùng nghĩa với 高兴?", "gloss": []},
+      {"w": "主旨", "zh": "这篇文章的[主旨]只有一个：健康最重要。", "vi": "Ý chính của bài này chỉ có một: sức khỏe quan trọng nhất.", "gloss": []},
+      {"w": "大意", "zh": "很多词我不认识，所以只能看懂[大意]。", "vi": "Nhiều từ tôi không biết nên chỉ hiểu được đại ý.", "gloss": []},
+      {"w": "选项", "zh": "我觉得第三个[选项]是对的，其他三个都不对。", "vi": "Tôi thấy phương án thứ ba đúng, ba phương án kia đều sai.", "gloss": []},
+      {"w": "文段", "zh": "这道题的[文段]很长，我看了五分钟才看完。", "vi": "Đoạn trích của câu này rất dài, tôi đọc năm phút mới xong.", "gloss": []},
+      {"w": "含义", "zh": "查了词典，我才明白这个词的[含义]。", "vi": "Tra từ điển rồi tôi mới hiểu ý nghĩa của từ này.", "gloss": []},
+      {"w": "推断", "zh": "他拿着伞，我们可以[推断]今天可能会下雨。", "vi": "Anh ấy cầm ô, ta có thể suy ra hôm nay có lẽ sẽ mưa.", "gloss": []}
+     ]
+    },
+    {
+     "title": "Câu lệnh đề thi (2)",
+     "words": [
+      {"hz": "恰当", "py": "qiàdàng", "pos": "tính", "vi": "thích hợp, thỏa đáng", "zh": "请选出最恰当的词。", "ex": "Hãy chọn từ thích hợp nhất."},
+      {"hz": "依次", "py": "yīcì", "pos": "phó", "vi": "lần lượt, theo thứ tự", "zh": "请依次填入下面的词。", "ex": "Hãy lần lượt điền các từ dưới đây."},
+      {"hz": "语序", "py": "yǔxù", "pos": "danh", "vi": "trật tự từ", "zh": "这个句子的语序不对。", "ex": "Trật tự từ của câu này không đúng."},
+      {"hz": "语病", "py": "yǔbìng", "pos": "danh", "vi": "lỗi diễn đạt, lỗi ngữ pháp", "zh": "这句话有语病。", "ex": "Câu này có lỗi ngữ pháp."},
+      {"hz": "空格", "py": "kònggé", "pos": "danh", "vi": "chỗ trống", "zh": "空格里应该填什么？", "ex": "Chỗ trống nên điền gì?"},
+      {"hz": "上文", "py": "shàngwén", "pos": "danh", "vi": "phần văn phía trước", "zh": "答案在上文中可以找到。", "ex": "Có thể tìm thấy đáp án ở phần trên."},
+      {"hz": "下文", "py": "xiàwén", "pos": "danh", "vi": "phần văn phía sau", "zh": "下文介绍了他的作品。", "ex": "Phần sau giới thiệu tác phẩm của ông."},
+      {"hz": "相符", "py": "xiāngfú", "pos": "động", "vi": "phù hợp, khớp với", "zh": "哪一项与文段相符？", "ex": "Mục nào khớp với đoạn văn?"},
+      {"hz": "归纳", "py": "guīnà", "pos": "động", "vi": "quy nạp, tóm lược", "zh": "请归纳作者的观点。", "ex": "Hãy tóm lược quan điểm của tác giả."},
+      {"hz": "表述", "py": "biǎoshù", "pos": "động", "vi": "trình bày, diễn đạt", "zh": "下列表述正确的是哪一项？", "ex": "Cách trình bày nào dưới đây là đúng?"}
+     ],
+     "gaps": [
+      {"w": "上文", "zh": "想知道“他”是谁，要看前面的[上文]。", "vi": "Muốn biết “anh ấy” là ai thì phải xem phần trên phía trước.", "gloss": []},
+      {"w": "相符", "zh": "他说的和事实不[相符]，所以没有人相信他。", "vi": "Điều anh ta nói không khớp với sự thật nên không ai tin.", "gloss": [["事实", "shìshí", "sự thật, thực tế"]]},
+      {"w": "表述", "zh": "你的意思是对的，但是[表述]不清楚，别人听不懂。", "vi": "Ý của bạn đúng, nhưng diễn đạt không rõ, người khác nghe không hiểu.", "gloss": []},
+      {"w": "语序", "zh": "“我饭吃”应该是“我吃饭”，这个句子的[语序]错了。", "vi": "“我饭吃” phải là “我吃饭”, trật tự từ của câu này sai rồi.", "gloss": []},
+      {"w": "恰当", "zh": "对老师说“喂”，这样不太[恰当]。", "vi": "Nói “này” với giáo viên thì không thích hợp lắm.", "gloss": []},
+      {"w": "依次", "zh": "请大家[依次]上车，不要着急。", "vi": "Mời mọi người lần lượt lên xe, đừng vội.", "gloss": []},
+      {"w": "空格", "zh": "每个[空格]只能写一个汉字。", "vi": "Mỗi chỗ trống chỉ được viết một chữ Hán.", "gloss": []},
+      {"w": "语病", "zh": "“他是很高”这个句子有[语病]，应该说“他很高”。", "vi": "Câu “他是很高” có lỗi, phải nói “他很高”.", "gloss": []},
+      {"w": "下文", "zh": "后来发生了什么？请看后面的[下文]。", "vi": "Sau đó xảy ra chuyện gì? Mời xem phần dưới phía sau.", "gloss": []},
+      {"w": "归纳", "zh": "请把这五个段落的内容[归纳]成一句话。", "vi": "Hãy tóm lược nội dung năm đoạn này thành một câu.", "gloss": []}
+     ]
+    }
+   ],
+   "passages": [
+    {
+     "title": "怎样做阅读题",
+     "zh": ["做阅读题的时候，很多人先看文段，再看题目，结果花了很长时间。其实，更好的方法是先看题目。如果题目问“这段话的主旨是什么”，就要看第一句和最后一句。如果题目问一个词的含义，就要看它的上文和下文。最后，再看四个选项，选出和文段相符的那一个。"],
+     "vi": "Khi làm bài đọc, nhiều người đọc đoạn văn trước rồi mới xem câu hỏi, kết quả mất rất nhiều thời gian. Thật ra cách tốt hơn là xem câu hỏi trước. Nếu hỏi “ý chính của đoạn là gì” thì xem câu đầu và câu cuối. Nếu hỏi ý nghĩa của một từ thì xem phần trước và phần sau nó. Cuối cùng mới xem bốn phương án, chọn phương án khớp với đoạn văn.",
+     "cloze": false,
+     "gloss": []
+    }
+   ],
+   "questions": [
+    {"id": "x1-21", "n": 21, "st": "“[重]复”的“重”应该读作（　　）。", "op": ["chòng", "zhòng", "chóng", "zhōng"], "a": 2, "vi": "Chữ 重 trong 重复 đọc là gì?", "ex": "重复 = lặp lại, đọc chóng. Đọc zhòng khi nghĩa là “nặng, quan trọng”: 重要, 严重. Hai âm còn lại không phải âm của chữ này.", "gloss": [["读作", "dú zuò", "đọc là"]]},
+    {"id": "x1-22", "n": 22, "st": "“音[乐]”的“乐”应该读作（　　）。", "op": ["lào", "liè", "lè", "yuè"], "a": 3, "vi": "Chữ 乐 trong 音乐 đọc là gì?", "ex": "音乐 đọc yuè. Đọc lè khi nghĩa là “vui”: 快乐. Các âm còn lại không dùng cho 音乐.", "gloss": [["读作", "dú zuò", "đọc là"]]},
+    {"id": "x1-23", "n": 23, "st": "下列词语中，“长”的读音和其他三个不同的是（　　）。", "op": ["长江", "校长", "长城", "长短"], "a": 1, "vi": "Trong các từ sau, chữ 长 ở từ nào đọc khác ba từ còn lại?", "ex": "校长 đọc zhǎng (người đứng đầu). Ba từ kia đều đọc cháng (dài).", "gloss": [["读音", "dúyīn", "âm đọc"]]},
+    {
+     "id": "x1-24",
+     "n": 24,
+     "st": "下列句子中，语序正确的是（　　）。",
+     "op": ["我昨天在图书馆看了三个小时书。", "我昨天看书了在图书馆三个小时。", "我看了三个小时书昨天在图书馆。", "我在图书馆看书昨天三个小时了。"],
+     "a": 0,
+     "vi": "Câu nào đúng trật tự từ? (Hôm qua tôi đọc sách ba tiếng ở thư viện.)",
+     "ex": "Trật tự: chủ ngữ + thời gian + nơi chốn + động từ + 了 + thời lượng + tân ngữ. Ba câu còn lại đặt thời gian hoặc nơi chốn sai chỗ.",
+     "gloss": [["正确", "zhèngquè", "đúng, chính xác"]]
+    },
+    {"id": "x1-25", "n": 25, "st": "下列句子中，没有语病的是（　　）。", "op": ["他比我很高。", "他是一位有经验的老师。", "我昨天见面了我的朋友。", "我们学校有三百个多学生。"], "a": 1, "vi": "Câu nào không có lỗi? (Ông ấy là một giáo viên có kinh nghiệm.)", "ex": "见面 không mang tân ngữ: 跟朋友见面. Câu 比 không dùng 很: 他比我高. Số lớn đặt 多 trước lượng từ: 三百多个学生.", "gloss": []},
+    {"id": "x1-26", "n": 26, "st": "作者觉得应该先看什么？", "op": ["选项", "文段", "题目", "最后一句"], "a": 2, "vi": "Tác giả cho rằng nên xem gì trước?", "ex": "Bài viết: 更好的方法是先看题目. Xem đoạn văn trước là cách nhiều người hay làm nhưng mất thời gian.", "gloss": [["作者", "zuòzhě", "tác giả"]], "p": 0},
+    {"id": "x1-27", "n": 27, "st": "如果题目问一个词的含义，应该怎么做？", "op": ["看它的上文和下文", "先看四个选项", "马上查词典", "看第一句和最后一句"], "a": 0, "vi": "Nếu hỏi ý nghĩa của một từ thì làm thế nào?", "ex": "Bài viết: 就要看它的上文和下文. Xem câu đầu và câu cuối là cách tìm ý chính; tra từ điển không được nhắc tới.", "gloss": [], "p": 0}
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Chữ Hán và ngữ pháp",
+   "groups": [
+    {
+     "title": "Chữ Hán và từ ngữ",
+     "words": [
+      {"hz": "部首", "py": "bùshǒu", "pos": "danh", "vi": "bộ thủ", "zh": "“河”的部首是三点水。", "ex": "Bộ thủ của chữ 河 là ba chấm thủy."},
+      {"hz": "偏旁", "py": "piānpáng", "pos": "danh", "vi": "thành phần cấu tạo chữ", "zh": "学汉字要先认识偏旁。", "ex": "Học chữ Hán phải biết các thành phần chữ trước."},
+      {"hz": "笔画", "py": "bǐhuà", "pos": "danh", "vi": "nét chữ", "zh": "这个字的笔画很多。", "ex": "Chữ này có nhiều nét."},
+      {"hz": "声调", "py": "shēngdiào", "pos": "danh", "vi": "thanh điệu", "zh": "汉语有四个声调。", "ex": "Tiếng Hán có bốn thanh điệu."},
+      {"hz": "多音字", "py": "duōyīnzì", "pos": "danh", "vi": "chữ có nhiều âm đọc", "zh": "“长”是一个多音字。", "ex": "长 là một chữ có nhiều âm đọc."},
+      {"hz": "形近字", "py": "xíngjìnzì", "pos": "danh", "vi": "chữ gần giống nhau về hình", "zh": "“晴”和“睛”是形近字。", "ex": "晴 và 睛 là hai chữ gần giống nhau."},
+      {"hz": "近义词", "py": "jìnyìcí", "pos": "danh", "vi": "từ gần nghĩa", "zh": "“马上”和“立刻”是近义词。", "ex": "马上 và 立刻 là từ gần nghĩa."},
+      {"hz": "反义词", "py": "fǎnyìcí", "pos": "danh", "vi": "từ trái nghĩa", "zh": "“大”的反义词是“小”。", "ex": "Từ trái nghĩa của “to” là “nhỏ”."},
+      {"hz": "搭配", "py": "dāpèi", "pos": "động, danh", "vi": "kết hợp; cách kết hợp từ", "zh": "这两个词不能搭配。", "ex": "Hai từ này không kết hợp được với nhau."},
+      {"hz": "成语", "py": "chéngyǔ", "pos": "danh", "vi": "thành ngữ", "zh": "成语一般有四个字。", "ex": "Thành ngữ thường có bốn chữ."}
+     ],
+     "gaps": [
+      {"w": "近义词", "zh": "“高兴”和“快乐”意思差不多，是[近义词]。", "vi": "高兴 và 快乐 nghĩa gần như nhau, là từ gần nghĩa.", "gloss": []},
+      {"w": "成语", "zh": "“一路平安”有四个字，也是一个[成语]。", "vi": "一路平安 có bốn chữ, cũng là một thành ngữ.", "gloss": []},
+      {"w": "反义词", "zh": "“黑”和“白”意思相反，是[反义词]。", "vi": "黑 và 白 nghĩa ngược nhau, là từ trái nghĩa.", "gloss": [["相反", "xiāngfǎn", "trái ngược"]]},
+      {"w": "偏旁", "zh": "汉字“妈”左边的[偏旁]是“女”。", "vi": "Thành phần bên trái của chữ 妈 là 女.", "gloss": []},
+      {"w": "声调", "zh": "“买”和“卖”的[声调]不同，一个是三声，一个是四声。", "vi": "买 và 卖 khác thanh điệu, một chữ thanh ba, một chữ thanh bốn.", "gloss": []},
+      {"w": "部首", "zh": "“说、话、语”的[部首]都是“讠”。", "vi": "Bộ thủ của 说, 话, 语 đều là 讠.", "gloss": []},
+      {"w": "多音字", "zh": "“乐”有两个读音，是一个[多音字]。", "vi": "乐 có hai âm đọc, là chữ đa âm.", "gloss": [["读音", "dúyīn", "âm đọc"]]},
+      {"w": "搭配", "zh": "“提高”可以和“水平”[搭配]，不能和“衣服”放在一起。", "vi": "提高 kết hợp được với 水平, không đặt cạnh 衣服 được.", "gloss": []},
+      {"w": "笔画", "zh": "“一”只有一个[笔画]，最容易写。", "vi": "Chữ 一 chỉ có một nét, dễ viết nhất.", "gloss": []},
+      {"w": "形近字", "zh": "“大”和“太”写得差不多，是[形近字]。", "vi": "大 và 太 viết gần như nhau, là chữ gần giống về hình.", "gloss": []}
+     ]
+    },
+    {
+     "title": "Ngữ pháp và cách diễn đạt",
+     "words": [
+      {"hz": "名词", "py": "míngcí", "pos": "danh", "vi": "danh từ", "zh": "“桌子”是名词。", "ex": "“Cái bàn” là danh từ."},
+      {"hz": "动词", "py": "dòngcí", "pos": "danh", "vi": "động từ", "zh": "“跑”是动词。", "ex": "“Chạy” là động từ."},
+      {"hz": "形容词", "py": "xíngróngcí", "pos": "danh", "vi": "tính từ", "zh": "“漂亮”是形容词。", "ex": "“Đẹp” là tính từ."},
+      {"hz": "量词", "py": "liàngcí", "pos": "danh", "vi": "lượng từ", "zh": "“一本书”的“本”是量词。", "ex": "本 trong 一本书 là lượng từ."},
+      {"hz": "主语", "py": "zhǔyǔ", "pos": "danh", "vi": "chủ ngữ", "zh": "主语一般在动词前面。", "ex": "Chủ ngữ thường đứng trước động từ."},
+      {"hz": "宾语", "py": "bīnyǔ", "pos": "danh", "vi": "tân ngữ", "zh": "宾语一般在动词后面。", "ex": "Tân ngữ thường đứng sau động từ."},
+      {"hz": "修辞", "py": "xiūcí", "pos": "danh", "vi": "tu từ", "zh": "比喻是一种修辞方法。", "ex": "So sánh ví von là một biện pháp tu từ."},
+      {"hz": "书面语", "py": "shūmiànyǔ", "pos": "danh", "vi": "ngôn ngữ viết", "zh": "写论文要用书面语。", "ex": "Viết luận văn phải dùng ngôn ngữ viết."},
+      {"hz": "褒义", "py": "bāoyì", "pos": "danh", "vi": "nghĩa tốt, nghĩa khen", "zh": "“聪明”有褒义。", "ex": "“Thông minh” mang nghĩa khen."},
+      {"hz": "贬义", "py": "biǎnyì", "pos": "danh", "vi": "nghĩa xấu, nghĩa chê", "zh": "“小气”有贬义。", "ex": "“Keo kiệt” mang nghĩa chê."}
+     ],
+     "gaps": [
+      {"w": "书面语", "zh": "聊天用口语，写论文要用[书面语]。", "vi": "Trò chuyện dùng khẩu ngữ, viết luận văn phải dùng ngôn ngữ viết.", "gloss": [["论文", "lùnwén", "luận văn, bài báo khoa học"]]},
+      {"w": "修辞", "zh": "“她的脸像苹果”用了比喻的[修辞]方法。", "vi": "“Mặt cô ấy như quả táo” dùng biện pháp tu từ so sánh.", "gloss": [["比喻", "bǐyù", "ví von, so sánh"]]},
+      {"w": "贬义", "zh": "“骄傲”有时候有[贬义]，意思是看不起别人。", "vi": "骄傲 đôi khi mang nghĩa chê, tức là coi thường người khác.", "gloss": []},
+      {"w": "褒义", "zh": "“优秀、勇敢”是好的词，有[褒义]。", "vi": "“Ưu tú, dũng cảm” là từ tốt, mang nghĩa khen.", "gloss": []},
+      {"w": "形容词", "zh": "“高、冷、漂亮”前面可以加“很”，是[形容词]。", "vi": "Trước “cao, lạnh, đẹp” có thể thêm 很, là tính từ.", "gloss": []},
+      {"w": "量词", "zh": "“一只猫”的“只”是[量词]。", "vi": "只 trong 一只猫 là lượng từ.", "gloss": []},
+      {"w": "名词", "zh": "“老师、学校、苹果”都是[名词]。", "vi": "“Giáo viên, trường học, quả táo” đều là danh từ.", "gloss": []},
+      {"w": "动词", "zh": "“吃、看、跑步”都表示动作，是[动词]。", "vi": "“Ăn, xem, chạy bộ” đều chỉ hành động, là động từ.", "gloss": []},
+      {"w": "宾语", "zh": "“我爱你”这句话中，“你”在动词后面，是[宾语]。", "vi": "Trong câu 我爱你, 你 đứng sau động từ, là tân ngữ.", "gloss": []},
+      {"w": "主语", "zh": "“我爱你”这句话中，“我”是[主语]。", "vi": "Trong câu 我爱你, 我 là chủ ngữ.", "gloss": []}
+     ]
+    }
+   ],
+   "passages": [],
+   "questions": [
+    {"id": "x2-21", "n": 21, "st": "请选择正确的字填空：他每天坚持锻＿＿身体。", "op": ["练", "恋", "链", "炼"], "a": 3, "vi": "Chọn đúng chữ: anh ấy ngày nào cũng kiên trì rèn luyện thân thể.", "ex": "锻炼 viết với 炼 (bộ hỏa 火). 练 dùng trong 练习; 恋 là yêu; 链 là dây xích. Cả bốn chữ đều đọc liàn nên phải nhớ mặt chữ.", "gloss": [["正确", "zhèngquè", "đúng, chính xác"]]},
+    {"id": "x2-22", "n": 22, "st": "请选择正确的字填空：今天没有云，天空非常＿＿朗。", "op": ["情", "清", "晴", "睛"], "a": 2, "vi": "Chọn đúng chữ: hôm nay không có mây, trời rất quang đãng.", "ex": "晴 có bộ nhật 日 (mặt trời), chỉ trời nắng. 睛 có bộ mục 目 (mắt); 情 có bộ tâm 忄 (tình cảm); 清 có bộ thủy 氵 (trong).", "gloss": [["正确", "zhèngquè", "đúng, chính xác"], ["天空", "tiānkōng", "bầu trời"]]},
+    {"id": "x2-23", "n": 23, "st": "下列汉字中，部首和“水”有关的是（　　）。", "op": ["树", "打", "灯", "河"], "a": 3, "vi": "Chữ nào có bộ thủ liên quan đến nước?", "ex": "河 có ba chấm thủy 氵. 灯 có bộ hỏa 火; 树 có bộ mộc 木; 打 có bộ thủ 扌(tay).", "gloss": [["有关", "yǒuguān", "có liên quan; về"]]},
+    {"id": "x2-24", "n": 24, "st": "部首是“讠”的汉字，意思常常和什么有关？", "op": ["说话", "吃饭", "天气", "走路"], "a": 0, "vi": "Chữ có bộ 讠 thường liên quan đến điều gì?", "ex": "讠 là bộ ngôn (lời nói): 说, 话, 语, 谈. Đi lại thường có bộ 辶 hoặc 足; ăn uống có bộ 饣; thời tiết hay có bộ 雨.", "gloss": [["有关", "yǒuguān", "có liên quan; về"]]},
+    {"id": "x2-25", "n": 25, "st": "下列词语中，有错别字的是（　　）。", "op": ["而且", "必须", "以经", "刚才"], "a": 2, "vi": "Từ nào có chữ viết sai?", "ex": "Viết đúng là 已经 (已 = đã). 以 dùng trong 以前, 以后, 可以. Ba từ còn lại đều viết đúng.", "gloss": [["错别字", "cuòbiézì", "chữ viết sai"]]},
+    {"id": "x2-26", "n": 26, "st": "“时间不早了，我[得]回家了。”这里的“得”读作（　　）。", "op": ["děi", "dé", "dài", "de"], "a": 0, "vi": "Chữ 得 trong câu “Muộn rồi, tôi phải về nhà” đọc là gì?", "ex": "得 nghĩa là “phải” thì đọc děi. Đọc dé trong 得到 (đạt được); đọc de sau động từ, như 跑得快.", "gloss": [["读作", "dú zuò", "đọc là"]]},
+    {"id": "x2-27", "n": 27, "st": "下列汉字中，和“跑”的部首相同的是（　　）。", "op": ["包", "跳", "抱", "起"], "a": 1, "vi": "Chữ nào có cùng bộ thủ với 跑?", "ex": "跑 và 跳 đều có bộ túc ⻊ (chân). 起 có bộ tẩu 走; 抱 có bộ thủ 扌; 包 chỉ giống phần bên phải của 跑.", "gloss": []},
+    {"id": "x2-28", "n": 28, "st": "这篇文章的＿＿很清楚，作者想告诉我们时间的重要性。", "op": ["声调", "主旨", "笔画", "部首"], "a": 1, "vi": "Ý chính của bài văn rất rõ, tác giả muốn nói với ta tầm quan trọng của thời gian.", "ex": "Vế sau nêu điều tác giả muốn nói, nên chọn 主旨 (ý chính). 部首, 声调, 笔画 chỉ dùng cho chữ và âm.", "gloss": [["文章", "wénzhāng", "bài viết, bài văn"], ["作者", "zuòzhě", "tác giả"]]}
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Văn học",
+   "groups": [
+    {
+     "title": "Văn học: thể loại và tác phẩm",
+     "words": [
+      {"hz": "诗歌", "py": "shīgē", "pos": "danh", "vi": "thơ ca", "zh": "他从小就喜欢诗歌。", "ex": "Anh ấy thích thơ ca từ nhỏ."},
+      {"hz": "散文", "py": "sǎnwén", "pos": "danh", "vi": "tản văn", "zh": "这篇散文写得很美。", "ex": "Bài tản văn này viết rất đẹp."},
+      {"hz": "寓言", "py": "yùyán", "pos": "danh", "vi": "truyện ngụ ngôn", "zh": "寓言用小故事讲大道理。", "ex": "Ngụ ngôn dùng chuyện nhỏ nói đạo lý lớn."},
+      {"hz": "童话", "py": "tónghuà", "pos": "danh", "vi": "truyện cổ tích", "zh": "孩子们都爱听童话。", "ex": "Trẻ con đều thích nghe cổ tích."},
+      {"hz": "名著", "py": "míngzhù", "pos": "danh", "vi": "danh tác, tác phẩm nổi tiếng", "zh": "《红楼梦》是一部文学名著。", "ex": "Hồng Lâu Mộng là một danh tác văn học."},
+      {"hz": "悲剧", "py": "bēijù", "pos": "danh", "vi": "bi kịch", "zh": "这个故事是一个悲剧。", "ex": "Câu chuyện này là một bi kịch."},
+      {"hz": "情节", "py": "qíngjié", "pos": "danh", "vi": "tình tiết, cốt truyện", "zh": "这部小说的情节很简单。", "ex": "Cốt truyện của tiểu thuyết này rất đơn giản."},
+      {"hz": "主人公", "py": "zhǔréngōng", "pos": "danh", "vi": "nhân vật chính", "zh": "主人公是一位年轻的老师。", "ex": "Nhân vật chính là một giáo viên trẻ."},
+      {"hz": "题材", "py": "tícái", "pos": "danh", "vi": "đề tài", "zh": "他喜欢历史题材的电影。", "ex": "Anh ấy thích phim đề tài lịch sử."},
+      {"hz": "诗句", "py": "shījù", "pos": "danh", "vi": "câu thơ", "zh": "我还记得这两个诗句。", "ex": "Tôi vẫn nhớ hai câu thơ này."}
+     ],
+     "gaps": [
+      {"w": "主人公", "zh": "这本书的[主人公]是一个八岁的小女孩。", "vi": "Nhân vật chính của cuốn sách là một bé gái tám tuổi.", "gloss": []},
+      {"w": "童话", "zh": "睡觉以前，妈妈给孩子读白雪公主的[童话]。", "vi": "Trước khi ngủ, mẹ đọc truyện cổ tích Bạch Tuyết cho con.", "gloss": [["白雪公主", "Bái Xuě gōngzhǔ", "Bạch Tuyết"]]},
+      {"w": "悲剧", "zh": "最后两个人都死了，这是一个[悲剧]。", "vi": "Cuối cùng cả hai đều chết, đây là một bi kịch.", "gloss": []},
+      {"w": "诗歌", "zh": "很多[诗歌]都很短，但是读起来很美，像音乐一样。", "vi": "Nhiều bài thơ rất ngắn nhưng đọc lên rất đẹp, như âm nhạc.", "gloss": []},
+      {"w": "寓言", "zh": "“狐狸和葡萄”是一篇[寓言]，用动物的故事告诉我们一个道理。", "vi": "“Con cáo và chùm nho” là truyện ngụ ngôn, dùng chuyện con vật để nói một đạo lý.", "gloss": [["狐狸", "húli", "con cáo"], ["葡萄", "pútao", "nho"]]},
+      {"w": "题材", "zh": "他写的小说都是爱情[题材]的。", "vi": "Tiểu thuyết anh ấy viết đều là đề tài tình yêu.", "gloss": []},
+      {"w": "诗句", "zh": "老师在黑板上写了两个有名的[诗句]，让我们背下来。", "vi": "Giáo viên viết lên bảng hai câu thơ nổi tiếng, bảo chúng tôi học thuộc.", "gloss": []},
+      {"w": "情节", "zh": "这部电影的[情节]很精彩，我一直想知道后来发生了什么。", "vi": "Cốt truyện phim này rất hấp dẫn, tôi luôn muốn biết sau đó xảy ra chuyện gì.", "gloss": []},
+      {"w": "散文", "zh": "[散文]没有复杂的故事，作者自由地写自己的感受。", "vi": "Tản văn không có câu chuyện phức tạp, tác giả tự do viết cảm nhận của mình.", "gloss": []},
+      {"w": "名著", "zh": "《西游记》是中国四大[名著]之一。", "vi": "Tây Du Ký là một trong tứ đại danh tác của Trung Quốc.", "gloss": [["西游记", "Xīyóu jì", "Tây Du Ký"]]}
+     ]
+    },
+    {
+     "title": "Văn học: cách viết",
+     "words": [
+      {"hz": "叙述", "py": "xùshù", "pos": "động", "vi": "kể, tường thuật", "zh": "作者叙述了自己的经历。", "ex": "Tác giả kể lại trải nghiệm của mình."},
+      {"hz": "描写", "py": "miáoxiě", "pos": "động", "vi": "miêu tả", "zh": "这段话描写了春天的景色。", "ex": "Đoạn này miêu tả cảnh mùa xuân."},
+      {"hz": "抒情", "py": "shūqíng", "pos": "động", "vi": "trữ tình, bày tỏ cảm xúc", "zh": "诗歌常常用来抒情。", "ex": "Thơ ca thường dùng để bày tỏ cảm xúc."},
+      {"hz": "刻画", "py": "kèhuà", "pos": "động", "vi": "khắc họa", "zh": "小说刻画了一位母亲的形象。", "ex": "Tiểu thuyết khắc họa hình tượng một người mẹ."},
+      {"hz": "塑造", "py": "sùzào", "pos": "động", "vi": "xây dựng, tạo nên (hình tượng)", "zh": "作家塑造了很多人物。", "ex": "Nhà văn đã xây dựng nhiều nhân vật."},
+      {"hz": "虚构", "py": "xūgòu", "pos": "động", "vi": "hư cấu", "zh": "这个人物是虚构的。", "ex": "Nhân vật này là hư cấu."},
+      {"hz": "古典", "py": "gǔdiǎn", "pos": "tính", "vi": "cổ điển", "zh": "她喜欢古典音乐。", "ex": "Cô ấy thích nhạc cổ điển."},
+      {"hz": "文言文", "py": "wényánwén", "pos": "danh", "vi": "văn ngôn, tiếng Hán cổ", "zh": "古代的书多用文言文写。", "ex": "Sách thời xưa phần lớn viết bằng văn ngôn."},
+      {"hz": "夸张", "py": "kuāzhāng", "pos": "tính, danh", "vi": "khoa trương; phép nói quá", "zh": "他说得太夸张了。", "ex": "Anh ấy nói quá lên rồi."},
+      {"hz": "拟人", "py": "nǐrén", "pos": "danh", "vi": "phép nhân hóa", "zh": "“花儿笑了”用了拟人。", "ex": "“Hoa cười” dùng phép nhân hóa."}
+     ],
+     "gaps": [
+      {"w": "古典", "zh": "现代舞和[古典]舞，你更喜欢哪一种？", "vi": "Múa hiện đại và múa cổ điển, bạn thích loại nào hơn?", "gloss": [["现代舞", "xiàndài wǔ", "múa hiện đại"]]},
+      {"w": "文言文", "zh": "古代人写的[文言文]，今天的年轻人很难看懂。", "vi": "Văn ngôn người xưa viết, người trẻ ngày nay rất khó đọc hiểu.", "gloss": [["古代", "gǔdài", "cổ đại"]]},
+      {"w": "塑造", "zh": "这位演员成功地[塑造]了一个警察的形象。", "vi": "Diễn viên này đã xây dựng thành công hình tượng một cảnh sát.", "gloss": [["形象", "xíngxiàng", "hình ảnh, hình tượng"]]},
+      {"w": "虚构", "zh": "小说里的城市是[虚构]的，在地图上找不到。", "vi": "Thành phố trong tiểu thuyết là hư cấu, không tìm thấy trên bản đồ.", "gloss": []},
+      {"w": "刻画", "zh": "作者只用几句话，就把老人的性格[刻画]得很深。", "vi": "Tác giả chỉ dùng vài câu đã khắc họa tính cách ông lão rất sâu.", "gloss": []},
+      {"w": "抒情", "zh": "这首歌不讲故事，主要是用来[抒情]的。", "vi": "Bài hát này không kể chuyện, chủ yếu để bày tỏ cảm xúc.", "gloss": []},
+      {"w": "夸张", "zh": "“我饿得能吃一头牛”，这句话很[夸张]。", "vi": "“Tôi đói đến mức ăn được cả con bò”, câu này rất khoa trương.", "gloss": []},
+      {"w": "拟人", "zh": "“小鸟在唱歌”把鸟当成人来写，用了[拟人]。", "vi": "“Chim nhỏ đang hát” viết con chim như con người, dùng phép nhân hóa.", "gloss": [["成人", "chéngrén", "người lớn, người trưởng thành"]]},
+      {"w": "描写", "zh": "请用五句话[描写]你房间的样子。", "vi": "Hãy dùng năm câu miêu tả căn phòng của bạn.", "gloss": []},
+      {"w": "叙述", "zh": "他按照时间顺序[叙述]了事情的经过。", "vi": "Anh ấy kể lại diễn biến sự việc theo thứ tự thời gian.", "gloss": []}
+     ]
+    }
+   ],
+   "passages": [
+    {
+     "title": "守株待兔",
+     "zh": ["古时候，有一个农民。一天，他在地里工作的时候，看见一只兔子跑得太快，撞在树上死了。他没花一点儿力气就得到了一只兔子，心里非常高兴。从那以后，他不再工作，每天坐在树下等兔子。可是，他再也没有等到兔子，地里也什么都没有了。"],
+     "vi": "Ngày xưa có một người nông dân. Một hôm, khi đang làm ruộng, anh thấy một con thỏ chạy quá nhanh, đâm vào cây mà chết. Anh chẳng tốn chút sức nào mà được một con thỏ, trong lòng rất vui. Từ đó anh không làm việc nữa, ngày nào cũng ngồi dưới gốc cây đợi thỏ. Nhưng anh không bao giờ đợi được con thỏ nào nữa, ruộng cũng chẳng còn gì.",
+     "cloze": false,
+     "gloss": [["古", "gǔ", "cổ, xưa"], ["农民", "nóngmín", "nông dân"], ["地里", "dì li", "ngoài ruộng"], ["兔子", "tùzi", "con thỏ"], ["撞", "zhuàng", "đâm vào"], ["力气", "lìqi", "sức lực"]]
+    }
+   ],
+   "questions": [
+    {"id": "x3-21", "n": 21, "st": "每道题都有四个＿＿，请选出正确的一个。", "op": ["选项", "诗句", "题材", "段落"], "a": 0, "vi": "Mỗi câu có bốn phương án, hãy chọn phương án đúng.", "ex": "Thứ để chọn trong một câu hỏi là 选项. 段落 là đoạn văn; 诗句 là câu thơ; 题材 là đề tài.", "gloss": [["正确", "zhèngquè", "đúng, chính xác"]]},
+    {"id": "x3-22", "n": 22, "st": "和“[立刻]”意思最接近的词是（　　）。", "op": ["偶尔", "经常", "仍然", "马上"], "a": 3, "vi": "Từ gần nghĩa nhất với 立刻 (lập tức)?", "ex": "马上 = ngay lập tức. 经常 = thường xuyên; 仍然 = vẫn; 偶尔 = thỉnh thoảng.", "gloss": [["接近", "jiējìn", "gần, tiếp cận"]]},
+    {"id": "x3-23", "n": 23, "st": "和“[著名]”意思最接近的词是（　　）。", "op": ["有名", "努力", "丰富", "普通"], "a": 0, "vi": "Từ gần nghĩa nhất với 著名 (nổi tiếng)?", "ex": "有名 = nổi tiếng. 普通 (bình thường) gần như trái nghĩa; 努力 là chăm chỉ; 丰富 là phong phú.", "gloss": [["接近", "jiējìn", "gần, tiếp cận"]]},
+    {"id": "x3-24", "n": 24, "st": "那一天，农民为什么很高兴？", "op": ["他一共抓到了很多兔子", "他地里的东西长得很好", "他找到了一份新的工作", "他没花力气就得到了兔子"], "a": 3, "vi": "Hôm đó vì sao người nông dân vui?", "ex": "Bài viết: 没花一点儿力气就得到了一只兔子. Chỉ có một con thỏ, nên “nhiều thỏ” sai; hai ý còn lại không có trong bài.", "gloss": [["农民", "nóngmín", "nông dân"]], "p": 0},
+    {"id": "x3-25", "n": 25, "st": "从那以后，他每天做什么？", "op": ["在地里努力工作", "坐在树下等兔子", "在树下练习跑步", "去城里卖兔子"], "a": 1, "vi": "Từ đó mỗi ngày anh ta làm gì?", "ex": "Bài viết: 每天坐在树下等兔子. Anh ta đã thôi làm ruộng (不再工作).", "gloss": [], "p": 0},
+    {"id": "x3-26", "n": 26, "st": "这个故事告诉我们什么？", "op": ["农民的工作比别人辛苦", "树下很危险，不要坐在那里", "不能只靠运气，要努力工作", "兔子跑得快，很难抓到"], "a": 2, "vi": "Câu chuyện cho ta bài học gì?", "ex": "Ngồi chờ may mắn thì mất tất cả, nên bài học là phải làm việc. Các ý khác chỉ nhắc đến chi tiết, không phải ý nghĩa của truyện.", "gloss": [], "p": 0}
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Triết học",
+   "groups": [
+    {
+     "title": "Triết học: các nhà tư tưởng",
+     "words": [
+      {"hz": "孔子", "py": "Kǒngzǐ", "pos": "danh", "vi": "Khổng Tử", "zh": "孔子是一位伟大的教育家。", "ex": "Khổng Tử là một nhà giáo dục vĩ đại."},
+      {"hz": "老子", "py": "Lǎozǐ", "pos": "danh", "vi": "Lão Tử", "zh": "老子的思想影响很大。", "ex": "Tư tưởng của Lão Tử có ảnh hưởng lớn."},
+      {"hz": "儒家", "py": "rújiā", "pos": "danh", "vi": "Nho gia", "zh": "孔子是儒家的代表。", "ex": "Khổng Tử là đại diện của Nho gia."},
+      {"hz": "道家", "py": "dàojiā", "pos": "danh", "vi": "Đạo gia", "zh": "老子是道家的代表。", "ex": "Lão Tử là đại diện của Đạo gia."},
+      {"hz": "学说", "py": "xuéshuō", "pos": "danh", "vi": "học thuyết", "zh": "他提出了一种新学说。", "ex": "Ông ấy đưa ra một học thuyết mới."},
+      {"hz": "道德", "py": "dàodé", "pos": "danh", "vi": "đạo đức", "zh": "尊重别人是一种道德。", "ex": "Tôn trọng người khác là một phẩm chất đạo đức."},
+      {"hz": "仁爱", "py": "rén'ài", "pos": "danh", "vi": "nhân ái", "zh": "儒家重视仁爱。", "ex": "Nho gia coi trọng lòng nhân ái."},
+      {"hz": "和谐", "py": "héxié", "pos": "tính", "vi": "hài hòa", "zh": "人与自然应该和谐相处。", "ex": "Con người và tự nhiên nên chung sống hài hòa."},
+      {"hz": "中庸", "py": "zhōngyōng", "pos": "danh", "vi": "trung dung, không thái quá", "zh": "中庸不是没有原则。", "ex": "Trung dung không phải là không có nguyên tắc."},
+      {"hz": "信仰", "py": "xìnyǎng", "pos": "danh, động", "vi": "tín ngưỡng, niềm tin", "zh": "每个人都可以有自己的信仰。", "ex": "Ai cũng có thể có tín ngưỡng riêng."}
+     ],
+     "gaps": [
+      {"w": "道家", "zh": "[道家]喜欢自然，认为人不应该改变自然。", "vi": "Đạo gia yêu tự nhiên, cho rằng con người không nên thay đổi tự nhiên.", "gloss": []},
+      {"w": "孔子", "zh": "[孔子]有很多学生，《论语》记录了他和学生说的话。", "vi": "Khổng Tử có nhiều học trò, Luận Ngữ ghi lại lời ông nói với học trò.", "gloss": [["论语", "Lúnyǔ", "Luận Ngữ"]]},
+      {"w": "仁爱", "zh": "他常常帮助穷人，有一颗[仁爱]的心。", "vi": "Ông ấy thường giúp người nghèo, có tấm lòng nhân ái.", "gloss": [["穷", "qióng", "nghèo"], ["颗", "kē", "hạt, viên (lượng từ)"]]},
+      {"w": "和谐", "zh": "邻居之间互相帮助，关系很[和谐]。", "vi": "Hàng xóm giúp đỡ lẫn nhau, quan hệ rất hài hòa.", "gloss": []},
+      {"w": "道德", "zh": "骗别人的钱是不[道德]的。", "vi": "Lừa tiền người khác là vô đạo đức.", "gloss": []},
+      {"w": "学说", "zh": "他的[学说]刚提出来的时候，很少有人相信。", "vi": "Khi học thuyết của ông mới được đưa ra, rất ít người tin.", "gloss": []},
+      {"w": "中庸", "zh": "做事不要太多，也不要太少，这就是[中庸]的道理。", "vi": "Làm việc không quá nhiều cũng không quá ít, đó là đạo lý trung dung.", "gloss": []},
+      {"w": "老子", "zh": "《道德经》这本书的作者是[老子]。", "vi": "Tác giả của Đạo Đức Kinh là Lão Tử.", "gloss": [["道德经", "Dàodé jīng", "Đạo Đức Kinh"]]},
+      {"w": "信仰", "zh": "不同民族的宗教[信仰]可能不同。", "vi": "Tín ngưỡng tôn giáo của các dân tộc có thể khác nhau.", "gloss": [["宗教", "zōngjiào", "tôn giáo"]]},
+      {"w": "儒家", "zh": "[儒家]重视家庭，认为孩子应该尊重父母。", "vi": "Nho gia coi trọng gia đình, cho rằng con cái nên kính trọng cha mẹ.", "gloss": []}
+     ]
+    },
+    {
+     "title": "Triết học: khái niệm",
+     "words": [
+      {"hz": "真理", "py": "zhēnlǐ", "pos": "danh", "vi": "chân lý", "zh": "人们一直在寻找真理。", "ex": "Con người luôn tìm kiếm chân lý."},
+      {"hz": "理性", "py": "lǐxìng", "pos": "tính, danh", "vi": "lý tính, lý trí", "zh": "买东西要理性一点儿。", "ex": "Mua đồ nên lý trí một chút."},
+      {"hz": "感性", "py": "gǎnxìng", "pos": "tính, danh", "vi": "cảm tính", "zh": "她是一个感性的人。", "ex": "Cô ấy là người sống cảm tính."},
+      {"hz": "抽象", "py": "chōuxiàng", "pos": "tính", "vi": "trừu tượng", "zh": "这个概念太抽象了。", "ex": "Khái niệm này trừu tượng quá."},
+      {"hz": "伦理", "py": "lúnlǐ", "pos": "danh", "vi": "luân lý, đạo lý", "zh": "新技术带来了伦理问题。", "ex": "Công nghệ mới mang đến vấn đề luân lý."},
+      {"hz": "辩证", "py": "biànzhèng", "pos": "tính", "vi": "biện chứng, nhìn từ nhiều mặt", "zh": "我们要辩证地看问题。", "ex": "Chúng ta phải nhìn vấn đề một cách biện chứng."},
+      {"hz": "唯物", "py": "wéiwù", "pos": "tính", "vi": "duy vật", "zh": "他相信唯物的观点。", "ex": "Ông ấy tin vào quan điểm duy vật."},
+      {"hz": "唯心", "py": "wéixīn", "pos": "tính", "vi": "duy tâm", "zh": "这种想法是唯心的。", "ex": "Cách nghĩ này là duy tâm."},
+      {"hz": "片面", "py": "piànmiàn", "pos": "tính", "vi": "phiến diện", "zh": "只听一个人说，容易片面。", "ex": "Chỉ nghe một người nói thì dễ phiến diện."},
+      {"hz": "学派", "py": "xuépài", "pos": "danh", "vi": "học phái, trường phái", "zh": "儒家是一个重要的学派。", "ex": "Nho gia là một học phái quan trọng."}
+     ],
+     "gaps": [
+      {"w": "伦理", "zh": "医生要遵守医学[伦理]，不能拿病人做实验。", "vi": "Bác sĩ phải tuân thủ đạo đức y học, không được lấy bệnh nhân làm thí nghiệm.", "gloss": [["遵守", "zūnshǒu", "tuân thủ"], ["医学", "yīxué", "y học"], ["实验", "shíyàn", "thí nghiệm"]]},
+      {"w": "片面", "zh": "你只看到了他的缺点，这样看人太[片面]了。", "vi": "Bạn chỉ thấy khuyết điểm của anh ấy, nhìn người như vậy phiến diện quá.", "gloss": []},
+      {"w": "抽象", "zh": "“苹果”很具体，“幸福”很[抽象]。", "vi": "“Quả táo” rất cụ thể, “hạnh phúc” rất trừu tượng.", "gloss": [["具体", "jùtǐ", "cụ thể"]]},
+      {"w": "唯心", "zh": "[唯心]的观点认为，先有意识，后有物质。", "vi": "Quan điểm duy tâm cho rằng ý thức có trước, vật chất có sau.", "gloss": [["意识", "yìshí", "ý thức, nhận thức"], ["物质", "wùzhì", "vật chất"]]},
+      {"w": "学派", "zh": "那时候有很多[学派]，每一派都有自己的老师和学生。", "vi": "Thời đó có nhiều học phái, mỗi phái đều có thầy và trò riêng.", "gloss": [["派", "pài", "cử, phái đi"]]},
+      {"w": "真理", "zh": "实践能告诉我们什么是错误，什么是[真理]。", "vi": "Thực tiễn cho ta biết đâu là sai lầm, đâu là chân lý.", "gloss": [["实践", "shíjiàn", "thực hành, thực tiễn"]]},
+      {"w": "辩证", "zh": "[辩证]地看，坏事有时候也能变成好事。", "vi": "Nhìn một cách biện chứng, việc xấu đôi khi cũng có thể thành việc tốt.", "gloss": []},
+      {"w": "唯物", "zh": "[唯物]的观点认为，先有物质，后有意识。", "vi": "Quan điểm duy vật cho rằng vật chất có trước, ý thức có sau.", "gloss": [["物质", "wùzhì", "vật chất"], ["意识", "yìshí", "ý thức, nhận thức"]]},
+      {"w": "感性", "zh": "她很[感性]，看电影的时候常常哭。", "vi": "Cô ấy rất cảm tính, xem phim thường hay khóc.", "gloss": []},
+      {"w": "理性", "zh": "遇到问题要冷静，[理性]地想办法，不要生气。", "vi": "Gặp vấn đề phải bình tĩnh, suy nghĩ cách giải quyết một cách lý trí, đừng nổi giận.", "gloss": []}
+     ]
+    }
+   ],
+   "passages": [
+    {
+     "title": "儒家和道家",
+     "zh": ["儒家和道家是中国古代两个重要的学派。儒家的代表是孔子，他重视仁爱和道德，认为每个人都应该关心家人，也应该对社会负责。道家的代表是老子，他更重视自然，希望人和自然和谐相处。这两种思想虽然不同，但是都影响了中国人的生活。有人说，中国人工作的时候像儒家，休息的时候像道家。"],
+     "vi": "Nho gia và Đạo gia là hai học phái quan trọng của Trung Quốc thời xưa. Đại diện của Nho gia là Khổng Tử, ông coi trọng nhân ái và đạo đức, cho rằng ai cũng nên quan tâm người nhà, cũng nên có trách nhiệm với xã hội. Đại diện của Đạo gia là Lão Tử, ông coi trọng tự nhiên hơn, mong con người và tự nhiên chung sống hài hòa. Hai tư tưởng tuy khác nhau nhưng đều ảnh hưởng đến đời sống người Trung Quốc. Có người nói, người Trung Quốc khi làm việc thì giống Nho gia, khi nghỉ ngơi thì giống Đạo gia.",
+     "cloze": false,
+     "gloss": [["古代", "gǔdài", "cổ đại"], ["代表", "dàibiǎo", "đại diện; đại biểu"], ["社会", "shèhuì", "xã hội"], ["自然", "zìrán", "tự nhiên"], ["相处", "xiāngchǔ", "sống với nhau, đối xử với nhau"], ["思想", "sīxiǎng", "tư tưởng"]]
+    }
+   ],
+   "questions": [
+    {"id": "x4-21", "n": 21, "st": "和“[复杂]”意思相反的词是（　　）。", "op": ["困难", "简单", "重要", "严重"], "a": 1, "vi": "Từ trái nghĩa với 复杂 (phức tạp)?", "ex": "简单 = đơn giản. 困难 (khó) gần nghĩa hơn là trái nghĩa; 重要 là quan trọng; 严重 là nghiêm trọng.", "gloss": [["相反", "xiāngfǎn", "trái ngược"]]},
+    {"id": "x4-22", "n": 22, "st": "和“[积极]”意思相反的词是（　　）。", "op": ["消极", "认真", "热情", "主动"], "a": 0, "vi": "Từ trái nghĩa với 积极 (tích cực)?", "ex": "消极 = tiêu cực. 主动 (chủ động), 热情 (nhiệt tình), 认真 (nghiêm túc) đều gần với nghĩa tích cực.", "gloss": [["相反", "xiāngfǎn", "trái ngược"]]},
+    {"id": "x4-23", "n": 23, "st": "老子更重视什么？", "op": ["工作", "家庭", "自然", "社会责任"], "a": 2, "vi": "Lão Tử coi trọng điều gì hơn?", "ex": "Bài viết: 他更重视自然. Gia đình và trách nhiệm xã hội là điều Khổng Tử coi trọng.", "gloss": [], "p": 0},
+    {"id": "x4-24", "n": 24, "st": "“工作的时候像儒家”这句话，最可能的意思是（　　）。", "op": ["工作时不关心别人", "工作时常常休息", "工作时喜欢自然", "工作时认真负责"], "a": 3, "vi": "Câu “khi làm việc thì giống Nho gia” có thể hiểu là gì?", "ex": "Nho gia nhấn mạnh trách nhiệm (对社会负责), nên giống Nho gia là nghiêm túc, có trách nhiệm. Yêu tự nhiên là đặc điểm của Đạo gia.", "gloss": [], "p": 0}
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Lịch sử",
+   "groups": [
+    {
+     "title": "Lịch sử: thời đại",
+     "words": [
+      {"hz": "朝代", "py": "cháodài", "pos": "danh", "vi": "triều đại", "zh": "中国历史上有很多朝代。", "ex": "Trong lịch sử Trung Quốc có nhiều triều đại."},
+      {"hz": "皇帝", "py": "huángdì", "pos": "danh", "vi": "hoàng đế", "zh": "古代的中国有皇帝。", "ex": "Trung Quốc thời xưa có hoàng đế."},
+      {"hz": "封建", "py": "fēngjiàn", "pos": "tính, danh", "vi": "phong kiến", "zh": "封建社会已经结束了。", "ex": "Xã hội phong kiến đã kết thúc."},
+      {"hz": "革命", "py": "gémìng", "pos": "danh", "vi": "cách mạng", "zh": "这场革命改变了历史。", "ex": "Cuộc cách mạng này đã thay đổi lịch sử."},
+      {"hz": "文明", "py": "wénmíng", "pos": "danh, tính", "vi": "văn minh", "zh": "中国是一个文明古国。", "ex": "Trung Quốc là một nước văn minh lâu đời."},
+      {"hz": "战争", "py": "zhànzhēng", "pos": "danh", "vi": "chiến tranh", "zh": "没有人喜欢战争。", "ex": "Không ai thích chiến tranh."},
+      {"hz": "统治", "py": "tǒngzhì", "pos": "động", "vi": "thống trị, cai trị", "zh": "这位皇帝统治了六十年。", "ex": "Vị hoàng đế này trị vì sáu mươi năm."},
+      {"hz": "变革", "py": "biàngé", "pos": "danh, động", "vi": "biến đổi, cải cách", "zh": "那是一个变革的时代。", "ex": "Đó là một thời đại đầy biến đổi."},
+      {"hz": "公元", "py": "gōngyuán", "pos": "danh", "vi": "công nguyên", "zh": "那件文物来自公元七世纪。", "ex": "Cổ vật đó có từ thế kỷ bảy công nguyên."},
+      {"hz": "公元前", "py": "gōngyuán qián", "pos": "danh", "vi": "trước công nguyên", "zh": "孔子出生在公元前551年。", "ex": "Khổng Tử sinh năm 551 trước công nguyên."}
+     ],
+     "gaps": [
+      {"w": "战争", "zh": "[战争]让很多人失去了家和亲人。", "vi": "Chiến tranh khiến nhiều người mất nhà và người thân.", "gloss": []},
+      {"w": "文明", "zh": "不大声说话、不乱扔垃圾，是[文明]的行为。", "vi": "Không nói to, không vứt rác bừa bãi là hành vi văn minh.", "gloss": []},
+      {"w": "统治", "zh": "这个国家曾经被别的国家[统治]了一百年。", "vi": "Đất nước này từng bị nước khác thống trị một trăm năm.", "gloss": [["曾经", "céngjīng", "từng, đã từng"]]},
+      {"w": "公元", "zh": "今年是[公元]2027年。", "vi": "Năm nay là năm 2027 công nguyên.", "gloss": []},
+      {"w": "变革", "zh": "手机的出现给人们的生活带来了巨大的[变革]。", "vi": "Sự xuất hiện của điện thoại đem đến thay đổi to lớn cho cuộc sống.", "gloss": [["巨大", "jùdà", "to lớn, khổng lồ"]]},
+      {"w": "公元前", "zh": "孔子比我们早两千多年，他生活在[公元前]。", "vi": "Khổng Tử sống trước chúng ta hơn hai nghìn năm, ông sống vào thời trước công nguyên.", "gloss": []},
+      {"w": "革命", "zh": "1911年，中国发生了一场[革命]，从此没有皇帝了。", "vi": "Năm 1911 Trung Quốc nổ ra một cuộc cách mạng, từ đó không còn hoàng đế.", "gloss": []},
+      {"w": "封建", "zh": "父母决定孩子的婚姻，这是一种[封建]思想。", "vi": "Cha mẹ quyết định hôn nhân của con là một tư tưởng phong kiến.", "gloss": [["婚姻", "hūnyīn", "hôn nhân"], ["思想", "sīxiǎng", "tư tưởng"]]},
+      {"w": "皇帝", "zh": "古代的[皇帝]权力最大，所有人都要听他的。", "vi": "Hoàng đế thời xưa có quyền lực lớn nhất, mọi người đều phải nghe theo.", "gloss": [["古代", "gǔdài", "cổ đại"], ["权", "quán", "quyền"], ["力", "lì", "sức, lực"]]},
+      {"w": "朝代", "zh": "中国古代有很多[朝代]，每一个的时间长短都不同。", "vi": "Trung Quốc xưa có nhiều triều đại, độ dài mỗi triều đại khác nhau.", "gloss": [["古代", "gǔdài", "cổ đại"]]}
+     ]
+    },
+    {
+     "title": "Lịch sử: di sản và nghiên cứu",
+     "words": [
+      {"hz": "遗产", "py": "yíchǎn", "pos": "danh", "vi": "di sản", "zh": "长城是世界文化遗产。", "ex": "Trường Thành là di sản văn hóa thế giới."},
+      {"hz": "史料", "py": "shǐliào", "pos": "danh", "vi": "tư liệu lịch sử", "zh": "研究历史要看史料。", "ex": "Nghiên cứu lịch sử phải xem sử liệu."},
+      {"hz": "考古", "py": "kǎogǔ", "pos": "danh, động", "vi": "khảo cổ", "zh": "他大学学的是考古。", "ex": "Ở đại học anh ấy học khảo cổ."},
+      {"hz": "起源", "py": "qǐyuán", "pos": "danh, động", "vi": "khởi nguồn, nguồn gốc", "zh": "汉字的起源很早。", "ex": "Chữ Hán có nguồn gốc từ rất sớm."},
+      {"hz": "传承", "py": "chuánchéng", "pos": "động", "vi": "truyền lại, kế thừa", "zh": "年轻人也在传承传统文化。", "ex": "Người trẻ cũng đang kế thừa văn hóa truyền thống."},
+      {"hz": "文物", "py": "wénwù", "pos": "danh", "vi": "cổ vật, di vật", "zh": "博物馆里有很多文物。", "ex": "Trong bảo tàng có nhiều cổ vật."},
+      {"hz": "遗址", "py": "yízhǐ", "pos": "danh", "vi": "di chỉ, di tích", "zh": "这里发现了一座古城遗址。", "ex": "Ở đây phát hiện một di chỉ thành cổ."},
+      {"hz": "灭亡", "py": "mièwáng", "pos": "động", "vi": "diệt vong, sụp đổ", "zh": "这个国家后来灭亡了。", "ex": "Nước này về sau diệt vong."},
+      {"hz": "兴起", "py": "xīngqǐ", "pos": "động", "vi": "nổi lên, phát triển lên", "zh": "网上购物兴起得很快。", "ex": "Mua sắm trực tuyến phát triển rất nhanh."},
+      {"hz": "衰落", "py": "shuāiluò", "pos": "động", "vi": "suy tàn", "zh": "这座城市慢慢衰落了。", "ex": "Thành phố này dần suy tàn."}
+     ],
+     "gaps": [
+      {"w": "起源", "zh": "关于人类的[起源]，科学家有不同的看法。", "vi": "Về nguồn gốc loài người, các nhà khoa học có cách nhìn khác nhau.", "gloss": [["人类", "rénlèi", "nhân loại"]]},
+      {"w": "灭亡", "zh": "公元1911年以后，最后一个朝代[灭亡]了。", "vi": "Sau năm 1911, triều đại cuối cùng diệt vong.", "gloss": []},
+      {"w": "衰落", "zh": "年轻人都离开了，这个小镇一天比一天[衰落]。", "vi": "Người trẻ đều rời đi, thị trấn nhỏ này ngày một suy tàn.", "gloss": [["小镇", "xiǎozhèn", "thị trấn nhỏ"]]},
+      {"w": "考古", "zh": "[考古]学家在地下发现了一座两千年前的城市。", "vi": "Các nhà khảo cổ phát hiện dưới lòng đất một thành phố hai nghìn năm trước.", "gloss": [["地下", "dìxià", "dưới đất, ngầm"]]},
+      {"w": "史料", "zh": "这本旧日记记录了当时的生活，是很重要的[史料]。", "vi": "Cuốn nhật ký cũ này ghi lại đời sống thời đó, là tư liệu lịch sử rất quan trọng.", "gloss": []},
+      {"w": "传承", "zh": "他跟爸爸学做中国菜，想把这门手艺[传承]下去。", "vi": "Anh ấy học nấu món Trung từ bố, muốn truyền lại nghề này.", "gloss": [["手艺", "shǒuyì", "tay nghề"]]},
+      {"w": "兴起", "zh": "随着网络的发展，网上教育[兴起]了。", "vi": "Cùng với sự phát triển của mạng, giáo dục trực tuyến nổi lên.", "gloss": [["网络", "wǎngluò", "mạng, internet"]]},
+      {"w": "遗产", "zh": "爷爷死后，给家人留下了一大笔[遗产]。", "vi": "Ông mất, để lại cho gia đình một khoản di sản lớn.", "gloss": []},
+      {"w": "文物", "zh": "博物馆里的[文物]只能看，不能摸。", "vi": "Cổ vật trong bảo tàng chỉ được xem, không được sờ.", "gloss": [["博物馆", "bówùguǎn", "bảo tàng, viện bảo tàng"], ["摸", "mō", "mò, sờ, chạm"]]},
+      {"w": "遗址", "zh": "那座古城早就没有了，现在只能看到它的[遗址]。", "vi": "Thành cổ đó đã mất từ lâu, nay chỉ còn thấy di chỉ của nó.", "gloss": [["古", "gǔ", "cổ, xưa"]]}
+     ]
+    }
+   ],
+   "passages": [
+    {
+     "title": "地下的城市",
+     "zh": ["二十年前，一位农民在地里工作的时候，发现了一些奇怪的东西。他没有拿回家，而是马上告诉了博物馆。考古学家来了以后，在地下发现了一座古城的遗址，还有很多珍贵的文物。从这些文物可以看出，这座城市兴起于公元前，曾经非常热闹，后来因为战争慢慢衰落了。今天，这里已经成为一座遗址公园。"],
+     "vi": "Hai mươi năm trước, một người nông dân khi làm ruộng đã phát hiện vài thứ kỳ lạ. Ông không mang về nhà mà báo ngay cho bảo tàng. Các nhà khảo cổ đến, phát hiện dưới lòng đất một di chỉ thành cổ cùng nhiều cổ vật quý. Từ các cổ vật có thể thấy thành phố này nổi lên từ trước công nguyên, từng rất náo nhiệt, về sau vì chiến tranh mà dần suy tàn. Ngày nay, nơi đây đã thành một công viên di chỉ.",
+     "cloze": false,
+     "gloss": [["农民", "nóngmín", "nông dân"], ["地里", "dì li", "ngoài ruộng"], ["博物馆", "bówùguǎn", "bảo tàng, viện bảo tàng"], ["地下", "dìxià", "dưới đất, ngầm"], ["古", "gǔ", "cổ, xưa"], ["珍贵", "zhēnguì", "quý báu"], ["曾经", "céngjīng", "từng, đã từng"]]
+    }
+   ],
+   "questions": [
+    {"id": "x5-21", "n": 21, "st": "和“[兴起]”意思相反的词是（　　）。", "op": ["衰落", "开始", "发展", "出现"], "a": 0, "vi": "Từ trái nghĩa với 兴起 (nổi lên)?", "ex": "衰落 = suy tàn. 发展, 出现, 开始 đều cùng chiều với 兴起.", "gloss": [["相反", "xiāngfǎn", "trái ngược"]]},
+    {"id": "x5-22", "n": 22, "st": "周末我去医院＿＿了生病的朋友。", "op": ["参观", "访问", "看望", "游览"], "a": 2, "vi": "Cuối tuần tôi đến bệnh viện thăm người bạn bị ốm.", "ex": "Thăm người, nhất là người ốm, dùng 看望. 参观 và 游览 dùng cho địa điểm; 访问 dùng khi thăm chính thức hoặc truy cập trang web.", "gloss": []},
+    {"id": "x5-23", "n": 23, "st": "农民发现东西以后做了什么？", "op": ["拿回了自己家", "请朋友来看", "卖给了别人", "告诉了博物馆"], "a": 3, "vi": "Người nông dân đã làm gì sau khi phát hiện?", "ex": "Bài viết: 没有拿回家，而是马上告诉了博物馆. Mẫu 没有A，而是B nghĩa là không A mà B.", "gloss": [["农民", "nóngmín", "nông dân"]], "p": 0},
+    {"id": "x5-24", "n": 24, "st": "这座城市为什么衰落了？", "op": ["因为人们不喜欢它", "因为战争", "因为没有水", "因为建了公园"], "a": 1, "vi": "Vì sao thành phố này suy tàn?", "ex": "Bài viết: 后来因为战争慢慢衰落了. Công viên được xây ở thời nay, không phải nguyên nhân.", "gloss": [], "p": 0}
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Luật",
+   "groups": [
+    {
+     "title": "Luật: người và việc",
+     "words": [
+      {"hz": "宪法", "py": "xiànfǎ", "pos": "danh", "vi": "hiến pháp", "zh": "宪法是国家最重要的法律。", "ex": "Hiến pháp là luật quan trọng nhất của quốc gia."},
+      {"hz": "公民", "py": "gōngmín", "pos": "danh", "vi": "công dân", "zh": "公民有受教育的权利。", "ex": "Công dân có quyền được giáo dục."},
+      {"hz": "权益", "py": "quányì", "pos": "danh", "vi": "quyền và lợi ích", "zh": "法律保护消费者的权益。", "ex": "Pháp luật bảo vệ quyền lợi người tiêu dùng."},
+      {"hz": "法官", "py": "fǎguān", "pos": "danh", "vi": "thẩm phán", "zh": "法官认真听了双方的话。", "ex": "Thẩm phán chăm chú nghe lời hai bên."},
+      {"hz": "原告", "py": "yuángào", "pos": "danh", "vi": "nguyên đơn", "zh": "原告要求对方道歉。", "ex": "Nguyên đơn yêu cầu đối phương xin lỗi."},
+      {"hz": "被告", "py": "bèigào", "pos": "danh", "vi": "bị đơn, bị cáo", "zh": "被告没有来法院。", "ex": "Bị đơn không đến tòa."},
+      {"hz": "诉讼", "py": "sùsòng", "pos": "danh, động", "vi": "kiện tụng, tố tụng", "zh": "这场诉讼用了两年时间。", "ex": "Vụ kiện này mất hai năm."},
+      {"hz": "犯罪", "py": "fànzuì", "pos": "động", "vi": "phạm tội", "zh": "网络犯罪越来越多。", "ex": "Tội phạm mạng ngày càng nhiều."},
+      {"hz": "惩罚", "py": "chéngfá", "pos": "động, danh", "vi": "trừng phạt", "zh": "做错事就要接受惩罚。", "ex": "Làm sai thì phải chịu phạt."},
+      {"hz": "赔偿", "py": "péicháng", "pos": "động, danh", "vi": "bồi thường", "zh": "公司赔偿了他的损失。", "ex": "Công ty bồi thường tổn thất cho anh ấy."}
+     ],
+     "gaps": [
+      {"w": "原告", "zh": "向法院提出要求的人叫[原告]。", "vi": "Người đưa yêu cầu lên tòa gọi là nguyên đơn.", "gloss": [["法院", "fǎyuàn", "tòa án"]]},
+      {"w": "被告", "zh": "有人说他骗钱，所以他成了[被告]。", "vi": "Có người nói anh ta lừa tiền nên anh ta thành bị đơn.", "gloss": []},
+      {"w": "法官", "zh": "在法院，最后的决定是由[法官]做的。", "vi": "Ở tòa án, quyết định cuối cùng do thẩm phán đưa ra.", "gloss": [["法院", "fǎyuàn", "tòa án"]]},
+      {"w": "惩罚", "zh": "他考试的时候看别人的答案，受到了学校的[惩罚]。", "vi": "Cậu ấy xem bài người khác trong giờ thi nên bị nhà trường phạt.", "gloss": []},
+      {"w": "赔偿", "zh": "我把他的手机弄坏了，应该[赔偿]他一千块钱。", "vi": "Tôi làm hỏng điện thoại của anh ấy, phải đền anh ấy một nghìn tệ.", "gloss": []},
+      {"w": "犯罪", "zh": "偷东西是[犯罪]，警察会抓你的。", "vi": "Trộm đồ là phạm tội, cảnh sát sẽ bắt bạn.", "gloss": [["偷", "tōu", "ăn trộm"], ["抓", "zhuā", "bắt, tóm; nắm"]]},
+      {"w": "公民", "zh": "每个[公民]都应该遵守自己国家的法律。", "vi": "Mỗi công dân đều nên tuân thủ pháp luật nước mình.", "gloss": [["遵守", "zūnshǒu", "tuân thủ"]]},
+      {"w": "宪法", "zh": "所有的法律都不能违反[宪法]，因为它是最高的法律。", "vi": "Mọi luật đều không được trái với hiến pháp, vì đó là luật cao nhất.", "gloss": [["违反", "wéifǎn", "vi phạm"]]},
+      {"w": "诉讼", "zh": "打[诉讼]很花时间，所以他们决定自己商量解决。", "vi": "Kiện tụng rất tốn thời gian nên họ quyết định tự bàn bạc giải quyết.", "gloss": []},
+      {"w": "权益", "zh": "买到质量差的东西，消费者要保护自己的[权益]。", "vi": "Mua phải đồ kém chất lượng, người tiêu dùng phải bảo vệ quyền lợi của mình.", "gloss": [["消费者", "xiāofèizhě", "khách hàng, người tiêu dùng"]]}
+     ]
+    },
+    {
+     "title": "Luật: quyền và quy định",
+     "words": [
+      {"hz": "立法", "py": "lìfǎ", "pos": "động, danh", "vi": "lập pháp", "zh": "国家为保护环境立法。", "ex": "Nhà nước làm luật để bảo vệ môi trường."},
+      {"hz": "法规", "py": "fǎguī", "pos": "danh", "vi": "pháp quy, quy định pháp luật", "zh": "开车要遵守交通法规。", "ex": "Lái xe phải tuân thủ luật giao thông."},
+      {"hz": "判决", "py": "pànjué", "pos": "động, danh", "vi": "phán quyết", "zh": "法院的判决很公平。", "ex": "Phán quyết của tòa án rất công bằng."},
+      {"hz": "保障", "py": "bǎozhàng", "pos": "động, danh", "vi": "bảo đảm", "zh": "法律保障公民的权利。", "ex": "Pháp luật bảo đảm quyền của công dân."},
+      {"hz": "侵犯", "py": "qīnfàn", "pos": "động", "vi": "xâm phạm", "zh": "你不能侵犯别人的权利。", "ex": "Bạn không được xâm phạm quyền của người khác."},
+      {"hz": "隐私", "py": "yǐnsī", "pos": "danh", "vi": "sự riêng tư", "zh": "手机里有很多个人隐私。", "ex": "Trong điện thoại có nhiều thông tin riêng tư."},
+      {"hz": "非法", "py": "fēifǎ", "pos": "tính", "vi": "phi pháp", "zh": "他的收入是非法的。", "ex": "Thu nhập của anh ta là phi pháp."},
+      {"hz": "公正", "py": "gōngzhèng", "pos": "tính", "vi": "công chính, công tâm", "zh": "法官必须公正。", "ex": "Thẩm phán phải công tâm."},
+      {"hz": "纠纷", "py": "jiūfēn", "pos": "danh", "vi": "tranh chấp", "zh": "他们因为合同发生了纠纷。", "ex": "Họ xảy ra tranh chấp vì hợp đồng."},
+      {"hz": "当事人", "py": "dāngshìrén", "pos": "danh", "vi": "đương sự, người trong cuộc", "zh": "两位当事人都同意了。", "ex": "Cả hai đương sự đều đồng ý."}
+     ],
+     "gaps": [
+      {"w": "侵犯", "zh": "没有得到同意就用别人的照片做广告，[侵犯]了别人的权利。", "vi": "Chưa được đồng ý đã dùng ảnh người khác làm quảng cáo là xâm phạm quyền của người ta.", "gloss": [["权利", "quánlì", "quyền lợi, quyền"]]},
+      {"w": "非法", "zh": "没有许可就卖药是[非法]的。", "vi": "Bán thuốc mà không có giấy phép là phi pháp.", "gloss": [["许可", "xǔkě", "giấy phép"]]},
+      {"w": "当事人", "zh": "这件事只有[当事人]最清楚，别人都不知道。", "vi": "Việc này chỉ người trong cuộc rõ nhất, người khác đều không biết.", "gloss": []},
+      {"w": "隐私", "zh": "不要随便看别人的日记，那是他的[隐私]。", "vi": "Đừng tùy tiện xem nhật ký người khác, đó là chuyện riêng tư của họ.", "gloss": []},
+      {"w": "公正", "zh": "法官不能只帮自己的朋友，一定要[公正]。", "vi": "Thẩm phán không được chỉ giúp bạn mình, nhất định phải công tâm.", "gloss": []},
+      {"w": "纠纷", "zh": "两个邻居因为停车的问题发生了[纠纷]。", "vi": "Hai người hàng xóm xảy ra tranh chấp vì chuyện đỗ xe.", "gloss": []},
+      {"w": "立法", "zh": "为了保护动物，国家通过[立法]禁止买卖野生动物。", "vi": "Để bảo vệ động vật, nhà nước thông qua lập pháp cấm mua bán động vật hoang dã.", "gloss": [["买卖", "mǎimai", "mua bán, buôn bán"], ["野生", "yěshēng", "hoang dã"]]},
+      {"w": "法规", "zh": "喝酒以后开车，违反了交通[法规]。", "vi": "Uống rượu rồi lái xe là vi phạm luật giao thông.", "gloss": [["违反", "wéifǎn", "vi phạm"]]},
+      {"w": "判决", "zh": "听了双方的话以后，法院最后[判决]他赔钱。", "vi": "Sau khi nghe hai bên, tòa cuối cùng phán quyết anh ta đền tiền.", "gloss": [["双方", "shuāngfāng", "hai bên"], ["法院", "fǎyuàn", "tòa án"], ["赔", "péi", "đền, bồi thường; lỗ vốn"]]},
+      {"w": "保障", "zh": "有了工作合同，工人的收入就有了[保障]。", "vi": "Có hợp đồng lao động thì thu nhập của công nhân được bảo đảm.", "gloss": [["合同", "hétóng", "hợp đồng"]]}
+     ]
+    }
+   ],
+   "passages": [
+    {
+     "title": "朋友的照片",
+     "zh": ["小李在饭店吃饭，饭店没有问他，就把他的照片放在了广告里。小李很生气，要求饭店马上停止使用照片，并且赔偿他的损失。饭店认为，照片很好看，对小李没有坏处。双方发生了纠纷，最后到了法院。法官认为，没有得到同意就使用别人的照片，侵犯了公民的权益。法院判决饭店向小李道歉，并且赔偿三千块钱。"],
+     "vi": "Tiểu Lý ăn ở nhà hàng, nhà hàng không hỏi mà đưa ảnh của anh vào quảng cáo. Tiểu Lý rất tức giận, yêu cầu nhà hàng ngừng dùng ảnh ngay và bồi thường tổn thất cho anh. Nhà hàng cho rằng ảnh rất đẹp, không có hại gì cho anh. Hai bên xảy ra tranh chấp, cuối cùng ra tòa. Thẩm phán cho rằng dùng ảnh người khác khi chưa được đồng ý là xâm phạm quyền lợi công dân. Tòa phán quyết nhà hàng phải xin lỗi Tiểu Lý và bồi thường ba nghìn tệ.",
+     "cloze": false,
+     "gloss": [["小李", "Xiǎo Lǐ", "Tiểu Lý"], ["停止", "tíngzhǐ", "dừng, ngừng"], ["损失", "sǔnshī", "tổn thất, thiệt hại"], ["坏处", "huàichù", "điểm xấu, tác hại"], ["双方", "shuāngfāng", "hai bên"], ["法院", "fǎyuàn", "tòa án"], ["道歉", "dàoqiàn", "xin lỗi"]]
+    }
+   ],
+   "questions": [
+    {"id": "x6-21", "n": 21, "st": "法律＿＿每个公民的权利。", "op": ["打扰", "侵犯", "保障", "怀疑"], "a": 2, "vi": "Pháp luật bảo đảm quyền của mỗi công dân.", "ex": "保障权利 là cụm cố định. 侵犯权利 cũng là cụm đúng nhưng ngược nghĩa với vai trò của pháp luật. 打扰 là làm phiền; 怀疑 là nghi ngờ.", "gloss": [["权利", "quánlì", "quyền lợi, quyền"]]},
+    {"id": "x6-22", "n": 22, "st": "这件衣服的颜色很＿＿你。", "op": ["适应", "合格", "合适", "适合"], "a": 3, "vi": "Màu của chiếc áo này rất hợp với bạn.", "ex": "适合 là động từ, mang được tân ngữ 你. 合适 là tính từ, không mang tân ngữ (nói 很合适). 适应 là thích nghi; 合格 là đạt chuẩn.", "gloss": []},
+    {"id": "x6-23", "n": 23, "st": "小李为什么生气？", "op": ["饭店的菜不好吃", "饭店没问他就用了他的照片", "饭店没有给他打折", "他的照片不好看"], "a": 1, "vi": "Vì sao Tiểu Lý tức giận?", "ex": "Bài viết: 饭店没有问他，就把他的照片放在了广告里. Nhà hàng còn nói ảnh đẹp; món ăn và giảm giá không được nhắc tới.", "gloss": [["小李", "Xiǎo Lǐ", "Tiểu Lý"]], "p": 0},
+    {"id": "x6-24", "n": 24, "st": "在这场诉讼中，原告是谁？", "op": ["小李", "饭店", "法官", "广告公司"], "a": 0, "vi": "Nguyên đơn trong vụ kiện này là ai?", "ex": "Nguyên đơn là người đưa yêu cầu, tức Tiểu Lý. Nhà hàng là 被告 (bị đơn); thẩm phán là người phán quyết.", "gloss": [], "p": 0}
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Xã hội",
+   "groups": [
+    {
+     "title": "Xã hội: con người",
+     "words": [
+      {"hz": "政策", "py": "zhèngcè", "pos": "danh", "vi": "chính sách", "zh": "新政策对学生有好处。", "ex": "Chính sách mới có lợi cho học sinh."},
+      {"hz": "阶层", "py": "jiēcéng", "pos": "danh", "vi": "tầng lớp", "zh": "不同阶层的生活不一样。", "ex": "Cuộc sống của các tầng lớp khác nhau."},
+      {"hz": "城市化", "py": "chéngshìhuà", "pos": "danh", "vi": "đô thị hóa", "zh": "城市化改变了人们的生活。", "ex": "Đô thị hóa thay đổi cuộc sống con người."},
+      {"hz": "老龄化", "py": "lǎolínghuà", "pos": "danh", "vi": "già hóa dân số", "zh": "老龄化是一个社会问题。", "ex": "Già hóa dân số là một vấn đề xã hội."},
+      {"hz": "贫富", "py": "pínfù", "pos": "danh", "vi": "giàu nghèo", "zh": "贫富差距变大了。", "ex": "Khoảng cách giàu nghèo lớn hơn rồi."},
+      {"hz": "福利", "py": "fúlì", "pos": "danh", "vi": "phúc lợi", "zh": "这家公司的福利很好。", "ex": "Phúc lợi của công ty này rất tốt."},
+      {"hz": "公益", "py": "gōngyì", "pos": "danh", "vi": "công ích, vì cộng đồng", "zh": "她常常参加公益活动。", "ex": "Cô ấy thường tham gia hoạt động công ích."},
+      {"hz": "个体", "py": "gètǐ", "pos": "danh", "vi": "cá thể, cá nhân", "zh": "每个个体都应该受到尊重。", "ex": "Mỗi cá nhân đều nên được tôn trọng."},
+      {"hz": "移民", "py": "yímín", "pos": "danh, động", "vi": "di dân; người nhập cư", "zh": "这座城市有很多移民。", "ex": "Thành phố này có nhiều người nhập cư."},
+      {"hz": "习俗", "py": "xísú", "pos": "danh", "vi": "phong tục", "zh": "每个民族都有自己的习俗。", "ex": "Mỗi dân tộc đều có phong tục riêng."}
+     ],
+     "gaps": [
+      {"w": "贫富", "zh": "有的人很有钱，有的人没饭吃，[贫富]差距很大。", "vi": "Có người rất giàu, có người không có cơm ăn, khoảng cách giàu nghèo rất lớn.", "gloss": [["差距", "chājù", "chênh lệch, khoảng cách"]]},
+      {"w": "政策", "zh": "政府的新[政策]规定，六十岁以上的老人坐公交车不花钱。", "vi": "Chính sách mới của chính phủ quy định người trên sáu mươi tuổi đi xe buýt không mất tiền.", "gloss": [["政府", "zhèngfǔ", "chính phủ, chính quyền"]]},
+      {"w": "福利", "zh": "除了工资，公司还有很多[福利]，比如免费午餐。", "vi": "Ngoài lương, công ty còn nhiều phúc lợi, ví dụ bữa trưa miễn phí.", "gloss": []},
+      {"w": "个体", "zh": "集体是由很多[个体]组成的。", "vi": "Tập thể được tạo nên từ nhiều cá thể.", "gloss": []},
+      {"w": "习俗", "zh": "过年的时候吃饺子，是中国北方的[习俗]。", "vi": "Ăn sủi cảo dịp Tết là phong tục miền Bắc Trung Quốc.", "gloss": []},
+      {"w": "公益", "zh": "这个[公益]活动不赚钱，只是为了帮助别人。", "vi": "Hoạt động công ích này không kiếm tiền, chỉ để giúp người khác.", "gloss": []},
+      {"w": "城市化", "zh": "越来越多的农民到城里生活，这就是[城市化]。", "vi": "Ngày càng nhiều nông dân vào thành phố sống, đó là đô thị hóa.", "gloss": [["农民", "nóngmín", "nông dân"]]},
+      {"w": "移民", "zh": "他爷爷年轻的时候[移民]到了美国，以后一直住在那里。", "vi": "Ông nội anh ấy hồi trẻ di cư sang Mỹ, về sau ở đó luôn.", "gloss": []},
+      {"w": "老龄化", "zh": "老人越来越多，孩子越来越少，社会的[老龄化]很严重。", "vi": "Người già ngày càng nhiều, trẻ em ngày càng ít, xã hội già hóa rất nghiêm trọng.", "gloss": []},
+      {"w": "阶层", "zh": "医生、工人和农民属于不同的社会[阶层]。", "vi": "Bác sĩ, công nhân và nông dân thuộc các tầng lớp xã hội khác nhau.", "gloss": [["农民", "nóngmín", "nông dân"], ["属于", "shǔyú", "thuộc về"]]}
+     ]
+    },
+    {
+     "title": "Xã hội: quốc gia và thế giới",
+     "words": [
+      {"hz": "全球化", "py": "quánqiúhuà", "pos": "danh", "vi": "toàn cầu hóa", "zh": "全球化让国家之间的关系更近。", "ex": "Toàn cầu hóa khiến quan hệ giữa các nước gần hơn."},
+      {"hz": "多元", "py": "duōyuán", "pos": "tính", "vi": "đa dạng, đa nguyên", "zh": "这是一个文化多元的城市。", "ex": "Đây là một thành phố đa văn hóa."},
+      {"hz": "治理", "py": "zhìlǐ", "pos": "động", "vi": "quản trị; xử lý, cải tạo", "zh": "政府正在治理空气污染。", "ex": "Chính phủ đang xử lý ô nhiễm không khí."},
+      {"hz": "规范", "py": "guīfàn", "pos": "danh, tính", "vi": "quy phạm, chuẩn mực", "zh": "学生要遵守行为规范。", "ex": "Học sinh phải tuân theo chuẩn mực hành vi."},
+      {"hz": "冲突", "py": "chōngtū", "pos": "danh, động", "vi": "xung đột", "zh": "他们之间发生了冲突。", "ex": "Giữa họ đã xảy ra xung đột."},
+      {"hz": "融合", "py": "rónghé", "pos": "động, danh", "vi": "dung hợp, hòa quyện", "zh": "这首歌融合了两种音乐。", "ex": "Bài hát này hòa quyện hai loại nhạc."},
+      {"hz": "外交", "py": "wàijiāo", "pos": "danh", "vi": "ngoại giao", "zh": "两国建立了外交关系。", "ex": "Hai nước thiết lập quan hệ ngoại giao."},
+      {"hz": "主权", "py": "zhǔquán", "pos": "danh", "vi": "chủ quyền", "zh": "每个国家都有自己的主权。", "ex": "Mỗi quốc gia đều có chủ quyền của mình."},
+      {"hz": "贸易", "py": "màoyì", "pos": "danh", "vi": "thương mại", "zh": "两国的贸易发展得很快。", "ex": "Thương mại hai nước phát triển rất nhanh."},
+      {"hz": "民间", "py": "mínjiān", "pos": "danh", "vi": "dân gian", "zh": "这是一个民间故事。", "ex": "Đây là một câu chuyện dân gian."}
+     ],
+     "gaps": [
+      {"w": "多元", "zh": "我们学校有二十个国家的学生，文化很[多元]。", "vi": "Trường tôi có học sinh từ hai mươi nước, văn hóa rất đa dạng.", "gloss": []},
+      {"w": "冲突", "zh": "上午开会和看病的时间有[冲突]，我只能选一个。", "vi": "Buổi sáng lịch họp và lịch khám bệnh xung đột nhau, tôi chỉ chọn được một.", "gloss": []},
+      {"w": "贸易", "zh": "两国的[贸易]很多，中国买越南的水果，越南买中国的机器。", "vi": "Hai nước buôn bán nhiều, Trung Quốc mua hoa quả Việt Nam, Việt Nam mua máy móc Trung Quốc.", "gloss": [["机器", "jīqì", "máy móc"]]},
+      {"w": "治理", "zh": "经过几年的[治理]，这条河的水又变干净了。", "vi": "Qua mấy năm cải tạo, nước con sông này lại sạch.", "gloss": []},
+      {"w": "规范", "zh": "他的发音很[规范]，跟电视上的一样。", "vi": "Phát âm của anh ấy rất chuẩn, giống như trên tivi.", "gloss": [["发音", "fāyīn", "phát âm"]]},
+      {"w": "全球化", "zh": "在越南能买到世界各国的东西，这是[全球化]的结果。", "vi": "Ở Việt Nam mua được đồ của các nước trên thế giới, đó là kết quả của toàn cầu hóa.", "gloss": []},
+      {"w": "民间", "zh": "这些故事不知道是谁写的，一直在[民间]流传。", "vi": "Không biết ai viết những truyện này, chúng vẫn lưu truyền trong dân gian.", "gloss": [["流传", "liúchuán", "lưu truyền"]]},
+      {"w": "融合", "zh": "这座房子把中国风格和西方风格[融合]在一起。", "vi": "Ngôi nhà này hòa quyện phong cách Trung Hoa và phương Tây.", "gloss": [["风格", "fēnggé", "phong cách"]]},
+      {"w": "外交", "zh": "国家之间有问题，应该用[外交]的方法解决，不应该打仗。", "vi": "Giữa các nước có vấn đề thì nên giải quyết bằng ngoại giao, không nên đánh nhau.", "gloss": [["打仗", "dǎzhàng", "đánh nhau, chiến tranh"]]},
+      {"w": "主权", "zh": "别的国家不能管我们国家的事，这是我们的[主权]。", "vi": "Nước khác không được can thiệp chuyện nước ta, đó là chủ quyền của ta.", "gloss": []}
+     ]
+    }
+   ],
+   "passages": [
+    {
+     "title": "城市书房",
+     "zh": ["最近几年，很多城市出现了“城市书房”。它们一般不大，但是离居民的家很近，晚上也开门，有的二十四小时都开门。读者可以自己借书、还书，非常方便。一位读者说：“以前我想看书，要坐一个小时车去图书馆；现在走五分钟就到了。”城市书房让更多人喜欢上了[阅读]。"],
+     "vi": "Mấy năm gần đây, nhiều thành phố xuất hiện “phòng đọc thành phố”. Chúng thường không lớn nhưng gần nhà dân, buổi tối cũng mở cửa, có nơi mở cả 24 giờ. Người đọc có thể tự mượn và trả sách, rất tiện. Một người đọc nói: “Trước đây muốn đọc sách, tôi phải ngồi xe một tiếng đến thư viện; bây giờ đi bộ năm phút là tới.” Phòng đọc thành phố khiến nhiều người yêu thích việc đọc hơn.",
+     "cloze": false,
+     "gloss": [["书房", "shūfáng", "phòng đọc sách"], ["居民", "jūmín", "cư dân"], ["读者", "dúzhě", "độc giả, bạn đọc"]]
+    }
+   ],
+   "questions": [
+    {"id": "x7-21", "n": 21, "st": "这部小说的＿＿很有意思，我一口气读完了。", "op": ["政策", "宪法", "情节", "偏旁"], "a": 2, "vi": "Cốt truyện của cuốn tiểu thuyết này rất thú vị, tôi đọc một mạch là hết.", "ex": "Tiểu thuyết có 情节 (cốt truyện). 宪法 là hiến pháp; 偏旁 là thành phần chữ; 政策 là chính sách.", "gloss": [["一口气", "yìkǒuqì", "một mạch"]]},
+    {"id": "x7-22", "n": 22, "st": "通过几年的工作，他＿＿了丰富的经验。", "op": ["减少", "扩大", "积累", "缩短"], "a": 2, "vi": "Qua mấy năm làm việc, anh ấy tích lũy được kinh nghiệm phong phú.", "ex": "积累经验 là cụm cố định. 扩大 đi với phạm vi, quy mô; 缩短 đi với thời gian, khoảng cách; 减少 (giảm) ngược ý câu.", "gloss": []},
+    {"id": "x7-23", "n": 23, "st": "城市书房有什么特点？", "op": ["只能看书，不能借书", "离家近，开门时间长", "只在白天开门", "地方大，书非常多"], "a": 1, "vi": "Phòng đọc thành phố có đặc điểm gì?", "ex": "Bài viết: 离居民的家很近，晚上也开门. Phòng không lớn, có mở buổi tối, và mượn được sách nên ba ý kia sai.", "gloss": [["书房", "shūfáng", "phòng đọc sách"]], "p": 0},
+    {"id": "x7-24", "n": 24, "st": "那位读者想说什么？", "op": ["现在看书更方便了", "图书馆的书比较多", "他不喜欢走路", "他每天都坐车"], "a": 0, "vi": "Người đọc ấy muốn nói gì?", "ex": "Trước mất một tiếng, nay chỉ năm phút, nghĩa là tiện hơn. Các ý khác không được nhắc tới.", "gloss": [["读者", "dúzhě", "độc giả, bạn đọc"]], "p": 0},
+    {"id": "x7-25", "n": 25, "st": "文中“阅读”的意思最接近（　　）。", "op": ["借书", "买书", "写作", "看书"], "a": 3, "vi": "阅读 trong bài gần nghĩa nhất với gì?", "ex": "阅读 = đọc sách. 写作 là viết; 买书 là mua sách; 借书 là mượn sách.", "gloss": [["文中", "wén zhōng", "trong bài"], ["接近", "jiējìn", "gần, tiếp cận"]], "p": 0},
+    {"id": "x7-26", "n": 26, "st": "最适合这段话的标题是（　　）。", "op": ["一位读者的一天", "家门口的书房", "怎样准备考试", "坐车去图书馆"], "a": 1, "vi": "Tiêu đề nào hợp nhất với đoạn văn?", "ex": "Cả đoạn nói về phòng đọc ở gần nhà. Các tiêu đề khác nói việc không có trong bài hoặc chỉ là một chi tiết.", "gloss": [["适合", "shìhé", "thích hợp"], ["标题", "biāotí", "tiêu đề"]], "p": 0}
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Giáo dục và tâm lý",
+   "groups": [
+    {
+     "title": "Giáo dục",
+     "words": [
+      {"hz": "素质", "py": "sùzhì", "pos": "danh", "vi": "tố chất, phẩm chất", "zh": "读书可以提高人的素质。", "ex": "Đọc sách có thể nâng cao phẩm chất con người."},
+      {"hz": "启蒙", "py": "qǐméng", "pos": "động", "vi": "khai sáng, vỡ lòng", "zh": "妈妈是我的启蒙老师。", "ex": "Mẹ là người thầy vỡ lòng của tôi."},
+      {"hz": "认知", "py": "rènzhī", "pos": "danh, động", "vi": "nhận thức", "zh": "游戏能提高孩子的认知能力。", "ex": "Trò chơi có thể nâng cao khả năng nhận thức của trẻ."},
+      {"hz": "动机", "py": "dòngjī", "pos": "danh", "vi": "động cơ", "zh": "他学中文的动机是什么？", "ex": "Động cơ học tiếng Trung của anh ấy là gì?"},
+      {"hz": "潜能", "py": "qiánnéng", "pos": "danh", "vi": "tiềm năng", "zh": "每个孩子都有潜能。", "ex": "Mỗi đứa trẻ đều có tiềm năng."},
+      {"hz": "引导", "py": "yǐndǎo", "pos": "động", "vi": "dẫn dắt, hướng dẫn", "zh": "老师引导学生自己思考。", "ex": "Giáo viên dẫn dắt học sinh tự suy nghĩ."},
+      {"hz": "激发", "py": "jīfā", "pos": "động", "vi": "khơi dậy", "zh": "好老师能激发学生的兴趣。", "ex": "Giáo viên giỏi có thể khơi dậy hứng thú của học sinh."},
+      {"hz": "自律", "py": "zìlǜ", "pos": "tính, động", "vi": "tự giác, kỷ luật bản thân", "zh": "他很自律，每天六点起床。", "ex": "Anh ấy rất kỷ luật, ngày nào cũng dậy lúc sáu giờ."},
+      {"hz": "应试", "py": "yìngshì", "pos": "động", "vi": "ứng thí, học để thi", "zh": "学习不只是为了应试。", "ex": "Học không chỉ là để đi thi."},
+      {"hz": "因材施教", "py": "yīn cái shī jiào", "pos": "thành ngữ", "vi": "dạy theo năng lực từng người", "zh": "老师应该因材施教。", "ex": "Giáo viên nên dạy theo năng lực từng người."}
+     ],
+     "gaps": [
+      {"w": "认知", "zh": "孩子通过看、听、摸来[认知]世界。", "vi": "Trẻ nhận thức thế giới qua nhìn, nghe, sờ.", "gloss": [["摸", "mō", "mò, sờ, chạm"]]},
+      {"w": "自律", "zh": "没有人管他，他也每天按时学习，非常[自律]。", "vi": "Không ai quản, cậu ấy vẫn ngày nào cũng học đúng giờ, rất kỷ luật.", "gloss": []},
+      {"w": "应试", "zh": "只会做题、不会用知识，这是[应试]教育的问题。", "vi": "Chỉ biết làm bài mà không biết dùng kiến thức là vấn đề của giáo dục ứng thí.", "gloss": []},
+      {"w": "启蒙", "zh": "三四岁是孩子[启蒙]教育的重要时期。", "vi": "Ba bốn tuổi là thời kỳ quan trọng của giáo dục vỡ lòng.", "gloss": [["时期", "shíqī", "thời kỳ, giai đoạn"]]},
+      {"w": "素质", "zh": "他对人有礼貌，又爱帮助人，[素质]很高。", "vi": "Anh ấy lễ phép với mọi người, lại hay giúp người, phẩm chất rất tốt.", "gloss": []},
+      {"w": "因材施教", "zh": "每个学生都不一样，所以老师要[因材施教]。", "vi": "Mỗi học sinh đều khác nhau nên giáo viên phải dạy theo năng lực từng người.", "gloss": []},
+      {"w": "引导", "zh": "老师没有直接说答案，而是一步一步[引导]我们找到它。", "vi": "Giáo viên không nói thẳng đáp án mà dẫn dắt chúng tôi từng bước tìm ra.", "gloss": []},
+      {"w": "潜能", "zh": "他以前成绩不好，其实还有很大的[潜能]没有发现。", "vi": "Trước đây thành tích cậu ấy không tốt, thật ra còn tiềm năng lớn chưa được phát hiện.", "gloss": []},
+      {"w": "动机", "zh": "警察想知道他为什么偷钱，他的[动机]是什么。", "vi": "Cảnh sát muốn biết vì sao anh ta trộm tiền, động cơ của anh ta là gì.", "gloss": [["偷", "tōu", "ăn trộm"]]},
+      {"w": "激发", "zh": "这部电影[激发]了他学习历史的兴趣。", "vi": "Bộ phim này khơi dậy hứng thú học lịch sử của cậu ấy.", "gloss": []}
+     ]
+    },
+    {
+     "title": "Giáo dục và tâm lý",
+     "words": [
+      {"hz": "义务教育", "py": "yìwù jiàoyù", "pos": "danh", "vi": "giáo dục bắt buộc", "zh": "中国有九年义务教育。", "ex": "Trung Quốc có chín năm giáo dục bắt buộc."},
+      {"hz": "考核", "py": "kǎohé", "pos": "động, danh", "vi": "sát hạch, đánh giá", "zh": "新员工要通过考核。", "ex": "Nhân viên mới phải vượt qua sát hạch."},
+      {"hz": "素养", "py": "sùyǎng", "pos": "danh", "vi": "tố dưỡng, trình độ hiểu biết", "zh": "多读书能提高文学素养。", "ex": "Đọc nhiều sách giúp nâng cao hiểu biết văn học."},
+      {"hz": "注意力", "py": "zhùyìlì", "pos": "danh", "vi": "sự chú ý", "zh": "手机影响孩子的注意力。", "ex": "Điện thoại ảnh hưởng đến sự chú ý của trẻ."},
+      {"hz": "专注", "py": "zhuānzhù", "pos": "tính, động", "vi": "tập trung, chuyên tâm", "zh": "他看书的时候很专注。", "ex": "Khi đọc sách anh ấy rất tập trung."},
+      {"hz": "焦虑", "py": "jiāolǜ", "pos": "tính", "vi": "lo âu", "zh": "考试以前我很焦虑。", "ex": "Trước kỳ thi tôi rất lo âu."},
+      {"hz": "传授", "py": "chuánshòu", "pos": "động", "vi": "truyền thụ", "zh": "老师传授知识和方法。", "ex": "Giáo viên truyền thụ kiến thức và phương pháp."},
+      {"hz": "课外", "py": "kèwài", "pos": "danh", "vi": "ngoài giờ học", "zh": "他参加了很多课外活动。", "ex": "Cậu ấy tham gia nhiều hoạt động ngoại khóa."},
+      {"hz": "学龄", "py": "xuélíng", "pos": "danh", "vi": "độ tuổi đi học", "zh": "他的女儿到了学龄。", "ex": "Con gái anh ấy đã đến tuổi đi học."},
+      {"hz": "枯燥", "py": "kūzào", "pos": "tính", "vi": "khô khan", "zh": "这门课一点儿也不枯燥。", "ex": "Môn này không khô khan chút nào."}
+     ],
+     "gaps": [
+      {"w": "专注", "zh": "他工作的时候很[专注]，连我进来都没发现。", "vi": "Khi làm việc anh ấy rất chuyên tâm, đến mức tôi vào cũng không biết.", "gloss": []},
+      {"w": "枯燥", "zh": "每天做一样的事情，没有变化，太[枯燥]了。", "vi": "Ngày nào cũng làm việc giống nhau, không thay đổi, khô khan quá.", "gloss": []},
+      {"w": "注意力", "zh": "外面太吵了，我的[注意力]不能集中。", "vi": "Bên ngoài ồn quá, tôi không tập trung chú ý được.", "gloss": [["吵", "chǎo", "ồn ào; cãi nhau"]]},
+      {"w": "传授", "zh": "老师傅把自己的技术都[传授]给了年轻人。", "vi": "Người thợ già truyền hết kỹ thuật của mình cho lớp trẻ.", "gloss": []},
+      {"w": "学龄", "zh": "他儿子六岁了，到了[学龄]，九月就要上小学了。", "vi": "Con trai anh ấy sáu tuổi, đã đến tuổi đi học, tháng chín sẽ vào tiểu học.", "gloss": []},
+      {"w": "课外", "zh": "下课以后，我喜欢看一些[课外]书。", "vi": "Sau giờ học, tôi thích đọc sách ngoài chương trình.", "gloss": []},
+      {"w": "义务教育", "zh": "小学和初中是[义务教育]，父母必须送孩子上学。", "vi": "Tiểu học và cấp hai là giáo dục bắt buộc, cha mẹ phải cho con đi học.", "gloss": []},
+      {"w": "考核", "zh": "公司每年[考核]一次员工，成绩好的人可以涨工资。", "vi": "Mỗi năm công ty đánh giá nhân viên một lần, ai kết quả tốt được tăng lương.", "gloss": [["员工", "yuángōng", "nhân viên"], ["涨", "zhǎng", "lên cao, tăng"]]},
+      {"w": "素养", "zh": "他读过很多名著，很有文学[素养]。", "vi": "Anh ấy đã đọc nhiều danh tác, có hiểu biết văn học.", "gloss": [["文学", "wénxué", "văn học"]]},
+      {"w": "焦虑", "zh": "找不到工作，他每天都很[焦虑]，晚上睡不着。", "vi": "Không tìm được việc, ngày nào anh ấy cũng lo âu, đêm không ngủ được.", "gloss": []}
+     ]
+    }
+   ],
+   "passages": [
+    {
+     "title": "义务教育",
+     "zh": ["在中国，义务教育一般有九年，包括小学六年和初中三年。在这九年里，学生不用交学费。法律规定，父母有责任送孩子上学。初中毕业以后，学生可以考高中，也可以去学习一门技术。"],
+     "vi": "Ở Trung Quốc, giáo dục bắt buộc thường là chín năm, gồm sáu năm tiểu học và ba năm trung học cơ sở. Trong chín năm này, học sinh không phải đóng học phí. Pháp luật quy định cha mẹ có trách nhiệm đưa con đi học. Tốt nghiệp cấp hai, học sinh có thể thi lên cấp ba, cũng có thể đi học một nghề.",
+     "cloze": false,
+     "gloss": [["包括", "bāokuò", "bao gồm"], ["初中", "chūzhōng", "trung học cơ sở, cấp hai"], ["学费", "xuéfèi", "học phí"], ["规定", "guīdìng", "quy định"], ["父母", "fùmǔ", "bố mẹ"], ["技术", "jìshù", "kỹ thuật"]]
+    }
+   ],
+   "questions": [
+    {"id": "x8-21", "n": 21, "st": "有意思的课可以＿＿学生的学习兴趣。", "op": ["判决", "统治", "激发", "赔偿"], "a": 2, "vi": "Giờ học thú vị có thể khơi dậy hứng thú học tập của học sinh.", "ex": "激发兴趣 là cụm cố định. 赔偿 là bồi thường; 判决 là phán quyết; 统治 là cai trị.", "gloss": []},
+    {"id": "x8-22", "n": 22, "st": "长时间看手机会让孩子的＿＿下降。", "op": ["福利", "贸易", "文物", "注意力"], "a": 3, "vi": "Xem điện thoại lâu sẽ khiến sự tập trung của trẻ giảm sút.", "ex": "注意力下降 là cách nói thường gặp. Phúc lợi, thương mại và cổ vật không liên quan đến việc trẻ xem điện thoại.", "gloss": [["下降", "xiàjiàng", "giảm xuống, hạ xuống"]]},
+    {"id": "x8-23", "n": 23, "st": "中国的义务教育一般有几年？", "op": ["九年", "十二年", "六年", "三年"], "a": 0, "vi": "Giáo dục bắt buộc ở Trung Quốc thường mấy năm?", "ex": "Bài viết: 义务教育一般有九年. Sáu năm là riêng tiểu học, ba năm là riêng cấp hai.", "gloss": [], "p": 0},
+    {
+     "id": "x8-24",
+     "n": 24,
+     "st": "根据文段，下列说法正确的是（　　）。",
+     "op": ["父母可以不送孩子上学", "所有学生都必须上高中", "义务教育包括高中三年", "义务教育阶段不用交学费"],
+     "a": 3,
+     "vi": "Theo đoạn văn, ý nào đúng?",
+     "ex": "Bài viết: 学生不用交学费. Lên cấp ba là 可以, không phải 必须; cha mẹ có trách nhiệm đưa con đi học; giáo dục bắt buộc chỉ gồm tiểu học và cấp hai.",
+     "gloss": [["说法", "shuōfǎ", "cách nói, ý kiến"], ["正确", "zhèngquè", "đúng, chính xác"]],
+     "p": 0
+    },
+    {"id": "x8-25", "n": 25, "st": "初中毕业以后，学生可以做什么？", "op": ["只能马上工作", "考高中或者学技术", "再上三年初中", "直接去上大学"], "a": 1, "vi": "Sau khi tốt nghiệp cấp hai, học sinh có thể làm gì?", "ex": "Bài viết: 可以考高中，也可以去学习一门技术. Các ý khác không có trong bài.", "gloss": [], "p": 0}
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Truyền thông và nghệ thuật",
+   "groups": [
+    {
+     "title": "Báo chí, truyền thông",
+     "words": [
+      {"hz": "舆论", "py": "yúlùn", "pos": "danh", "vi": "dư luận", "zh": "网络舆论的影响很大。", "ex": "Ảnh hưởng của dư luận mạng rất lớn."},
+      {"hz": "受众", "py": "shòuzhòng", "pos": "danh", "vi": "khán giả, công chúng tiếp nhận", "zh": "这个节目的受众是老年人。", "ex": "Khán giả của chương trình này là người cao tuổi."},
+      {"hz": "评论", "py": "pínglùn", "pos": "động, danh", "vi": "bình luận", "zh": "很多人在网上评论这条新闻。", "ex": "Nhiều người bình luận tin này trên mạng."},
+      {"hz": "谣言", "py": "yáoyán", "pos": "danh", "vi": "tin đồn thất thiệt", "zh": "不要相信网上的谣言。", "ex": "Đừng tin tin đồn trên mạng."},
+      {"hz": "编辑", "py": "biānjí", "pos": "động, danh", "vi": "biên tập; biên tập viên", "zh": "这篇新闻是谁编辑的？", "ex": "Bài tin này do ai biên tập?"},
+      {"hz": "自媒体", "py": "zìméitǐ", "pos": "danh", "vi": "truyền thông cá nhân", "zh": "自媒体人可以自己发布内容。", "ex": "Người làm truyền thông cá nhân có thể tự đăng nội dung."},
+      {"hz": "短视频", "py": "duǎnshìpín", "pos": "danh", "vi": "video ngắn", "zh": "年轻人喜欢看短视频。", "ex": "Người trẻ thích xem video ngắn."},
+      {"hz": "公众", "py": "gōngzhòng", "pos": "danh", "vi": "công chúng", "zh": "公众有权利了解事实。", "ex": "Công chúng có quyền biết sự thật."},
+      {"hz": "渠道", "py": "qúdào", "pos": "danh", "vi": "kênh, con đường", "zh": "网络是学习的重要渠道。", "ex": "Mạng là một kênh học tập quan trọng."},
+      {"hz": "监督", "py": "jiāndū", "pos": "động, danh", "vi": "giám sát", "zh": "政府要接受公众的监督。", "ex": "Chính phủ phải chịu sự giám sát của công chúng."}
+     ],
+     "gaps": [
+      {"w": "受众", "zh": "儿童节目的[受众]主要是三到十岁的孩子。", "vi": "Khán giả của chương trình thiếu nhi chủ yếu là trẻ ba đến mười tuổi.", "gloss": []},
+      {"w": "渠道", "zh": "除了商店，我们还可以通过网上的[渠道]买票。", "vi": "Ngoài cửa hàng, ta còn có thể mua vé qua kênh trên mạng.", "gloss": []},
+      {"w": "自媒体", "zh": "他一个人在网上写文章、发视频，做[自媒体]赚了不少钱。", "vi": "Anh ấy một mình viết bài, đăng video trên mạng, làm truyền thông cá nhân kiếm được khá nhiều tiền.", "gloss": []},
+      {"w": "监督", "zh": "爸爸每天晚上[监督]我写作业，不让我玩手机。", "vi": "Tối nào bố cũng giám sát tôi làm bài tập, không cho chơi điện thoại.", "gloss": []},
+      {"w": "谣言", "zh": "听说明天不上课？那是[谣言]，学校没有说过。", "vi": "Nghe nói mai nghỉ học? Đó là tin đồn, trường chưa từng nói vậy.", "gloss": []},
+      {"w": "编辑", "zh": "作家写完书以后，[编辑]要检查和修改。", "vi": "Nhà văn viết xong sách, biên tập viên phải kiểm tra và sửa.", "gloss": [["修改", "xiūgǎi", "sửa (bài, văn bản)"]]},
+      {"w": "公众", "zh": "这座公园免费对[公众]开放，谁都可以进去。", "vi": "Công viên này mở cửa miễn phí cho công chúng, ai cũng vào được.", "gloss": [["开放", "kāifàng", "mở cửa; cởi mở"]]},
+      {"w": "短视频", "zh": "这种[短视频]只有十五秒，坐车的时候看很方便。", "vi": "Loại video ngắn này chỉ mười lăm giây, xem lúc đi xe rất tiện.", "gloss": []},
+      {"w": "评论", "zh": "看完这个视频，请在下面写下你的[评论]。", "vi": "Xem xong video này, hãy viết bình luận của bạn ở dưới.", "gloss": []},
+      {"w": "舆论", "zh": "大家都在网上批评这家公司，[舆论]对它很不利。", "vi": "Mọi người đều chỉ trích công ty này trên mạng, dư luận rất bất lợi cho nó.", "gloss": [["不利", "búlì", "bất lợi"]]}
+     ]
+    },
+    {
+     "title": "Nghệ thuật: các loại hình",
+     "words": [
+      {"hz": "绘画", "py": "huìhuà", "pos": "danh, động", "vi": "hội họa", "zh": "她从小学习绘画。", "ex": "Cô ấy học hội họa từ nhỏ."},
+      {"hz": "雕塑", "py": "diāosù", "pos": "danh, động", "vi": "điêu khắc", "zh": "公园里有一座雕塑。", "ex": "Trong công viên có một bức điêu khắc."},
+      {"hz": "审美", "py": "shěnměi", "pos": "danh", "vi": "thẩm mỹ", "zh": "每个人的审美都不同。", "ex": "Thẩm mỹ của mỗi người mỗi khác."},
+      {"hz": "戏曲", "py": "xìqǔ", "pos": "danh", "vi": "hí khúc, kịch hát truyền thống", "zh": "京剧是一种戏曲。", "ex": "Kinh kịch là một loại hí khúc."},
+      {"hz": "剪纸", "py": "jiǎnzhǐ", "pos": "danh", "vi": "nghệ thuật cắt giấy", "zh": "过年的时候，奶奶喜欢剪纸。", "ex": "Dịp Tết, bà thích cắt giấy."},
+      {"hz": "陶瓷", "py": "táocí", "pos": "danh", "vi": "gốm sứ", "zh": "中国的陶瓷很有名。", "ex": "Gốm sứ Trung Quốc rất nổi tiếng."},
+      {"hz": "旋律", "py": "xuánlǜ", "pos": "danh", "vi": "giai điệu", "zh": "这首歌的旋律很美。", "ex": "Giai điệu của bài hát này rất đẹp."},
+      {"hz": "节奏", "py": "jiézòu", "pos": "danh", "vi": "nhịp điệu, tiết tấu", "zh": "大城市的生活节奏很快。", "ex": "Nhịp sống ở thành phố lớn rất nhanh."},
+      {"hz": "乐器", "py": "yuèqì", "pos": "danh", "vi": "nhạc cụ", "zh": "你会什么乐器？", "ex": "Bạn biết chơi nhạc cụ gì?"},
+      {"hz": "灵感", "py": "línggǎn", "pos": "danh", "vi": "cảm hứng", "zh": "他的灵感来自生活。", "ex": "Cảm hứng của anh ấy đến từ cuộc sống."}
+     ],
+     "gaps": [
+      {"w": "乐器", "zh": "钢琴是她最喜欢的[乐器]。", "vi": "Piano là nhạc cụ cô ấy thích nhất.", "gloss": []},
+      {"w": "陶瓷", "zh": "这个杯子是[陶瓷]的，掉在地上会碎。", "vi": "Cái cốc này bằng gốm sứ, rơi xuống đất sẽ vỡ.", "gloss": [["碎", "suì", "vỡ, bể"]]},
+      {"w": "绘画", "zh": "他喜欢用各种颜色画画，所以上大学学了[绘画]。", "vi": "Anh ấy thích vẽ bằng đủ màu sắc nên lên đại học học hội họa.", "gloss": []},
+      {"w": "剪纸", "zh": "她用一张红纸和一把剪刀做[剪纸]，做出了一朵花。", "vi": "Cô ấy dùng một tờ giấy đỏ và cây kéo để cắt giấy, làm ra một bông hoa.", "gloss": [["剪刀", "jiǎndāo", "cái kéo"], ["朵", "duǒ", "đóa, bông (hoa), đám (mây)"]]},
+      {"w": "灵感", "zh": "作家坐了一上午，没有[灵感]，一个字也写不出来。", "vi": "Nhà văn ngồi cả buổi sáng, không có cảm hứng, một chữ cũng không viết ra được.", "gloss": []},
+      {"w": "节奏", "zh": "这首歌的[节奏]太快，我跳舞跟不上。", "vi": "Nhịp bài hát này nhanh quá, tôi nhảy không kịp.", "gloss": []},
+      {"w": "审美", "zh": "多看好的作品，可以提高你的[审美]水平，知道什么是美。", "vi": "Xem nhiều tác phẩm hay giúp nâng cao trình độ thẩm mỹ, biết thế nào là đẹp.", "gloss": []},
+      {"w": "雕塑", "zh": "这座石头做的人像是一位有名的艺术家的[雕塑]作品。", "vi": "Bức tượng người bằng đá này là tác phẩm điêu khắc của một nghệ sĩ nổi tiếng.", "gloss": [["石头", "shítou", "đá, hòn đá"]]},
+      {"w": "旋律", "zh": "我忘了歌词，但是还记得这首歌的[旋律]。", "vi": "Tôi quên lời rồi nhưng vẫn nhớ giai điệu bài hát này.", "gloss": [["歌词", "gēcí", "lời bài hát"]]},
+      {"w": "戏曲", "zh": "奶奶喜欢听京剧和其他[戏曲]。", "vi": "Bà thích nghe kinh kịch và các loại hí khúc khác.", "gloss": []}
+     ]
+    }
+   ],
+   "passages": [
+    {
+     "title": "学习书法",
+     "zh": ["书法是中国的传统艺术。它不仅好看，{24}能让人安静下来。学习书法的时候，首先{25}认真看每个字的样子，然后{26}写。很多人觉得写书法很难，{27}只要每天练习，就会有{28}。"],
+     "vi": "Thư pháp là nghệ thuật truyền thống của Trung Quốc. Nó không chỉ đẹp mà còn giúp người ta bình tâm. Khi học thư pháp, trước hết phải chăm chú nhìn hình dáng từng chữ, rồi từ từ viết. Nhiều người thấy viết thư pháp khó, thật ra chỉ cần ngày nào cũng luyện thì sẽ tiến bộ.",
+     "cloze": true,
+     "gloss": [["书法", "shūfǎ", "thư pháp"], ["传统", "chuántǒng", "truyền thống"]]
+    }
+   ],
+   "questions": [
+    {"id": "x9-21", "n": 21, "st": "孔子重视仁爱和道德，是＿＿的代表人物。", "op": ["道家", "原告", "受众", "儒家"], "a": 3, "vi": "Khổng Tử coi trọng nhân ái và đạo đức, là nhân vật đại diện của Nho gia.", "ex": "Khổng Tử là đại diện Nho gia. Đại diện của 道家 là Lão Tử. 原告 là nguyên đơn; 受众 là khán giả.", "gloss": [["代表", "dàibiǎo", "đại diện; đại biểu"], ["人物", "rénwù", "nhân vật"]]},
+    {"id": "x9-22", "n": 22, "st": "这座城市有两千多年的历史，保留了很多古代＿＿。", "op": ["量词", "动机", "谣言", "遗址"], "a": 3, "vi": "Thành phố này có hơn hai nghìn năm lịch sử, giữ lại nhiều di chỉ cổ.", "ex": "古代遗址 là di chỉ thời xưa. 谣言 là tin đồn; 量词 là lượng từ; 动机 là động cơ.", "gloss": [["保留", "bǎoliú", "giữ lại"], ["古代", "gǔdài", "cổ đại"]]},
+    {"id": "x9-23", "n": 23, "st": "这条消息不是真的，而是＿＿，请大家不要相信。", "op": ["史料", "名著", "谣言", "雕塑"], "a": 2, "vi": "Tin này không phải thật mà là tin đồn, mọi người đừng tin.", "ex": "Tin không thật gọi là 谣言. 名著 là danh tác; 史料 là tư liệu lịch sử; 雕塑 là điêu khắc.", "gloss": []},
+    {"id": "x9-24", "n": 24, "st": "", "op": ["但是", "因为", "而且", "所以"], "a": 2, "vi": "", "ex": "Cặp liên từ 不仅…而且… (không những… mà còn…). Ba từ kia không đi với 不仅.", "gloss": [], "p": 0},
+    {"id": "x9-25", "n": 25, "st": "", "op": ["要", "把", "比", "被"], "a": 0, "vi": "", "ex": "要 = cần phải, nêu việc phải làm. 被 dùng cho câu bị động; 把 cần có tân ngữ đứng ngay sau; 比 dùng để so sánh.", "gloss": [], "p": 0},
+    {"id": "x9-26", "n": 26, "st": "", "op": ["慢慢的", "慢慢地", "慢慢得", "慢慢着"], "a": 1, "vi": "", "ex": "Trước động từ (写) dùng 地. 得 đứng sau động từ (写得慢); 的 đứng trước danh từ; 着 đứng sau động từ.", "gloss": [], "p": 0},
+    {"id": "x9-27", "n": 27, "st": "", "op": ["因此", "其实", "而且", "或者"], "a": 1, "vi": "", "ex": "其实 (thật ra) sửa lại suy nghĩ ở vế trước. 因此 (vì thế), 而且 (hơn nữa), 或者 (hoặc) đều không hợp ý “khó nhưng luyện là được”.", "gloss": [], "p": 0},
+    {"id": "x9-28", "n": 28, "st": "", "op": ["进步", "经过", "经济", "进去"], "a": 0, "vi": "", "ex": "有进步 = có tiến bộ. 进去 là đi vào; 经过 là trải qua; 经济 là kinh tế.", "gloss": [], "p": 0}
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Nghệ thuật và liên từ",
+   "groups": [
+    {
+     "title": "Nghệ thuật: thưởng thức",
+     "words": [
+      {"hz": "鉴赏", "py": "jiànshǎng", "pos": "động", "vi": "thưởng thức và đánh giá", "zh": "这门课教我们鉴赏艺术。", "ex": "Môn này dạy chúng tôi thưởng thức nghệ thuật."},
+      {"hz": "水墨画", "py": "shuǐmòhuà", "pos": "danh", "vi": "tranh thủy mặc", "zh": "水墨画主要用黑色。", "ex": "Tranh thủy mặc chủ yếu dùng màu đen."},
+      {"hz": "山水", "py": "shānshuǐ", "pos": "danh", "vi": "sơn thủy, phong cảnh", "zh": "他喜欢画山水。", "ex": "Anh ấy thích vẽ phong cảnh."},
+      {"hz": "线条", "py": "xiàntiáo", "pos": "danh", "vi": "đường nét", "zh": "这幅画的线条很简单。", "ex": "Đường nét của bức tranh rất đơn giản."},
+      {"hz": "布局", "py": "bùjú", "pos": "danh", "vi": "bố cục", "zh": "这座花园的布局很美。", "ex": "Bố cục của khu vườn này rất đẹp."},
+      {"hz": "技艺", "py": "jìyì", "pos": "danh", "vi": "kỹ nghệ, tay nghề", "zh": "这门技艺学起来很难。", "ex": "Nghề này học rất khó."},
+      {"hz": "流派", "py": "liúpài", "pos": "danh", "vi": "trường phái nghệ thuật", "zh": "京剧有很多流派。", "ex": "Kinh kịch có nhiều trường phái."},
+      {"hz": "非物质文化遗产", "py": "fēi wùzhì wénhuà yíchǎn", "pos": "danh", "vi": "di sản văn hóa phi vật thể", "zh": "剪纸是非物质文化遗产。", "ex": "Cắt giấy là di sản văn hóa phi vật thể."},
+      {"hz": "精湛", "py": "jīngzhàn", "pos": "tính", "vi": "tinh xảo, điêu luyện", "zh": "她的技艺十分精湛。", "ex": "Tay nghề của cô ấy vô cùng điêu luyện."},
+      {"hz": "含蓄", "py": "hánxù", "pos": "tính", "vi": "hàm súc, kín đáo", "zh": "他表达感情很含蓄。", "ex": "Anh ấy bày tỏ tình cảm rất kín đáo."}
+     ],
+     "gaps": [
+      {"w": "含蓄", "zh": "他没有直接说“我爱你”，而是[含蓄]地说“今晚的月亮真美”。", "vi": "Anh ấy không nói thẳng “anh yêu em” mà nói kín đáo “trăng đêm nay đẹp thật”.", "gloss": [["今晚", "jīnwǎn", "tối nay"]]},
+      {"w": "布局", "zh": "这套房子的[布局]很合理，客厅在中间，卧室在两边。", "vi": "Bố cục căn nhà này rất hợp lý, phòng khách ở giữa, phòng ngủ ở hai bên.", "gloss": [["套", "tào", "bộ (lượng từ)"], ["合理", "hélǐ", "hợp lý"], ["卧室", "wòshì", "phòng ngủ"]]},
+      {"w": "流派", "zh": "这两位画家的风格不同，属于不同的[流派]。", "vi": "Hai họa sĩ này có phong cách khác nhau, thuộc trường phái khác nhau.", "gloss": [["风格", "fēnggé", "phong cách"], ["属于", "shǔyú", "thuộc về"]]},
+      {"w": "精湛", "zh": "这位老艺术家的表演非常[精湛]，观众都站起来鼓掌。", "vi": "Màn biểu diễn của nghệ sĩ già vô cùng điêu luyện, khán giả đều đứng dậy vỗ tay.", "gloss": [["鼓掌", "gǔzhǎng", "vỗ tay"]]},
+      {"w": "鉴赏", "zh": "看画展以前先了解画家，能帮助我们更好地[鉴赏]作品。", "vi": "Trước khi xem triển lãm, tìm hiểu họa sĩ trước sẽ giúp ta thưởng thức tác phẩm tốt hơn.", "gloss": [["画展", "huàzhǎn", "triển lãm tranh"]]},
+      {"w": "水墨画", "zh": "画[水墨画]不用很多颜色，只要有水、墨、笔和纸就可以。", "vi": "Vẽ tranh thủy mặc không cần nhiều màu, chỉ cần có nước, mực, bút và giấy.", "gloss": [["墨", "mò", "mực"]]},
+      {"w": "线条", "zh": "他只用几根黑色的[线条]，就画出了一匹马。", "vi": "Anh ấy chỉ dùng vài đường nét màu đen đã vẽ ra một con ngựa.", "gloss": [["根", "gēn", "rễ; (lượng từ) sợi, cây"], ["匹", "pǐ", "con (ngựa); cuộn (vải)"]]},
+      {"w": "山水", "zh": "桂林的[山水]很美，每年都有很多游客去旅游。", "vi": "Non nước Quế Lâm rất đẹp, năm nào cũng nhiều du khách đến.", "gloss": [["桂林", "Guìlín", "Quế Lâm"]]},
+      {"w": "非物质文化遗产", "zh": "戏曲和剪纸不是物品，而是一种文化，属于[非物质文化遗产]。", "vi": "Hí khúc và cắt giấy không phải đồ vật mà là một loại văn hóa, thuộc di sản văn hóa phi vật thể.", "gloss": [["物品", "wùpǐn", "vật phẩm, đồ vật"], ["属于", "shǔyú", "thuộc về"]]},
+      {"w": "技艺", "zh": "做陶瓷是一门古老的[技艺]，要学很多年。", "vi": "Làm gốm sứ là một nghề cổ, phải học nhiều năm.", "gloss": [["古老", "gǔlǎo", "cổ xưa, cổ kính"]]}
+     ]
+    },
+    {
+     "title": "Liên từ và cụm nối câu (1)",
+     "words": [
+      {"hz": "与其", "py": "yǔqí", "pos": "liên", "vi": "thay vì (与其…不如…)", "zh": "与其等他，不如我们先走。", "ex": "Thay vì đợi anh ấy, chi bằng chúng ta đi trước."},
+      {"hz": "宁可", "py": "nìngkě", "pos": "phó", "vi": "thà (宁可…也不…)", "zh": "我宁可走路，也不坐他的车。", "ex": "Tôi thà đi bộ chứ không ngồi xe anh ta."},
+      {"hz": "除非", "py": "chúfēi", "pos": "liên", "vi": "trừ phi (除非…否则…)", "zh": "除非下雨，否则我每天跑步。", "ex": "Trừ phi trời mưa, không thì ngày nào tôi cũng chạy bộ."},
+      {"hz": "反之", "py": "fǎnzhī", "pos": "liên", "vi": "ngược lại", "zh": "多练习就会进步，反之就会退步。", "ex": "Luyện nhiều sẽ tiến bộ, ngược lại sẽ thụt lùi."},
+      {"hz": "何况", "py": "hékuàng", "pos": "liên", "vi": "huống chi", "zh": "大人都觉得难，何况孩子。", "ex": "Người lớn còn thấy khó, huống chi trẻ con."},
+      {"hz": "以致", "py": "yǐzhì", "pos": "liên", "vi": "đến nỗi (kết quả xấu)", "zh": "他太累了，以致生病了。", "ex": "Anh ấy mệt quá đến nỗi bị ốm."},
+      {"hz": "以便", "py": "yǐbiàn", "pos": "liên", "vi": "để tiện, để có thể", "zh": "请留下电话，以便我们联系您。", "ex": "Xin để lại số điện thoại để chúng tôi tiện liên hệ."},
+      {"hz": "以免", "py": "yǐmiǎn", "pos": "liên", "vi": "để tránh", "zh": "早点儿出发，以免迟到。", "ex": "Xuất phát sớm để tránh bị muộn."},
+      {"hz": "凡是", "py": "fánshì", "pos": "phó", "vi": "phàm là, hễ là (凡是…都…)", "zh": "凡是他写的书，我都看过。", "ex": "Hễ là sách ông ấy viết, tôi đều đọc rồi."},
+      {"hz": "至于", "py": "zhìyú", "pos": "giới", "vi": "còn về, còn như", "zh": "至于价格，我们以后再谈。", "ex": "Còn về giá, chúng ta bàn sau."}
+     ],
+     "gaps": [
+      {"w": "以致", "zh": "他开车的时候看手机，[以致]撞到了树上。", "vi": "Anh ta xem điện thoại khi lái xe, đến nỗi đâm vào cây.", "gloss": [["撞", "zhuàng", "đâm vào"]]},
+      {"w": "除非", "zh": "[除非]你跟我一起去，否则我不去。", "vi": "Trừ phi bạn đi cùng tôi, nếu không tôi không đi.", "gloss": []},
+      {"w": "何况", "zh": "这道题老师都不会做，[何况]我们学生呢？", "vi": "Câu này thầy giáo còn không làm được, huống chi học sinh chúng ta?", "gloss": []},
+      {"w": "至于", "zh": "我只负责买票，[至于]住哪儿，你去问小王。", "vi": "Tôi chỉ lo mua vé, còn về chuyện ở đâu, bạn đi hỏi Tiểu Vương.", "gloss": [["小王", "Xiǎo Wáng", "Tiểu Vương"]]},
+      {"w": "反之", "zh": "身体好，工作才有精神；[反之]，身体不好，什么都做不了。", "vi": "Sức khỏe tốt thì làm việc mới có tinh thần; ngược lại, sức khỏe kém thì chẳng làm được gì.", "gloss": [["精神", "jīngshén", "tinh thần; (jīngshen) sức sống"]]},
+      {"w": "以免", "zh": "出门多穿点儿衣服，[以免]感冒。", "vi": "Ra ngoài mặc thêm áo vào để tránh bị cảm.", "gloss": []},
+      {"w": "宁可", "zh": "他[宁可]饿着，也不吃自己不喜欢的菜。", "vi": "Cậu ấy thà nhịn đói chứ không ăn món mình không thích.", "gloss": []},
+      {"w": "以便", "zh": "请写下您的地址，[以便]我们把东西寄给您。", "vi": "Xin ghi lại địa chỉ để chúng tôi gửi đồ cho quý khách.", "gloss": []},
+      {"w": "与其", "zh": "[与其]花钱买新的，不如把旧的修一修。", "vi": "Thay vì bỏ tiền mua cái mới, chi bằng sửa lại cái cũ.", "gloss": []},
+      {"w": "凡是", "zh": "[凡是]学过这篇课文的人，都知道这个故事。", "vi": "Hễ ai đã học bài khóa này đều biết câu chuyện đó.", "gloss": []}
+     ]
+    }
+   ],
+   "passages": [
+    {
+     "title": "买贵的还是买便宜的",
+     "zh": ["很多人买东西的时候会想：与其买便宜的，不如买贵的，因为贵的质量更好。其实，贵的东西不一定适合你。凡是买东西以前，都应该先问自己两个问题：我真的需要它吗？我会常常用它吗？除非两个回答都是“会”，否则最好不要买，以免浪费钱。至于价格，只要在自己的能力以内就可以。"],
+     "vi": "Nhiều người khi mua đồ nghĩ: thay vì mua đồ rẻ, chi bằng mua đồ đắt, vì đồ đắt chất lượng tốt hơn. Thật ra đồ đắt chưa chắc hợp với bạn. Hễ mua gì, trước đó đều nên tự hỏi hai câu: mình có thật sự cần không? Mình có dùng thường xuyên không? Trừ phi cả hai câu trả lời đều là “có”, nếu không tốt nhất đừng mua, để tránh lãng phí tiền. Còn về giá, chỉ cần trong khả năng của mình là được.",
+     "cloze": false,
+     "gloss": [["适合", "shìhé", "thích hợp"], ["最好", "zuìhǎo", "tốt nhất là, nên"], ["浪费", "làngfèi", "lãng phí"], ["以内", "yǐnèi", "trong vòng"]]
+    }
+   ],
+   "questions": [
+    {"id": "x10-21", "n": 21, "st": "只有多读多写，＿＿＿＿。", "op": ["才能提高写作水平", "都能提高写作水平", "就能提高写作水平", "也能提高写作水平"], "a": 0, "vi": "Chỉ có đọc nhiều viết nhiều mới nâng cao được khả năng viết.", "ex": "只有 đi với 才 (chỉ có… mới…). 就 đi với 只要 (chỉ cần… là…).", "gloss": []},
+    {"id": "x10-22", "n": 22, "st": "虽然他学中文的时间不长，＿＿＿＿。", "op": ["而且说得很流利", "但是说得很流利", "所以说得很流利", "因为说得很流利"], "a": 1, "vi": "Tuy anh ấy học tiếng Trung chưa lâu nhưng nói rất trôi chảy.", "ex": "Cặp 虽然…但是…. Ba liên từ kia không đi với 虽然.", "gloss": []},
+    {"id": "x10-23", "n": 23, "st": "与其在家里玩手机，＿＿＿＿。", "op": ["不如出去走走", "而且出去走走", "所以出去走走", "因为出去走走"], "a": 0, "vi": "Thay vì ở nhà chơi điện thoại, chi bằng ra ngoài đi dạo.", "ex": "Cặp 与其…不如…. 而且, 所以, 因为 không đi với 与其.", "gloss": []},
+    {"id": "x10-24", "n": 24, "st": "无论天气怎么样，＿＿＿＿。", "op": ["他才去跑步", "他都去跑步", "他再去跑步", "他却去跑步"], "a": 1, "vi": "Dù thời tiết thế nào, anh ấy đều đi chạy bộ.", "ex": "无论 đi với 都 hoặc 也. 才, 却, 再 không tạo thành cặp với 无论.", "gloss": []},
+    {"id": "x10-25", "n": 25, "st": "作者认为买东西以前应该做什么？", "op": ["选价格最贵的", "先看有没有打折", "想想自己是不是需要", "问问朋友的看法"], "a": 2, "vi": "Tác giả cho rằng trước khi mua đồ nên làm gì?", "ex": "Bài viết: 我真的需要它吗. Mua đồ đắt là cách nghĩ tác giả không đồng ý; hỏi bạn và giảm giá không có trong bài.", "gloss": [["作者", "zuòzhě", "tác giả"]], "p": 0},
+    {"id": "x10-26", "n": 26, "st": "关于价格，作者的意思是（　　）。", "op": ["越便宜越好", "价格是最重要的", "越贵越好", "自己能负担就行"], "a": 3, "vi": "Về giá cả, tác giả có ý gì?", "ex": "Bài viết: 只要在自己的能力以内就可以. 至于 chỉ chuyển sang nói thêm về giá, không phải nói giá quan trọng nhất.", "gloss": [["作者", "zuòzhě", "tác giả"]], "p": 0}
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Hư từ và cụm nối đoạn",
+   "groups": [
+    {
+     "title": "Hư từ trong văn viết (2)",
+     "words": [
+      {"hz": "鉴于", "py": "jiànyú", "pos": "giới, liên", "vi": "xét thấy, căn cứ vào", "zh": "鉴于天气不好，比赛取消了。", "ex": "Xét thấy thời tiết xấu, trận đấu bị hủy."},
+      {"hz": "进而", "py": "jìn'ér", "pos": "liên", "vi": "tiến tới, từ đó tiếp tục", "zh": "先理解词语，进而理解文章。", "ex": "Trước hết hiểu từ ngữ, từ đó hiểu bài văn."},
+      {"hz": "固然", "py": "gùrán", "pos": "liên", "vi": "cố nhiên, tuy đúng là", "zh": "钱固然重要，但健康更重要。", "ex": "Tiền đúng là quan trọng, nhưng sức khỏe quan trọng hơn."},
+      {"hz": "则", "py": "zé", "pos": "liên, phó", "vi": "thì, lại (văn viết)", "zh": "南方人爱吃米饭，北方人则爱吃面。", "ex": "Người miền Nam thích cơm, còn người miền Bắc lại thích mì."},
+      {"hz": "于", "py": "yú", "pos": "giới", "vi": "ở, vào, từ (văn viết)", "zh": "他毕业于北京大学。", "ex": "Ông ấy tốt nghiệp Đại học Bắc Kinh."},
+      {"hz": "亦", "py": "yì", "pos": "phó", "vi": "cũng (văn viết, = 也)", "zh": "读书亦是一种休息。", "ex": "Đọc sách cũng là một cách nghỉ ngơi."},
+      {"hz": "均", "py": "jūn", "pos": "phó", "vi": "đều (văn viết, = 都)", "zh": "两国均同意这个计划。", "ex": "Hai nước đều đồng ý kế hoạch này."},
+      {"hz": "若", "py": "ruò", "pos": "liên", "vi": "nếu (văn viết, = 如果)", "zh": "若有问题，请联系我们。", "ex": "Nếu có vấn đề, xin liên hệ chúng tôi."},
+      {"hz": "并非", "py": "bìngfēi", "pos": "động", "vi": "hoàn toàn không phải", "zh": "成功并非只靠运气。", "ex": "Thành công không phải chỉ nhờ may mắn."},
+      {"hz": "未必", "py": "wèibì", "pos": "phó", "vi": "chưa chắc", "zh": "贵的东西未必好。", "ex": "Đồ đắt chưa chắc đã tốt."}
+     ],
+     "gaps": [
+      {"w": "均", "zh": "三位老师[均]认为他的论文写得很好。", "vi": "Cả ba giáo viên đều cho rằng luận văn của anh ấy viết rất tốt.", "gloss": [["论文", "lùnwén", "luận văn, bài báo khoa học"]]},
+      {"w": "并非", "zh": "他说自己是医生，其实[并非]如此。", "vi": "Anh ta nói mình là bác sĩ, thật ra không phải vậy.", "gloss": [["如此", "rúcǐ", "như vậy"]]},
+      {"w": "则", "zh": "哥哥喜欢运动，弟弟[则]喜欢安静地看书。", "vi": "Anh trai thích vận động, còn em trai lại thích yên tĩnh đọc sách.", "gloss": []},
+      {"w": "于", "zh": "这位作家1950年出生[于]上海。", "vi": "Nhà văn này sinh năm 1950 tại Thượng Hải.", "gloss": []},
+      {"w": "固然", "zh": "努力[固然]重要，但是方法也很重要。", "vi": "Nỗ lực cố nhiên quan trọng, nhưng phương pháp cũng rất quan trọng.", "gloss": []},
+      {"w": "鉴于", "zh": "[鉴于]他身体不好，公司同意他在家工作。", "vi": "Xét thấy sức khỏe anh ấy không tốt, công ty đồng ý cho anh ấy làm ở nhà.", "gloss": []},
+      {"w": "亦", "zh": "人[亦]是自然的一部分，所以应该保护自然。", "vi": "Con người cũng là một phần của tự nhiên nên phải bảo vệ tự nhiên.", "gloss": []},
+      {"w": "进而", "zh": "我们要先发现问题，[进而]找到解决的办法。", "vi": "Ta phải phát hiện vấn đề trước, từ đó tìm ra cách giải quyết.", "gloss": []},
+      {"w": "未必", "zh": "别着急，他[未必]知道这件事，你先问问他。", "vi": "Đừng vội, chưa chắc anh ấy biết chuyện này, bạn hỏi anh ấy trước đã.", "gloss": []},
+      {"w": "若", "zh": "[若]明天下雨，比赛就改到星期天。", "vi": "Nếu mai mưa, trận đấu sẽ chuyển sang chủ nhật.", "gloss": []}
+     ]
+    },
+    {
+     "title": "Cụm nối đoạn",
+     "words": [
+      {"hz": "由此可见", "py": "yóu cǐ kě jiàn", "pos": "cụm", "vi": "từ đó có thể thấy", "zh": "由此可见，习惯非常重要。", "ex": "Từ đó có thể thấy thói quen rất quan trọng."},
+      {"hz": "换言之", "py": "huàn yán zhī", "pos": "cụm", "vi": "nói cách khác", "zh": "换言之，他不同意。", "ex": "Nói cách khác, anh ấy không đồng ý."},
+      {"hz": "也就是说", "py": "yě jiùshì shuō", "pos": "cụm", "vi": "tức là, nghĩa là", "zh": "明天放假，也就是说不用上班。", "ex": "Mai được nghỉ, tức là không phải đi làm."},
+      {"hz": "与此同时", "py": "yǔ cǐ tóngshí", "pos": "cụm", "vi": "đồng thời, cùng lúc đó", "zh": "与此同时，问题也出现了。", "ex": "Cùng lúc đó, vấn đề cũng xuất hiện."},
+      {"hz": "相对而言", "py": "xiāngduì ér yán", "pos": "cụm", "vi": "nói một cách tương đối", "zh": "相对而言，这道题比较简单。", "ex": "Nói một cách tương đối, câu này khá đơn giản."},
+      {"hz": "综上所述", "py": "zōng shàng suǒ shù", "pos": "cụm", "vi": "tổng hợp những điều trên", "zh": "综上所述，这个计划是可行的。", "ex": "Tổng hợp lại, kế hoạch này khả thi."},
+      {"hz": "即", "py": "jí", "pos": "động, phó", "vi": "tức là (văn viết)", "zh": "父母即孩子的第一位老师。", "ex": "Cha mẹ tức là người thầy đầu tiên của con."},
+      {"hz": "尚", "py": "shàng", "pos": "phó", "vi": "còn, vẫn (văn viết, = 还)", "zh": "这个问题尚没有答案。", "ex": "Vấn đề này vẫn chưa có đáp án."},
+      {"hz": "乃至", "py": "nǎizhì", "pos": "liên", "vi": "thậm chí, cho đến cả", "zh": "他在全国乃至全世界都很有名。", "ex": "Ông ấy nổi tiếng khắp cả nước, thậm chí cả thế giới."},
+      {"hz": "基于", "py": "jīyú", "pos": "giới", "vi": "dựa trên", "zh": "这个决定基于调查结果。", "ex": "Quyết định này dựa trên kết quả khảo sát."}
+     ],
+     "gaps": [
+      {"w": "与此同时", "zh": "城市发展得很快，[与此同时]，空气也越来越差。", "vi": "Thành phố phát triển rất nhanh, cùng lúc đó không khí cũng ngày càng kém.", "gloss": []},
+      {"w": "由此可见", "zh": "每天走路的人很少生病。[由此可见]，走路对身体有好处。", "vi": "Người đi bộ hằng ngày ít bị ốm. Từ đó có thể thấy đi bộ tốt cho sức khỏe.", "gloss": []},
+      {"w": "尚", "zh": "孩子年龄[尚]小，还不能一个人坐飞机。", "vi": "Đứa trẻ tuổi còn nhỏ, chưa thể đi máy bay một mình.", "gloss": []},
+      {"w": "综上所述", "zh": "[综上所述]，我们有三个理由支持这个计划。", "vi": "Tổng hợp lại, ta có ba lý do để ủng hộ kế hoạch này.", "gloss": []},
+      {"w": "基于", "zh": "这部电影是[基于]真实的故事写成的。", "vi": "Bộ phim này được viết dựa trên câu chuyện có thật.", "gloss": [["真实", "zhēnshí", "chân thật, có thật"]]},
+      {"w": "也就是说", "zh": "票都卖完了，[也就是说]，我们今天看不了电影了。", "vi": "Vé bán hết rồi, tức là hôm nay ta không xem phim được nữa.", "gloss": []},
+      {"w": "相对而言", "zh": "三门课都不容易，但[相对而言]，数学比较简单。", "vi": "Cả ba môn đều không dễ, nhưng nói tương đối thì toán đơn giản hơn.", "gloss": []},
+      {"w": "换言之", "zh": "他还没有决定去不去，[换言之]，他还在考虑。", "vi": "Anh ấy chưa quyết định đi hay không, nói cách khác, anh ấy vẫn đang cân nhắc.", "gloss": []},
+      {"w": "即", "zh": "一个星期[即]七天。", "vi": "Một tuần tức là bảy ngày.", "gloss": []},
+      {"w": "乃至", "zh": "这个习惯会影响你几年[乃至]一生。", "vi": "Thói quen này sẽ ảnh hưởng đến bạn vài năm, thậm chí cả đời.", "gloss": []}
+     ]
+    }
+   ],
+   "passages": [
+    {
+     "title": "父母的影响",
+     "zh": ["孩子的第一位老师是父母。父母{23}孩子说话的方式，会影响孩子的性格。{24}父母经常读书，孩子也会喜欢读书。相反，如果父母整天看手机，{25}很难要求孩子认真学习。所以，父母应该先管好自己，{26}再教育孩子。这种影响虽然{27}，但是会陪伴孩子一生。"],
+     "vi": "Người thầy đầu tiên của con là cha mẹ. Cách cha mẹ nói chuyện với con sẽ ảnh hưởng đến tính cách của con. Nếu cha mẹ thường đọc sách, con cũng sẽ thích đọc sách. Ngược lại, nếu cha mẹ suốt ngày xem điện thoại thì khó mà đòi con chăm học. Vì vậy cha mẹ nên quản tốt bản thân trước, sau đó mới dạy con. Ảnh hưởng này tuy không nhìn thấy nhưng sẽ theo con cả đời.",
+     "cloze": true,
+     "gloss": [["父母", "fùmǔ", "bố mẹ"], ["方式", "fāngshì", "phương thức, cách"], ["性格", "xìnggé", "tính cách"], ["相反", "xiāngfǎn", "trái ngược"], ["管", "guǎn", "quản, trông coi; để ý"], ["陪伴", "péibàn", "ở bên, bầu bạn"]]
+    }
+   ],
+   "questions": [
+    {"id": "x11-21", "n": 21, "st": "这本书比那本书＿＿＿＿。", "op": ["很有意思", "非常有意思", "最有意思", "有意思得多"], "a": 3, "vi": "Cuốn này thú vị hơn cuốn kia nhiều.", "ex": "Trong câu so sánh 比, không đặt 很, 非常, 最 trước tính từ. Muốn nói “hơn nhiều” thì dùng tính từ + 得多.", "gloss": []},
+    {"id": "x11-22", "n": 22, "st": "吃晚饭以前，他把作业＿＿＿＿。", "op": ["做", "没做完", "做完了", "会做"], "a": 2, "vi": "Trước bữa tối, cậu ấy đã làm xong bài tập.", "ex": "Câu 把 cần động từ kèm kết quả: 做完了. Phủ định phải đặt trước 把 (没把作业做完); 会 cũng vậy; một mình 做 thì thiếu kết quả.", "gloss": []},
+    {"id": "x11-23", "n": 23, "st": "", "op": ["对", "往", "从", "把"], "a": 0, "vi": "", "ex": "对…说话 = nói với ai. 把 không dùng với 说话 kiểu này; 从 là “từ”; 往 là “về phía”.", "gloss": [], "p": 0},
+    {"id": "x11-24", "n": 24, "st": "", "op": ["如果", "虽然", "不但", "尽管"], "a": 0, "vi": "", "ex": "Câu nêu điều kiện và kết quả, dùng 如果. 虽然 và 尽管 (mặc dù) cần vế sau trái ngược; 不但 cần 而且 hoặc 还 ở sau.", "gloss": [], "p": 0},
+    {"id": "x11-25", "n": 25, "st": "", "op": ["又", "再", "就", "才"], "a": 2, "vi": "", "ex": "Cặp 如果…就… (nếu… thì…). 才 đi với 只有; 再 và 又 chỉ sự lặp lại.", "gloss": [], "p": 0},
+    {"id": "x11-26", "n": 26, "st": "", "op": ["以后", "后来", "最后", "然后"], "a": 3, "vi": "", "ex": "Trình tự 先…然后再… (trước… sau đó…). 后来 chỉ dùng cho việc đã qua; 以后 thường chỉ thời gian về sau; 最后 là cuối cùng.", "gloss": [], "p": 0},
+    {"id": "x11-27", "n": 27, "st": "", "op": ["看不懂", "看不见", "看不完", "看不起"], "a": 1, "vi": "", "ex": "Ảnh hưởng thì “không nhìn thấy” được. 看不懂 là đọc không hiểu; 看不起 là coi thường; 看不完 là xem không hết.", "gloss": [], "p": 0}
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Động từ học thuật",
+   "groups": [
+    {
+     "title": "Động từ học thuật (1)",
+     "words": [
+      {"hz": "揭示", "py": "jiēshì", "pos": "động", "vi": "hé lộ, chỉ ra (quy luật)", "zh": "这个研究揭示了一个规律。", "ex": "Nghiên cứu này chỉ ra một quy luật."},
+      {"hz": "阐明", "py": "chǎnmíng", "pos": "động", "vi": "làm rõ, trình bày rõ", "zh": "文章阐明了作者的观点。", "ex": "Bài viết làm rõ quan điểm của tác giả."},
+      {"hz": "倡导", "py": "chàngdǎo", "pos": "động", "vi": "đề xướng, kêu gọi", "zh": "政府倡导绿色生活。", "ex": "Chính phủ kêu gọi lối sống xanh."},
+      {"hz": "引发", "py": "yǐnfā", "pos": "động", "vi": "gây ra, dẫn đến", "zh": "这条新闻引发了讨论。", "ex": "Tin này gây ra tranh luận."},
+      {"hz": "奠定", "py": "diàndìng", "pos": "động", "vi": "đặt (nền móng)", "zh": "大学生活为工作奠定了基础。", "ex": "Đời đại học đặt nền móng cho công việc."},
+      {"hz": "弘扬", "py": "hóngyáng", "pos": "động", "vi": "phát huy, làm rạng rỡ", "zh": "我们要弘扬传统文化。", "ex": "Chúng ta phải phát huy văn hóa truyền thống."},
+      {"hz": "继承", "py": "jìchéng", "pos": "động", "vi": "kế thừa, thừa kế", "zh": "他继承了父亲的公司。", "ex": "Anh ấy thừa kế công ty của cha."},
+      {"hz": "借鉴", "py": "jièjiàn", "pos": "động", "vi": "học hỏi, tham khảo", "zh": "我们可以借鉴别人的经验。", "ex": "Chúng ta có thể học hỏi kinh nghiệm của người khác."},
+      {"hz": "削弱", "py": "xuēruò", "pos": "động", "vi": "làm suy yếu", "zh": "战争削弱了国家的力量。", "ex": "Chiến tranh làm suy yếu sức mạnh đất nước."},
+      {"hz": "延续", "py": "yánxù", "pos": "động", "vi": "kéo dài, tiếp nối", "zh": "这个传统延续到了今天。", "ex": "Truyền thống này kéo dài đến hôm nay."}
+     ],
+     "gaps": [
+      {"w": "继承", "zh": "父亲死后，他[继承]了父亲的房子。", "vi": "Sau khi cha mất, anh ấy thừa kế căn nhà của cha.", "gloss": []},
+      {"w": "引发", "zh": "一个很小的错误[引发]了严重的事故。", "vi": "Một lỗi rất nhỏ gây ra tai nạn nghiêm trọng.", "gloss": [["事故", "shìgù", "tai nạn, sự cố"]]},
+      {"w": "奠定", "zh": "他小时候读了很多书，这为他后来当作家[奠定]了基础。", "vi": "Hồi nhỏ ông đọc nhiều sách, điều đó đặt nền móng cho việc ông trở thành nhà văn.", "gloss": []},
+      {"w": "弘扬", "zh": "春节晚会可以[弘扬]中国的传统文化。", "vi": "Chương trình đêm giao thừa có thể phát huy văn hóa truyền thống Trung Quốc.", "gloss": [["传统", "chuántǒng", "truyền thống"]]},
+      {"w": "借鉴", "zh": "我们公司[借鉴]了国外的管理方法，效果很好。", "vi": "Công ty tôi học hỏi cách quản lý của nước ngoài, hiệu quả rất tốt.", "gloss": []},
+      {"w": "倡导", "zh": "学校[倡导]大家骑自行车上学，少开车。", "vi": "Nhà trường kêu gọi mọi người đạp xe đi học, ít lái xe.", "gloss": []},
+      {"w": "削弱", "zh": "长时间不运动会[削弱]身体的力量。", "vi": "Lâu không vận động sẽ làm suy yếu sức lực cơ thể.", "gloss": [["力量", "lìliàng", "sức mạnh"]]},
+      {"w": "阐明", "zh": "请先[阐明]你的理由，我们再决定同意不同意。", "vi": "Xin trình bày rõ lý do của bạn trước, rồi chúng tôi quyết định đồng ý hay không.", "gloss": []},
+      {"w": "延续", "zh": "他们的友谊从小学一直[延续]到现在。", "vi": "Tình bạn của họ kéo dài từ tiểu học đến giờ.", "gloss": []},
+      {"w": "揭示", "zh": "科学家的实验[揭示]了睡眠和记忆的关系。", "vi": "Thí nghiệm của các nhà khoa học chỉ ra mối quan hệ giữa giấc ngủ và trí nhớ.", "gloss": [["实验", "shíyàn", "thí nghiệm"], ["睡眠", "shuìmián", "ngủ, giấc ngủ"], ["记忆", "jìyì", "trí nhớ, ký ức; ghi nhớ"]]}
+     ]
+    },
+    {
+     "title": "Động từ học thuật (2)",
+     "words": [
+      {"hz": "摆脱", "py": "bǎituō", "pos": "động", "vi": "thoát khỏi", "zh": "他终于摆脱了困难。", "ex": "Cuối cùng anh ấy đã thoát khỏi khó khăn."},
+      {"hz": "依赖", "py": "yīlài", "pos": "động", "vi": "phụ thuộc, ỷ lại", "zh": "不要太依赖手机。", "ex": "Đừng quá phụ thuộc vào điện thoại."},
+      {"hz": "取决于", "py": "qǔjué yú", "pos": "động", "vi": "phụ thuộc vào, do … quyết định", "zh": "结果取决于你的努力。", "ex": "Kết quả phụ thuộc vào nỗ lực của bạn."},
+      {"hz": "源于", "py": "yuán yú", "pos": "động", "vi": "bắt nguồn từ", "zh": "艺术源于生活。", "ex": "Nghệ thuật bắt nguồn từ cuộc sống."},
+      {"hz": "探讨", "py": "tàntǎo", "pos": "động", "vi": "bàn luận, nghiên cứu sâu", "zh": "大家一起探讨这个问题。", "ex": "Mọi người cùng bàn sâu về vấn đề này."},
+      {"hz": "探索", "py": "tànsuǒ", "pos": "động", "vi": "khám phá, tìm tòi", "zh": "人类一直在探索太空。", "ex": "Loài người luôn khám phá vũ trụ."},
+      {"hz": "论证", "py": "lùnzhèng", "pos": "động, danh", "vi": "luận chứng, lập luận", "zh": "你的论证还不够清楚。", "ex": "Lập luận của bạn vẫn chưa đủ rõ."},
+      {"hz": "质疑", "py": "zhìyí", "pos": "động", "vi": "nghi vấn, chất vấn", "zh": "有人质疑这个结果。", "ex": "Có người nghi ngờ kết quả này."},
+      {"hz": "赋予", "py": "fùyǔ", "pos": "động", "vi": "trao cho, ban cho", "zh": "法律赋予公民很多权利。", "ex": "Pháp luật trao cho công dân nhiều quyền."},
+      {"hz": "蕴含", "py": "yùnhán", "pos": "động", "vi": "hàm chứa", "zh": "这个故事蕴含着深刻的道理。", "ex": "Câu chuyện này hàm chứa đạo lý sâu sắc."}
+     ],
+     "gaps": [
+      {"w": "源于", "zh": "这个节日[源于]一个古老的传说。", "vi": "Ngày lễ này bắt nguồn từ một truyền thuyết cổ.", "gloss": [["古老", "gǔlǎo", "cổ xưa, cổ kính"], ["传说", "chuánshuō", "truyền thuyết"]]},
+      {"w": "赋予", "zh": "父母[赋予]我们生命。", "vi": "Cha mẹ cho ta sự sống.", "gloss": []},
+      {"w": "蕴含", "zh": "这几句简单的话里[蕴含]着老人一生的经验。", "vi": "Mấy câu nói đơn giản này hàm chứa kinh nghiệm cả đời của ông cụ.", "gloss": []},
+      {"w": "摆脱", "zh": "他努力工作，终于[摆脱]了贫穷的生活。", "vi": "Anh ấy nỗ lực làm việc, cuối cùng thoát khỏi cuộc sống nghèo khó.", "gloss": [["贫穷", "pínqióng", "nghèo khó"]]},
+      {"w": "取决于", "zh": "明天能不能去爬山，[取决于]天气好不好。", "vi": "Mai có đi leo núi được không phụ thuộc vào thời tiết.", "gloss": []},
+      {"w": "论证", "zh": "写论文不能只说观点，还要用材料来[论证]。", "vi": "Viết luận văn không thể chỉ nêu quan điểm, còn phải dùng tư liệu để lập luận.", "gloss": [["论文", "lùnwén", "luận văn, bài báo khoa học"]]},
+      {"w": "探索", "zh": "孩子对世界很好奇，喜欢自己去[探索]。", "vi": "Trẻ con tò mò về thế giới, thích tự mình khám phá.", "gloss": [["好奇", "hàoqí", "tò mò, hiếu kỳ"]]},
+      {"w": "依赖", "zh": "他什么都要妈妈做，太[依赖]妈妈了。", "vi": "Cái gì cậu ấy cũng bắt mẹ làm, ỷ lại vào mẹ quá.", "gloss": []},
+      {"w": "探讨", "zh": "专家们坐在一起，[探讨]怎样解决环境问题。", "vi": "Các chuyên gia ngồi lại cùng bàn cách giải quyết vấn đề môi trường.", "gloss": []},
+      {"w": "质疑", "zh": "他的成绩突然变得很好，有人[质疑]他看了别人的答案。", "vi": "Thành tích cậu ấy đột nhiên tốt lên, có người nghi ngờ cậu xem bài người khác.", "gloss": []}
+     ]
+    }
+   ],
+   "passages": [
+    {
+     "title": "依赖手机地图",
+     "zh": ["现在，很多人去哪儿都要用手机地图。有研究揭示，太依赖地图会削弱我们记路的能力。一位老师做了一个实验：第一组学生用手机找路，第二组学生自己探索。一个星期以后，第二组学生记住的路更多。当然，这并非说我们不能用手机地图。老师建议，去熟悉的地方时，可以试着自己找路。"],
+     "vi": "Ngày nay nhiều người đi đâu cũng dùng bản đồ điện thoại. Có nghiên cứu chỉ ra quá phụ thuộc vào bản đồ sẽ làm yếu khả năng nhớ đường. Một giáo viên làm thí nghiệm: nhóm học sinh thứ nhất tìm đường bằng điện thoại, nhóm thứ hai tự khám phá. Một tuần sau, nhóm thứ hai nhớ được nhiều đường hơn. Tất nhiên, điều này không có nghĩa là ta không được dùng bản đồ điện thoại. Giáo viên gợi ý khi đến nơi quen thuộc có thể thử tự tìm đường.",
+     "cloze": false,
+     "gloss": [["实验", "shíyàn", "thí nghiệm"], ["建议", "jiànyì", "đề nghị, góp ý; lời khuyên"]]
+    }
+   ],
+   "questions": [
+    {"id": "x12-21", "n": 21, "st": "我们应该＿＿传统文化中好的东西，也要学习新的东西。", "op": ["削弱", "继承", "摆脱", "侵犯"], "a": 1, "vi": "Ta nên kế thừa điều tốt trong văn hóa truyền thống, cũng phải học cái mới.", "ex": "继承传统文化 là cách kết hợp cố định. 削弱 (làm yếu), 摆脱 (thoát khỏi), 侵犯 (xâm phạm) đều mang nghĩa không tốt ở đây.", "gloss": [["传统", "chuántǒng", "truyền thống"]]},
+    {"id": "x12-22", "n": 22, "st": "和“[探讨]”意思最接近的词是（　　）。", "op": ["讨论", "忘记", "决定", "参观"], "a": 0, "vi": "Từ gần nghĩa nhất với 探讨 (bàn sâu)?", "ex": "Cả 探讨 và 讨论 đều là bàn bạc, 探讨 trang trọng hơn và thường dùng cho vấn đề học thuật. 决定 là quyết định; 参观 là tham quan; 忘记 là quên.", "gloss": [["接近", "jiējìn", "gần, tiếp cận"]]},
+    {"id": "x12-23", "n": 23, "st": "实验的结果是什么？", "op": ["两组学生的结果一样", "用手机的学生记住的路更多", "自己找路的学生记住的路更多", "所有学生都忘了路"], "a": 2, "vi": "Kết quả thí nghiệm là gì?", "ex": "Nhóm thứ hai 自己探索 và 记住的路更多. Các ý khác trái với bài.", "gloss": [["实验", "shíyàn", "thí nghiệm"]], "p": 0},
+    {"id": "x12-24", "n": 24, "st": "作者对手机地图的态度是（　　）。", "op": ["完全不能用", "没有任何问题", "应该一直用", "可以用，但不要太依赖"], "a": 3, "vi": "Thái độ của tác giả với bản đồ điện thoại là gì?", "ex": "Câu 这并非说我们不能用手机地图 cho thấy vẫn dùng được, chỉ nhắc đừng phụ thuộc quá. Các ý tuyệt đối (完全, 一直, 任何) đều sai.", "gloss": [["作者", "zuòzhě", "tác giả"]], "p": 0}
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Văn nghị luận",
+   "groups": [
+    {
+     "title": "Động từ và tính từ trong văn nghị luận",
+     "words": [
+      {"hz": "融入", "py": "róngrù", "pos": "động", "vi": "hòa nhập vào", "zh": "他很快融入了新的集体。", "ex": "Anh ấy nhanh chóng hòa nhập vào tập thể mới."},
+      {"hz": "呈现", "py": "chéngxiàn", "pos": "động", "vi": "thể hiện ra, hiện ra", "zh": "城市呈现出新的变化。", "ex": "Thành phố cho thấy những thay đổi mới."},
+      {"hz": "涉及", "py": "shèjí", "pos": "động", "vi": "liên quan đến", "zh": "这个问题涉及很多方面。", "ex": "Vấn đề này liên quan đến nhiều mặt."},
+      {"hz": "遵循", "py": "zūnxún", "pos": "động", "vi": "tuân theo (quy luật, nguyên tắc)", "zh": "教育要遵循孩子成长的规律。", "ex": "Giáo dục phải tuân theo quy luật trưởng thành của trẻ."},
+      {"hz": "显著", "py": "xiǎnzhù", "pos": "tính", "vi": "rõ rệt, đáng kể", "zh": "他的进步很显著。", "ex": "Tiến bộ của anh ấy rất rõ rệt."},
+      {"hz": "鲜明", "py": "xiānmíng", "pos": "tính", "vi": "rõ ràng, nổi bật", "zh": "作者的观点很鲜明。", "ex": "Quan điểm của tác giả rất rõ ràng."},
+      {"hz": "严谨", "py": "yánjǐn", "pos": "tính", "vi": "chặt chẽ, nghiêm cẩn", "zh": "他做研究很严谨。", "ex": "Anh ấy làm nghiên cứu rất nghiêm cẩn."},
+      {"hz": "朴素", "py": "pǔsù", "pos": "tính", "vi": "mộc mạc, giản dị", "zh": "她的衣服很朴素。", "ex": "Quần áo của cô ấy rất giản dị."},
+      {"hz": "盲目", "py": "mángmù", "pos": "tính", "vi": "mù quáng", "zh": "不要盲目相信广告。", "ex": "Đừng mù quáng tin quảng cáo."},
+      {"hz": "持久", "py": "chíjiǔ", "pos": "tính", "vi": "lâu dài, bền bỉ", "zh": "这种影响是持久的。", "ex": "Ảnh hưởng này là lâu dài."}
+     ],
+     "gaps": [
+      {"w": "鲜明", "zh": "白色和黑色形成了[鲜明]的对比。", "vi": "Màu trắng và màu đen tạo nên sự tương phản rõ nét.", "gloss": [["形成", "xíngchéng", "hình thành"], ["对比", "duìbǐ", "so sánh, đối chiếu"]]},
+      {"w": "严谨", "zh": "他写论文很[严谨]，每个数字都检查三遍。", "vi": "Anh ấy viết luận văn rất nghiêm cẩn, con số nào cũng kiểm tra ba lần.", "gloss": [["论文", "lùnwén", "luận văn, bài báo khoa học"]]},
+      {"w": "融入", "zh": "刚到国外的时候，他很难[融入]当地人的生活。", "vi": "Lúc mới ra nước ngoài, anh ấy khó hòa nhập vào cuộc sống của người bản địa.", "gloss": [["当地", "dāngdì", "địa phương (nơi đó)"]]},
+      {"w": "盲目", "zh": "别人买什么你就买什么，这样太[盲目]了。", "vi": "Người khác mua gì bạn mua nấy, như thế mù quáng quá.", "gloss": []},
+      {"w": "呈现", "zh": "秋天，山上[呈现]出红色和黄色，非常漂亮。", "vi": "Mùa thu, trên núi hiện ra màu đỏ và vàng, rất đẹp.", "gloss": []},
+      {"w": "朴素", "zh": "爷爷很有钱，但是生活[朴素]，一件衣服穿十年。", "vi": "Ông rất giàu nhưng sống giản dị, một chiếc áo mặc mười năm.", "gloss": []},
+      {"w": "持久", "zh": "这种香水的香味很[持久]，第二天还能闻到。", "vi": "Mùi nước hoa này rất lâu phai, hôm sau vẫn ngửi thấy.", "gloss": []},
+      {"w": "显著", "zh": "吃药以后，他的病有了[显著]的好转。", "vi": "Uống thuốc xong, bệnh của anh ấy chuyển biến tốt rõ rệt.", "gloss": [["好转", "hǎozhuǎn", "trở nên tốt hơn"]]},
+      {"w": "遵循", "zh": "学习要[遵循]从易到难的原则。", "vi": "Học tập phải tuân theo nguyên tắc từ dễ đến khó.", "gloss": [["易", "yì", "dễ"], ["原则", "yuánzé", "nguyên tắc"]]},
+      {"w": "涉及", "zh": "这本书的内容[涉及]历史、文学和艺术。", "vi": "Nội dung cuốn sách này liên quan đến lịch sử, văn học và nghệ thuật.", "gloss": [["文学", "wénxué", "văn học"]]}
+     ]
+    },
+    {
+     "title": "Động từ học thuật (3)",
+     "words": [
+      {"hz": "概述", "py": "gàishù", "pos": "động", "vi": "khái quát, trình bày tóm tắt", "zh": "请概述这篇文章的内容。", "ex": "Hãy tóm tắt nội dung bài văn này."},
+      {"hz": "引用", "py": "yǐnyòng", "pos": "động", "vi": "trích dẫn", "zh": "他引用了孔子的话。", "ex": "Anh ấy trích dẫn lời Khổng Tử."},
+      {"hz": "列举", "py": "lièjǔ", "pos": "động", "vi": "liệt kê, nêu ra", "zh": "作者列举了三个例子。", "ex": "Tác giả nêu ra ba ví dụ."},
+      {"hz": "论述", "py": "lùnshù", "pos": "động", "vi": "luận bàn, trình bày lập luận", "zh": "这本书论述了教育的作用。", "ex": "Cuốn sách này luận bàn về vai trò của giáo dục."},
+      {"hz": "侧重", "py": "cèzhòng", "pos": "động", "vi": "thiên về, chú trọng vào", "zh": "这门课侧重阅读。", "ex": "Môn này chú trọng vào đọc."},
+      {"hz": "维护", "py": "wéihù", "pos": "động", "vi": "giữ gìn, bảo vệ", "zh": "大家要一起维护环境。", "ex": "Mọi người phải cùng giữ gìn môi trường."},
+      {"hz": "滋养", "py": "zīyǎng", "pos": "động", "vi": "nuôi dưỡng", "zh": "好书滋养人的心。", "ex": "Sách hay nuôi dưỡng tâm hồn con người."},
+      {"hz": "挖掘", "py": "wājué", "pos": "động", "vi": "khai quật; khai thác", "zh": "老师要挖掘学生的潜能。", "ex": "Giáo viên phải khai thác tiềm năng của học sinh."},
+      {"hz": "履行", "py": "lǚxíng", "pos": "động", "vi": "thực hiện (nghĩa vụ, lời hứa)", "zh": "双方都要履行合同。", "ex": "Hai bên đều phải thực hiện hợp đồng."},
+      {"hz": "归功于", "py": "guīgōngyú", "pos": "động", "vi": "nhờ công của, là nhờ", "zh": "他的成功归功于努力。", "ex": "Thành công của anh ấy là nhờ nỗ lực."}
+     ],
+     "gaps": [
+      {"w": "引用", "zh": "在论文中[引用]别人的话，一定要写清楚是谁说的。", "vi": "Trong luận văn, trích lời người khác nhất định phải ghi rõ là ai nói.", "gloss": [["论文", "lùnwén", "luận văn, bài báo khoa học"]]},
+      {"w": "滋养", "zh": "这条河的水[滋养]了两岸的树木和农田。", "vi": "Nước con sông này nuôi dưỡng cây cối và ruộng đồng hai bên bờ.", "gloss": [["两岸", "liǎng'àn", "hai bên bờ"], ["树木", "shùmù", "cây cối"], ["农田", "nóngtián", "ruộng đồng"]]},
+      {"w": "概述", "zh": "请用三句话[概述]这部电影的故事。", "vi": "Hãy dùng ba câu để tóm tắt câu chuyện của bộ phim này.", "gloss": []},
+      {"w": "履行", "zh": "他答应过的事一定会[履行]。", "vi": "Việc anh ấy đã hứa thì nhất định sẽ thực hiện.", "gloss": []},
+      {"w": "论述", "zh": "他在文章中从三个方面[论述]了读书的重要性。", "vi": "Trong bài viết, ông luận bàn về tầm quan trọng của việc đọc sách từ ba phương diện.", "gloss": []},
+      {"w": "侧重", "zh": "这个班[侧重]练习口语，写作课很少。", "vi": "Lớp này chú trọng luyện khẩu ngữ, ít giờ viết.", "gloss": []},
+      {"w": "维护", "zh": "警察的工作是[维护]社会安全。", "vi": "Công việc của cảnh sát là giữ gìn an toàn xã hội.", "gloss": []},
+      {"w": "归功于", "zh": "运动员说，这次胜利应该[归功于]他的教练。", "vi": "Vận động viên nói chiến thắng này là nhờ công của huấn luyện viên.", "gloss": [["胜利", "shènglì", "thắng lợi"]]},
+      {"w": "挖掘", "zh": "考古学家正在小心地[挖掘]地下的文物。", "vi": "Các nhà khảo cổ đang cẩn thận khai quật cổ vật dưới lòng đất.", "gloss": [["地下", "dìxià", "dưới đất, ngầm"]]},
+      {"w": "列举", "zh": "请[列举]五种你喜欢的水果。", "vi": "Hãy liệt kê năm loại hoa quả bạn thích.", "gloss": []}
+     ]
+    }
+   ],
+   "passages": [
+    {
+     "title": "一位朴素的科学家",
+     "zh": ["王教授是一位有名的科学家。他生活很朴素，一件外衣穿了十几年。可是他做研究非常严谨，每个结果都要检查很多遍。有一次，报纸想介绍他的成功，他却说：“这次成功应该归功于大家，不是我一个人的。”他还告诉学生，写论文的时候引用别人的话，一定要写清楚，这是对别人的尊重。"],
+     "vi": "Giáo sư Vương là nhà khoa học nổi tiếng. Ông sống rất giản dị, một chiếc áo khoác mặc hơn mười năm. Nhưng ông làm nghiên cứu vô cùng nghiêm cẩn, kết quả nào cũng kiểm tra nhiều lần. Có lần báo muốn giới thiệu thành công của ông, ông lại nói: “Thành công này là nhờ công của mọi người, không phải của riêng tôi.” Ông còn dặn học sinh khi viết luận văn mà trích lời người khác thì phải ghi rõ, đó là sự tôn trọng người khác.",
+     "cloze": false,
+     "gloss": [["王教授", "Wáng jiàoshòu", "giáo sư Vương"], ["外衣", "wàiyī", "áo khoác"], ["论文", "lùnwén", "luận văn, bài báo khoa học"], ["尊重", "zūnzhòng", "tôn trọng"]]
+    }
+   ],
+   "questions": [
+    {"id": "x13-21", "n": 21, "st": "下列词语中，含有贬义的是（　　）。", "op": ["善良", "盲目", "优秀", "勇敢"], "a": 1, "vi": "Từ nào mang nghĩa chê?", "ex": "盲目 (mù quáng) là từ chê. 善良 (lương thiện), 勇敢 (dũng cảm), 优秀 (ưu tú) đều là từ khen.", "gloss": [["含有", "hányǒu", "có chứa"]]},
+    {"id": "x13-22", "n": 22, "st": "黑板上的字太小了，我＿＿＿＿。", "op": ["不看清楚", "看得清楚", "看不清楚", "没看得清楚"], "a": 2, "vi": "Chữ trên bảng nhỏ quá, tôi nhìn không rõ.", "ex": "Không có khả năng: động từ + 不 + kết quả = 看不清楚. 看得清楚 là nhìn rõ, trái ý; hai cách còn lại sai ngữ pháp.", "gloss": []},
+    {"id": "x13-23", "n": 23, "st": "王教授认为这次成功是谁的？", "op": ["大家的", "他一个人的", "学生一个人的", "报纸的"], "a": 0, "vi": "Giáo sư Vương cho rằng thành công này là của ai?", "ex": "Ông nói: 应该归功于大家，不是我一个人的. Sau 归功于 chính là người có công.", "gloss": [["王教授", "Wáng jiàoshòu", "giáo sư Vương"]], "p": 0},
+    {"id": "x13-24", "n": 24, "st": "根据文段，王教授是一个什么样的人？", "op": ["有钱、喜欢买衣服", "盲目、没有耐心", "喜欢让报纸介绍自己", "朴素、严谨、尊重别人"], "a": 3, "vi": "Theo đoạn văn, giáo sư Vương là người thế nào?", "ex": "朴素 và 严谨 có sẵn trong bài; việc ghi rõ lời trích dẫn cho thấy ông tôn trọng người khác. Các ý khác trái với bài.", "gloss": [["王教授", "Wáng jiàoshòu", "giáo sư Vương"]], "p": 0}
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Thành ngữ",
+   "groups": [
+    {
+     "title": "Thành ngữ: văn hóa và xã hội",
+     "words": [
+      {"hz": "博大精深", "py": "bó dà jīng shēn", "pos": "thành ngữ", "vi": "rộng lớn và sâu sắc", "zh": "中国文化博大精深。", "ex": "Văn hóa Trung Quốc rộng lớn và sâu sắc."},
+      {"hz": "源远流长", "py": "yuán yuǎn liú cháng", "pos": "thành ngữ", "vi": "có từ lâu đời", "zh": "茶文化源远流长。", "ex": "Văn hóa trà có từ lâu đời."},
+      {"hz": "家喻户晓", "py": "jiā yù hù xiǎo", "pos": "thành ngữ", "vi": "nhà nhà đều biết", "zh": "这个故事家喻户晓。", "ex": "Câu chuyện này nhà nhà đều biết."},
+      {"hz": "举世闻名", "py": "jǔ shì wén míng", "pos": "thành ngữ", "vi": "nổi tiếng khắp thế giới", "zh": "长城举世闻名。", "ex": "Trường Thành nổi tiếng khắp thế giới."},
+      {"hz": "不可或缺", "py": "bù kě huò quē", "pos": "thành ngữ", "vi": "không thể thiếu", "zh": "水是生活中不可或缺的。", "ex": "Nước là thứ không thể thiếu trong cuộc sống."},
+      {"hz": "潜移默化", "py": "qián yí mò huà", "pos": "thành ngữ", "vi": "ảnh hưởng dần dần, ngấm ngầm", "zh": "父母潜移默化地影响孩子。", "ex": "Cha mẹ ảnh hưởng dần dần đến con cái."},
+      {"hz": "相辅相成", "py": "xiāng fǔ xiāng chéng", "pos": "thành ngữ", "vi": "bổ trợ lẫn nhau", "zh": "学习和休息相辅相成。", "ex": "Học tập và nghỉ ngơi bổ trợ lẫn nhau."},
+      {"hz": "与时俱进", "py": "yǔ shí jù jìn", "pos": "thành ngữ", "vi": "tiến cùng thời đại", "zh": "传统文化也要与时俱进。", "ex": "Văn hóa truyền thống cũng phải tiến cùng thời đại."},
+      {"hz": "取长补短", "py": "qǔ cháng bǔ duǎn", "pos": "thành ngữ", "vi": "lấy ưu điểm bù khuyết điểm", "zh": "同学之间可以取长补短。", "ex": "Bạn học có thể lấy điểm mạnh của nhau bù điểm yếu."},
+      {"hz": "根深蒂固", "py": "gēn shēn dì gù", "pos": "thành ngữ", "vi": "ăn sâu bén rễ", "zh": "这种想法在他心里根深蒂固。", "ex": "Suy nghĩ này đã ăn sâu trong lòng anh ấy."}
+     ],
+     "gaps": [
+      {"w": "与时俱进", "zh": "时代变了，老师的教学方法也要[与时俱进]，学会使用新技术。", "vi": "Thời đại đổi rồi, cách dạy của giáo viên cũng phải tiến cùng thời đại, biết dùng công nghệ mới.", "gloss": [["时代", "shídài", "thời đại"]]},
+      {"w": "取长补短", "zh": "他数学好，我英语好，我们一起学习，可以[取长补短]。", "vi": "Cậu ấy giỏi toán, tôi giỏi tiếng Anh, học cùng nhau có thể bù đắp cho nhau.", "gloss": []},
+      {"w": "源远流长", "zh": "中越两国的友谊[源远流长]，已经有很长的历史。", "vi": "Tình hữu nghị Trung – Việt có từ lâu đời, đã có lịch sử rất dài.", "gloss": []},
+      {"w": "相辅相成", "zh": "听和说[相辅相成]：听得多，说得就好；说得多，听得也更懂。", "vi": "Nghe và nói bổ trợ nhau: nghe nhiều thì nói tốt, nói nhiều thì nghe cũng hiểu hơn.", "gloss": []},
+      {"w": "根深蒂固", "zh": "重男轻女的思想在一些地方[根深蒂固]，很难改变。", "vi": "Tư tưởng trọng nam khinh nữ ở một số nơi đã ăn sâu, rất khó thay đổi.", "gloss": [["重男轻女", "zhòng nán qīng nǚ", "trọng nam khinh nữ"], ["思想", "sīxiǎng", "tư tưởng"]]},
+      {"w": "举世闻名", "zh": "长城[举世闻名]，每年有很多外国游客去参观。", "vi": "Trường Thành nổi tiếng thế giới, mỗi năm nhiều du khách nước ngoài đến thăm.", "gloss": []},
+      {"w": "博大精深", "zh": "中国文化[博大精深]，一辈子也学不完。", "vi": "Văn hóa Trung Quốc rộng lớn sâu sắc, cả đời cũng học không hết.", "gloss": [["一辈子", "yíbèizi", "cả đời"]]},
+      {"w": "不可或缺", "zh": "对现代人来说，手机是[不可或缺]的工具，没有它很不方便。", "vi": "Với người hiện đại, điện thoại là công cụ không thể thiếu, không có nó rất bất tiện.", "gloss": [["现代", "xiàndài", "hiện đại"], ["工具", "gōngjù", "công cụ"]]},
+      {"w": "潜移默化", "zh": "没有人教他，他是每天听奶奶唱歌，[潜移默化]学会的。", "vi": "Không ai dạy, cậu ấy ngày nào cũng nghe bà hát rồi dần dần thấm mà biết.", "gloss": []},
+      {"w": "家喻户晓", "zh": "在中国，孙悟空的故事[家喻户晓]，连三岁的孩子都知道。", "vi": "Ở Trung Quốc, chuyện Tôn Ngộ Không nhà nhà đều biết, đến trẻ ba tuổi cũng biết.", "gloss": [["孙悟空", "Sūn Wùkōng", "Tôn Ngộ Không"]]}
+     ]
+    },
+    {
+     "title": "Thành ngữ: học tập và hành động",
+     "words": [
+      {"hz": "循序渐进", "py": "xún xù jiàn jìn", "pos": "thành ngữ", "vi": "tiến dần từng bước", "zh": "学语言要循序渐进。", "ex": "Học ngôn ngữ phải tiến dần từng bước."},
+      {"hz": "持之以恒", "py": "chí zhī yǐ héng", "pos": "thành ngữ", "vi": "kiên trì bền bỉ", "zh": "锻炼身体要持之以恒。", "ex": "Rèn luyện thân thể phải kiên trì bền bỉ."},
+      {"hz": "半途而废", "py": "bàn tú ér fèi", "pos": "thành ngữ", "vi": "bỏ cuộc giữa chừng", "zh": "做事不能半途而废。", "ex": "Làm việc không được bỏ cuộc giữa chừng."},
+      {"hz": "画蛇添足", "py": "huà shé tiān zú", "pos": "thành ngữ", "vi": "vẽ rắn thêm chân, làm điều thừa", "zh": "最后一句话是画蛇添足。", "ex": "Câu cuối cùng là thừa thãi."},
+      {"hz": "守株待兔", "py": "shǒu zhū dài tù", "pos": "thành ngữ", "vi": "ôm cây đợi thỏ, chờ may mắn", "zh": "找工作不能守株待兔。", "ex": "Tìm việc không thể ngồi chờ may mắn."},
+      {"hz": "各抒己见", "py": "gè shū jǐ jiàn", "pos": "thành ngữ", "vi": "ai nấy nêu ý kiến của mình", "zh": "会上大家各抒己见。", "ex": "Trong cuộc họp ai nấy nêu ý kiến của mình."},
+      {"hz": "脱颖而出", "py": "tuō yǐng ér chū", "pos": "thành ngữ", "vi": "nổi bật hẳn lên", "zh": "他在比赛中脱颖而出。", "ex": "Anh ấy nổi bật hẳn lên trong cuộc thi."},
+      {"hz": "不言而喻", "py": "bù yán ér yù", "pos": "thành ngữ", "vi": "không nói cũng hiểu", "zh": "健康的重要性不言而喻。", "ex": "Tầm quan trọng của sức khỏe không nói cũng hiểu."},
+      {"hz": "一举两得", "py": "yī jǔ liǎng dé", "pos": "thành ngữ", "vi": "một công đôi việc", "zh": "骑车上班一举两得。", "ex": "Đạp xe đi làm là một công đôi việc."},
+      {"hz": "实事求是", "py": "shí shì qiú shì", "pos": "thành ngữ", "vi": "thực sự cầu thị, theo sự thật", "zh": "写报告要实事求是。", "ex": "Viết báo cáo phải đúng theo sự thật."}
+     ],
+     "gaps": [
+      {"w": "持之以恒", "zh": "他每天写日记，[持之以恒]，已经写了二十年。", "vi": "Ngày nào ông cũng viết nhật ký, kiên trì bền bỉ, đã viết hai mươi năm.", "gloss": []},
+      {"w": "半途而废", "zh": "他学了一个月钢琴就不学了，总是[半途而废]。", "vi": "Anh ta học piano một tháng rồi bỏ, lúc nào cũng bỏ dở giữa chừng.", "gloss": []},
+      {"w": "守株待兔", "zh": "想成功就要努力，不能像那个农民一样[守株待兔]，等着好运来。", "vi": "Muốn thành công phải nỗ lực, không thể như người nông dân kia ôm cây đợi thỏ, chờ vận may tới.", "gloss": [["农民", "nóngmín", "nông dân"], ["好运", "hǎoyùn", "may mắn, vận may"]]},
+      {"w": "脱颖而出", "zh": "一千个人参加考试，只有她[脱颖而出]，得到了这份工作。", "vi": "Một nghìn người dự thi, chỉ có cô ấy nổi bật lên và được nhận việc.", "gloss": []},
+      {"w": "不言而喻", "zh": "他一看见她就脸红，原因[不言而喻]。", "vi": "Cứ thấy cô ấy là anh ấy đỏ mặt, lý do thì không nói cũng hiểu.", "gloss": []},
+      {"w": "画蛇添足", "zh": "画已经很好了，再加颜色就是[画蛇添足]。", "vi": "Bức tranh đã rất đẹp, thêm màu nữa là vẽ rắn thêm chân.", "gloss": []},
+      {"w": "循序渐进", "zh": "跑步要[循序渐进]，第一天跑一公里，以后慢慢增加。", "vi": "Chạy bộ phải tiến dần từng bước, ngày đầu chạy một cây số, sau đó tăng dần.", "gloss": []},
+      {"w": "实事求是", "zh": "不知道就说不知道，做学问要[实事求是]。", "vi": "Không biết thì nói không biết, làm học vấn phải theo đúng sự thật.", "gloss": []},
+      {"w": "各抒己见", "zh": "讨论的时候，大家[各抒己见]，每个人都说了自己的看法。", "vi": "Khi thảo luận, ai nấy nêu ý kiến, mỗi người đều nói cách nhìn của mình.", "gloss": []},
+      {"w": "一举两得", "zh": "走路去上班又省钱又锻炼身体，真是[一举两得]。", "vi": "Đi bộ đi làm vừa tiết kiệm tiền vừa rèn sức khỏe, đúng là một công đôi việc.", "gloss": [["锻炼", "duànliàn", "rèn luyện"]]}
+     ]
+    }
+   ],
+   "passages": [
+    {
+     "title": "写日记",
+     "zh": ["李明学中文的时候，老师建议他每天写日记。开始的时候，他每天只写两句话，后来循序渐进，写得越来越长。有几次他太累了，想放弃，可是老师说：“学习最怕半途而废。”他听了以后，持之以恒地写了三年。现在，他的中文水平在班里脱颖而出。他说，写日记既能练习中文，又能记录生活，真是一举两得。"],
+     "vi": "Khi Lý Minh học tiếng Trung, giáo viên khuyên cậu viết nhật ký mỗi ngày. Lúc đầu cậu chỉ viết hai câu một ngày, sau tiến dần từng bước, viết ngày càng dài. Có vài lần mệt quá, cậu muốn bỏ, nhưng thầy nói: “Học tập sợ nhất là bỏ dở giữa chừng.” Nghe vậy, cậu kiên trì viết ba năm. Bây giờ trình độ tiếng Trung của cậu nổi bật trong lớp. Cậu nói viết nhật ký vừa luyện tiếng Trung vừa ghi lại cuộc sống, đúng là một công đôi việc.",
+     "cloze": false,
+     "gloss": [["李明", "Lǐ Míng", "Lý Minh"], ["建议", "jiànyì", "đề nghị, góp ý; lời khuyên"], ["日记", "rìjì", "nhật ký"], ["怕", "pà", "sợ"], ["既", "jì", "đã... (lại), vừa... (vừa)"]]
+    }
+   ],
+   "questions": [
+    {"id": "x14-21", "n": 21, "st": "他来中国是为了＿＿＿＿。", "op": ["把中文学习", "学习中文", "因为学习中文", "学习了中文"], "a": 1, "vi": "Anh ấy đến Trung Quốc là để học tiếng Trung.", "ex": "Sau 为了 là mục đích chưa xảy ra nên không dùng 了. 为了 và 因为 không đi liền nhau; 把 cần động từ kèm kết quả ở sau.", "gloss": []},
+    {"id": "x14-22", "n": 22, "st": "李明开始的时候写得怎么样？", "op": ["写得很长", "每天写三页", "写得很少", "一句也不写"], "a": 2, "vi": "Lúc đầu Lý Minh viết thế nào?", "ex": "Bài viết: 每天只写两句话, tức là rất ít. Viết dài là chuyện về sau.", "gloss": [["李明", "Lǐ Míng", "Lý Minh"]], "p": 0},
+    {"id": "x14-23", "n": 23, "st": "这段话主要想告诉我们什么？", "op": ["写日记比上课重要", "累的时候应该放弃", "学中文非常容易", "学习要慢慢进步，坚持下去"], "a": 3, "vi": "Đoạn văn chủ yếu muốn nói điều gì?", "ex": "Các từ 循序渐进, 持之以恒 và lời thầy đều nói về tiến dần và kiên trì. Bài không so nhật ký với giờ học; bỏ cuộc là điều thầy khuyên tránh.", "gloss": [], "p": 0}
+   ]
+  }
+ ],
+ "test": {
+  "minutes": 45,
+  "sections": [
+   {
+    "zh": "识解汉字",
+    "vi": "Nhận biết chữ Hán",
+    "tip": "Chữ nhiều âm đọc, chữ viết sai trong thành ngữ.",
+    "passages": [],
+    "questions": [
+     {"id": "xt-1", "n": 1, "st": "下列各组词语中，划线字读音相同的是（　　）。", "op": ["[传]统／自[传]", "[处]理／相[处]", "[调]查／[调]整", "[应]该／适[应]"], "a": 1, "vi": "Nhóm từ nào có chữ gạch chân đọc giống nhau?", "ex": "处理 và 相处 đều đọc chǔ. 传统 chuán – 自传 zhuàn; 调查 diào – 调整 tiáo; 应该 yīng – 适应 yìng.", "gloss": [["下列", "xiàliè", "dưới đây, sau đây"], ["划线", "huàxiàn", "gạch chân"], ["读音", "dúyīn", "âm đọc"]]},
+     {"id": "xt-2", "n": 2, "st": "下列成语中，没有错别字的是（　　）。", "op": ["潜移默化", "源远留长", "持之以横", "画蛇天足"], "a": 0, "vi": "Thành ngữ nào không viết sai chữ?", "ex": "Viết đúng: 画蛇添足 (添 = thêm), 源远流长 (流 = chảy), 持之以恒 (恒 = bền lâu). Các chữ sai đều đồng âm hoặc gần âm với chữ đúng.", "gloss": [["下列", "xiàliè", "dưới đây, sau đây"], ["成语", "chéngyǔ", "thành ngữ"], ["错别字", "cuòbiézì", "chữ viết sai"]]},
+     {
+      "id": "xt-3",
+      "n": 3,
+      "st": "依次填入空格最恰当的是：会上大家各＿＿己见，用事实证＿＿自己的观点。",
+      "op": ["舒　名", "书　明", "抒　名", "抒　明"],
+      "a": 3,
+      "vi": "Chọn cặp chữ đúng: trong cuộc họp ai nấy nêu ý kiến, dùng sự thật chứng minh quan điểm của mình.",
+      "ex": "各抒己见 viết với 抒 (bày tỏ); 证明 viết với 明 (rõ). 书 là sách; 舒 là dễ chịu; 名 là tên.",
+      "gloss": [["依次", "yīcì", "lần lượt, theo thứ tự"], ["填入", "tiánrù", "điền vào"], ["恰当", "qiàdàng", "thích hợp, thỏa đáng"], ["事实", "shìshí", "sự thật, thực tế"]]
+     },
+     {"id": "xt-4", "n": 4, "st": "“家、室、宿”的部首是“宀”，它最早的意思和什么有关？", "op": ["食物", "衣服", "房屋", "天空"], "a": 2, "vi": "Bộ 宀 trong 家, 室, 宿 ban đầu liên quan đến gì?", "ex": "宀 (bộ miên) vẽ hình mái nhà nên các chữ này liên quan đến nhà ở. Quần áo thường có bộ 衤, đồ ăn có bộ 饣.", "gloss": [["部首", "bùshǒu", "bộ thủ"], ["有关", "yǒuguān", "có liên quan; về"]]},
+     {"id": "xt-5", "n": 5, "st": "下列词语中，“会”的读音和其他三个不同的是（　　）。", "op": ["约会", "会计", "社会", "机会"], "a": 1, "vi": "Từ nào có chữ 会 đọc khác?", "ex": "会计 (kế toán) đọc kuàijì. Ba từ kia đều đọc huì.", "gloss": [["下列", "xiàliè", "dưới đây, sau đây"], ["读音", "dúyīn", "âm đọc"]]}
+    ]
+   },
+   {
+    "zh": "选词填空",
+    "vi": "Chọn từ điền vào câu",
+    "tip": "Từ ngữ văn viết, động từ học thuật và thành ngữ.",
+    "passages": [],
+    "questions": [
+     {"id": "xt-6", "n": 6, "st": "这项研究＿＿了睡眠与记忆之间的关系。", "op": ["赔偿", "揭示", "塑造", "弘扬"], "a": 1, "vi": "Nghiên cứu này chỉ ra mối quan hệ giữa giấc ngủ và trí nhớ.", "ex": "揭示关系, 揭示规律 là cụm cố định. 弘扬 đi với văn hóa, tinh thần; 赔偿 với tổn thất; 塑造 với hình tượng.", "gloss": [["睡眠", "shuìmián", "ngủ, giấc ngủ"], ["记忆", "jìyì", "trí nhớ, ký ức; ghi nhớ"], ["之间", "zhījiān", "giữa"]]},
+     {"id": "xt-7", "n": 7, "st": "二十年前的改革为这座城市的发展＿＿了基础。", "op": ["蕴含", "引发", "质疑", "奠定"], "a": 3, "vi": "Cải cách hai mươi năm trước đã đặt nền móng cho sự phát triển của thành phố.", "ex": "为…奠定基础 là cụm cố định. 蕴含 (hàm chứa) đi với đạo lý; 引发 (gây ra) với tranh luận; 质疑 là nghi ngờ.", "gloss": [["改革", "gǎigé", "cải cách"], ["基础", "jīchǔ", "nền tảng, cơ sở"]]},
+     {"id": "xt-8", "n": 8, "st": "孩子的很多习惯是受父母影响，＿＿地形成的。", "op": ["守株待兔", "画蛇添足", "潜移默化", "半途而废"], "a": 2, "vi": "Nhiều thói quen của trẻ hình thành dần dần do ảnh hưởng của cha mẹ.", "ex": "潜移默化 chỉ ảnh hưởng ngấm dần. 画蛇添足 là làm điều thừa; 半途而废 là bỏ dở; 守株待兔 là chờ may mắn.", "gloss": [["父母", "fùmǔ", "bố mẹ"], ["形成", "xíngchéng", "hình thành"]]},
+     {"id": "xt-9", "n": 9, "st": "一个人能否适应新环境，很大程度上＿＿他的态度。", "op": ["相当于", "低于", "属于", "取决于"], "a": 3, "vi": "Một người có thích nghi được môi trường mới hay không phần lớn phụ thuộc vào thái độ của họ.", "ex": "能否…取决于… là mẫu câu cố định. 相当于 là tương đương; 属于 là thuộc về; 低于 là thấp hơn.", "gloss": [["能否", "néngfǒu", "có thể ... hay không"], ["程度", "chéngdù", "mức độ, trình độ"]]},
+     {"id": "xt-10", "n": 10, "st": "老师应该根据学生的不同特点＿＿，而不是用同一种方法教所有人。", "op": ["因材施教", "各抒己见", "脱颖而出", "一举两得"], "a": 0, "vi": "Giáo viên nên dạy theo đặc điểm từng học sinh, chứ không dùng một cách cho tất cả.", "ex": "Cụm 根据学生的不同特点 chính là nghĩa của 因材施教. 各抒己见 là ai nấy nêu ý kiến; 脱颖而出 là nổi bật lên; 一举两得 là một công đôi việc.", "gloss": [["同一", "tóngyī", "cùng một"]]},
+     {
+      "id": "xt-11",
+      "n": 11,
+      "st": "＿＿现有的材料，我们还不能判断这件文物属于哪个朝代。",
+      "op": ["至于", "凡是", "以便", "基于"],
+      "a": 3,
+      "vi": "Dựa trên tư liệu hiện có, ta chưa thể xác định cổ vật này thuộc triều đại nào.",
+      "ex": "基于 = dựa trên, nêu căn cứ. 至于 (còn về) dùng để chuyển đề tài; 以便 nêu mục đích; 凡是 cần có 都 ở sau.",
+      "gloss": [["现有", "xiànyǒu", "hiện có"], ["文物", "wénwù", "cổ vật, di vật"], ["属于", "shǔyú", "thuộc về"], ["朝代", "cháodài", "triều đại"]]
+     },
+     {
+      "id": "xt-12",
+      "n": 12,
+      "st": "没有得到同意就公开他人的照片和电话，可能会＿＿他人的隐私。",
+      "op": ["削弱", "违反", "侵犯", "打破"],
+      "a": 2,
+      "vi": "Công khai ảnh và số điện thoại của người khác khi chưa được đồng ý có thể xâm phạm sự riêng tư của họ.",
+      "ex": "侵犯隐私, 侵犯权利 là cụm cố định. 打破 đi với kỷ lục, thói quen; 违反 với quy định; 削弱 với sức mạnh.",
+      "gloss": [["公开", "gōngkāi", "công khai"], ["他人", "tārén", "người khác"], ["隐私", "yǐnsī", "sự riêng tư"]]
+     },
+     {"id": "xt-13", "n": 13, "st": "中国的茶文化＿＿，已经有几千年的历史。", "op": ["各抒己见", "实事求是", "源远流长", "取长补短"], "a": 2, "vi": "Văn hóa trà Trung Quốc có từ lâu đời, đã mấy nghìn năm lịch sử.", "ex": "Vế sau nói lịch sử mấy nghìn năm, hợp với 源远流长. 实事求是 là theo đúng sự thật; 取长补短 là học điểm mạnh bù điểm yếu.", "gloss": []}
+    ]
+   },
+   {
+    "zh": "辨析词语",
+    "vi": "Phân biệt từ",
+    "tip": "Các nhóm từ gần giống nhau, hay gặp trong văn nghị luận.",
+    "passages": [],
+    "questions": [
+     {"id": "xt-14", "n": 14, "st": "和“[削弱]”意思相反的词是（　　）。", "op": ["减少", "增强", "降低", "缩小"], "a": 1, "vi": "Từ trái nghĩa với 削弱 (làm suy yếu)?", "ex": "增强 = tăng cường sức mạnh. 减少, 降低, 缩小 đều cùng chiều giảm đi.", "gloss": [["相反", "xiāngfǎn", "trái ngược"]]},
+     {"id": "xt-15", "n": 15, "st": "和“[不可或缺]”意思最接近的是（　　）。", "op": ["十分普遍", "可有可无", "多种多样", "必不可少"], "a": 3, "vi": "Cụm gần nghĩa nhất với 不可或缺 (không thể thiếu)?", "ex": "必不可少 = nhất định phải có. 可有可无 (có cũng được, không cũng được) là trái nghĩa; hai cụm kia nói về sự đa dạng và phổ biến.", "gloss": [["接近", "jiējìn", "gần, tiếp cận"]]},
+     {
+      "id": "xt-16",
+      "n": 16,
+      "st": "这篇论文的论证非常＿＿，每个结论都有可靠的材料。",
+      "op": ["严肃", "严谨", "严重", "严禁"],
+      "a": 1,
+      "vi": "Lập luận của luận văn rất chặt chẽ, kết luận nào cũng có tư liệu đáng tin.",
+      "ex": "严谨 dùng cho lập luận, nghiên cứu. 严重 dùng cho vấn đề, bệnh tật; 严肃 dùng cho vẻ mặt, không khí; 严禁 là nghiêm cấm.",
+      "gloss": [["论文", "lùnwén", "luận văn, bài báo khoa học"], ["论证", "lùnzhèng", "luận chứng, lập luận"], ["结论", "jiélùn", "kết luận"], ["可靠", "kěkào", "đáng tin cậy"]]
+     },
+     {"id": "xt-17", "n": 17, "st": "我们可以＿＿其他国家的经验，但不能完全照搬。", "op": ["延续", "继承", "借鉴", "弘扬"], "a": 2, "vi": "Ta có thể học hỏi kinh nghiệm nước khác, nhưng không thể bê nguyên.", "ex": "借鉴 = tham khảo từ người khác. 继承 và 延续 dùng cho cái của mình từ trước truyền lại; 弘扬 là phát huy.", "gloss": [["照搬", "zhàobān", "bê nguyên, sao chép"]]},
+     {"id": "xt-18", "n": 18, "st": "这部小说真实地＿＿了当时农民的生活。", "op": ["反而", "反应", "反映", "反对"], "a": 2, "vi": "Cuốn tiểu thuyết phản ánh chân thực đời sống nông dân thời đó.", "ex": "反映 = phản ánh, mang được tân ngữ. 反应 (phản ứng) chỉ sự đáp lại một tác động; 反对 là phản đối; 反而 là liên từ “trái lại”.", "gloss": [["真实", "zhēnshí", "chân thật, có thật"], ["农民", "nóngmín", "nông dân"]]},
+     {"id": "xt-19", "n": 19, "st": "“阅读能改变人的思想，[亦]能改变人的生活。”句中“亦”的意思是（　　）。", "op": ["也", "就", "却", "不"], "a": 0, "vi": "Chữ 亦 trong câu “Đọc sách có thể đổi tư tưởng, cũng có thể đổi cuộc sống” nghĩa là gì?", "ex": "亦 là từ văn viết của 也. Hai vế cùng chiều nên không thể là 却 (nhưng lại).", "gloss": [["思想", "sīxiǎng", "tư tưởng"]]}
+    ]
+   },
+   {
+    "zh": "选词成段",
+    "vi": "Chọn từ hoàn thành đoạn văn",
+    "tip": "Chú ý quan hệ giữa các câu: thêm ý, trái ý, nguyên nhân, kết luận.",
+    "passages": [
+     {
+      "title": "丝绸之路",
+      "zh": ["丝绸之路兴起于两千多年前。最初，商人们沿着这条路运送丝绸等商品。{20}，贸易并不是它唯一的作用。随着人们的来往，不同地区的音乐、绘画和宗教也得到了{21}。可以说，丝绸之路{22}是一条商业之路，更是一条文化之路。今天，沿线保留下来的文物和遗址，为我们研究古代文明提供了{23}的材料。"],
+      "vi": "Con đường tơ lụa hình thành hơn hai nghìn năm trước. Ban đầu, thương nhân vận chuyển tơ lụa và hàng hóa khác theo con đường này. Tuy nhiên, thương mại không phải là tác dụng duy nhất của nó. Cùng với sự qua lại của con người, âm nhạc, hội họa và tôn giáo của các vùng cũng được truyền bá. Có thể nói, đây không chỉ là con đường thương mại mà còn là con đường văn hóa. Ngày nay, cổ vật và di chỉ còn lại dọc đường cung cấp tư liệu quý giá để ta nghiên cứu văn minh cổ đại.",
+      "cloze": true,
+      "gloss": [
+       ["丝绸之路", "sīchóu zhī lù", "con đường tơ lụa"],
+       ["兴起", "xīngqǐ", "nổi lên, phát triển lên"],
+       ["最初", "zuìchū", "ban đầu, ban sơ"],
+       ["沿", "yán", "dọc theo, men theo"],
+       ["商品", "shāngpǐn", "hàng hóa"],
+       ["贸易", "màoyì", "thương mại"],
+       ["并", "bìng", "và, đồng thời; (đứng trước 不/没) hoàn toàn không"],
+       ["唯一", "wéiyī", "duy nhất"],
+       ["随着", "suízhe", "cùng với, theo"],
+       ["地区", "dìqū", "vùng, khu vực"],
+       ["绘画", "huìhuà", "hội họa"],
+       ["宗教", "zōngjiào", "tôn giáo"],
+       ["商业", "shāngyè", "thương mại"],
+       ["沿线", "yánxiàn", "dọc tuyến"],
+       ["保留", "bǎoliú", "giữ lại"],
+       ["文物", "wénwù", "cổ vật, di vật"],
+       ["遗址", "yízhǐ", "di chỉ, di tích"],
+       ["古代", "gǔdài", "cổ đại"],
+       ["文明", "wénmíng", "văn minh"]
+      ]
+     },
+     {
+      "title": "短视频与阅读",
+      "zh": ["如今，短视频已经成为许多人获取信息的重要{24}。它节奏快、内容短，很容易吸引受众的注意力。但是，长期观看短视频可能使人难以专注地阅读长文章，{25}影响深入思考的能力。当然，我们不必{26}短视频，它在传播知识方面也有自己的优势。关键在于合理安排时间，{27}被它控制。"],
+      "vi": "Ngày nay, video ngắn đã thành kênh quan trọng để nhiều người lấy thông tin. Nhịp nhanh, nội dung ngắn, nó dễ thu hút sự chú ý của người xem. Nhưng xem lâu dài có thể khiến người ta khó chuyên tâm đọc bài dài, từ đó ảnh hưởng đến khả năng suy nghĩ sâu. Tất nhiên, ta không cần phủ nhận hoàn toàn video ngắn, vì nó cũng có ưu thế trong việc truyền bá kiến thức. Mấu chốt là sắp xếp thời gian hợp lý, tránh bị nó điều khiển.",
+      "cloze": true,
+      "gloss": [
+       ["如今", "rújīn", "ngày nay, bây giờ"],
+       ["短视频", "duǎnshìpín", "video ngắn"],
+       ["获取", "huòqǔ", "lấy được, thu được"],
+       ["信息", "xìnxī", "thông tin"],
+       ["节奏", "jiézòu", "nhịp điệu, tiết tấu"],
+       ["受众", "shòuzhòng", "khán giả, công chúng tiếp nhận"],
+       ["注意力", "zhùyìlì", "sự chú ý"],
+       ["长期", "chángqī", "trường kỳ, dài hạn"],
+       ["观看", "guānkàn", "xem"],
+       ["难以", "nányǐ", "khó để; khó mà"],
+       ["专注", "zhuānzhù", "tập trung, chuyên tâm"],
+       ["文章", "wénzhāng", "bài viết, bài văn"],
+       ["深入", "shēnrù", "đi sâu, sâu sắc"],
+       ["思考", "sīkǎo", "suy nghĩ, nghĩ ngợi"],
+       ["传播", "chuánbō", "lan truyền, truyền bá"],
+       ["优势", "yōushì", "ưu thế"],
+       ["在于", "zàiyú", "nằm ở, ở chỗ"],
+       ["合理", "hélǐ", "hợp lý"],
+       ["控制", "kòngzhì", "kiểm soát, khống chế"]
+      ]
+     }
+    ],
+    "questions": [
+     {"id": "xt-20", "n": 20, "st": "", "op": ["例如", "然而", "总之", "因此"], "a": 1, "vi": "", "ex": "Câu trước nói về buôn bán, câu sau nói buôn bán không phải tác dụng duy nhất, nên cần từ chuyển ý 然而. 因此 nêu kết quả; 例如 nêu ví dụ; 总之 để kết luận.", "gloss": [], "p": 0},
+     {"id": "xt-21", "n": 21, "st": "", "op": ["转告", "传播", "转变", "传染"], "a": 1, "vi": "", "ex": "Văn hóa, tôn giáo đi với 传播 (truyền bá). 传染 dùng cho bệnh; 转告 là nhắn lại; 转变 là biến đổi.", "gloss": [], "p": 0},
+     {"id": "xt-22", "n": 22, "st": "", "op": ["不仅", "宁可", "与其", "不是"], "a": 0, "vi": "", "ex": "Cặp 不仅是…更是… (không chỉ là… mà còn là…). 不是 đi với 而是; 与其 với 不如; 宁可 với 也不.", "gloss": [], "p": 0},
+     {"id": "xt-23", "n": 23, "st": "", "op": ["昂贵", "豪华", "宝贵", "优惠"], "a": 2, "vi": "", "ex": "Tư liệu “quý giá” là 宝贵的材料. 昂贵 là đắt tiền; 优惠 là ưu đãi; 豪华 là sang trọng.", "gloss": [], "p": 0},
+     {"id": "xt-24", "n": 24, "st": "", "op": ["跑道", "街道", "轨道", "渠道"], "a": 3, "vi": "", "ex": "Kênh lấy thông tin là 渠道. 轨道 là quỹ đạo, đường ray; 街道 là đường phố; 跑道 là đường chạy. Cả bốn từ cùng có chữ 道 nên dễ nhầm.", "gloss": [], "p": 1},
+     {"id": "xt-25", "n": 25, "st": "", "op": ["反而", "否则", "然而", "进而"], "a": 3, "vi": "", "ex": "Ảnh hưởng tiến thêm một bước: khó đọc bài dài, từ đó yếu khả năng suy nghĩ, dùng 进而. 反而 và 然而 chỉ ý trái ngược; 否则 là “nếu không thì”.", "gloss": [], "p": 1},
+     {"id": "xt-26", "n": 26, "st": "", "op": ["完全依赖", "完全否定", "大力宣传", "努力模仿"], "a": 1, "vi": "", "ex": "Vế sau nói video ngắn cũng có ưu thế, nên vế trước là “không cần phủ nhận hoàn toàn”. Ba cụm còn lại không khớp với lý do 也有自己的优势.", "gloss": [], "p": 1},
+     {"id": "xt-27", "n": 27, "st": "", "op": ["以便", "以免", "以及", "以致"], "a": 1, "vi": "", "ex": "以免 = để tránh điều không muốn (bị điều khiển). 以便 nêu điều mong muốn; 以致 nêu kết quả xấu đã xảy ra; 以及 là “và”.", "gloss": [], "p": 1}
+    ]
+   },
+   {
+    "zh": "补全语句",
+    "vi": "Hoàn thành câu",
+    "tip": "Liên từ văn viết, sắp xếp câu, tìm câu không có lỗi.",
+    "passages": [],
+    "questions": [
+     {"id": "xt-28", "n": 28, "st": "除非他亲自来道歉，＿＿＿＿。", "op": ["因为我不会原谅他", "所以我不会原谅他", "而且我不会原谅他", "否则我不会原谅他"], "a": 3, "vi": "Trừ phi anh ta đích thân đến xin lỗi, nếu không tôi sẽ không tha thứ.", "ex": "Cặp 除非…否则…. Ba liên từ kia không đi với 除非.", "gloss": [["除非", "chúfēi", "trừ phi (除非…否则…)"], ["道歉", "dàoqiàn", "xin lỗi"]]},
+     {
+      "id": "xt-29",
+      "n": 29,
+      "st": "下列句子中，没有语病的是（　　）。",
+      "op": ["通过这次活动，我认识了许多新朋友。", "为了避免不再迟到，他买了一个闹钟。", "这座城市的人口大约有一百万左右。", "通过这次活动，使我认识了许多新朋友。"],
+      "a": 0,
+      "vi": "Câu nào không có lỗi? (Qua hoạt động này, tôi quen nhiều bạn mới.)",
+      "ex": "通过… dùng thêm 使 thì câu mất chủ ngữ. 避免不再迟到 phủ định hai lần thành ngược nghĩa, phải là 避免再迟到. 大约 và 左右 trùng nghĩa, chỉ giữ một.",
+      "gloss": [["下列", "xiàliè", "dưới đây, sau đây"], ["语病", "yǔbìng", "lỗi ngữ pháp"]]
+     },
+     {
+      "id": "xt-30",
+      "n": 30,
+      "st": "排列顺序最恰当的是：①因此，人们说它是“活着的历史”。②剪纸是中国民间的传统艺术。③这些作品记录了不同时期人们的生活和愿望。④艺术家只用一把剪刀和一张纸，就能创作出美丽的作品。",
+      "op": ["④③②①", "②①④③", "②④③①", "③④①②"],
+      "a": 2,
+      "vi": "Thứ tự nào hợp lý nhất?",
+      "ex": "② giới thiệu đề tài; ④ nói cách làm ra 作品; ③ bắt đầu bằng 这些作品 nên phải đứng sau ④; ① có 因此 nên là kết luận.",
+      "gloss": [["顺序", "shùnxù", "thứ tự"], ["恰当", "qiàdàng", "thích hợp, thỏa đáng"], ["因此", "yīncǐ", "vì vậy, do đó"], ["剪纸", "jiǎnzhǐ", "nghệ thuật cắt giấy"], ["民间", "mínjiān", "dân gian"], ["传统", "chuántǒng", "truyền thống"], ["作品", "zuòpǐn", "tác phẩm"], ["时期", "shíqī", "thời kỳ, giai đoạn"], ["愿望", "yuànwàng", "nguyện vọng"], ["剪刀", "jiǎndāo", "cái kéo"], ["创作", "chuàngzuò", "sáng tác"]]
+     },
+     {"id": "xt-31", "n": 31, "st": "与其说他是一位作家，＿＿＿＿。", "op": ["不如说他是一位思想家", "反而他是一位思想家", "所以他是一位思想家", "宁可说他是一位思想家"], "a": 0, "vi": "Nói ông là nhà văn thì chi bằng nói ông là nhà tư tưởng.", "ex": "Mẫu 与其说…不如说… (nói A thì không đúng bằng nói B). Các cách nối khác không thành mẫu câu này.", "gloss": [["作家", "zuòjiā", "nhà văn"]]},
+     {
+      "id": "xt-32",
+      "n": 32,
+      "st": "儒家重视人与人之间的关系，＿＿＿＿，两种思想都对中国文化产生了深远的影响。",
+      "op": ["因此道家没有什么影响", "换言之，儒家重视关系", "孔子就是儒家的代表", "道家则强调人与自然的和谐"],
+      "a": 3,
+      "vi": "Nho gia coi trọng quan hệ giữa người với người, còn Đạo gia nhấn mạnh sự hài hòa giữa người và tự nhiên, cả hai đều ảnh hưởng sâu xa đến văn hóa Trung Quốc.",
+      "ex": "Phía sau có 两种思想 nên chỗ trống phải nêu tư tưởng thứ hai; 则 nối hai vế đối chiếu. “Đạo gia không có ảnh hưởng” mâu thuẫn với vế cuối; hai ý còn lại chỉ nói về Nho gia.",
+      "gloss": [["之间", "zhījiān", "giữa"], ["思想", "sīxiǎng", "tư tưởng"], ["产生", "chǎnshēng", "sinh ra, nảy sinh"], ["深远", "shēnyuǎn", "sâu xa"]]
+     },
+     {
+      "id": "xt-33",
+      "n": 33,
+      "st": "下列句子中，语序正确的是（　　）。",
+      "op": ["我认识那位从北京来的年轻老师。", "我认识那位老师年轻的从北京来的。", "我认识年轻的那位老师从北京来的。", "我认识从北京来的年轻那位老师。"],
+      "a": 0,
+      "vi": "Câu nào đúng trật tự từ? (Tôi quen người giáo viên trẻ từ Bắc Kinh đến.)",
+      "ex": "Định ngữ đứng trước danh từ, xếp theo thứ tự: chỉ định + lượng từ (那位) → cụm động từ + 的 (从北京来的) → tính từ (年轻) → danh từ (老师).",
+      "gloss": [["下列", "xiàliè", "dưới đây, sau đây"], ["语序", "yǔxù", "trật tự từ"], ["正确", "zhèngquè", "đúng, chính xác"]]
+     },
+     {"id": "xt-34", "n": 34, "st": "判断一项政策好不好，＿＿＿＿，还要看效果。", "op": ["不仅要看它的内容", "因为要看它的内容", "宁可要看它的内容", "除非要看它的内容"], "a": 0, "vi": "Đánh giá một chính sách tốt hay không, không chỉ xem nội dung mà còn phải xem hiệu quả.", "ex": "Cặp 不仅…还…. 除非, 宁可, 因为 không đi với 还要.", "gloss": [["政策", "zhèngcè", "chính sách"]]}
+    ]
+   },
+   {
+    "zh": "阅读理解",
+    "vi": "Đọc hiểu",
+    "tip": "Bài dài hơn: tìm ý chính, suy luận, chèn câu, thái độ tác giả.",
+    "passages": [
+     {
+      "title": "孔子怎样教学生",
+      "zh": ["两千多年前，孔子提出了“[有教无类]”的主张，意思是不论贫富和地位，人人都可以接受教育。在当时，读书主要是少数贵族的事，因此这一主张具有重要的意义。", "孔子教学时，不会用同一个答案回答所有的学生。有一次，两个学生先后问了同样的问题：听到一个道理以后，是不是应该马上去做？孔子让第一个学生先问问父亲和哥哥，却鼓励第二个学生马上去做。别人不明白，孔子解释说，第一个学生做事太着急，所以要让他慢一点儿；第二个学生胆子小，所以要鼓励他。这正是因材施教的道理。"],
+      "vi": "Hơn hai nghìn năm trước, Khổng Tử đưa ra chủ trương “hữu giáo vô loại”, nghĩa là không kể giàu nghèo hay địa vị, ai cũng có thể được giáo dục. Thời đó, đọc sách chủ yếu là việc của số ít quý tộc, nên chủ trương này có ý nghĩa quan trọng.<br>Khi dạy học, Khổng Tử không dùng một câu trả lời cho mọi học trò. Có lần, hai học trò lần lượt hỏi cùng một câu: nghe được một đạo lý thì có nên làm ngay không? Khổng Tử bảo người thứ nhất hãy hỏi cha và anh trước, nhưng lại khuyến khích người thứ hai làm ngay. Người khác không hiểu, ông giải thích: người thứ nhất làm việc quá nóng vội nên phải để anh ta chậm lại; người thứ hai nhút nhát nên phải khuyến khích. Đây chính là đạo lý dạy theo năng lực từng người.",
+      "cloze": false,
+      "gloss": [["孔子", "Kǒngzǐ", "Khổng Tử"], ["类", "lèi", "loại"], ["贫富", "pínfù", "giàu nghèo"], ["地位", "dìwèi", "địa vị"], ["贵族", "guìzú", "quý tộc"], ["因此", "yīncǐ", "vì vậy, do đó"], ["具有", "jùyǒu", "có, có đủ"], ["意义", "yìyì", "ý nghĩa"], ["同一", "tóngyī", "cùng một"], ["先后", "xiānhòu", "lần lượt, trước sau"], ["胆子小", "dǎnzi xiǎo", "nhút nhát"], ["因材施教", "yīn cái shī jiào", "dạy theo năng lực từng người"]]
+     },
+     {
+      "title": "“被忘记”的权利",
+      "zh": ["互联网的记忆几乎是永久的，一条多年前的新闻，今天仍然可以很容易地找到。[甲]有人认为，如果这些信息已经过时，并且给当事人的生活带来了伤害，当事人就应该有权利要求删除。[乙]他们担心，过多地删除信息，会影响公众了解事实的权利。[丙]由此可见，保障个人隐私与保障公众的权利之间存在矛盾。[丁]怎样让两者达到平衡，是法学界需要继续探讨的问题。"],
+      "vi": "Trí nhớ của Internet gần như vĩnh viễn, một tin từ nhiều năm trước hôm nay vẫn dễ dàng tìm thấy. [Giáp] Có người cho rằng nếu thông tin đã lỗi thời và gây tổn hại cho cuộc sống của đương sự thì đương sự nên có quyền yêu cầu xóa. [Ất] Họ lo rằng xóa quá nhiều thông tin sẽ ảnh hưởng đến quyền biết sự thật của công chúng. [Bính] Từ đó có thể thấy giữa bảo đảm sự riêng tư cá nhân và bảo đảm quyền của công chúng có mâu thuẫn. [Đinh] Làm sao để hai bên cân bằng là vấn đề giới luật học cần tiếp tục bàn sâu.",
+      "cloze": false,
+      "gloss": [
+       ["互联网", "hùliánwǎng", "mạng internet"],
+       ["记忆", "jìyì", "trí nhớ, ký ức; ghi nhớ"],
+       ["永久", "yǒngjiǔ", "vĩnh viễn"],
+       ["仍然", "réngrán", "vẫn, vẫn cứ"],
+       ["甲", "jiǎ", "giáp; thứ nhất (A)"],
+       ["信息", "xìnxī", "thông tin"],
+       ["当事人", "dāngshìrén", "đương sự, người trong cuộc"],
+       ["伤害", "shānghài", "làm hại, làm tổn thương"],
+       ["权利", "quánlì", "quyền lợi, quyền"],
+       ["删除", "shānchú", "xóa bỏ"],
+       ["乙", "yǐ", "ất; thứ hai (B)"],
+       ["公众", "gōngzhòng", "công chúng"],
+       ["事实", "shìshí", "sự thật, thực tế"],
+       ["由此可见", "yóu cǐ kě jiàn", "từ đó có thể thấy"],
+       ["保障", "bǎozhàng", "bảo đảm"],
+       ["隐私", "yǐnsī", "sự riêng tư"],
+       ["之间", "zhījiān", "giữa"],
+       ["存在", "cúnzài", "tồn tại"],
+       ["矛盾", "máodùn", "mâu thuẫn"],
+       ["达到", "dádào", "đạt đến"],
+       ["平衡", "pínghéng", "cân bằng, cân đối"],
+       ["法学界", "fǎxué jiè", "giới luật học"],
+       ["继续", "jìxù", "tiếp tục"],
+       ["探讨", "tàntǎo", "bàn luận, nghiên cứu sâu"]
+      ]
+     }
+    ],
+    "questions": [
+     {"id": "xt-35", "n": 35, "st": "文中“有教无类”的意思是（　　）。", "op": ["老师的水平都一样", "只教同一类的学生", "人人都可以接受教育", "教育可以分成很多类"], "a": 2, "vi": "有教无类 trong bài nghĩa là gì?", "ex": "Ngay sau cụm này bài đã giải thích: 人人都可以接受教育. Gặp cụm lạ, hãy tìm 意思是, 即, 也就是说 ở gần đó.", "gloss": [["文中", "wén zhōng", "trong bài"]], "p": 0},
+     {"id": "xt-36", "n": 36, "st": "孔子为什么给了两个学生不同的回答？", "op": ["他忘了以前的回答", "两个学生的问题不同", "两个学生的地位不同", "两个学生的性格不同"], "a": 3, "vi": "Vì sao Khổng Tử trả lời hai học trò khác nhau?", "ex": "Một người nóng vội, một người nhút nhát, tức là tính cách khác nhau. Bài nói rõ hai câu hỏi giống nhau (同样的问题); hai ý kia không có trong bài.", "gloss": [["孔子", "Kǒngzǐ", "Khổng Tử"]], "p": 0},
+     {
+      "id": "xt-37",
+      "n": 37,
+      "st": "根据文段，可以推断出什么？",
+      "op": ["当时所有的孩子都能上学", "孔子认为做事越快越好", "当时普通人读书的机会很少", "孔子只愿意教贵族的孩子"],
+      "a": 2,
+      "vi": "Dựa vào đoạn văn có thể suy ra điều gì?",
+      "ex": "Bài viết 读书主要是少数贵族的事, suy ra người thường ít có cơ hội học. Hai ý về Khổng Tử trái với bài; ý “mọi trẻ đều được đi học” cũng trái với bài.",
+      "gloss": [["文段", "wénduàn", "đoạn trích, ngữ liệu"], ["推断", "tuīduàn", "suy ra, suy đoán"]],
+      "p": 0
+     },
+     {
+      "id": "xt-38",
+      "n": 38,
+      "st": "“然而，也有人不同意这种看法。”这句话最适合放在文中哪个位置？",
+      "op": ["甲", "乙", "丙", "丁"],
+      "a": 1,
+      "vi": "Câu “Tuy nhiên, cũng có người không đồng ý với cách nhìn này” đặt ở đâu là hợp nhất?",
+      "ex": "然而 báo hiệu ý trái lại với quan điểm “nên được xóa” đứng trước 乙. Ngay sau 乙, 他们 cần có người được nhắc tới trước đó, chính là 有人不同意. Ở 丙 và 丁, ý phản đối đã nêu xong.",
+      "gloss": [["然而", "rán'ér", "thế nhưng"], ["适合", "shìhé", "thích hợp"], ["文中", "wén zhōng", "trong bài"], ["位置", "wèizhì", "vị trí, chỗ"]],
+      "p": 1
+     },
+     {"id": "xt-39", "n": 39, "st": "支持删除信息的人，理由是什么？", "op": ["过时的信息可能伤害当事人", "网上的信息太难找到", "网上的新闻都是谣言", "公众不喜欢看旧新闻"], "a": 0, "vi": "Lý do của người ủng hộ xóa thông tin là gì?", "ex": "Bài viết: 信息已经过时，并且给当事人的生活带来了伤害. Tin cũ vẫn dễ tìm, nên ý “khó tìm” sai; hai ý còn lại không có trong bài.", "gloss": [["支持", "zhīchí", "ủng hộ"], ["删除", "shānchú", "xóa bỏ"]], "p": 1},
+     {"id": "xt-40", "n": 40, "st": "作者对这个问题的态度是（　　）。", "op": ["应该删除所有旧新闻", "这个问题需要继续探讨", "这个问题没有意义", "任何信息都不应该删除"], "a": 1, "vi": "Thái độ của tác giả với vấn đề này là gì?", "ex": "Câu cuối: 是法学界需要继续探讨的问题. Tác giả nêu cả hai phía, không đứng hẳn về phía nào, nên các ý tuyệt đối (所有, 任何) đều sai.", "gloss": [["作者", "zuòzhě", "tác giả"]], "p": 1}
+    ]
+   }
+  ]
+ }
+}
