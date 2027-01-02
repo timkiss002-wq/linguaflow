@@ -5,7 +5,7 @@ import type { HskBook, HskWord } from './words';
 /**
  * "Đục lỗ" (/zh/duc-lo): Chinese sentences with 2–3 words taken out, to be dragged back in.
  *
- * A sentence and its box use only words the learner knew before and words of the road (content/zh/hsk3–5.json). It opens once
+ * A sentence and its box use only words the learner knew before and words of the road (content/zh/hsk3–6.json). It opens once
  * every word of the road in it has been learnt (`need`), so the learner never meets a word they do not know. Sentences are shown
  * by the stage of the road that opens them. They are written in content/zh/gap.txt; scripts/build-zh-gap.ts and gap.test.ts check
  * these rules.

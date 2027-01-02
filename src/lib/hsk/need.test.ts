@@ -12,10 +12,10 @@ const id = (hz: string) => book.idOf.get(hz)!;
 describe('examples use only words already learnt', () => {
   it('sees the words of the road that must be learnt first, and those outside it', () => {
     expect(needOf(lex, '她的体温很正常。').need).toEqual([id('体温'), id('正常')].sort());
-    // 血压 is a word of its own in the exam list, above HSK5: not 血 + 压
-    expect(needOf(lex, '他的血压很高。').off).toEqual(['血压']);
+    // 保养 is a word of its own in the exam list, above HSK6: not 保 + 养
+    expect(needOf(lex, '他很会保养身体。').off).toEqual(['保养']);
     expect(needOf(lex, '你把手机关了。')).toEqual({ need: [], off: [] });
-    expect(needOf(lex, '他是这部电影的模特儿。').off).toEqual(['模特儿']);
+    expect(needOf(lex, '他是模特儿。')).toEqual({ need: [id('模特儿')], off: [] });
   });
 
   it('every example of the road: known words, words before it on the road and the word itself', () => {

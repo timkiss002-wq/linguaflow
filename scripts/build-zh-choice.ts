@@ -31,7 +31,9 @@ for (const file of FILES) {
     if (!/[：？]$/.test(ask)) bad('câu hỏi phải kết thúc bằng ： hoặc ？');
     if (new Set([right, a, b]).size !== 3) bad('cần 3 đáp án khác nhau');
     // a word of the road: only what is learnt before it; any other word was learnt with the old list
-    const place = placeOfId.get(book.idOf.get(hz) ?? '');
+    const id = book.idOf.get(hz) ?? '';
+    // (some of those are on the road again since HSK6 was added; they keep the question they had)
+    const place = id < 'h6' ? placeOfId.get(id) : undefined;
     if ((file === 'choice-old.txt') === Boolean(place)) bad('nằm nhầm file');
     if (place && place <= last) bad('sai thứ tự của lộ trình');
     last = place ?? last;
@@ -48,7 +50,8 @@ for (const file of FILES) {
     items[hz] = { zh, py: pinyinOf([...split(before), hz, ...split(after)]), vi, ask, right, wrong: [a, b], why };
   }
 }
-const without = book.all.filter((w) => !items[w.hz]);
+// HSK6 has no questions yet
+const without = book.all.filter((w) => w.id < 'h6' && !items[w.hz]);
 if (without.length) errors.push(`từ của lộ trình chưa có câu: ${without.map((w) => w.hz).join(' ')}`);
 if (errors.length) {
   console.error(errors.join('\n'));

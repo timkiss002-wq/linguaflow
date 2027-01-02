@@ -32,8 +32,8 @@ describe('the reading questions', () => {
     expect(questions.map(([, c]) => [c.zh, c.vi, c.ask, c.right, ...c.wrong, c.why].join(' | '))).toEqual(lines);
   });
 
-  it('there is one for each word of the road, with three answers', async () => {
+  it('there is one for each word of the road up to HSK5, with three answers', async () => {
     const bank = await loadChoices();
-    for (const w of book.all) expect(new Set(optionsOf(bank.get(w.hz)!)).size, w.hz).toBe(3);
+    for (const w of book.all) if (w.id < 'h6') expect(new Set(optionsOf(bank.get(w.hz)!)).size, w.hz).toBe(3);
   });
 });

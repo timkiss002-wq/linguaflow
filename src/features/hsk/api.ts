@@ -21,7 +21,7 @@ export const hskKeys = {
   settings: (userId: string) => ['hsk-settings', userId] as const,
 };
 
-/** The road to HSK5 (bundled JSON, loaded once, only on the Chinese site). */
+/** The road to HSK6 (bundled JSON, loaded once, only on the Chinese site). */
 export function useHskBook(enabled = true) {
   return useQuery({ queryKey: ['hsk-book'], queryFn: loadBook, staleTime: Infinity, gcTime: Infinity, enabled });
 }

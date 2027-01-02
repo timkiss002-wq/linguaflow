@@ -16,13 +16,14 @@ import type { HskLevel, Lesson } from '@/lib/hsk/words';
 import { cn } from '@/lib/utils';
 
 const ICON = { review: RotateCcw, new1: BookOpenCheck, new2: BookOpenCheck, grammar: Languages } as const;
-/** The road is shown in two stretches: what is missing of HSK3 with HSK4, then HSK5. */
+/** The road is shown in three stretches: what is missing of HSK3 with HSK4, then HSK5, then HSK6. */
 const STRETCHES: { id: string; title: string; levels: HskLevel[] }[] = [
   { id: 'hsk4', title: 'HSK3 → HSK4', levels: [3, 4] },
   { id: 'hsk5', title: 'HSK5', levels: [5] },
+  { id: 'hsk6', title: 'HSK6', levels: [6] },
 ];
 
-/** /zh/lo-trinh: the road to HSK5 by topics, two lessons of 10 words a day in four parts of 15 minutes. */
+/** /zh/lo-trinh: the road to HSK6 by topics, two lessons of 10 words a day in four parts of 15 minutes. */
 export default function ZhRoadPage() {
   const book = useHskBook();
   const words = useLearntWords();
@@ -35,7 +36,7 @@ export default function ZhRoadPage() {
   const road = roadOf(book.data);
   const today = road.find((d) => !dayDone(d, started));
   const doneDays = road.filter((d) => dayDone(d, started)).length;
-  const stretch = STRETCHES.find((s) => (picked ? s.id === picked : s.levels.includes(today?.level ?? 5)))!;
+  const stretch = STRETCHES.find((s) => (picked ? s.id === picked : s.levels.includes(today?.level ?? 6)))!;
   const daysOf = (s: (typeof STRETCHES)[number]) => road.filter((d) => s.levels.includes(d.level));
   const nodes: MapNode[] = daysOf(stretch).map((d) => {
     const wordParts = d.parts.filter((p) => p.words.length);
@@ -59,14 +60,14 @@ export default function ZhRoadPage() {
       <PageBanner
         icon={Route}
         tone="violet"
-        title="Lộ trình HSK 3.0 tới HSK5"
-        description={`${road.length} ngày theo đề thi HSK 3.0 (dùng từ 12/2026): học nốt từ HSK3 còn thiếu, rồi HSK4, HSK5. Mỗi ngày ${DAILY_NEW} từ mới = 2 bài theo chủ đề, chia 4 phần ${PART_MINUTES} phút: ôn từ, hai bài từ mới, một điểm ngữ pháp. Câu ví dụ chỉ dùng chữ bạn đã học.`}
+        title="Lộ trình HSK 3.0 tới HSK6"
+        description={`${road.length} ngày theo đề thi HSK 3.0 (dùng từ 12/2026): học nốt từ HSK3 còn thiếu, rồi HSK4, HSK5, HSK6. Mỗi ngày ${DAILY_NEW} từ mới = 2 bài theo chủ đề, chia 4 phần ${PART_MINUTES} phút: ôn từ, hai bài từ mới, một điểm ngữ pháp. Câu ví dụ chỉ dùng chữ bạn đã học; từ HSK6 chưa có câu.`}
         aside={`Đã học ${started.size}/${book.data.all.length} từ`}
       />
       <div className="grid gap-4 md:grid-cols-[minmax(0,1fr)_260px]">
         <section className="space-y-3" aria-labelledby="zh-road-today">
           <h2 id="zh-road-today" className="text-lg font-bold">
-            {today ? `Ngày ${today.n}: ${today.lessons.map((l) => l.topic).join(' và ')}` : 'Đã học hết HSK5'}
+            {today ? `Ngày ${today.n}: ${today.lessons.map((l) => l.topic).join(' và ')}` : 'Đã học hết HSK6'}
           </h2>
           {today?.parts.map((p, i) => {
             const Icon = ICON[p.id];
@@ -102,7 +103,7 @@ export default function ZhRoadPage() {
         </Card>
       </div>
 
-      <div className="flex gap-2 border-b pb-2">
+      <div className="flex flex-wrap gap-2 border-b pb-2">
         {STRETCHES.map((s) => (
           <Button key={s.id} variant={s === stretch ? 'secondary' : 'ghost'} aria-pressed={s === stretch} onClick={() => setPicked(s.id)}>
             {s.title} · {daysOf(s).length} ngày

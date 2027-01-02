@@ -229,7 +229,7 @@ export function useRecordTyping() {
 }
 
 /** The Chinese notebook is sorted by HSK level. */
-const ZH_TOPICS = ['HSK3', 'HSK4', 'HSK5'];
+const ZH_TOPICS = ['HSK3', 'HSK4', 'HSK5', 'HSK6'];
 /** Topics from the learner's sheet plus anything they've used. */
 export const DEFAULT_TOPICS = [
   'Daily life',
