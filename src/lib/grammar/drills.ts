@@ -1,45 +1,7 @@
-import data from '../../../content/grammar-drills.json';
 import type { CompareResult } from '@/lib/compare';
 import { compareEnglish } from '@/lib/compare/english';
 
-/** Translation drills built around one grammar point each (Vietnamese → English), for learners around band 4.5–5.5. */
-
-export type DiagramKind = 'habit' | 'past' | 'perfect' | 'future' | 'compare' | 'passive' | 'relative' | 'conditional' | 'modal' | 'linking' | 'trend' | 'nouns' | 'agreement' | 'pattern' | 'order';
-
-export interface DrillItem {
-  vi: string;
-  /** a few emoji drawn as a little picture of the sentence */
-  scene: string;
-  /** key words / structure, shown on request */
-  hint: string;
-  /** accepted translations; contractions need not be listed (don't = do not) */
-  en: string[];
-}
-
-/** A recognition question (step 2 of a topic): pick the right form before producing it. */
-export interface QuizItem {
-  q: string;
-  options: string[];
-  answer: number;
-  why_vi: string;
-}
-
-export interface GrammarTopic {
-  id: string;
-  title_vi: string;
-  title_en: string;
-  band: string;
-  diagram: DiagramKind;
-  summary_vi: string;
-  formula: string[];
-  tips_vi: string[];
-  examples: { en: string; vi: string }[];
-  items: DrillItem[];
-  quiz?: QuizItem[];
-}
-
-export const TOPICS = data.topics as GrammarTopic[];
-export const topicById = (id: string) => TOPICS.find((t) => t.id === id);
+/** Checking a whole English sentence against its accepted answers, shared by every exercise where a sentence is typed. */
 
 /** don't → do not, I'm → I am, it's → it is… so either form of an answer is accepted. */
 export function expandContractions(s: string): string {
@@ -67,8 +29,8 @@ export interface Checked {
   diff: CompareResult;
 }
 
-/** Compare a translation with every accepted answer; keep the closest. Punctuation and capitals don't count. */
-export function checkTranslation(item: DrillItem, typed: string): Checked {
+/** Compare a sentence with every accepted answer; keep the closest. Punctuation and capitals don't count. */
+export function checkTranslation(item: { en: string[] }, typed: string): Checked {
   const mine = expandContractions(typed);
   let best: Checked | null = null;
   for (const answer of item.en) {
@@ -83,7 +45,10 @@ export function checkTranslation(item: DrillItem, typed: string): Checked {
 }
 const rank = (c: Checked) => (c.verdict === 'spelling' ? 1000 : 0) + c.diff.accuracy;
 
-/** Best score per topic, kept in this browser. */
+/**
+ * Results of the grammar topics of before 02/01/2027 (their pages are gone). Only read, so that the days they were
+ * learnt on keep their tick in the plan.
+ */
 export interface TopicProgress {
   best: number;
   total: number;
@@ -92,49 +57,15 @@ export interface TopicProgress {
   passed?: boolean;
 }
 
-function keepBest(all: Record<string, TopicProgress>, topic: string, score: number, total: number, passed: boolean) {
-  const old = all[topic];
-  const wasPassed = Boolean(old && (old.passed || old.best / old.total >= PASS));
-  if (old && old.best >= score && (wasPassed || !passed)) return false;
-  all[topic] = { best: Math.max(old?.best ?? 0, score), total, at: new Date().toISOString(), passed: passed || wasPassed };
-  return true;
-}
-const KEY = 'grammar:progress';
-export function readProgress(): Record<string, TopicProgress> {
-  try {
-    return JSON.parse(localStorage.getItem(KEY) ?? '{}') as Record<string, TopicProgress>;
-  } catch {
-    return {};
-  }
-}
-export function saveProgress(topic: string, score: number, total: number, passed = score / total >= PASS) {
-  const all = readProgress();
-  if (!keepBest(all, topic, score, total, passed)) return;
-  try {
-    localStorage.setItem(KEY, JSON.stringify(all));
-  } catch {
-    /* private mode */
-  }
-}
-
-/** Pass mark for both steps of a topic on the learning path. */
+/** Pass mark of both steps of a topic. */
 export const PASS = 0.5;
 
-/** Best recognition-quiz score per topic, kept in this browser. */
-const QUIZ_KEY = 'grammar:quiz';
-export function readQuiz(): Record<string, TopicProgress> {
+const read = (key: string): Record<string, TopicProgress> => {
   try {
-    return JSON.parse(localStorage.getItem(QUIZ_KEY) ?? '{}') as Record<string, TopicProgress>;
+    return JSON.parse(localStorage.getItem(key) ?? '{}') as Record<string, TopicProgress>;
   } catch {
     return {};
   }
-}
-export function saveQuiz(topic: string, score: number, total: number, passed = score / total >= PASS) {
-  const all = readQuiz();
-  if (!keepBest(all, topic, score, total, passed)) return;
-  try {
-    localStorage.setItem(QUIZ_KEY, JSON.stringify(all));
-  } catch {
-    /* private mode */
-  }
-}
+};
+export const readProgress = () => read('grammar:progress');
+export const readQuiz = () => read('grammar:quiz');

@@ -1,0 +1,862 @@
+{
+ "id": "unit-8",
+ "name": "Unit 8",
+ "title": "City Life and the Outdoors",
+ "exercises": [
+  {
+   "id": "8.1",
+   "title": "A port comes back to life",
+   "kind": "Điền từ cho sẵn",
+   "skill": "vocab",
+   "minutes": 7,
+   "level": 2,
+   "ask": "Hoàn thành đoạn văn bằng từ trong khung, đổi dạng nếu cần. Có hai từ thừa.",
+   "parts": [
+    {
+     "kind": "cloze",
+     "bank": [
+      "accessible",
+      "commute",
+      "congestion",
+      "green",
+      "infrastructure",
+      "inhabitant",
+      "pedestrianise",
+      "recreational",
+      "revitalise",
+      "sprawl"
+     ],
+     "text": [
+      "Twenty years ago, few people visited the old port. Traffic {1} blocked the main road every morning, and there was no {2} space for families. The council decided to {3} the area. It moved the road underground, {4} the main street so that only walkers and cyclists could use it, and improved the {5}, including drains, lighting and a new tram line. The waterfront is now easily {6} from every district, and its {7} facilities, such as a climbing wall and a swimming lake, attract people of all ages. Some {8} complain about rising rents."
+     ],
+     "items": [
+      {
+       "n": "1",
+       "a": [
+        "congestion"
+       ],
+       "w": "Traffic congestion: tắc đường."
+      },
+      {
+       "n": "2",
+       "a": [
+        "green"
+       ],
+       "w": "Green space: không gian xanh."
+      },
+      {
+       "n": "3",
+       "a": [
+        "revitalise",
+        "revitalize"
+       ],
+       "w": "Sau *to* cần động từ: làm sống lại khu vực."
+      },
+      {
+       "n": "4",
+       "a": [
+        "pedestrianised",
+        "pedestrianized"
+       ],
+       "w": "Song song với *moved* và *improved*: quá khứ đơn."
+      },
+      {
+       "n": "5",
+       "a": [
+        "infrastructure"
+       ],
+       "w": "Cống, đèn và tuyến xe điện đều là hạ tầng."
+      },
+      {
+       "n": "6",
+       "a": [
+        "accessible"
+       ],
+       "w": "*Easily accessible*: dễ đến."
+      },
+      {
+       "n": "7",
+       "a": [
+        "recreational"
+       ],
+       "w": "Trước *facilities* cần tính từ: cơ sở giải trí."
+      },
+      {
+       "n": "8",
+       "a": [
+        "inhabitants"
+       ],
+       "w": "*Some … complain*: danh từ số nhiều."
+      }
+     ]
+    }
+   ],
+   "after": [
+    {
+     "t": "p",
+     "x": "**Từ thừa:** *commute, sprawl*."
+    }
+   ]
+  },
+  {
+   "id": "8.2",
+   "title": "Word form in an opinion paragraph",
+   "kind": "Dạng từ trong đoạn",
+   "skill": "vocab",
+   "minutes": 7,
+   "level": 3,
+   "structures": [
+    "word-forms"
+   ],
+   "ask": "Hoàn thành đoạn văn bằng dạng đúng của từ trong ngoặc.",
+   "parts": [
+    {
+     "kind": "cloze",
+     "text": [
+      "Regular contact with nature has a {1} (MEASURE) effect on well-being. A walk in a park can improve {2} (CONCENTRATE) and reduce stress. {3} (FORTUNE), rapid {4} (URBAN) has made such walks difficult for many people. In some districts, public parks have {5} (APPEAR) and been replaced by car parks. Planners sometimes argue that green space is a luxury, but this view is {6} (MISTAKE). The {7} (AVAILABLE) of trees, paths and benches affects how often people exercise, and therefore how {8} (HEALTH) they are in old age."
+     ],
+     "items": [
+      {
+       "n": "1",
+       "a": [
+        "measurable"
+       ],
+       "w": "Trước *effect* cần tính từ."
+      },
+      {
+       "n": "2",
+       "a": [
+        "concentration"
+       ],
+       "w": "Tân ngữ của *improve*."
+      },
+      {
+       "n": "3",
+       "a": [
+        "Unfortunately"
+       ],
+       "w": "Trạng từ bổ nghĩa cho cả câu; nội dung tiêu cực nên cần *un-*."
+      },
+      {
+       "n": "4",
+       "a": [
+        "urbanisation",
+        "urbanization"
+       ],
+       "w": "Sau *rapid*, làm chủ ngữ của *has made*."
+      },
+      {
+       "n": "5",
+       "a": [
+        "disappeared"
+       ],
+       "w": "*Have* + V3; *replaced by car parks* cho biết nghĩa “biến mất”."
+      },
+      {
+       "n": "6",
+       "a": [
+        "mistaken"
+       ],
+       "w": "Sau *is* cần tính từ: sai lầm."
+      },
+      {
+       "n": "7",
+       "a": [
+        "availability"
+       ],
+       "w": "Giữa *The* và *of* cần danh từ."
+      },
+      {
+       "n": "8",
+       "a": [
+        "healthy"
+       ],
+       "w": "*How* + tính từ + *they are*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8.3",
+   "title": "Fix the emphasis",
+   "kind": "Sửa cấu trúc nhấn mạnh",
+   "skill": "grammar",
+   "minutes": 9,
+   "level": 3,
+   "structures": [
+    "inversion",
+    "cleft",
+    "participle-clauses"
+   ],
+   "ask": "Mỗi câu có một lỗi về đảo ngữ, câu chẻ hoặc mệnh đề phân từ. Viết lại cả câu cho đúng.",
+   "parts": [
+    {
+     "kind": "write",
+     "fix": true,
+     "items": [
+      {
+       "n": "1",
+       "q": "Rarely young people visit the countryside.",
+       "a": [
+        "Rarely do young people visit the countryside.",
+        "Young people rarely visit the countryside."
+       ],
+       "w": "Thiếu trợ động từ sau *Rarely*."
+      },
+      {
+       "n": "2",
+       "q": "Not only hiking improves fitness, but it also reduces stress.",
+       "a": [
+        "Not only does hiking improve fitness, but it also reduces stress.",
+        "Hiking not only improves fitness but also reduces stress."
+       ],
+       "w": "Thiếu đảo ngữ; động từ trở về nguyên thể."
+      },
+      {
+       "n": "3",
+       "q": "It is the high cost of equipment who discourages beginners.",
+       "a": [
+        "It is the high cost of equipment that discourages beginners.",
+        "It is the high cost of equipment which discourages beginners."
+       ],
+       "w": "*Who* chỉ dùng cho người."
+      },
+      {
+       "n": "4",
+       "q": "What do many parents fear is traffic.",
+       "a": [
+        "What many parents fear is traffic."
+       ],
+       "w": "Mệnh đề *what* không đảo ngữ."
+      },
+      {
+       "n": "5",
+       "q": "Walking through the park, the flowers smelled wonderful.",
+       "a": [
+        "Walking through the park, I noticed how wonderful the flowers smelled.",
+        "As I walked through the park, the flowers smelled wonderful.",
+        "When I walked through the park, the flowers smelled wonderful.",
+        "While I was walking through the park, the flowers smelled wonderful.",
+        "Walking through the park, I smelled wonderful flowers.",
+        "Walking through the park, I smelled the wonderful flowers."
+       ],
+       "w": "Hoa không thể đi bộ; cần chủ ngữ là người."
+      },
+      {
+       "n": "6",
+       "q": "Built in 1920, tourists still visit the bridge.",
+       "a": [
+        "Built in 1920, the bridge still attracts tourists.",
+        "Built in 1920, the bridge is still visited by tourists.",
+        "Tourists still visit the bridge, which was built in 1920.",
+        "Tourists still visit the bridge built in 1920."
+       ],
+       "w": "Cây cầu được xây, không phải du khách."
+      },
+      {
+       "n": "7",
+       "q": "The council closed the pool, caused many complaints.",
+       "a": [
+        "The council closed the pool, causing many complaints.",
+        "The council closed the pool, which caused many complaints."
+       ],
+       "w": "Cần V-ing để nêu kết quả. Cũng đúng: *which caused*."
+      },
+      {
+       "n": "8",
+       "q": "No sooner the trail had opened than it was damaged by floods.",
+       "a": [
+        "No sooner had the trail opened than it was damaged by floods."
+       ],
+       "w": "*No sooner had* + chủ ngữ + V3 + *than*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8.4",
+   "title": "Add emphasis",
+   "kind": "Thêm nhấn mạnh",
+   "skill": "grammar",
+   "minutes": 9,
+   "level": 3,
+   "structures": [
+    "inversion",
+    "cleft",
+    "participle-clauses",
+    "correlatives"
+   ],
+   "ask": "Viết lại câu, mở đầu bằng hoặc dùng từ cho sẵn.",
+   "parts": [
+    {
+     "kind": "write",
+     "items": [
+      {
+       "n": "1",
+       "q": "Teenagers seldom walk in the mountains.",
+       "use": "RARELY",
+       "a": [
+        "Rarely do teenagers walk in the mountains."
+       ],
+       "w": "*Rarely* đầu câu: trợ động từ *do* + chủ ngữ + V."
+      },
+      {
+       "n": "2",
+       "q": "The distance, not the cost, puts people off.",
+       "use": "IT IS",
+       "a": [
+        "It is the distance, not the cost, that puts people off.",
+        "It is the distance that puts people off, not the cost.",
+        "It is not the cost but the distance that puts people off."
+       ],
+       "w": "*It is* + phần nhấn mạnh + *that* + phần còn lại."
+      },
+      {
+       "n": "3",
+       "q": "City children need safe places to play.",
+       "use": "WHAT",
+       "a": [
+        "What city children need is safe places to play.",
+        "What city children need are safe places to play."
+       ],
+       "w": "*What* + chủ ngữ + động từ + *is* + phần nhấn mạnh."
+      },
+      {
+       "n": "4",
+       "q": "The city opened three new parks. This gave thousands of families somewhere to exercise.",
+       "use": "GIVING",
+       "a": [
+        "The city opened three new parks, giving thousands of families somewhere to exercise."
+       ],
+       "w": "Kết quả của cả câu trước: dấu phẩy + V-ing."
+      },
+      {
+       "n": "5",
+       "q": "The path is lit at night, so it is used by runners until late.",
+       "use": "LIT",
+       "a": [
+        "Lit at night, the path is used by runners until late."
+       ],
+       "w": "*Is lit* (bị động) rút gọn thành *Lit*."
+      },
+      {
+       "n": "6",
+       "q": "Outdoor clubs teach practical skills. They also help shy children to make friends.",
+       "use": "NOT ONLY",
+       "a": [
+        "Not only do outdoor clubs teach practical skills, but they also help shy children to make friends.",
+        "Outdoor clubs not only teach practical skills but also help shy children to make friends.",
+        "Not only do outdoor clubs teach practical skills, but they also help shy children make friends."
+       ],
+       "w": "*Not only* đầu câu thì đảo ngữ; vế sau *but … also*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8.5",
+   "title": "Write the introduction",
+   "kind": "Viết mở bài",
+   "skill": "paraphrase",
+   "minutes": 8,
+   "level": 3,
+   "own": true,
+   "ask": "Viết mở bài HAI câu: diễn đạt lại chủ đề, rồi nêu nguyên nhân và giải pháp chính.",
+   "intro": [
+    {
+     "t": "note",
+     "title": "Đề bài",
+     "b": [
+      {
+       "t": "p",
+       "x": "Many young people do not spend their holidays and weekends doing outdoor activities like hiking and climbing in natural environments. Why is this the case? How can they be encouraged to go out?"
+      }
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "kind": "open",
+     "items": [
+      {
+       "q": "Mở bài của bạn",
+       "rows": 5
+      }
+     ],
+     "model": [
+      {
+       "t": "model",
+       "title": "Bài mẫu A",
+       "b": [
+        {
+         "t": "p",
+         "x": "In today’s fast-paced world, rarely do young people devote their weekends and holidays to nature-based outdoor pursuits like hiking or mountain climbing. This essay will examine the key reasons for this inactivity and propose effective measures to encourage greater engagement with the natural environment."
+        }
+       ]
+      },
+      {
+       "t": "ul",
+       "x": [
+        "**Điểm mạnh:** đảo ngữ đúng (*rarely do young people devote*); cụm từ chính xác (*devote … to, outdoor pursuits, engagement with*).",
+        "**Điểm có thể nâng lên:** (1) *In today’s fast-paced world* là cụm mở đầu quá quen; (2) đề nói *many young people*, bài viết thành *young people* nói chung; (3) câu thứ hai báo trước sẽ bàn gì nhưng chưa trả lời."
+       ]
+      },
+      {
+       "t": "model",
+       "title": "Bài mẫu B, trả lời ngay trong mở bài",
+       "b": [
+        {
+         "t": "p",
+         "x": "Many young people spend their weekends and holidays indoors rather than hiking or climbing in natural surroundings. This is largely the result of digital entertainment and heavy study loads, and it can be addressed by organising appealing local activities and by bringing outdoor learning into schools."
+        }
+       ]
+      },
+      {
+       "t": "ul",
+       "x": [
+        "**Kỹ thuật:** đổi phủ định thành khẳng định (*do not spend … outdoor* → *spend … indoors rather than*); câu 2 nêu cả nguyên nhân lẫn giải pháp nên người đọc biết trước bố cục."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8.6",
+   "title": "Match causes with solutions",
+   "kind": "Nối nguyên nhân với giải pháp",
+   "skill": "writing",
+   "minutes": 8,
+   "level": 2,
+   "ask": "Nối mỗi nguyên nhân với giải pháp xử lý đúng nguyên nhân đó. Sau đó chọn HAI cặp cho bài viết và viết một ý phụ cho mỗi cặp.",
+   "intro": [
+    {
+     "t": "note",
+     "title": "Đề bài",
+     "b": [
+      {
+       "t": "p",
+       "x": "Many young people do not spend their holidays and weekends doing outdoor activities like hiking and climbing in natural environments. Why is this the case? How can they be encouraged to go out?"
+      }
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "kind": "match",
+     "options": [
+      [
+       "a",
+       "Schools could build outdoor learning and physical education into the main timetable."
+      ],
+      [
+       "b",
+       "City authorities could invest in parks, campsites and climbing routes, and publicise their benefits."
+      ],
+      [
+       "c",
+       "Local groups could organise hikes, camps and outdoor sports that compete with online entertainment."
+      ]
+     ],
+     "items": [
+      {
+       "n": "1",
+       "q": "Digital entertainment fills young people’s free time.",
+       "a": "c"
+      },
+      {
+       "n": "2",
+       "q": "A heavy study load leaves little time or energy for active leisure.",
+       "a": "a"
+      },
+      {
+       "n": "3",
+       "q": "Large cities have few green spaces that are easy to reach.",
+       "a": "b"
+      }
+     ]
+    },
+    {
+     "kind": "open",
+     "items": [
+      {
+       "q": "Cặp I, ý phụ",
+       "rows": 3
+      },
+      {
+       "q": "Cặp II, ý phụ",
+       "rows": 3
+      }
+     ],
+     "model": [
+      {
+       "t": "model",
+       "title": "Ý phụ tham khảo",
+       "b": [
+        {
+         "t": "p",
+         "x": "**Cặp 1 – c.** Games and videos are available at any moment, whereas a day in the hills needs planning. If transport and equipment were included, joining a hike would be almost as easy as opening an app."
+        },
+        {
+         "t": "p",
+         "x": "**Cặp 2 – a.** Many teenagers attend extra classes at the weekend. Outdoor lessons during school hours would not add to their workload."
+        },
+        {
+         "t": "p",
+         "x": "**Cặp 3 – b.** In some districts the nearest park is an hour away by bus. Small woodland paths near housing estates would make a short walk possible after school."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "after": [
+    {
+     "t": "p",
+     "x": "**Lỗi thường gặp:** nêu nguyên nhân là áp lực học tập nhưng lại đề xuất xây công viên. Giải pháp khi đó không giải quyết nguyên nhân, và bài mất mạch lập luận."
+    }
+   ]
+  },
+  {
+   "id": "8.7",
+   "title": "Write the conclusion",
+   "kind": "Viết kết bài",
+   "skill": "paraphrase",
+   "minutes": 8,
+   "level": 3,
+   "own": true,
+   "ask": "Viết kết bài HAI câu cho cùng đề. Không lặp lại cụm nào dài hơn ba từ của mở bài.",
+   "intro": [
+    {
+     "t": "note",
+     "title": "Đề bài",
+     "b": [
+      {
+       "t": "p",
+       "x": "Many young people do not spend their holidays and weekends doing outdoor activities like hiking and climbing in natural environments. Why is this the case? How can they be encouraged to go out?"
+      }
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "kind": "open",
+     "items": [
+      {
+       "q": "Kết bài của bạn",
+       "rows": 5
+      }
+     ],
+     "model": [
+      {
+       "t": "model",
+       "title": "Bài mẫu A (ba nguyên nhân, ba giải pháp)",
+       "b": [
+        {
+         "t": "p",
+         "x": "In conclusion, the reduced participation of young people in outdoor pursuits can be largely attributed to digital entertainment, academic pressure, and limited access to recreational spaces. However, this trend can be reversed by launching community-based outdoor programmes, embedding experiential learning into the curriculum, and developing more parks and hiking trails to make nature more accessible."
+        }
+       ]
+      },
+      {
+       "t": "ul",
+       "x": [
+        "**Diễn đạt lại mục tiêu bài viết:** *why is this the case* → *can be largely attributed to*; *how can they be encouraged* → *this trend can be reversed by*.",
+        "**Diễn đạt lại nội dung chính:** ba danh từ cho ba nguyên nhân, ba cụm V-ing song song cho ba giải pháp. Cấu trúc song song là điểm mạnh nhất của đoạn này."
+       ]
+      },
+      {
+       "t": "model",
+       "title": "Bài mẫu B (hai nguyên nhân, hai giải pháp)",
+       "b": [
+        {
+         "t": "p",
+         "x": "In conclusion, screens and schoolwork are the main reasons why so many young people stay indoors. If schools and local communities offered outdoor experiences that were easy to join and genuinely enjoyable, far more of them would be willing to go out."
+        }
+       ]
+      },
+      {
+       "t": "ul",
+       "x": [
+        "**Kỹ thuật:** nguyên nhân gói trong hai từ; giải pháp chuyển thành câu điều kiện giả định, tránh lặp cấu trúc của mở bài."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8.8",
+   "title": "Write the complete essay",
+   "kind": "Writing Task 2",
+   "skill": "writing",
+   "minutes": 40,
+   "level": 4,
+   "structures": [
+    "cleft",
+    "inversion",
+    "conditional-clauses"
+   ],
+   "ask": "Viết bài hoàn chỉnh trong 40 phút, ít nhất 250 từ. Chừa bốn phút cuối để soát theo mười câu hỏi bên dưới.",
+   "intro": [
+    {
+     "t": "note",
+     "title": "Đề bài",
+     "b": [
+      {
+       "t": "p",
+       "x": "Many young people do not spend their holidays and weekends doing outdoor activities like hiking and climbing in natural environments. Why is this the case? How can they be encouraged to go out?"
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "title": "Mười câu hỏi soát bài trong bốn phút cuối",
+     "b": [
+      {
+       "t": "ol",
+       "x": [
+        "Mở bài đã trả lời cả hai câu hỏi của đề chưa?",
+        "Mỗi đoạn thân bài có câu chủ đề không?",
+        "Mỗi giải pháp có xử lý một nguyên nhân đã nêu không?",
+        "Có ít nhất một ví dụ cụ thể không?",
+        "Kết bài có ý mới nào lọt vào không?",
+        "Danh từ đếm được số ít đã có mạo từ chưa?",
+        "Động từ đã chia theo chủ ngữ thật chưa?",
+        "Có từ nào sai dạng không (danh từ, tính từ, trạng từ)?",
+        "Có khẳng định nào quá mức cần *can, may, tend to* không?",
+        "Bài đã đủ 250 từ chưa?"
+       ]
+      }
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "kind": "open",
+     "items": [
+      {
+       "q": "Bài viết của bạn",
+       "rows": 18,
+       "words": [
+        250,
+        0
+       ]
+      }
+     ],
+     "model": [
+      {
+       "t": "model",
+       "title": "Bài viết tham khảo (khoảng 290 từ)",
+       "b": [
+        {
+         "t": "p",
+         "x": "Many young people spend their weekends and holidays indoors rather than hiking or climbing in natural surroundings. This is largely the result of digital entertainment and heavy study loads, and it can be addressed by organising appealing local activities and by bringing outdoor learning into schools."
+        },
+        {
+         "t": "p",
+         "x": "There are two main reasons for this trend. The first is that entertainment has moved onto screens. Games, videos and social media are available at any moment and require no planning, whereas a day in the hills involves transport, equipment and a good weather forecast. The second is academic pressure. Where competition for university places is fierce, many teenagers attend extra classes at the weekend, and by the time they have finished their homework, what they want is rest, not a mountain."
+        },
+        {
+         "t": "p",
+         "x": "Both problems can be tackled, provided that the alternatives are attractive and realistic. Local authorities and youth groups could arrange regular outings in which transport and basic equipment are included. If these trips were designed for groups of friends, they would offer the social contact that many young people now look for online. Schools, for their part, could build outdoor learning into the normal timetable instead of treating it as a reward. A biology lesson beside a river, for example, teaches the same content as a textbook chapter while getting students out of the classroom. Not only would this avoid adding to their workload, but it would also introduce children from all backgrounds to places they might never visit with their families."
+        },
+        {
+         "t": "p",
+         "x": "In conclusion, screens and schoolwork are the main reasons why so many young people stay indoors. If schools and local communities offered outdoor experiences that were easy to join and genuinely enjoyable, far more of them would be willing to go out."
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "x": "**Cách phát triển ý:** thân bài 1 nêu hai nguyên nhân, mỗi nguyên nhân có cơ chế. Thân bài 2 nêu hai giải pháp theo đúng thứ tự đó, mỗi giải pháp có chi tiết thực hiện và lợi ích."
+      },
+      {
+       "t": "p",
+       "x": "**Đáng học:** *competition for … is fierce · by the time they have finished · for their part · build … into the timetable · children from all backgrounds*."
+      },
+      {
+       "t": "p",
+       "x": "**Nhận xét theo tiêu chí**"
+      },
+      {
+       "t": "ul",
+       "x": [
+        "**Task Response:** trả lời đủ hai câu hỏi; giải pháp khớp nguyên nhân; có ví dụ cụ thể.",
+        "**Coherence and Cohesion:** *The first, The second, Both problems* dẫn đường rõ; kết bài dùng lại ý, không dùng lại câu.",
+        "**Lexical Resource:** từ vựng theo chủ đề chính xác, tránh lặp *outdoor activities*.",
+        "**Grammatical Range and Accuracy:** câu chẻ (*what they want is rest*), đảo ngữ (*Not only would this…*), câu điều kiện; mỗi cấu trúc nhấn mạnh chỉ dùng một lần."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8.9",
+   "title": "Speaking: a complete interview",
+   "kind": "Speaking Part 1–3",
+   "skill": "speaking",
+   "minutes": 14,
+   "level": 4,
+   "ask": "Nói liền ba phần, không dừng giữa chừng, và ghi âm lại.",
+   "intro": [
+    {
+     "t": "note",
+     "b": [
+      {
+       "t": "p",
+       "x": "**Describe an outdoor place near your home that you enjoy.**"
+      },
+      {
+       "t": "p",
+       "x": "You should say:"
+      },
+      {
+       "t": "ul",
+       "x": [
+        "where it is",
+        "what it looks like",
+        "what people do there"
+       ]
+      },
+      {
+       "t": "p",
+       "x": "and explain why you enjoy this place."
+      }
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "kind": "open",
+     "ask": "Part 1 (4–5 phút)",
+     "items": [
+      {
+       "n": "1",
+       "q": "What do you like about the area where you live?",
+       "rows": 2
+      },
+      {
+       "n": "2",
+       "q": "Is there a park or green space near your home? How often do you go there?",
+       "rows": 2
+      },
+      {
+       "n": "3",
+       "q": "Do you prefer to spend your free time indoors or outdoors? Why?",
+       "rows": 2
+      },
+      {
+       "n": "4",
+       "q": "What did you do outdoors as a child that children do not do today?",
+       "rows": 2
+      }
+     ]
+    },
+    {
+     "kind": "open",
+     "ask": "Part 2 (1 phút chuẩn bị, 1–2 phút nói)",
+     "items": [
+      {
+       "q": "Ghi chú của bạn",
+       "rows": 4
+      }
+     ]
+    },
+    {
+     "kind": "open",
+     "ask": "Part 3 (4–5 phút)",
+     "items": [
+      {
+       "n": "1",
+       "q": "Why do some cities have more green space than others?",
+       "rows": 2
+      },
+      {
+       "n": "2",
+       "q": "Should city centres be closed to private cars?",
+       "rows": 2
+      },
+      {
+       "n": "3",
+       "q": "How might cities change if more people worked from home?",
+       "rows": 2
+      }
+     ],
+     "model": [
+      {
+       "t": "model",
+       "title": "Part 1 tham khảo",
+       "b": [
+        {
+         "t": "p",
+         "x": "**1.** Mainly the convenience. There’s a market at the end of my street, and I can walk to most of the places I need. It does get noisy in the mornings, though."
+        },
+        {
+         "t": "p",
+         "x": "**2.** Yes, there’s a small park about ten minutes away. I try to go there two or three times a week, usually early, before it gets hot."
+        },
+        {
+         "t": "p",
+         "x": "**3.** It depends on the season. When the weather’s cool I’d much rather be outside, but in summer I’m quite happy to stay in with a book and a fan."
+        },
+        {
+         "t": "p",
+         "x": "**4.** We used to play football in the alley until it was too dark to see the ball. There’s too much traffic for that now, which is a pity."
+        }
+       ]
+      },
+      {
+       "t": "model",
+       "title": "Part 2 tham khảo",
+       "b": [
+        {
+         "t": "p",
+         "x": "I’d like to describe a lake that’s about fifteen minutes from my home by bike. It’s not famous at all, but it means a lot to me. It’s roughly the size of four football pitches, with old trees leaning over the water on one side and a row of low houses on the other, so in the evening you see the lights reflected in it."
+        },
+        {
+         "t": "p",
+         "x": "What I like is that different people use it at different times. At five in the morning it belongs to the older residents, who do exercises in groups. By late afternoon it’s full of children on bicycles, and there’s always somebody fishing, although I’ve never actually seen anyone catch anything."
+        },
+        {
+         "t": "p",
+         "x": "I enjoy it mainly because it’s the one place where I don’t look at my phone. I usually go after work, walk round it once, and by the time I get back to my bike I feel that the day is properly finished. It isn’t spectacular, and I doubt whether any tourist would cross the city to see it. But if it ever disappeared, I think the whole neighbourhood would lose its living room."
+        }
+       ]
+      },
+      {
+       "t": "model",
+       "title": "Part 3 tham khảo",
+       "b": [
+        {
+         "t": "p",
+         "x": "**1.** A lot of it comes down to history. Some cities inherited large private gardens that were later opened to the public, whereas others grew so fast that nobody set any land aside. Money plays a part too, because central land is expensive."
+        },
+        {
+         "t": "p",
+         "x": "**2.** I’d be in favour of it, as long as public transport is good enough. Closing the centre to cars makes it quieter and safer, but if the buses are unreliable, you’re simply punishing people who live further out."
+        },
+        {
+         "t": "p",
+         "x": "**3.** I imagine suburbs would become livelier during the day, with more cafés and small offices, while city centres might have to turn some office blocks into flats. Traffic would probably fall as well, although not as much as people expect, since they’d still make other trips."
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "x": "**Cách phát triển ý:** Part 1 ngắn và tự nhiên; Part 2 đi từ hình ảnh, con người đến cảm xúc; Part 3 mở rộng ra xã hội, luôn có điều kiện hoặc giới hạn (*as long as, although not as much as*)."
+      },
+      {
+       "t": "p",
+       "x": "**Đáng học:** *come down to · set land aside · play a part · the one place where… · I doubt whether…*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

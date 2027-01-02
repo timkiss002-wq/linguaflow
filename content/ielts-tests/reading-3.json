@@ -1,0 +1,732 @@
+{
+ "_note": "The Full Practice Test of the same coursebook (original passages). Same format as reading-1.json.",
+ "id": "reading-3",
+ "skill": "reading",
+ "title": "Academic Reading — Practice test 3",
+ "minutes": 60,
+ "parts": [
+  {
+   "id": "r3-p1",
+   "title": "Passage 1",
+   "heading": "The Box That Rebuilt the World’s Ports",
+   "paragraphs": [
+    [
+     "A",
+     "Few inventions look less impressive than the shipping container. It is a steel box, usually eight feet wide and either twenty or forty feet long, with doors at one end and no moving parts worth mentioning. Yet economists regularly include it among the innovations that did most to connect the modern world, because it changed not what was traded but how cheaply it could be moved."
+    ],
+    [
+     "B",
+     "Before the middle of the twentieth century, most goods other than liquids and grain travelled as “break-bulk” cargo. Sacks of coffee, bales of cotton, barrels of nails and crates of machinery arrived at the docks separately, were stored in a shed, and were then lifted in nets and arranged by hand inside the ship. A large vessel might carry many thousands of individual items. Loading and unloading took so long that a ship could spend as many days in port as at sea. Goods were often damaged, and theft was so common that it was treated as a normal cost of business."
+    ],
+    [
+     "C",
+     "The man who changed this had no experience of the sea. Malcom McLean had started with a single second-hand truck in North Carolina during the 1930s and had built up one of the largest road haulage companies in the United States. By the early 1950s, his drivers were losing hours in traffic along the crowded east coast. McLean’s first thought was to drive his trailers straight onto ships and let them travel by sea. The wheels, however, wasted a great deal of space and made it impossible to stack one trailer on another. His second idea was better: leave the wheels behind and transport only the box."
+    ],
+    [
+     "D",
+     "To try it out, he bought a small shipping company and adapted an old oil tanker, the Ideal X. In April 1956 fifty-eight metal boxes were lifted onto its deck at Newark, near New York, and on the 26th of the month the ship set off for Houston. The figures were startling. By McLean’s calculations, each ton had been loaded for less than sixteen cents, at a time when putting loose cargo on a medium-sized ship cost about 5.83 dollars a ton. Just as importantly, nobody had needed to touch the contents since the boxes were packed."
+    ],
+    [
+     "E",
+     "The idea did not conquer the world overnight. Different companies used boxes of different sizes, so a container belonging to one firm could not always be lifted by another firm’s crane or fitted onto its trucks. Throughout the 1960s, engineers, shipping lines and railway companies argued about dimensions. International standards were finally agreed towards the end of the decade, helped by McLean’s decision to let others use his patented design for the corners of the box without payment. From then on, a container packed in one country could be moved by ship, train and truck in any other without being opened."
+    ],
+    [
+     "F",
+     "The effects on ports were dramatic. Containers needed wide, flat spaces, deep water and good road links, none of which could easily be found beside the narrow streets of an old harbour. In London, the docks that had handled the trade of an empire closed one after another between 1967 and 1981, while Felixstowe, until then a minor port on the east coast, grew into the busiest container terminal in Britain. In New York, most of the business moved across the water to New Jersey. Large numbers of dockers lost their jobs, since a crane and a small team could now do in hours what had once occupied a hundred men for days."
+    ],
+    [
+     "G",
+     "For manufacturers, on the other hand, the new system opened up possibilities. When transport is cheap and reliable, a factory no longer has to be close to its customers or to its suppliers. Parts can be made in one country, assembled in a second and sold in a third, and goods can arrive just when they are needed instead of waiting in expensive warehouses. Many of the long supply chains on which shops now depend would make no sense without the container."
+    ],
+    [
+     "H",
+     "The box has its problems. Because some countries export far more than they import, huge numbers of containers have to be carried back empty. Only a small proportion can be opened and inspected, which makes them attractive to smugglers. And when a single giant ship is delayed, as happened when one became stuck in the Suez Canal in 2021, factories on several continents may run short of parts. Old containers, meanwhile, have found a second life as shops, student rooms and even swimming pools. Some seventy years after the voyage of the Ideal X, however, nobody has come up with a better way of doing the job for which the box was designed."
+    ]
+   ],
+   "groups": [
+    {
+     "type": "tfng",
+     "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+     "questions": [
+      {
+       "n": 1,
+       "text": "Before containers were used, a ship could spend about as much time in port as at sea.",
+       "answer": "TRUE",
+       "evidence": "a ship could spend as many days in port as at sea",
+       "explain_vi": "Đoạn B: as many days in port as at sea."
+      },
+      {
+       "n": 2,
+       "text": "McLean had worked on ships before he started his road haulage company.",
+       "answer": "FALSE",
+       "evidence": "The man who changed this had no experience of the sea.",
+       "explain_vi": "Đoạn C: had no experience of the sea; ông bắt đầu với một chiếc xe tải cũ."
+      },
+      {
+       "n": 3,
+       "text": "McLean’s first plan was to transport trailers with their wheels attached.",
+       "answer": "TRUE",
+       "evidence": "McLean’s first thought was to drive his trailers straight onto ships and let them travel by sea.",
+       "explain_vi": "Đoạn C: ý đầu tiên là lái thẳng xe moóc lên tàu; bánh xe chiếm chỗ nên ông bỏ ý này."
+      },
+      {
+       "n": 4,
+       "text": "The *Ideal X* was built specially to carry containers.",
+       "answer": "FALSE",
+       "evidence": "he bought a small shipping company and adapted an old oil tanker",
+       "explain_vi": "Đoạn D: adapted an old oil tanker."
+      },
+      {
+       "n": 5,
+       "text": "The *Ideal X* needed a smaller crew than other ships of its size.",
+       "answer": "NOT GIVEN",
+       "evidence": "nobody had needed to touch the contents since the boxes were packed",
+       "explain_vi": "Bài không nhắc đến số thuỷ thủ."
+      },
+      {
+       "n": 6,
+       "text": "McLean charged other companies for using his design for the corners of containers.",
+       "answer": "FALSE",
+       "evidence": "McLean’s decision to let others use his patented design for the corners of the box without payment",
+       "explain_vi": "Đoạn E: cho người khác dùng thiết kế without payment."
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+     "maxWords": 1,
+     "title": "Effects of the container",
+     "questions": [
+      {
+       "n": 7,
+       "text": "Ports: needed flat land, deep ___ and good road links",
+       "answer": [
+        "water"
+       ],
+       "evidence": "Containers needed wide, flat spaces, deep water and good road links",
+       "explain_vi": "Đoạn F: deep water and good road links."
+      },
+      {
+       "n": 8,
+       "text": "Ports, London: old ___ closed between 1967 and 1981",
+       "answer": [
+        "docks"
+       ],
+       "evidence": "the docks that had handled the trade of an empire closed one after another between 1967 and 1981",
+       "explain_vi": "Đoạn F: the docks … closed one after another between 1967 and 1981."
+      },
+      {
+       "n": 9,
+       "text": "Ports: fewer workers needed, because a ___ and a small team did the job",
+       "answer": [
+        "crane"
+       ],
+       "evidence": "a crane and a small team could now do in hours what had once occupied a hundred men for days",
+       "explain_vi": "Đoạn F: a crane and a small team."
+      },
+      {
+       "n": 10,
+       "text": "Manufacturing: factories could be far from their customers and their ___",
+       "answer": [
+        "suppliers"
+       ],
+       "evidence": "a factory no longer has to be close to its customers or to its suppliers",
+       "explain_vi": "Đoạn G: close to its customers or to its suppliers."
+      },
+      {
+       "n": 11,
+       "text": "Manufacturing: goods did not have to wait in expensive ___",
+       "answer": [
+        "warehouses"
+       ],
+       "evidence": "goods can arrive just when they are needed instead of waiting in expensive warehouses",
+       "explain_vi": "Đoạn G: instead of waiting in expensive warehouses."
+      },
+      {
+       "n": 12,
+       "text": "Problems: many containers travel back ___",
+       "answer": [
+        "empty"
+       ],
+       "evidence": "huge numbers of containers have to be carried back empty",
+       "explain_vi": "Đoạn H: carried back empty."
+      },
+      {
+       "n": 13,
+       "text": "Problems: few are inspected, so they are used by ___",
+       "answer": [
+        "smugglers"
+       ],
+       "evidence": "which makes them attractive to smugglers",
+       "explain_vi": "Đoạn H: attractive to smugglers."
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "w": "worth mentioning",
+     "pos": "phr",
+     "vi": "đáng nhắc đến",
+     "ex": "no moving parts worth mentioning"
+    },
+    {
+     "w": "overnight",
+     "pos": "adv",
+     "vi": "ngày một ngày hai",
+     "ex": "The idea did not conquer the world overnight."
+    },
+    {
+     "w": "run short of",
+     "pos": "v",
+     "vi": "bị thiếu, cạn",
+     "ex": "factories on several continents may run short of parts"
+    },
+    {
+     "w": "cargo",
+     "pos": "n",
+     "vi": "hàng hóa chuyên chở",
+     "ex": "most goods other than liquids and grain travelled as “break-bulk” cargo"
+    },
+    {
+     "w": "find a second life as",
+     "pos": "phr",
+     "vi": "được dùng lại làm",
+     "ex": "have found a second life as shops"
+    }
+   ]
+  },
+  {
+   "id": "r3-p2",
+   "title": "Passage 2",
+   "heading": "Waiting Their Turn",
+   "paragraphs": [
+    [
+     "A",
+     "An airport in Houston, Texas, once had a problem that extra staff could not solve. Passengers were unhappy about the time they had to wait for their luggage, so the managers took on more baggage handlers. The average wait came down to eight minutes, a perfectly normal figure for the industry, and yet the complaints continued. Only when the managers looked at the journey step by step did they see why. Passengers needed about a minute to walk from the plane to the baggage hall, which meant that for the other seven they simply stood there. The solution was a surprising one. Planes were sent to gates further away, and luggage was delivered to the most distant carousel. The walk became six times as long, most of the wait disappeared into it, and the complaints almost stopped."
+    ],
+    [
+     "B",
+     "The scientific study of queues began, as it happens, with people who could not see one another. In 1909 Agner Krarup Erlang, a Danish engineer working for the Copenhagen Telephone Company, published a paper on a practical problem: how many lines and operators did an exchange need so that callers would not have to wait too long? His equations are still used to plan everything from hospital emergency departments to computer networks. They describe how long a wait will be. They do not describe how it feels."
+    ],
+    [
+     "C",
+     "That second question was taken up in 1985 by David Maister, who had taught at Harvard Business School and who set out a number of principles that have guided managers ever since. Time that is filled, he argued, seems shorter than time that is empty, which explains both the result at Houston and the mirrors that were placed beside lifts when tall buildings multiplied after the Second World War. A wait of uncertain length, he added, feels longer than it is, and so does one that nobody explains. And time drags for people who are alone or anxious."
+    ],
+    [
+     "D",
+     "Businesses have found many uses for these ideas. Restaurants hand out menus before a table is free, and telephone systems announce a caller’s place in the line. Theme parks go further still. Disney, for example, tends to display waiting times that are longer than the real ones. A family that has been told to expect forty minutes and reaches the front in thirty feels that it has won something, although it has spent half an hour standing still."
+    ],
+    [
+     "E",
+     "More powerful than boredom, however, is the sense of injustice. Richard Larson, an engineer at the Massachusetts Institute of Technology who has studied queues for decades, points out that people become far angrier when someone who arrived later is served first than they do about the wait itself. This is why so many banks, airports and post offices have replaced separate lines with a single one that winds back and forth and feeds all the counters. The average wait may be no shorter. But nobody has to watch the neighbouring line move faster, and everyone can see that the rule is “first come, first served”."
+    ],
+    [
+     "F",
+     "Our judgement of how long we have waited is not very reliable in any case. Ask people leaving a queue how long they stood in it, and the typical answer will be too high by more than a third. Memory adds a further distortion, since what we remember best about an experience is often how it ended. A line that crawls for twenty minutes and then speeds up is recalled more kindly than one that moves at a steady pace and slows down towards the end, even if both take the same time."
+    ],
+    [
+     "G",
+     "All this raises an awkward question. If it is cheaper to make a wait feel shorter than to make it shorter, will organisations stop trying to do the latter? Mirrors and music can become an excuse for having too few staff. Critics also note that many companies now sell the right to skip the line, which may be good business but offends the very sense of fairness that makes queuing work. Technology may offer a better way out. Systems that send a message when it is a customer’s turn do not disguise waiting; they give the time back. A person who spends the half-hour drinking coffee across the road has, in any meaningful sense, not been queuing at all."
+    ]
+   ],
+   "groups": [
+    {
+     "type": "matching",
+     "instructions": "Reading Passage 2 has seven paragraphs, A–G. Which paragraph contains the following information?",
+     "options": [
+      [
+       "A",
+       "Paragraph A"
+      ],
+      [
+       "B",
+       "Paragraph B"
+      ],
+      [
+       "C",
+       "Paragraph C"
+      ],
+      [
+       "D",
+       "Paragraph D"
+      ],
+      [
+       "E",
+       "Paragraph E"
+      ],
+      [
+       "F",
+       "Paragraph F"
+      ],
+      [
+       "G",
+       "Paragraph G"
+      ]
+     ],
+     "questions": [
+      {
+       "n": 14,
+       "text": "an example of an organisation that deliberately gives customers inaccurate information",
+       "answer": "D",
+       "evidence": "Disney, for example, tends to display waiting times that are longer than the real ones.",
+       "explain_vi": "Disney hiển thị thời gian chờ dài hơn thực tế."
+      },
+      {
+       "n": 15,
+       "text": "a reference to a mathematical approach that is still in use today",
+       "answer": "B",
+       "evidence": "His equations are still used to plan everything from hospital emergency departments to computer networks.",
+       "explain_vi": "His equations are still used to plan everything…"
+      },
+      {
+       "n": 16,
+       "text": "a possible negative result of changing how waiting is perceived",
+       "answer": "G",
+       "evidence": "Mirrors and music can become an excuse for having too few staff.",
+       "explain_vi": "Tổ chức có thể ngừng rút ngắn thời gian chờ, lấy gương và nhạc làm cớ."
+      },
+      {
+       "n": 17,
+       "text": "a solution that involved making people walk further",
+       "answer": "A",
+       "evidence": "The walk became six times as long",
+       "explain_vi": "Chuyển cửa ra máy bay để hành khách đi bộ xa hơn."
+      },
+      {
+       "n": 18,
+       "text": "a reason why the last part of a wait is especially important",
+       "answer": "F",
+       "evidence": "what we remember best about an experience is often how it ended",
+       "explain_vi": "what we remember best about an experience is often how it ended."
+      }
+     ]
+    },
+    {
+     "type": "matching",
+     "instructions": "Match each statement with the correct person, A, B or C. You may use any letter more than once.",
+     "options": [
+      [
+       "A",
+       "Agner Krarup Erlang"
+      ],
+      [
+       "B",
+       "David Maister"
+      ],
+      [
+       "C",
+       "Richard Larson"
+      ]
+     ],
+     "questions": [
+      {
+       "n": 19,
+       "text": "Being overtaken by people who arrived later causes more anger than a long wait.",
+       "answer": "C",
+       "evidence": "people become far angrier when someone who arrived later is served first than they do about the wait itself",
+       "explain_vi": "Đoạn E: Larson nói người ta giận nhất khi người đến sau được phục vụ trước."
+      },
+      {
+       "n": 20,
+       "text": "Time passes more slowly for people who do not know how long they will wait.",
+       "answer": "B",
+       "evidence": "A wait of uncertain length, he added, feels longer than it is",
+       "explain_vi": "Đoạn C: A wait of uncertain length … feels longer than it is."
+      },
+      {
+       "n": 21,
+       "text": "It is possible to calculate how much equipment and how many staff a service requires.",
+       "answer": "A",
+       "evidence": "how many lines and operators did an exchange need so that callers would not have to wait too long?",
+       "explain_vi": "Đoạn B: cần bao nhiêu đường dây và nhân viên trực."
+      },
+      {
+       "n": 22,
+       "text": "People who are by themselves feel that a wait lasts longer.",
+       "answer": "B",
+       "evidence": "And time drags for people who are alone or anxious.",
+       "explain_vi": "Đoạn C: time drags for people who are alone or anxious."
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+     "maxWords": 1,
+     "questions": [
+      {
+       "n": 23,
+       "text": "Many banks and airports have replaced separate lines with a single one that serves all the ___.",
+       "answer": [
+        "counters"
+       ],
+       "evidence": "a single one that winds back and forth and feeds all the counters",
+       "explain_vi": "Đoạn E: a single one that … feeds all the counters."
+      },
+      {
+       "n": 24,
+       "text": "The average wait may be no shorter, but customers do not have to watch another line moving ___.",
+       "answer": [
+        "faster"
+       ],
+       "evidence": "nobody has to watch the neighbouring line move faster",
+       "explain_vi": "Đoạn E: watch the neighbouring line move faster."
+      },
+      {
+       "n": 25,
+       "text": "The writer warns that measures such as mirrors and ___ may become an excuse for employing too few people.",
+       "answer": [
+        "music"
+       ],
+       "evidence": "Mirrors and music can become an excuse for having too few staff.",
+       "explain_vi": "Đoạn G: Mirrors and music can become an excuse."
+      },
+      {
+       "n": 26,
+       "text": "A better solution may be a system that sends customers a ___ when it is their turn.",
+       "answer": [
+        "message"
+       ],
+       "evidence": "Systems that send a message when it is a customer’s turn do not disguise waiting",
+       "explain_vi": "Đoạn G: Systems that send a message."
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "w": "take on",
+     "pos": "v",
+     "vi": "tuyển thêm",
+     "ex": "the managers took on more baggage handlers"
+    },
+    {
+     "w": "drag",
+     "pos": "v",
+     "vi": "(thời gian) trôi chậm",
+     "ex": "time drags for people who are alone or anxious"
+    },
+    {
+     "w": "distortion",
+     "pos": "n",
+     "vi": "sự sai lệch",
+     "ex": "Memory adds a further distortion"
+    },
+    {
+     "w": "offend",
+     "pos": "v",
+     "vi": "đi ngược lại, xúc phạm",
+     "ex": "offends the very sense of fairness that makes queuing work"
+    },
+    {
+     "w": "disguise",
+     "pos": "v",
+     "vi": "che đậy",
+     "ex": "do not disguise waiting"
+    }
+   ]
+  },
+  {
+   "id": "r3-p3",
+   "title": "Passage 3",
+   "heading": "Handing Over Our Memory",
+   "paragraphs": [
+    [
+     "A",
+     "Ask someone for the telephone number of a close friend and the chances are that they will reach for their phone. A generation ago, most adults carried a dozen such numbers in their heads. It is tempting to see in this a story of decline: first we stopped remembering numbers, then birthdays, then the way to the station, and soon, perhaps, we shall remember nothing at all. I think that story is mistaken, but the people who tell it are asking a better question than their critics usually admit."
+    ],
+    [
+     "B",
+     "The anxiety is certainly not new. In one of Plato’s dialogues, written in the fourth century BC, Socrates tells the story of an Egyptian king who is offered the gift of writing and refuses to be impressed. Writing, the king complains, will make people forgetful, because they will trust marks on a page instead of their own minds. We know about this warning, of course, only because Plato wrote it down. What the king failed to see was that writing would not merely replace memory. It would make possible things that no memory could achieve, such as a legal code, a table of statistics or a novel."
+    ],
+    [
+     "C",
+     "Psychologists now use the term “cognitive offloading” for the habit of using the world around us to reduce the work our minds must do. We offload when we tilt our heads to read a crooked sign, when we count on our fingers, and when we leave an umbrella by the door so that we cannot forget it. Seen in this light, a smartphone is not a strange intruder but the latest in a long line of knots tied in handkerchiefs."
+    ],
+    [
+     "D",
+     "There is evidence, nevertheless, that offloading has a price. In a well-known study from 2011, people who believed that a computer would save a piece of information were less likely to remember it than people who believed that it would be deleted. They were rather good, on the other hand, at remembering where it had been stored. A few years later, the psychologist Linda Henkel asked students to walk round a museum, photographing some objects and simply looking at others. The next day they recalled fewer details of the objects they had photographed. Taking the picture, it seemed, had given them permission to forget."
+    ],
+    [
+     "E",
+     "Such findings travel quickly, usually under headlines about “digital amnesia”. They deserve a more careful reading. One of the experiments in the 2011 paper could not be reproduced when another team repeated it several years later, which does not prove that the effect is imaginary but ought to make us cautious. And in the museum study there was a revealing exception. When students zoomed in on one part of an object, their memory of it did not suffer. What damaged memory was not the camera but the lack of attention."
+    ],
+    [
+     "F",
+     "A review of the research by the Harvard psychologist Daniel Schacter points in the same direction. People who follow a satellite navigation system remember less about the route they have just driven. There is little sign, however, that using such tools weakens memory in general. Indeed, offloading can help. In one experiment, students who were allowed to save one list of words before studying another remembered the second list better, presumably because their minds were no longer occupied with the first."
+    ],
+    [
+     "G",
+     "If the general alarm is exaggerated, where should we be concerned? In my view, the danger lies not in forgetting facts but in never having known them. Knowledge in the head does something that knowledge in a pocket cannot do: it connects with other knowledge without being asked. A doctor notices that two symptoms seldom appear together, or a historian that a date is impossible, because the relevant facts are already there, ready to object. Nobody searches for information that they do not realise is missing. For this reason I am unconvinced by the fashionable claim that schools need no longer teach facts because pupils can look them up. A person who knows nothing about a subject cannot even judge whether the answer on the screen is sensible."
+    ],
+    [
+     "H",
+     "What we need, then, is not less technology but a better sense of what to hand over and what to keep. Telephone numbers can safely go. So, I suspect, can most appointments and shopping lists. The things worth carrying are those we think with: the vocabulary of a language, the basic facts of our profession, a few poems, the faces and stories of the people we love. The Egyptian king was wrong about writing. But he was right that a mind is shaped by what it has to hold, and the choice of what that should be is one we ought to make for ourselves rather than leave to the makers of our phones."
+    ]
+   ],
+   "groups": [
+    {
+     "type": "ynng",
+     "instructions": "Do the following statements agree with the claims of the writer? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+     "questions": [
+      {
+       "n": 27,
+       "text": "People who worry about the decline of memory are raising a worthwhile question.",
+       "answer": "YES",
+       "evidence": "the people who tell it are asking a better question than their critics usually admit",
+       "explain_vi": "Đoạn A: are asking a better question than their critics usually admit."
+      },
+      {
+       "n": 28,
+       "text": "The king in Plato’s story understood the full effects of writing.",
+       "answer": "NO",
+       "evidence": "What the king failed to see was that writing would not merely replace memory.",
+       "explain_vi": "Đoạn B: What the king failed to see was…"
+      },
+      {
+       "n": 29,
+       "text": "Older people use reminders less often than younger people.",
+       "answer": "NOT GIVEN",
+       "evidence": "A generation ago, most adults carried a dozen such numbers in their heads.",
+       "explain_vi": "Bài không so sánh việc dùng lời nhắc giữa các lứa tuổi."
+      },
+      {
+       "n": 30,
+       "text": "Relying on a smartphone is completely different from earlier ways of helping memory.",
+       "answer": "NO",
+       "evidence": "a smartphone is not a strange intruder but the latest in a long line of knots tied in handkerchiefs",
+       "explain_vi": "Đoạn C: not a strange intruder but the latest in a long line."
+      },
+      {
+       "n": 31,
+       "text": "Schools should continue to teach facts.",
+       "answer": "YES",
+       "evidence": "I am unconvinced by the fashionable claim that schools need no longer teach facts because pupils can look them up",
+       "explain_vi": "Đoạn G: I am unconvinced by the… claim that…"
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instructions": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "n": 32,
+       "text": "In the 2011 study, people who expected the information to be saved",
+       "options": [
+        [
+         "A",
+         "remembered its location better than its content."
+        ],
+        [
+         "B",
+         "thought that the computer would delete it."
+        ],
+        [
+         "C",
+         "remembered more than they had expected."
+        ],
+        [
+         "D",
+         "asked for more time to study it."
+        ]
+       ],
+       "answer": "A",
+       "evidence": "They were rather good, on the other hand, at remembering where it had been stored.",
+       "explain_vi": "Đoạn D: nhớ nội dung kém hơn, nhưng rather good … at remembering where it had been stored."
+      },
+      {
+       "n": 33,
+       "text": "According to the writer, the results for students who zoomed in suggest that",
+       "options": [
+        [
+         "A",
+         "modern cameras are better than older ones."
+        ],
+        [
+         "B",
+         "the students had visited the museum before."
+        ],
+        [
+         "C",
+         "large objects are easier to remember than small ones."
+        ],
+        [
+         "D",
+         "attention matters more than whether a camera is used."
+        ]
+       ],
+       "answer": "D",
+       "evidence": "What damaged memory was not the camera but the lack of attention.",
+       "explain_vi": "Đoạn E: not the camera but the lack of attention."
+      },
+      {
+       "n": 34,
+       "text": "What does the writer say about satellite navigation?",
+       "options": [
+        [
+         "A",
+         "It should not be used by new drivers."
+        ],
+        [
+         "B",
+         "It affects memory of a particular route, not memory as a whole."
+        ],
+        [
+         "C",
+         "It improves people’s ability to remember lists."
+        ],
+        [
+         "D",
+         "It has been studied less than photography."
+        ]
+       ],
+       "answer": "B",
+       "evidence": "There is little sign, however, that using such tools weakens memory in general.",
+       "explain_vi": "Đoạn F: nhớ kém về tuyến đường vừa đi, nhưng ít dấu hiệu trí nhớ nói chung suy yếu."
+      },
+      {
+       "n": 35,
+       "text": "Why does the writer mention a doctor and a historian?",
+       "options": [
+        [
+         "A",
+         "to show that experts depend on technology"
+        ],
+        [
+         "B",
+         "to suggest that some professions will disappear"
+        ],
+        [
+         "C",
+         "to illustrate how stored knowledge helps people to notice problems"
+        ],
+        [
+         "D",
+         "to compare two ways of learning facts"
+        ]
+       ],
+       "answer": "C",
+       "evidence": "because the relevant facts are already there, ready to object",
+       "explain_vi": "Đoạn G: kiến thức có sẵn ready to object, giúp nhận ra điều bất thường."
+      }
+     ]
+    },
+    {
+     "type": "matching",
+     "instructions": "Complete the summary using the list of words, A–I, below.",
+     "title": "What to remember",
+     "options": [
+      [
+       "A",
+       "reliable"
+      ],
+      [
+       "B",
+       "acquire"
+      ],
+      [
+       "C",
+       "connections"
+      ],
+      [
+       "D",
+       "exaggerated"
+      ],
+      [
+       "E",
+       "expensive"
+      ],
+      [
+       "F",
+       "share"
+      ],
+      [
+       "G",
+       "give up"
+      ],
+      [
+       "H",
+       "mistakes"
+      ],
+      [
+       "I",
+       "justified"
+      ]
+     ],
+     "questions": [
+      {
+       "n": 36,
+       "text": "The writer believes that our worries about memory are largely ___.",
+       "answer": "D",
+       "evidence": "If the general alarm is exaggerated",
+       "explain_vi": "Đoạn G: If the general alarm is exaggerated."
+      },
+      {
+       "n": 37,
+       "text": "The real risk is that people will never ___ certain facts in the first place.",
+       "answer": "B",
+       "evidence": "the danger lies not in forgetting facts but in never having known them",
+       "explain_vi": "Đoạn G: never having known them."
+      },
+      {
+       "n": 38,
+       "text": "Knowledge that we carry in our heads is valuable because it forms ___ without any effort on our part.",
+       "answer": "C",
+       "evidence": "it connects with other knowledge without being asked",
+       "explain_vi": "Đoạn G: it connects with other knowledge without being asked."
+      },
+      {
+       "n": 39,
+       "text": "It allows us to decide whether information on a screen is ___.",
+       "answer": "A",
+       "evidence": "cannot even judge whether the answer on the screen is sensible",
+       "explain_vi": "Đoạn G: judge whether the answer on the screen is sensible."
+      },
+      {
+       "n": 40,
+       "text": "We should be prepared to ___ remembering things such as phone numbers, but keep the knowledge that we use when we think.",
+       "answer": "G",
+       "evidence": "Telephone numbers can safely go.",
+       "explain_vi": "Đoạn H: Telephone numbers can safely go."
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "w": "carry sth in one’s head",
+     "pos": "phr",
+     "vi": "nhớ sẵn trong đầu",
+     "ex": "most adults carried a dozen such numbers in their heads"
+    },
+    {
+     "w": "intruder",
+     "pos": "n",
+     "vi": "kẻ xâm nhập",
+     "ex": "a smartphone is not a strange intruder"
+    },
+    {
+     "w": "reproduce",
+     "pos": "v",
+     "vi": "lặp lại (kết quả)",
+     "ex": "One of the experiments in the 2011 paper could not be reproduced"
+    },
+    {
+     "w": "unconvinced",
+     "pos": "adj",
+     "vi": "không bị thuyết phục",
+     "ex": "I am unconvinced by the fashionable claim"
+    },
+    {
+     "w": "hand over",
+     "pos": "v",
+     "vi": "giao lại",
+     "ex": "what to hand over and what to keep"
+    }
+   ]
+  }
+ ]
+}

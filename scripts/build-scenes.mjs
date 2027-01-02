@@ -2,7 +2,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 
 const dir = new URL('../content/daily/', import.meta.url);
-const points = new Set(JSON.parse(readFileSync(new URL('grammar-ways.json', dir), 'utf8')).topics.flatMap((t) => t.points.map((p) => p.id)));
+const points = new Set(JSON.parse(readFileSync(new URL('../grammar/structures.json', dir), 'utf8')).groups.flatMap((g) => g.structures.flatMap((s) => s.points.map((p) => p.id))));
 const scenes = [];
 const fail = (n, why) => {
   throw new Error(`scenes.txt, dòng ${n}: ${why}`);

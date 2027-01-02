@@ -1,10 +1,8 @@
 import shortJson from '../../../content/ielts-advanced/units.json';
-import fixJson from '../../../content/grammar-fix.json';
 import activeJson from '../../../content/roadmap/active-vocab.json';
 import exampleViJson from '../../../content/roadmap/example-vi.json';
 import vocabJson from '../../../content/roadmap/vocab.json';
 import writingJson from '../../../content/roadmap/writing-weeks.json';
-import svoJson from '../../../content/svo.json';
 import { EXAM_DAY, inExam } from '@/lib/exam/schedule';
 import type { Pos } from '@/lib/vocab/pos';
 
@@ -22,7 +20,7 @@ export type Phase = 0 | 1 | 2 | 3;
 
 export const PHASES: { id: Phase; name: string; short: string; from: string; to: string; goal: string }[] = [
   { id: 0, name: 'Khởi động', short: 'Khởi động', from: '2026-11-14', to: '2026-11-15', goal: 'Kiểm tra trình độ, làm quen lộ trình và sổ từ.' },
-  { id: 1, name: 'Giai đoạn 1 · Nền tảng', short: 'Nền tảng', from: '2026-11-16', to: '2027-01-10', goal: '16 chủ điểm ngữ pháp theo đúng thứ tự lỗi gốc → lỗi phức tạp, 15 từ mới mỗi ngày (từ 30/12), điểm ngữ pháp sai được lặp lại. Mục tiêu: viết câu đúng, hết lỗi số nhiều, chia động từ, trật tự từ.' },
+  { id: 1, name: 'Giai đoạn 1 · Nền tảng', short: 'Nền tảng', from: '2026-11-16', to: '2027-01-10', goal: 'Các cấu trúc ngữ pháp hay dùng trong IELTS (từ 02/01 theo bộ 20 cấu trúc mới), 15 từ mới mỗi ngày (từ 30/12), điểm ngữ pháp sai được lặp lại. Mục tiêu: viết câu đúng, hết lỗi số nhiều, chia động từ, trật tự từ.' },
   { id: 2, name: 'Giai đoạn 2 · Luyện tập', short: 'Luyện tập', from: '2027-01-11', to: '2027-03-07', goal: 'Mỗi ngày ôn thẻ từ và một bài ngữ pháp ngắn; thêm câu đục lỗ (T3), dạng từ (T4), Reading (T6), Ôn Writing (T7).' },
   { id: 3, name: 'Giai đoạn 3 · Thi thử', short: 'Thi thử', from: '2027-03-08', to: '2027-04-15', goal: 'Giữ nhịp mỗi ngày: ôn thẻ từ, bài ngữ pháp ngắn, thêm một việc Reading, Writing hoặc dạng từ.' },
 ];
@@ -82,18 +80,14 @@ export interface Task {
   detail: string;
   minutes: number;
   href?: string;
-  /** grammar topic id (grammar-* tasks) */
+  /** grammar topic id of the tasks before 12/12/2026 (their exercises were replaced on 02/01/2027; kept for the ticks) */
   topic?: string;
   /** index range [from, to) into NEW_WORDS (vocab-new) */
   words?: [number, number];
   /** vocab-active: topic id and index range [from, to) into that topic's words */
   active?: { topic: string; from: number; to: number; prompt: string };
-  /** grammar-fix: the error-correction items of the day, as (topic, index into that topic's list) */
-  fix?: { topic: string; idx: number }[];
   /** gapfill: a review-only day (weekend) or a study day with new sentences */
   gap?: { review: boolean };
-  /** grammar-svo: today's set (labelling) and the set reused for ordering + writing */
-  svo?: { set: number; prev: number };
   /** done only through the exercise itself (≥ 50 % first try, or the wrong sentences redone), not by ticking */
   gated?: boolean;
 }
@@ -115,6 +109,7 @@ export interface Week {
   start: string;
   title: string;
   focus: string;
+  /** the two grammar topics of a week of phase 1, as they were before 12/12/2026 */
   grammar?: [string, string];
   skill?: { id: string; name: string };
   frames?: string[];
@@ -168,38 +163,6 @@ export const activeTopicOfWeek = (n: number) => ACTIVE_TOPICS.find((t) => t.week
 const EXAMPLE_VI = exampleViJson as { passive: Record<string, string>; active: Record<string, string> };
 export const passiveExampleVi = (w: PlanWord) => (w.ex ? EXAMPLE_VI.passive[w.t] : undefined);
 export const activeExampleVi = (topic: string, w: ActiveWord) => EXAMPLE_VI.active[`${topic}:${w.t}`];
-
-/** Error-correction items per grammar topic (content/grammar-fix.json) and the S-V-O sets (content/svo.json). */
-const FIX_COUNT = Object.fromEntries(Object.entries((fixJson as { topics: Record<string, unknown[]> }).topics).map(([k, v]) => [k, v.length]));
-export const SVO_SETS = (svoJson as { sets: unknown[] }).sets.length;
-/** The n-th S-V-O task of the path: the sets in order, then the harder half again and again. */
-export const svoSetFor = (n: number) => (n < SVO_SETS ? n : SVO_SETS / 2 + ((n - SVO_SETS) % (SVO_SETS / 2)));
-
-/**
- * The error-correction items of one day: `own` items of the day's topic (a window that moves along the list on each
- * of its days) and `mixed` items from topics learned before, picked by the day so they change every day.
- */
-function pickFix(topic: string | undefined, k: number, earlier: string[], seed: number, own: number, mixed: number) {
-  const out: { topic: string; idx: number }[] = [];
-  const seen = new Set<string>();
-  const push = (t: string, idx: number) => {
-    const key = `${t}:${idx}`;
-    if (seen.has(key)) return false;
-    seen.add(key);
-    out.push({ topic: t, idx });
-    return true;
-  };
-  if (topic && FIX_COUNT[topic]) {
-    const n = FIX_COUNT[topic]!;
-    for (let j = 0; j < Math.min(own, n); j++) push(topic, (k * 4 + j) % n);
-  }
-  const pool = earlier.filter((t) => FIX_COUNT[t]);
-  for (let j = 0, tries = 0; pool.length && j < mixed && tries < 50; tries++) {
-    const t = pool[(seed * 5 + tries * 3) % pool.length]!;
-    if (push(t, (seed * 3 + tries * 7) % FIX_COUNT[t]!)) j++;
-  }
-  return out;
-}
 
 const SKILL = {
   distractor: { id: 'distractor', name: 'Bẫy trắc nghiệm (MCQ distractors)' },
@@ -279,10 +242,6 @@ export const WEEKS: Week[] = [
   { n: 22, phase: 3, start: '2027-04-12', title: 'Về đích', focus: 'Giảm tải, giữ phong độ. Không học thêm điều mới.', mock: { mon: { title: 'Cambridge 19 · Test 3 (Reading)' }, sat: '', essay: 'en-w-ielts-shopping' } },
 ];
 
-/** Phase 2 and 3: one foundation topic is revisited on Thursdays, in the order they were learned. */
-const REVIEW_ORDER = WEEKS.filter((w) => w.grammar).flatMap((w) => w.grammar!);
-const GRAMMAR_ORDER = REVIEW_ORDER;
-
 const DAY_MS = 86_400_000;
 export const toDate = (key: string) => new Date(`${key}T00:00:00`);
 export const dateKey = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
@@ -290,7 +249,6 @@ export const addDays = (key: string, n: number) => dateKey(new Date(toDate(key).
 export const daysBetween = (a: string, b: string) => Math.round((toDate(b).getTime() - toDate(a).getTime()) / DAY_MS);
 export const todayKey = () => dateKey(new Date());
 
-const grammarHref = (topic: string) => `/grammar/${topic}`;
 /** Daily multiple choice and TFNG start here; [grammar questions, word-form questions, TFNG passages] per phase (same as lib/daily). */
 const DAILY_FROM = '2026-11-19';
 const DAILY_AMOUNT: Record<1 | 2 | 3, [number, number, number]> = { 1: [10, 5, 1], 2: [15, 8, 2], 3: [20, 10, 3] };
@@ -331,7 +289,6 @@ export const shortReadingOf = (from: number, to: number) => SHORT_ITEMS.slice(fr
 function build(): Day[] {
   const days: Day[] = [];
   let cursor = 0;
-  let svoN = 0;
   let shortCursor = 0;
   const firstAdvanced = NEW_WORDS.findIndex((w) => w.topic.startsWith('Advanced U'));
   const total = daysBetween(START, TARGET);
@@ -396,31 +353,10 @@ function build(): Day[] {
         gated: true,
       });
     };
-    const grammarFix = (items: { topic: string; idx: number }[], topic?: string) => {
-      if (!items.length) return;
-      add('grammar-fix', {
-        title: `Sửa lỗi sai · ${items.length} câu`,
-        detail: 'Mỗi câu có một lỗi ngữ pháp người Việt hay mắc. Viết lại cả câu cho đúng rồi đọc giải thích. Cần đúng ngay lần đầu ≥ 50%; chưa đạt thì chỉ làm lại những câu sai.',
-        minutes: 15,
-        href: `/sua-loi/${date}`,
-        topic,
-        fix: items,
-        gated: true,
-      });
-    };
-    const grammarSvo = () => {
-      const set = svoSetFor(svoN);
-      const prev = svoN === 0 ? set : svoSetFor(svoN - 1);
-      svoN++;
-      add('grammar-svo', {
-        title: 'Câu chuẩn S-V-O · phân tích, xếp câu, viết câu',
-        detail: 'Gán nhãn S / V / O / C / A cho 6 câu, xếp lại 3 câu bị xáo trộn, rồi tự viết 3 câu từ tiếng Việt đúng trật tự S-V-O. Cần đúng ngay lần đầu ≥ 50%; chưa đạt thì chỉ làm lại những câu sai.',
-        minutes: 20,
-        href: `/cau-svo/${date}`,
-        svo: { set, prev },
-        gated: true,
-      });
-    };
+    // the two grammar exercises of before 05/12: replaced on 02/01/2027, so these tasks have no page any more, only their tick
+    const grammarFix = (n: number, topic?: string) =>
+      add('grammar-fix', { title: `Sửa lỗi sai · ${n} câu`, detail: 'Mỗi câu có một lỗi ngữ pháp người Việt hay mắc.', minutes: 15, topic, gated: true });
+    const grammarSvo = () => add('grammar-svo', { title: 'Câu chuẩn S-V-O · phân tích, xếp câu, viết câu', detail: 'Gán nhãn S / V / O / C / A, xếp câu, viết câu theo trật tự S-V-O.', minutes: 20, gated: true });
     const wordformWeek = () => {
       if (!WRITING_WEEK_NUMBERS.has(week.n)) return;
       add('wordform-week', {
@@ -535,8 +471,8 @@ function build(): Day[] {
         const [a, b] = week.grammar!;
         const topic = weekday <= 3 ? a : b;
         const step = ((weekday - 1) % 3) + 1;
-        if (step === 1) add('grammar-learn', { title: 'Ngữ pháp · lý thuyết + nhận diện', detail: 'Xem hình minh hoạ, công thức, lỗi hay gặp; làm 6 câu nhận diện. Cần đúng ngay lần đầu ít nhất 3/6 (≥ 50%); chưa đạt thì chỉ làm lại câu sai.', minutes: 20, href: grammarHref(topic), topic, gated: true });
-        if (step === 2) add('grammar-drill', { title: 'Ngữ pháp · dịch 8 câu Việt → Anh', detail: 'Cần đúng ngay lần đầu ít nhất 4/8 câu (≥ 50%); chưa đạt thì chỉ làm lại câu sai.', minutes: 20, href: grammarHref(topic), topic, gated: true });
+        if (step === 1) add('grammar-learn', { title: 'Ngữ pháp · lý thuyết + nhận diện', detail: 'Xem hình minh hoạ, công thức, lỗi hay gặp; làm 6 câu nhận diện. Cần đúng ngay lần đầu ít nhất 3/6 (≥ 50%); chưa đạt thì chỉ làm lại câu sai.', minutes: 20, topic, gated: true });
+        if (step === 2) add('grammar-drill', { title: 'Ngữ pháp · dịch 8 câu Việt → Anh', detail: 'Cần đúng ngay lần đầu ít nhất 4/8 câu (≥ 50%); chưa đạt thì chỉ làm lại câu sai.', minutes: 20, topic, gated: true });
       }
       // the sentences start the day after the first Advanced words were given
       if (cursor > firstAdvanced && shortCursor < SHORT_ITEMS.length) {
@@ -552,7 +488,6 @@ function build(): Day[] {
         title: `Trắc nghiệm ngữ pháp + word form · ${n[0] + n[1]} câu`,
         detail: `${n[0]} câu ngữ pháp (chủ điểm mới nhất + ôn chủ điểm cũ + câu từng sai) và ${n[1]} câu chọn dạng từ. Cần đúng ngay lần đầu ≥ 50%; chưa đạt thì chỉ làm lại câu sai.`,
         minutes: week.phase === 1 ? 10 : week.phase === 2 ? 15 : 20,
-        href: `/trac-nghiem/${date}`,
         gated: true,
       });
       // Before the gap-fill sentences (07/12) the daily sentences were the everyday-dialogue translation.
@@ -589,19 +524,16 @@ function build(): Day[] {
       const [a, b] = week.grammar!;
       const topic = weekday >= 1 && weekday <= 3 ? a : b;
       const step = weekday === 0 ? 0 : ((weekday - 1) % 3) + 1; // 1 learn · 2 drill · 3 own sentences
-      if (step === 1) add('grammar-learn', { title: 'Ngữ pháp · lý thuyết + nhận diện', detail: 'Xem hình minh hoạ, công thức, lỗi hay gặp; làm 6 câu nhận diện. Cần đúng ngay lần đầu ít nhất 3/6 (≥ 50%); chưa đạt thì chỉ làm lại câu sai.', minutes: 20, href: grammarHref(topic), topic, gated: true });
-      if (step === 2) add('grammar-drill', { title: 'Ngữ pháp · dịch 8 câu Việt → Anh', detail: 'Cần đúng ngay lần đầu ít nhất 4/8 câu (≥ 50%); chưa đạt thì chỉ làm lại câu sai.', minutes: 20, href: grammarHref(topic), topic, gated: true });
+      if (step === 1) add('grammar-learn', { title: 'Ngữ pháp · lý thuyết + nhận diện', detail: 'Xem hình minh hoạ, công thức, lỗi hay gặp; làm 6 câu nhận diện. Cần đúng ngay lần đầu ít nhất 3/6 (≥ 50%); chưa đạt thì chỉ làm lại câu sai.', minutes: 20, topic, gated: true });
+      if (step === 2) add('grammar-drill', { title: 'Ngữ pháp · dịch 8 câu Việt → Anh', detail: 'Cần đúng ngay lần đầu ít nhất 4/8 câu (≥ 50%); chưa đạt thì chỉ làm lại câu sai.', minutes: 20, topic, gated: true });
       if (step === 3) add('grammar-own', { title: 'Ngữ pháp · tự đặt 5 câu', detail: 'Viết 5 câu của riêng bạn dùng cấu trúc vừa học và từ vựng tuần này, ở "Viết tự do". Đọc lại, tự sửa từng câu theo phần "Lỗi hay gặp".', minutes: 15, href: '/writing', topic });
-      const earlier = GRAMMAR_ORDER.slice(0, GRAMMAR_ORDER.indexOf(topic));
       if (step) {
-        grammarFix(pickFix(topic, step - 1, earlier, i, earlier.length ? 6 : 8, 4), topic);
+        grammarFix(week.n === 1 && topic === a ? 8 : 10, topic);
         grammarSvo();
-      } else {
-        grammarFix([...pickFix(a, 2 + week.n, [], i, 5, 0), ...pickFix(b, 2 + week.n, [], i, 5, 0)]);
-      }
+      } else grammarFix(10);
       if (weekday === 0) {
         if (week.n === 8) add('retest', { title: 'Kiểm tra lại trình độ', detail: 'Cùng dạng bài ngày 14/11. So sánh để thấy tiến bộ trước khi sang giai đoạn Luyện tập.', minutes: 40, href: '/lo-trinh/kiem-tra' });
-        else add('week-review', { title: 'Ôn tập tuần', detail: 'Làm lại các câu dịch sai của 2 chủ điểm tuần này cho đến khi đúng hết.', minutes: 20, href: grammarHref(a), topic: a });
+        else add('week-review', { title: 'Ôn tập tuần', detail: 'Làm lại các câu dịch sai của 2 chủ điểm tuần này cho đến khi đúng hết.', minutes: 20, topic: a });
         writingWeek();
         review(15);
         if (week.n < 8) p3();
@@ -621,17 +553,12 @@ function build(): Day[] {
       // the week stops early for Tết (week 12): word forms and the paragraph move to Wednesday
       const short = Boolean(week.light?.length);
       const skill = week.skill;
-      const phase2Grammar = () => {
-        grammarFix(pickFix(undefined, 0, week.n >= 15 ? [...GRAMMAR_ORDER, 'trends'] : GRAMMAR_ORDER, i, 0, 8));
-        if (weekday % 2 === 1) grammarSvo();
-      };
       switch (weekday) {
         case 1:
           if (skill) add('reading-skill', { title: `Kỹ năng Reading · ${skill.name}`, detail: 'Đọc cách làm, làm hết các câu luyện nhanh có giải thích tiếng Việt.', minutes: 25, href: `/ielts/reading?skill=${skill.id}` });
           vocabNew();
           vocabActive();
           vocabTranslate();
-          phase2Grammar();
           review();
           break;
         case 2:
@@ -640,7 +567,6 @@ function build(): Day[] {
           vocabNew();
           vocabActive();
           vocabTranslate();
-          phase2Grammar();
           review();
           break;
         case 3:
@@ -652,28 +578,22 @@ function build(): Day[] {
             wordformWeek();
             writingWeek();
           }
-          phase2Grammar();
           review();
           break;
-        case 4: {
-          const topic = REVIEW_ORDER[(week.n - 9) * 2 % REVIEW_ORDER.length]!;
-          add('grammar-review', { title: 'Ôn lại một chủ điểm ngữ pháp', detail: 'Dịch lại 8 câu, mục tiêu đúng hết ngay lần đầu.', minutes: 15, href: grammarHref(topic), topic });
+        case 4:
           p3(skill ? `Áp dụng kỹ năng "${skill.name}".` : undefined);
           vocabNew();
           vocabActive();
           vocabTranslate();
           wordformWeek();
-          phase2Grammar();
           review();
           break;
-        }
         case 5:
           if (exam) add('writing-exam', { title: 'Writing Task 2 · viết đủ 40 phút', detail: 'Cùng đề với bài viết theo khung thứ Tư, lần này không gợi ý, hết giờ tự nộp. Sau đó so với bài mẫu và tự chấm theo 4 tiêu chí.', minutes: 45, href: `/writing/new/${exam}?exam=1` });
           else if (prompt) add('writing-guided', { title: `Writing Task 1 · ${FRAME_NAME[frame!]} thứ hai`, detail: 'Viết theo khung với đề thứ hai cùng dạng biểu đồ.', minutes: 30, href: `/writing/guided/${TASK1[frame!]![1] ?? TASK1[frame!]![0]}` });
           vocabNew();
           vocabActive();
           vocabTranslate();
-          phase2Grammar();
           review();
           break;
         case 6:
@@ -683,7 +603,6 @@ function build(): Day[] {
           vocabNew();
           vocabActive();
           vocabTranslate();
-          phase2Grammar();
           review();
           break;
         default:
@@ -745,7 +664,6 @@ function build(): Day[] {
         title: `Trắc nghiệm ngữ pháp + word form · ${n[0] + n[1]} câu`,
         detail: `${n[0]} câu ngữ pháp (chủ điểm mới nhất + ôn chủ điểm cũ + câu từng sai) và ${n[1]} câu chọn dạng từ. Cần đúng ngay lần đầu ≥ 50%; chưa đạt thì chỉ làm lại câu sai.`,
         minutes: week.phase === 1 ? 10 : week.phase === 2 ? 15 : 20,
-        href: `/trac-nghiem/${date}`,
         gated: true,
       });
       add('reading-tfng', {
@@ -818,13 +736,6 @@ export const activeWordsOf = (t: Task) => {
   return ACTIVE_TOPICS.find((x) => x.id === t.active!.topic)?.words.slice(t.active.from, t.active.to) ?? [];
 };
 export const activeTopicOf = (t: Task) => (t.active ? ACTIVE_TOPICS.find((x) => x.id === t.active!.topic) : undefined);
-
-/** All days in the order of the grammar sequence: topic n+1 opens only when topic n is passed. */
-export const GRAMMAR_SEQUENCE = REVIEW_ORDER;
-export const previousTopic = (topic: string) => {
-  const i = GRAMMAR_SEQUENCE.indexOf(topic);
-  return i > 0 ? GRAMMAR_SEQUENCE[i - 1] : undefined;
-};
 
 export const WEEKDAY_VI = ['CN', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7'];
 export const formatDay = (date: string) => {

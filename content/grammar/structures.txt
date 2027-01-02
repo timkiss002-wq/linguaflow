@@ -1,0 +1,974 @@
+// Ngữ pháp IELTS: 20 cấu trúc theo các bài ZIM dạy cho IELTS Writing và Speaking (link ở mỗi cấu trúc). Câu luyện do LinguaFlow soạn.
+// Sửa ở đây rồi chạy: node scripts/build-grammar.mjs
+// = nhóm | tên
+// # mã | tên | tên tiếng Anh | dùng ở đâu | tên bài ZIM | link
+// F công thức        X câu ví dụ | nghĩa | dùng ở đâu        L câu sai | câu đúng | vì sao
+// ## điểm | tên | quy tắc          (mỗi điểm có 3 thẻ câu C và 3 câu bắt lỗi E cho bài ngữ pháp mỗi ngày)
+// C tiếng Việt | câu tiếng Anh, phần cần học trong [ ] | lựa chọn sai      (thêm "|| câu khác" nếu có cách dịch khác cũng đúng)
+// E câu có đúng một lỗi, lỗi viết [sai>đúng] (nhiều cách sửa đúng: [sai>đúng 1/đúng 2])
+// Q câu hỏi ___ | đáp án đúng | sai | sai | sai | vì sao      (thứ tự A–D do script xáo)
+// R câu gốc | > chữ mở đầu (hoặc = TỪ PHẢI DÙNG) | câu viết lại || cách viết khác | vì sao
+
+= base | Nền câu
+# tenses | Các thì hay dùng | Tenses | Speaking, Task 1, Task 2 | Các cấu trúc câu trong IELTS Speaking, phần 1 | https://zim.vn/cac-cau-truc-cau-trong-ielts-speaking-phan-1
+F Hiện tại đơn: S + V(s/es) · do / does + S + V
+F Quá khứ đơn: S + V2 / V-ed · did + S + V
+F Hiện tại hoàn thành: S + have / has + V3 + since / for
+F Tương lai: S + will + V · S + be going to + V · S + be expected to + V
+X I usually take the bus because parking is expensive. | Tôi thường đi xe buýt vì đỗ xe tốn tiền. | Speaking Part 1
+X The number of visitors has doubled since 2015. | Số du khách đã tăng gấp đôi từ năm 2015. | Task 1
+X Online classes will become more common in the future. | Lớp học trực tuyến sẽ phổ biến hơn trong tương lai. | Task 2
+L I am agree with this view. | I agree with this view. | Agree là động từ thường, không đi với be.
+L I have visited Hue last year. | I visited Hue last year. | Có mốc last year thì dùng quá khứ đơn.
+L The population increased since 2010. | The population has increased since 2010. | Since + mốc thời gian đi với hiện tại hoàn thành.
+## now | Hiện tại đơn | Thói quen, sự thật và ý kiến dùng hiện tại đơn: I live, she works. Hỏi và phủ định mượn do / does, động từ về nguyên mẫu. Không nói I am agree.
+C Hầu hết mọi người đồng ý với ý kiến này. | Most people [agree] with this idea. | are agree || Most people agree with this opinion.
+C Trường học không mở cửa vào Chủ nhật. | The school [doesn't open] on Sundays. | doesn't opens || The school doesn't open on Sunday.
+C Bạn có thích sống ở thành phố không? | [Do you like] living in the city? | Are you like || Do you enjoy living in the city? || Do you like living in a city?
+E This course [help>helps] students write better essays.
+E My parents [doesn't>don't] use social media very often.
+E Many people [are prefer>prefer] to shop online.
+## past | Quá khứ đơn | Việc đã xong ở một thời điểm trong quá khứ (last year, in 2019, when I was a child) dùng V2 / V-ed. Sau did / didn't động từ về nguyên mẫu.
+C Năm 2019, công ty mở ba cửa hàng mới. | In 2019, the company [opened] three new shops. | has opened || The company opened three new shops in 2019.
+C Khi còn nhỏ, tôi không thích đọc sách. | When I was a child, I [didn't like] reading. | didn't liked || I didn't like reading when I was a child. || When I was a child, I didn't like reading books.
+C Giá nhà tăng mạnh vào năm ngoái. | House prices [rose] sharply last year. | rised || House prices increased sharply last year.
+E The government [spend>spent] two million dollars on the bridge in 2018.
+E Where did you [went>go] on your last holiday?
+E She [teached>taught] English in Hue before she moved to Hanoi.
+## perfect | Hiện tại hoàn thành | Việc bắt đầu trong quá khứ và còn liên quan đến hiện tại dùng have / has + V3: since + mốc, for + khoảng thời gian, ever, never, recently. Có mốc đã qua (yesterday, in 2019) thì dùng quá khứ đơn.
+C Tôi sống ở Hà Nội được mười năm rồi. | I [have lived] in Hanoi for ten years. | am living || I have been living in Hanoi for ten years.
+C Số người đi xe đạp đã tăng kể từ năm 2020. | The number of cyclists [has increased] since 2020. | increased || The number of cyclists has risen since 2020. || The number of cyclists has grown since 2020.
+C Tôi chưa bao giờ thử món Hàn Quốc. | I [have never tried] Korean food. | have never try || I have never eaten Korean food.
+E Technology [changed>has changed] the way we work since the 1990s.
+E I have known her [since>for] five years.
+E We have [went>been/gone] to Da Lat twice so far.
+## future | Nói về tương lai | Dự đoán dùng will + V; kế hoạch dùng be going to + V; dự báo trong bài viết dùng be expected to + V hoặc be likely to + V.
+C Dân số thành phố sẽ tăng nhanh. | The population of the city [will grow] quickly. | will grows || The city's population will grow quickly. || The population of the city will increase quickly.
+C Tôi dự định học thạc sĩ vào năm sau. | I [am going to do] a master's degree next year. | going to do || I am going to study for a master's degree next year.
+C Doanh số dự kiến đạt 5 triệu vào năm 2030. | Sales [are expected to reach] 5 million by 2030. | are expected reach || Sales are expected to reach 5 million in 2030.
+E Robots will [replacing>replace] some jobs in the next decade.
+E The number of electric cars is likely [rise>to rise] over the next ten years.
+E I'm sure this experience will [is>be] useful for my career.
+Q The proportion of people who work from home ___ steadily since 2015. | has risen | rose | rises | is rising | Since 2015 cần hiện tại hoàn thành. Chủ ngữ the proportion là số ít nên dùng has.
+Q In 2010, only 20% of households ___ a computer. | had | have | have had | has | In 2010 là mốc đã qua nên dùng quá khứ đơn.
+Q What do you usually do at the weekend? I ___ my grandparents. | visit | am visit | visiting | visited | Câu hỏi về thói quen (do you usually) thì trả lời bằng hiện tại đơn.
+Q Many experts believe that artificial intelligence ___ the job market over the next decade. | will change | changed | has changed | changing | Over the next decade chỉ tương lai.
+Q She ___ in London for three years, but she moved back to Vietnam in 2020. | lived | has lived | lives | is living | Việc sống ở London đã kết thúc (moved back in 2020) nên dùng quá khứ đơn, dù có for three years.
+Q How long ___ English? | have you been learning | are you learning | do you learn | did you learned | How long hỏi một việc kéo dài đến bây giờ nên dùng hiện tại hoàn thành (tiếp diễn).
+Q The figure for coffee ___ at 30% in 2005 and then fell slightly. | stood | stands | has stood | standing | Mốc 2005 và động từ fell cho biết cả câu ở quá khứ đơn.
+Q Internet use ___ common in rural areas until the early 2010s. | did not become | has not become | does not become | not became | Mốc until the early 2010s đã qua; phủ định quá khứ đơn là did not + nguyên mẫu.
+Q By 2040, the number of elderly people ___ to 30 million. | is expected to rise | expects to rise | is expecting rise | expected rise | Dự báo trong Task 1: be expected to + V. Con số không tự mong đợi nên phải dùng bị động.
+Q My hometown ___ a lot in recent years, with new roads and shopping centres everywhere. | has changed | changes | change | was changing | In recent years kéo dài đến hiện tại nên dùng hiện tại hoàn thành.
+R I started learning English eight years ago. | > I have | I have learned English for eight years. || I have been learning English for eight years. || I have learnt English for eight years. || I have studied English for eight years. || I have been studying English for eight years. | Started … ago (quá khứ đơn) đổi thành have + V3 + for + khoảng thời gian.
+R The last time I visited Hue was in 2019. | > I have not | I have not visited Hue since 2019. || I have not been to Hue since 2019. | The last time … was in 2019 nghĩa là từ 2019 đến nay chưa đến lại.
+R Experts predict that sales will double by 2030. | > Sales are | Sales are expected to double by 2030. || Sales are predicted to double by 2030. || Sales are likely to double by 2030. | Dự báo không cần nhắc đến experts: be expected / predicted to + V.
+R The number of tourists started to rise in 2015, and it is still rising. | > The number of tourists has | The number of tourists has risen since 2015. || The number of tourists has been rising since 2015. || The number of tourists has increased since 2015. || The number of tourists has been increasing since 2015. | Bắt đầu năm 2015 và còn tiếp diễn: has + V3 + since + mốc.
+
+# sv-agreement | Hòa hợp chủ ngữ và động từ | Subject–verb agreement | Writing, Speaking | Grammar and Vocabulary for IELTS Reading, Environmental issues | https://zim.vn/grammar-and-vocabulary-for-ielts-reading-level-1-unit-5-environmental-issues
+F Chủ ngữ số ít, danh từ không đếm được, V-ing + V(s/es), is, has
+F Chủ ngữ số nhiều + V nguyên mẫu, are, have
+F The number of + N số nhiều + V số ít · A number of + N số nhiều + V số nhiều
+F One of the + N số nhiều + V số ít
+X The number of international students has increased. | Số sinh viên quốc tế đã tăng. | Task 1
+X Reading before bed helps me relax. | Đọc sách trước khi ngủ giúp tôi thư giãn. | Speaking Part 1
+X People who live in big cities face higher costs. | Những người sống ở thành phố lớn phải chịu chi phí cao hơn. | Task 2
+L The price of houses are high. | The price of houses is high. | Chủ ngữ là the price, không phải houses.
+L Everyone have the right to education. | Everyone has the right to education. | Everyone đi với động từ số ít.
+L Playing sports make people healthier. | Playing sports makes people healthier. | V-ing làm chủ ngữ thì động từ chia số ít.
+## singular | Chủ ngữ số ít | He / she / it, everyone, each + N, danh từ không đếm được và V-ing làm chủ ngữ đều đi với động từ số ít: has, is, helps.
+C Mọi người đều có quyền được học. | Everyone [has] the right to education. | have || Everybody has the right to education.
+C Đi bộ mỗi ngày giúp giảm căng thẳng. | Walking every day [helps] to reduce stress. | help || Walking every day helps reduce stress.
+C Thông tin này rất hữu ích. | This information [is] very useful. | are
+E Each student [need>needs] a quiet place to study.
+E Air pollution [cause>causes] serious health problems.
+E Learning foreign languages [open>opens] up many opportunities.
+## head-noun | Tìm chủ ngữ thật | Động từ chia theo danh từ chính, không theo danh từ đứng sau of / in / with: The price of houses is… The number of… + số ít, a number of… + số nhiều, one of the… + số ít.
+C Chất lượng của các sản phẩm này rất tốt. | The quality of these products [is] very good. | are
+C Số lượng xe ô tô đã tăng. | The number of cars [has] increased. | have || The number of cars has risen.
+C Một trong những vấn đề lớn nhất là giao thông. | One of the biggest problems [is] traffic. | are
+E The effects of climate change [is>are] already visible.
+E A number of schools [has>have] introduced online classes.
+E The cost of living in big cities [have>has] risen sharply.
+## after-who | Động từ sau who / which | Trong mệnh đề quan hệ, động từ chia theo danh từ đứng trước who / which / that: people who live, a person who lives.
+C Những người hút thuốc có nguy cơ mắc bệnh cao hơn. | People who [smoke] have a higher risk of illness. | smokes || People who smoke have a higher risk of disease. || People who smoke are at a higher risk of illness.
+C Đây là một ứng dụng giúp người dùng học từ mới. | This is an app that [helps] users learn new words. | help || This is an app which helps users learn new words. || This is an app that helps users to learn new words.
+C Những thành phố có nhiều công viên thì đáng sống hơn. | Cities which [have] many parks are more pleasant to live in. | has || Cities that have many parks are more pleasant to live in.
+E Students who [works>work] part-time often feel tired.
+E I have a friend who [speak>speaks] four languages.
+E Companies that [offers>offer] flexible hours attract better staff.
+Q The proportion of women in senior positions ___ over the last ten years. | has grown | have grown | are growing | grow | Chủ ngữ chính là the proportion (số ít), không phải women hay positions.
+Q Neither the teachers nor the headmaster ___ with the new timetable. | agrees | agree | are agreeing | have agreed | Với neither … nor …, động từ chia theo danh từ gần nhất: the headmaster.
+Q A large number of tourists ___ the old town every weekend. | visit | visits | is visiting | has visited | A number of + danh từ số nhiều đi với động từ số nhiều.
+Q The equipment in these laboratories ___ out of date. | is | are | were | have been | Equipment không đếm được nên động từ chia số ít.
+Q Spending too much time on social media ___ young people's sleep. | affects | affect | are affecting | have affected | Chủ ngữ là cả cụm V-ing (Spending…), số ít.
+Q One of the main reasons for obesity ___ a lack of exercise. | is | are | have been | were | One of the + danh từ số nhiều đi với động từ số ít.
+Q Every employee and every manager ___ to attend the training. | has | have | are | were | Every đi với số ít, kể cả khi nối hai danh từ bằng and.
+Q The news about the new school ___ spread quickly. | has | have | are | were | News có -s nhưng là danh từ không đếm được, chia số ít.
+Q Children who ___ a second language at an early age often find it easier to learn a third. | learn | learns | is learning | has learned | Who thay cho children (số nhiều) nên động từ không thêm -s.
+Q Half of the students in the survey ___ public transport. | use | uses | is using | has used | Half of + danh từ: chia theo danh từ sau of. Students là số nhiều.
+R Houses in the city centre are very expensive. | > The price of houses | The price of houses in the city centre is very high. || The price of houses in the city centre is high. | Chủ ngữ mới là the price (số ít) nên dùng is; giá thì high, không dùng expensive.
+R More and more people are buying electric cars. | > The number of people | The number of people buying electric cars is increasing. || The number of people who buy electric cars is increasing. || The number of people who are buying electric cars is increasing. || The number of people buying electric cars is rising. || The number of people buying electric cars is growing. | The number of … đi với động từ số ít: is increasing.
+R It is good for your health to eat vegetables. | > Eating vegetables | Eating vegetables is good for your health. | V-ing làm chủ ngữ, động từ số ít is.
+R All the students have a laptop. | > Every student | Every student has a laptop. | All + số nhiều đổi thành every + danh từ số ít, have đổi thành has.
+
+# noun-phrases | Danh từ và mạo từ | Noun phrases and articles | Writing, Speaking | Understanding Grammar for IELTS: Write a sentence | https://zim.vn/sach/understanding-grammar-for-ielts-write-a-sentence
+F a / an + danh từ đếm được số ít, nhắc đến lần đầu
+F the + danh từ đã xác định, duy nhất, hoặc so sánh nhất
+F Không mạo từ + danh từ số nhiều hoặc không đếm được khi nói chung
+F mạo từ + tính từ + danh từ ghép + of / in + danh từ
+X Young people often underestimate the cost of living. | Người trẻ thường không lường hết chi phí sinh hoạt. | Task 2
+X There was a sharp rise in the price of fuel. | Giá nhiên liệu tăng mạnh. | Task 1
+X I live in a small flat near the city centre. | Tôi sống trong một căn hộ nhỏ gần trung tâm thành phố. | Speaking Part 1
+L She gave me an advice. | She gave me some advice. | Advice không đếm được nên không đi với a / an.
+L The technology plays a big role in the modern life. | Technology plays a big role in modern life. | Nói chung về danh từ không đếm được thì không dùng the.
+L He is engineer. | He is an engineer. | Nghề nghiệp ở số ít cần a / an.
+## countable | Đếm được và không đếm được | Sau many, several, a few dùng danh từ số nhiều. Information, advice, equipment, research, traffic, knowledge không thêm -s, không đi với a / an, và dùng much thay cho many.
+C Nhiều quốc gia đang đối mặt với vấn đề này. | Many [countries] are facing this problem. | country
+C Chính phủ nên cung cấp thêm thông tin về sức khỏe. | The government should provide more [information] about health. | informations || The government should provide more information on health.
+C Sáng sớm không có nhiều xe cộ trên đường. | There isn't [much] traffic early in the morning. | many
+E Several [study>studies] show that sleep improves memory.
+E The school bought new [equipments>equipment] last month.
+E Teachers can give students useful [advices>advice] about their future.
+## articles | a / an, the hay không dùng | Nhắc lần đầu và đếm được số ít: a / an. Đã xác định, duy nhất, so sánh nhất: the. Nói chung về danh từ số nhiều hoặc không đếm được: không dùng mạo từ.
+C Giáo dục đóng vai trò quan trọng trong xã hội. | Education plays [an important role] in society. | important role || Education plays an important part in society.
+C Internet đã thay đổi cách chúng ta giao tiếp. | [The Internet] has changed the way we communicate. | Internet || The Internet has changed how we communicate.
+C Đây là cách tốt nhất để học từ vựng. | This is [the best way] to learn vocabulary. | best way
+E My brother works as [engineer>an engineer] for a car company.
+E It took me [a>an] hour to find a parking space.
+E [A>The] Vietnamese government has invested in clean energy.
+## noun-order | Trật tự trong cụm danh từ | Tính từ đứng trước danh từ và không thêm -s: important decisions. Trong danh từ ghép, danh từ đứng trước thường ở số ít: job opportunities, a ten-year period.
+C Nhiều sinh viên cần một công việc bán thời gian. | Many students need a [part-time job]. | job part-time
+C Các vấn đề môi trường ảnh hưởng đến mọi người. | [Environmental problems] affect everyone. | Problems environmental || Environmental issues affect everyone.
+C Doanh số tăng gấp đôi trong khoảng thời gian mười năm. | Sales doubled over a [ten-year period]. | ten-years period || Sales doubled over a period of ten years.
+E This is a [decision important>important decision] for many families.
+E The survey included 500 [differents>different] people.
+E There are many [jobs opportunities>job opportunities] in big cities.
+Q The government should spend more money on ___. | public transport | the public transports | a public transport | public transports | Public transport không đếm được và đang nói chung nên không có mạo từ, không có -s.
+Q ___ is one of the most effective ways to reduce poverty. | Education | The education | An education | Educations | Nói về giáo dục nói chung thì không dùng mạo từ.
+Q She has ___ in teaching young children. | a lot of experience | a lot of experiences | many experience | an experience | Nghĩa kinh nghiệm làm việc thì experience không đếm được.
+Q Only ___ of the money was spent on equipment. | a small amount | a small number | few | many | Money không đếm được nên dùng amount; number, few và many đi với danh từ đếm được.
+Q He is ___ honest politician, so people trust him. | an | a | some | much | Chữ h trong honest không đọc; từ bắt đầu bằng âm nguyên âm nên dùng an.
+Q ___ number of cars in the city has doubled since 2010. | The | A | Some | Every | Động từ has (số ít) cho biết chủ ngữ là the number of (số lượng), không phải a number of (một số).
+Q Sales of ___ fell during the same period. | printed books | printed book | book printed | books print | Sau sales of là danh từ số nhiều nói chung; tính từ printed đứng trước danh từ.
+Q The chart shows how much ___ people in four countries ate in 2020. | fruit | fruits | a fruit | the fruits | How much đi với danh từ không đếm được: fruit.
+Q Many young people now live in ___ in the suburbs. | high-rise flats | high-rises flats | flats high-rise | high-rise flat | Từ đứng trước làm tính từ nên không thêm -s; danh từ chính flats ở số nhiều.
+Q There are ___ benefits of learning a musical instrument. | several | much | a little | every | Benefits là danh từ đếm được số nhiều nên dùng several.
+R She knows a lot about history. | > She has | She has a lot of knowledge about history. || She has a lot of knowledge of history. || She has a good knowledge of history. || She has a great knowledge of history. | Động từ know đổi thành danh từ không đếm được knowledge.
+R The project lasted ten years. | > It was a | It was a ten-year project. | Số + danh từ đứng trước danh từ khác: có gạch nối và ở số ít, ten-year.
+R There were very few cars on the road. | > There was very little | There was very little traffic on the road. | Few + danh từ đếm được đổi thành little + danh từ không đếm được traffic.
+R No city in the country is bigger than this one. | > This is the | This is the biggest city in the country. || This is the largest city in the country. | So sánh nhất luôn có the.
+
+# word-forms | Dạng từ và danh từ hóa | Word forms and nominalisation | Writing, Speaking | Danh từ hóa và ứng dụng trong IELTS Writing Task 2 | https://zim.vn/danh-tu-hoa-la-gi-va-ung-dung-trong-ielts-writing-task-2
+F tính từ + danh từ · động từ + trạng từ · trạng từ + tính từ
+F động từ → danh từ: develop → development, reduce → reduction
+F tính từ → danh từ: able → ability, aware → awareness
+F the + danh từ + of / in + danh từ: the growth of cities, a rise in prices
+X The rapid growth of cities has led to a shortage of housing. | Các thành phố phát triển nhanh đã dẫn đến thiếu nhà ở. | Task 2
+X Improvements in technology have made travel cheaper. | Công nghệ cải tiến đã làm việc đi lại rẻ hơn. | Task 2
+X Honestly, I find it incredibly relaxing. | Thật lòng, tôi thấy việc đó cực kỳ thư giãn. | Speaking Part 1
+L The economic of the country is strong. | The economy of the country is strong. | Giữa the và of cần danh từ.
+L Prices increased significant. | Prices increased significantly. | Bổ nghĩa cho động từ cần trạng từ.
+L Many people lack of confidence. | Many people lack confidence. | Lack là động từ thì không có of; danh từ mới có a lack of.
+## word-class | Chọn đúng từ loại | Sau mạo từ, tính từ sở hữu hoặc giới từ cần danh từ; trước danh từ và sau be cần tính từ: a successful career, the success of the plan.
+C Thành công của dự án phụ thuộc vào ngân sách. | The [success] of the project depends on the budget. | successful
+C Tập thể dục có lợi cho sức khỏe tinh thần. | Exercise is [beneficial] to mental health. | benefit || Exercise is good for mental health.
+C Nhiều bậc phụ huynh lo lắng về sự an toàn của con cái. | Many parents worry about their children's [safety]. | safe || Many parents are worried about their children's safety.
+E The [develop>development] of tourism creates new jobs.
+E Smoking is extremely [harm>harmful] to the lungs.
+E Young people need more [confident>confidence] when they speak in public.
+## nominal | Danh từ hóa | Biến động từ hoặc tính từ thành danh từ để câu gọn và trang trọng hơn: prices rose → the rise in prices; people are aware → people's awareness of.
+C Việc đóng cửa nhà máy khiến nhiều người mất việc. | The [closure] of the factory left many people unemployed. | close || The closure of the factory left many people without jobs.
+C Việc giá thuê nhà tăng gây khó khăn cho sinh viên. | The [rise in] rents causes problems for students. | rise of || The increase in rents causes problems for students.
+C Thiếu kinh nghiệm làm việc là một bất lợi. | A [lack of] work experience is a disadvantage. | lack || The lack of work experience is a disadvantage.
+E The [reduce>reduction] in class sizes improved exam results.
+E There has been a significant [improve>improvement] in public transport.
+E Their [decide>decision] to move abroad surprised everyone.
+## adverbs | Trạng từ: dạng và vị trí | Bổ nghĩa cho động từ hoặc tính từ thì dùng trạng từ: rise sharply, extremely useful. Trạng từ tần suất đứng trước động từ thường; cuối câu thì nơi chốn đứng trước thời gian.
+C Công nghệ đang phát triển nhanh chóng. | Technology is developing [rapidly]. | rapid || Technology is developing quickly. || Technology is developing fast.
+C Tôi thường làm việc ở nhà vào thứ Sáu. | I [usually work] at home on Fridays. | work usually || I usually work from home on Fridays. || I often work at home on Fridays.
+C Đây là một vấn đề cực kỳ nghiêm trọng. | This is an [extremely serious] problem. | extreme serious
+E The price of oil fell [sharp>sharply] in 2015.
+E Governments should [more invest>invest more] in education.
+E She speaks English very [good>well].
+Q The ___ of the Internet has changed the way people shop. | arrival | arrive | arrived | arriving at | Giữa the và of cần danh từ: arrival.
+Q Air travel has become ___ cheaper over the past decade. | considerably | considerable | consideration | consider | Bổ nghĩa cho tính từ so sánh cheaper cần trạng từ.
+Q The main cause of the problem is a ___ of affordable housing. | shortage | short | shorten | shortly | Sau a và trước of cần danh từ: a shortage of.
+Q Students should be encouraged to think ___. | critically | critical | criticism | critic | Bổ nghĩa cho động từ think cần trạng từ.
+Q Many people underestimate the ___ of regular exercise. | importance | important | importantly | most important | Giữa the và of cần danh từ: importance.
+Q The campaign was highly ___ in raising public awareness. | effective | effect | effectively | effectiveness | Sau was + trạng từ highly cần tính từ.
+Q There was a ___ decline in the number of smokers. | gradual | gradually | grade | graduation | Trước danh từ decline cần tính từ.
+Q ___, many species have already disappeared. | Unfortunately | Unfortunate | Fortune | Misfortune | Trạng từ đứng đầu câu, có dấu phẩy, bổ nghĩa cho cả câu.
+Q The government's ___ to the crisis was criticised. | response | respond | responsive | responsible | Sau sở hữu cách government's cần danh từ: response to.
+Q ___ of the risks makes people drive more slowly. | Awareness | Aware | Being aware that | The aware | Làm chủ ngữ của makes và đứng trước of cần danh từ: awareness of.
+R He was very confident, and this impressed the interviewers. | > His confidence | His confidence impressed the interviewers. | Tính từ confident đổi thành danh từ confidence làm chủ ngữ.
+R She decided to leave, and this surprised her parents. | > Her decision | Her decision to leave surprised her parents. | Decide to V đổi thành decision to V.
+R Many people are poor, and this can lead to crime. | > Poverty | Poverty can lead to crime. | Poor (tính từ) đổi thành poverty (danh từ không đếm được).
+R The test results improved significantly. | > There was a | There was a significant improvement in the test results. || There was a significant improvement in test results. | Động từ + trạng từ đổi thành tính từ + danh từ; sau improvement dùng in.
+
+# verb-complements | Động từ đi với to V hay V-ing | Verb complements | Writing, Speaking | Understanding Grammar for IELTS: Write a sentence | https://zim.vn/sach/understanding-grammar-for-ielts-write-a-sentence
+F decide / want / plan / afford / tend / refuse + to V
+F enjoy / avoid / consider / suggest / risk + V-ing
+F allow / encourage / enable / force + O + to V · make / let + O + V
+F giới từ + V-ing: instead of, by, without, succeed in, good at
+X Many families cannot afford to buy a house. | Nhiều gia đình không đủ tiền mua nhà. | Task 2
+X Parents should encourage their children to read. | Cha mẹ nên khuyến khích con đọc sách. | Task 2
+X I enjoy cooking, but I avoid frying food. | Tôi thích nấu ăn nhưng tránh chiên rán. | Speaking Part 1
+L I suggest to take the bus. | I suggest taking the bus. | Suggest + V-ing.
+L This allows people work from home. | This allows people to work from home. | Allow + người + to V.
+L She is good at solve problems. | She is good at solving problems. | Sau giới từ dùng V-ing.
+## to-v | Động từ + to V | Decide, want, plan, hope, afford, tend, refuse, agree, need + to + động từ nguyên mẫu. Phủ định: decide not to V.
+C Nhiều gia đình không đủ tiền mua nhà. | Many families cannot afford [to buy] a house. | buying
+C Công ty quyết định không tăng giá. | The company decided [not to raise] prices. | to not raising || The company decided not to increase prices. || The company decided not to raise its prices.
+C Người trẻ có xu hướng thường xuyên thay đổi công việc. | Young people tend [to change] jobs frequently. | changing || Young people tend to change jobs often.
+E More and more students want [study>to study] abroad.
+E The council refused [building>to build] a new car park.
+E We need [protect>to protect] the environment for future generations.
+## v-ing | Động từ + V-ing | Enjoy, avoid, consider, suggest, finish, mind, risk, spend time, it is worth + V-ing.
+C Bạn nên tránh ăn khuya. | You should avoid [eating] late at night. | to eat
+C Tôi đang cân nhắc học một ngôn ngữ mới. | I'm considering [learning] a new language. | to learn
+C Trẻ em dành quá nhiều thời gian chơi trò chơi điện tử. | Children spend too much time [playing] video games. | to play || Children spend too much time playing computer games.
+E Some experts suggest [to limit>limiting] screen time for teenagers.
+E Most people enjoy [to travel>travelling/traveling] with friends.
+E It is worth [to visit>visiting] the old quarter in the evening.
+## object-prep | allow sb to V, make sb V, giới từ + V-ing | Allow / encourage / enable + người + to V; make / let + người + V nguyên mẫu. Sau giới từ (by, instead of, without, in) dùng V-ing.
+C Công nghệ cho phép mọi người làm việc ở nhà. | Technology allows people [to work] from home. | working || Technology allows people to work at home.
+C Thay vì lái xe, tôi đi xe buýt. | Instead of [driving], I take the bus. | drive || I take the bus instead of driving.
+C Các kỳ thi khiến học sinh cảm thấy căng thẳng. | Exams make students [feel] stressed. | to feel
+E We can reduce pollution by [use>using] public transport.
+E Parents should encourage children [reading>to read] more books.
+E Uniforms make students [to feel>feel] equal.
+Q Schools should teach children how ___ their money. | to manage | managing | manage | managed | How + to V: cách làm gì.
+Q Working from home enables employees ___ a better work–life balance. | to achieve | achieving | achieve | achieved | Enable + người + to V.
+Q Many smokers find it hard to give up ___. | smoking | to smoke | smoke | smoked | Give up + V-ing.
+Q She admitted ___ the mistake. | making | to make | make | made | Admit + V-ing: thừa nhận đã làm gì.
+Q The new law has succeeded in ___ the number of accidents. | reducing | reduce | to reduce | reduced | Sau giới từ in dùng V-ing.
+Q I look forward to ___ from you. | hearing | hear | heard | be hearing | To trong look forward to là giới từ nên đi với V-ing.
+Q The manager let us ___ home early. | go | to go | going | went | Let + người + V nguyên mẫu, không có to.
+Q People are less likely ___ fast food if they learn to cook. | to eat | eating | eat | for eating | Be likely + to V.
+Q He stopped ___ because the doctor told him it was damaging his lungs. | smoking | to smoke | smoke | smoked | Stop + V-ing: bỏ hẳn. Stop to V: dừng lại để làm việc khác.
+Q Most teenagers would rather ___ online than talk on the phone. | chat | to chat | chatting | chatted | Would rather + V nguyên mẫu, không có to.
+R “You should take a short break,” the doctor said. | > The doctor suggested | The doctor suggested taking a short break. || The doctor suggested that I take a short break. || The doctor suggested that I should take a short break. || The doctor suggested I take a short break. | Suggest + V-ing, không có suggest sb to V.
+R With online courses, students can learn at their own pace. | > Online courses allow | Online courses allow students to learn at their own pace. | Allow + người + to V.
+R I could not sleep because of the noise. | > The noise prevented | The noise prevented me from sleeping. | Prevent + người + from + V-ing.
+R People use apps, so they save time. | > People save time by | People save time by using apps. | Sau giới từ by dùng V-ing để nói cách làm.
+
+# modals-hedging | Động từ khuyết thiếu và cách nói giảm | Modal verbs and hedging | Task 2, Speaking Part 3 | Các cấu trúc câu trong IELTS Speaking, phần 2 | https://zim.vn/cac-cau-truc-cau-trong-ielts-speaking-phan-2
+F can / could / may / might / should / must + V nguyên mẫu
+F should have + V3: đáng lẽ nên làm · must have + V3: chắc hẳn đã
+F Nói giảm: may / might / could + V · tend to + V · be likely to + V
+F It seems / appears that + S + V
+X Social media can affect teenagers' self-esteem. | Mạng xã hội có thể ảnh hưởng đến lòng tự trọng của thanh thiếu niên. | Task 2
+X Prices are likely to rise further. | Giá nhiều khả năng còn tăng nữa. | Task 1
+X I should have started revising earlier. | Đáng lẽ tôi nên ôn bài sớm hơn. | Speaking Part 2
+L Governments should to invest in schools. | Governments should invest in schools. | Sau động từ khuyết thiếu không có to.
+L Fast food makes people fat. | Eating too much fast food can make people gain weight. | Câu đầu khẳng định quá mạnh; thêm can, may hoặc tend to.
+L It maybe true. | It may be true. | May be là động từ; maybe là trạng từ, đứng đầu câu: Maybe it is true.
+## base | can / should / must + V | Sau động từ khuyết thiếu là động từ nguyên mẫu, không có to, không thêm -s. Mustn't là cấm, don't have to là không bắt buộc.
+C Chính phủ nên đầu tư nhiều hơn vào giáo dục. | The government [should invest] more in education. | should to invest || The government should invest more money in education. || Governments should invest more in education.
+C Bạn không bắt buộc phải mặc đồng phục. | You [don't have to] wear a uniform. | mustn't
+C Ai cũng có thể học một kỹ năng mới. | Anyone [can learn] a new skill. | can learns || Everyone can learn a new skill. || Anybody can learn a new skill.
+E Children must [to respect>respect] their teachers.
+E This policy could [helps>help] poor families.
+E The company must [paid>pay] higher wages to keep good staff.
+## hedge | Nói giảm mức chắc chắn | Trong Writing, tránh khẳng định tuyệt đối: dùng may / might / can / could + V, tend to + V, be likely to + V, hoặc some, many thay cho all.
+C Mạng xã hội có thể gây ra vấn đề về giấc ngủ. | Social media [may cause] sleep problems. | maybe cause || Social media can cause sleep problems. || Social media might cause sleep problems. || Social media could cause sleep problems.
+C Trẻ đọc nhiều thường viết tốt hơn. | Children who read a lot [tend to write] better. | tend write
+C Xu hướng này nhiều khả năng sẽ tiếp tục. | This trend [is likely to] continue. | is likely
+E Some jobs might [disappearing>disappear] because of automation.
+E It [maybe>may be] difficult for older people to use new technology.
+E People in cities tend [living>to live] faster lives.
+## should-have | should have + V3, must have + V3 | Nói về quá khứ: should have + V3 là đáng lẽ nên làm mà không làm; must have + V3 là chắc hẳn đã.
+C Đáng lẽ tôi nên đặt vé sớm hơn. | I [should have booked] the tickets earlier. | should booked || I should have booked tickets earlier. || I should have booked the ticket earlier.
+C Chắc hẳn cô ấy đã quên cuộc họp. | She [must have forgotten] the meeting. | must forgot || She must have forgotten about the meeting.
+C Đáng lẽ chính phủ nên hành động sớm hơn. | The government [should have acted] earlier. | should acted || The government should have acted sooner.
+E I shouldn't have [ate>eaten] so much before the exam.
+E You should [asked>have asked] for help earlier.
+E The streets are wet, so it must [rained>have rained] last night.
+Q Too much sugar ___ lead to serious health problems. | can | can to | cans | is can | Can + V nguyên mẫu; can không thêm -s và không đi với to.
+Q Employees at this company ___ wear a suit; casual clothes are fine. | don't have to | mustn't | must | shouldn't to | Quần áo thường cũng được nên đây là không bắt buộc, không phải cấm.
+Q If current trends continue, the figure ___ reach 50% by 2035. | could | can to | must to | would have | Could nêu một khả năng, hợp với dự báo trong Task 1.
+Q Which sentence is the best choice for an essay? | Teenagers who sleep badly tend to get lower marks. | All teenagers who sleep badly fail their exams. | Teenagers who sleep badly always get low marks. | Teenagers who sleep badly will definitely fail. | Tend to nói đúng mức: thường có xu hướng như vậy. All, always, definitely dễ bị bác bỏ.
+Q It ___ that fewer people are buying newspapers. | seems | is seeming | seems to | maybe | It seems that + mệnh đề: cách nói giảm mức chắc chắn.
+Q I missed the bus. I ___ home earlier. | should have left | should leave | must have left | should left | Việc đáng lẽ nên làm trong quá khứ: should have + V3.
+Q The lights are off and the door is locked. They ___ home already. | must have gone | should have gone | must go | can gone | Suy đoán chắc chắn về quá khứ: must have + V3.
+Q Online courses ___ be suitable for everyone, as some learners need direct support. | may not | maybe not | may not to | don't may | Phủ định của may là may not + V.
+Q ___ you speak a little more slowly, please? | Could | May | Should | Must | Yêu cầu lịch sự người khác làm gì: Could you…?
+Q Older people are ___ to have health problems than younger people. | more likely | more possible | most likely | much likely | Be more likely to V than: có nhiều khả năng hơn.
+R Perhaps this plan will not work. | > This plan may | This plan may not work. | Perhaps … will not đổi thành may not + V.
+R It was a mistake not to listen to my teacher. | > I should | I should have listened to my teacher. | Tiếc về việc đã không làm: should have + V3.
+R It is not necessary to buy a ticket in advance. | > You do not | You do not have to buy a ticket in advance. || You do not need to buy a ticket in advance. | Không cần thiết: do not have to, không dùng must not.
+R Young people usually spend more on clothes. | > Young people tend | Young people tend to spend more on clothes. | Usually + V đổi thành tend to + V.
+
+= complex | Câu ghép và câu phức
+# compound-linkers | Câu ghép và từ nối | Compound sentences and linking words | Task 2, Speaking | Cấu trúc câu phổ biến trong IELTS Writing Task 2 | https://zim.vn/cau-truc-cau-pho-bien-trong-ielts-writing-task-2
+F S + V, and / but / so / or + S + V
+F S + V. However, / Therefore, / In addition, + S + V
+F S + V; however, + S + V
+F For example, + S + V · such as + danh từ · This + danh từ + V
+X Buses are cheap, but they are often late. | Xe buýt rẻ nhưng hay trễ. | Speaking Part 1
+X Online shopping saves time. However, it can encourage people to overspend. | Mua sắm trực tuyến tiết kiệm thời gian. Tuy nhiên, nó có thể khiến người ta tiêu quá tay. | Task 2
+X Some skills, such as teamwork, are hard to learn alone. | Một số kỹ năng, như làm việc nhóm, khó tự học một mình. | Task 2
+L I like cooking, I cook every day. | I like cooking, so I cook every day. | Hai mệnh đề độc lập không nối bằng mỗi dấu phẩy.
+L He was tired, however he kept working. | He was tired. However, he kept working. | However là trạng từ, không nối hai mệnh đề như but.
+L I enjoy outdoor activities. Such as hiking. | I enjoy outdoor activities such as hiking. | Such as + danh từ không đứng thành một câu riêng.
+## fanboys | and, but, so, or | Nối hai mệnh đề độc lập bằng dấu phẩy + and / but / so / or. Không nối hai câu chỉ bằng dấu phẩy, và không dùng because … so cùng lúc.
+C Vé rẻ nên nhiều sinh viên đi xe buýt. | Tickets are cheap, [so] many students take the bus. | because || Tickets are cheap, so many students travel by bus.
+C Thành phố đẹp nhưng rất đông đúc. | The city is beautiful, [but] it is very crowded. | however || The city is beautiful but very crowded.
+C Bạn có thể đi tàu, hoặc bạn có thể thuê xe máy. | You can take the train, [or] you can rent a motorbike. | but || You can take the train, or you can hire a motorbike. || You can take the train or rent a motorbike.
+E Because it was raining, [so we>we] stayed at home.
+E The job is stressful, [so>but] it pays well.
+E I was tired, [because>so] I went to bed early.
+## however | However, Therefore, Moreover | However, therefore, moreover là trạng từ nối: đứng đầu câu mới (sau dấu chấm hoặc dấu chấm phẩy) và có dấu phẩy theo sau. Không dùng để nối hai câu bằng dấu phẩy.
+C Học trực tuyến rất tiện. Tuy nhiên, nó đòi hỏi tính kỷ luật. | Online learning is convenient. [However], it requires discipline. | Although || Online learning is very convenient. However, it requires discipline.
+C Nhiều người mất việc. Do đó, chính phủ đã hỗ trợ tài chính. | Many people lost their jobs. [Therefore], the government offered financial support. | Because || Many people lost their jobs. As a result, the government offered financial support.
+C Xe đạp rất rẻ. Hơn nữa, chúng không gây ô nhiễm. | Bicycles are cheap. [Moreover], they do not cause pollution. | Although || Bicycles are cheap. In addition, they do not cause pollution. || Bikes are cheap. Moreover, they do not cause pollution.
+E The hotel was expensive. [Although>However], the service was excellent.
+E The exam was difficult. [Because>Therefore/As a result], few students passed.
+E Fast food is cheap. [Moreover>However], it is often unhealthy.
+## example | For example, such as, this + danh từ | Such as + danh từ (không đứng đầu câu); For example, + cả mệnh đề. Dùng this / these + danh từ để nhắc lại ý vừa nêu: This problem…
+C Các môn thể thao như bơi lội tốt cho sức khỏe. | Sports [such as] swimming are good for your health. | for example || Sports like swimming are good for your health.
+C Nhiều nghề có thể biến mất. Ví dụ, máy móc có thể thay thế thu ngân. | Many jobs may disappear. [For example], machines could replace cashiers. | Such as || Many jobs may disappear. For instance, machines could replace cashiers. || Many jobs could disappear. For example, machines could replace cashiers.
+C Giá thuê nhà đang tăng. Vấn đề này ảnh hưởng đến sinh viên. | Rents are rising. [This problem] affects students. | These problem || Rents are increasing. This problem affects students.
+E Some countries, [such>such as] Japan, have a low birth rate.
+E Young people face many problems. [Such as>For example/For instance], they cannot find affordable homes.
+E Many species are losing their habitat. [This species>These species] need protection.
+Q The city has built new cycle lanes; ___, few people use them. | however | but | although | despite | Sau dấu chấm phẩy và trước dấu phẩy là trạng từ nối; ý sau trái với mong đợi nên dùng however.
+Q Some people work at home, ___ others prefer to go to the office. | but | however | despite | therefore | Nối hai mệnh đề bằng dấu phẩy cần liên từ: but.
+Q The factory created 500 jobs. ___, it polluted the local river. | However | Therefore | For example | Otherwise | Câu đầu là lợi ích, câu sau là tác hại: quan hệ đối lập.
+Q Which sentence is punctuated correctly? | The museum is free; therefore, it attracts many visitors. | The museum is free, therefore it attracts many visitors. | The museum is free therefore, it attracts many visitors. | The museum is free, therefore, it attracts many visitors. | Therefore đứng sau dấu chấm hoặc dấu chấm phẩy và có dấu phẩy theo sau.
+Q Regular exercise reduces stress. ___, it improves sleep. | In addition | However | Otherwise | Instead | Câu sau thêm một lợi ích cùng chiều.
+Q Governments must act now; ___, the situation will get worse. | otherwise | therefore | moreover | for example | Otherwise = nếu không thì.
+Q Many cities have introduced measures ___ congestion charges and car-free days. | such as | for example | as such | so as | Such as + danh từ để liệt kê ví dụ ngay trong câu.
+Q He did not have a degree, ___ he still got the job. | but | so | because | or | Hai ý trái ngược nhau nên dùng but.
+Q The price of fuel has doubled. ___, more people are using public transport. | As a result | Nevertheless | In contrast | For instance | Câu sau là hệ quả của câu trước.
+Q Some parents do not limit screen time. ___ can harm children's sleep. | This habit | These habit | This habits | It habit | This + danh từ số ít để nhắc lại ý vừa nêu.
+R Although the course is expensive, it is popular. | = HOWEVER | The course is expensive. However, it is popular. || The course is expensive; however, it is popular. | However đứng đầu câu mới, không nối hai mệnh đề bằng dấu phẩy.
+R Because the road was closed, we were late. | = SO | The road was closed, so we were late. | Dùng so thì bỏ because.
+R The flat is small. It is also expensive. | = IN ADDITION | The flat is small. In addition, it is expensive. || The flat is small. In addition, it is also expensive. || The flat is small; in addition, it is expensive. | In addition, + mệnh đề để thêm một ý cùng chiều.
+R Some sports are dangerous. Climbing is one of them. | = SUCH AS | Some sports, such as climbing, are dangerous. || Some sports such as climbing are dangerous. | Such as + danh từ đứng ngay sau danh từ được minh họa.
+
+# concession | Mệnh đề nhượng bộ và đối lập | Concession and contrast | Task 2, Task 1, Speaking | Những cấu trúc ngữ pháp ăn điểm trong IELTS Writing Task 2 | https://zim.vn/nhung-cau-truc-ngu-phap-an-diem-trong-ielts-writing-task-2
+F Although / Even though + S + V, S + V
+F Despite / In spite of + danh từ / V-ing, S + V
+F While / Whereas + S + V, S + V
+F S + V. Nevertheless, / Even so, + S + V
+X Although I enjoy city life, I miss the quiet of my hometown. | Dù thích cuộc sống thành phố, tôi vẫn nhớ sự yên tĩnh ở quê. | Speaking Part 1
+X Despite the high cost, many families choose private schools. | Bất chấp chi phí cao, nhiều gia đình vẫn chọn trường tư. | Task 2
+X While oil use fell, gas consumption rose. | Trong khi lượng dầu dùng giảm, lượng khí đốt tiêu thụ lại tăng. | Task 1
+L Despite the weather was bad, we went out. | Despite the bad weather, we went out. | Sau despite là danh từ hoặc V-ing, không phải mệnh đề.
+L Although he is rich but he is unhappy. | Although he is rich, he is unhappy. | Đã có although thì bỏ but.
+L Despite of the cost, they agreed. | Despite the cost, they agreed. | Chỉ in spite of mới có of.
+## although | Although / Even though + mệnh đề | Although, though, even though + chủ ngữ + động từ. Không thêm but ở mệnh đề sau.
+C Mặc dù công việc khó, tôi vẫn thích nó. | [Although] the job is difficult, I enjoy it. | Despite || Although the job is difficult, I like it. || Although the job is hard, I enjoy it. || Even though the job is difficult, I enjoy it.
+C Mặc dù học chăm chỉ, anh ấy vẫn trượt. | Although he studied hard, [he failed]. | but he failed || He failed although he studied hard.
+C Mặc dù giá tăng, nhu cầu vẫn cao. | Even though prices [rose], demand remained high. | rising || Although prices rose, demand remained high. || Even though prices increased, demand remained high.
+E [Despite>Although/Though/Even though] the film was long, I enjoyed every minute.
+E Although it was raining, [but we>we] went for a walk.
+E Even though [living>she lives] near the school, she is often late.
+## despite | Despite / In spite of + danh từ, V-ing | Despite và in spite of đi với danh từ hoặc V-ing, không đi với mệnh đề. Không có despite of.
+C Mặc dù trời mưa to, trận đấu vẫn tiếp tục. | [Despite] the heavy rain, the match continued. | Although || In spite of the heavy rain, the match continued.
+C Dù có ít kinh nghiệm, cô ấy vẫn được nhận. | Despite [having] little experience, she got the job. | have || In spite of having little experience, she got the job.
+C Bất chấp chi phí cao, du học vẫn phổ biến. | In spite of [the high cost], studying abroad is still popular. | the cost is high || Despite the high cost, studying abroad is still popular.
+E [Despite of>Despite/In spite of] the danger, many people climb this mountain.
+E Despite [he was>being] tired, he finished the race.
+E In spite [the noise>of the noise], she fell asleep quickly.
+## while | While / Whereas | While và whereas đặt hai ý đối lập cạnh nhau trong một câu, không dùng thêm but. Rất hay dùng để so sánh hai nhóm số liệu trong Task 1.
+C Một số người thích đọc sách, trong khi người khác thích xem phim. | Some people like reading, [while others] prefer watching films. | while but others || Some people like reading, whereas others prefer watching films. || Some people like reading, while others like watching films.
+C Trong khi doanh số trà giảm, doanh số cà phê tăng. | [While] tea sales fell, coffee sales rose. | Despite || While sales of tea fell, sales of coffee rose. || Whereas tea sales fell, coffee sales rose. || While tea sales fell, coffee sales increased.
+C Nam giới thích bóng đá, trong khi nữ giới thích bơi lội. | Men preferred football, [whereas] women preferred swimming. | despite || Men preferred football, while women preferred swimming.
+E City life is exciting, while [but country>country] life is peaceful.
+E [During>While/Whereas] some parents are strict, others give their children a lot of freedom.
+E The figure for men rose, [despite>while/whereas] the figure for women fell.
+Q ___ the high salary, few people want to do the job. | Despite | Although | Even though | However | Sau chỗ trống là cụm danh từ the high salary nên dùng despite.
+Q ___ he is only ten, he can speak three languages. | Although | Despite | In spite of | However | Sau chỗ trống là mệnh đề he is only ten nên dùng although.
+Q Exports increased by 10%, ___ imports remained the same. | while | despite | in spite of | because of | Đặt hai số liệu trái chiều cạnh nhau, theo sau là mệnh đề: while.
+Q In spite of ___ hard, he did not pass the test. | studying | he studied | study | studied | In spite of + V-ing.
+Q She enjoys her work ___ the long hours. | in spite of | although | even though | while | The long hours là cụm danh từ.
+Q Which sentence is correct? | Although the plan is expensive, it could save money in the long term. | Although the plan is expensive, but it could save money in the long term. | Despite the plan is expensive, it could save money in the long term. | Although the plan expensive, it could save money in the long term. | Although + mệnh đề đủ chủ ngữ và động từ, không thêm but.
+Q The south is warm all year round, ___ the north has cold winters. | whereas | despite | nevertheless | in spite of | Whereas nối hai mệnh đề đối lập bằng dấu phẩy; nevertheless phải đứng đầu câu mới.
+Q ___ being the oldest person in the team, she was the fastest runner. | Despite | Even though | However | Whereas | Trước V-ing (being) dùng despite.
+Q The advertisement was popular. ___, sales did not increase. | Nevertheless | Despite | Although | Whereas | Đứng đầu câu mới, có dấu phẩy theo sau: nevertheless.
+Q ___ that the project was risky, investors supported it. | Despite the fact | Although the fact | Despite | In spite | Muốn dùng despite với mệnh đề thì viết despite the fact that.
+R He was ill, but he went to work. | = ALTHOUGH | Although he was ill, he went to work. || He went to work although he was ill. | Dùng although thì bỏ but.
+R Although the traffic was heavy, we arrived on time. | = DESPITE | Despite the heavy traffic, we arrived on time. || We arrived on time despite the heavy traffic. || Despite the traffic being heavy, we arrived on time. | Mệnh đề the traffic was heavy rút thành cụm danh từ the heavy traffic.
+R Although she felt nervous, she gave a good speech. | = DESPITE | Despite feeling nervous, she gave a good speech. || She gave a good speech despite feeling nervous. | Hai vế cùng chủ ngữ: despite + V-ing.
+R Young people watch videos online. Older people prefer television. | = WHILE | While young people watch videos online, older people prefer television. || Young people watch videos online, while older people prefer television. | While đặt hai nhóm đối lập vào một câu.
+
+# purpose-result | Nguyên nhân, mục đích và kết quả | Reason, purpose and result | Task 2, Speaking | Cấu trúc câu, mệnh đề chỉ mục đích trong IELTS Writing Task 2 | https://zim.vn/cau-truc-cau-menh-de-chi-muc-dich-trong-ielts-writing-task-2
+F because + S + V · because of / due to + danh từ
+F to / in order to / so as to + V · in order not to + V
+F so that + S + can / could / will + V
+F so + tính từ + that · such + (a / an) + tính từ + danh từ + that
+F too + tính từ + to V · tính từ + enough + to V
+X Governments should tax sugary drinks in order to reduce obesity. | Chính phủ nên đánh thuế đồ uống có đường để giảm béo phì. | Task 2
+X Schools should offer free meals so that every child can concentrate. | Trường học nên có bữa ăn miễn phí để em nào cũng tập trung được. | Task 2
+X The queue was so long that we went somewhere else. | Hàng dài đến nỗi chúng tôi đi chỗ khác. | Speaking Part 2
+L Because of the rent is high, many people move out. | Because the rent is high, many people move out. | Because of + danh từ; có động từ thì dùng because.
+L I study hard for get a good job. | I study hard to get a good job. | Chỉ mục đích dùng to + V, không dùng for + V.
+L It was so noise that I could not sleep. | It was so noisy that I could not sleep. | So + tính từ + that.
+## because | because hay because of | Because + chủ ngữ + động từ. Because of, due to, as a result of + danh từ hoặc V-ing.
+C Chuyến bay bị hoãn vì bão. | The flight was delayed [because of] the storm. | because || The flight was delayed due to the storm.
+C Nhiều người chuyển đến thành phố vì ở đó có nhiều việc làm hơn. | Many people move to cities [because] there are more jobs there. | because of || Many people move to the city because there are more jobs there.
+C Nhiều loài đang biến mất do ô nhiễm. | Many species are disappearing [due to] pollution. | due || Many species are disappearing because of pollution.
+E The roads were empty [because>because of/due to] the holiday.
+E She left the company [because of>because] she wanted to travel.
+E Due to [the price is high>the high price], few people bought the phone.
+## purpose | to V, in order to, so that | Nói mục đích: to / in order to / so as to + V; so that + chủ ngữ + can / could + V. Không dùng for + V.
+C Nhiều người học tiếng Anh để có việc tốt hơn. | Many people learn English [to get] a better job. | for get || Many people learn English in order to get a better job. || Many people learn English to find a better job.
+C Tôi ghi chép để có thể nhớ bài tốt hơn. | I take notes [so that] I can remember the lesson better. | in order to || I take notes so that I can remember lessons better.
+C Chúng ta nên tái chế để không lãng phí tài nguyên. | We should recycle in order [not to waste] resources. | to not wasting || We should recycle so as not to waste resources.
+E She moved to the city [for finding>to find] work.
+E The teacher spoke slowly [in order to>so that] everyone could understand.
+E He saved money so that he could [bought>buy] a car.
+## result | so … that, such … that, too, enough | So + tính từ + that; such + (a / an) + tính từ + danh từ + that; too + tính từ + to V; tính từ + enough + to V.
+C Bộ phim chán đến nỗi tôi ngủ quên. | The film was [so boring] that I fell asleep. | such boring || The movie was so boring that I fell asleep.
+C Hôm đó nóng đến nỗi chúng tôi ở trong nhà. | It was [such a hot day] that we stayed indoors. | so a hot day || It was so hot that we stayed indoors. || It was such a hot day that we stayed inside.
+C Cậu ấy chưa đủ tuổi để lái xe. | He is not [old enough] to drive. | enough old
+E The box was [so heavy>too heavy] for me to lift.
+E The lecture was [such>so] interesting that nobody looked at their phone.
+E Some families are not [enough rich>rich enough] to send their children abroad.
+Q The government raised taxes ___ build more hospitals. | in order to | so that | because | for | In order to + V nguyên mẫu để nói mục đích.
+Q Many shops closed ___ a lack of customers. | due to | because | so that | in order to | Sau chỗ trống là cụm danh từ a lack of customers.
+Q The instructions were ___ confusing that nobody could follow them. | so | such | too | very | So + tính từ + that: đến nỗi.
+Q Parents should talk to their children ___ they feel understood. | so that | in order to | because of | so as to | Sau chỗ trống là mệnh đề they feel understood: so that.
+Q It was ___ that we decided to stay another week. | such a beautiful place | so beautiful place | such beautiful place | a such beautiful place | Such + a + tính từ + danh từ đếm được số ít + that.
+Q She whispered so as ___ the baby. | not to wake | to not waking | don't wake | not wake | So as not to + V: để không làm gì.
+Q The water is not clean ___ to drink. | enough | too | so | such | Enough đứng sau tính từ: clean enough to drink.
+Q ___ of rising sea levels, some villages have had to move. | Because | Due | So that | Although | Because of + cụm danh từ. Due đi với to, không đi với of.
+Q The suitcase was ___ heavy for her to carry. | too | so | such | enough | Too + tính từ + for sb + to V: quá … nên không thể.
+Q He studies at the library ___ to avoid distractions at home. | in order | so that | because | for | In order to + V.
+R The soup was too hot for me to drink. | = SO … THAT | The soup was so hot that I could not drink it. | So + tính từ + that + mệnh đề phủ định; mệnh đề sau that cần đủ tân ngữ it.
+R She wanted to improve her English, so she joined a club. | = IN ORDER TO | She joined a club in order to improve her English. || In order to improve her English, she joined a club. | In order to + V nói mục đích.
+R We cancelled the trip because the weather was bad. | = BECAUSE OF | We cancelled the trip because of the bad weather. || Because of the bad weather, we cancelled the trip. || We cancelled the trip because of bad weather. | The weather was bad rút thành the bad weather.
+R He is too young to vote. | = ENOUGH | He is not old enough to vote. || He isn't old enough to vote. | Too young đổi thành not old enough: enough đứng sau tính từ.
+
+# conditional-clauses | Câu điều kiện | Conditionals | Task 2, Speaking | Các cấu trúc câu trong IELTS Speaking, phần 1 | https://zim.vn/cac-cau-truc-cau-trong-ielts-speaking-phan-1
+F Loại 0, 1: If + hiện tại đơn, S + will / can / may + V
+F Loại 2: If + quá khứ đơn, S + would / could + V
+F Loại 3: If + had + V3, S + would / could have + V3
+F Unless + hiện tại đơn (= if … not) · as long as / provided that + hiện tại đơn
+X If more people use public transport, the air will become cleaner. | Nếu nhiều người đi phương tiện công cộng hơn, không khí sẽ sạch hơn. | Task 2
+X If I had more free time, I would learn to play the piano. | Nếu có nhiều thời gian rảnh hơn, tôi sẽ học đàn piano. | Speaking Part 1
+X If the city had planned better, the floods would have been less serious. | Nếu thành phố quy hoạch tốt hơn, lũ lụt đã không nghiêm trọng như vậy. | Task 2
+L If I will have time, I will call you. | If I have time, I will call you. | Không dùng will sau if ở loại 1.
+L If I would be rich, I would travel. | If I were rich, I would travel. | Không dùng would sau if ở loại 2.
+L Unless you don't hurry, you will be late. | Unless you hurry, you will be late. | Unless đã mang nghĩa phủ định.
+## type-1 | Loại 1: có thể xảy ra | If / when / as soon as + hiện tại đơn, mệnh đề chính dùng will / can / may + V. Không dùng will sau if và when.
+C Nếu chính phủ tăng thuế, giá sẽ tăng. | If the government [raises] taxes, prices will go up. | will raise || If the government raises taxes, prices will rise. || If the government increases taxes, prices will go up. || If the government raises taxes, prices will increase.
+C Nếu chúng ta không hành động, tình hình sẽ xấu đi. | If we do not act, the situation [will get] worse. | would got || If we do not act, the situation will become worse.
+C Khi tốt nghiệp, tôi sẽ tìm việc ở nước ngoài. | When I [graduate], I will look for a job abroad. | will graduate || When I graduate, I will find a job abroad.
+E If children [will read>read] every day, their vocabulary will improve.
+E If the bus is late, we [took>will take/can take] a taxi.
+E I'll send you the photos as soon as I [will get>get] home.
+## type-2 | Loại 2: giả định ở hiện tại | If + quá khứ đơn (were cho mọi ngôi), mệnh đề chính dùng would / could + V: If I were a politician, I would…
+C Nếu tôi là thị trưởng, tôi sẽ xây thêm công viên. | If I [were] the mayor, I would build more parks. | am || If I was the mayor, I would build more parks.
+C Nếu mọi người lái xe ít hơn, không khí sẽ sạch hơn. | If people drove less, the air [would be] cleaner. | will be
+C Nếu có nhiều tiền hơn, tôi sẽ đi vòng quanh thế giới. | If I [had] more money, I would travel around the world. | would have || If I had more money, I would travel round the world.
+E If public transport [would be>were/was] free, more people would use it.
+E If I lived near the sea, I [will swim>would swim/could swim] every day.
+E What would you do if you [win>won] a large amount of money?
+## type-3 | Loại 3: trái với quá khứ | If + had + V3, mệnh đề chính dùng would have / could have + V3. Kết quả ở hiện tại thì dùng would + V.
+C Nếu biết trước, tôi đã mang ô. | If I [had known], I would have brought an umbrella. | knew || If I had known, I would have taken an umbrella.
+C Nếu đi sớm hơn, chúng tôi đã không lỡ tàu. | If we had left earlier, we [would not have missed] the train. | would not miss
+C Nếu hồi đó học chăm hơn, bây giờ cô ấy đã là bác sĩ. | If she had studied harder, she [would be] a doctor now. | would have been
+E If they [planned>had planned] better, the project would have succeeded.
+E If I had seen the message, I would [reply>have replied] immediately.
+E The crisis would not have happened if the bank [has>had] acted earlier.
+## unless | unless, as long as, provided that | Unless nghĩa là nếu không, nên mệnh đề sau nó ở thể khẳng định. As long as, provided that (miễn là) + hiện tại đơn, không dùng will.
+C Bạn sẽ không tiến bộ trừ khi luyện tập thường xuyên. | You won't improve unless you [practise] regularly. | don't practise || You won't improve unless you practice regularly.
+C Bạn có thể ở lại miễn là bạn giữ yên lặng. | You can stay [as long as] you keep quiet. | unless || You can stay provided that you keep quiet.
+C Thành phố sẽ phát triển miễn là chính quyền đầu tư đúng chỗ. | The city will grow provided that the council [invests] wisely. | will invest || The city will grow as long as the council invests wisely.
+E Unless the law [doesn't change>changes], nothing will improve.
+E You can borrow my bike provided that you [will return>return] it tonight.
+E [If>Unless] you hurry, you will miss the last train.
+Q If more people ___ from home, there would be less traffic. | worked | work | will work | would work | Mệnh đề chính có would be nên đây là loại 2: if + quá khứ đơn.
+Q If the temperature ___ by two degrees, many glaciers will melt. | rises | will rise | rose | would rise | Mệnh đề chính có will melt nên đây là loại 1: if + hiện tại đơn.
+Q If he had taken the doctor's advice, he ___ so ill now. | would not be | will not be | would not have been | is not | Điều kiện ở quá khứ, kết quả ở hiện tại (now): would + V.
+Q ___ you book early, you will have to pay more. | Unless | If | Provided that | As long as | Không đặt sớm thì phải trả nhiều hơn: unless = if … not.
+Q If I ___ a politician, I would make university education free. | were | am | would be | will be | Giả định không có thật ở hiện tại: were cho mọi ngôi.
+Q The company would have survived if it ___ in new technology. | had invested | invested | would invest | has invested | Would have + V3 đi với if + had + V3.
+Q Tourism can benefit local people ___ it is managed carefully. | provided that | unless | in case of | despite | Provided that = với điều kiện là.
+Q You can use my laptop ___ you don't change the settings. | as long as | unless | otherwise | despite | As long as = miễn là.
+Q What ___ if the Internet stopped working for a week? | would happen | will happen | would have happened | happens | If + stopped (quá khứ đơn) đi với would + V.
+Q If water ___ to 100°C, it boils. | is heated | will be heated | was heated | would be heated | Sự thật luôn đúng (loại 0): cả hai vế dùng hiện tại đơn.
+R I don't have a car, so I take the bus. | = IF | If I had a car, I would not take the bus. || I would not take the bus if I had a car. | Trái với hiện tại: loại 2, và đổi chiều phủ định.
+R He did not check the map, so he got lost. | = IF | If he had checked the map, he would not have got lost. || If he had checked the map, he would not have gotten lost. || He would not have got lost if he had checked the map. | Trái với quá khứ: loại 3.
+R You will not pass if you do not revise. | = UNLESS | You will not pass unless you revise. || Unless you revise, you will not pass. | If … not đổi thành unless + khẳng định.
+R You can go out, but you must be home by ten. | = AS LONG AS | You can go out as long as you are home by ten. || As long as you are home by ten, you can go out. | As long as + hiện tại đơn: miễn là.
+
+# relative-clauses | Mệnh đề quan hệ | Relative clauses | Writing, Speaking | Ứng dụng câu phức trong IELTS Writing Task 2 | https://zim.vn/ung-dung-cau-phuc-de-cai-thien-chat-luong-cau-van-trong-ielts-writing-task-2
+F N (người) + who / that + V · N (vật) + which / that + V
+F N (nơi chốn) + where + S + V · N + whose + danh từ + V
+F Cả mệnh đề, which + V: nhận xét ý vừa nói
+F Rút gọn: N + V-ing (chủ động) · N + V3 (bị động)
+X I have a friend who lives in Canada. | Tôi có một người bạn sống ở Canada. | Speaking Part 1
+X The train was delayed for two hours, which was really annoying. | Tàu trễ hai tiếng, điều này thật bực mình. | Speaking Part 2
+X People living in rural areas have fewer job opportunities. | Người sống ở nông thôn có ít cơ hội việc làm hơn. | Task 2
+L The man which called you is my uncle. | The man who called you is my uncle. | Who cho người, which cho vật.
+L This is the book that I bought it yesterday. | This is the book that I bought yesterday. | That đã thay cho the book nên không lặp lại it.
+L People live in cities are often stressed. | People living in cities are often stressed. | Câu có hai động từ chính; thêm who hoặc rút gọn thành V-ing.
+## who-which | who, which, where, whose | Who cho người, which cho vật, where cho nơi chốn (theo sau là mệnh đề đủ), whose chỉ sở hữu.
+C Tôi có một người bạn làm bác sĩ. | I have a friend [who works] as a doctor. | which works || I have a friend who is a doctor.
+C Đây là thị trấn nơi tôi lớn lên. | This is the town [where] I grew up. | which || This is the town in which I grew up.
+C Những học sinh có bố mẹ hay đọc sách thường đọc tốt hơn. | Students [whose] parents read often are usually better readers. | who || Students whose parents often read are usually better readers.
+E Technology [who>which/that] saves time is always popular.
+E The village [which>where] my grandparents live is very quiet.
+E Companies [who's>whose] workers are happy make more money.
+## no-repeat | Không lặp lại chủ ngữ, tân ngữ | Who / which / that đã thay cho danh từ nên không viết thêm it, he, them trong mệnh đề. Câu vẫn phải có động từ chính.
+C Bộ phim tôi xem tối qua rất hay. | The film [I watched] last night was great. | I watched it || The film that I watched last night was great. || The film which I watched last night was great. || The movie I watched last night was great.
+C Những người tập thể dục thường xuyên ngủ ngon hơn. | People who exercise regularly [sleep] better. | they sleep
+C Người phụ nữ dạy tôi tiếng Anh đến từ Úc. | The woman [who taught] me English is from Australia. | who she taught || The woman that taught me English is from Australia. || The woman who taught me English comes from Australia.
+E The phone that I bought [it last>last] week is broken.
+E The city where I was born [it is>is] famous for its food.
+E There are many people [want>who want/that want/wanting] to work abroad.
+## reduced | Rút gọn, và which cho cả câu | Bỏ who / which + be: dùng V-ing khi chủ động, V3 khi bị động. Dấu phẩy + which nhận xét cả ý đứng trước.
+C Người sống ở vùng nông thôn cần dịch vụ y tế tốt hơn. | People [living] in rural areas need better health services. | live || People who live in rural areas need better health services.
+C Sản phẩm làm ở Việt Nam ngày càng phổ biến. | Products [made] in Vietnam are becoming more popular. | making || Products which are made in Vietnam are becoming more popular. || Products that are made in Vietnam are becoming more popular.
+C Cô ấy thi đỗ, điều này làm bố mẹ rất vui. | She passed the exam, [which made] her parents very happy. | that made
+E Students [study>studying/who study] abroad learn to be independent.
+E The energy [using>used] in homes has doubled since 1990.
+E He forgot my birthday, [what>which] made me sad.
+Q The chart shows the percentage of adults ___ smoked between 1990 and 2010. | who | which | whose | whom | Thay cho người (adults) và làm chủ ngữ của smoked.
+Q The town ___ I grew up has changed a lot. | where | which | that | who | Sau chỗ trống là mệnh đề đủ (I grew up) và danh từ chỉ nơi chốn.
+Q Scientists have discovered a plant ___ leaves can be used to treat burns. | whose | which | that | who's | Lá của cái cây: chỉ sở hữu dùng whose.
+Q People ___ in noisy areas often sleep badly. | living | live | lived | are living | Câu đã có động từ chính sleep nên mệnh đề phụ rút gọn thành V-ing.
+Q The data ___ from the survey show a clear trend. | collected | collecting | which collected | are collected | Dữ liệu được thu thập: bị động rút gọn thành V3.
+Q My flight was cancelled, ___ meant I missed the wedding. | which | that | what | who | Dấu phẩy + which thay cho cả ý đứng trước.
+Q There are many students ___ cannot afford textbooks. | who | they | whose | which they | There are + danh từ + who + động từ.
+Q The teacher ___ I admired most taught history. | whom | which | whose | where | Thay cho người và làm tân ngữ của admired: whom (hoặc who, that).
+Q Which sentence is correct? | The bridge, which was built in 1902, is still in use. | The bridge, that was built in 1902, is still in use. | The bridge, which it was built in 1902, is still in use. | The bridge, which built in 1902, is still in use. | Mệnh đề có dấu phẩy không dùng that; which đã là chủ ngữ nên không thêm it; bị động cần was.
+Q Anyone ___ to apply should send an email before Friday. | wishing | wish | wished | is wishing | Anyone who wishes rút gọn thành anyone wishing.
+R I met a woman. Her son studies at my school. | = WHOSE | I met a woman whose son studies at my school. | Her (sở hữu) đổi thành whose.
+R People who work at night often have health problems. | > People working | People working at night often have health problems. | Who work (chủ động) rút gọn thành working.
+R The bridge was built in 1902. It is still in use. | = WHICH | The bridge, which was built in 1902, is still in use. || The bridge which was built in 1902 is still in use. || The bridge, which is still in use, was built in 1902. | Which thay cho the bridge; không giữ lại it.
+R The shop closed early. This annoyed the customers. | = WHICH | The shop closed early, which annoyed the customers. | Dấu phẩy + which thay cho cả câu trước.
+
+# noun-clauses | Mệnh đề danh từ | Noun clauses | Task 2, Speaking Part 3 | Mệnh đề danh từ trong IELTS Writing Task 2 | https://zim.vn/menh-de-danh-tu-trong-ielts-writing-task-2
+F S + think / believe / argue + that + S + V
+F What + S + V + is … (điều mà …)
+F whether / if + S + V (liệu … hay không)
+F The fact that + S + V + động từ số ít
+F know / explain + how / why / where + S + V (không đảo ngữ)
+X It is unclear whether the policy will work. | Chưa rõ chính sách này có hiệu quả hay không. | Task 2
+X What I like most about my job is the people. | Điều tôi thích nhất ở công việc là những người xung quanh. | Speaking Part 1
+X The fact that houses are expensive forces many people to rent. | Việc nhà đắt buộc nhiều người phải đi thuê. | Task 2
+L I don't know where does he live. | I don't know where he lives. | Câu hỏi gián tiếp không đảo ngữ, không mượn does.
+L What do people need is time. | What people need is time. | Mệnh đề what theo trật tự chủ ngữ + động từ.
+L There is a debate about if exams are useful. | There is a debate about whether exams are useful. | Sau giới từ dùng whether, không dùng if.
+## that-what | that và what | That nối ý sau think, believe, argue, show. What nghĩa là điều mà: What I need is time. Không dùng that thay cho what.
+C Nhiều người cho rằng công nghệ khiến chúng ta lười biếng. | Many people believe [that] technology makes us lazy. | what || Many people think that technology makes us lazy.
+C Điều người trẻ cần là lời khuyên thực tế. | [What young people need] is practical advice. | What do young people need
+C Nghiên cứu cho thấy giấc ngủ cải thiện trí nhớ. | Studies show [that sleep improves] memory. | that sleep improve || Research shows that sleep improves memory.
+E [That>What] I like about this city is its food.
+E Some people argue [what>that] exams are unfair.
+E What matters most [are>is] good health.
+## whether | whether / if | Whether + chủ ngữ + động từ: liệu có … hay không. Sau giới từ và khi làm chủ ngữ thì dùng whether, không dùng if.
+C Tôi không chắc liệu kế hoạch này có hiệu quả không. | I'm not sure [whether this plan will] work. | whether will this plan || I'm not sure if this plan will work.
+C Liệu robot có thể thay giáo viên hay không vẫn chưa rõ. | [Whether] robots can replace teachers is still unclear. | If
+C Mọi người bất đồng về việc có nên cấm xe máy hay không. | People disagree about [whether] motorbikes should be banned. | if || People disagree about whether to ban motorbikes.
+E The question is [that>whether] everyone can afford it.
+E There is a debate about [if>whether] homework is useful.
+E We do not know whether [will prices>prices will] fall.
+## embedded | Câu hỏi gián tiếp: không đảo ngữ | Sau know, understand, explain, show: từ để hỏi + chủ ngữ + động từ, không mượn do / does / did.
+C Báo cáo giải thích vì sao giá nhà tăng. | The report explains why [house prices rose]. | did house prices rise || The report explains why house prices increased.
+C Chúng ta cần hiểu trẻ em học như thế nào. | We need to understand how [children learn]. | do children learn
+C Biểu đồ cho thấy người dân đã dùng bao nhiêu nước. | The chart shows how much water [people used]. | did people use
+E Nobody knows where [did he go>he went].
+E Could you tell me what time [is it>it is]?
+E The article describes how [does the system work>the system works].
+Q ___ surprised me most was the price. | What | That | Which | It | Điều làm tôi ngạc nhiên nhất: what + động từ làm chủ ngữ.
+Q It is not clear ___ the new road will reduce traffic. | whether | that if | what | which | Chưa rõ liệu có … hay không: whether.
+Q The fact ___ many graduates are unemployed worries the government. | that | what | which is | whether | The fact that + mệnh đề: việc mà.
+Q I wonder ___ in twenty years' time. | what cities will look like | what will cities look like | what do cities look like | how will cities look like | Câu hỏi gián tiếp theo trật tự chủ ngữ + động từ.
+Q ___ people are living longer is a sign of better health care. | That | What | Because | It | Cả mệnh đề That people are living longer làm chủ ngữ của is.
+Q Parents often worry about ___ their children are safe online. | whether | if | that | what | Sau giới từ about dùng whether, không dùng if hay that.
+Q This essay will discuss why ___. | this trend is happening | is this trend happening | does this trend happen | this trend happening | Sau why trong câu gián tiếp: chủ ngữ + động từ, không đảo.
+Q Which sentence is correct? | Many people do not realise how much sugar they eat. | Many people do not realise how much sugar do they eat. | Many people do not realise how much do they eat sugar. | Many people do not realise how much they eat sugar. | How much + danh từ + chủ ngữ + động từ.
+Q One argument is ___ zoos protect endangered animals. | that | what | about | because of | Nội dung của lập luận là một mệnh đề đủ: that.
+Q ___ we need is a long-term plan, not a quick solution. | What | That | Which | Whether | Điều chúng ta cần: what.
+R Where is the station? | > Could you tell me | Could you tell me where the station is? | Câu hỏi gián tiếp: where + chủ ngữ + động từ, không đảo is lên trước.
+R Young children need attention. | > What | What young children need is attention. | What + chủ ngữ + động từ + is + phần nhấn mạnh.
+R Will the plan succeed? Nobody knows. | > Nobody knows | Nobody knows whether the plan will succeed. || Nobody knows if the plan will succeed. || Nobody knows whether the plan will succeed or not. | Câu hỏi có / không đổi thành whether / if + chủ ngữ + động từ.
+R Fuel is expensive. This affects everyone. | > The fact that | The fact that fuel is expensive affects everyone. | The fact that + mệnh đề làm chủ ngữ số ít.
+
+= academic | Cấu trúc học thuật
+# passive-voice | Câu bị động | Passive voice | Task 1, Task 2 | IELTS Writing Task 2: bị động, điều kiện, mệnh đề quan hệ | https://zim.vn/ielts-writing-task-2
+F S + be + V3 (+ by …): is made, was built, has been closed
+F S + can / should / must / will + be + V3
+F It is said / believed / argued + that + S + V
+F S + is said / believed + to V · việc đã xảy ra: to have + V3
+X The leaves are dried and then packed. | Lá được sấy khô rồi đóng gói. | Task 1
+X More money should be spent on public health. | Nên chi nhiều tiền hơn cho y tế công cộng. | Task 2
+X It is widely believed that children learn languages quickly. | Nhiều người tin rằng trẻ em học ngôn ngữ nhanh. | Task 2
+L The museum built in 1990. | The museum was built in 1990. | Bị động phải có be.
+L Accidents are happened every day. | Accidents happen every day. | Happen không có dạng bị động.
+L He is said that he is rich. | He is said to be rich. | S + is said + to V, hoặc It is said that he is rich.
+## be-v3 | be + V3 | Chủ ngữ chịu hành động thì dùng be + V3, be chia theo thì và chủ ngữ. Happen, occur, rise, appear, disappear không có dạng bị động.
+C Tiếng Anh được nói ở nhiều nước. | English [is spoken] in many countries. | is speaking
+C Cây cầu được xây vào năm 1998. | The bridge [was built] in 1998. | built
+C Nhiều khu rừng đã bị phá hủy. | Many forests [have been destroyed]. | have destroyed || Many forests were destroyed.
+E The results [published>were published] last week.
+E Many accidents [are happened>happen] at night.
+E Thousands of new jobs have been [create>created] this year.
+## modal-passive | can / should / must + be + V3 | Đề xuất và quy định trong Task 2 hay dùng: should be + V3, can be + V3, must be + V3, will be + V3.
+C Trẻ em nên được dạy nấu ăn ở trường. | Children [should be taught] to cook at school. | should teach || Children should be taught how to cook at school.
+C Vấn đề này có thể được giải quyết. | This problem [can be solved]. | can solved || This problem could be solved.
+C Điện thoại phải được tắt trong giờ học. | Phones [must be switched off] in class. | must switch off || Phones must be turned off in class. || Phones must be switched off during class.
+E Plastic bags should [banned>be banned] in supermarkets.
+E The old building will [replace>be replaced] by a hotel.
+E More trees must be [plant>planted] along the streets.
+## reporting | It is said that, S is said to V | Nêu ý kiến chung mà không cần some people say: It is believed that + mệnh đề; S + is believed to + V; việc đã xảy ra: to have + V3.
+C Người ta cho rằng thể thao giúp giảm căng thẳng. | [It is believed that] sport reduces stress. | It believes that || It is thought that sport reduces stress. || It is said that sport reduces stress. || It is believed that sport helps to reduce stress.
+C Trà xanh được cho là tốt cho tim. | Green tea [is said to be] good for the heart. | is said be || Green tea is believed to be good for the heart. || Green tea is thought to be good for the heart.
+C Ngôi chùa được cho là xây từ thế kỷ 11. | The temple is believed [to have been built] in the 11th century. | to be built || The temple is thought to have been built in the 11th century. || The temple is said to have been built in the 11th century.
+E It [says>is said] that money cannot buy happiness.
+E Electric cars are thought [cause>to cause] less pollution.
+E It is often [argue>argued] that exams put too much pressure on students.
+Q In the first stage, the glass ___ by colour. | is sorted | sorts | is sorting | has sorted | Thủy tinh được phân loại: miêu tả quy trình dùng bị động hiện tại đơn.
+Q The new airport ___ next year. | will be opened | will opened | was opened | is being open | Tương lai bị động: will be + V3.
+Q More than 200 homes ___ by the flood last month. | were damaged | damaged | have damaged | are damaged | Nhà bị hư hại (bị động), last month là quá khứ.
+Q It ___ that the first settlers arrived in 900 AD. | is thought | thinks | is thinking | thought | It is thought that + mệnh đề: người ta cho rằng.
+Q The thief is believed ___ the country last night. | to have left | to leave | leaving | that he left | Việc đã xảy ra trước lúc nói: to have + V3.
+Q A serious accident ___ on this road last year. | occurred | was occurred | is occurred | has been occurred | Occur không có dạng bị động.
+Q Children should ___ to express their opinions. | be encouraged | encourage | encouraged | be encouraging | Trẻ được khuyến khích: should be + V3.
+Q While the road ___, drivers had to take another route. | was being repaired | was repairing | repaired | is being repaired | Con đường đang được sửa trong quá khứ: was being + V3.
+Q Most of these toys ___ in China. | are made | make | are making | have made | Đồ chơi được sản xuất: are + V3.
+Q Two new schools ___ in this district since 2020. | have been built | have built | were built | are building | Since 2020 cần hiện tại hoàn thành; trường được xây nên dùng have been + V3.
+R Farmers grow rice in the north. | > Rice | Rice is grown in the north. || Rice is grown by farmers in the north. || Rice is grown in the north by farmers. | Tân ngữ rice lên làm chủ ngữ: is + grown.
+R The council has closed two libraries. | > Two libraries | Two libraries have been closed by the council. || Two libraries have been closed. | Has closed đổi thành have been closed theo chủ ngữ số nhiều.
+R People say that the lake is very deep. | > The lake is said | The lake is said to be very deep. | S + is said + to V.
+R Experts believe that the fire started in the kitchen. | > The fire is believed | The fire is believed to have started in the kitchen. | Việc cháy xảy ra trước: to have + V3.
+
+# dummy-subject | Chủ ngữ giả it và there | Dummy subjects | Task 2, Speaking | Chủ ngữ giả it; chủ ngữ giả trong tiếng Anh | https://zim.vn/chu-ngu-gia-it
+F It is + tính từ + (for sb) + to V
+F It is + tính từ + that + S + V
+F There is / are + danh từ · There has been + a + danh từ
+F find / make + it + tính từ + to V · It takes + thời gian + to V
+X It is important for children to learn social skills. | Điều quan trọng là trẻ em học kỹ năng xã hội. | Task 2
+X There are several reasons why people move abroad. | Có vài lý do khiến người ta ra nước ngoài sống. | Task 2
+X I find it difficult to get up early. | Tôi thấy khó dậy sớm. | Speaking Part 1
+L Is important to save water. | It is important to save water. | Câu tiếng Anh bắt buộc có chủ ngữ.
+L There are many people live here. | There are many people living here. | Câu có hai động từ chính; dùng V-ing hoặc who live.
+L Technology makes easy to learn. | Technology makes it easy to learn. | Make + it + tính từ + to V.
+## it-is | It is + tính từ + to V / that | It giữ chỗ cho chủ ngữ thật ở cuối câu: It is important to save water. Không bỏ it, không dùng that hay there thay cho it.
+C Học một ngôn ngữ mới là điều khó. | [It is difficult] to learn a new language. | Is difficult || It is hard to learn a new language.
+C Điều quan trọng là trẻ em ngủ đủ giấc. | It is important [for children to get] enough sleep. | children to get || It is important that children get enough sleep. || It is important for children to have enough sleep.
+C Rõ ràng là khí hậu đang thay đổi. | [It is clear that] the climate is changing. | Is clear that || It is obvious that the climate is changing.
+E [Is>It is/It's] necessary to protect wild animals.
+E It is essential [of>for] students to manage their time well.
+E It is not easy [find>to find] a good job after university.
+## there | There is / There are | There + be + danh từ để nói có cái gì; be chia theo danh từ phía sau. Thêm động từ nữa thì phải dùng who / which hoặc V-ing.
+C Có nhiều lý do khiến người ta chuyển việc. | [There are] many reasons why people change jobs. | It has || There are a lot of reasons why people change jobs.
+C Số lượng khách du lịch đã tăng (dùng there). | There [has been] an increase in the number of tourists. | have been || There has been a rise in the number of tourists.
+C Có nhiều sinh viên muốn học ở nước ngoài. | There are many students [who want] to study abroad. | want || There are many students wanting to study abroad. || There are many students that want to study abroad.
+E [Have>There are] many museums in my city.
+E There [are>is] a lot of information on this website.
+E There are many people [live>living/who live] near the factory.
+## find-it | find / make it + tính từ + to V | Với find, make, think, consider: cần it trước tính từ khi tân ngữ thật là to V: make it easier to travel. It takes + thời gian + to V.
+C Tôi thấy khó ngủ khi trời nóng. | I find [it hard to] sleep when it is hot. | hard to || I find it difficult to sleep when it is hot.
+C Internet làm cho việc học dễ dàng hơn. | The Internet makes [it easier] to learn. | easier || The Internet makes it easier to study.
+C Tôi mất một giờ để đi làm. | [It takes me] an hour to get to work. | I take || It takes me one hour to get to work. || It takes me an hour to go to work.
+E Many students find [difficult>it difficult] to concentrate in noisy classrooms.
+E Good roads make [possible>it possible] to transport food quickly.
+E It [spends>takes] three years to finish this course.
+Q ___ is important to learn from mistakes. | It | That | There | This | It giữ chỗ cho chủ ngữ thật to learn from mistakes.
+Q ___ a significant difference between the two cities. | There is | It is | It has | They are | Nói có một sự khác biệt: there is + danh từ.
+Q It is unfair ___ women to earn less for the same job. | for | of | with | that | It is + tính từ + for + người + to V.
+Q The app makes ___ to book a doctor's appointment. | it easier | easier | it is easier | that easier | Make + it + tính từ + to V.
+Q There ___ several changes to the law since 2010. | have been | has been | are | were | Since 2010 cần hiện tại hoàn thành; changes là số nhiều nên dùng have.
+Q It is worth ___ that these figures are only estimates. | noting | to note | note | noted | It is worth + V-ing.
+Q ___ two hours to reach the nearest hospital. | It takes | There takes | It spends | We take it | It takes + thời gian + to V: mất bao lâu.
+Q It is widely accepted ___ smoking causes cancer. | that | which | what | for | It is accepted that + mệnh đề.
+Q There are many tourists ___ this beach in summer. | visiting | visit | visits | are visiting | Câu đã có động từ chính are nên rút gọn who visit thành visiting.
+Q It was kind ___ you to help me. | of | for | to | with | Tính từ nói về tính cách (kind, clever, silly) đi với of + người.
+R Learning to drive is not easy. | > It is | It is not easy to learn to drive. | V-ing làm chủ ngữ đổi thành It is + tính từ + to V.
+R This museum has many interesting objects. | > There are | There are many interesting objects in this museum. | Has đổi thành there are + danh từ + nơi chốn.
+R I spent two weeks writing the report. | > It took | It took me two weeks to write the report. | Spend + thời gian + V-ing đổi thành it takes + người + thời gian + to V.
+R Waking up early is difficult for me. | > I find | I find it difficult to wake up early. || I find it hard to wake up early. | Find + it + tính từ + to V.
+
+# participle-clauses | Mệnh đề phân từ | Participle clauses | Task 2, Task 1 | Mệnh đề phân từ và ứng dụng trong IELTS Writing Task 2 | https://zim.vn/menh-de-phan-tu-la-gi-phan-biet-cac-loai-va-ung-dung-trong-ielts-writing-task-2
+F V-ing …, S + V (chủ ngữ tự làm cả hai việc)
+F V3 …, S + V (chủ ngữ chịu hành động)
+F Having + V3 …, S + V (việc trước xong rồi đến việc sau)
+F S + V, V-ing … (kết quả: making, causing, leading to)
+X Living far from work, I spend two hours a day on the bus. | Sống xa chỗ làm nên mỗi ngày tôi mất hai tiếng trên xe buýt. | Speaking Part 1
+X Built in 1886, the post office attracts thousands of visitors. | Được xây năm 1886, bưu điện thu hút hàng nghìn du khách. | Speaking Part 2
+X Sales fell sharply, forcing the company to close ten shops. | Doanh số giảm mạnh, buộc công ty phải đóng mười cửa hàng. | Task 2
+L Walking home, the rain started. | Walking home, I got caught in the rain. | Hai vế phải cùng chủ ngữ; cơn mưa không đi bộ về nhà.
+L Build in 1886, the post office is still in use. | Built in 1886, the post office is still in use. | Nghĩa bị động dùng V3.
+L The price rose, caused many problems. | The price rose, causing many problems. | Nêu kết quả dùng dấu phẩy + V-ing.
+## active | V-ing ở đầu câu | Hai vế cùng chủ ngữ và chủ ngữ làm hành động: bỏ chủ ngữ, đổi động từ thành V-ing. Not đứng trước V-ing.
+C Sống một mình, tôi tự nấu ăn mỗi ngày. | [Living] alone, I cook for myself every day. | Live
+C Không biết phải làm gì, anh ấy gọi cho bố mẹ. | [Not knowing] what to do, he called his parents. | Not know || Not knowing what to do, he phoned his parents.
+C Làm việc ở nhà, nhân viên tiết kiệm được nhiều thời gian. | Working from home, [employees save] a lot of time. | it saves || Working at home, employees save a lot of time. || Working from home, staff save a lot of time.
+E [Feel>Feeling] tired, she decided to go home early.
+E [Having not>Not having] enough money, they could not travel.
+E While [study>studying] abroad, I learned to cook.
+## passive | V3 ở đầu câu | Chủ ngữ chịu hành động thì dùng V3: Built in 1990, the school… Danh từ ngay sau dấu phẩy phải là vật được xây, được viết.
+C Được xây vào năm 1906, nhà thờ vẫn rất đẹp. | [Built] in 1906, the church is still beautiful. | Building
+C Được viết bằng tiếng Anh đơn giản, cuốn sách rất dễ đọc. | [Written] in simple English, the book is easy to read. | Writing || Written in simple English, the book is very easy to read.
+C Nằm gần bãi biển, khách sạn lúc nào cũng kín phòng. | [Located] near the beach, the hotel is always full. | Locating || Situated near the beach, the hotel is always full.
+E [Compare>Compared] with cars, bicycles are much cheaper.
+E [Surrounding>Surrounded] by mountains, the village is cool all year round.
+E [Giving>Given] the choice, most people would work fewer hours.
+## result | , V-ing chỉ kết quả | Đặt dấu phẩy + V-ing sau một câu để nêu kết quả: …, making it easier to…; …, leading to…; …, allowing people to…
+C Nhà máy đóng cửa, khiến 300 người mất việc. | The factory closed, [leaving] 300 people without jobs. | left || The factory closed, leaving 300 people without work. || The factory closed, leaving 300 people unemployed.
+C Giá giảm, cho phép nhiều gia đình hơn mua máy tính. | Prices fell, [allowing] more families to buy computers. | allowed || Prices fell, allowing more families to buy a computer. || Prices fell, enabling more families to buy computers.
+C Nhiều cây bị chặt, dẫn đến lũ lụt. | Many trees were cut down, [leading to] floods. | led to || Many trees were cut down, causing floods. || Many trees were cut down, leading to flooding.
+E Tourists leave rubbish on the beach, [caused>causing] serious pollution.
+E The new road opened in May, [make>making] travel much faster.
+E The company moved online, [reduced>reducing] its costs by half.
+Q ___ in a small village, I did not see a lift until I was twelve. | Growing up | Grow up | Grew up | To grow up | Chủ ngữ I lớn lên (chủ động): V-ing.
+Q ___ by millions of people, the app is now available in ten languages. | Used | Using | Use | To use | Ứng dụng được dùng (bị động): V3.
+Q The river flooded, ___ hundreds of homes. | destroying | destroyed | destroys | destroy | Dấu phẩy + V-ing nêu kết quả của cả câu trước.
+Q ___ finished her degree, she went to work in Japan. | Having | Have | Had | Has | Having + V3: việc trước đã xong.
+Q Which sentence is correct? | Driving to work, I listen to podcasts. | Driving to work, podcasts are listened to. | Drive to work, I listen to podcasts. | Driven to work, podcasts are fun. | Chủ ngữ của driving phải là người lái xe: I.
+Q ___ in the city centre, the library is easy to reach. | Located | Locating | Locate | It is located | Thư viện được đặt ở trung tâm: V3 đầu câu.
+Q Machines do most of the work, ___ staff to focus on customers. | allowing | allowed | allow | allows | Dấu phẩy + V-ing chỉ kết quả: allowing sb to V.
+Q ___ enough sleep, students cannot concentrate. | Not getting | Not get | Don't get | No getting | Phủ định của V-ing: not + V-ing.
+Q ___ with the previous year, sales rose by 12%. | Compared | Comparing | Compare | To compare | Compared with: so với (cụm cố định, bị động).
+Q ___ the exam results, he called his mother immediately. | Having seen | Seen | Saw | Have seen | Xem điểm xong rồi mới gọi: having + V3.
+R Because I live near the office, I walk to work. | > Living | Living near the office, I walk to work. | Cùng chủ ngữ I: bỏ because I, live đổi thành living.
+R The castle was built in 1350. It attracts many visitors. | > Built | Built in 1350, the castle attracts many visitors. | Was built rút gọn thành built; sau dấu phẩy là the castle.
+R The road was closed, which caused long delays. | > The road was closed, | The road was closed, causing long delays. | Which caused rút gọn thành causing.
+R After he had saved enough money, he bought a car. | > Having | Having saved enough money, he bought a car. | After + had + V3 rút gọn thành having + V3.
+
+= compare | So sánh và Task 1
+# comparisons | So sánh | Comparison | Task 1, Task 2, Speaking | Các cấu trúc câu trong IELTS Speaking, phần 2 | https://zim.vn/cac-cau-truc-cau-trong-ielts-speaking-phan-2
+F tính từ ngắn + -er / more + tính từ dài + than · the + -est / most
+F as + tính từ + as · not as + tính từ + as
+F twice / three times as + many / much / tính từ + as
+F The + so sánh hơn + S + V, the + so sánh hơn + S + V
+F much / far / slightly + so sánh hơn
+X Houses in the city are far more expensive than those in the countryside. | Nhà ở thành phố đắt hơn nhiều so với nhà ở nông thôn. | Task 2
+X Twice as many men as women cycled to work. | Số nam đi làm bằng xe đạp gấp đôi số nữ. | Task 1
+X The more you practise, the more confident you become. | Càng luyện nhiều, bạn càng tự tin. | Speaking Part 3
+L This road is more safer. | This road is safer. | Không dùng more cùng -er.
+L The population of Hanoi is larger than Hue. | The population of Hanoi is larger than that of Hue. | So sánh dân số với dân số: that of.
+L She is same tall as me. | She is as tall as me. | So sánh bằng: as + tính từ + as.
+## more-most | So sánh hơn và nhất | Tính từ ngắn thêm -er / -est, tính từ dài dùng more / most. Không dùng more cùng -er. So sánh nhất cần the; one of the + nhất + danh từ số nhiều.
+C Sống ở nông thôn rẻ hơn sống ở thành phố. | Living in the countryside is [cheaper] than living in the city. | more cheap
+C Đây là một trong những thành phố đông đúc nhất thế giới. | This is one of the [most crowded cities] in the world. | most crowded city
+C Tàu hỏa an toàn hơn nhiều so với xe máy. | Trains are [much safer] than motorbikes. | more safer || Trains are far safer than motorbikes.
+E The new model is [more faster>faster] than the old one.
+E Health is more important [that>than] money.
+E Tokyo is one of the most expensive [city>cities] to live in.
+## as-as | as … as, gấp mấy lần | As + tính từ nguyên mẫu + as. Gấp đôi: twice as many + danh từ số nhiều + as; twice as much + danh từ không đếm được + as. So sánh cùng loại: that of, those of.
+C Xe buýt không nhanh bằng tàu điện ngầm. | Buses are not [as fast as] the metro. | as fast than || The bus is not as fast as the metro. || Buses are not as fast as the underground.
+C Số nữ tham gia nhiều gấp đôi số nam. | Twice [as many women as] men took part. | more women than || Twice as many women took part as men. || There were twice as many women as men.
+C Khí hậu ở đây giống với khí hậu ở Pháp. | The climate here is similar to [that of] France. | those of || The climate here is similar to that in France.
+E My room is not as [bigger>big] as yours.
+E The price of coffee is higher than [those>that] of tea.
+E In 2020, sales were three times [as high than>as high as] in 2010.
+## double | The more …, the more … | The + so sánh hơn + chủ ngữ + động từ, the + so sánh hơn + chủ ngữ + động từ: càng … thì càng …
+C Càng đọc nhiều, bạn càng biết nhiều từ. | The more you read, [the more words] you know. | more words || The more you read, the more words you learn.
+C Thành phố càng lớn, cuộc sống càng đắt đỏ. | [The bigger] the city is, the more expensive life becomes. | The more big || The larger the city is, the more expensive life becomes. || The bigger the city is, the more expensive life is.
+C Bắt đầu càng sớm thì càng dễ. | The earlier you start, [the easier] it is. | the more easy || The earlier you start, the easier it becomes. || The sooner you start, the easier it is.
+E The more we spend, [less>the less] we save.
+E The older people get, the [more wise>wiser] they become.
+E [More>The more] you practise, the better you speak.
+Q Electric cars are ___ more expensive than petrol cars, but the gap is closing. | slightly | very | too | so | Trước so sánh hơn dùng slightly, much, far; không dùng very, too, so.
+Q The figure for Japan was twice ___ that for Korea. | as high as | higher than | as high than | so high as | Gấp đôi: twice as + tính từ + as.
+Q The population of India is larger than ___ of Vietnam. | that | those | it | one | That thay cho the population (số ít).
+Q Of the four countries, Brazil had ___ number of visitors. | the highest | the higher | highest | the most high | So sánh giữa bốn nước: the + so sánh nhất.
+Q ___ the temperature, the faster the ice melts. | The higher | Higher | The highest | The more high | The + so sánh hơn ở cả hai vế.
+Q Young people are not ___ interested in newspapers as their parents were. | as | more | than | such | Not as + tính từ + as.
+Q In 2015, ___ people used the train than in 2010. | fewer | less | fewest | little | People đếm được số nhiều nên dùng fewer, không dùng less.
+Q This year's results are ___ better than last year's. | considerably | very | more | most | Trước better dùng considerably, much, far.
+Q Public transport is one of the ___ ways to reduce pollution. | most effective | more effective | effectivest | most effectively | One of the + so sánh nhất + danh từ số nhiều; tính từ dài dùng most.
+Q Men spent three times ___ on clothes as they did ten years earlier. | as much | as many | more | as more | Ba lần: three times as much … as (tiền không đếm được).
+R No other sport in the country is as popular as football. | > Football is | Football is the most popular sport in the country. | Không môn nào bằng nghĩa là nhất: the most popular.
+R The bus is slower than the train. | > The train is | The train is faster than the bus. || The train is quicker than the bus. | Đổi tính từ trái nghĩa và đảo hai vế.
+R Ten people chose tea and twenty chose coffee. | > Twice as many | Twice as many people chose coffee as tea. || Twice as many people chose coffee as chose tea. | 20 gấp đôi 10: twice as many + danh từ + V + as.
+R If you exercise more, you feel better. | > The more | The more you exercise, the better you feel. | Càng … càng …: the + so sánh hơn ở cả hai vế.
+
+# trends-task1 | Miêu tả số liệu Task 1 | Describing trends and figures | Task 1 | Hệ thống cấu trúc ngữ pháp cho biểu đồ xu hướng, IELTS Writing Task 1 | https://zim.vn/su-dung-mindmap-de-he-thong-cau-truc-ngu-phap-cho-dang-bieu-do-xu-huong-trong-ielts-writing-task-1
+F S + động từ xu hướng + trạng từ: Sales rose sharply.
+F There was + a + tính từ + danh từ + in + đối tượng: There was a sharp rise in sales.
+F Mốc thời gian + saw / witnessed + a + tính từ + danh từ + in …
+F from … to … · by + mức thay đổi · at + mức · an increase of + con số
+F A and B accounted for 20% and 30% respectively.
+X The number of visitors rose steadily from 2 million to 5 million. | Số du khách tăng đều từ 2 triệu lên 5 triệu. | Task 1
+X There was a gradual decline in the use of coal. | Lượng than sử dụng giảm dần. | Task 1
+X The following decade saw a dramatic increase in online sales. | Thập kỷ tiếp theo chứng kiến doanh số trực tuyến tăng vọt. | Task 1
+L Sales increased with 10%. | Sales increased by 10%. | Mức thay đổi dùng by.
+L There was an increase of the number of cars. | There was an increase in the number of cars. | Increase in + đối tượng; increase of + con số.
+L Sales were risen sharply. | Sales rose sharply. | Rise không có dạng bị động.
+## verb-noun | Động từ hay danh từ xu hướng | Rise sharply (động từ + trạng từ) = a sharp rise in (tính từ + danh từ + in). The period saw / witnessed + danh từ xu hướng.
+C Doanh số tăng đều trong năm năm. | Sales [rose steadily] over five years. | rose steady || Sales increased steadily over five years. || Sales rose steadily for five years.
+C Số học sinh giảm mạnh (dùng there was). | There was a [sharp fall in] the number of students. | sharply fall in || There was a sharp drop in the number of students. || There was a sharp decrease in the number of students. || There was a sharp decline in the number of students.
+C Thập kỷ tiếp theo chứng kiến du lịch tăng trưởng nhanh. | The next decade [saw rapid growth] in tourism. | was seen rapid growth || The following decade saw rapid growth in tourism. || The next decade witnessed rapid growth in tourism.
+E The price of gold increased [dramatic>dramatically] in 2011.
+E There was a [slightly>slight] decrease in car sales.
+E The figure [was risen>rose] to 60% in 2020.
+## prepositions | Giới từ với con số | From … to … là điểm đầu, điểm cuối; by là mức thay đổi; at là giá trị tại một thời điểm; an increase of + con số, an increase in + đối tượng.
+C Tỷ lệ này tăng thêm 10%. | The proportion rose [by] 10%. | with || The proportion increased by 10%.
+C Con số đạt đỉnh ở mức 80 triệu. | The figure peaked [at] 80 million. | by
+C Số người dùng tăng thêm 5 triệu (dùng an increase). | There was an increase [of] 5 million in the number of users. | by || There was a rise of 5 million in the number of users.
+E Exports fell from 40 million [by>to] 25 million.
+E There was a steady rise [of>in] the number of cyclists.
+E The unemployment rate remained stable [in>at] 6%.
+## contrast | Đối chiếu số liệu | Account for + %; twice the figure for; respectively đặt cuối câu theo đúng thứ tự; by contrast, while để đối chiếu hai nhóm.
+C Nông nghiệp chiếm 70% lượng nước sử dụng. | Agriculture [accounted for] 70% of water use. | accounted || Agriculture accounts for 70% of water use. || Farming accounted for 70% of water use.
+C Tỷ lệ của nam và nữ lần lượt là 60% và 40%. | The figures for men and women were 60% and 40% [respectively]. | respective
+C Con số của Pháp gấp đôi con số của Ý. | The figure for France was [twice the figure] for Italy. | twice figure || The figure for France was twice as high as that for Italy. || The figure for France was double the figure for Italy.
+E Coffee and tea accounted for 30% and 20% [respective>respectively].
+E Housing accounted [of>for] the largest share of spending.
+E The number of office workers rose. [By contrary>By contrast/In contrast], the number of farmers fell.
+Q The number of cinema visitors fell ___ 3 million, from 9 million to 6 million. | by | to | at | with | Từ 9 xuống 6 triệu là giảm đi 3 triệu: fall by.
+Q There was a ___ in the price of bread. | gradual increase | gradually increase | gradual increased | gradually increasing | Sau a cần tính từ + danh từ.
+Q After 2010, the figure ___ and remained at around 50%. | levelled off | peaked up | was levelled | went by | Level off: chững lại, đi ngang.
+Q Coal production reached a peak ___ 90 million tonnes in 1985. | of | at | by | in | Reach a peak of + con số; động từ peak mới đi với at.
+Q The 1990s ___ a dramatic rise in mobile phone ownership. | saw | looked | was seen | showed up | Mốc thời gian + saw / witnessed + danh từ xu hướng.
+Q Car sales ___ between 200 and 300 a month throughout the year. | fluctuated | rose | dropped | peaked | Lên xuống giữa hai mức: fluctuate between … and ….
+Q The proportions of male and female teachers were 45% and 55% ___. | respectively | separately | each other | respective | Respectively: lần lượt, theo đúng thứ tự đã nêu.
+Q The figure for 2020 was ___ that for 2010. | double | twice as | two times of | doubled | Be double + the figure / that for …: gấp đôi.
+Q The percentage of homes with a landline ___ from 80% to 30%. | dropped | was dropped | has been dropped | dropping | Drop (tự giảm) dùng ở chủ động.
+Q Spending on food was higher in the south, ___ the north spent more on heating. | while | despite | however | respectively | Đối chiếu hai vùng trong một câu: while + mệnh đề.
+R The price of oil fell slightly. | > There was | There was a slight fall in the price of oil. || There was a slight drop in the price of oil. || There was a slight decrease in the price of oil. || There was a slight decline in the price of oil. | Động từ + trạng từ đổi thành tính từ + danh từ + in.
+R There was a rapid increase in the number of tourists. | > The number of tourists | The number of tourists increased rapidly. || The number of tourists rose rapidly. || The number of tourists grew rapidly. | Tính từ + danh từ đổi thành động từ + trạng từ.
+R Sales went up from 200 to 250 units. | > Sales rose by | Sales rose by 50 units. || Sales rose by 50. || Sales rose by 25%. | By + mức thay đổi: 250 − 200 = 50.
+R Internet use grew quickly in the 2000s. | > The 2000s saw | The 2000s saw rapid growth in Internet use. || The 2000s saw a rapid increase in Internet use. || The 2000s saw a rapid rise in Internet use. || The 2000s saw quick growth in Internet use. || The 2000s saw a rapid growth in Internet use. | Mốc thời gian làm chủ ngữ + saw + tính từ + danh từ + in.
+
+= emphasis | Nhấn mạnh
+# correlatives | not only … but also và cấu trúc song song | Correlative conjunctions and parallel structure | Speaking, Task 2 | Các cấu trúc câu trong IELTS Speaking, phần 2 | https://zim.vn/cac-cau-truc-cau-trong-ielts-speaking-phan-2
+F not only A but also B (A và B cùng dạng)
+F both A and B · either A or B · neither A nor B
+F Neither A nor B + động từ chia theo B
+F A, B and C: V-ing, V-ing and V-ing · to V, to V and to V
+X Travel not only broadens the mind but also builds confidence. | Du lịch không chỉ mở mang đầu óc mà còn giúp tự tin hơn. | Speaking Part 3
+X Both parents and teachers should teach children about money. | Cả cha mẹ và thầy cô đều nên dạy trẻ về tiền bạc. | Task 2
+X I like reading, cooking and going for walks. | Tôi thích đọc sách, nấu ăn và đi dạo. | Speaking Part 1
+L She is not only smart but also hard work. | She is not only smart but also hard-working. | Hai vế cùng dạng: tính từ và tính từ.
+L Neither he or I was late. | Neither he nor I was late. | Neither đi với nor.
+L Both the cost as well as the time matter. | Both the cost and the time matter. | Both đi với and.
+## not-only | not only … but also | Hai vế sau not only và but also phải cùng loại từ: not only cheap but also healthy; not only saves time but also reduces costs.
+C Đi xe đạp không chỉ rẻ mà còn tốt cho sức khỏe. | Cycling is not only cheap [but also healthy]. | and also healthy || Cycling is not only cheap but also good for your health. || Cycling is not only cheap but also good for health.
+C Internet không chỉ cung cấp thông tin mà còn kết nối mọi người. | The Internet not only provides information [but also connects] people. | but also connecting
+C Công việc này không chỉ mệt mà còn nguy hiểm. | This job is [not only tiring] but also dangerous. | not only tired || This work is not only tiring but also dangerous.
+E Exercise not only burns calories but also [improving>improves] your mood.
+E The new system is not only fast [and>but] also reliable.
+E Museums are not only for tourists but also [local people>for local people].
+## both-either | both … and, either … or, neither … nor | Both đi với and, either đi với or, neither đi với nor (đã mang nghĩa phủ định). Với either / neither, động từ chia theo danh từ gần nhất.
+C Cả học sinh và giáo viên đều thích ý tưởng này. | Both students [and teachers] like the idea. | or teachers || Both students and teachers like this idea.
+C Bạn có thể trả bằng tiền mặt hoặc bằng thẻ. | You can pay either in cash [or by card]. | nor by card || You can pay either by card or in cash. || You can pay in cash or by card.
+C Cả bố lẫn mẹ tôi đều không nói tiếng Anh. | Neither my father [nor my mother] speaks English. | or my mother || Neither my mother nor my father speaks English.
+E Neither money [or>nor] fame can guarantee happiness.
+E Both the government [or>and] individuals are responsible for the environment.
+E Neither the manager nor the workers [was>were] happy with the decision.
+## parallel | Liệt kê song song | Các mục nối bằng and / or phải cùng dạng: V-ing với V-ing, to V với to V, danh từ với danh từ.
+C Tôi thích đọc sách, nấu ăn và làm vườn. | I enjoy reading, cooking and [gardening]. | to garden || I like reading, cooking and gardening.
+C Chính phủ nên xây đường, giảm thuế và tạo việc làm. | The government should build roads, cut taxes and [create] jobs. | creating || The government should build roads, reduce taxes and create jobs.
+C Sinh viên học cách quản lý thời gian và làm việc nhóm. | Students learn to manage their time and [to work] in teams. | working || Students learn to manage their time and work in teams. || Students learn how to manage their time and work in teams.
+E She is intelligent, honest and [works hard>hard-working/hardworking].
+E Pollution harms people, animals and [it harms plants>plants].
+E Parents teach children to share, to listen and [being>to be/be] polite.
+Q The scheme will ___ create jobs but also improve public transport. | not only | both | either | neither | Vế sau có but also nên vế trước là not only.
+Q Neither the old bridge ___ the new one is safe for lorries. | nor | or | and | but | Neither đi với nor.
+Q Learning an instrument improves both memory ___ concentration. | and | or | as well | but also | Both đi với and.
+Q Successful people set clear goals, work hard and ___ from their mistakes. | learn | learning | to learn | learned | Song song với set và work: động từ nguyên mẫu.
+Q You can ___ rent a flat or stay with a host family. | either | neither | both | not only | Either … or: hoặc … hoặc.
+Q Volunteering is not only rewarding but also ___. | educational | education | educate | educates | Song song với tính từ rewarding.
+Q Neither my parents nor my brother ___ where the keys are. | knows | know | are knowing | have known | Động từ chia theo danh từ gần nhất: my brother.
+Q The job involves answering emails, meeting clients and ___ reports. | writing | to write | write | written | Song song với answering và meeting, sau involve là V-ing.
+Q Which sentence is correct? | Swimming is both relaxing and healthy. | Swimming is both relaxing or healthy. | Swimming is both relax and healthy. | Swimming is both relaxing but healthy. | Both + tính từ + and + tính từ.
+Q Young people want jobs that are secure, well paid and ___. | interesting | interest | interested them | to interest | Song song với hai tính từ secure và well paid.
+R The course is useful. It is also cheap. | = NOT ONLY … BUT ALSO | The course is not only useful but also cheap. || Not only is the course useful, but it is also cheap. || The course is not only cheap but also useful. | Hai tính từ đặt song song sau not only và but also.
+R Tom doesn't drive. Anna doesn't drive. | = NEITHER … NOR | Neither Tom nor Anna drives. || Neither Anna nor Tom drives. | Neither … nor đã mang nghĩa phủ định; động từ chia theo Anna.
+R Students like the plan. Teachers like it too. | = BOTH … AND | Both students and teachers like the plan. || Both teachers and students like the plan. | Both A and B + động từ số nhiều.
+R You can take the exam in May or in June. | = EITHER … OR | You can take the exam either in May or in June. || You can take the exam in either May or June. || You can either take the exam in May or in June. || You can take the exam either in May or June. | Either đặt trước phần đầu tiên được lựa chọn.
+
+# inversion | Đảo ngữ | Inversion | Task 2, Speaking Part 3 | Các cấu trúc nâng cao trong IELTS Writing Task 2 | https://zim.vn/cac-cau-truc-nang-cao-trong-ielts-writing-task-2
+F Never / Rarely / Seldom + trợ động từ + S + V
+F Not only + trợ động từ + S + V, but S + also + V
+F Only by / Only when / Only after … + trợ động từ + S + V
+F Not until + thời gian / mệnh đề + trợ động từ + S + V
+F Should + S + V = If S should V · Had + S + V3 = If S had V3
+X Rarely do people read the terms and conditions. | Hiếm khi người ta đọc điều khoản và điều kiện. | Task 2
+X Not until I left home did I realise how much my parents did for me. | Mãi đến khi xa nhà tôi mới nhận ra bố mẹ đã làm cho mình bao nhiêu. | Speaking Part 2
+X Only by working together can countries solve this problem. | Chỉ khi cùng hợp tác, các nước mới giải quyết được vấn đề này. | Task 2
+L Never I have seen such a beautiful beach. | Never have I seen such a beautiful beach. | Đảo trợ động từ have lên trước chủ ngữ.
+L Not only it is cheap, but it is also healthy. | Not only is it cheap, but it is also healthy. | Not only đứng đầu câu thì đảo ngữ.
+L Only when the law changed people started to recycle. | Only when the law changed did people start to recycle. | Đảo ở mệnh đề chính, không đảo ở mệnh đề when.
+## never | Never, Rarely, Seldom | Từ phủ định đứng đầu câu thì đảo trợ động từ lên trước chủ ngữ như câu hỏi: Rarely do people read…; Never have I seen…
+C Hiếm khi người trẻ đọc báo in. | Rarely [do young people read] printed newspapers. | young people read || Seldom do young people read printed newspapers.
+C Chưa bao giờ tôi thấy một thành phố đông như vậy. | Never [have I seen] such a crowded city. | I have seen
+C Hiếm khi cô ấy đi làm muộn. | Seldom [does she arrive] late for work. | she arrives || Rarely does she arrive late for work. || Seldom is she late for work.
+E Rarely [we see>do we see] snow in this part of the country.
+E Never before [the city has>has the city] faced such a serious problem.
+E Seldom does he [eats>eat] breakfast at home.
+## only | Not only, Only by, Only when | Not only và Only + cụm từ đứng đầu câu cũng đảo ngữ. Với Only when / Only after + mệnh đề, chỉ đảo ở mệnh đề chính.
+C Nó không chỉ rẻ mà còn nhanh. | Not only [is it] cheap, but it is also fast. | it is
+C Chỉ bằng cách hợp tác chúng ta mới giải quyết được vấn đề. | Only by working together [can we solve] the problem. | we can solve || Only by working together can we solve this problem.
+C Chỉ khi ốm, người ta mới coi trọng sức khỏe. | Only when they are ill [do people value] their health. | people value || Only when people are ill do they value their health.
+E Not only [tourism creates>does tourism create] jobs, but it also protects old buildings.
+E Only after the meeting [they agreed>did they agree] on a plan.
+E Only by investing in schools can the country [reduces>reduce] poverty.
+## not-until | Not until, Should, Had | Not until + thời gian + trợ động từ + chủ ngữ. Bỏ if trong câu điều kiện: Should you need help, …; Had I known, I would have…
+C Mãi đến năm 2010 làng mới có điện. | Not until 2010 [did the village have] electricity. | the village had || Not until 2010 did the village get electricity.
+C Nếu bạn cần giúp đỡ, hãy gọi cho tôi (bỏ if). | [Should you need] help, please call me. | If should you need || Should you need any help, please call me.
+C Nếu biết trước, tôi đã không đến (bỏ if). | [Had I known], I would not have come. | Had I knew
+E Not until I started working [I understood>did I understand] the value of money.
+E Should you [will have>have] any questions, please contact us.
+E Had they [leave>left] earlier, they would have caught the train.
+Q Never ___ such a delicious meal. | have I eaten | I have eaten | I ate | did I ate | Never đứng đầu câu: trợ động từ + chủ ngữ + V3.
+Q Not only ___ expensive, but it is also difficult to find. | is it | it is | does it | it | Not only + be + chủ ngữ.
+Q Only when the rain stopped ___ outside. | did we go | we went | we did go | went we | Đảo ở mệnh đề chính: did + chủ ngữ + V nguyên mẫu.
+Q Not until the 1990s ___ widely available. | did computers become | computers became | computers did become | became computers | Not until + thời gian + did + chủ ngữ + V.
+Q ___ you change your mind, please let us know. | Should | Would | If should | Had | Should + S + V = If you should change.
+Q Seldom ___ the chance to speak to a native speaker. | do students have | students have | students do have | does students have | Seldom + do + chủ ngữ số nhiều + V.
+Q ___ the council acted sooner, the damage would have been smaller. | Had | Should | Has | Did | Mệnh đề chính có would have been nên là loại 3 bỏ if: Had + S + V3.
+Q No sooner ___ home than the phone rang. | had I got | I had got | did I got | I got | No sooner + had + S + V3 + than.
+Q Under no circumstances ___ your password with anyone. | should you share | you should share | you share | should share you | Cụm phủ định đứng đầu câu thì đảo ngữ.
+Q Which sentence is correct? | Only by saving every month can they afford a house. | Only by saving every month they can afford a house. | Only by save every month can they afford a house. | Only by saving every month can they affords a house. | Only by + V-ing + trợ động từ + chủ ngữ + V nguyên mẫu.
+R I have never felt so proud. | > Never | Never have I felt so proud. | Đưa never lên đầu và đảo have.
+R People rarely change their habits. | > Rarely | Rarely do people change their habits. | Hiện tại đơn mượn do; động từ giữ nguyên mẫu.
+R The town did not have a hospital until 2005. | > Not until 2005 | Not until 2005 did the town have a hospital. | Not until + mốc + did + chủ ngữ + V.
+R If you need more information, please email us. | > Should | Should you need more information, please email us. | Bỏ if, đưa should lên đầu, động từ nguyên mẫu.
+
+# cleft | Câu chẻ | Cleft sentences | Speaking, Task 2 | Cấu trúc câu chẻ; câu chẻ trong IELTS Speaking | https://zim.vn/cau-che-trong-ielts-speaking
+F It is / was + phần nhấn mạnh + that / who + phần còn lại
+F What + S + V + is / was + phần nhấn mạnh
+F The reason why + S + V + is that + S + V
+F The first thing / The best way … + is + (to) V
+X It is parents who have the greatest influence on children. | Chính cha mẹ là người ảnh hưởng nhiều nhất đến con cái. | Task 2
+X What I love about my hometown is the food. | Điều tôi yêu ở quê mình là đồ ăn. | Speaking Part 1
+X The reason why I chose this course is that it is practical. | Lý do tôi chọn khóa học này là nó thực tế. | Speaking Part 1
+L It is the cost who stops people. | It is the cost that stops people. | Who chỉ dùng cho người.
+L What do I need is a break. | What I need is a break. | Mệnh đề what không đảo ngữ.
+L The reason is because it is cheap. | The reason is that it is cheap. | Văn viết dùng the reason is that.
+## it-is | It is … that / who | Đặt phần cần nhấn mạnh giữa It is và that; người có thể dùng who. Động từ sau that chia theo phần được nhấn mạnh.
+C Chính giáo viên tạo ra sự khác biệt. | It is teachers [who make] the difference. | which make || It is teachers that make the difference. || It is teachers who make a difference.
+C Chính sự thiếu thời gian khiến người ta ăn đồ ăn nhanh. | It is a lack of time [that makes] people eat fast food. | who makes || It is the lack of time that makes people eat fast food.
+C Chính vào năm 2015 doanh số bắt đầu giảm. | It was in 2015 [that sales began] to fall. | which sales began || It was in 2015 that sales started to fall.
+E It is the noise [who>that/which] bothers me most.
+E [That is>It is] young people who suffer most from unemployment.
+E It was my grandmother who [teach>taught] me to cook.
+## what | What … is | What + chủ ngữ + động từ làm chủ ngữ, theo sau là is / was. Không đảo trợ động từ trong mệnh đề what.
+C Điều tôi thích nhất ở công việc này là sự tự do. | [What I like] most about this job is the freedom. | What do I like || The thing I like most about this job is the freedom.
+C Điều quan trọng là sự nỗ lực. | [What matters] is effort. | What matter
+C Điều thành phố cần là giao thông công cộng tốt hơn. | What the city needs [is better] public transport. | better
+E What surprised me [were>was] the price of the tickets.
+E What [do children need>children need] is a safe place to play.
+E [That>What] makes this place special is its history.
+## reason | The reason why … is that | The reason why + mệnh đề + is that + mệnh đề. The first thing / The best way … is + (to) V.
+C Lý do tôi học tiếng Anh là tôi muốn đi du học. | The reason why I learn English [is that] I want to study abroad. | is because of || The reason why I study English is that I want to study abroad. || The reason I learn English is that I want to study abroad.
+C Việc đầu tiên tôi làm mỗi sáng là uống nước. | The first thing I do every morning [is drink] water. | drink || The first thing I do every morning is to drink water.
+C Cách tốt nhất để giảm rác thải là tái chế. | The best way to reduce waste [is to recycle]. | is recycle || The best way to reduce waste is recycling.
+E The main reason why people move [are>is] that they want better jobs.
+E The reason why he left was [because of>that] he felt bored.
+E The best way to learn a language is [practise>to practise/practising/to practice/practicing] every day.
+Q It is the lack of parking ___ annoys residents most. | that | who | what | where | Nhấn mạnh vật: It is … that.
+Q ___ I find most useful is the feedback from my teacher. | What | That | Which | It | Điều mà tôi thấy hữu ích nhất: what.
+Q It was not until 2020 ___ the law was changed. | that | when | which | what | It was not until … that: mãi đến khi … mới.
+Q The reason why many people choose this area ___ that it is safe. | is | are | because | being | Chủ ngữ là the reason (số ít).
+Q It is my sister ___ plays the violin, not me. | who | which | whom | what | Nhấn mạnh người làm chủ ngữ của plays: who (hoặc that).
+Q What young graduates ___ is practical experience. | lack | do lack of | are lack | lacking | Mệnh đề what: chủ ngữ + động từ chia bình thường.
+Q All I want ___ some peace and quiet. | is | are | being | have | All I want (tất cả những gì tôi muốn) đi với is.
+Q It is by reading widely ___ students build their vocabulary. | that | which | who | what | Nhấn mạnh cả cụm by reading widely: It is … that.
+Q Which sentence correctly puts the emphasis on the price? | It was the price that put me off. | It was put me off that the price. | The price that was put me off. | What was the price put me off. | It was + phần nhấn mạnh + that + phần còn lại.
+Q What the report shows ___ that online shopping is still growing. | is | are | being | to be | What the report shows là chủ ngữ số ít.
+R Stress causes most of these problems. | > It is stress | It is stress that causes most of these problems. || It is stress which causes most of these problems. | It is + phần nhấn mạnh + that + động từ giữ nguyên thì.
+R I miss my grandmother's cooking most. | > What I miss | What I miss most is my grandmother's cooking. | What + S + V + is + phần nhấn mạnh.
+R They closed the school because there were too few pupils. | > The reason why they closed the school | The reason why they closed the school was that there were too few pupils. || The reason why they closed the school is that there were too few pupils. | The reason why + mệnh đề + is / was that + mệnh đề; không dùng because.
+R My brother broke the window, not me. | > It was my brother | It was my brother who broke the window, not me. || It was my brother that broke the window, not me. || It was my brother who broke the window. | Nhấn mạnh người: It was … who.

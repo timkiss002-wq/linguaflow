@@ -38,12 +38,11 @@ import { toast } from 'sonner';
 import { Button } from '@/components/ui/button';
 import { PosBadge } from '@/features/vocabulary/PosBadge';
 import { useDeleteWords, useImportWords, useRestoreWords, useVocabulary } from '@/features/vocabulary/api';
-import { topicById } from '@/lib/grammar/drills';
 import { wayById, wayOf } from '@/lib/grammar-ways';
 import { practiceOf } from '@/lib/practice/results';
 import { activeWordsOf, wordsOf, type Day, type Task, type TaskKind } from '@/lib/roadmap/plan';
 import { partLabel, partSpans } from '@/lib/roadmap/parts';
-import { hrefFor, isDone, lockReason, normaliseTerm, setManualDone, tasksOf, topicState, type Context } from '@/lib/roadmap/progress';
+import { isDone, lockReason, normaliseTerm, setManualDone, tasksOf, topicState, type Context } from '@/lib/roadmap/progress';
 import { TONE, type Tone } from '@/lib/ui/tones';
 import { cn } from '@/lib/utils';
 
@@ -177,7 +176,6 @@ export function TaskCard({ task, day, ctx, compact, showDate, emphasis, part }: 
   const lock = lockReason(task, day, ctx);
   const next = emphasis === 'next' && !done && !lock;
   const Icon = ICON[task.kind];
-  const topic = task.topic ? topicById(task.topic) : undefined;
   const ts = task.topic ? topicState(task.topic) : undefined;
   const [open, setOpen] = useState(false);
   const rest = task.kind === 'rest';
@@ -202,7 +200,6 @@ export function TaskCard({ task, day, ctx, compact, showDate, emphasis, part }: 
           <p className={cn('font-semibold leading-snug', done && !rest && 'text-muted-foreground')}>
             {task.title}
             {task.kind === 'grammar-ways' && <span className="font-normal text-muted-foreground"> — {wayById(wayOf(day.date)).name}</span>}
-            {topic && <span className="font-normal text-muted-foreground"> — {topic.title_vi}</span>}
           </p>
           {!compact && !(lock && !done) && <p className="mt-1 text-sm text-muted-foreground">{task.detail}</p>}
           {ts && (task.kind === 'grammar-learn' || task.kind === 'grammar-drill') && (
@@ -261,7 +258,7 @@ export function TaskCard({ task, day, ctx, compact, showDate, emphasis, part }: 
         <div className="mt-3 flex flex-wrap items-center gap-2 pl-[52px]">
           {task.href && !lock && (
             <Button size="sm" asChild variant={done || emphasis === 'quiet' ? 'outline' : 'default'}>
-              <Link to={hrefFor(task)!}>{task.kind === 'vocab-active' ? (done ? 'Xem / sửa câu' : 'Học cụm & viết câu') : done ? 'Làm lại' : task.kind === 'vocab-new' ? 'Mở Sổ từ' : 'Bắt đầu'}</Link>
+              <Link to={task.href}>{task.kind === 'vocab-active' ? (done ? 'Xem / sửa câu' : 'Học cụm & viết câu') : done ? 'Làm lại' : task.kind === 'vocab-new' ? 'Mở Sổ từ' : 'Bắt đầu'}</Link>
             </Button>
           )}
           {!AUTO_ONLY.includes(task.kind) && !lock && (

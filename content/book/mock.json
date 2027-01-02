@@ -1,0 +1,415 @@
+{
+ "id": "mock",
+ "name": "Full Practice Test",
+ "title": "Reading, Writing, Speaking",
+ "exercises": [
+  {
+   "id": "T1",
+   "title": "The Box That Rebuilt the World’s Ports",
+   "kind": "Reading · 13 câu",
+   "skill": "reading",
+   "minutes": 20,
+   "reading": {
+    "test": "reading-3",
+    "part": "r3-p1"
+   }
+  },
+  {
+   "id": "T2",
+   "title": "Waiting Their Turn",
+   "kind": "Reading · 13 câu",
+   "skill": "reading",
+   "minutes": 20,
+   "reading": {
+    "test": "reading-3",
+    "part": "r3-p2"
+   }
+  },
+  {
+   "id": "T3",
+   "title": "Handing Over Our Memory",
+   "kind": "Reading · 14 câu",
+   "skill": "reading",
+   "minutes": 20,
+   "reading": {
+    "test": "reading-3",
+    "part": "r3-p3"
+   }
+  },
+  {
+   "id": "T4",
+   "title": "Writing Task 1: rainwater",
+   "kind": "Writing Task 1",
+   "skill": "writing",
+   "minutes": 20,
+   "structures": [
+    "passive-voice"
+   ],
+   "ask": "Viết trong khoảng 20 phút, ít nhất 150 từ.",
+   "intro": [
+    {
+     "t": "note",
+     "b": [
+      {
+       "t": "p",
+       "x": "The diagram below shows how rainwater is collected and used in an office building. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words."
+      }
+     ]
+    },
+    {
+     "t": "fig",
+     "src": "ft-w1.svg",
+     "alt": "Sơ đồ thu và dùng nước mưa trong một tòa nhà văn phòng: mưa chảy từ mái dốc vào máng, xuống ống, qua bộ lọc bỏ lá, vào bể lớn dưới đất (nước thừa thấm ra đất); nước được bơm lên, xử lý bằng tia cực tím, vào bể thứ hai dưới mái, rồi chảy xuống nhà vệ sinh ở hai tầng dưới và vòi nước trong vườn; khi bể trên thấp thì bổ sung nước máy."
+    }
+   ],
+   "parts": [
+    {
+     "kind": "open",
+     "items": [
+      {
+       "q": "Bài viết của bạn",
+       "rows": 14,
+       "words": [
+        150,
+        0
+       ]
+      }
+     ],
+     "model": [
+      {
+       "t": "model",
+       "title": "Bài viết tham khảo (khoảng 190 từ)",
+       "b": [
+        {
+         "t": "p",
+         "x": "The diagram illustrates how an office building collects rainwater and uses it both indoors and outdoors."
+        },
+        {
+         "t": "p",
+         "x": "Overall, this is a linear process that begins when rain falls on the roof and ends at the toilets and the garden tap. The water is stored twice, first below ground and then near the top of the building, and it is cleaned at two points along the way."
+        },
+        {
+         "t": "p",
+         "x": "In the first stage, rain runs off the sloping roof into a gutter and flows down a pipe at the side of the building. Before it goes underground, it passes through a filter, which removes leaves. It is then kept in a large tank below the building. If this tank becomes full, the extra water is released into the soil."
+        },
+        {
+         "t": "p",
+         "x": "When water is needed, it is pumped out of the underground tank and treated with ultraviolet light, which kills bacteria. Once it has been treated, it is sent up to a second tank under the roof. From there, it flows down to the toilets on the two lower floors and to a tap in the garden. If the level in the roof tank is low, mains water is added."
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "x": "**Cách phát triển ý:** đoạn overview nêu điểm đầu, điểm cuối và hai đặc điểm nổi bật (hai lần chứa, hai lần làm sạch). Hai đoạn chi tiết chia theo mốc tự nhiên: trước và sau bể ngầm."
+      },
+      {
+       "t": "p",
+       "x": "**Đáng học:** *runs off the roof into · passes through a filter · is released into · Once it has been treated, … · mains water is added*."
+      },
+      {
+       "t": "p",
+       "x": "**Nhận xét theo tiêu chí**"
+      },
+      {
+       "t": "ul",
+       "x": [
+        "**Task Achievement:** đủ mọi giai đoạn, kể cả hai nhánh phụ (nước thừa, nước máy bổ sung); không thêm thông tin ngoài hình.",
+        "**Coherence and Cohesion:** trình tự rõ nhờ *In the first stage, Before, then, Once, From there*.",
+        "**Lexical Resource:** động từ chính xác cho từng bước, không lặp *go*.",
+        "**Grammatical Range and Accuracy:** bị động hiện tại đơn nhất quán; có mệnh đề quan hệ và câu điều kiện."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T5",
+   "title": "Writing Task 2: electronic payment",
+   "kind": "Writing Task 2",
+   "skill": "writing",
+   "minutes": 40,
+   "structures": [
+    "concession"
+   ],
+   "ask": "Viết trong khoảng 40 phút, ít nhất 250 từ. Nêu lý do và ví dụ từ hiểu biết hoặc trải nghiệm của bạn.",
+   "intro": [
+    {
+     "t": "note",
+     "b": [
+      {
+       "t": "p",
+       "x": "*In many cities, a growing number of shops and services accept only electronic payment. Some people think that this is convenient and safe, while others believe that it is unfair to certain groups. Discuss both these views and give your own opinion.*"
+      }
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "kind": "open",
+     "items": [
+      {
+       "q": "Bài viết của bạn",
+       "rows": 18,
+       "words": [
+        250,
+        0
+       ]
+      }
+     ],
+     "model": [
+      {
+       "t": "model",
+       "title": "Bài viết tham khảo (khoảng 300 từ)",
+       "b": [
+        {
+         "t": "p",
+         "x": "In a growing number of cities, cash is no longer accepted in shops, on buses or in cafés. While electronic payment is undoubtedly quick and secure for most customers, I believe that refusing cash altogether is unfair to people who cannot easily use the alternative."
+        },
+        {
+         "t": "p",
+         "x": "Those who support the change point to its practical advantages. A payment by card or phone takes a few seconds, and there is no need to count coins or search for change. It is also safer for businesses, since a shop with no cash in the till is less attractive to thieves, and staff do not have to carry money to the bank at the end of the day. For a small café, these savings can make a real difference."
+        },
+        {
+         "t": "p",
+         "x": "On the other hand, a cashless city does not serve everyone equally. Some elderly people have never used a banking app, and some people on low incomes have no bank account at all. When a bus company or a pharmacy stops taking cash, these groups are not merely inconvenienced; they may be unable to travel or to buy medicine. Electronic systems can also fail, and a power cut can bring business to a halt if there is nothing to fall back on."
+        },
+        {
+         "t": "p",
+         "x": "In my view, the two positions can be reconciled. Private shops should be free to encourage electronic payment, perhaps by offering faster service to those who use it, but essential services such as transport, pharmacies and food shops should be required to accept cash as well. This would preserve most of the benefits without shutting anyone out."
+        },
+        {
+         "t": "p",
+         "x": "In conclusion, electronic payment is convenient and generally safe, but it should not become the only option. As long as some people depend on cash, essential services ought to accept it."
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "x": "**Cách phát triển ý:** mỗi quan điểm một đoạn, có cơ chế và ví dụ; đoạn thứ tư không chỉ chọn phe mà đề xuất một ranh giới cụ thể (cửa hàng tư nhân và dịch vụ thiết yếu). Cách làm này trả lời trọn vẹn phần *give your own opinion*."
+      },
+      {
+       "t": "p",
+       "x": "**Đáng học:** *point to its practical advantages · not merely … ; they may… · bring business to a halt · fall back on · the two positions can be reconciled · shut anyone out*."
+      },
+      {
+       "t": "p",
+       "x": "**Nhận xét theo tiêu chí**"
+      },
+      {
+       "t": "ul",
+       "x": [
+        "**Task Response:** bàn đủ hai quan điểm, ý kiến nêu từ mở bài và được phát triển riêng.",
+        "**Coherence and Cohesion:** câu chủ đề rõ ở đầu mỗi đoạn; *these savings, these groups, This* nối ý.",
+        "**Lexical Resource:** chính xác, tránh lặp *electronic payment* bằng *the change, a cashless city, the alternative*.",
+        "**Grammatical Range and Accuracy:** nhượng bộ (*While…*), điều kiện (*As long as…*), bị động (*should be required to*)."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T6",
+   "title": "Speaking Parts 1–3",
+   "kind": "Speaking Part 1–3",
+   "skill": "speaking",
+   "minutes": 14,
+   "ask": "Nói liền ba phần như khi thi (11–14 phút) và ghi âm lại.",
+   "intro": [
+    {
+     "t": "note",
+     "b": [
+      {
+       "t": "p",
+       "x": "**Describe a time when you had to wait a long time for something.**"
+      },
+      {
+       "t": "p",
+       "x": "You should say:"
+      },
+      {
+       "t": "ul",
+       "x": [
+        "what you were waiting for",
+        "how long you had to wait",
+        "what you did while you were waiting"
+       ]
+      },
+      {
+       "t": "p",
+       "x": "and explain how you felt when the wait was over."
+      }
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "kind": "open",
+     "ask": "Part 1 (4–5 phút): việc học hoặc công việc; âm nhạc",
+     "items": [
+      {
+       "n": "1",
+       "q": "Do you work, or are you a student?",
+       "rows": 2
+      },
+      {
+       "n": "2",
+       "q": "What do you find most interesting about what you do?",
+       "rows": 2
+      },
+      {
+       "n": "3",
+       "q": "Would you like to change anything about your daily routine?",
+       "rows": 2
+      },
+      {
+       "n": "4",
+       "q": "What kind of music do you listen to most often?",
+       "rows": 2
+      },
+      {
+       "n": "5",
+       "q": "Did you learn to play an instrument as a child?",
+       "rows": 2
+      },
+      {
+       "n": "6",
+       "q": "Do you prefer listening to music alone or with other people?",
+       "rows": 2
+      }
+     ]
+    },
+    {
+     "kind": "open",
+     "ask": "Part 2 (1 phút chuẩn bị, 1–2 phút nói)",
+     "items": [
+      {
+       "q": "Ghi chú của bạn",
+       "rows": 4
+      }
+     ]
+    },
+    {
+     "kind": "open",
+     "ask": "Part 3 (4–5 phút)",
+     "items": [
+      {
+       "n": "1",
+       "q": "Are people less patient today than they were in the past?",
+       "rows": 2
+      },
+      {
+       "n": "2",
+       "q": "Why do some people prefer to do things at the last minute?",
+       "rows": 2
+      },
+      {
+       "n": "3",
+       "q": "Is it always a good thing when services become faster?",
+       "rows": 2
+      },
+      {
+       "n": "4",
+       "q": "How can parents teach children to be patient?",
+       "rows": 2
+      }
+     ],
+     "model": [
+      {
+       "t": "model",
+       "title": "Part 1 tham khảo",
+       "b": [
+        {
+         "t": "p",
+         "x": "**1.** I’m a student, in my third year. I’m studying business administration, and I’m hoping to specialise in transport planning."
+        },
+        {
+         "t": "p",
+         "x": "**2.** Probably the way small decisions add up. You change the order in which a van visits five shops, and suddenly it saves an hour a day. I like being able to see the result so quickly."
+        },
+        {
+         "t": "p",
+         "x": "**3.** I’d like to get up earlier, to be honest. I do my best work before breakfast, but I rarely manage it, because I stay up too late the night before."
+        },
+        {
+         "t": "p",
+         "x": "**4.** Mostly quiet songs, just a guitar and a voice. I find them easy to work to, as long as I already know the words."
+        },
+        {
+         "t": "p",
+         "x": "**5.** I had piano lessons for two years, but I hardly ever practised, so I can’t play much now. I do regret it a bit."
+        },
+        {
+         "t": "p",
+         "x": "**6.** On my own, usually, because I like to choose the next song myself. Live music is different, though. A concert isn’t half as good without friends."
+        }
+       ]
+      },
+      {
+       "t": "model",
+       "title": "Part 2 tham khảo",
+       "b": [
+        {
+         "t": "p",
+         "x": "I’m going to talk about waiting for my university entrance results a few years ago. There were about three weeks between the exams and the results, which isn’t long, but it felt like half a year."
+        },
+        {
+         "t": "p",
+         "x": "For the first few days I did absolutely nothing. I slept late and checked the news every hour, even though I knew perfectly well that nothing would be announced yet. Eventually my aunt got tired of watching me walk round the house, and she asked me to help in her noodle shop. I washed bowls, took orders and learned how to make the broth, and I was so tired in the evenings that I fell asleep before I could start worrying."
+        },
+        {
+         "t": "p",
+         "x": "When the results finally came out, I was in the middle of serving a table of eight. My aunt read them out from her phone, and the customers actually clapped. Of course I was relieved that I’d passed, but the odd thing is that what I remember best isn’t the score. It’s how much faster those last two weeks went once I had something to do. Since then, whenever I’m waiting for important news, I find a job to keep my hands busy."
+        }
+       ]
+      },
+      {
+       "t": "model",
+       "title": "Part 3 tham khảo",
+       "b": [
+        {
+         "t": "p",
+         "x": "**1.** In some ways, yes. If a page takes five seconds to load, we give up, which would have seemed ridiculous twenty years ago. But I think it’s our expectations that have changed, not our nature. The same person who can’t wait for a video will happily spend years training for a marathon."
+        },
+        {
+         "t": "p",
+         "x": "**2.** Some of them genuinely work better under pressure, I suspect, because a deadline forces them to decide. For others it’s a way of avoiding something unpleasant. The trouble is that when anything goes wrong, there’s no time left to fix it."
+        },
+        {
+         "t": "p",
+         "x": "**3.** Not always. Faster delivery is convenient, but it puts a lot of pressure on drivers, and we end up ordering things we don’t need. In health care, I’d much rather have a doctor who takes her time."
+        },
+        {
+         "t": "p",
+         "x": "**4.** Mainly by example, I think. If parents pick up their phones every time there’s a queue, children learn that waiting is unbearable. Simple activities help too, like baking or growing vegetables, where there’s no way of speeding things up."
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "x": "**Cách phát triển ý:** Part 2 chia ba chặng (sốt ruột, bận rộn, kết quả) và kết bằng bài học, trả lời đúng ý *how you felt when the wait was over*. Part 3 luôn có một vế đối chiếu (*But, For others, Not always*)."
+      },
+      {
+       "t": "p",
+       "x": "**Đáng học:** *add up · to be honest · the odd thing is that… · under pressure · end up* + V-ing *· there’s no way of* + V-ing."
+      },
+      {
+       "t": "p",
+       "x": "**Nhận xét theo tiêu chí**"
+      },
+      {
+       "t": "ul",
+       "x": [
+        "**Fluency and Coherence:** câu dài ngắn đan xen, từ nối tự nhiên của văn nói (*though, Eventually, Since then*).",
+        "**Lexical Resource:** cụm từ đời thường chính xác, không cố dùng từ khó.",
+        "**Grammatical Range and Accuracy:** câu chẻ (*it’s our expectations that have changed*), *which* thay cho cả mệnh đề, câu điều kiện.",
+        "**Pronunciation:** khi tự luyện, nhấn vào từ mang nghĩa (*expectations, nature, deadline*) và ngắt hơi sau mỗi cụm ý."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

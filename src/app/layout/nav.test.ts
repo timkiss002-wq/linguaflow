@@ -19,6 +19,12 @@ it('has five areas without the old Listening tests, dictation or Chinese, and a 
   expect(tabs).not.toContain('/truyen');
   expect(tabs).not.toContain('/insights');
   expect(tabFor(sectionFor('/ngu-phap/2026-12-30'), '/ngu-phap/2026-12-30')?.label).toBe('Ngữ pháp');
+  // the coursebook and the IELTS structures, both done without the menu around them
+  for (const path of ['/grammar/sach/1.5', '/grammar/tenses']) {
+    expect(tabFor(sectionFor(path), path)?.label).toBe('Ngữ pháp');
+    expect(isFocusRoute(path)).toBe(true);
+  }
+  expect(isFocusRoute('/grammar')).toBe(false);
   expect(tabs).not.toContain('/speaking');
   expect(tabs).not.toContain('/cum-tu');
   expect(tabs).not.toContain('/on-thi');

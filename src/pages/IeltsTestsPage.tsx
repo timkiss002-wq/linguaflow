@@ -307,7 +307,7 @@ function PartCard({ test, part, index, unit, stat, loading }: { test: PracticeTe
           <HistoryIcon className="size-3" aria-hidden /> {loading ? '…' : stat ? `Bạn đã làm ${stat.tries} lần` : 'Bạn chưa làm'}
         </span>
         <span className={cn('absolute bottom-0 left-0 rounded-tr-lg px-2.5 py-1 text-xs font-semibold text-white', PART_COLOR[index % PART_COLOR.length])}>
-          {test.pack ? `${part.title} · ${index + 1}` : `${unit} ${index + 1}`}
+          {test.pack ? part.title : `${unit} ${index + 1}`}
         </span>
         {pct !== null && (
           <span className={cn('absolute right-2 top-2 rounded-full px-2 py-0.5 text-xs font-semibold', pct >= 70 ? 'bg-success text-success-foreground' : 'bg-white/90 text-slate-900')}>{pct}% đúng</span>

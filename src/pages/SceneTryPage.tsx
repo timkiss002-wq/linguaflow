@@ -21,8 +21,8 @@ function Try({ id }: { id: string }) {
   const next = SCENES[(SCENES.indexOf(scene) + 1) % SCENES.length]!;
   return (
     <div className="mx-auto max-w-5xl space-y-5">
-      <Link to="/grammar" className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground hover:underline">
-        <ArrowLeft className="size-3.5" aria-hidden /> Ngữ pháp
+      <Link to="/grammar?xem=tro-chuyen" className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground hover:underline">
+        <ArrowLeft className="size-3.5" aria-hidden /> Trò chuyện
       </Link>
       <h1 className="text-2xl font-bold tracking-tight">{summary ? 'Tổng hợp buổi trò chuyện' : scene.title}</h1>
       {over ? (
@@ -30,7 +30,7 @@ function Try({ id }: { id: string }) {
           <SceneEnd scene={scene} slips={slips} title={summary ? scene.title : undefined} kept={false} />
           <Button asChild>
             {summary ? (
-              <Link to="/grammar">Về trang Ngữ pháp</Link>
+              <Link to="/grammar?xem=tro-chuyen">Về trang Trò chuyện</Link>
             ) : (
               <Link to={`/hoi-thoai/${next.id}`}>Đoạn khác: {next.title}</Link>
             )}

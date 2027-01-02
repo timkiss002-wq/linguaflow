@@ -1,0 +1,668 @@
+{
+ "id": "unit-5",
+ "name": "Unit 5",
+ "title": "Environment and Wildlife",
+ "exercises": [
+  {
+   "id": "5.1",
+   "title": "Cause and effect",
+   "kind": "Nối hai vế câu",
+   "skill": "vocab",
+   "minutes": 7,
+   "level": 2,
+   "structures": [
+    "conditional-clauses",
+    "purpose-result"
+   ],
+   "ask": "Nối đầu câu (1–8) với vế sau (a–h) hợp nghĩa.",
+   "parts": [
+    {
+     "kind": "match",
+     "options": [
+      [
+       "a",
+       "poaching remains difficult to stop."
+      ],
+      [
+       "b",
+       "the balance of a whole ecosystem can change."
+      ],
+      [
+       "c",
+       "many species lose their natural habitat."
+      ],
+      [
+       "d",
+       "it can still be extinct in the wild."
+      ],
+      [
+       "e",
+       "carbon emissions from heating fall."
+      ],
+      [
+       "f",
+       "the water becomes contaminated and fish die."
+      ],
+      [
+       "g",
+       "local people have a financial reason to protect them."
+      ],
+      [
+       "h",
+       "recyclable material ends up in landfill."
+      ]
+     ],
+     "items": [
+      {
+       "n": "1",
+       "q": "When forests are cleared for farming …",
+       "a": "c"
+      },
+      {
+       "n": "2",
+       "q": "If factories release waste into a river …",
+       "a": "f"
+      },
+      {
+       "n": "3",
+       "q": "Unless household rubbish is sorted …",
+       "a": "h"
+      },
+      {
+       "n": "4",
+       "q": "Because some animals are worth a fortune to criminals …",
+       "a": "a"
+      },
+      {
+       "n": "5",
+       "q": "As more homes switch to renewable energy …",
+       "a": "e"
+      },
+      {
+       "n": "6",
+       "q": "When a single species disappears …",
+       "a": "b"
+      },
+      {
+       "n": "7",
+       "q": "Where tourists pay to see animals in the wild …",
+       "a": "g"
+      },
+      {
+       "n": "8",
+       "q": "Although a species may survive in zoos …",
+       "a": "d"
+      }
+     ]
+    }
+   ],
+   "after": [
+    {
+     "t": "p",
+     "x": "**Căn cứ:** đọc liên từ trước. *Unless* (câu 3) cần một kết quả xấu; *Although* (câu 8) cần một ý trái ngược; *As more…* (câu 5) cần một thay đổi diễn ra song song."
+    }
+   ]
+  },
+  {
+   "id": "5.2",
+   "title": "Make it academic",
+   "kind": "Nâng cấp từ vựng",
+   "skill": "vocab",
+   "minutes": 8,
+   "level": 3,
+   "ask": "Thay phần gạch chân bằng cụm từ học thuật trong khung. Có hai cụm thừa.",
+   "parts": [
+    {
+     "kind": "gap",
+     "bank": [
+      "biodiversity",
+      "carbon emissions",
+      "endangered",
+      "large-scale deforestation",
+      "on the verge of extinction",
+      "sustainable tourism",
+      "take precedence over",
+      "wildlife habitats"
+     ],
+     "items": [
+      {
+       "n": "1",
+       "q": "Power plants release large amounts of <u>gases that warm the planet</u>.",
+       "a": [
+        "carbon emissions",
+        "greenhouse gases",
+        "greenhouse gas emissions"
+       ],
+       "w": "Power plants produce large amounts of *carbon emissions*. (*emissions* đi với *produce, cut, reduce*)"
+      },
+      {
+       "n": "2",
+       "q": "The project aims to protect <u>the variety of plants and animals</u> in the wetland.",
+       "a": [
+        "biodiversity"
+       ],
+       "w": "The project aims to protect *biodiversity* in the wetland."
+      },
+      {
+       "n": "3",
+       "q": "This type of turtle is <u>very close to disappearing for ever</u>.",
+       "a": [
+        "on the verge of extinction",
+        "on the brink of extinction"
+       ],
+       "w": "This type of turtle is *on the verge of extinction*."
+      },
+      {
+       "n": "4",
+       "q": "The valley needs <u>a kind of tourism that can continue for years without damage</u>.",
+       "a": [
+        "sustainable tourism"
+       ],
+       "w": "The valley needs *sustainable tourism*."
+      },
+      {
+       "n": "5",
+       "q": "<u>Cutting down forests over huge areas</u> has made floods worse.",
+       "a": [
+        "Large-scale deforestation",
+        "Deforestation on a large scale",
+        "Widespread deforestation"
+       ],
+       "w": "*Large-scale deforestation* has made floods worse."
+      },
+      {
+       "n": "6",
+       "q": "For some voters, jobs <u>are more important than</u> environmental protection.",
+       "a": [
+        "take precedence over",
+        "take priority over"
+       ],
+       "w": "For some voters, jobs *take precedence over* environmental protection."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5.3",
+   "title": "Choose the verb",
+   "kind": "Chọn dạng động từ",
+   "skill": "grammar",
+   "minutes": 7,
+   "level": 2,
+   "structures": [
+    "sv-agreement",
+    "verb-complements"
+   ],
+   "ask": "Chọn dạng đúng.",
+   "parts": [
+    {
+     "kind": "choice",
+     "items": [
+      {
+       "n": "1",
+       "q": "The effects of climate change ___ already visible in the delta.",
+       "o": [
+        "is",
+        "are"
+       ],
+       "a": 1,
+       "w": "Chủ ngữ là *effects*, không phải *climate change*."
+      },
+      {
+       "n": "2",
+       "q": "Protecting wetlands ___ the risk of flooding.",
+       "o": [
+        "reduce",
+        "reduces"
+       ],
+       "a": 1,
+       "w": "V-ing làm chủ ngữ, số ít."
+      },
+      {
+       "n": "3",
+       "q": "One of the main causes of water pollution ___ untreated waste.",
+       "o": [
+        "is",
+        "are"
+       ],
+       "a": 0,
+       "w": "Chủ ngữ là *One*, không phải *causes*."
+      },
+      {
+       "n": "4",
+       "q": "The number of visitors to the park ___ doubled since 2015.",
+       "o": [
+        "has",
+        "have"
+       ],
+       "a": 0,
+       "w": "*The number of* đi với động từ số ít."
+      },
+      {
+       "n": "5",
+       "q": "A number of species ___ found only on this island.",
+       "o": [
+        "is",
+        "are"
+       ],
+       "a": 1,
+       "w": "*A number of* nghĩa là “một số”, đi với số nhiều."
+      },
+      {
+       "n": "6",
+       "q": "Everyone who ___ the beach should take their rubbish home.",
+       "o": [
+        "use",
+        "uses"
+       ],
+       "a": 1,
+       "w": "*Everyone* số ít, nên *who* cũng đi với động từ số ít."
+      },
+      {
+       "n": "7",
+       "q": "The charity has succeeded in ___ shops to use less plastic.",
+       "o": [
+        "persuading",
+        "to persuade"
+       ],
+       "a": 0,
+       "w": "Sau giới từ *in*."
+      },
+      {
+       "n": "8",
+       "q": "The new rules contributed to ___ the amount of waste.",
+       "o": [
+        "reduce",
+        "reducing"
+       ],
+       "a": 1,
+       "w": "*To* trong *contribute to* là giới từ."
+      },
+      {
+       "n": "9",
+       "q": "Neither the farmers nor the council ___ to pay for the fence.",
+       "o": [
+        "want",
+        "wants"
+       ],
+       "a": 1,
+       "w": "Với *neither… nor…*, động từ chia theo danh từ gần nhất (*the council*)."
+      },
+      {
+       "n": "10",
+       "q": "The equipment used by the rangers ___ donated by a local firm.",
+       "o": [
+        "was",
+        "were"
+       ],
+       "a": 0,
+       "w": "*Equipment* không đếm được."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5.4",
+   "title": "Repair a Speaking Part 3 answer",
+   "kind": "Sửa đoạn văn",
+   "skill": "grammar",
+   "minutes": 7,
+   "level": 3,
+   "own": true,
+   "structures": [
+    "sv-agreement",
+    "verb-complements"
+   ],
+   "ask": "Câu trả lời Speaking Part 3 dưới đây có NĂM lỗi. Bấm vào từ sai rồi gõ lại cho đúng.",
+   "intro": [
+    {
+     "t": "p",
+     "x": "**Question:** How can individuals contribute to solving local environmental issues?"
+    }
+   ],
+   "parts": [
+    {
+     "kind": "spot",
+     "items": [
+      {
+       "n": "",
+       "text": "Individuals can play a significant role in [address>addressing] local environmental problems by engaging in simple but effective actions. For example, reducing waste through recycling and composting [help>helps/can help/will help] decrease landfill use. [Addition>In addition/Additionally], using public transport or cycling instead of driving can reduce air pollution. Another impactful action [are>is] supporting or volunteering for local environmental groups that [works>work] on specific issues like park clean-ups or tree planting initiatives.",
+       "w": [
+        "Sau giới từ *in* dùng V-ing.",
+        "Chủ ngữ là *reducing waste* (số ít); *recycling and composting* chỉ là cách thực hiện.",
+        "Cần cụm nối câu; cũng có thể dùng *Additionally*.",
+        "Chủ ngữ là *Another impactful action*.",
+        "*That* thay cho *groups* (số nhiều)."
+       ]
+      }
+     ]
+    }
+   ],
+   "after": [
+    {
+     "t": "model",
+     "title": "Câu trả lời hoàn chỉnh",
+     "b": [
+      {
+       "t": "p",
+       "x": "Individuals can play a significant role **in addressing** local environmental problems by engaging in simple but effective actions. For example, reducing waste through recycling and composting **helps** decrease landfill use. **In addition**, using public transport or cycling instead of driving can reduce air pollution. Another impactful action **is** supporting or volunteering for local environmental groups that **work** on specific issues like park clean-ups or tree planting initiatives."
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Cách phát triển ý:** quan điểm chung (*play a significant role*), rồi ba hành động cụ thể, mỗi hành động gắn với một kết quả. Để câu trả lời tự nhiên hơn khi nói, có thể mở đầu bằng *I think ordinary people can do quite a lot*."
+    }
+   ]
+  },
+  {
+   "id": "5.5",
+   "title": "The missing first sentence",
+   "kind": "Chọn câu chủ đề",
+   "skill": "writing",
+   "minutes": 8,
+   "level": 2,
+   "ask": "Mỗi đoạn thiếu câu đầu. Chọn câu chủ đề phù hợp (A–E). Có hai câu thừa.",
+   "parts": [
+    {
+     "kind": "match",
+     "options": [
+      [
+       "A",
+       "Showing people how much water they use is an effective way to cut waste."
+      ],
+      [
+       "B",
+       "Household goods are too often replaced when they could be repaired."
+      ],
+      [
+       "C",
+       "Water is one of the most important resources on earth."
+      ],
+      [
+       "D",
+       "Mangrove forests give coastal communities food and protection."
+      ],
+      [
+       "E",
+       "Fish is an important part of many people’s diet."
+      ]
+     ],
+     "items": [
+      {
+       "n": "1",
+       "q": "… A dripping tap can lose several litres of water a day, and most families have no idea. When meters were installed in one apartment block, residents could see their daily use, and consumption fell within a month.",
+       "a": "A",
+       "w": "vòi nước rỉ và đồng hồ nước đều nói về việc người dân *nhìn thấy* lượng nước mình dùng. Câu C quá chung, áp dụng được cho mọi đoạn về nước."
+      },
+      {
+       "n": "2",
+       "q": "… Many of the fish sold in city markets begin life in these shallow, muddy waters, where the roots of the trees protect them from larger animals. The same roots hold the soil together and break the force of storm waves before they reach the villages behind.",
+       "a": "D",
+       "w": "có hai ý phụ, nguồn cá và lá chắn sóng. Câu D bao quát cả hai; câu E chỉ nói về cá."
+      },
+      {
+       "n": "3",
+       "q": "… It is usually cheaper to buy a new kettle than to have an old one mended, and spare parts are often impossible to find. As a result, products that need only a small repair are thrown away after two or three years.",
+       "a": "B",
+       "w": "cả ba chi tiết đều giải thích vì sao đồ gia dụng bị vứt đi thay vì được sửa."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5.6",
+   "title": "Paraphrase the topic sentences",
+   "kind": "Paraphrase câu chủ đề",
+   "skill": "paraphrase",
+   "minutes": 12,
+   "level": 3,
+   "own": true,
+   "ask": "Viết lại từng câu chủ đề bằng lời của bạn. Kiểm tra xem câu mới còn bao được cả hai ý phụ không.",
+   "intro": [
+    {
+     "t": "note",
+     "title": "Đề bài",
+     "b": [
+      {
+       "t": "p",
+       "x": "Some people say that too much attention and too many resources are given to protect wild animals and birds. To what extent do you agree or disagree?"
+      },
+      {
+       "t": "p",
+       "x": "**Thesis statement.** While wildlife conservation is vital and beneficial, it is equally important to make sure it does not take precedence over essential human needs."
+      }
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "kind": "open",
+     "items": [
+      {
+       "q": "**Body 1.** Conserving wildlife can bring significant economic and ecological benefits to human society.\n• Wildlife tourism generates income for local communities and raises awareness about environmental protection.\n• Many species play a key role in controlling pests and maintaining natural resources that humans rely on.",
+       "rows": 3
+      },
+      {
+       "q": "**Body 2.** However, urgent social issues often deserve greater priority than wildlife conservation programmes.\n• Urban poverty, housing shortages and healthcare systems often require more immediate investment than conservation programmes.\n• Large sums of money are sometimes spent on protecting iconic species, while basic community needs remain unmet.",
+       "rows": 3
+      }
+     ],
+     "model": [
+      {
+       "t": "h",
+       "x": "Body 1"
+      },
+      {
+       "t": "model",
+       "b": [
+        {
+         "t": "p",
+         "x": "Protecting wild animals contributes to economic development and the stability of natural ecosystems."
+        }
+       ]
+      },
+      {
+       "t": "ul",
+       "x": [
+        "**Kỹ thuật:** đồng nghĩa theo cụm (*conserving wildlife* → *protecting wild animals*); đổi từ loại (*economic and ecological benefits* → *economic development and the stability of natural ecosystems*).",
+        "**Kiểm tra với ý phụ:** *economic development* đỡ ý du lịch; *stability of natural ecosystems* đỡ ý kiểm soát sâu bệnh.",
+        "**Phương án khác:** *Human communities benefit, both financially and ecologically, when wildlife is protected.*"
+       ]
+      },
+      {
+       "t": "h",
+       "x": "Body 2"
+      },
+      {
+       "t": "model",
+       "b": [
+        {
+         "t": "p",
+         "x": "Nevertheless, public investment in human welfare should be given more attention than efforts to protect animals."
+        }
+       ]
+      },
+      {
+       "t": "ul",
+       "x": [
+        "**Kỹ thuật:** đổi từ nối (*However* → *Nevertheless*); gộp *urgent social issues* thành *human welfare*; đổi *deserve greater priority* thành *should be given more attention*.",
+        "**Điểm có thể chỉnh:** *investment* thường đi với *take priority* hơn là *be given attention*.",
+        "**Phương án khác:** *Nevertheless, spending on basic human needs should usually come before spending on animal protection.*"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5.7",
+   "title": "The Return of the Beaver",
+   "kind": "Reading · 13 câu",
+   "skill": "reading",
+   "minutes": 20,
+   "level": 4,
+   "reading": {
+    "test": "book-units",
+    "part": "bk-5-7"
+   }
+  },
+  {
+   "id": "5.8",
+   "title": "Speaking Part 3: people and the environment",
+   "kind": "Speaking Part 3",
+   "skill": "speaking",
+   "minutes": 15,
+   "level": 3,
+   "ask": "Ghi ba từ khóa cho mỗi câu (ý kiến, lý do, ví dụ), rồi nói 30–45 giây mỗi câu.",
+   "parts": [
+    {
+     "kind": "open",
+     "items": [
+      {
+       "n": "1",
+       "q": "Why do some people take little interest in environmental problems?",
+       "rows": 2
+      },
+      {
+       "n": "2",
+       "q": "Should governments punish companies that pollute, or help them to change?",
+       "rows": 2
+      },
+      {
+       "n": "3",
+       "q": "Are people today more aware of the environment than their grandparents were?",
+       "rows": 2
+      },
+      {
+       "n": "4",
+       "q": "Is it right to spend large sums of money on protecting one species?",
+       "rows": 2
+      },
+      {
+       "n": "5",
+       "q": "How might the way people shop change in the next twenty years?",
+       "rows": 2
+      }
+     ],
+     "model": [
+      {
+       "t": "model",
+       "title": "Câu trả lời tham khảo",
+       "b": [
+        {
+         "t": "p",
+         "x": "**1.** I think it’s largely because the consequences feel distant. If your street floods, you act, but a small rise in temperature is hard to notice. People who are struggling to pay the rent also have more immediate worries."
+        },
+        {
+         "t": "p",
+         "x": "**2.** I’d argue that you need both, but in the right order. A small factory may simply not have the money to replace its equipment, so a loan makes more sense than a fine. If a firm has been helped and carries on polluting, though, then the punishment should be serious."
+        },
+        {
+         "t": "p",
+         "x": "**3.** They’re certainly better informed. Children now learn about climate change at primary school, whereas my grandparents had never heard the term. Having said that, my grandparents wasted far less. They repaired clothes and reused every jar, so awareness and behaviour aren’t the same thing."
+        },
+        {
+         "t": "p",
+         "x": "**4.** It depends on what the money achieves. Protecting a tiger, for instance, means protecting the whole forest it lives in, so hundreds of other species benefit as well. I’d be less comfortable with spending millions on an animal that only survives in a cage."
+        },
+        {
+         "t": "p",
+         "x": "**5.** I can see refill shops becoming much more common, where you bring your own bottles. It’s likely that delivery will change too, because companies are under pressure to cut packaging. Whether people will buy less overall is another question."
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "x": "**Cách phát triển ý:** mỗi câu trả lời có quan điểm ngay câu đầu, lý do ở câu hai, rồi giới hạn hoặc ví dụ. Câu 3 so sánh hai thế hệ bằng *whereas* và *Having said that*."
+      },
+      {
+       "t": "p",
+       "x": "**Đáng học:** *the consequences feel distant · carry on* + V-ing *· be under pressure to · … is another question*."
+      },
+      {
+       "t": "p",
+       "x": "**Nhận xét theo tiêu chí:** ý được mở rộng hợp lý, từ nối tự nhiên của văn nói (*though, too, as well*); kết hợp câu điều kiện, so sánh và dự đoán."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5.9",
+   "title": "From notes to a linked paragraph",
+   "kind": "Viết đoạn văn",
+   "skill": "writing",
+   "minutes": 20,
+   "level": 4,
+   "structures": [
+    "compound-linkers"
+   ],
+   "ask": "Chọn Body 1 hoặc Body 2 của Bài 5.6 và viết cả đoạn (90–110 từ). Mở đầu bằng câu chủ đề bạn đã paraphrase, phát triển cả hai ý phụ, thêm một ví dụ và dùng this + danh từ ít nhất một lần.",
+   "intro": [
+    {
+     "t": "note",
+     "title": "Đề bài",
+     "b": [
+      {
+       "t": "p",
+       "x": "Some people say that too much attention and too many resources are given to protect wild animals and birds. To what extent do you agree or disagree?"
+      },
+      {
+       "t": "p",
+       "x": "**Thesis statement.** While wildlife conservation is vital and beneficial, it is equally important to make sure it does not take precedence over essential human needs."
+      }
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "kind": "open",
+     "items": [
+      {
+       "q": "Đoạn văn của bạn",
+       "rows": 9,
+       "words": [
+        90,
+        110
+       ]
+      }
+     ],
+     "model": [
+      {
+       "t": "model",
+       "title": "Body 1 tham khảo (khoảng 100 từ)",
+       "b": [
+        {
+         "t": "p",
+         "x": "Human communities benefit, both financially and ecologically, when wildlife is protected. Visitors who come to see animals in the wild pay for guides, food and accommodation, and **this income** gives local people a practical reason to look after the area. In some villages near national parks, for example, families who once cut wood for a living now work as drivers and cooks. Many species also do jobs that would otherwise be costly. Owls and bats keep rats and insects under control, which reduces the need for chemicals on farmland. **These services** are easy to overlook until the animals that provide them have gone."
+        }
+       ]
+      },
+      {
+       "t": "model",
+       "title": "Body 2 tham khảo (khoảng 100 từ)",
+       "b": [
+        {
+         "t": "p",
+         "x": "Nevertheless, spending on basic human needs should usually come before spending on animal protection. In many growing cities, families live in overcrowded housing and wait months for medical treatment, and **these problems** become more expensive the longer they are ignored. It is difficult to defend large budgets for a handful of famous species in such circumstances. A breeding programme for one popular animal, for example, may cost as much as running a small clinic. Conservation should certainly not be abandoned, but it is more likely to win public support when people feel that their own needs have been met first."
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "x": "**Cách phát triển ý:** câu chủ đề → ý phụ 1 và cơ chế → ví dụ → ý phụ 2 → câu chốt. *This income, these services, these problems* vừa nối câu vừa tóm tắt ý trước."
+      },
+      {
+       "t": "p",
+       "x": "**Nhận xét theo tiêu chí:** Coherence and Cohesion mạnh vì các câu liên kết bằng nghĩa; Body 1 chỉ cần hai từ nối (*for example, also*). Body 2 có câu nhượng bộ ở cuối để giữ cân bằng với thesis."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -6,8 +6,7 @@ import { Button } from '@/components/ui/button';
 import { McqRunner } from '@/features/daily/McqRunner';
 import { TRACKS } from '@/features/path/PathPanel';
 import { TEST_PASS, chapterById, saveTest, testItems, trackState, type PathChapter } from '@/lib/path';
-import { POINTS } from '@/lib/grammar-ways';
-import { todayKey } from '@/lib/roadmap/plan';
+import { structureById } from '@/lib/grammar/structures';
 import { useSpeech } from '@/features/audio/useSpeech';
 
 /** /chang/:chapterId — one chapter of a track: what to study, then the test that opens the next chapter. */
@@ -87,17 +86,17 @@ function Chapter({ chapter }: { chapter: PathChapter }) {
           {chapter.topic ? (
             <section className="rounded-xl border bg-card p-4">
               <h2 className="font-semibold">1. Học bài</h2>
-              <p className="mt-1 text-sm text-muted-foreground">Ba điểm của chương được học dần trong bài ngữ pháp mỗi ngày:</p>
+              <p className="mt-1 text-sm text-muted-foreground">Các điểm của chương được học dần trong bài ngữ pháp mỗi ngày. Muốn học ngay thì mở công thức và bài luyện.</p>
               <ul className="mt-2 list-disc space-y-1 pl-5 text-sm">
-                {POINTS.filter((p) => p.topic === chapter.topic).map((p) => (
+                {structureById(chapter.topic)!.points.map((p) => (
                   <li key={p.id}>
                     <b>{p.name}.</b> {p.rule}
                   </li>
                 ))}
               </ul>
               <Button asChild variant="outline" className="mt-3">
-                <Link to={`/ngu-phap/${todayKey()}`}>
-                  <BookOpen aria-hidden /> Học bài hôm nay
+                <Link to={`/grammar/${chapter.topic}`}>
+                  <BookOpen aria-hidden /> Công thức và bài luyện
                 </Link>
               </Button>
             </section>

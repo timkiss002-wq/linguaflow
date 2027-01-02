@@ -2,7 +2,6 @@ import { CalendarDays, Flag, Lock } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { PathPanel } from '@/features/path/PathPanel';
 import { useRoadmapContext } from '@/features/roadmap/useRoadmap';
-import { topicById } from '@/lib/grammar/drills';
 import { PHASES, TARGET_BAND, WEEKS, WEEKDAY_VI, daysOfWeek, formatDay, toDate, todayKey, type Week } from '@/lib/roadmap/plan';
 import { dayLock, dayStatus, type Context, type DayStatus } from '@/lib/roadmap/progress';
 import { cn } from '@/lib/utils';
@@ -16,7 +15,7 @@ export default function RoadmapPage() {
   return (
     <div className="space-y-6">
       <header className="rounded-2xl border bg-card p-5">
-        <p className="text-sm font-medium text-muted-foreground">Lộ trình mới từ 12/12 · tính lại từ 0%</p>
+        <p className="text-sm font-medium text-muted-foreground">Ngữ pháp theo bộ 20 cấu trúc mới từ 02/01 · tính lại từ 0%</p>
         <h1 className="mt-1 text-2xl font-bold tracking-tight sm:text-3xl">Đường tới IELTS {TARGET_BAND.toFixed(1)}</h1>
         <p className="mt-1 max-w-2xl text-sm text-muted-foreground">
           Ngữ pháp và từ vựng là hai chặng riêng. Qua bài kiểm tra của chương (đúng từ 50%) là mở chương sau, không phải đợi ngày. Ngày ghi trên mỗi chương là mốc nên xong để còn năm tuần cuối (từ 08/03) luyện đề.
@@ -62,7 +61,6 @@ const STATE_LABEL: Record<DayStatus['state'], string> = { done: 'xong', partial:
 function WeekRow({ week, ctx, today, current }: { week: Week; ctx: Context; today: string; current: boolean }) {
   const days = daysOfWeek(week.n);
   const end = days[days.length - 1]!.date;
-  const grammar = week.grammar?.map((g) => topicById(g)?.title_vi).join(' · ');
   return (
     <div className={cn('grid gap-3 p-4 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-center', current && 'bg-primary/5')} data-week={week.n}>
       <div className="min-w-0">
@@ -71,9 +69,8 @@ function WeekRow({ week, ctx, today, current }: { week: Week; ctx: Context; toda
         </p>
         <p className="font-semibold">{week.title}</p>
         <p className="text-sm text-muted-foreground">{week.focus}</p>
-        {(grammar || week.skill || week.frames) && (
+        {(week.skill || week.frames) && (
           <p className="mt-1 text-xs text-muted-foreground">
-            {grammar && <>Ngữ pháp: {grammar}</>}
             {week.skill && <>Reading: {week.skill.name}</>}
             {week.frames && <> · Writing: {week.frames.join(', ')}</>}
           </p>

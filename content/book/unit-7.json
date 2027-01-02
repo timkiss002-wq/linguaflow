@@ -1,0 +1,728 @@
+{
+ "id": "unit-7",
+ "name": "Unit 7",
+ "title": "Media and Society",
+ "exercises": [
+  {
+   "id": "7.1",
+   "title": "Words at work",
+   "kind": "Điền từ cho sẵn",
+   "skill": "vocab",
+   "minutes": 7,
+   "level": 2,
+   "ask": "Điền từ trong khung, đổi dạng nếu cần. Có hai từ thừa.",
+   "parts": [
+    {
+     "kind": "gap",
+     "bank": [
+      "bias",
+      "broadcast",
+      "coverage",
+      "credibility",
+      "exaggerate",
+      "exposure",
+      "misinformation",
+      "opinion",
+      "reliable",
+      "verify"
+     ],
+     "items": [
+      {
+       "n": "1",
+       "q": "The accident received extensive ___ on every channel.",
+       "a": [
+        "coverage"
+       ],
+       "w": "*Extensive coverage* là cụm cố định."
+      },
+      {
+       "n": "2",
+       "q": "Before you share a story, ___ it with a second source.",
+       "a": [
+        "verify"
+       ],
+       "w": "Câu mệnh lệnh cần động từ nguyên thể."
+      },
+      {
+       "n": "3",
+       "q": "Papers that print false stories soon lose their ___.",
+       "a": [
+        "credibility"
+       ],
+       "w": "Sau *their* cần danh từ; *lose credibility*."
+      },
+      {
+       "n": "4",
+       "q": "The headline ___ the danger: only two people were hurt.",
+       "a": [
+        "exaggerated",
+        "exaggerates"
+       ],
+       "w": "Thì quá khứ, khớp với *were hurt*; *only two* cho biết mối nguy không lớn như tiêu đề nói."
+      },
+      {
+       "n": "5",
+       "q": "During the storm, ___ about closed roads spread faster than the official announcements.",
+       "a": [
+        "misinformation"
+       ],
+       "w": "Đối lập với *official announcements*."
+      },
+      {
+       "n": "6",
+       "q": "Politicians know that television can shape public ___.",
+       "a": [
+        "opinion"
+       ],
+       "w": "*Shape public opinion*."
+      },
+      {
+       "n": "7",
+       "q": "Long ___ to upsetting images can affect children’s sleep.",
+       "a": [
+        "exposure"
+       ],
+       "w": "*Exposure to* + danh từ."
+      },
+      {
+       "n": "8",
+       "q": "The interview was ___ live from the stadium.",
+       "a": [
+        "broadcast"
+       ],
+       "w": "Bị động *was broadcast*. Ba dạng giống nhau: broadcast – broadcast – broadcast."
+      }
+     ]
+    }
+   ],
+   "after": [
+    {
+     "t": "p",
+     "x": "**Từ thừa:** *bias, reliable*."
+    }
+   ]
+  },
+  {
+   "id": "7.2",
+   "title": "Neutral or loaded?",
+   "kind": "Viết trung tính",
+   "skill": "writing",
+   "minutes": 8,
+   "level": 3,
+   "ask": "Viết lại từng tiêu đề báo bằng ngôn ngữ trung tính, chỉ nêu sự việc.",
+   "parts": [
+    {
+     "kind": "open",
+     "items": [
+      {
+       "n": "1",
+       "q": "GREEDY LANDLORDS SQUEEZE STUDENTS DRY",
+       "rows": 2
+      },
+      {
+       "n": "2",
+       "q": "COUNCIL SLAMMED OVER LIBRARY CHAOS",
+       "rows": 2
+      },
+      {
+       "n": "3",
+       "q": "KILLER HEAT ON THE WAY!",
+       "rows": 2
+      },
+      {
+       "n": "4",
+       "q": "PHONE-ADDICTED TEENS LOST FOR EVER, SAYS SHOCK STUDY",
+       "rows": 2
+      },
+      {
+       "n": "5",
+       "q": "MIRACLE APP TURNS CHILDREN INTO GENIUSES",
+       "rows": 2
+      }
+     ],
+     "model": [
+      {
+       "t": "ol",
+       "x": [
+        "Landlords raise rents for students. / Student rents have risen.",
+        "Council criticised over problems at libraries.",
+        "Very high temperatures expected.",
+        "Study finds that many teenagers spend long periods on their phones.",
+        "Company claims that its app improves children’s learning."
+       ]
+      },
+      {
+       "t": "p",
+       "x": "**Cách làm:** bỏ tính từ phán xét (*greedy, miracle, shock*), bỏ ẩn dụ bạo lực (*slammed, killer, squeeze dry*), nêu đúng ai làm gì. Câu 5 dùng *claims* vì chưa có bằng chứng."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7.3",
+   "title": "Say only what you can prove",
+   "kind": "Nói giảm (hedging)",
+   "skill": "writing",
+   "minutes": 8,
+   "level": 3,
+   "structures": [
+    "modals-hedging"
+   ],
+   "ask": "Viết lại từng câu cho thận trọng hơn. Mỗi câu thử một cách khác: can, may, tend to, be likely to, appear to, It is argued that…",
+   "parts": [
+    {
+     "kind": "open",
+     "items": [
+      {
+       "n": "1",
+       "q": "Social media destroys friendships.",
+       "rows": 2
+      },
+      {
+       "n": "2",
+       "q": "People who watch the news every day are depressed.",
+       "rows": 2
+      },
+      {
+       "n": "3",
+       "q": "Banning these advertisements will stop children from eating junk food.",
+       "rows": 2
+      },
+      {
+       "n": "4",
+       "q": "Nobody trusts journalists any more.",
+       "rows": 2
+      },
+      {
+       "n": "5",
+       "q": "Online news has killed newspapers.",
+       "rows": 2
+      },
+      {
+       "n": "6",
+       "q": "Violent films make teenagers violent.",
+       "rows": 2
+      }
+     ],
+     "model": [
+      {
+       "t": "ol",
+       "x": [
+        "Heavy use of social media **can weaken** some friendships.",
+        "People who follow the news very closely **may be more likely to** feel anxious.",
+        "Restricting these advertisements **is likely to reduce** the amount of junk food that children eat.",
+        "Trust in journalists **appears to have fallen** in recent years.",
+        "Online news **has contributed to** the decline of printed newspapers.",
+        "**It is sometimes argued that** violent films encourage aggressive behaviour in teenagers."
+       ]
+      },
+      {
+       "t": "p",
+       "x": "**Cách làm:** đổi cả động từ chính, không chỉ thêm *may*: *destroy* → *weaken*; *stop* → *reduce*; *kill* → *contribute to the decline of*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7.4",
+   "title": "Choose the reporting verb",
+   "kind": "Chọn động từ tường thuật",
+   "skill": "vocab",
+   "minutes": 5,
+   "level": 2,
+   "structures": [
+    "verb-complements",
+    "noun-clauses"
+   ],
+   "ask": "Chọn động từ đúng.",
+   "parts": [
+    {
+     "kind": "choice",
+     "items": [
+      {
+       "n": "1",
+       "q": "The editor ___ that the photograph had been altered and apologised to readers.",
+       "o": [
+        "admitted",
+        "denied"
+       ],
+       "a": 0,
+       "w": "*Apologised* cho biết biên tập viên thừa nhận."
+      },
+      {
+       "n": "2",
+       "q": "The company ___ that its app is the safest in the world, but it has published no evidence.",
+       "o": [
+        "claims",
+        "explains"
+       ],
+       "a": 0,
+       "w": "*No evidence* cho thấy điều này chưa được chứng minh."
+      },
+      {
+       "n": "3",
+       "q": "Experts ___ parents to watch the news with young children.",
+       "o": [
+        "suggest",
+        "urge"
+       ],
+       "a": 1,
+       "w": "*Urge* + người + *to* V. *Suggest* không đi với cấu trúc này."
+      },
+      {
+       "n": "4",
+       "q": "The minister ___ receiving money from the newspaper.",
+       "o": [
+        "denied",
+        "refused"
+       ],
+       "a": 0,
+       "w": "*Deny* + V-ing. *Refuse* + *to* V."
+      },
+      {
+       "n": "5",
+       "q": "The report ___ limiting the use of phones at bedtime.",
+       "o": [
+        "recommends",
+        "tells"
+       ],
+       "a": 0,
+       "w": "*Recommend* + V-ing. *Tell* cần tân ngữ chỉ người."
+      },
+      {
+       "n": "6",
+       "q": "Critics ___ that free news is never really free.",
+       "o": [
+        "argue",
+        "discuss"
+       ],
+       "a": 0,
+       "w": "*Argue that*. *Discuss* đi với danh từ, không đi với *that*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7.5",
+   "title": "Paraphrase the supporting details",
+   "kind": "Paraphrase ý phụ",
+   "skill": "paraphrase",
+   "minutes": 15,
+   "level": 3,
+   "own": true,
+   "ask": "Viết lại bốn ý phụ bằng lời của bạn.",
+   "intro": [
+    {
+     "t": "note",
+     "b": [
+      {
+       "t": "p",
+       "x": "**Đề bài.** The tendency of news reports in the media to focus on problems and emergencies rather than on positive developments is harmful to individuals and to society. To what extent do you agree or disagree?"
+      },
+      {
+       "t": "p",
+       "x": "**Thesis statement.** I agree that the media’s focus on negative events can damage both personal well-being and the collective outlook of society."
+      }
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "kind": "open",
+     "items": [
+      {
+       "n": "1",
+       "q": "Regular exposure to tragic stories causes people to feel anxious or hopeless.",
+       "hint": "Ý chính: Constant exposure to negative news harms people’s mental health.",
+       "rows": 2
+      },
+      {
+       "n": "2",
+       "q": "This negativity bias prevents individuals from appreciating the positive aspects of daily life.",
+       "hint": "Ý chính: Constant exposure to negative news harms people’s mental health.",
+       "rows": 2
+      },
+      {
+       "n": "3",
+       "q": "Focusing excessively on crises might make citizens overlook long-term improvements such as economic growth or medical advances.",
+       "hint": "Ý chính: Media obsession with disasters distorts public priorities and weakens social trust.",
+       "rows": 2
+      },
+      {
+       "n": "4",
+       "q": "Sensational reporting reduces people’s confidence in institutions and leaders.",
+       "hint": "Ý chính: Media obsession with disasters distorts public priorities and weakens social trust.",
+       "rows": 2
+      }
+     ],
+     "model": [
+      {
+       "t": "h",
+       "x": "Chi tiết 1"
+      },
+      {
+       "t": "model",
+       "b": [
+        {
+         "t": "p",
+         "x": "Frequent contact with disturbing news stories can trigger anxiety and hopelessness among audiences."
+        }
+       ]
+      },
+      {
+       "t": "ul",
+       "x": [
+        "**Kỹ thuật:** đồng nghĩa theo cụm (*regular exposure* → *frequent contact*; *tragic* → *disturbing*); đổi từ loại (*anxious, hopeless* → *anxiety, hopelessness*). *Can* giúp câu vừa mức hơn."
+       ]
+      },
+      {
+       "t": "h",
+       "x": "Chi tiết 2"
+      },
+      {
+       "t": "model",
+       "b": [
+        {
+         "t": "p",
+         "x": "When the media highlights mostly problems, individuals may lose the ability to recognise the brighter sides of everyday life."
+        }
+       ]
+      },
+      {
+       "t": "ul",
+       "x": [
+        "**Kỹ thuật:** đổi cụm danh từ (*this negativity bias*) thành mệnh đề *when*; *prevents … from appreciating* → *lose the ability to recognise*.",
+        "**Lưu ý:** viết *the media*, có mạo từ."
+       ]
+      },
+      {
+       "t": "h",
+       "x": "Chi tiết 3"
+      },
+      {
+       "t": "model",
+       "b": [
+        {
+         "t": "p",
+         "x": "Overemphasis on disasters could cause the public to ignore progress in areas like the economy or healthcare."
+        }
+       ]
+      },
+      {
+       "t": "ul",
+       "x": [
+        "**Kỹ thuật:** danh từ hoá (*focusing excessively* → *overemphasis*); *citizens* → *the public*; *long-term improvements* → *progress*.",
+        "**Phương án khác, giữ ý “lâu dài”:** *If the news concentrates too heavily on emergencies, people may fail to notice gradual progress in the economy or in medicine.*"
+       ]
+      },
+      {
+       "t": "h",
+       "x": "Chi tiết 4"
+      },
+      {
+       "t": "model",
+       "b": [
+        {
+         "t": "p",
+         "x": "Sensationalised news can erode trust in government and public institutions."
+        }
+       ]
+      },
+      {
+       "t": "ul",
+       "x": [
+        "**Kỹ thuật:** đổi cụm danh từ (*sensational reporting* → *sensationalised news*); *reduces confidence in* → *erodes trust in*.",
+        "**Lưu ý:** dùng *can erode* thay cho *possibly erodes*. Trạng từ *possibly* đặt trước động từ thường nghe gượng trong văn học thuật."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7.6",
+   "title": "Four ways to develop one idea",
+   "kind": "Phát triển ý",
+   "skill": "writing",
+   "minutes": 10,
+   "level": 3,
+   "ask": "Phát triển ý chính theo bốn cách, mỗi cách một câu.",
+   "intro": [
+    {
+     "t": "note",
+     "b": [
+      {
+       "t": "p",
+       "x": "**Main idea.** Following the news only through social media gives people a narrow view of the world."
+      }
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "kind": "open",
+     "items": [
+      {
+       "n": "1",
+       "q": "Cơ chế",
+       "hint": "How does this happen?",
+       "rows": 2
+      },
+      {
+       "n": "2",
+       "q": "Ví dụ",
+       "hint": "Who? Where? When?",
+       "rows": 2
+      },
+      {
+       "n": "3",
+       "q": "Hệ quả",
+       "hint": "What happens next?",
+       "rows": 2
+      },
+      {
+       "n": "4",
+       "q": "Giới hạn",
+       "hint": "When is this not true?",
+       "rows": 2
+      }
+     ],
+     "model": [
+      {
+       "t": "model",
+       "title": "Câu trả lời tham khảo",
+       "b": [
+        {
+         "t": "p",
+         "x": "**1. Cơ chế:** Platforms choose what to show according to what a person has already liked, so unfamiliar topics rarely appear."
+        },
+        {
+         "t": "p",
+         "x": "**2. Ví dụ:** A student who follows only sports pages, for instance, may not hear about an election until it is over."
+        },
+        {
+         "t": "p",
+         "x": "**3. Hệ quả:** As a result, people may assume that everyone shares their interests and opinions."
+        },
+        {
+         "t": "p",
+         "x": "**4. Giới hạn:** This is less of a problem for users who deliberately follow news outlets with different points of view."
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "x": "**Tự kiểm:** mỗi câu có trả lời một câu hỏi khác nhau không? Nếu câu 1 và câu 3 giống nhau, bạn đang lặp ý chính."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7.7",
+   "title": "Why Bad News Travels Fast",
+   "kind": "Reading · 13 câu",
+   "skill": "reading",
+   "minutes": 20,
+   "level": 4,
+   "reading": {
+    "test": "book-units",
+    "part": "bk-7-7"
+   }
+  },
+  {
+   "id": "7.8",
+   "title": "One developed body paragraph",
+   "kind": "Viết đoạn văn",
+   "skill": "writing",
+   "minutes": 20,
+   "level": 4,
+   "structures": [
+    "modals-hedging"
+   ],
+   "ask": "Chọn Body 1 hoặc Body 2 của Bài 7.5 và viết cả đoạn (100–120 từ). Có đủ hai ý phụ, một cơ chế, một ví dụ hoặc hệ quả, và ít nhất hai cách nói giảm.",
+   "intro": [
+    {
+     "t": "note",
+     "b": [
+      {
+       "t": "p",
+       "x": "**Đề bài.** The tendency of news reports in the media to focus on problems and emergencies rather than on positive developments is harmful to individuals and to society. To what extent do you agree or disagree?"
+      },
+      {
+       "t": "p",
+       "x": "**Thesis statement.** I agree that the media’s focus on negative events can damage both personal well-being and the collective outlook of society."
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Body 1: Impact on individuals.** Ý chính: Constant exposure to negative news harms people’s mental health."
+    },
+    {
+     "t": "p",
+     "x": "**Body 2: Impact on society.** Ý chính: Media obsession with disasters distorts public priorities and weakens social trust."
+    }
+   ],
+   "parts": [
+    {
+     "kind": "open",
+     "items": [
+      {
+       "q": "Đoạn văn của bạn",
+       "rows": 9,
+       "words": [
+        100,
+        120
+       ]
+      }
+     ],
+     "model": [
+      {
+       "t": "model",
+       "title": "Body 1 tham khảo (khoảng 105 từ)",
+       "b": [
+        {
+         "t": "p",
+         "x": "Constant exposure to negative news **can** harm people’s mental health. When every notification brings another report of a crash or a crime, it is natural to feel that danger is everywhere, even for those who live in safe places. This feeling **tends to** grow because most tragic stories offer the reader nothing to do except worry. A friend of mine, for instance, stopped checking the news before bed after noticing that she was sleeping badly and imagining the worst. Over time, people who follow such stories closely **may** also overlook what is going well in their own lives, such as a helpful neighbour or a child’s progress at school."
+        }
+       ]
+      },
+      {
+       "t": "model",
+       "title": "Body 2 tham khảo (khoảng 100 từ)",
+       "b": [
+        {
+         "t": "p",
+         "x": "At the level of society, the media’s interest in disasters **can** distort public priorities and weaken trust. Dramatic events are easy to film, whereas slow improvements, such as rising incomes or better cancer treatment, rarely produce a striking picture. As a result, voters **may** demand action on rare dangers while neglecting programmes that are quietly saving lives. Sensational reporting also **tends to** present every mistake as a scandal. If citizens hear only about failures, they **are likely to** conclude that no institution deserves their confidence, and this suspicion makes it harder for governments to act when cooperation is really needed."
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "x": "**Cách phát triển ý:** Body 1 đi từ cơ chế (thông báo liên tục, người đọc không làm gì được) sang ví dụ rồi ý phụ thứ hai. Body 2 dùng hai chuỗi nhân quả: *dễ quay phim → được chú ý → ưu tiên sai* và *chỉ nghe thất bại → mất niềm tin → khó hành động*."
+      },
+      {
+       "t": "p",
+       "x": "**Nhận xét theo tiêu chí:** Task Response đạt vì ý được mở rộng, không lặp; mức khẳng định phù hợp nhờ *can, may, tend to, be likely to*; có câu phức đa dạng và cụm từ chính xác (*distort public priorities, a striking picture*)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7.9",
+   "title": "Speaking Parts 2 and 3: a hopeful story",
+   "kind": "Speaking Part 2–3",
+   "skill": "speaking",
+   "minutes": 15,
+   "level": 4,
+   "structures": [
+    "modals-hedging"
+   ],
+   "ask": "Part 2: ghi chú một phút rồi nói khoảng hai phút. Part 3: trả lời thành tiếng, dùng cách nói giảm ở chỗ bạn không chắc.",
+   "intro": [
+    {
+     "t": "note",
+     "b": [
+      {
+       "t": "p",
+       "x": "**Describe a news story that made you feel hopeful.**"
+      },
+      {
+       "t": "p",
+       "x": "You should say:"
+      },
+      {
+       "t": "ul",
+       "x": [
+        "what the story was about",
+        "where you saw or heard it",
+        "who was involved"
+       ]
+      },
+      {
+       "t": "p",
+       "x": "and explain why it made you feel hopeful."
+      }
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "kind": "open",
+     "items": [
+      {
+       "q": "Part 2: ghi chú của bạn",
+       "rows": 4
+      },
+      {
+       "n": "1",
+       "q": "Why do many people share news without checking whether it is true?",
+       "rows": 2
+      },
+      {
+       "n": "2",
+       "q": "Should children be protected from upsetting news?",
+       "rows": 2
+      },
+      {
+       "n": "3",
+       "q": "Will printed newspapers still exist in twenty years’ time?",
+       "rows": 2
+      }
+     ],
+     "model": [
+      {
+       "t": "model",
+       "title": "Part 2 tham khảo",
+       "b": [
+        {
+         "t": "p",
+         "x": "I’d like to talk about a story I came across on a local news site a few months ago. It was about a canal not far from where I live, which had been black and smelly for as long as I can remember. A group of about twenty residents, most of them retired, had been cleaning it every Sunday for two years."
+        },
+        {
+         "t": "p",
+         "x": "What struck me was how ordinary they were. There was a former bus driver, a tailor and a couple of grandmothers, and none of them had any special equipment at the beginning, just gloves and a borrowed boat. The article showed photos taken from the same bridge, one from before and one from that week, and in the second one you could actually see children fishing."
+        },
+        {
+         "t": "p",
+         "x": "It made me feel hopeful for two reasons. Firstly, I’d always assumed that a problem like that was simply too big for local people, and they’d proved me wrong. Secondly, the city had started to help only after they’d shown it was possible, so their effort had led to something larger. I even went along myself one Sunday. I was exhausted by lunchtime, but it was one of the best mornings I’ve had this year."
+        }
+       ]
+      },
+      {
+       "t": "model",
+       "title": "Part 3 tham khảo",
+       "b": [
+        {
+         "t": "p",
+         "x": "**1.** I suppose it’s partly speed. If a story makes you angry, you want to react straight away, and checking takes time. People also tend to trust anything that comes from a friend."
+        },
+        {
+         "t": "p",
+         "x": "**2.** To some extent, yes, particularly very young children. But hiding everything isn’t realistic, because they’ll hear about it at school anyway. It’s probably better for parents to explain the news calmly than to switch it off."
+        },
+        {
+         "t": "p",
+         "x": "**3.** They may well survive, but as something closer to a luxury. Most people will read online, I imagine, while a small number will still pay for a well-designed weekend paper."
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "x": "**Đáng học:** *come across · what struck me was… · prove sb wrong · to some extent · they may well survive*."
+      },
+      {
+       "t": "p",
+       "x": "**Nhận xét theo tiêu chí:** bài Part 2 có chi tiết cụ thể (nghề nghiệp, tấm ảnh chụp từ cùng một cây cầu) nên đáng nhớ; Part 3 dùng *I suppose, tend to, probably, may well* đúng lúc khi dự đoán hoặc suy đoán."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
