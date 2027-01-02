@@ -1,16 +1,16 @@
 import type { Pos } from '@/lib/vocab/pos';
 
 /**
- * The words of the HSK 3.0 exam up to HSK5 (syllabus of November 2025, in use since December 2026), as the learner's road:
+ * The words of the HSK 3.0 exam up to HSK6 (syllabus of November 2025, in use since December 2026), as the learner's road:
  * lessons of 10 words about one topic, in the order they are learnt. content/zh/hsk3.json holds what was still missing of
- * HSK 1–3, then hsk4.json and hsk5.json. Words of a level the learner knew before are only listed (`known`), not taught.
+ * HSK 1–3, then hsk4.json, hsk5.json and hsk6.json. Words of a level the learner knew before are only listed (`known`), not taught.
  *
  * Each word has two example sentences that use only known words, words before it on the road and the word itself — see
- * need.ts and need.test.ts. HSK5 examples are not written yet: those words are practised without the sentence steps.
+ * need.ts and need.test.ts. HSK6 words have no reading question or gap-fill sentence yet: step 2 of the review uses their examples instead.
  */
 
-export type HskLevel = 3 | 4 | 5;
-export const LEVELS: HskLevel[] = [3, 4, 5];
+export type HskLevel = 3 | 4 | 5 | 6;
+export const LEVELS: HskLevel[] = [3, 4, 5, 6];
 
 /** A word outside the learner's list, explained where it appears: 上海（Shànghǎi – Thượng Hải）. */
 export interface ExampleNote {
@@ -65,7 +65,7 @@ export interface KnownWord extends Gloss {
 }
 type Row = [hz: string, py: string, vi: string];
 
-/** content/zh/hsk{3,4,5}.json */
+/** content/zh/hsk{3,4,5,6}.json */
 export interface LevelFile {
   level: HskLevel;
   lessons: { topic: string; words: WordEntry[] }[];
@@ -133,15 +133,16 @@ export function makeBook(files: LevelFile[], extra: ExtraFile = { words: [], exa
 
 let book: Promise<HskBook> | null = null;
 
-/** The whole road (≈ 460 KB of JSON, loaded once, only on the Chinese site). */
+/** The whole road (≈ 1.2 MB of JSON, 0.4 MB compressed, loaded once, only on the Chinese site). */
 export function loadBook(): Promise<HskBook> {
   book ??= Promise.all([
     import('../../../content/zh/hsk3.json'),
     import('../../../content/zh/hsk4.json'),
     import('../../../content/zh/hsk5.json'),
+    import('../../../content/zh/hsk6.json'),
     import('../../../content/zh/extra.json'),
   ])
-    .then(([h3, h4, h5, extra]) => makeBook([h3.default, h4.default, h5.default] as unknown as LevelFile[], extra.default as unknown as ExtraFile))
+    .then(([h3, h4, h5, h6, extra]) => makeBook([h3.default, h4.default, h5.default, h6.default] as unknown as LevelFile[], extra.default as unknown as ExtraFile))
     .catch((e: unknown) => {
       book = null;
       throw e;

@@ -1,5 +1,5 @@
 /**
- * Which words of the road (content/zh/hsk3–5.json) a Chinese sentence needs. Used to build the `need` field of the gap-fill and
+ * Which words of the road (content/zh/hsk3–6.json) a Chinese sentence needs. Used to build the `need` field of the gap-fill and
  * grammar sentences (scripts/) and to check the content in tests; the site never loads the big word lists.
  *
  * Words the learner knew before (content/zh/base.json) are free to use. A sentence with a word that is neither known nor in the
@@ -7,7 +7,7 @@
  */
 export interface Lexicon {
   words: Set<string>;
-  /** words of the exam list that are neither known nor in the road (HSK6 and up): never split into known parts */
+  /** words of the exam list that are neither known nor in the road (HSK7 and up): never split into known parts */
   higher: Set<string>;
   /** words taken as known */
   basic: Set<string>;

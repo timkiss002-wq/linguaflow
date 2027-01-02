@@ -6,7 +6,7 @@ import { makeBook, type ExtraFile, type LevelFile } from '../src/lib/hsk/words';
 
 const read = (p: string) => JSON.parse(fs.readFileSync(`content/${p}`, 'utf8'));
 const general = read('hsk-words.json').words as WordLists['general'];
-export const book = makeBook([3, 4, 5].map((l) => read(`zh/hsk${l}.json`)) as LevelFile[], read('zh/extra.json') as ExtraFile);
+export const book = makeBook([3, 4, 5, 6].map((l) => read(`zh/hsk${l}.json`)) as LevelFile[], read('zh/extra.json') as ExtraFile);
 export const lex = makeLexicon({ general, syllabus: read('zh/syllabus.json'), base: read('zh/base.json'), road: book.all });
 /** 1-based place on the road */
 export const placeOfId = new Map(book.all.map((w, i) => [w.id, i + 1]));

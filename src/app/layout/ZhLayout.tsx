@@ -44,7 +44,7 @@ const ZH: SiteConfig = {
   name: 'Tiếng Trung',
   items: [
     { to: '/zh', label: 'Hôm nay', hint: 'Ôn từ đến hạn và học từ mới', icon: Sun, end: true },
-    { to: '/zh/lo-trinh', label: 'Lộ trình', hint: 'HSK3 → HSK5 theo chủ đề, 4 phần × 15 phút mỗi ngày', icon: Route, end: false },
+    { to: '/zh/lo-trinh', label: 'Lộ trình', hint: 'HSK3 → HSK6 theo chủ đề, 4 phần × 15 phút mỗi ngày', icon: Route, end: false },
     {
       to: '/zh/tu-vung',
       label: 'Từ vựng',

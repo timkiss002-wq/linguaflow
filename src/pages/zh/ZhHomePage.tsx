@@ -23,7 +23,7 @@ const GAP_DAY = '/zh/duc-lo/hom-nay';
 const ARRANGE_DAY = '/zh/ngu-phap/hom-nay';
 
 const TILES: Tile[] = [
-  { to: '/zh/lo-trinh', label: 'Lộ trình', note: 'HSK3 → HSK5', glyph: '路' },
+  { to: '/zh/lo-trinh', label: 'Lộ trình', note: 'HSK3 → HSK6', glyph: '路' },
   { to: '/zh/tu-vung', label: 'Từ vựng', note: 'Sổ từ của bạn', glyph: '词' },
   { to: '/zh/on-tap', label: 'Ôn tập', note: 'Thẻ đến hạn', glyph: '✓', warm: true },
   { to: '/zh/ngu-phap', label: 'Ngữ pháp', note: 'Sắp xếp câu', glyph: '句' },
@@ -48,12 +48,12 @@ export default function ZhHomePage() {
   if (settings.data === null) {
     return (
       <div className="mx-auto max-w-2xl">
-        <PageHeader title="Học chữ Hán HSK 3.0 tới HSK5" description="Nhớ nghĩa, nhớ âm nhưng nhìn chữ chưa nhận ra? Ở đây mỗi từ được nhận mặt chữ rồi gõ lại, ôn theo lịch lặp lại ngắt quãng như phần tiếng Anh." />
+        <PageHeader title="Học chữ Hán HSK 3.0 tới HSK6" description="Nhớ nghĩa, nhớ âm nhưng nhìn chữ chưa nhận ra? Ở đây mỗi từ được nhận mặt chữ rồi gõ lại, ôn theo lịch lặp lại ngắt quãng như phần tiếng Anh." />
         <Card className="space-y-4 p-6">
           <ul className="list-disc space-y-1.5 pl-5 text-sm">
             <li>Mỗi ngày {DEFAULT_HSK_SETTINGS.daily_new} từ mới theo lộ trình, học {BATCH} từ một lượt, mỗi lượt một chủ đề. Từ nào học cũng nằm trong Sổ từ.</li>
             <li>3 bước: nhìn chữ Hán chọn nghĩa · đọc đoạn văn chọn đáp án A/B/C · nhìn nghĩa gõ lại chữ Hán. Pinyin chỉ hiện sau khi trả lời.</li>
-            <li>Danh sách theo đề thi HSK 3.0 (dùng từ 12/2026): từ HSK3 còn thiếu, rồi HSK4, HSK5. Từ bạn đã biết từ trước thì không học lại.</li>
+            <li>Danh sách theo đề thi HSK 3.0 (dùng từ 12/2026): từ HSK3 còn thiếu, rồi HSK4, HSK5, HSK6. Từ bạn đã biết từ trước thì không học lại.</li>
             <li>Học xong 20 từ mà còn muốn học thì bấm “Mở khóa thêm” để lấy 20 từ của ngày hôm sau.</li>
           </ul>
           <Button size="lg" disabled={start.isPending} onClick={() => start.mutate(undefined, { onError: (e) => toast.error(toUserMessage(e)) })}>
@@ -99,7 +99,7 @@ export default function ZhHomePage() {
                     ? { title: `Sắp xếp ${arrange.total - arrange.done} câu`, detail: 'Một điểm ngữ pháp, rồi kéo các mảnh thành câu', to: ARRANGE_DAY }
                     : undefined
           }
-          finishedDetail={t.listDone ? 'Đã học hết lộ trình tới HSK5.' : 'Muốn học thêm thì bấm “Mở khóa thêm” ở phần từ mới bên dưới.'}
+          finishedDetail={t.listDone ? 'Đã học hết lộ trình tới HSK6.' : 'Muốn học thêm thì bấm “Mở khóa thêm” ở phần từ mới bên dưới.'}
         />
         <FeatureTiles tiles={TILES} />
 
@@ -157,7 +157,7 @@ export default function ZhHomePage() {
                 <p className="mt-2 text-xs text-muted-foreground">Các từ này được lưu vào Sổ từ, rồi học ở trang Ôn tập.</p>
               </>
             ) : t.listDone ? (
-              <p className="mt-2 text-sm">Đã học hết lộ trình tới HSK5.</p>
+              <p className="mt-2 text-sm">Đã học hết lộ trình tới HSK6.</p>
             ) : (
               <div className="mt-3 flex flex-wrap items-center gap-3">
                 <p className="flex items-center gap-1.5 text-sm text-success">
@@ -202,12 +202,12 @@ export default function ZhHomePage() {
         <section className="rounded-2xl border bg-card p-5 shadow-soft" aria-label="Tiến độ">
           <p className="flex items-baseline gap-2">
             <span className="text-4xl font-bold tabular-nums">{total ? Math.floor((knownAll / total) * 100) : 0}%</span>
-            <span className="text-sm text-muted-foreground">chặng đường tới HSK5</span>
+            <span className="text-sm text-muted-foreground">chặng đường tới HSK6</span>
           </p>
           <div className="mt-4 space-y-3">
             {levels.map((l, i) => (
               <div key={l.level}>
-                <Bar label={l.level === 3 ? 'HSK1–3' : `HSK${l.level}`} note={`${l.known + l.started}/${l.total} từ`} value={l.known + l.started} max={l.total} bar={['bg-primary', 'bg-warm', 'bg-violet-500'][i % 3]} />
+                <Bar label={l.level === 3 ? 'HSK1–3' : `HSK${l.level}`} note={`${l.known + l.started}/${l.total} từ`} value={l.known + l.started} max={l.total} bar={['bg-primary', 'bg-warm', 'bg-violet-500', 'bg-rose-500'][i % 4]} />
                 <p className="mt-0.5 text-xs text-muted-foreground">
                   biết từ trước {l.known} · học ở đây {l.started}/{l.total - l.known} · thuộc {l.mastered}
                 </p>

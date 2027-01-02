@@ -38,7 +38,7 @@ describe('/zh/lo-trinh', () => {
     expect(screen.queryByTestId('lesson-69')).toBeNull();
   });
 
-  it('opens on HSK5 once HSK4 is done; the other stretch is a click away', async () => {
+  it('opens on HSK5 once HSK4 is done; the other stretches are a click away', async () => {
     const user = userEvent.setup();
     state.learnt = 680;
     open();
@@ -46,6 +46,9 @@ describe('/zh/lo-trinh', () => {
     expect(screen.getByTestId('lesson-69')).toHaveTextContent('0/10');
     await user.click(screen.getByRole('button', { name: 'HSK3 → HSK4 · 34 ngày' }));
     expect(screen.getByTestId('lesson-1')).toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: 'HSK6 · 88 ngày' }));
+    expect(screen.getByTestId('lesson-217')).toHaveTextContent('香肠');
+    expect(screen.getByTestId('lesson-392')).toBeInTheDocument();
   });
 
   it('lists the words taken as known; a forgotten one can be put into the notebook', async () => {

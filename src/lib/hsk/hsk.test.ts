@@ -23,19 +23,19 @@ const card = (word_id: string, over: Partial<HskCard> = {}): HskCard => ({
 });
 
 describe('the road', () => {
-  it('covers the HSK 3.0 exam list up to HSK5: every word is either known before or taught once', () => {
+  it('covers the HSK 3.0 exam list up to HSK6: every word is either known before or taught once', () => {
     const count = Object.fromEntries(LEVELS.map((l) => [l, [book.known[l].length, book.all.filter((w) => w.id.startsWith(`h${l}`)).length]]));
-    expect(count).toEqual({ 3: [858, 130], 4: [440, 550], 5: [99, 1480] });
+    expect(count).toEqual({ 3: [858, 130], 4: [440, 550], 5: [99, 1480], 6: [17, 1760] });
     const words = [...LEVELS.flatMap((l) => book.known[l].map((w) => w.hz)), ...book.all.map((w) => w.hz)];
     expect(new Set(words).size).toBe(words.length);
-    expect(words.filter((w) => (levelIn.get(w) ?? 9) > 5)).toEqual([]);
+    expect(words.filter((w) => (levelIn.get(w) ?? 9) > 6)).toEqual([]);
     // taught at the level the exam lists them (hsk3.json: HSK 1–3)
     expect(book.all.filter((w) => Math.max(3, levelIn.get(w.hz)!) !== Number(w.id[1])).map((w) => w.hz)).toEqual([]);
   });
 
   it('is cut into lessons of 10 words with a topic, and stages of about 11 lessons', () => {
     expect(book.lessons.map((l) => l.words.length).every((n) => n === 10)).toBe(true);
-    expect(FILES.map((f) => f.lessons.length)).toEqual([13, 55, 148]);
+    expect(FILES.map((f) => f.lessons.length)).toEqual([13, 55, 148, 176]);
     expect(book.lessons.map((l) => l.n)).toEqual(book.lessons.map((_, i) => i + 1));
     expect(book.lessons.every((l) => l.topic.length > 1 && l.topic.length < 28)).toBe(true);
     expect(book.stages.map((s) => s.title).slice(0, 7)).toEqual(['HSK3', 'HSK4 · phần 1', 'HSK4 · phần 2', 'HSK4 · phần 3', 'HSK4 · phần 4', 'HSK4 · phần 5', 'HSK5 · phần 1']);
@@ -93,6 +93,7 @@ describe('today', () => {
       { level: 3, total: 988, known: 858, started: 1, mastered: 1 },
       { level: 4, total: 990, known: 440, started: 2, mastered: 0 },
       { level: 5, total: 1579, known: 99, started: 0, mastered: 0 },
+      { level: 6, total: 1777, known: 17, started: 0, mastered: 0 },
     ]);
   });
 });

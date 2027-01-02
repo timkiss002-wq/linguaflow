@@ -3,7 +3,7 @@ import { BATCH } from './plan';
 import type { HskBook, HskLevel, Lesson } from './words';
 
 /**
- * The road to HSK5: two lessons (20 words) a day, with a review round before them and one grammar point after them — four parts
+ * The road to HSK6: two lessons (20 words) a day, with a review round before them and one grammar point after them — four parts
  * of 15 minutes, one hour a day. Days are numbered, not dated: a day is done when its words are learnt, so the road follows the
  * learner.
  */

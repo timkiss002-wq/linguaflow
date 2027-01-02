@@ -8,7 +8,7 @@ import type { VocabRow } from '@/lib/vocab/csv';
 import type { TablesInsert } from '@/types/database';
 
 /**
- * The road to HSK5 (content/zh) and the learner's Chinese notebook. The notebook is the same table as the English one
+ * The road to HSK6 (content/zh) and the learner's Chinese notebook. The notebook is the same table as the English one
  * (`vocabulary`, language zh): the words taken from the road plus any word the learner added, with all their progress.
  * Everything on the Chinese site that needs to know "which words are learnt" reads it from there. Pure functions.
  */
