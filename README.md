@@ -131,6 +131,13 @@ và cùng trang Từ vựng với tiếng Anh.
 - **Ôn luyện HSKK** (`/zh/hskk`): 45 đề nói theo cấp HSK (HSK4: 30, HSK5: 15, `content/zh/hskk.json`; 10 đề HSK6 cũ chỉ còn để hiện bài đã lưu), không AI,
   không micro. 8 phút: 1 phút xem gợi ý (cách triển khai, ý tưởng, từ nên dùng) → gợi ý ẩn → 7 phút gõ bài.
   Hết giờ (hoặc nộp sớm) bài tự lưu vào bảng `hskk_answers`, không chấm điểm. Đề gợi ý hôm nay ưu tiên đề có nhiều từ đã học.
+- **Luyện thi CSCA** (`/zh/csca`): bản web của hai tài liệu PDF (`public/csca/`, tải được ở từng môn), cùng thứ tự câu và đáp án.
+  Tiếng Trung xã hội: 14 chặng, mỗi chặng 10 từ → điền 10 câu, thêm 10 từ → điền 10 câu, rồi câu dạng đề; đề nâng cao 40 câu, 45 phút.
+  Toán bằng tiếng Trung: 14 chặng, mỗi chặng 10 thuật ngữ + công thức → nối nghĩa, rồi 8 câu trắc nghiệm; đề thi thử 48 câu, 60 phút; bảng
+  số cần thuộc. Các chặng không khóa. **Từ CSCA không nằm trong bảng `vocabulary`**: 420 từ có Sổ từ CSCA và Ôn từ CSCA riêng, không
+  tính vào Sổ từ, Ôn tập hay mục tiêu ngày của HSK. Câu làm sai được giữ lại tới khi đúng ngay lần đầu. Nội dung:
+  `content/csca/chinese.json`, `math.json` (sửa trực tiếp, `src/lib/csca/csca.test.ts` kiểm tra); công thức vẽ bằng KaTeX. Mã câu (`x1-21`)
+  và chữ Hán của từ là khóa tiến độ nên đừng đổi. Tiến độ ở `csca:v1`, đồng bộ theo tài khoản, không cần migration.
 - Logic: `src/lib/hsk/` (danh sách, mục tiêu ngày, lộ trình, ngữ pháp, HSKK) và `src/features/hsk/notebook.ts` (danh sách ↔
   Sổ từ), đều có test. Mục tiêu ngày lưu ở bảng `hsk_settings`.
 
