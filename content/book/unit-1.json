@@ -1,0 +1,1091 @@
+{
+ "id": "unit-1",
+ "name": "Unit 1",
+ "title": "Travel and Culture",
+ "exercises": [
+  {
+   "id": "1.1",
+   "title": "Word families",
+   "kind": "Dạng từ",
+   "skill": "vocab",
+   "minutes": 7,
+   "level": 1,
+   "structures": [
+    "word-forms"
+   ],
+   "ask": "Hoàn thành bảng họ từ. Dấu gạch ngang là ô không cần điền.",
+   "parts": [
+    {
+     "kind": "cloze",
+     "table": {
+      "head": [
+       "Noun",
+       "Verb",
+       "Adjective",
+       "Adverb"
+      ],
+      "rows": [
+       [
+        "culture",
+        "–",
+        "{1}",
+        "{2}"
+       ],
+       [
+        "{3}",
+        "attract",
+        "{4}",
+        "attractively"
+       ],
+       [
+        "diversity",
+        "{5}",
+        "{6}",
+        "–"
+       ],
+       [
+        "{7}",
+        "popularise",
+        "popular",
+        "popularly"
+       ],
+       [
+        "exploration",
+        "{8}",
+        "exploratory",
+        "–"
+       ],
+       [
+        "{9}",
+        "–",
+        "hospitable",
+        "hospitably"
+       ],
+       [
+        "economy",
+        "economise",
+        "{10} = thuộc về kinh tế\n{11} = tiết kiệm, ít tốn kém",
+        "economically"
+       ],
+       [
+        "{12}",
+        "accommodate",
+        "accommodating",
+        "–"
+       ],
+       [
+        "safety",
+        "–",
+        "safe",
+        "{13}"
+       ],
+       [
+        "{14}",
+        "signify",
+        "significant",
+        "{15}"
+       ]
+      ]
+     },
+     "items": [
+      {
+       "n": "1",
+       "a": [
+        "cultural"
+       ]
+      },
+      {
+       "n": "2",
+       "a": [
+        "culturally"
+       ]
+      },
+      {
+       "n": "3",
+       "a": [
+        "attraction",
+        "attractiveness"
+       ]
+      },
+      {
+       "n": "4",
+       "a": [
+        "attractive"
+       ]
+      },
+      {
+       "n": "5",
+       "a": [
+        "diversify"
+       ]
+      },
+      {
+       "n": "6",
+       "a": [
+        "diverse"
+       ]
+      },
+      {
+       "n": "7",
+       "a": [
+        "popularity"
+       ]
+      },
+      {
+       "n": "8",
+       "a": [
+        "explore"
+       ]
+      },
+      {
+       "n": "9",
+       "a": [
+        "hospitality"
+       ]
+      },
+      {
+       "n": "10",
+       "a": [
+        "economic"
+       ]
+      },
+      {
+       "n": "11",
+       "a": [
+        "economical"
+       ]
+      },
+      {
+       "n": "12",
+       "a": [
+        "accommodation"
+       ]
+      },
+      {
+       "n": "13",
+       "a": [
+        "safely"
+       ]
+      },
+      {
+       "n": "14",
+       "a": [
+        "significance"
+       ]
+      },
+      {
+       "n": "15",
+       "a": [
+        "significantly"
+       ]
+      }
+     ]
+    }
+   ],
+   "after": [
+    {
+     "t": "p",
+     "x": "**Căn cứ:** tên cột cho biết từ loại, hậu tố của các từ có sẵn trong hàng cho biết gốc từ."
+    },
+    {
+     "t": "warn",
+     "title": "Lỗi thường gặp",
+     "b": [
+      {
+       "t": "ul",
+       "x": [
+        "*Accommodation* có hai *c* và hai *m*. Đây là một trong những từ hay bị viết sai nhất.",
+        "*Economic growth* là tăng trưởng kinh tế; *an economical car* là chiếc xe ít tốn nhiên liệu."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1.2",
+   "title": "Collocations in context",
+   "kind": "Điền từ cho sẵn",
+   "skill": "vocab",
+   "minutes": 8,
+   "level": 2,
+   "ask": "Điền MỘT từ trong khung vào mỗi câu. Có hai từ thừa.",
+   "parts": [
+    {
+     "kind": "gap",
+     "bank": [
+      "authentic",
+      "beaten",
+      "broaden",
+      "commercialised",
+      "customs",
+      "hospitality",
+      "immerse",
+      "itinerary",
+      "landmark",
+      "scenic"
+     ],
+     "items": [
+      {
+       "n": "1",
+       "q": "Because our ___ was packed with museums, we hardly had time to sit in a café.",
+       "a": [
+        "itinerary"
+       ],
+       "w": "Sau *our* cần danh từ; *a packed itinerary* là lịch trình dày đặc."
+      },
+      {
+       "n": "2",
+       "q": "Rather than take the motorway, we followed a ___ route along the coast.",
+       "a": [
+        "scenic"
+       ],
+       "w": "Trước danh từ *route* cần tính từ; *along the coast* gợi ý cảnh đẹp."
+      },
+      {
+       "n": "3",
+       "q": "Visitors should read about local ___ before entering a place of worship.",
+       "a": [
+        "customs"
+       ],
+       "w": "Sau tính từ *local* cần danh từ; số nhiều vì nói về phong tục nói chung."
+      },
+      {
+       "n": "4",
+       "q": "Staying with a host family is the fastest way to ___ yourself in a new culture.",
+       "a": [
+        "immerse"
+       ],
+       "w": "Sau *to* cần động từ; cụm cố định *immerse yourself in*."
+      },
+      {
+       "n": "5",
+       "q": "The night market has become so ___ that most stalls sell the same factory-made souvenirs.",
+       "a": [
+        "commercialised"
+       ],
+       "w": "Sau *become so* cần tính từ; *factory-made souvenirs* cho biết nghĩa."
+      },
+      {
+       "n": "6",
+       "q": "We ate in a family kitchen, which felt far more ___ than the restaurant at our hotel.",
+       "a": [
+        "authentic"
+       ],
+       "w": "Sau *felt* cần tính từ, ở dạng so sánh *far more authentic*."
+      },
+      {
+       "n": "7",
+       "q": "What I remember most is the ___ of the villagers, who insisted on sharing their lunch.",
+       "a": [
+        "hospitality"
+       ],
+       "w": "Giữa *the* và *of* cần danh từ; chia sẻ bữa trưa là biểu hiện của lòng hiếu khách."
+      },
+      {
+       "n": "8",
+       "q": "Working abroad for a year will ___ your horizons in ways that a short holiday cannot.",
+       "a": [
+        "broaden"
+       ],
+       "w": "Sau *will* cần động từ; cụm cố định *broaden your horizons*."
+      }
+     ]
+    }
+   ],
+   "after": [
+    {
+     "t": "p",
+     "x": "**Từ thừa:** *beaten* chỉ xuất hiện trong *off the beaten track*; *landmark* đếm được số ít nên cần mạo từ, không khớp câu nào."
+    }
+   ]
+  },
+  {
+   "id": "1.3",
+   "title": "Find the wrong part",
+   "kind": "Tìm phần sai",
+   "skill": "grammar",
+   "minutes": 8,
+   "level": 2,
+   "structures": [
+    "noun-phrases",
+    "sv-agreement"
+   ],
+   "ask": "Mỗi câu có MỘT phần gạch chân bị sai. Bấm vào phần đó rồi gõ lại cho đúng.",
+   "parts": [
+    {
+     "kind": "spot",
+     "items": [
+      {
+       "n": "1",
+       "text": "The guide gave us {some} {[useful advices>useful advice/useful pieces of advice]} about {which markets} {to avoid}.",
+       "w": [
+        "*Advice* không đếm được."
+       ]
+      },
+      {
+       "n": "2",
+       "text": "{The accommodation} in the old town {[are>is]} cheaper than {the hotels} {by the beach}.",
+       "w": [
+        "*Accommodation* không đếm được nên động từ chia số ít."
+       ]
+      },
+      {
+       "n": "3",
+       "text": "It was {[a unforgettable>an unforgettable]} evening, and {we have} talked {about it} {ever since}.",
+       "w": [
+        "Dùng *an* trước âm nguyên âm."
+       ]
+      },
+      {
+       "n": "4",
+       "text": "{[The most visitors>Most visitors/Most of the visitors]} {spend} less than two hours in the museum, {which is} {a pity}.",
+       "w": [
+        "“Phần lớn” là *most* + danh từ. *The most* dùng cho so sánh nhất."
+       ]
+      },
+      {
+       "n": "5",
+       "text": "{[Many traveller>Many travellers/Many travelers]} now book {every part} of {their trip} {online}.",
+       "w": [
+        "Sau *many* là danh từ số nhiều."
+       ]
+      },
+      {
+       "n": "6",
+       "text": "{The scenery} in {the north} is more dramatic than {that} in {[south>the south]}.",
+       "w": [
+        "Tên phương hướng chỉ một vùng đi với *the*, giống *the north*."
+       ]
+      },
+      {
+       "n": "7",
+       "text": "She has {[a lot of experiences>a lot of experience]} in {managing} small hotels, so she {was} promoted {quickly}.",
+       "w": [
+        "Nghĩa “kinh nghiệm làm việc” không đếm được."
+       ]
+      },
+      {
+       "n": "8",
+       "text": "{[Heavy traffics>Heavy traffic]} around {the airport} {means} we should leave {an hour} earlier.",
+       "w": [
+        "*Traffic* không đếm được; *means* chia số ít cũng xác nhận điều này."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1.4",
+   "title": "Articles in a Speaking answer",
+   "kind": "Mạo từ",
+   "skill": "grammar",
+   "minutes": 6,
+   "level": 3,
+   "structures": [
+    "noun-phrases"
+   ],
+   "ask": "Đọc câu trả lời cho “Tell me about a trip you enjoyed.” Chọn a, an, the hoặc Ø (không dùng mạo từ) cho mỗi chỗ trống.",
+   "parts": [
+    {
+     "kind": "cloze",
+     "options": [
+      "a",
+      "an",
+      "the",
+      "Ø"
+     ],
+     "text": [
+      "Last summer I spent {1} week in Hoi An with {2} old school friend. We rented {3} bicycles and rode out to {4} small fishing village that we had read about online. {5} village itself was tiny, but {6} people were incredibly welcoming. One family even taught us how to steam {7} rice in banana leaves. For me, that was {8} best part of {9} whole trip, and I still make {10} dish for my family at weekends."
+     ],
+     "items": [
+      {
+       "n": "1",
+       "a": [
+        "a"
+       ],
+       "w": "Lần đầu nhắc đến."
+      },
+      {
+       "n": "2",
+       "a": [
+        "an"
+       ],
+       "w": "*old* bắt đầu bằng âm nguyên âm."
+      },
+      {
+       "n": "3",
+       "a": [
+        "Ø"
+       ],
+       "w": "Số nhiều, nói chung."
+      },
+      {
+       "n": "4",
+       "a": [
+        "a"
+       ],
+       "w": "Lần đầu nhắc đến."
+      },
+      {
+       "n": "5",
+       "a": [
+        "the"
+       ],
+       "w": "Ngôi làng vừa nhắc."
+      },
+      {
+       "n": "6",
+       "a": [
+        "the"
+       ],
+       "w": "Người của chính ngôi làng đó."
+      },
+      {
+       "n": "7",
+       "a": [
+        "Ø"
+       ],
+       "w": "*rice* không đếm được."
+      },
+      {
+       "n": "8",
+       "a": [
+        "the"
+       ],
+       "w": "So sánh nhất."
+      },
+      {
+       "n": "9",
+       "a": [
+        "the"
+       ],
+       "w": "*the whole trip*."
+      },
+      {
+       "n": "10",
+       "a": [
+        "the"
+       ],
+       "w": "Món ăn vừa nhắc."
+      }
+     ]
+    }
+   ],
+   "after": [
+    {
+     "t": "p",
+     "x": "**Quy luật đáng nhớ:** trong mạch kể chuyện, danh từ xuất hiện lần đầu với *a/an*, lần sau chuyển sang *the*."
+    }
+   ]
+  },
+  {
+   "id": "1.5",
+   "title": "Word form in travel advice",
+   "kind": "Dạng từ",
+   "skill": "vocab",
+   "minutes": 8,
+   "level": 2,
+   "own": true,
+   "structures": [
+    "word-forms"
+   ],
+   "ask": "Viết dạng đúng của từ trong ngoặc.",
+   "parts": [
+    {
+     "kind": "gap",
+     "items": [
+      {
+       "n": "1",
+       "q": "Your first journey abroad will give you many valuable ___. (experience)",
+       "a": [
+        "experiences"
+       ],
+       "w": "Sau *many valuable* cần danh từ số nhiều; ở đây là “trải nghiệm”, đếm được."
+      },
+      {
+       "n": "2",
+       "q": "Good ___ before you travel can make your trip much smoother. (prepare)",
+       "a": [
+        "preparation",
+        "preparations"
+       ],
+       "w": "Sau tính từ *Good* và làm chủ ngữ của *can make* nên cần danh từ."
+      },
+      {
+       "n": "3",
+       "q": "Early ___ of hotels is a smart idea. (book)",
+       "a": [
+        "booking"
+       ],
+       "w": "Đứng giữa tính từ *Early* và *of* nên cần danh từ."
+      },
+      {
+       "n": "4",
+       "q": "Learning a few ___ can make your trip more enjoyable. (express)",
+       "a": [
+        "expressions"
+       ],
+       "w": "*A few* đi với danh từ đếm được số nhiều; nghĩa là “cách diễn đạt”."
+      },
+      {
+       "n": "5",
+       "q": "Showing ___ to a new culture can improve your travel experience. (respect)",
+       "a": [
+        "respect"
+       ],
+       "w": "*Showing* cần tân ngữ là danh từ; *respect* vừa là động từ vừa là danh từ nên giữ nguyên."
+      },
+      {
+       "n": "6",
+       "q": "Only ___ items, such as clothes and medicines, should go into your suitcase. (necessity)",
+       "a": [
+        "necessary"
+       ],
+       "w": "Trước *items* cần tính từ. Chính tả: một *c*, hai *s*."
+      },
+      {
+       "n": "7",
+       "q": "It is ___ to bring too many things. (comfortable)",
+       "a": [
+        "uncomfortable"
+       ],
+       "w": "Sau *is* cần tính từ; *too many things* cho biết nghĩa tiêu cực."
+      },
+      {
+       "n": "8",
+       "q": "Always be aware of your ___ to stay safe. (surround)",
+       "a": [
+        "surroundings"
+       ],
+       "w": "Sau *your* cần danh từ; nghĩa “môi trường xung quanh” luôn ở số nhiều."
+      },
+      {
+       "n": "9",
+       "q": "A ___ can help you discover the best places in the city. (guide)",
+       "a": [
+        "guide"
+       ],
+       "w": "Sau *A* cần danh từ đếm được số ít. *Guidance* không đếm được nên không dùng được."
+      },
+      {
+       "n": "10",
+       "q": "Trying ___ food is one of the best ways to learn about the culture. (tradition)",
+       "a": [
+        "traditional"
+       ],
+       "w": "Trước *food* cần tính từ."
+      }
+     ]
+    }
+   ],
+   "after": [
+    {
+     "t": "warn",
+     "title": "Hai bẫy của bài này",
+     "b": [
+      {
+       "t": "ul",
+       "x": [
+        "Không phải chỗ trống nào cũng cần đổi dạng (câu 5 và 9).",
+        "Từ loại đúng chưa đủ: câu 7 cần thêm tiền tố phủ định vì nghĩa của cả câu."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1.6",
+   "title": "Choosing the right word",
+   "kind": "Trắc nghiệm",
+   "skill": "vocab",
+   "minutes": 12,
+   "level": 2,
+   "own": true,
+   "structures": [
+    "word-forms"
+   ],
+   "ask": "Chọn đáp án đúng.",
+   "parts": [
+    {
+     "kind": "choice",
+     "items": [
+      {
+       "n": "1",
+       "q": "Many people choose online shopping because of its ___.",
+       "o": [
+        "convenient",
+        "convenience",
+        "conveniently",
+        "inconvenient"
+       ],
+       "a": 1,
+       "w": "Sau *its* cần danh từ."
+      },
+      {
+       "n": "2",
+       "q": "Each ___ must answer the judges’ questions after the presentation.",
+       "o": [
+        "contest",
+        "contests",
+        "contestant",
+        "contestants"
+       ],
+       "a": 2,
+       "w": "*Each* đi với danh từ số ít; người trả lời câu hỏi là người dự thi, không phải cuộc thi (*contest*)."
+      },
+      {
+       "n": "3",
+       "q": "I plan to ___ for an internship abroad to gain more international experience.",
+       "o": [
+        "apply",
+        "application",
+        "present",
+        "presentation"
+       ],
+       "a": 0,
+       "w": "*Plan to* + động từ; cụm *apply for an internship*. *Present* không đi với *for*."
+      },
+      {
+       "n": "4",
+       "q": "A healthy diet and regular exercise can contribute greatly to human ___.",
+       "o": [
+        "long",
+        "longer",
+        "length",
+        "longevity"
+       ],
+       "a": 3,
+       "w": "Cần danh từ nghĩa “tuổi thọ”; *length* là chiều dài."
+      },
+      {
+       "n": "5",
+       "q": "I really ___ the effort you put into organising such a successful event.",
+       "o": [
+        "remember",
+        "remembrance",
+        "appreciate",
+        "appreciation"
+       ],
+       "a": 2,
+       "w": "Cần động từ; *appreciate the effort* nghĩa là trân trọng công sức."
+      },
+      {
+       "n": "6",
+       "q": "The government ___ a warning about the approaching storm to keep residents safe.",
+       "o": [
+        "told",
+        "warned",
+        "reported",
+        "issued"
+       ],
+       "a": 3,
+       "w": "Cụm cố định *issue a warning*. *Tell* và *warn* cần tân ngữ chỉ người."
+      },
+      {
+       "n": "7",
+       "q": "It is important to stay ___ to your values even when facing challenges.",
+       "o": [
+        "true",
+        "truthful",
+        "truly",
+        "trust"
+       ],
+       "a": 0,
+       "w": "*Stay* + tính từ; cụm *stay true to your values*. *Truthful* là nói thật."
+      },
+      {
+       "n": "8",
+       "q": "Let’s call the ___ to fix the stove in our kitchen.",
+       "o": [
+        "electric",
+        "electrician",
+        "electricity",
+        "electrical"
+       ],
+       "a": 1,
+       "w": "Cần danh từ chỉ người, hậu tố *-ian*."
+      },
+      {
+       "n": "9",
+       "q": "During my trip to Greece, I ___ many ancient ruins hidden from tourists.",
+       "o": [
+        "discovery",
+        "discover",
+        "discovered",
+        "discovering"
+       ],
+       "a": 2,
+       "w": "Cần động từ chính; *During my trip* cho biết thì quá khứ."
+      },
+      {
+       "n": "10",
+       "q": "Visiting my childhood home brought back so many beautiful ___.",
+       "o": [
+        "memory",
+        "memories",
+        "memorial",
+        "memorable"
+       ],
+       "a": 1,
+       "w": "Sau *so many* cần danh từ số nhiều."
+      },
+      {
+       "n": "11",
+       "q": "Her ___ idea for the marketing campaign impressed the whole team.",
+       "o": [
+        "original",
+        "originally",
+        "actual",
+        "actually"
+       ],
+       "a": 0,
+       "w": "Trước *idea* cần tính từ; *actual* nghĩa là “thực tế”, không hợp."
+      },
+      {
+       "n": "12",
+       "q": "When I saw the mountains covered in snow, I ___ felt at peace.",
+       "o": [
+        "instant",
+        "instance",
+        "instants",
+        "instantly"
+       ],
+       "a": 3,
+       "w": "Bổ nghĩa cho động từ *felt* nên cần trạng từ."
+      },
+      {
+       "n": "13",
+       "q": "___ direct confrontation often requires a high level of emotional intelligence and self-control.",
+       "o": [
+        "Avoid",
+        "Avoids",
+        "Avoiding",
+        "Avoidance"
+       ],
+       "a": 2,
+       "w": "Chủ ngữ của *requires*, có tân ngữ theo sau nên dùng V-ing. *Avoidance* phải có *of*."
+      },
+      {
+       "n": "14",
+       "q": "He always ___ for compliments.",
+       "o": [
+        "fish",
+        "fishes",
+        "fishing",
+        "fished"
+       ],
+       "a": 1,
+       "w": "*He always* + động từ hiện tại đơn, thêm *-es*. *Fish for compliments*: nói khéo để được khen."
+      },
+      {
+       "n": "15",
+       "q": "Her ___ spirit led her to explore remote villages.",
+       "o": [
+        "adventure",
+        "adventures",
+        "adventuring",
+        "adventurous"
+       ],
+       "a": 3,
+       "w": "Trước *spirit* cần tính từ."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1.7",
+   "title": "Find and correct the mistakes",
+   "kind": "Tìm và sửa lỗi",
+   "skill": "vocab",
+   "minutes": 12,
+   "level": 3,
+   "own": true,
+   "structures": [
+    "word-forms"
+   ],
+   "ask": "Mỗi câu có MỘT từ sai dạng. Bấm vào từ đó rồi gõ dạng đúng.",
+   "parts": [
+    {
+     "kind": "spot",
+     "items": [
+      {
+       "n": "1",
+       "text": "We appreciated her [honest>honesty] during the meeting.",
+       "w": [
+        "Sau *her* cần danh từ."
+       ]
+      },
+      {
+       "n": "2",
+       "text": "His [arrive>arrival] was later than expected.",
+       "w": [
+        "Sau *His*, làm chủ ngữ nên cần danh từ."
+       ]
+      },
+      {
+       "n": "3",
+       "text": "There is [a lacking>a lack/lack] of communication between the siblings.",
+       "w": [
+        "Cụm cố định *a lack of* + danh từ."
+       ]
+      },
+      {
+       "n": "4",
+       "text": "His performance was full of [inspire>inspiring/inspirational/inspired] moments.",
+       "w": [
+        "Trước *moments* cần tính từ; *-ing* vì khoảnh khắc đó truyền cảm hứng cho người khác."
+       ]
+      },
+      {
+       "n": "5",
+       "text": "The singer sang [beautiful>beautifully] in the concert and impressed everyone.",
+       "w": [
+        "Bổ nghĩa cho *sang*. Văn viết cũng thường dùng *at the concert*."
+       ]
+      },
+      {
+       "n": "6",
+       "text": "I was shocked by the [violent>violence] of the movie.",
+       "w": [
+        "Giữa *the* và *of* cần danh từ."
+       ]
+      },
+      {
+       "n": "7",
+       "text": "Many people don’t think that his [argue>argument] was strong.",
+       "w": [
+        "Sau *his* cần danh từ. Chính tả: bỏ *e* của *argue*."
+       ]
+      },
+      {
+       "n": "8",
+       "text": "It was an [embarrass>embarrassing] moment when I forgot my lines.",
+       "w": [
+        "Trước *moment* cần tính từ. Chính tả: hai *r*, hai *s*."
+       ]
+      },
+      {
+       "n": "9",
+       "text": "This job requires [organize>organization/organisation] and attention to detail.",
+       "w": [
+        "Tân ngữ của *requires*, song song với danh từ *attention*. Anh–Anh: *organisation*."
+       ]
+      },
+      {
+       "n": "10",
+       "text": "The children played very [loud>loudly] in the backyard.",
+       "w": [
+        "Bổ nghĩa cho *played*."
+       ]
+      },
+      {
+       "n": "11",
+       "text": "The rescue workers acted with great [responsible>responsibility] during the emergency.",
+       "w": [
+        "Sau tính từ *great* cần danh từ."
+       ]
+      },
+      {
+       "n": "12",
+       "text": "The new policy had a strong [impactful>impact] on the economy.",
+       "w": [
+        "Cụm *have a strong impact on*."
+       ]
+      },
+      {
+       "n": "13",
+       "text": "There is a strong [competitive>competition] between the two leading companies in the tech industry.",
+       "w": [
+        "Cần danh từ. Tự nhiên nhất là *There is strong competition between…*, không có *a*, vì *competition* ở nghĩa này không đếm được."
+       ]
+      },
+      {
+       "n": "14",
+       "text": "They handled the situation [calm>calmly], even though it was stressful.",
+       "w": [
+        "Bổ nghĩa cho *handled*."
+       ]
+      },
+      {
+       "n": "15",
+       "text": "The recent research was highly [value>valuable] for the medical community.",
+       "w": [
+        "Sau *was highly* cần tính từ."
+       ]
+      }
+     ]
+    }
+   ],
+   "after": [
+    {
+     "t": "note",
+     "title": "Họ từ nên học thuộc",
+     "b": [
+      {
+       "t": "p",
+       "x": "honest – honesty – honestly · arrive – arrival · violent – violence – violently · argue – argument · embarrass – embarrassment – embarrassing/embarrassed · organise – organisation – organised · compete – competition – competitor – competitive · value – valuable"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1.8",
+   "title": "Speaking Part 1: trips and your hometown",
+   "kind": "Speaking Part 1",
+   "skill": "speaking",
+   "minutes": 15,
+   "level": 3,
+   "ask": "Ghi ý chính cho từng câu, rồi nói to và ghi âm lại. Nói theo khung A.R.E.: trả lời (Answer), lý do (Reason), ví dụ (Example).",
+   "intro": [
+    {
+     "t": "note",
+     "title": "Ví dụ mẫu: Do you like travelling by train?",
+     "b": [
+      {
+       "t": "p",
+       "x": "**(Answer)** Yes, I do, especially overnight trains. **(Reason)** They save me the cost of a hotel, and I wake up somewhere completely new. **(Example)** Last year, for instance, I took the sleeper to Lao Cai and had my morning coffee watching the mountains appear."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "title": "Cụm từ hữu ích",
+     "b": [
+      {
+       "t": "p",
+       "x": "*I tend to… · It depends on… · What I enjoy most is… · It’s the kind of place where… · The last time I went, … · I’d probably suggest … instead.*"
+      }
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "kind": "open",
+     "items": [
+      {
+       "n": "1",
+       "q": "How often do you travel?",
+       "hint": "tần suất; lý do (công việc, kỳ nghỉ, chi phí); chuyến gần nhất"
+      },
+      {
+       "n": "2",
+       "q": "Do you plan trips in detail or decide as you go?",
+       "hint": "một ưu điểm của cách bạn chọn; một lần cách đó phát huy tác dụng"
+      },
+      {
+       "n": "3",
+       "q": "What do you usually bring home from a trip?",
+       "hint": "đồ vật hoặc món ăn; mua cho ai; vì sao có ý nghĩa"
+      },
+      {
+       "n": "4",
+       "q": "Is there a place in your country you would not recommend to tourists?",
+       "hint": "quá đông, bị thương mại hoá; nên đi đâu thay thế"
+      },
+      {
+       "n": "5",
+       "q": "When is the best time to visit your hometown?",
+       "hint": "thời tiết, lễ hội, món ăn theo mùa"
+      },
+      {
+       "n": "6",
+       "q": "Has your hometown changed for visitors in recent years?",
+       "hint": "giao thông, khách sạn, giá cả; bạn thích hay tiếc điều gì"
+      }
+     ],
+     "model": [
+      {
+       "t": "model",
+       "title": "Câu trả lời tham khảo",
+       "b": [
+        {
+         "t": "p",
+         "x": "**1.** Two or three times a year, usually around public holidays. I’d love to go more often, but my job doesn’t leave much room for long trips. The most recent one was a weekend in Ninh Binh, where we cycled between the limestone hills."
+        },
+        {
+         "t": "p",
+         "x": "**2.** I tend to book the big things in advance, like flights and accommodation, and leave the rest open. That way I’m not worried about where I’ll sleep, but there’s still room for surprises. In Da Lat, for example, a café owner told us about a waterfall that wasn’t in any guidebook, and it turned out to be the highlight of the trip."
+        },
+        {
+         "t": "p",
+         "x": "**3.** Mostly food, to be honest. It’s easier to share than a souvenir, and it starts conversations. Last spring I brought back some local tea, and my colleagues had finished it by the end of the week."
+        },
+        {
+         "t": "p",
+         "x": "**4.** I’d probably avoid the most famous beach in my province at the height of summer. It has become so commercialised that you can hardly see the sand for the umbrellas. I’d suggest the fishing village a few kilometres north instead, where the seafood is cheaper and far fresher."
+        },
+        {
+         "t": "p",
+         "x": "**5.** Late autumn, without a doubt. The air is cool and dry, and if you come in October you can watch the rice harvest in the villages around the town."
+        },
+        {
+         "t": "p",
+         "x": "**6.** Yes, quite noticeably. Ten years ago there were only a handful of guesthouses, whereas now there’s a new hotel on almost every corner. It’s been good for local incomes, although I do miss how quiet the riverside used to be."
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "x": "**Cách phát triển ý:** câu đầu trả lời thẳng; câu thứ hai nêu lý do bằng *but, that way, so… that*; câu cuối đưa một chi tiết có thời gian, địa điểm cụ thể."
+      },
+      {
+       "t": "p",
+       "x": "**Đáng học:** *the highlight of the trip · turn out to be · a handful of · at the height of summer · without a doubt · used to be*."
+      },
+      {
+       "t": "p",
+       "x": "**Nhận xét theo tiêu chí:** câu trả lời mạch lạc vì mỗi câu chỉ làm một việc (Fluency and Coherence); có cụm từ tự nhiên thay cho từ đơn lẻ (Lexical Resource); kết hợp hiện tại đơn, quá khứ đơn, hiện tại hoàn thành và mệnh đề quan hệ (Grammatical Range and Accuracy)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1.9",
+   "title": "Edit the travel blog",
+   "kind": "Sửa đoạn văn",
+   "skill": "vocab",
+   "minutes": 10,
+   "level": 4,
+   "structures": [
+    "word-forms",
+    "noun-phrases"
+   ],
+   "ask": "Đoạn văn có MƯỜI lỗi về dạng từ, mạo từ hoặc số của danh từ. Bấm vào từ sai rồi gõ lại cho đúng.",
+   "parts": [
+    {
+     "kind": "spot",
+     "items": [
+      {
+       "n": "",
+       "text": "Last month I spent four days in a small mountain town in the north. The journey was [tired>tiring], but the [sceneries>scenery] along the road made up for it. On the first morning we met a local guide who spoke excellent English and had a great [knowledgeable>knowledge] of plants. She explained how the villagers use wild herbs for medicinal purposes, and she gave us [an advice>some advice/some/advice/a piece of advice/a piece of/piece of advice] about which paths were [danger>dangerous] after rain. In the afternoon we visited [weekly market>the weekly market/the weekly/a weekly market/a weekly], where the sellers were extremely [friendship>friendly]. I was impressed by how [careful>carefully] they arranged their goods. The whole trip was [surprising>surprisingly] cheap, and I came home feeling relaxed and full of [energetic>energy].",
+       "w": [
+        "Chuyến đi gây mệt, không “cảm thấy” mệt.",
+        "Danh từ không đếm được.",
+        "Sau *a great* cần danh từ: *a great knowledge of*.",
+        "*Advice* không đếm được; cũng có thể viết *a piece of advice*.",
+        "Sau *were* cần tính từ.",
+        "Danh từ đếm được số ít cần mạo từ (*a* cũng chấp nhận được).",
+        "Sau *were extremely* cần tính từ.",
+        "*How* + trạng từ bổ nghĩa cho *arranged*.",
+        "Bổ nghĩa cho tính từ *cheap*.",
+        "Sau *full of* cần danh từ."
+       ]
+      }
+     ]
+    }
+   ],
+   "after": [
+    {
+     "t": "p",
+     "x": "**Từ nhiễu:** *relaxed* dùng đúng, vì người viết cảm thấy thư thái."
+    }
+   ]
+  }
+ ]
+}

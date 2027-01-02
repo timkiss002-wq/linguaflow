@@ -1,6 +1,6 @@
-import { TOPICS, type QuizItem } from '@/lib/grammar/drills';
-import { GRAMMAR_TOPICS, type Mcq } from '@/lib/practice-daily';
-import { GRAMMAR_SEQUENCE, LIGHT_FROM, NEW_WORDS, TARGET, addDays, daysBetween, type PlanWord } from '@/lib/roadmap/plan';
+import { STRUCTURES, quizItems, structureById } from '@/lib/grammar/structures';
+import type { Mcq } from '@/lib/practice-daily';
+import { NEW_WORDS, TARGET, addDays, daysBetween, type PlanWord } from '@/lib/roadmap/plan';
 
 /**
  * The path to the target band as two chains of chapters, grammar and vocabulary, redesigned on 12/12/2026.
@@ -22,7 +22,7 @@ export interface PathChapter {
   title: string;
   /** pass it by this day to stay on schedule */
   due: string;
-  /** grammar topic of the lesson */
+  /** grammar: the structure of the chapter (lib/grammar/structures) */
   topic?: string;
   words?: PlanWord[];
 }
@@ -33,15 +33,16 @@ const dueDate = (n: number, total: number, end: string, from = PATH_START) => ad
 /** New words run out in early February at 15 a day. */
 const VOCAB_END = '2027-02-05';
 const GRAMMAR_END = addDays(MOCK_START, -1);
+/** The grammar track started again on this day, with the 20 structures in place of the 16 topics of before. */
+export const GRAMMAR_FROM = '2027-01-02';
 
-export const GRAMMAR_CHAPTERS: PathChapter[] = GRAMMAR_SEQUENCE.map((topic, i) => ({
-  id: `g:${topic}`,
+export const GRAMMAR_CHAPTERS: PathChapter[] = STRUCTURES.map((s, i) => ({
+  id: `g:${s.id}`,
   track: 'grammar',
   n: i + 1,
-  title: TOPICS.find((t) => t.id === topic)?.title_vi ?? topic,
-  // no chapter was passed before the lighter plan, so the dates count from there
-  due: dueDate(i + 1, GRAMMAR_SEQUENCE.length, GRAMMAR_END, LIGHT_FROM),
-  topic,
+  title: s.name,
+  due: dueDate(i + 1, STRUCTURES.length, GRAMMAR_END, GRAMMAR_FROM),
+  topic: s.id,
 }));
 
 const vocabCount = Math.ceil(NEW_WORDS.length / WORDS_PER_CHAPTER);
@@ -109,26 +110,6 @@ export const daysToExam = (today: string) => Math.max(0, daysBetween(today, TARG
 
 /* ---------- chapter tests ---------- */
 
-/** Which multiple-choice banks ask about each grammar chapter. */
-export const MCQ_OF: Record<string, string[]> = {
-  'nouns-articles': ['nouns-count', 'articles'],
-  agreement: ['agreement'],
-  'present-simple': ['present-simple'],
-  'past-simple': ['past-simple'],
-  'present-perfect': ['present-perfect'],
-  future: ['future'],
-  passive: ['passive'],
-  'verb-patterns': ['gerund-infinitive'],
-  'word-order': ['sentence-patterns'],
-  comparison: ['comparison'],
-  'contrast-cause': ['linking'],
-  linking: ['linking'],
-  relative: ['relative'],
-  conditionals: ['conditionals'],
-  'conditionals-3': ['conditionals-3'],
-  modals: ['modals'],
-};
-
 function pick<T>(list: T[], n: number, random: () => number): T[] {
   const a = [...list];
   for (let i = a.length - 1; i > 0; i--) {
@@ -138,13 +119,18 @@ function pick<T>(list: T[], n: number, random: () => number): T[] {
   return a.slice(0, n);
 }
 
-/** A new draw on every attempt: grammar 12 questions from the chapter's banks, vocabulary 20 words of the chapter. */
+/** A new draw on every attempt: grammar 12 questions of the chapter's structure, vocabulary 20 words of the chapter. */
 export function testItems(c: PathChapter, random: () => number = Math.random): Mcq[] {
   if (c.track === 'grammar') {
-    const quiz: QuizItem[] = TOPICS.find((t) => t.id === c.topic)?.quiz ?? [];
-    const own = quiz.map((q, i) => ({ id: `pt:${c.topic}:${i}`, q: q.q, o: q.options, a: q.answer, w: q.why_vi, label: c.title }));
-    const bank = GRAMMAR_TOPICS.filter((t) => MCQ_OF[c.topic!]?.includes(t.id)).flatMap((t) => t.items.map((x, i) => ({ id: `g:${t.id}:${i}`, q: x.q, o: x.o, a: x.a, w: x.w, label: c.title })));
-    return pick([...pick(own, 4, random), ...pick(bank, 12 - Math.min(4, own.length), random)], 12, random);
+    const s = structureById(c.topic)!;
+    // the sentences of the daily lesson, as a choice between the right words and the usual mistake
+    const cards = s.points.flatMap((p) =>
+      p.cards.map((x, i) => {
+        const options = pick([x.answer, x.wrong], 2, random);
+        return { id: `st:${p.id}:${i}`, q: `${x.before}___${x.after}`, o: options, a: options.indexOf(x.answer), w: p.rule, label: `Nghĩa: ${x.vi}` };
+      }),
+    );
+    return pick([...pick(quizItems(s), 8, random), ...pick(cards, 4, random)], 12, random);
   }
   const words = c.words ?? [];
   return pick(words, 20, random).map((w) => {

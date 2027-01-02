@@ -23,10 +23,13 @@ beforeEach(() => {
   Element.prototype.scrollIntoView = vi.fn();
 });
 
-it('has 32 questions per set, unique ids and an answer inside the options', () => {
-  for (const set of [set1, set2]) expect(set.parts.flatMap((p) => p.items)).toHaveLength(32);
+it('has 22 questions per set and no grammar part, unique ids and an answer inside the options', () => {
+  for (const set of [set1, set2]) {
+    expect(set.parts.map((p) => p.id)).toEqual(['vocab', 'cloze', 'reading']);
+    expect(set.parts.flatMap((p) => p.items)).toHaveLength(22);
+  }
   const items = [set1, set2].flatMap((s) => s.parts.flatMap((p) => p.items));
-  expect(new Set(items.map((i) => i.id)).size).toBe(64);
+  expect(new Set(items.map((i) => i.id)).size).toBe(44);
   for (const i of items) expect(i.o[i.a]).toBeTruthy();
 });
 

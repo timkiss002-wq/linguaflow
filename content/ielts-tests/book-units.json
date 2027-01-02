@@ -1,0 +1,1301 @@
+{
+ "_note": "The reading passages of the learner’s own coursebook \"IELTS Academic: Foundation to Band 7.0\" (written for her, not taken from any published test), unit by unit. Same format as reading-1.json.",
+ "id": "book-units",
+ "skill": "reading",
+ "title": "Academic Reading — Sách IELTS",
+ "minutes": 20,
+ "pack": true,
+ "parts": [
+  {
+   "id": "bk-2-6",
+   "title": "Bài 2.6",
+   "heading": "The Test That Teaches",
+   "paragraphs": [
+    [
+     "A",
+     "Ask a group of students how they prepare for examinations and most will describe the same routine. They reread their notes, go over the textbook chapter once more and, if time allows, highlight the important lines in a bright colour. The method is comfortable. With every reading the words look more familiar, and familiarity feels very much like knowledge. Yet a growing body of research suggests that the feeling is misleading, and that the least popular event in any classroom, the test, may be one of the most effective tools for learning."
+    ],
+    [
+     "B",
+     "The science of forgetting goes back a long way. In 1885 the German psychologist Hermann Ebbinghaus published the results of a long series of experiments in which he was the only participant. He memorised lists of meaningless syllables and then recorded how quickly they slipped from his mind. Forgetting, he found, was rapid at first and slower afterwards: much of what he had learned disappeared within the first day, but whatever survived the early losses tended to last. His work helped to explain why knowledge fades. It had less to say about what an ordinary student could do to keep it."
+    ],
+    [
+     "C",
+     "One answer came from a study published in 2006 by Henry Roediger and Jeffrey Karpicke of Washington University in St. Louis. Students read short prose passages on scientific topics. Some then read the passage again, while others were asked to write down everything they could remember, without looking back and without being told what they had got wrong. Five minutes later, those who had reread the text performed slightly better. A week later the picture had reversed. The students who had tested themselves remembered considerably more than those who had simply gone over the text again."
+    ],
+    [
+     "D",
+     "What makes this result striking is that the students did not see it coming. Those who had reread the passage several times were the more confident group; they expected to remember it well. Psychologists speak of an illusion of fluency. When a text is easy to process, readers assume that it will be equally easy to recall, but recognising a sentence on the page and producing the idea from memory are two different skills."
+    ],
+    [
+     "E",
+     "Why should testing work? One explanation is that each act of retrieval strengthens the route by which a memory is reached, much as walking the same way across a field gradually creates a path. Another is that effort itself matters. The psychologist Robert Bjork has argued that study which feels slightly hard leaves a deeper trace than study which feels easy, and he calls such obstacles “desirable difficulties”. A test also gives useful information. It shows learners exactly what they do not know, so that the next hour can be spent where it is needed."
+    ],
+    [
+     "F",
+     "None of this means that schools should simply set more examinations. The benefit comes from the act of recalling, not from the mark at the top of the page, and high-stakes tests can cause anxiety that interferes with learning. What the research supports is frequent, low-pressure practice: a few questions at the start of a lesson, a set of flashcards on the bus, or a blank sheet of paper on which a student writes down everything he or she can remember about yesterday’s lecture. Timing matters too. Practice is more effective when it is spread over several days than when it is squeezed into a single evening, because a memory that has begun to fade takes more effort to recover."
+    ],
+    [
+     "G",
+     "The difficulty lies in persuading students to change. Self-testing is uncomfortable, since it exposes gaps that rereading politely hides. In surveys, learners who do test themselves often say that they do it to find out what they know, not because they believe it helps them to remember. Teachers may therefore need to explain the reason behind the method as well as the method itself. Perhaps the most useful message is the simplest one: if studying feels effortless, very little of it is likely to last."
+    ]
+   ],
+   "groups": [
+    {
+     "type": "gap",
+     "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+     "maxWords": 2,
+     "questions": [
+      {
+       "n": 1,
+       "text": "After rereading a text several times, students often confuse ___ with knowledge.",
+       "answer": [
+        "familiarity"
+       ],
+       "evidence": "familiarity feels very much like knowledge",
+       "explain_vi": "Đoạn A: familiarity feels very much like knowledge ≈ confuse … with knowledge."
+      },
+      {
+       "n": 2,
+       "text": "Ebbinghaus used himself as the only ___ in his experiments.",
+       "answer": [
+        "participant"
+       ],
+       "evidence": "he was the only participant",
+       "explain_vi": "Đoạn B: he was the only participant."
+      },
+      {
+       "n": 3,
+       "text": "Ebbinghaus lost much of the material he had memorised within the ___.",
+       "answer": [
+        "first day"
+       ],
+       "evidence": "much of what he had learned disappeared within the first day",
+       "explain_vi": "Đoạn B: much of what he had learned disappeared within the first day."
+      },
+      {
+       "n": 4,
+       "text": "When a text is easy to read, people may experience an ___ of fluency.",
+       "answer": [
+        "illusion"
+       ],
+       "evidence": "Psychologists speak of an illusion of fluency.",
+       "explain_vi": "Đoạn D. An cho biết từ bắt đầu bằng nguyên âm."
+      },
+      {
+       "n": 5,
+       "text": "Bjork uses the phrase ___ for obstacles that make learning last longer.",
+       "answer": [
+        "desirable difficulties"
+       ],
+       "evidence": "he calls such obstacles “desirable difficulties”",
+       "explain_vi": "Đoạn E: he calls such obstacles “desirable difficulties”."
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "instructions": "Answer the questions below. Choose NO MORE THAN THREE WORDS from the passage for each answer.",
+     "maxWords": 3,
+     "questions": [
+      {
+       "n": 6,
+       "text": "What did the students in the 2006 study read? ___",
+       "answer": [
+        "prose passages",
+        "short prose passages"
+       ],
+       "evidence": "Students read short prose passages on scientific topics.",
+       "explain_vi": "Đoạn C. Cả hai cách viết đều trong giới hạn ba từ."
+      },
+      {
+       "n": 7,
+       "text": "How long after studying did the self-testing group do better? ___",
+       "answer": [
+        "a week",
+        "one week"
+       ],
+       "evidence": "A week later the picture had reversed.",
+       "explain_vi": "Đoạn C: A week later the picture had reversed. Five minutes là lúc nhóm đọc lại tốt hơn."
+      },
+      {
+       "n": 8,
+       "text": "What can important examinations cause that makes learning harder? ___",
+       "answer": [
+        "anxiety"
+       ],
+       "evidence": "high-stakes tests can cause anxiety that interferes with learning",
+       "explain_vi": "Đoạn F: high-stakes tests can cause anxiety that interferes with learning."
+      },
+      {
+       "n": 9,
+       "text": "What does the writer suggest that students could use while travelling? ___",
+       "answer": [
+        "flashcards"
+       ],
+       "evidence": "a set of flashcards on the bus",
+       "explain_vi": "Đoạn F: a set of flashcards on the bus."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instructions": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "n": 10,
+       "text": "In paragraph D, the writer’s main point is that",
+       "options": [
+        [
+         "A",
+         "students who reread a text often misjudge how much they will remember."
+        ],
+        [
+         "B",
+         "confident students usually perform better in examinations."
+        ],
+        [
+         "C",
+         "recalling ideas is easier than recognising sentences."
+        ],
+        [
+         "D",
+         "psychologists disagree about why fluent readers forget."
+        ]
+       ],
+       "answer": "A",
+       "evidence": "Those who had reread the passage several times were the more confident group; they expected to remember it well.",
+       "explain_vi": "Đoạn D: nhóm đọc lại tự tin hơn nhưng thực tế nhớ kém hơn. C ngược với ý two different skills và với mạch của đoạn."
+      },
+      {
+       "n": 11,
+       "text": "Practice works better when it is spread over several days because",
+       "options": [
+        [
+         "A",
+         "students feel less anxious before each session."
+        ],
+        [
+         "B",
+         "recalling something half-forgotten requires more effort."
+        ],
+        [
+         "C",
+         "learners have more time to reread the textbook."
+        ],
+        [
+         "D",
+         "new memories replace those that have faded."
+        ]
+       ],
+       "answer": "B",
+       "evidence": "a memory that has begun to fade takes more effort to recover",
+       "explain_vi": "Đoạn F: a memory that has begun to fade takes more effort to recover."
+      },
+      {
+       "n": 12,
+       "text": "What does the writer say about students who test themselves?",
+       "options": [
+        [
+         "A",
+         "They do so more often than their teachers advise."
+        ],
+        [
+         "B",
+         "They give up when it becomes uncomfortable."
+        ],
+        [
+         "C",
+         "They see testing as a way of checking knowledge, not of building it."
+        ],
+        [
+         "D",
+         "They usually know the research behind the method."
+        ]
+       ],
+       "answer": "C",
+       "evidence": "they do it to find out what they know, not because they believe it helps them to remember",
+       "explain_vi": "Đoạn G: to find out what they know, not because they believe it helps them to remember."
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "w": "a growing body of research",
+     "pos": "phr",
+     "vi": "ngày càng nhiều nghiên cứu",
+     "ex": "a growing body of research suggests that the feeling is misleading"
+    },
+    {
+     "w": "interfere with",
+     "pos": "v",
+     "vi": "cản trở",
+     "ex": "high-stakes tests can cause anxiety that interferes with learning"
+    },
+    {
+     "w": "retrieval",
+     "pos": "n",
+     "vi": "việc nhớ lại, truy xuất",
+     "ex": "each act of retrieval strengthens the route by which a memory is reached"
+    },
+    {
+     "w": "expose",
+     "pos": "v",
+     "vi": "làm lộ ra",
+     "ex": "it exposes gaps that rereading politely hides"
+    },
+    {
+     "w": "misleading",
+     "pos": "adj",
+     "vi": "gây hiểu lầm",
+     "ex": "the feeling is misleading"
+    }
+   ]
+  },
+  {
+   "id": "bk-3-6",
+   "title": "Bài 3.6",
+   "heading": "The Story Behind Ten Thousand Steps",
+   "paragraphs": [
+    [
+     "A",
+     "For millions of people, the day is not complete until a watch or telephone announces that they have taken ten thousand steps. The figure appears in fitness apps, workplace challenges and health leaflets, and it has the reassuring look of a number that somebody has carefully worked out. In fact, its origin has more to do with marketing than with medicine."
+    ],
+    [
+     "B",
+     "In 1965 a Japanese company, Yamasa Clock, began selling a simple device that counted the wearer’s steps. It was called the Manpo-kei, which means “ten-thousand-step meter”. No large study had shown that ten thousand was the ideal total. The name may have been chosen partly because the Japanese character for ten thousand looks a little like a person walking, and partly because the number is round and easy to remember. Walking clubs took up the target, and when electronic trackers became popular decades later, many manufacturers simply used it as the default setting."
+    ],
+    [
+     "C",
+     "For a long time, scientists could say little about whether the target was right. That changed when small, cheap motion sensors allowed researchers to record movement directly instead of asking people to remember it. In 2019 a team led by I-Min Lee, an epidemiologist at Harvard, published a study of more than 16,000 older women in the United States. Each participant wore a device for up to a week, and the researchers then followed the group for an average of just over four years."
+    ],
+    [
+     "D",
+     "The results were good news for anyone who finds the famous target discouraging. The least active women managed only about 2,700 steps a day. Those who added fewer than two thousand to that figure, reaching about 4,400, already had a much lower risk of dying during the study. The benefit continued to grow as the totals rose, but only up to a point. At around 7,500 steps a day the line on the graph became flat: women who walked further did not appear to live any longer. How fast the women walked seemed to matter much less than how many steps they took in total."
+    ],
+    [
+     "E",
+     "The study had limits, as its authors pointed out. It included only older women, so the results may not apply to men or to younger people. It measured length of life and said nothing about quality of life. And because it was observational, it could not prove that walking was the cause of the difference; people who are already unwell tend to walk less. Larger reviews published since then have nevertheless pointed in a similar direction. The gains are greatest for those who move from very little activity to a modest amount, and they appear to level off earlier in older adults than in younger ones."
+    ],
+    [
+     "F",
+     "Does this mean that ten thousand is a bad target? Not necessarily. For a healthy adult who enjoys walking, it does no harm, and some people find a round number motivating. The problem arises when it is treated as a pass mark. Someone with a sedentary job who walks three thousand steps may look at the gap, decide that the goal is impossible and give up altogether. For that person, two thousand extra steps, or about twenty minutes of walking, would be worth far more than an ambition that is abandoned within a week."
+    ],
+    [
+     "G",
+     "The history of the target carries a wider lesson about health advice. A message spreads when it is simple, but simplicity is not evidence. The most useful question to ask about any number is not whether it is easy to remember, but who chose it, and why."
+    ],
+    [
+     null,
+     "epidemiologist: a scientist who studies how disease and health vary across large groups of people"
+    ]
+   ],
+   "groups": [
+    {
+     "type": "tfng",
+     "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+     "questions": [
+      {
+       "n": 1,
+       "text": "The figure of ten thousand steps was based on medical research carried out in the 1960s.",
+       "answer": "FALSE",
+       "evidence": "No large study had shown that ten thousand was the ideal total.",
+       "explain_vi": "Đoạn B: No large study had shown that ten thousand was the ideal total; đoạn A: nguồn gốc gắn với tiếp thị."
+      },
+      {
+       "n": 2,
+       "text": "The Manpo-kei was more expensive than other step counters sold at the time.",
+       "answer": "NOT GIVEN",
+       "evidence": "began selling a simple device that counted the wearer’s steps",
+       "explain_vi": "Bài không nhắc đến giá cả."
+      },
+      {
+       "n": 3,
+       "text": "Before motion sensors were available, researchers relied on what people could remember about their activity.",
+       "answer": "TRUE",
+       "evidence": "allowed researchers to record movement directly instead of asking people to remember it",
+       "explain_vi": "Đoạn C: instead of asking people to remember it."
+      },
+      {
+       "n": 4,
+       "text": "The women in the 2019 study wore a device for more than four years.",
+       "answer": "FALSE",
+       "evidence": "Each participant wore a device for up to a week",
+       "explain_vi": "Đoạn C: đeo thiết bị up to a week; bốn năm là thời gian theo dõi sau đó."
+      },
+      {
+       "n": 5,
+       "text": "Women who took about 4,400 steps a day had a lower risk of death than those who took about 2,700.",
+       "answer": "TRUE",
+       "evidence": "reaching about 4,400, already had a much lower risk of dying during the study",
+       "explain_vi": "Đoạn D: nhóm khoảng 4.400 bước already had a much lower risk of dying during the study."
+      },
+      {
+       "n": 6,
+       "text": "Walking quickly was more beneficial than taking a larger number of steps.",
+       "answer": "FALSE",
+       "evidence": "How fast the women walked seemed to matter much less than how many steps they took in total.",
+       "explain_vi": "Đoạn D: tốc độ seemed to matter much less than tổng số bước."
+      },
+      {
+       "n": 7,
+       "text": "Most owners of fitness trackers change the default target.",
+       "answer": "NOT GIVEN",
+       "evidence": "many manufacturers simply used it as the default setting",
+       "explain_vi": "Đoạn B nói nhà sản xuất đặt mặc định, không nói người dùng có đổi hay không."
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+     "maxWords": 1,
+     "title": "Limits of the 2019 study",
+     "questions": [
+      {
+       "n": 8,
+       "text": "All the participants were older ___, so the findings may not be true of everyone.",
+       "answer": [
+        "women"
+       ],
+       "evidence": "It included only older women",
+       "explain_vi": "Đoạn E: It included only older women."
+      },
+      {
+       "n": 9,
+       "text": "The study recorded how long people lived but not their ___ of life.",
+       "answer": [
+        "quality"
+       ],
+       "evidence": "It measured length of life and said nothing about quality of life.",
+       "explain_vi": "Đoạn E: said nothing about quality of life."
+      },
+      {
+       "n": 10,
+       "text": "It was observational and therefore could not show that walking was the ___ of the difference.",
+       "answer": [
+        "cause"
+       ],
+       "evidence": "it could not prove that walking was the cause of the difference",
+       "explain_vi": "Đoạn E: could not prove that walking was the cause."
+      },
+      {
+       "n": 11,
+       "text": "Even so, later reviews suggest that people who begin with very little ___ gain the most.",
+       "answer": [
+        "activity"
+       ],
+       "evidence": "The gains are greatest for those who move from very little activity to a modest amount",
+       "explain_vi": "Đoạn E: from very little activity to a modest amount."
+      },
+      {
+       "n": 12,
+       "text": "Ten thousand steps becomes a harmful target when it is seen as a pass ___, because people who fall short may stop trying.",
+       "answer": [
+        "mark"
+       ],
+       "evidence": "The problem arises when it is treated as a pass mark.",
+       "explain_vi": "Đoạn F: treated as a pass mark; fall short ≈ look at the gap."
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "w": "have more to do with … than",
+     "pos": "phr",
+     "vi": "liên quan đến … nhiều hơn là",
+     "ex": "its origin has more to do with marketing than with medicine"
+    },
+    {
+     "w": "level off",
+     "pos": "v",
+     "vi": "chững lại",
+     "ex": "they appear to level off earlier in older adults than in younger ones"
+    },
+    {
+     "w": "give up altogether",
+     "pos": "phr",
+     "vi": "bỏ hẳn",
+     "ex": "decide that the goal is impossible and give up altogether"
+    },
+    {
+     "w": "sedentary",
+     "pos": "adj",
+     "vi": "ít vận động",
+     "ex": "Someone with a sedentary job who walks three thousand steps"
+    },
+    {
+     "w": "reassuring",
+     "pos": "adj",
+     "vi": "làm yên tâm",
+     "ex": "it has the reassuring look of a number that somebody has carefully worked out"
+    }
+   ]
+  },
+  {
+   "id": "bk-p4",
+   "title": "Bài P4",
+   "heading": "Four Days’ Work, Five Days’ Pay",
+   "paragraphs": [
+    [
+     "A",
+     "In June 2022, sixty-one organisations in the United Kingdom began an unusual experiment. For six months they agreed to cut their employees’ working hours by a fifth without cutting their pay. Around 2,900 people took part. Some sold goods online or worked in finance, others made animated films, and a few served fish and chips. In return for a shorter week, staff were expected to achieve as much as before. The arrangement was summed up in the formula 100:80:100, meaning full pay for eighty per cent of the time and one hundred per cent of the productivity."
+    ],
+    [
+     "B",
+     "There was no single model. Some employers closed every Friday. Others, which had to serve customers throughout the week, divided staff into groups with different days off, or spread the reduction over a whole year so that people worked longer in busy seasons. A few attached conditions. In one version, the free day could be withdrawn if a team failed to meet its targets."
+    ],
+    [
+     "C",
+     "The results, published in February 2023, attracted attention around the world. The clearest verdict came from the employers themselves. Fifty-six of the sixty-one chose to carry on, and eighteen had already decided never to go back. Money gave them little reason to hesitate: far from falling, income had grown by a little over one per cent on average. For staff the gains were larger. Burnout had eased for seventy-one per cent of them, and thirty-nine per cent felt less stressed than before. Illness also kept people away less often, with sick days down by about two-thirds, and resignations were much rarer than they had been a year earlier."
+    ],
+    [
+     "D",
+     "How was the time found? Interviews with managers suggest that much of it came from meetings, which were made shorter, less frequent or smaller. Some workplaces also introduced quiet periods in which nobody could be interrupted. Several managers admitted that the trial had forced them to ask, for the first time in years, which tasks were really necessary."
+    ],
+    [
+     "E",
+     "The experiment does not settle the argument. The organisations had volunteered, so they were probably more enthusiastic and better prepared than average, and six months is a short time in the life of a company. It is also easier to shorten the week of a designer than that of a nurse, whose patients need care on every day of the year. What the trial has shown is that long hours and good results are not the same thing, and that the five-day week, itself a fairly recent invention, may not be the last word."
+    ]
+   ],
+   "groups": [
+    {
+     "type": "tfng",
+     "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+     "questions": [
+      {
+       "n": 1,
+       "text": "Employees were paid less during the trial.",
+       "answer": "FALSE",
+       "evidence": "they agreed to cut their employees’ working hours by a fifth without cutting their pay",
+       "explain_vi": "Đoạn A: without cutting their pay."
+      },
+      {
+       "n": 2,
+       "text": "All the organisations gave their staff Fridays off.",
+       "answer": "FALSE",
+       "evidence": "Some employers closed every Friday.",
+       "explain_vi": "Đoạn B: chỉ some employers đóng cửa thứ Sáu."
+      },
+      {
+       "n": 3,
+       "text": "In some organisations, staff could lose the free day if their results were poor.",
+       "answer": "TRUE",
+       "evidence": "the free day could be withdrawn if a team failed to meet its targets",
+       "explain_vi": "Đoạn B: the free day could be withdrawn if a team failed to meet its targets."
+      },
+      {
+       "n": 4,
+       "text": "Women benefited more from the shorter week than men.",
+       "answer": "NOT GIVEN",
+       "evidence": "For staff the gains were larger.",
+       "explain_vi": "Bài không so sánh nam và nữ."
+      },
+      {
+       "n": 5,
+       "text": "Most of the organisations kept the shorter week after the trial.",
+       "answer": "TRUE",
+       "evidence": "Fifty-six of the sixty-one chose to carry on",
+       "explain_vi": "Đoạn C: 56 trong 61 tổ chức tiếp tục."
+      },
+      {
+       "n": 6,
+       "text": "The organisations were chosen at random.",
+       "answer": "FALSE",
+       "evidence": "The organisations had volunteered",
+       "explain_vi": "Đoạn E: The organisations had volunteered."
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+     "maxWords": 1,
+     "questions": [
+      {
+       "n": 7,
+       "text": "Under the 100:80:100 formula, staff had to maintain their full ___.",
+       "answer": [
+        "productivity"
+       ],
+       "evidence": "full pay for eighty per cent of the time and one hundred per cent of the productivity",
+       "explain_vi": "Đoạn A. Maintain ≈ achieve as much as before."
+      },
+      {
+       "n": 8,
+       "text": "Almost three-quarters of staff said that they suffered less from ___.",
+       "answer": [
+        "burnout"
+       ],
+       "evidence": "Burnout had eased for seventy-one per cent of them",
+       "explain_vi": "Đoạn C: 71% ≈ almost three-quarters."
+      },
+      {
+       "n": 9,
+       "text": "Much of the time that was saved came from changes to ___.",
+       "answer": [
+        "meetings"
+       ],
+       "evidence": "much of it came from meetings",
+       "explain_vi": "Đoạn D: much of it came from meetings."
+      },
+      {
+       "n": 10,
+       "text": "The writer suggests that it would be harder to shorten the working week of a ___.",
+       "answer": [
+        "nurse"
+       ],
+       "evidence": "It is also easier to shorten the week of a designer than that of a nurse",
+       "explain_vi": "Đoạn E: so sánh a designer và a nurse."
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "w": "in return for",
+     "pos": "phr",
+     "vi": "đổi lại",
+     "ex": "In return for a shorter week, staff were expected to achieve as much as before."
+    },
+    {
+     "w": "withdraw",
+     "pos": "v",
+     "vi": "rút lại",
+     "ex": "the free day could be withdrawn"
+    },
+    {
+     "w": "verdict",
+     "pos": "n",
+     "vi": "nhận định, kết luận",
+     "ex": "The clearest verdict came from the employers themselves."
+    },
+    {
+     "w": "resignation",
+     "pos": "n",
+     "vi": "sự xin nghỉ việc",
+     "ex": "resignations were much rarer than they had been a year earlier"
+    },
+    {
+     "w": "settle the argument",
+     "pos": "phr",
+     "vi": "làm cho ngã ngũ",
+     "ex": "The experiment does not settle the argument."
+    }
+   ]
+  },
+  {
+   "id": "bk-5-7",
+   "title": "Bài 5.7",
+   "heading": "The Return of the Beaver",
+   "paragraphs": [
+    [
+     "A",
+     "For about four hundred years, England had no beavers. The animals had once been common along its rivers, but they were valuable. Their thick fur was made into hats, their meat was eaten, and a scented substance from their bodies was used in medicine and perfume. Hunters killed them faster than they could breed, and by the sixteenth century they had all but vanished. Few people noticed what had gone with them: the ponds, pools and wet meadows that the beavers had made."
+    ],
+    [
+     "B",
+     "A beaver changes its surroundings in order to protect itself. It is a clumsy walker but an excellent swimmer, so it prefers to have deep water close to its food and its home. Where a stream is too shallow, the animal cuts down small trees with its teeth and builds a dam of branches, stones and mud. Behind the dam a pond forms, and around the pond the ground turns to marsh. Biologists call species that reshape a landscape in this way “ecosystem engineers”."
+    ],
+    [
+     "C",
+     "The new wetland quickly fills with life. Dead wood feeds beetles, still water gives frogs somewhere to lay their eggs, and birds and bats arrive to hunt the insects. Sunlight reaches the ground where trees have been felled, and plants that had been waiting in the shade begin to flower. Since most of the trees that beavers prefer, such as willow, grow again from the stump, the clearing is seldom permanent."
+    ],
+    [
+     "D",
+     "It was something else, however, that caught the attention of politicians. A series of beaver dams works like a row of leaky walls. After heavy rain, water that would otherwise rush downstream is held back and released over hours or days, which lowers the height of a flood when it reaches the next village. In dry summers the same ponds keep streams flowing. The dams also trap soil and chemicals washed off farmland, so that the water leaving a beaver site is often cleaner than the water entering it."
+    ],
+    [
+     "E",
+     "Much of this evidence came from an accident. In the west of Scotland an official trial began in 2009, but in the south-west of England the beavers arrived without permission. A family was found living on the River Otter in Devon, and nobody could say how it had got there. The government’s first plan was to remove the animals. Local people objected, and a conservation charity was instead allowed to study them for five years. In 2020, when the study ended, the beavers were given the right to stay."
+    ],
+    [
+     "F",
+     "Not everyone was delighted. A pond that protects a village may drown a farmer’s lowest field, and a favourite fruit tree can disappear overnight. Most of these problems can be managed. Wire mesh around a trunk is enough to save it, and a pipe pushed through a dam will lower the water without driving the beavers away. Where nothing else works, animals can be moved under licence. Such measures take time and money, though, and farmers argue, reasonably enough, that they should not have to pay for a benefit enjoyed by the whole community."
+    ],
+    [
+     "G",
+     "In February 2025 the government announced that beavers could be released into the wild in England, provided that each project had a licence. The first such release took place in Dorset the following month. Supporters point out that a beaver works all year round and asks for no wages. Even so, it would be a mistake to see the animal as a replacement for good planning. Beavers can slow a flood, but they cannot correct the decision to build houses on low ground beside a river. What they offer is more modest and perhaps more useful: evidence that working with natural processes can be cheaper than working against them."
+    ]
+   ],
+   "groups": [
+    {
+     "type": "headings",
+     "instructions": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–G from the list of headings below. (Paragraph A has been matched: iv.)",
+     "options": [
+      [
+       "i",
+       "Benefits for other species"
+      ],
+      [
+       "ii",
+       "A helpful partner, but not a complete answer"
+      ],
+      [
+       "iii",
+       "From unexpected guests to permanent residents"
+      ],
+      [
+       "iv",
+       "Why the animals disappeared"
+      ],
+      [
+       "v",
+       "The cost of building dams"
+      ],
+      [
+       "vi",
+       "Creating a safe place to live"
+      ],
+      [
+       "vii",
+       "Conflicts and how to reduce them"
+      ],
+      [
+       "viii",
+       "An effect on water that interested decision-makers"
+      ],
+      [
+       "ix",
+       "How other countries protect their beavers"
+      ]
+     ],
+     "questions": [
+      {
+       "n": 1,
+       "text": "Paragraph B",
+       "answer": "vi",
+       "evidence": "A beaver changes its surroundings in order to protect itself.",
+       "explain_vi": "Đoạn B: in order to protect itself, nước sâu gần nơi ở."
+      },
+      {
+       "n": 2,
+       "text": "Paragraph C",
+       "answer": "i",
+       "evidence": "The new wetland quickly fills with life.",
+       "explain_vi": "Đoạn C: bọ cánh cứng, ếch, chim, dơi, cây cỏ đều được lợi."
+      },
+      {
+       "n": 3,
+       "text": "Paragraph D",
+       "answer": "viii",
+       "evidence": "It was something else, however, that caught the attention of politicians.",
+       "explain_vi": "Đoạn D: caught the attention of politicians ≈ interested decision-makers."
+      },
+      {
+       "n": 4,
+       "text": "Paragraph E",
+       "answer": "iii",
+       "evidence": "In 2020, when the study ended, the beavers were given the right to stay.",
+       "explain_vi": "Đoạn E: arrived without permission → given the right to stay."
+      },
+      {
+       "n": 5,
+       "text": "Paragraph F",
+       "answer": "vii",
+       "evidence": "Most of these problems can be managed.",
+       "explain_vi": "Đoạn F: nêu xung đột rồi nêu cách xử lý."
+      },
+      {
+       "n": 6,
+       "text": "Paragraph G",
+       "answer": "ii",
+       "evidence": "it would be a mistake to see the animal as a replacement for good planning",
+       "explain_vi": "Đoạn G: hữu ích, nhưng it would be a mistake to see the animal as a replacement for good planning."
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+     "maxWords": 1,
+     "title": "How beaver dams manage water",
+     "questions": [
+      {
+       "n": 7,
+       "text": "Beaver dams behave like a row of leaky ___.",
+       "answer": [
+        "walls"
+       ],
+       "evidence": "A series of beaver dams works like a row of leaky walls.",
+       "explain_vi": "Đoạn D: a row of leaky walls."
+      },
+      {
+       "n": 8,
+       "text": "After heavy rain they hold water back, which reduces the height of a ___ further downstream.",
+       "answer": [
+        "flood"
+       ],
+       "evidence": "which lowers the height of a flood when it reaches the next village",
+       "explain_vi": "Đoạn D: lowers the height of a flood."
+      },
+      {
+       "n": 9,
+       "text": "During dry ___ they help streams to keep flowing.",
+       "answer": [
+        "summers"
+       ],
+       "evidence": "In dry summers the same ponds keep streams flowing.",
+       "explain_vi": "Đoạn D: In dry summers. Cần đuôi -s."
+      },
+      {
+       "n": 10,
+       "text": "They also catch soil and ___ from farmland, so the water that leaves the site is often cleaner.",
+       "answer": [
+        "chemicals"
+       ],
+       "evidence": "The dams also trap soil and chemicals washed off farmland",
+       "explain_vi": "Đoạn D: trap soil and chemicals washed off farmland."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+     "questions": [
+      {
+       "n": 11,
+       "text": "Most of the trees that beavers like to cut will grow back.",
+       "answer": "TRUE",
+       "evidence": "most of the trees that beavers prefer, such as willow, grow again from the stump",
+       "explain_vi": "Đoạn C: most of the trees that beavers prefer … grow again from the stump."
+      },
+      {
+       "n": 12,
+       "text": "At first, the government wanted the beavers on the River Otter to stay.",
+       "answer": "FALSE",
+       "evidence": "The government’s first plan was to remove the animals.",
+       "explain_vi": "Đoạn E: The government’s first plan was to remove the animals."
+      },
+      {
+       "n": 13,
+       "text": "Farmers receive government payments when beavers flood their land.",
+       "answer": "NOT GIVEN",
+       "evidence": "they should not have to pay for a benefit enjoyed by the whole community",
+       "explain_vi": "Đoạn F nói nông dân cho rằng họ không nên phải trả tiền, không nói có khoản hỗ trợ nào."
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "w": "all but",
+     "pos": "adv",
+     "vi": "gần như",
+     "ex": "by the sixteenth century they had all but vanished"
+    },
+    {
+     "w": "catch the attention of",
+     "pos": "phr",
+     "vi": "thu hút sự chú ý của",
+     "ex": "caught the attention of politicians"
+    },
+    {
+     "w": "seldom",
+     "pos": "adv",
+     "vi": "hiếm khi",
+     "ex": "the clearing is seldom permanent"
+    },
+    {
+     "w": "provided that",
+     "pos": "conj",
+     "vi": "với điều kiện là",
+     "ex": "beavers could be released into the wild in England, provided that each project had a licence"
+    },
+    {
+     "w": "downstream",
+     "pos": "adv",
+     "vi": "về phía hạ lưu",
+     "ex": "water that would otherwise rush downstream is held back"
+    }
+   ]
+  },
+  {
+   "id": "bk-6-7",
+   "title": "Bài 6.7",
+   "heading": "The Lines That Changed Shopping",
+   "paragraphs": [
+    [
+     "A",
+     "In 1948 the head of a food chain visited a college in Philadelphia with a request. He had two headaches, he explained. At the checkout, every price had to be typed in by hand, so queues were long and mistakes were common. Behind the scenes, managers had no quick way of knowing how much stock they had, short of closing the shop and counting every tin. Could anyone find a way of recording goods automatically? The dean offered no help, but a graduate student called Bernard Silver had been standing near enough to hear the request, and it stayed in his mind. He described the problem to a friend, Joseph Woodland."
+    ],
+    [
+     "B",
+     "Woodland had no solution yet, but he did not lack confidence. He gave up his studies, moved into a flat in Miami that belonged to his grandfather and turned his attention to the puzzle. As a Boy Scout he had learned Morse code, which represents letters as dots and dashes, and he wondered whether a similar system could describe goods. The answer came on the beach. As he drew his hand through the sand, his fingers left a row of lines behind them, and he saw that lines could be wide or narrow, just as Morse signals are long or short. His next thought was about direction. A cashier should not have to turn a product round to find the right angle, so he bent the lines into a circle, like the rings of a target, which could be read from any side. The two friends applied for a patent in 1949 and received it in 1952."
+    ],
+    [
+     "C",
+     "Why, then, were there no barcodes in the shops of the 1950s? The idea was ahead of the technology. The first reading machine took up as much space as a desk, and its 500-watt bulb produced far more heat than anyone wanted: on one occasion the paper carrying the code began to smoke. Even when the machine managed to read the code, there was no small, cheap computer to do anything with the information. Silver and Woodland sold the patent for 15,000 dollars, and for years very little happened."
+    ],
+    [
+     "D",
+     "The situation changed with the arrival of lasers, which could produce a thin, bright beam without the heat, and of computers small enough for a shop. By the early 1970s the American grocery industry was ready to choose a single standard, and several companies competed to provide it. The circular design had one serious weakness. When labels were printed at high speed, the ink tended to spread, and a smudged circle could not be read. George Laurer, an engineer at IBM, returned to straight lines. If the ink spread along the length of a line, the line simply became a little longer and the code still worked. His rectangle is essentially the one in use today."
+    ],
+    [
+     "E",
+     "The first item was scanned on 26 June 1974, at a supermarket in the small town of Troy, Ohio. It was a pack of chewing gum. The choice was not an accident: some people had doubted whether a code could be printed on anything so small, and this was the answer. Even so, progress was slow. The equipment was expensive, and it was useful only if most products carried a code, while manufacturers saw little point in printing codes that few shops could read."
+    ],
+    [
+     "F",
+     "Once the large manufacturers joined in, the benefits went far beyond shorter queues. Managers could see what was selling, hour by hour, and reorder before the shelves were empty. For the first time, they could also study the habits of their customers: what people bought together, at what time of day, and how they reacted when a price changed. In that sense, the barcode did more than speed up shopping. It turned every purchase into data."
+    ]
+   ],
+   "groups": [
+    {
+     "type": "gap",
+     "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+     "maxWords": 1,
+     "title": "The story of the barcode",
+     "questions": [
+      {
+       "n": 1,
+       "text": "The problem: long queues; no quick way of checking ___ levels",
+       "answer": [
+        "stock"
+       ],
+       "evidence": "managers had no quick way of knowing how much stock they had",
+       "explain_vi": "Đoạn A: no quick way of knowing how much stock they had."
+      },
+      {
+       "n": 2,
+       "text": "The idea: Woodland drew lines in the ___ on a beach",
+       "answer": [
+        "sand"
+       ],
+       "evidence": "As he drew his hand through the sand, his fingers left a row of lines behind them",
+       "explain_vi": "Đoạn B: drew his hand through the sand."
+      },
+      {
+       "n": 3,
+       "text": "The idea: he bent the lines into a ___, readable from any side",
+       "answer": [
+        "circle"
+       ],
+       "evidence": "he bent the lines into a circle",
+       "explain_vi": "Đoạn B: bent the lines into a circle. Target chỉ là hình ảnh so sánh."
+      },
+      {
+       "n": 4,
+       "text": "Why it failed at first: the reading machine was the size of a ___",
+       "answer": [
+        "desk"
+       ],
+       "evidence": "The first reading machine took up as much space as a desk",
+       "explain_vi": "Đoạn C: took up as much space as a desk ≈ the size of."
+      },
+      {
+       "n": 5,
+       "text": "Why it failed at first: the heat of the bulb made the ___ smoke",
+       "answer": [
+        "paper"
+       ],
+       "evidence": "the paper carrying the code began to smoke",
+       "explain_vi": "Đoạn C: the paper carrying the code began to smoke."
+      },
+      {
+       "n": 6,
+       "text": "Success: ___ and small computers became available",
+       "answer": [
+        "lasers"
+       ],
+       "evidence": "The situation changed with the arrival of lasers",
+       "explain_vi": "Đoạn D: the arrival of lasers. Cần số nhiều."
+      },
+      {
+       "n": 7,
+       "text": "Success: straight lines won because ___ tended to spread",
+       "answer": [
+        "ink"
+       ],
+       "evidence": "the ink tended to spread",
+       "explain_vi": "Đoạn D: the ink tended to spread."
+      },
+      {
+       "n": 8,
+       "text": "Success: shops could study customers’ ___ for the first time",
+       "answer": [
+        "habits"
+       ],
+       "evidence": "they could also study the habits of their customers",
+       "explain_vi": "Đoạn F: study the habits of their customers."
+      }
+     ]
+    },
+    {
+     "type": "matching",
+     "instructions": "The passage has six paragraphs, A–F. Which paragraph contains the following information?",
+     "options": [
+      [
+       "A",
+       "Paragraph A"
+      ],
+      [
+       "B",
+       "Paragraph B"
+      ],
+      [
+       "C",
+       "Paragraph C"
+      ],
+      [
+       "D",
+       "Paragraph D"
+      ],
+      [
+       "E",
+       "Paragraph E"
+      ],
+      [
+       "F",
+       "Paragraph F"
+      ]
+     ],
+     "questions": [
+      {
+       "n": 9,
+       "text": "a reason why both shops and manufacturers hesitated",
+       "answer": "E",
+       "evidence": "it was useful only if most products carried a code, while manufacturers saw little point in printing codes that few shops could read",
+       "explain_vi": "Cửa hàng chờ sản phẩm có mã, nhà sản xuất chờ cửa hàng có máy đọc."
+      },
+      {
+       "n": 10,
+       "text": "a conversation that was overheard by chance",
+       "answer": "A",
+       "evidence": "a graduate student called Bernard Silver had been standing near enough to hear the request",
+       "explain_vi": "had been standing near enough to hear the request ≈ overheard by chance."
+      },
+      {
+       "n": 11,
+       "text": "the amount of money for which an invention was sold",
+       "answer": "C",
+       "evidence": "Silver and Woodland sold the patent for 15,000 dollars",
+       "explain_vi": "sold the patent for 15,000 dollars."
+      },
+      {
+       "n": 12,
+       "text": "a design that could be read at any angle",
+       "answer": "B",
+       "evidence": "which could be read from any side",
+       "explain_vi": "could be read from any side ≈ at any angle."
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "w": "short of",
+     "pos": "prep",
+     "vi": "trừ khi phải",
+     "ex": "short of closing the shop and counting every tin"
+    },
+    {
+     "w": "ahead of",
+     "pos": "phr",
+     "vi": "đi trước",
+     "ex": "The idea was ahead of the technology."
+    },
+    {
+     "w": "see little point in",
+     "pos": "phr",
+     "vi": "thấy chẳng ích gì khi",
+     "ex": "manufacturers saw little point in printing codes that few shops could read"
+    },
+    {
+     "w": "patent",
+     "pos": "n",
+     "vi": "bằng sáng chế",
+     "ex": "The two friends applied for a patent in 1949"
+    },
+    {
+     "w": "smudged",
+     "pos": "adj",
+     "vi": "bị nhòe",
+     "ex": "a smudged circle could not be read"
+    }
+   ]
+  },
+  {
+   "id": "bk-7-7",
+   "title": "Bài 7.7",
+   "heading": "Why Bad News Travels Fast",
+   "paragraphs": [
+    [
+     "A",
+     "Open any news website and you will quickly form the impression that the world is falling apart. Wars, crashes, scandals and floods crowd the front page, while reports of healthier children or cleaner rivers are hard to find. The usual explanation is that editors are cynical people who know that fear sells. There is some truth in this, but it lets the rest of us off too lightly. News organisations publish bad news largely because readers choose it, and the more interesting question is why we do."
+    ],
+    [
+     "B",
+     "Part of the answer lies in the way the mind works. Psychologists have long known that negative events affect us more strongly than positive ones of the same size: losing twenty pounds hurts more than finding twenty pounds pleases. A likely explanation is evolutionary. For our ancestors, ignoring a beautiful sunset cost nothing, whereas ignoring a movement in the long grass could be fatal. Those who paid attention to threats were more likely to survive, and we have inherited their nerves."
+    ],
+    [
+     "C",
+     "The effect can be measured. In 2019 a team led by Stuart Soroka reported the results of tests carried out in seventeen countries on six continents. More than a thousand volunteers watched real television reports while instruments recorded small changes in their bodies, such as heart rate. On average, negative stories produced a stronger physical reaction than positive ones. The average, however, concealed a good deal of variety. Many individuals showed no such tendency, and some responded more to good news."
+    ],
+    [
+     "D",
+     "The internet has given this old instinct a powerful new tool. A study published in 2023 examined more than 100,000 versions of headlines that an American website had tested on its readers. Adding a single negative word to a typical headline was enough to lift the rate of clicks by 2.3 per cent, whereas positive words had the opposite effect. The difference sounds trivial, but for an editor who can see, minute by minute, which version is winning, small advantages add up. Nobody has to decide to make the news gloomier. The software does it for them."
+    ],
+    [
+     "E",
+     "Does it matter? I believe it does, though not for the reason most often given. It is frequently said that bad news makes people miserable, and for some heavy users this may well be the case. The greater danger, in my view, is that it makes them wrong. Someone who follows the headlines closely but never sees the long-term figures may sincerely believe that extreme poverty has been rising for decades, when in fact it has fallen dramatically since 1990. A public that misunderstands the direction of change is likely to support the wrong policies, or to conclude that nothing works and stop voting altogether."
+    ],
+    [
+     "F",
+     "Some journalists have begun to respond. Supporters of what is called constructive or solutions journalism argue that a report on a problem is incomplete unless it also asks what is being done about it, and how well. They are careful to distinguish this from cheerful stories about rescued kittens. A serious account of how one town cut its road deaths in half involves just as much investigation as a report on a crash, and it is considerably more useful to the town next door."
+    ],
+    [
+     "G",
+     "I would welcome more reporting of this kind, but it would be naive to expect it to cure the problem by itself. A free press must be allowed to alarm us; a society that hears only good news has usually lost the ability to hear anything else. What can change more easily is our own behaviour. We can read beyond the headline, look for the figures behind the story, and decide to check the news twice a day rather than forty times. Editors watch what we click. If we want better news, we shall have to become a better audience."
+    ]
+   ],
+   "groups": [
+    {
+     "type": "ynng",
+     "instructions": "Do the following statements agree with the claims of the writer? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+     "questions": [
+      {
+       "n": 1,
+       "text": "Editors alone are responsible for the large amount of bad news.",
+       "answer": "NO",
+       "evidence": "it lets the rest of us off too lightly",
+       "explain_vi": "Đoạn A: cách giải thích này lets the rest of us off too lightly; độc giả cũng có trách nhiệm."
+      },
+      {
+       "n": 2,
+       "text": "Paying attention to danger helped early humans to stay alive.",
+       "answer": "YES",
+       "evidence": "Those who paid attention to threats were more likely to survive",
+       "explain_vi": "Đoạn B: Those who paid attention to threats were more likely to survive."
+      },
+      {
+       "n": 3,
+       "text": "Television news affects people more strongly than online news.",
+       "answer": "NOT GIVEN",
+       "evidence": "More than a thousand volunteers watched real television reports",
+       "explain_vi": "Bài nhắc cả hai nhưng không so sánh mức ảnh hưởng."
+      },
+      {
+       "n": 4,
+       "text": "The most serious effect of negative news is that it makes people unhappy.",
+       "answer": "NO",
+       "evidence": "The greater danger, in my view, is that it makes them wrong.",
+       "explain_vi": "Đoạn E: The greater danger, in my view, is that it makes them wrong."
+      },
+      {
+       "n": 5,
+       "text": "Reporting on solutions requires as much work as reporting on accidents.",
+       "answer": "YES",
+       "evidence": "involves just as much investigation as a report on a crash",
+       "explain_vi": "Đoạn F: involves just as much investigation as a report on a crash."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instructions": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "n": 6,
+       "text": "What does the writer say about the results of the 2019 study?",
+       "options": [
+        [
+         "A",
+         "They were the same in all seventeen countries."
+        ],
+        [
+         "B",
+         "They hid large differences between individuals."
+        ],
+        [
+         "C",
+         "They proved that good news has no physical effect."
+        ],
+        [
+         "D",
+         "They contradicted what psychologists already believed."
+        ]
+       ],
+       "answer": "B",
+       "evidence": "The average, however, concealed a good deal of variety.",
+       "explain_vi": "Đoạn C: The average … concealed a good deal of variety."
+      },
+      {
+       "n": 7,
+       "text": "What point does the writer make about headlines in paragraph D?",
+       "options": [
+        [
+         "A",
+         "Editors deliberately set out to make the news depressing."
+        ],
+        [
+         "B",
+         "Longer headlines attracted more readers than short ones."
+        ],
+        [
+         "C",
+         "Readers quickly learned to ignore negative words."
+        ],
+        [
+         "D",
+         "Small effects become important when they are repeated many times."
+        ]
+       ],
+       "answer": "D",
+       "evidence": "small advantages add up",
+       "explain_vi": "Đoạn D: small advantages add up. A sai vì Nobody has to decide to make the news gloomier."
+      },
+      {
+       "n": 8,
+       "text": "The writer mentions extreme poverty in order to show that",
+       "options": [
+        [
+         "A",
+         "people can know a lot about events but be mistaken about trends."
+        ],
+        [
+         "B",
+         "news reports rarely cover developing countries."
+        ],
+        [
+         "C",
+         "governments often hide good results from the public."
+        ],
+        [
+         "D",
+         "statistics are harder to understand than stories."
+        ]
+       ],
+       "answer": "A",
+       "evidence": "may sincerely believe that extreme poverty has been rising for decades, when in fact it has fallen dramatically since 1990",
+       "explain_vi": "Đoạn E: theo dõi sát tiêu đề nhưng hiểu sai chiều hướng thay đổi."
+      },
+      {
+       "n": 9,
+       "text": "What is the writer’s main recommendation in the final paragraph?",
+       "options": [
+        [
+         "A",
+         "Journalists should avoid frightening their readers."
+        ],
+        [
+         "B",
+         "Governments should pay for solutions journalism."
+        ],
+        [
+         "C",
+         "Readers should change the way they use the news."
+        ],
+        [
+         "D",
+         "People should stop reading the news online."
+        ]
+       ],
+       "answer": "C",
+       "evidence": "What can change more easily is our own behaviour.",
+       "explain_vi": "Đoạn G: What can change more easily is our own behaviour."
+      }
+     ]
+    },
+    {
+     "type": "matching",
+     "instructions": "Complete each sentence with the correct ending, A–G, below.",
+     "options": [
+      [
+       "A",
+       "may decide not to take part in elections."
+      ],
+      [
+       "B",
+       "affects people more than an equal gain."
+      ],
+      [
+       "C",
+       "can make the news more negative without any human decision."
+      ],
+      [
+       "D",
+       "want reports to examine how a problem is being tackled."
+      ],
+      [
+       "E",
+       "is usually forgotten within a day."
+      ],
+      [
+       "F",
+       "prefer cheerful stories about animals."
+      ],
+      [
+       "G",
+       "are paid according to the number of clicks they receive."
+      ]
+     ],
+     "questions": [
+      {
+       "n": 10,
+       "text": "The loss of a sum of money",
+       "answer": "B",
+       "evidence": "losing twenty pounds hurts more than finding twenty pounds pleases",
+       "explain_vi": "Đoạn B: mất hai mươi bảng đau hơn niềm vui nhặt được hai mươi bảng."
+      },
+      {
+       "n": 11,
+       "text": "Software that compares headlines",
+       "answer": "C",
+       "evidence": "Nobody has to decide to make the news gloomier. The software does it for them.",
+       "explain_vi": "Đoạn D: The software does it for them."
+      },
+      {
+       "n": 12,
+       "text": "People who believe that nothing works",
+       "answer": "A",
+       "evidence": "to conclude that nothing works and stop voting altogether",
+       "explain_vi": "Đoạn E: stop voting altogether."
+      },
+      {
+       "n": 13,
+       "text": "Supporters of constructive journalism",
+       "answer": "D",
+       "evidence": "a report on a problem is incomplete unless it also asks what is being done about it, and how well",
+       "explain_vi": "Đoạn F: asks what is being done about it, and how well."
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "w": "let sb off lightly",
+     "pos": "phr",
+     "vi": "bỏ qua quá dễ dàng",
+     "ex": "it lets the rest of us off too lightly"
+    },
+    {
+     "w": "conceal",
+     "pos": "v",
+     "vi": "che giấu",
+     "ex": "The average, however, concealed a good deal of variety."
+    },
+    {
+     "w": "add up",
+     "pos": "v",
+     "vi": "cộng dồn lại",
+     "ex": "small advantages add up"
+    },
+    {
+     "w": "trivial",
+     "pos": "adj",
+     "vi": "không đáng kể",
+     "ex": "The difference sounds trivial"
+    },
+    {
+     "w": "naive",
+     "pos": "adj",
+     "vi": "ngây thơ",
+     "ex": "it would be naive to expect it to cure the problem by itself"
+    }
+   ]
+  }
+ ]
+}

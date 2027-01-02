@@ -9,7 +9,7 @@
    "intro": "Lâu rồi mới gặp Linh. Cô ấy đã gọi sẵn cho bạn một ly latte.",
    "turns": [
     {
-     "point": "relative/who-which",
+     "point": "relative-clauses/who-which",
      "say": "Hey, long time no see! I got you a latte. So, who was that guy you were talking to outside?",
      "sayVi": "Lâu quá không gặp! Mình gọi latte cho cậu rồi này. Mà anh chàng cậu vừa nói chuyện ngoài kia là ai thế?",
      "before": "Oh, thanks, you're a lifesaver! That's Chris, a friend ",
@@ -34,7 +34,7 @@
      ]
     },
     {
-     "point": "contrast-cause/although-despite",
+     "point": "concession/despite",
      "say": "Really? What's so special about him?",
      "sayVi": "Thật à? Cậu ấy có gì đặc biệt thế?",
      "before": "Well, ",
@@ -59,7 +59,7 @@
      ]
     },
     {
-     "point": "relative/no-repeat",
+     "point": "relative-clauses/no-repeat",
      "say": "That's so kind of him. Is that why you admire him?",
      "sayVi": "Cậu ấy tốt thật. Vì thế mà cậu nể cậu ấy à?",
      "before": "Yeah. What I like most is that he never shows off. Most of ",
@@ -84,7 +84,7 @@
      ]
     },
     {
-     "point": "present-perfect/since-for",
+     "point": "tenses/perfect",
      "say": "How long have you two known each other?",
      "sayVi": "Hai cậu quen nhau bao lâu rồi?",
      "before": "",
@@ -105,7 +105,7 @@
      ]
     },
     {
-     "point": "verb-patterns/prep-ing",
+     "point": "verb-complements/object-prep",
      "say": "Aww, that's sweet. Has he changed you in any way?",
      "sayVi": "Dễ thương ghê. Cậu ấy có làm cậu thay đổi gì không?",
      "before": "Definitely. I used to spend all my free time on my phone, you know. Now, ",
@@ -130,7 +130,7 @@
      ]
     },
     {
-     "point": "nouns-articles/plural",
+     "point": "noun-phrases/countable",
      "say": "I'd love to meet him! Is he free this weekend?",
      "sayVi": "Mình muốn gặp cậu ấy quá! Cuối tuần này cậu ấy rảnh không?",
      "before": "I think so. He's organising a small event at the library, and he still needs ",
@@ -189,7 +189,7 @@
    "intro": "Tối nay bạn và Nam nấu ăn đãi cả nhóm. Hai người vừa lấy xe đẩy.",
    "turns": [
     {
-     "point": "future/going-to",
+     "point": "tenses/future",
      "say": "Okay, we've got one hour. What's the plan for tonight?",
      "sayVi": "Rồi, mình có một tiếng. Tối nay kế hoạch là gì đây?",
      "before": "So, ",
@@ -210,7 +210,7 @@
      ]
     },
     {
-     "point": "nouns-articles/uncount",
+     "point": "noun-phrases/countable",
      "say": "No problem. Do we need anything else for the pasta?",
      "sayVi": "Được thôi. Món mì cần thêm gì nữa không?",
      "before": "Yeah, we've run out of cheese, and ",
@@ -235,7 +235,7 @@
      ]
     },
     {
-     "point": "comparison/er-more",
+     "point": "comparisons/more-most",
      "say": "Look, there are two kinds of cheese here. Which one should we get?",
      "sayVi": "Này, có hai loại phô mai. Mình lấy loại nào?",
      "before": "Let's go for this one. ",
@@ -256,7 +256,7 @@
      ]
     },
     {
-     "point": "passive/be-v3",
+     "point": "passive-voice/be-v3",
      "say": "What about the tomatoes? These look really fresh.",
      "sayVi": "Còn cà chua thì sao? Mấy quả này trông tươi quá.",
      "before": "They do! And look, ",
@@ -277,7 +277,7 @@
      ]
     },
     {
-     "point": "modals/must-have-to",
+     "point": "modals-hedging/base",
      "say": "Should we get some drinks too? I can carry them.",
      "sayVi": "Mình mua thêm đồ uống không? Mình xách được.",
      "before": "That's sweet of you, but ",
@@ -298,7 +298,7 @@
      ]
     },
     {
-     "point": "nouns-articles/article",
+     "point": "noun-phrases/articles",
      "say": "Fine by me. Anything for dessert?",
      "sayVi": "Mình sao cũng được. Có món tráng miệng không?",
      "before": "How about ice cream? Actually, wait. My cousin is ",
@@ -357,7 +357,7 @@
    "intro": "Bạn và Linh ngồi ghế đá trong công viên, buổi chiều trời mát.",
    "turns": [
     {
-     "point": "past-simple/ed-irregular",
+     "point": "tenses/past",
      "say": "You look so relaxed! How was your trip?",
      "sayVi": "Trông cậu thư thái ghê! Chuyến đi thế nào?",
      "before": "It was just what I needed. ",
@@ -378,7 +378,7 @@
      ]
     },
     {
-     "point": "past-simple/was-were",
+     "point": "sv-agreement/head-noun",
      "say": "Lucky you! Was the weather good?",
      "sayVi": "Sướng thế! Thời tiết đẹp không?",
      "before": "Most of the time, yeah. ",
@@ -403,7 +403,7 @@
      ]
     },
     {
-     "point": "comparison/est-most",
+     "point": "comparisons/more-most",
      "say": "So what was the highlight?",
      "sayVi": "Vậy điều đáng nhớ nhất là gì?",
      "before": "Watching the sunrise on the beach, for sure. It was ",
@@ -424,7 +424,7 @@
      ]
     },
     {
-     "point": "present-perfect/experience",
+     "point": "tenses/perfect",
      "say": "I'm so jealous. I should travel more.",
      "sayVi": "Ghen tị quá. Mình phải đi nhiều hơn mới được.",
      "before": "You really should! ",
@@ -445,7 +445,7 @@
      ]
     },
     {
-     "point": "contrast-cause/because-of",
+     "point": "purpose-result/because",
      "say": "I've only seen pictures. Isn't it always crowded, though?",
      "sayVi": "Mình chỉ xem ảnh thôi. Nhưng chỗ đó lúc nào cũng đông mà?",
      "before": "It can be. We nearly left early ",
@@ -466,7 +466,7 @@
      ]
     },
     {
-     "point": "conditionals/type-2",
+     "point": "conditional-clauses/type-2",
      "say": "Would you go back?",
      "sayVi": "Cậu có muốn quay lại không?",
      "before": "In a heartbeat! ",
@@ -525,7 +525,7 @@
    "intro": "Quán cafe mùa thi. Mai gấp laptop lại và thở dài.",
    "turns": [
     {
-     "point": "present-simple/habit",
+     "point": "tenses/now",
      "say": "Ugh, I'm so tired. How do you stay calm during exam season?",
      "sayVi": "Ôi mệt quá. Sao mùa thi mà cậu vẫn bình tĩnh thế?",
      "before": "Honestly, I don't always! But ",
@@ -546,7 +546,7 @@
      ]
     },
     {
-     "point": "verb-patterns/v-ing",
+     "point": "verb-complements/v-ing",
      "say": "I just can't focus. I keep checking my phone.",
      "sayVi": "Mình không tập trung được. Cứ mở điện thoại suốt.",
      "before": "Same here! I used to be glued to mine. These days I ",
@@ -571,7 +571,7 @@
      ]
     },
     {
-     "point": "linking/however",
+     "point": "compound-linkers/however",
      "say": "Do you study here a lot?",
      "sayVi": "Cậu có hay học ở đây không?",
      "before": "Quite often, yeah. The coffee's great and I love the atmosphere. ",
@@ -596,7 +596,7 @@
      ]
     },
     {
-     "point": "conditionals-3/should-have",
+     "point": "modals-hedging/should-have",
      "say": "How did your last test go, by the way?",
      "sayVi": "Mà bài kiểm tra vừa rồi của cậu thế nào?",
      "before": "Not as well as I'd hoped. I stayed up all night, which was a bad idea. ",
@@ -617,7 +617,7 @@
      ]
     },
     {
-     "point": "conditionals/type-1",
+     "point": "conditional-clauses/type-1",
      "say": "Tell me about it! I'm worried about Friday.",
      "sayVi": "Còn phải nói! Mình lo cho thứ Sáu quá.",
      "before": "Don't be so hard on yourself. ",
@@ -642,7 +642,7 @@
      ]
     },
     {
-     "point": "modals/base-verb",
+     "point": "modals-hedging/base",
      "say": "You're the best! What can I do in return?",
      "sayVi": "Cậu là nhất! Mình trả ơn thế nào đây?",
      "before": "Don't mention it! But since you asked, ",
@@ -701,7 +701,7 @@
    "intro": "Bạn đang tìm quà cho mẹ nhưng không thấy kệ nào. Một nhân viên bước tới.",
    "turns": [
     {
-     "point": "present-simple/do-question",
+     "point": "tenses/now",
      "say": "Hi there! You look a bit lost. Can I help you?",
      "sayVi": "Chào bạn! Bạn có vẻ đang tìm gì đó. Mình giúp được gì không?",
      "before": "Oh, yes please. I'm looking for a gift for my mum. ",
@@ -722,7 +722,7 @@
      ]
     },
     {
-     "point": "relative/verb-agree",
+     "point": "sv-agreement/after-who",
      "say": "Sure, they're over here. Is she picky about tea?",
      "sayVi": "Có chứ, ở bên này. Mẹ bạn có kén trà không?",
      "before": "Not too picky, but she's one of those ",
@@ -747,7 +747,7 @@
      ]
     },
     {
-     "point": "word-order/adj-noun",
+     "point": "noun-phrases/noun-order",
      "say": "How about this green tea? It's very popular.",
      "sayVi": "Loại trà xanh này thì sao? Nó bán chạy lắm.",
      "before": "It smells wonderful! And it comes in ",
@@ -768,7 +768,7 @@
      ]
     },
     {
-     "point": "passive/active-passive",
+     "point": "passive-voice/be-v3",
      "say": "Good eye! It's actually our last one this week.",
      "sayVi": "Tinh mắt đấy! Thật ra đây là hộp cuối trong tuần này.",
      "before": "Really? I guess I came just in time. By the way, ",
@@ -789,7 +789,7 @@
      ]
     },
     {
-     "point": "modals/may-might",
+     "point": "modals-hedging/hedge",
      "say": "I'm afraid so, but members get ten percent off.",
      "sayVi": "Tiếc là vậy, nhưng thành viên được giảm mười phần trăm.",
      "before": "That sounds good. ",
@@ -810,7 +810,7 @@
      ]
     },
     {
-     "point": "past-simple/did",
+     "point": "tenses/past",
      "say": "Not at all, just your name and phone number. Did you bring a bag?",
      "sayVi": "Không lâu đâu, chỉ cần tên và số điện thoại. Bạn có mang túi không?",
      "before": "Oh no, ",
@@ -869,7 +869,7 @@
    "intro": "Bạn và Nam đi dạo trong công viên sau buổi chiếu phim.",
    "turns": [
     {
-     "point": "comparison/as-as",
+     "point": "comparisons/as-as",
      "say": "So, be honest. What did you think of the film?",
      "sayVi": "Nào, nói thật đi. Cậu thấy phim thế nào?",
      "before": "I had a great time, but ",
@@ -890,7 +890,7 @@
      ]
     },
     {
-     "point": "contrast-cause/while-whereas",
+     "point": "concession/while",
      "say": "I loved the music, though. Did your sister like it?",
      "sayVi": "Nhưng mình mê phần nhạc. Em gái cậu có thích không?",
      "before": "Not really! We have completely different tastes. ",
@@ -911,7 +911,7 @@
      ]
     },
     {
-     "point": "relative/who-which",
+     "point": "relative-clauses/who-which",
      "say": "Ha, same in my family. What's your all-time favourite?",
      "sayVi": "Ha, nhà mình cũng thế. Phim cậu thích nhất mọi thời đại là gì?",
      "before": "That's a tough one. If I had to pick, I'd say Coco. It's a film ",
@@ -936,7 +936,7 @@
      ]
     },
     {
-     "point": "word-order/adverb",
+     "point": "word-forms/adverbs",
      "say": "I didn't know you were so emotional! Do you go to the cinema a lot?",
      "sayVi": "Không ngờ cậu dễ xúc động thế! Cậu có hay ra rạp không?",
      "before": "Not as much as I'd like to. ",
@@ -957,7 +957,7 @@
      ]
     },
     {
-     "point": "linking/add-example",
+     "point": "compound-linkers/example",
      "say": "True. Do you think films can teach us anything?",
      "sayVi": "Đúng. Cậu có nghĩ phim dạy ta được điều gì không?",
      "before": "Absolutely. They open our eyes to other cultures. ",
@@ -978,7 +978,7 @@
      ]
     },
     {
-     "point": "agreement/everyone",
+     "point": "sv-agreement/singular",
      "say": "Good point. Should we do a film night next week?",
      "sayVi": "Có lý. Tuần sau mình làm một buổi tối xem phim nhé?",
      "before": "Count me in! Let's do it at my place. ",
@@ -1041,7 +1041,7 @@
    "intro": "Linh vừa có việc làm thêm mới và muốn nghe kế hoạch của bạn.",
    "turns": [
     {
-     "point": "verb-patterns/to-v",
+     "point": "verb-complements/to-v",
      "say": "Guess what? I got the job! What about you, any plans after graduation?",
      "sayVi": "Đoán xem? Mình được nhận rồi! Còn cậu, tốt nghiệp xong có dự định gì không?",
      "before": "Congratulations, I'm so happy for you! As for me, ",
@@ -1066,7 +1066,7 @@
      ]
     },
     {
-     "point": "future/will",
+     "point": "tenses/future",
      "say": "Wow, that's a big step! Are you nervous?",
      "sayVi": "Ôi, một bước lớn đấy! Cậu có hồi hộp không?",
      "before": "A little bit, to be honest. But I believe ",
@@ -1091,7 +1091,7 @@
      ]
     },
     {
-     "point": "agreement/head-noun",
+     "point": "sv-agreement/head-noun",
      "say": "I love that attitude. Isn't it hard to get one?",
      "sayVi": "Mình thích tinh thần đó. Nhưng xin học bổng khó lắm phải không?",
      "before": "It's quite competitive, yeah. ",
@@ -1116,7 +1116,7 @@
      ]
     },
     {
-     "point": "conditionals/unless",
+     "point": "conditional-clauses/unless",
      "say": "So what's the hardest part?",
      "sayVi": "Vậy phần khó nhất là gì?",
      "before": "The language test, for sure. ",
@@ -1137,7 +1137,7 @@
      ]
     },
     {
-     "point": "linking/so-therefore",
+     "point": "compound-linkers/fanboys",
      "say": "Your English sounds great to me!",
      "sayVi": "Mình thấy tiếng Anh của cậu hay mà!",
      "before": "Thanks, that means a lot! I still get nervous, ",
@@ -1158,7 +1158,7 @@
      ]
     },
     {
-     "point": "future/when-if",
+     "point": "conditional-clauses/type-1",
      "say": "Ha! Promise me you won't forget your friends when you're abroad.",
      "sayVi": "Ha! Hứa với mình là đi nước ngoài rồi đừng quên bạn bè nhé.",
      "before": "No way! ",
@@ -1217,7 +1217,7 @@
    "intro": "Bạn và Mai đi mua đồ làm sinh nhật bất ngờ cho Nam.",
    "turns": [
     {
-     "point": "agreement/third-s",
+     "point": "sv-agreement/singular",
      "say": "Okay, party time! What does Nam like?",
      "sayVi": "Rồi, tiệc tùng thôi! Nam thích gì nhỉ?",
      "before": "Let me think. ",
@@ -1238,7 +1238,7 @@
      ]
     },
     {
-     "point": "nouns-articles/plural",
+     "point": "noun-phrases/countable",
      "say": "Chocolate it is! What about decorations?",
      "sayVi": "Vậy sô-cô-la nhé! Còn đồ trang trí?",
      "before": "I was thinking of keeping it simple. Maybe ",
@@ -1259,7 +1259,7 @@
      ]
     },
     {
-     "point": "present-perfect/vs-past",
+     "point": "tenses/past",
      "say": "Sounds good. Does anyone else know about it?",
      "sayVi": "Hay đấy. Có ai khác biết chưa?",
      "before": "Just his roommate. ",
@@ -1280,7 +1280,7 @@
      ]
     },
     {
-     "point": "word-order/place-time",
+     "point": "word-forms/adverbs",
      "say": "Nice! And how do we get Nam out of the house?",
      "sayVi": "Tuyệt! Vậy làm sao để Nam ra khỏi nhà?",
      "before": "Don't worry, I've got it covered. He ",
@@ -1301,7 +1301,7 @@
      ]
     },
     {
-     "point": "passive/modal-passive",
+     "point": "passive-voice/modal-passive",
      "say": "You've really thought this through. What about the cake?",
      "sayVi": "Cậu tính kỹ thật. Còn bánh thì sao?",
      "before": "We can pick it up on the way, but ",
@@ -1322,7 +1322,7 @@
      ]
     },
     {
-     "point": "conditionals-3/type-3",
+     "point": "conditional-clauses/type-3",
      "say": "You're so organised! Remember my birthday last year?",
      "sayVi": "Cậu chu đáo thật! Nhớ sinh nhật mình năm ngoái không?",
      "before": "Oh no, don't remind me! ",
@@ -1385,7 +1385,7 @@
    "intro": "David là bạn nước ngoài mới sang Hà Nội. Hai người đi dạo quanh hồ.",
    "turns": [
     {
-     "point": "present-perfect/since-for",
+     "point": "tenses/perfect",
      "say": "This lake is beautiful! Have you always lived here?",
      "sayVi": "Hồ này đẹp quá! Bạn sống ở đây từ nhỏ à?",
      "before": "Pretty much, yeah. ",
@@ -1406,7 +1406,7 @@
      ]
     },
     {
-     "point": "contrast-cause/although-despite",
+     "point": "concession/although",
      "say": "Then you're the perfect guide! What do you like most about it?",
      "sayVi": "Vậy bạn là hướng dẫn viên hoàn hảo rồi! Bạn thích gì nhất ở đây?",
      "before": "The food, hands down. ",
@@ -1427,7 +1427,7 @@
      ]
     },
     {
-     "point": "relative/no-repeat",
+     "point": "relative-clauses/no-repeat",
      "say": "I believe you! That noodle soup yesterday was incredible.",
      "sayVi": "Tin bạn luôn! Món phở hôm qua ngon không tưởng.",
      "before": "I knew you'd like it! ",
@@ -1448,7 +1448,7 @@
      ]
     },
     {
-     "point": "present-simple/do-neg",
+     "point": "tenses/now",
      "say": "Do your neighbours know each other well?",
      "sayVi": "Hàng xóm của bạn có thân nhau không?",
      "before": "Not as much as before, I'm afraid. People are always busy, so ",
@@ -1469,7 +1469,7 @@
      ]
     },
     {
-     "point": "conditionals-3/mixed-choice",
+     "point": "conditional-clauses/type-2",
      "say": "It's the same back home. Would you ever move away?",
      "sayVi": "Ở quê mình cũng vậy. Bạn có bao giờ chuyển đi không?",
      "before": "It's hard to say. ",
@@ -1490,7 +1490,7 @@
      ]
     },
     {
-     "point": "agreement/head-noun",
+     "point": "sv-agreement/head-noun",
      "say": "Fair enough. So what would you change about the city?",
      "sayVi": "Cũng phải. Vậy bạn muốn thay đổi gì ở thành phố này?",
      "before": "The traffic, without a doubt. ",

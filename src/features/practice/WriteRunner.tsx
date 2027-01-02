@@ -47,11 +47,14 @@ function Marked({ text }: { text: string }) {
   );
 }
 
+const NEXT = { to: '/dashboard', label: 'Sang việc tiếp theo' };
+
 const norm = (s: string) => expandContractions(s).toLowerCase().replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
 
 /**
  * One sentence at a time: write it in English, check against the accepted answers (contractions, capitals and
- * punctuation don't count), see the difference, retry once. "fix" mode starts from the wrong sentence so it can be edited.
+ * punctuation don't count), see the difference, retry once. "fix" mode starts from the wrong sentence so it can be edited;
+ * in "rewrite" mode an English sentence is written again in another way.
  * Scoring follows the shared rule (lib/practice/retry): graded sentences count on the first try (≥ 50 % to pass), and
  * after the first round only the sentences that still have to be redone come back — never the whole exercise.
  * "Tôi viết đúng" accepts a different correct wording. With `storageKey` the run survives leaving the page.
@@ -66,12 +69,13 @@ export function WriteRunner({
   storageKey,
   rounds = true,
   extra,
+  next: nextStep = NEXT,
   onFirstTry,
   repeatAllWrong = false,
 }: {
   items: WriteItem[];
-  /** translate: Vietnamese → English · fix: correct the wrong sentence · gap: type the right form of the word */
-  mode: 'translate' | 'fix' | 'gap';
+  /** translate: Vietnamese → English · fix: correct the wrong sentence · gap: type the right form of the word · rewrite: same meaning, another structure */
+  mode: 'translate' | 'fix' | 'gap' | 'rewrite';
   heading: ReactNode;
   /** called at the end of every round (first round and redo rounds) */
   onFinish: (score: number, total: number, answers: Record<number, WriteAnswer>, passed: boolean) => void;
@@ -81,6 +85,8 @@ export function WriteRunner({
   rounds?: boolean;
   /** more buttons on the result page */
   extra?: ReactNode;
+  /** where the main button leads once the exercise is passed */
+  next?: { to: string; label: string };
   /**
    * The first try of each sentence of the first round, once it is settled: right (or accepted with "Tôi viết đúng")
    * or wrong (reported when the learner moves on, so an accepted wording is not counted as a mistake).
@@ -134,7 +140,7 @@ export function WriteRunner({
       setNote('Câu này vẫn còn lỗi — bạn chưa sửa gì.');
       return;
     }
-    const r = checkWrite(item, typed, mode !== 'translate');
+    const r = checkWrite(item, typed, mode === 'fix' || mode === 'gap');
     setResult(r);
     setNote(r.verdict === 'wrong' && item.mustUse && !usesWord(typed, item.mustUse) ? `Câu của bạn chưa dùng “${item.mustUse}”.` : '');
     const ok = r.verdict !== 'wrong';
@@ -197,6 +203,7 @@ export function WriteRunner({
         onRedo={(keys) => begin(keyIdx(keys), false)}
         onRestart={() => begin(items.map((_, i) => i), true, emptyRun())}
         extra={extra}
+        next={nextStep}
         repeatAllWrong={repeatAllWrong}
       />
     );
@@ -224,7 +231,7 @@ export function WriteRunner({
             )}
             <div>
             <p className="text-xs font-medium uppercase tracking-wide text-muted-foreground">
-              {item!.task ?? (mode === 'fix' ? 'Câu có một lỗi — sửa lại cho đúng' : mode === 'gap' ? 'Điền dạng đúng của từ trong ngoặc' : 'Dịch sang tiếng Anh')}
+              {item!.task ?? (mode === 'fix' ? 'Câu có một lỗi — sửa lại cho đúng' : mode === 'gap' ? 'Điền dạng đúng của từ trong ngoặc' : mode === 'rewrite' ? 'Viết lại câu, giữ nguyên nghĩa' : 'Dịch sang tiếng Anh')}
               {item!.label && <span className="ml-2 rounded bg-muted px-1.5 py-0.5 normal-case tracking-normal">{item!.label}</span>}
             </p>
             <p className={cn('mt-1 text-xl font-semibold leading-snug sm:text-2xl', mode === 'fix' && 'decoration-destructive decoration-wavy underline-offset-4')} lang={mode === 'translate' && !MARKED.test(item!.prompt) ? 'vi' : 'en'} data-testid="prompt">
@@ -233,6 +240,12 @@ export function WriteRunner({
             {item!.letters && (
               <p className="mt-2 rounded-md bg-muted px-3 py-1.5 font-mono text-sm tracking-wide text-muted-foreground" lang="en" aria-label="Gợi ý chữ cái đầu" data-testid="letters">
                 {item!.letters}
+              </p>
+            )}
+            {(item!.start || item!.use) && (
+              <p className="mt-2">
+                <span className="text-muted-foreground">{item!.start ? 'Bắt đầu bằng: ' : 'Dùng: '}</span>
+                <b lang="en">{item!.start ? `${item!.start} …` : item!.use}</b>
               </p>
             )}
             {!firstRound && <p className="mt-1 text-xs font-medium text-warning">Làm lại câu sai</p>}
@@ -386,7 +399,7 @@ function Diagnosis({ findings }: { findings: Finding[] }) {
             )}
             <span>{f.text}</span>
             {f.tag && TAGS[f.tag] && inRouter && (
-              <Link to="/grammar" className="text-xs font-medium text-primary underline-offset-2 hover:underline">
+              <Link to="/grammar?xem=cau-truc" className="text-xs font-medium text-primary underline-offset-2 hover:underline">
                 Ôn lại →
               </Link>
             )}
@@ -407,6 +420,7 @@ function Summary({
   onRedo,
   onRestart,
   extra,
+  next,
   repeatAllWrong,
 }: {
   items: WriteItem[];
@@ -418,6 +432,7 @@ function Summary({
   onRedo: (keys: string[]) => void;
   onRestart: () => void;
   extra?: ReactNode;
+  next: { to: string; label: string };
   repeatAllWrong?: boolean;
 }) {
   const { score, total } = firstScore(items, run);
@@ -462,8 +477,8 @@ function Summary({
             )}
             {passed && inRouter && (
               <Button asChild autoFocus data-testid="next-after-pass">
-                <Link to="/dashboard">
-                  Sang việc tiếp theo <ArrowRight />
+                <Link to={next.to}>
+                  {next.label} <ArrowRight />
                 </Link>
               </Button>
             )}

@@ -5,6 +5,8 @@
 import { spellingSimilarity } from '@/lib/compare/align';
 import reading1 from '../../../content/ielts-tests/reading-1.json';
 import reading2 from '../../../content/ielts-tests/reading-2.json';
+import reading3 from '../../../content/ielts-tests/reading-3.json';
+import bookUnits from '../../../content/ielts-tests/book-units.json';
 
 export type Skill = 'reading' | 'listening';
 export type QuestionType = 'tfng' | 'ynng' | 'mcq' | 'headings' | 'matching' | 'gap';
@@ -65,13 +67,13 @@ export interface PracticeTest {
   skill: Skill;
   title: string;
   minutes: number;
-  /** separate short exercises (e.g. a bank of Part 1s), not one 40-question test */
+  /** separate exercises (the passages of the coursebook), not one 40-question test; each one is numbered from 1 */
   pack?: boolean;
   parts: TestPart[];
 }
 
 /** Reading only: the Listening tests were removed with the IELTS path (Reading + Writing). Old listening attempts stay in the history. */
-export const TESTS: PracticeTest[] = [reading1, reading2] as unknown as PracticeTest[];
+export const TESTS: PracticeTest[] = [bookUnits, reading1, reading2, reading3] as unknown as PracticeTest[];
 export const testById = (id: string) => TESTS.find((t) => t.id === id);
 
 export const TYPE_LABEL: Record<QuestionType, { en: string; vi: string }> = {

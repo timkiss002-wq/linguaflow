@@ -11,7 +11,7 @@ import { useProfile } from '@/features/profile/api';
 import { DayTasks, TaskCard } from '@/features/roadmap/DayTasks';
 import { useRoadmapContext } from '@/features/roadmap/useRoadmap';
 import { DAYS, START, dayByDate, formatDay, todayKey, type TaskKind } from '@/lib/roadmap/plan';
-import { backlog, dayStatus, hrefFor, isStartable, lessonsOf, isDone, nextOpenDay } from '@/lib/roadmap/progress';
+import { backlog, dayStatus, isStartable, lessonsOf, isDone, nextOpenDay } from '@/lib/roadmap/progress';
 import { dueCount } from '@/lib/wordform-srs';
 
 /**
@@ -56,7 +56,7 @@ export default function TodayPage() {
           art
           done={s.done}
           total={s.total}
-          next={next && { title: next.task.title, detail: next.day.date === today ? undefined : `${next.day.date < today ? 'Còn nợ từ' : 'Học vượt'} ${formatDay(next.day.date)}`, to: hrefFor(next.task)! }}
+          next={next && { title: next.task.title, detail: next.day.date === today ? undefined : `${next.day.date < today ? 'Còn nợ từ' : 'Học vượt'} ${formatDay(next.day.date)}`, to: next.task.href! }}
           finishedDetail={ahead ? `Muốn học thêm thì mở ngày ${formatDay(ahead.date)} ở bên dưới.` : 'Nghỉ ngơi đi, mai gặp lại.'}
         />
 

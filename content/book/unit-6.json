@@ -1,0 +1,677 @@
+{
+ "id": "unit-6",
+ "name": "Unit 6",
+ "title": "Technology and Data",
+ "exercises": [
+  {
+   "id": "6.1",
+   "title": "Read the line",
+   "kind": "Đọc biểu đồ đường",
+   "skill": "writing",
+   "minutes": 4,
+   "level": 1,
+   "structures": [
+    "trends-task1"
+   ],
+   "ask": "Nối mỗi câu với một biểu đồ (A–F).",
+   "intro": [
+    {
+     "t": "fig",
+     "src": "f6-0.svg",
+     "alt": "Sáu đường biểu đồ nhỏ. A: gần như đi ngang. B: tăng mạnh rồi chững lại. C: lên xuống liên tục và kết thúc gần mức ban đầu. D: giảm đột ngột rồi hồi phục về mức cũ. E: giảm dần suốt giai đoạn. F: tăng đến đỉnh ở giữa rồi giảm."
+    }
+   ],
+   "parts": [
+    {
+     "kind": "match",
+     "options": [
+      [
+       "A",
+       "Biểu đồ A"
+      ],
+      [
+       "B",
+       "Biểu đồ B"
+      ],
+      [
+       "C",
+       "Biểu đồ C"
+      ],
+      [
+       "D",
+       "Biểu đồ D"
+      ],
+      [
+       "E",
+       "Biểu đồ E"
+      ],
+      [
+       "F",
+       "Biểu đồ F"
+      ]
+     ],
+     "items": [
+      {
+       "n": "1",
+       "q": "The figure rose sharply and then levelled off.",
+       "a": "B"
+      },
+      {
+       "n": "2",
+       "q": "There was a gradual decline throughout the period.",
+       "a": "E"
+      },
+      {
+       "n": "3",
+       "q": "Sales fluctuated, ending the period close to where they had started.",
+       "a": "C"
+      },
+      {
+       "n": "4",
+       "q": "The number reached a peak in the middle of the period before falling back.",
+       "a": "F"
+      },
+      {
+       "n": "5",
+       "q": "The rate remained stable.",
+       "a": "A"
+      },
+      {
+       "n": "6",
+       "q": "After a sudden drop, numbers recovered to their original level.",
+       "a": "D"
+      }
+     ]
+    }
+   ],
+   "after": [
+    {
+     "t": "p",
+     "x": "**Căn cứ:** *levelled off* (chững lại sau khi tăng) khác *remained stable* (không đổi từ đầu đến cuối). *Fell back* là giảm sau khi đã đạt đỉnh."
+    }
+   ]
+  },
+  {
+   "id": "6.2",
+   "title": "Two ways to describe a trend",
+   "kind": "Hai cách tả xu hướng",
+   "skill": "grammar",
+   "minutes": 8,
+   "level": 2,
+   "structures": [
+    "trends-task1"
+   ],
+   "ask": "Hoàn thành câu thứ hai sao cho cùng nghĩa với câu thứ nhất.",
+   "parts": [
+    {
+     "kind": "write",
+     "items": [
+      {
+       "n": "1",
+       "q": "The price of tablets fell sharply in 2019.",
+       "start": "There was",
+       "a": [
+        "There was a sharp fall in the price of tablets in 2019.",
+        "There was a sharp drop in the price of tablets in 2019.",
+        "There was a sharp decrease in the price of tablets in 2019.",
+        "There was a sharp decline in the price of tablets in 2019."
+       ],
+       "w": "*Fell sharply* → *a sharp fall in* + đối tượng."
+      },
+      {
+       "n": "2",
+       "q": "There was a steady increase in online sales.",
+       "start": "Online sales",
+       "a": [
+        "Online sales increased steadily.",
+        "Online sales rose steadily.",
+        "Online sales grew steadily."
+       ],
+       "w": "*A steady increase* → *increased steadily*."
+      },
+      {
+       "n": "3",
+       "q": "The number of users rose slightly between May and June.",
+       "start": "There was",
+       "a": [
+        "There was a slight rise in the number of users between May and June.",
+        "There was a slight increase in the number of users between May and June."
+       ],
+       "w": "*Rose slightly* → *a slight rise in*."
+      },
+      {
+       "n": "4",
+       "q": "Demand grew rapidly.",
+       "start": "There was",
+       "a": [
+        "There was rapid growth in demand.",
+        "There was a rapid growth in demand.",
+        "There was a rapid increase in demand.",
+        "There was a rapid rise in demand."
+       ],
+       "w": "*Growth* ở nghĩa này thường không dùng *a*: *rapid growth in*."
+      },
+      {
+       "n": "5",
+       "q": "There was a dramatic drop in the use of paper maps.",
+       "start": "The use of paper maps",
+       "a": [
+        "The use of paper maps dropped dramatically.",
+        "The use of paper maps fell dramatically.",
+        "The use of paper maps declined dramatically.",
+        "The use of paper maps decreased dramatically."
+       ],
+       "w": "*A dramatic drop* → *dropped dramatically*."
+      },
+      {
+       "n": "6",
+       "q": "Subscriptions peaked at 3 million in 2021.",
+       "start": "Subscriptions reached",
+       "a": [
+        "Subscriptions reached a peak of 3 million in 2021."
+       ],
+       "w": "*Peaked at* + số → *reached a peak of* + số."
+      }
+     ]
+    }
+   ],
+   "after": [
+    {
+     "t": "p",
+     "x": "**Cấu trúc đáng nhớ:** danh từ chỉ xu hướng + *in* + đối tượng (*a fall **in** the price*), danh từ + *of* + con số (*a peak **of** 3 million*)."
+    }
+   ]
+  },
+  {
+   "id": "6.3",
+   "title": "Prepositions with figures",
+   "kind": "Giới từ với con số",
+   "skill": "grammar",
+   "minutes": 12,
+   "level": 2,
+   "structures": [
+    "trends-task1"
+   ],
+   "ask": "Điền MỘT giới từ vào mỗi chỗ trống. Sau đó viết hai câu về biểu đồ.",
+   "parts": [
+    {
+     "kind": "cloze",
+     "text": [
+      "{1} 2010 and 2020, the number of people in the country who used a tablet at least once a week rose {2} 2 million {3} 11 million, an increase {4} 9 million. Growth was fastest {5} the first five years. In 2016 the figure stood {6} 9 million, and it peaked {7} 11.5 million in 2018 before falling back {8} half a million. There was also a change {9} the way tablets were used: games accounted {10} 40% of screen time in 2010, but only 25% in 2020."
+     ],
+     "items": [
+      {
+       "n": "1",
+       "a": [
+        "between"
+       ],
+       "w": "Đi cặp với *and*."
+      },
+      {
+       "n": "2",
+       "a": [
+        "from"
+       ],
+       "w": "Điểm đầu."
+      },
+      {
+       "n": "3",
+       "a": [
+        "to"
+       ],
+       "w": "Điểm cuối."
+      },
+      {
+       "n": "4",
+       "a": [
+        "of"
+       ],
+       "w": "*an increase of* + mức tăng."
+      },
+      {
+       "n": "5",
+       "a": [
+        "in",
+        "during",
+        "over"
+       ],
+       "w": "Khoảng thời gian."
+      },
+      {
+       "n": "6",
+       "a": [
+        "at"
+       ],
+       "w": "*stand at* + giá trị."
+      },
+      {
+       "n": "7",
+       "a": [
+        "at"
+       ],
+       "w": "*peak at* + giá trị."
+      },
+      {
+       "n": "8",
+       "a": [
+        "by"
+       ],
+       "w": "Mức giảm: từ 11,5 triệu xuống 11 triệu."
+      },
+      {
+       "n": "9",
+       "a": [
+        "in"
+       ],
+       "w": "*a change in*."
+      },
+      {
+       "n": "10",
+       "a": [
+        "for"
+       ],
+       "w": "*account for*."
+      }
+     ]
+    },
+    {
+     "kind": "open",
+     "ask": "Miêu tả đường biểu diễn thẻ (cards) trong Figure 6.1. Viết HAI câu, dùng ít nhất BỐN giới từ ở bài trên.",
+     "figure": {
+      "t": "fig",
+      "src": "f6-1.svg",
+      "alt": "Figure 6.1. Biểu đồ đường: cách người mua trả tiền, 2014–2024, theo phần trăm giao dịch. Thẻ: 34% năm 2014, 40% năm 2016, 47% năm 2018, 51% năm 2020, 50% năm 2022, 47% năm 2024. Tiền mặt giảm từ 62% xuống 18%; điện thoại tăng từ 4% lên 35%."
+     },
+     "items": [
+      {
+       "q": "Hai câu của bạn",
+       "rows": 4
+      }
+     ],
+     "model": [
+      {
+       "t": "model",
+       "title": "Hai câu tham khảo về đường biểu diễn thẻ (Figure 6.1)",
+       "b": [
+        {
+         "t": "p",
+         "x": "Card payments rose **from** 34% of transactions in 2014 **to** 47% in 2018, an increase **of** 13 percentage points. They peaked **at** 51% in 2020 and then fell **by** four points **over** the next four years."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "6.4",
+   "title": "Compare the groups",
+   "kind": "So sánh số liệu",
+   "skill": "grammar",
+   "minutes": 12,
+   "level": 3,
+   "structures": [
+    "comparisons",
+    "trends-task1"
+   ],
+   "ask": "Dùng số liệu trong bảng để hoàn thành câu, mỗi chỗ trống từ một đến bốn từ. Sau đó viết ba câu của bạn.",
+   "intro": [
+    {
+     "t": "table",
+     "head": [
+      "Age group",
+      "16–24",
+      "25–44",
+      "45–64",
+      "65 and over"
+     ],
+     "rows": [
+      [
+       "**Hours online per day**",
+       "6.0",
+       "4.5",
+       "3.0",
+       "1.5"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "kind": "gap",
+     "items": [
+      {
+       "n": "1",
+       "q": "People aged 16–24 spent ___ as much time online as those aged 45–64.",
+       "a": [
+        "twice",
+        "two times"
+       ],
+       "w": "6.0 gấp đôi 3.0: *twice as much … as*."
+      },
+      {
+       "n": "2",
+       "q": "People aged 65 and over spent ___ amount of time online.",
+       "a": [
+        "the smallest",
+        "the least",
+        "the lowest"
+       ],
+       "w": "1.5 giờ là thấp nhất: *the smallest / the least amount of time*."
+      },
+      {
+       "n": "3",
+       "q": "The youngest group spent the most time online, ___ people aged 25–44.",
+       "a": [
+        "followed by"
+       ],
+       "w": "*Followed by* nêu nhóm đứng thứ hai."
+      },
+      {
+       "n": "4",
+       "q": "The figure for the 25–44 group was three ___ as that for the oldest group.",
+       "a": [
+        "times as high",
+        "times as great",
+        "times as large"
+       ],
+       "w": "4.5 / 1.5 = 3: *three times as high as*."
+      },
+      {
+       "n": "5",
+       "q": "In general, the older people were, ___ time they spent online.",
+       "a": [
+        "the less"
+       ],
+       "w": "*The* + so sánh hơn…, *the* + so sánh hơn: thiếu *the* là sai."
+      },
+      {
+       "n": "6",
+       "q": "The 45–64 group spent an average of 3 hours a day online, ___ the 25–44 group spent 4.5.",
+       "a": [
+        "while",
+        "whereas"
+       ],
+       "w": "Đối chiếu hai nhóm trong một câu."
+      }
+     ]
+    },
+    {
+     "kind": "open",
+     "ask": "Viết BA câu của bạn về bảng. So sánh những cặp nhóm chưa xuất hiện ở câu 1–6, mỗi câu một cấu trúc khác nhau.",
+     "items": [
+      {
+       "q": "Ba câu của bạn",
+       "rows": 5
+      }
+     ],
+     "model": [
+      {
+       "t": "model",
+       "title": "Ba câu tham khảo",
+       "b": [
+        {
+         "t": "p",
+         "x": "The youngest group spent **four times as much** time online **as** the oldest. People aged 45–64 were online for three hours a day, **twice the figure for** those aged 65 and over. The 25–44 group spent **an hour and a half less** online each day **than** the 16–24 group."
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "x": "**Tự kiểm:** tính lại từng phép so sánh (6.0 / 1.5 = 4; 3.0 / 1.5 = 2; 6.0 – 4.5 = 1.5) trước khi soát ngữ pháp."
+      }
+     ]
+    }
+   ],
+   "after": [
+    {
+     "t": "p",
+     "x": "**Lỗi thường gặp:** câu 5 viết *less time* mà thiếu *the*. Cấu trúc đầy đủ là *the* + so sánh hơn…, *the* + so sánh hơn."
+    }
+   ]
+  },
+  {
+   "id": "6.5",
+   "title": "Choose and explain the overview",
+   "kind": "Chọn overview",
+   "skill": "writing",
+   "minutes": 8,
+   "level": 3,
+   "structures": [
+    "trends-task1"
+   ],
+   "ask": "Bảng cho biết lý do chính khiến mọi người đến thư viện công cộng.",
+   "intro": [
+    {
+     "t": "table",
+     "head": [
+      "Main reason (% of visitors)",
+      "2005",
+      "2015",
+      "2025"
+     ],
+     "rows": [
+      [
+       "Borrowing books",
+       "64",
+       "48",
+       "35"
+      ],
+      [
+       "Studying or working",
+       "12",
+       "22",
+       "31"
+      ],
+      [
+       "Using a computer",
+       "18",
+       "20",
+       "9"
+      ],
+      [
+       "Attending an event",
+       "6",
+       "10",
+       "25"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "kind": "choice",
+     "stack": true,
+     "items": [
+      {
+       "n": "1",
+       "q": "Which is the best overview?",
+       "o": [
+        "In 2005, 64% of visitors came to borrow books, 12% came to study, 18% used a computer and 6% attended an event.",
+        "Overall, libraries have lost readers because people now read on their phones.",
+        "Overall, borrowing books remained the most common reason, although its share fell considerably, while libraries were increasingly used for study and events.",
+        "Overall, all the figures changed between 2005 and 2025."
+       ],
+       "a": 2,
+       "w": "Câu này nêu lý do phổ biến nhất, hướng thay đổi của nó và hai lý do tăng, không sa vào số liệu."
+      }
+     ]
+    },
+    {
+     "kind": "open",
+     "items": [
+      {
+       "n": "2",
+       "q": "Why are the other three unsuitable?",
+       "rows": 3
+      },
+      {
+       "n": "3",
+       "q": "How would you group the four reasons into two detail paragraphs? Explain your choice.",
+       "rows": 3
+      }
+     ],
+     "model": [
+      {
+       "t": "p",
+       "x": "**2.** **A** chỉ liệt kê số liệu của một năm, không nêu xu hướng. **B** đưa ra nguyên nhân mà bảng không cho biết, và bảng nói về lý do đến thư viện chứ không nói về số người đọc. **D** đúng nhưng quá chung; có thể dùng cho mọi bảng số liệu."
+      },
+      {
+       "t": "p",
+       "x": "**3.** Một cách nhóm hợp lý: **đoạn 1** gồm mượn sách và dùng máy tính (tỉ lệ năm 2025 thấp hơn năm 2005); **đoạn 2** gồm học tập và dự sự kiện (tăng liên tục). Nhóm theo xu hướng giúp bạn so sánh ngay trong một đoạn."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "6.6",
+   "title": "Check the report against the chart",
+   "kind": "Soát bài với biểu đồ",
+   "skill": "writing",
+   "minutes": 10,
+   "level": 3,
+   "structures": [
+    "trends-task1"
+   ],
+   "ask": "Bài viết có SÁU chỗ sai so với biểu đồ. Bấm vào từ hoặc con số sai rồi gõ thông tin đúng.",
+   "intro": [
+    {
+     "t": "fig",
+     "src": "f6-2.svg",
+     "alt": "Figure 6.2. Biểu đồ cột: phần trăm hộ gia đình có năm thiết bị, năm 2010 và 2020. Máy tính để bàn 60% và 42%; laptop 45% và 78%; điện thoại thông minh 20% và 90%; máy đọc sách 5% và 25%; máy chơi game 40% và 45%."
+    }
+   ],
+   "parts": [
+    {
+     "kind": "spot",
+     "items": [
+      {
+       "n": "",
+       "text": "The bar chart compares the percentage of households that owned five devices in 2010 and 2020.\nOverall, ownership of [all five>four of the five/four/four out of five/four of] devices increased, and the biggest change was in smartphones.\nIn 2010, the most common device was the [laptop>desktop computer/desktop], which was found in 60% of homes. Only one household in [ten>twenty/20] had an e-reader, while one in five had a smartphone.\nOver the next ten years, ownership of smartphones rose by [90>70] percentage points, making them the most widely owned device. Laptops were the [third>second] most common device in 2020, at 78%, and the proportion of homes with an e-reader was five times as high as in 2010. The figure for games consoles [fell>rose/increased/grew] slightly, from 40% to 45%.",
+       "w": [
+        "Bốn trong năm thiết bị tăng; máy tính để bàn giảm từ 60% xuống 42%.",
+        "*the desktop computer* (60%); laptop chỉ 45%.",
+        "*one in twenty* (5%).",
+        "*rose by 70 percentage points* (từ 20% lên 90%), hoặc *rose to 90%*.",
+        "*the second most common device* (78%, sau điện thoại thông minh).",
+        "*rose slightly*."
+       ]
+      }
+     ]
+    }
+   ],
+   "after": [
+    {
+     "t": "p",
+     "x": "**Không phải lỗi:** *one in five had a smartphone* (20%) và *five times as high* (5% → 25%) đều đúng."
+    }
+   ]
+  },
+  {
+   "id": "6.7",
+   "title": "The Lines That Changed Shopping",
+   "kind": "Reading · 12 câu",
+   "skill": "reading",
+   "minutes": 18,
+   "level": 4,
+   "reading": {
+    "test": "book-units",
+    "part": "bk-6-7"
+   }
+  },
+  {
+   "id": "6.8",
+   "title": "Writing Task 1: a complete report",
+   "kind": "Writing Task 1",
+   "skill": "writing",
+   "minutes": 20,
+   "level": 4,
+   "structures": [
+    "trends-task1",
+    "comparisons"
+   ],
+   "ask": "Viết trong khoảng 20 phút, ít nhất 150 từ.",
+   "intro": [
+    {
+     "t": "note",
+     "b": [
+      {
+       "t": "p",
+       "x": "The bar chart below shows the percentage of people in three age groups who did four online activities every day in one country in 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words."
+      }
+     ]
+    },
+    {
+     "t": "fig",
+     "src": "f6-3.svg",
+     "alt": "Figure 6.3. Biểu đồ cột: phần trăm người trong ba nhóm tuổi làm bốn hoạt động trên mạng mỗi ngày, năm 2023. Nhắn tin: 92, 85, 61. Xem video: 78, 54, 30. Đọc tin tức: 35, 58, 66. Học khóa học trực tuyến: 24, 15, 5 (lần lượt nhóm 16–29, 30–49, 50 trở lên)."
+    }
+   ],
+   "parts": [
+    {
+     "kind": "open",
+     "items": [
+      {
+       "q": "Kế hoạch: overview (hai đặc điểm nổi bật), nhóm 1, nhóm 2",
+       "rows": 3
+      },
+      {
+       "q": "Bài viết của bạn",
+       "rows": 14,
+       "words": [
+        150,
+        0
+       ]
+      }
+     ],
+     "model": [
+      {
+       "t": "model",
+       "title": "Bài viết tham khảo (khoảng 200 từ)",
+       "b": [
+        {
+         "t": "p",
+         "x": "The bar chart compares how many people in three age groups carried out four online activities every day in one country in 2023."
+        },
+        {
+         "t": "p",
+         "x": "Overall, messaging was the most popular activity in the two younger groups, and most activities became less common with age. Reading the news was the clear exception, as it was most popular among people aged 50 and over."
+        },
+        {
+         "t": "p",
+         "x": "Messaging was part of the daily routine of 92% of those aged 16 to 29 and 85% of the 30–49 group, but the figure for the oldest group was considerably lower, at 61%. The gap was even wider for watching videos. While 78% of the youngest respondents did this daily, the proportion fell to 54% among people aged 30 to 49 and to just 30% among those aged 50 and over."
+        },
+        {
+         "t": "p",
+         "x": "The pattern for news was reversed. Only 35% of the youngest group read the news online each day, compared with 58% of the middle group and 66% of the oldest. Taking an online course was the least common activity in every age group. Nearly a quarter of people aged 16 to 29 did so, which was almost five times the figure for the oldest group (5%)."
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "x": "**Cách phát triển ý:** đoạn 3 ghép nhắn tin và xem video vì cùng giảm theo tuổi; đoạn 4 đưa ngoại lệ (đọc tin) và hoạt động ít người làm nhất."
+      },
+      {
+       "t": "p",
+       "x": "**Đáng học:** *be part of the daily routine of · considerably lower · the gap was even wider · the pattern was reversed · nearly a quarter of*."
+      },
+      {
+       "t": "p",
+       "x": "**Nhận xét theo tiêu chí**"
+      },
+      {
+       "t": "ul",
+       "x": [
+        "**Task Achievement:** overview nêu xu hướng theo tuổi và ngoại lệ; mọi số liệu khớp với hình.",
+        "**Coherence and Cohesion:** câu đầu mỗi đoạn báo trước nhóm số liệu; *did this daily, did so* tránh lặp động từ.",
+        "**Lexical Resource:** thay đổi cách nói về tỉ lệ (*the figure, the proportion, nearly a quarter of*).",
+        "**Grammatical Range and Accuracy:** quá khứ đơn nhất quán vì số liệu thuộc năm 2023; có *while*, mệnh đề *which*, so sánh bội số."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

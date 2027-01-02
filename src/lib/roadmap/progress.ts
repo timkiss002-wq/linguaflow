@@ -1,5 +1,5 @@
 import { readProgress, readQuiz, PASS } from '@/lib/grammar/drills';
-import { DAYS, FRESH_START, GRAMMAR_SEQUENCE, LIGHT_FROM, previousTopic, todayKey, wordsOf, type Day, type Task } from './plan';
+import { DAYS, FRESH_START, LIGHT_FROM, todayKey, wordsOf, type Day, type Task } from './plan';
 import { PRACTICE_KEY, practicePassed } from '@/lib/practice/results';
 import { sentencesOf } from './sentences';
 import { dueIds, peekSet, readStore } from '@/lib/gapfill';
@@ -101,27 +101,13 @@ export interface Context {
 const norm = (s: string) => s.trim().toLowerCase().replace(/\s+/g, ' ');
 export const normaliseTerm = norm;
 
-/** A grammar topic is passed when its quiz and its translation drill are each passed (≥ 50 % first try, or the wrong ones redone). */
+/** What was reached in a grammar topic of before 02/01/2027: its quiz and its translation drill (≥ 50 % first try, or the wrong ones redone). */
 export function topicState(topic: string) {
   const q = readQuiz()[topic];
   const d = readProgress()[topic];
   const quizOk = !!q && (Boolean(q.passed) || q.best / q.total >= PASS);
   const drillOk = !!d && (Boolean(d.passed) || d.best / d.total >= PASS);
-  return { quiz: q, drill: d, quizOk, drillOk, passed: quizOk && drillOk };
-}
-
-/** Grammar topics whose lessons all fell before FRESH_START: forgiven, so they no longer hold the next topic back. */
-const FORGIVEN_TOPICS = new Set(
-  GRAMMAR_SEQUENCE.filter((topic) => !DAYS.some((d) => d.date >= FRESH_START && d.tasks.some((t) => t.topic === topic && (t.kind === 'grammar-learn' || t.kind === 'grammar-drill')))),
-);
-/** A topic that must be passed before the next one opens. */
-const blocks = (topic: string | undefined): topic is string => Boolean(topic) && !FORGIVEN_TOPICS.has(topic!) && !topicState(topic!).passed;
-
-export const isForgiven = (topic: string) => FORGIVEN_TOPICS.has(topic);
-
-/** The first grammar topic of the sequence not passed yet — the only one that can be worked on. */
-export function currentTopic(): string | undefined {
-  return GRAMMAR_SEQUENCE.find((t) => !FORGIVEN_TOPICS.has(t) && !topicState(t).passed);
+  return { quiz: q, drill: d, quizOk, drillOk };
 }
 
 /**
@@ -243,15 +229,6 @@ export function lockReason(task: Task, day: Day, ctx: Context, today = todayKey(
   if (locked) return locked;
   if (task.kind === 'grammar-ways' && day.date !== today) return day.date > today ? 'Bài ngữ pháp mở đúng ngày, vì nó dựa vào điểm bạn còn sai.' : 'Đã qua ngày này. Điểm còn sai nằm trong bài hôm nay.';
   if (task.kind === 'listening' && day.date !== today) return day.date > today ? 'Bài nghe mở đúng ngày. Muốn nghe thêm thì vào Luyện thi → Listening.' : 'Đã qua ngày này. Bài chưa nghe nằm trong bài hôm nay.';
-  if (task.kind === 'grammar-learn' || task.kind === 'grammar-drill' || task.kind === 'grammar-own') {
-    if (blocks(previousTopic(task.topic!))) return 'Cần qua chủ điểm trước (nhận diện và dịch câu, mỗi phần ≥ 50%).';
-    if (task.kind === 'grammar-drill' && !topicState(task.topic!).quizOk) return 'Làm phần nhận diện trước (≥ 50%).';
-    if (task.kind === 'grammar-own' && !topicState(task.topic!).drillOk) return 'Qua phần dịch 8 câu trước (≥ 50%).';
-  }
-  if (task.kind === 'grammar-fix' && task.topic) {
-    if (blocks(previousTopic(task.topic))) return 'Cần qua chủ điểm trước (nhận diện và dịch câu, mỗi phần ≥ 50%).';
-    if (!topicState(task.topic).quizOk) return 'Học lý thuyết + làm phần nhận diện của chủ điểm này trước (≥ 50%).';
-  }
   return undefined;
 }
 
@@ -279,12 +256,6 @@ const isHabit = (t: Task) => DAILY_HABITS.includes(t.kind) || t.kind === 'gapfil
 export function backlog(ctx: Context, today = todayKey()): { day: Day; task: Task }[] {
   // the plan was made lighter on 30/12: what was left unfinished before that day is not owed any more
   return DAYS.filter((d) => d.date >= LIGHT_FROM && d.date < today).flatMap((day) => day.tasks.filter((t) => !isHabit(t) && !isDone(t, ctx)).map((task) => ({ day, task })));
-}
-
-/** Link that opens a task (a grammar drill opens straight on the translation step). */
-export function hrefFor(task: Task) {
-  if (task.kind === 'grammar-drill') return `${task.href}?step=drill`;
-  return task.href;
 }
 
 /** A task the learner can open right now: has a page, isn't done, isn't waiting on an earlier step. */

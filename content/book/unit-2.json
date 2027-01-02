@@ -1,0 +1,657 @@
+{
+ "id": "unit-2",
+ "name": "Unit 2",
+ "title": "Education and Learning",
+ "exercises": [
+  {
+   "id": "2.1",
+   "title": "One word, three meanings",
+   "kind": "Một từ, ba nghĩa",
+   "skill": "vocab",
+   "minutes": 8,
+   "level": 3,
+   "ask": "Tìm MỘT từ điền được vào cả ba chỗ trống của mỗi nhóm.",
+   "parts": [
+    {
+     "kind": "gap",
+     "items": [
+      {
+       "n": "1",
+       "q": "(a) The army is famous for its strict ___.\n(b) Economics is a ___ that borrows heavily from mathematics.\n(c) It takes ___ to study alone every evening.",
+       "a": [
+        "discipline"
+       ],
+       "w": "Kỷ luật; ngành học; tính tự giác."
+      },
+      {
+       "n": "2",
+       "q": "(a) She is taking a three-year ___ in design.\n(b) The river changed ___ after the flood.\n(c) Over the ___ of the term, her marks improved.",
+       "a": [
+        "course"
+       ],
+       "w": "Khoá học; dòng chảy; *over the course of* = trong suốt."
+      },
+      {
+       "n": "3",
+       "q": "(a) My favourite ___ at school was geography.\n(b) Prices are ___ to change without notice.\n(c) He felt uncomfortable and changed the ___.",
+       "a": [
+        "subject"
+       ],
+       "w": "Môn học; *be subject to* = có thể bị; chủ đề."
+      },
+      {
+       "n": "4",
+       "q": "(a) She has a ___ in chemistry.\n(b) The temperature fell by only one ___.\n(c) I agree with you to some ___.",
+       "a": [
+        "degree"
+       ],
+       "w": "Bằng đại học; độ; *to some degree* = ở mức độ nào đó."
+      },
+      {
+       "n": "5",
+       "q": "(a) The autumn ___ begins in September.\n(b) “Rote learning” is the ___ for memorising without understanding.\n(c) In the long ___, reading widely pays off.",
+       "a": [
+        "term"
+       ],
+       "w": "Học kỳ; thuật ngữ; *in the long term* = về lâu dài."
+      },
+      {
+       "n": "6",
+       "q": "(a) You need fifty marks to ___.\n(b) The mountain ___ is closed in winter.\n(c) Could you ___ me that folder?",
+       "a": [
+        "pass"
+       ],
+       "w": "Thi đỗ; đèo; đưa."
+      }
+     ]
+    }
+   ],
+   "after": [
+    {
+     "t": "p",
+     "x": "**Căn cứ:** tìm từ cho câu dễ nhất trước, rồi thử vào hai câu còn lại. *Be subject to*, *to some degree* và *in the long term* rất hữu ích cho Writing Task 2."
+    }
+   ]
+  },
+  {
+   "id": "2.2",
+   "title": "Word families in academic sentences",
+   "kind": "Dạng từ",
+   "skill": "vocab",
+   "minutes": 7,
+   "level": 2,
+   "structures": [
+    "word-forms"
+   ],
+   "ask": "Viết dạng đúng của từ trong ngoặc.",
+   "parts": [
+    {
+     "kind": "gap",
+     "items": [
+      {
+       "n": "1",
+       "q": "Regular ___ helps teachers to notice problems early. (assess)",
+       "a": [
+        "assessment",
+        "assessments"
+       ],
+       "w": "Sau tính từ *Regular*, làm chủ ngữ của *helps*."
+      },
+      {
+       "n": "2",
+       "q": "In many countries, attending school is ___ until the age of sixteen. (compulsion)",
+       "a": [
+        "compulsory"
+       ],
+       "w": "Sau *is* cần tính từ."
+      },
+      {
+       "n": "3",
+       "q": "The government has invested heavily in adult ___. (literate)",
+       "a": [
+        "literacy"
+       ],
+       "w": "Sau tính từ *adult* cần danh từ: khả năng đọc viết."
+      },
+      {
+       "n": "4",
+       "q": "Students who are ___ motivated rarely need external rewards. (intrinsic)",
+       "a": [
+        "intrinsically"
+       ],
+       "w": "Bổ nghĩa cho *motivated* nên cần trạng từ."
+      },
+      {
+       "n": "5",
+       "q": "Long lectures are an ___ way to teach practical skills, as most trainees forget them. (effect)",
+       "a": [
+        "ineffective"
+       ],
+       "w": "*An* báo hiệu từ bắt đầu bằng nguyên âm; *most trainees forget them* cho biết nghĩa phủ định."
+      },
+      {
+       "n": "6",
+       "q": "The study found a ___ improvement in test scores. (measure)",
+       "a": [
+        "measurable"
+       ],
+       "w": "Trước *improvement* cần tính từ: đo được, rõ rệt."
+      },
+      {
+       "n": "7",
+       "q": "Her teachers praised the ___ of her argument. (clear)",
+       "a": [
+        "clarity"
+       ],
+       "w": "Giữa *the* và *of* cần danh từ. Không viết *clearness* trong văn phong học thuật."
+      },
+      {
+       "n": "8",
+       "q": "Children do not always respond ___ to the same teaching method. (identity)",
+       "a": [
+        "identically"
+       ],
+       "w": "Bổ nghĩa cho động từ *respond*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2.3",
+   "title": "Repair the sentence",
+   "kind": "Sửa câu",
+   "skill": "grammar",
+   "minutes": 8,
+   "level": 2,
+   "structures": [
+    "compound-linkers",
+    "relative-clauses",
+    "concession"
+   ],
+   "ask": "Mỗi câu có MỘT lỗi cấu trúc. Viết lại cả câu cho đúng.",
+   "parts": [
+    {
+     "kind": "write",
+     "fix": true,
+     "items": [
+      {
+       "n": "1",
+       "q": "Although online courses are flexible. Many students fail to finish them.",
+       "a": [
+        "Although online courses are flexible, many students fail to finish them.",
+        "Online courses are flexible, but many students fail to finish them.",
+        "Even though online courses are flexible, many students fail to finish them."
+       ],
+       "w": "Mệnh đề *Although* không đứng một mình thành câu.",
+       "punct": true
+      },
+      {
+       "n": "2",
+       "q": "The library was closed, we studied in the café.",
+       "a": [
+        "The library was closed, so we studied in the café.",
+        "Because the library was closed, we studied in the café.",
+        "As the library was closed, we studied in the café."
+       ],
+       "w": "Hai mệnh đề độc lập không thể nối bằng dấu phẩy."
+      },
+      {
+       "n": "3",
+       "q": "Because the exam was difficult, so many students failed.",
+       "a": [
+        "Because the exam was difficult, many students failed.",
+        "The exam was difficult, so many students failed."
+       ],
+       "w": "Thừa *so* sau *because*."
+      },
+      {
+       "n": "4",
+       "q": "The teacher who she taught us physics has retired.",
+       "a": [
+        "The teacher who taught us physics has retired.",
+        "The teacher that taught us physics has retired."
+       ],
+       "w": "Thừa *she*, vì *who* đã là chủ ngữ."
+      },
+      {
+       "n": "5",
+       "q": "Despite she studied hard, she did not pass.",
+       "a": [
+        "Although she studied hard, she did not pass.",
+        "Despite studying hard, she did not pass.",
+        "Even though she studied hard, she did not pass."
+       ],
+       "w": "Sau *despite* là danh từ hoặc V-ing."
+      },
+      {
+       "n": "6",
+       "q": "There are many students want to study abroad.",
+       "a": [
+        "There are many students who want to study abroad.",
+        "Many students want to study abroad.",
+        "There are many students wanting to study abroad.",
+        "There are many students that want to study abroad."
+       ],
+       "w": "Câu có hai động từ chính, thiếu *who*."
+      },
+      {
+       "n": "7",
+       "q": "The essay was too long for me to finish it.",
+       "a": [
+        "The essay was too long for me to finish."
+       ],
+       "w": "Thừa tân ngữ *it*."
+      },
+      {
+       "n": "8",
+       "q": "Studying in a group it is more enjoyable.",
+       "a": [
+        "Studying in a group is more enjoyable.",
+        "It is more enjoyable to study in a group."
+       ],
+       "w": "Chủ ngữ bị lặp bằng *it*."
+      }
+     ]
+    }
+   ],
+   "after": [
+    {
+     "t": "p",
+     "x": "**Ghi nhớ:** lỗi 3, 4, 6 và 8 xuất phát từ cách nói tiếng Việt (“Vì… nên…”, “Có nhiều sinh viên muốn…”, “Học nhóm thì nó…”). Hãy soát riêng bốn lỗi này khi viết xong bài."
+    }
+   ]
+  },
+  {
+   "id": "2.4",
+   "title": "Same meaning, new structure",
+   "kind": "Viết lại câu",
+   "skill": "grammar",
+   "minutes": 15,
+   "level": 3,
+   "own": true,
+   "structures": [
+    "passive-voice",
+    "purpose-result",
+    "relative-clauses",
+    "conditional-clauses",
+    "verb-complements",
+    "dummy-subject"
+   ],
+   "ask": "Viết lại câu, giữ nguyên nghĩa, bắt đầu bằng phần cho sẵn.",
+   "parts": [
+    {
+     "kind": "write",
+     "items": [
+      {
+       "n": "1",
+       "q": "They have been living in Paris for three years.",
+       "start": "It has been",
+       "a": [
+        "It has been three years since they started living in Paris.",
+        "It has been three years since they moved to Paris.",
+        "It has been three years since they began living in Paris.",
+        "It has been three years since they started to live in Paris.",
+        "It has been three years since they began to live in Paris."
+       ],
+       "w": "*It has been* + khoảng thời gian + *since* + quá khứ đơn. Cũng đúng: *…since they moved to Paris*."
+      },
+      {
+       "n": "2",
+       "q": "The music was so loud that we couldn’t hear each other.",
+       "start": "The music was too",
+       "a": [
+        "The music was too loud for us to hear each other."
+       ],
+       "w": "*too* + tính từ + *for sb to* V; bỏ *couldn’t*."
+      },
+      {
+       "n": "3",
+       "q": "He didn’t speak English well, so he didn’t get the job.",
+       "start": "Because",
+       "a": [
+        "Because he didn’t speak English well, he didn’t get the job."
+       ],
+       "w": "Bỏ *so*."
+      },
+      {
+       "n": "4",
+       "q": "She can’t go to the party because she is ill.",
+       "start": "Her illness prevents",
+       "a": [
+        "Her illness prevents her from going to the party."
+       ],
+       "w": "*prevent sb from* + V-ing."
+      },
+      {
+       "n": "5",
+       "q": "You won’t pass the test unless you study hard.",
+       "start": "If you",
+       "a": [
+        "If you don’t study hard, you won’t pass the test."
+       ],
+       "w": "*unless* = *if… not*; mệnh đề *if* dùng hiện tại đơn."
+      },
+      {
+       "n": "6",
+       "q": "The committee is reviewing the proposal currently.",
+       "start": "The proposal",
+       "a": [
+        "The proposal is currently being reviewed by the committee.",
+        "The proposal is being reviewed by the committee currently.",
+        "The proposal is being currently reviewed by the committee.",
+        "The proposal is currently being reviewed."
+       ],
+       "w": "Bị động hiện tại tiếp diễn: *is being* + V3. Trạng từ đặt sau *is*."
+      },
+      {
+       "n": "7",
+       "q": "The scientist discovered a new species. The species lives in the deep sea.",
+       "start": "The scientist",
+       "a": [
+        "The scientist discovered a new species that lives in the deep sea.",
+        "The scientist discovered a new species which lives in the deep sea.",
+        "The scientist discovered a new species living in the deep sea."
+       ],
+       "w": "*that/which* thay cho *The species*; không giữ lại *it*."
+      },
+      {
+       "n": "8",
+       "q": "Her company launched a new product last month.",
+       "start": "A new product",
+       "a": [
+        "A new product was launched by her company last month.",
+        "A new product was launched last month by her company."
+       ],
+       "w": "Bị động quá khứ đơn."
+      },
+      {
+       "n": "9",
+       "q": "It is necessary for you to bring your ID.",
+       "start": "You are required",
+       "a": [
+        "You are required to bring your ID."
+       ],
+       "w": "*be required to* + V."
+      },
+      {
+       "n": "10",
+       "q": "The water was too cold for them to swim.",
+       "start": "The water was so",
+       "a": [
+        "The water was so cold that they couldn’t swim in it.",
+        "The water was so cold that they couldn’t swim."
+       ],
+       "w": "*so* + tính từ + *that*; thêm lại chủ ngữ và *couldn’t*."
+      }
+     ]
+    }
+   ],
+   "after": [
+    {
+     "t": "warn",
+     "title": "Lỗi thường gặp",
+     "b": [
+      {
+       "t": "ul",
+       "x": [
+        "Câu 1: viết *since three years*. *Since* chỉ đi với mốc thời gian.",
+        "Câu 4: viết *prevents her to go*. Động từ này luôn đi với *from*.",
+        "Câu 6: viết *is reviewed*. Câu gốc đang diễn ra nên phải giữ *being*.",
+        "*Species* có dạng số ít và số nhiều giống nhau: *a species lives*, *two species live*."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2.5",
+   "title": "Combine the ideas",
+   "kind": "Ghép câu",
+   "skill": "grammar",
+   "minutes": 12,
+   "level": 4,
+   "structures": [
+    "concession",
+    "relative-clauses",
+    "purpose-result",
+    "word-forms"
+   ],
+   "ask": "Ghép mỗi nhóm thành MỘT câu, dùng từ hoặc cấu trúc trong ngoặc.",
+   "parts": [
+    {
+     "kind": "write",
+     "items": [
+      {
+       "n": "1",
+       "q": "Many parents believe that early language lessons guarantee fluency. Research does not fully support this belief.",
+       "use": "ALTHOUGH",
+       "a": [
+        "Although many parents believe that early language lessons guarantee fluency, research does not fully support this belief.",
+        "Although many parents believe that early language lessons guarantee fluency, research does not fully support this."
+       ],
+       "w": "*Although* + mệnh đề, không thêm *but* ở vế sau."
+      },
+      {
+       "n": "2",
+       "q": "The university offers evening classes. These classes are designed for people with full-time jobs.",
+       "use": "mệnh đề quan hệ rút gọn",
+       "a": [
+        "The university offers evening classes designed for people with full-time jobs."
+       ],
+       "w": "Rút gọn từ *which are designed*: bị động dùng V3."
+      },
+      {
+       "n": "3",
+       "q": "Students receive detailed feedback. They can see exactly where they went wrong.",
+       "use": "SO THAT",
+       "a": [
+        "Students receive detailed feedback so that they can see exactly where they went wrong."
+       ],
+       "w": "*So that* + chủ ngữ + *can* + V: nói mục đích."
+      },
+      {
+       "n": "4",
+       "q": "She failed the entrance exam twice. She did not give up. She is now a lecturer at the same university.",
+       "use": "DESPITE + V-ing",
+       "a": [
+        "Despite failing the entrance exam twice, she did not give up and is now a lecturer at the same university.",
+        "Despite failing the entrance exam twice, she did not give up, and she is now a lecturer at the same university."
+       ],
+       "w": "*Despite* + V-ing khi hai vế cùng chủ ngữ."
+      },
+      {
+       "n": "5",
+       "q": "Class sizes were reduced. Reading scores rose as a result.",
+       "use": "danh từ + LED TO",
+       "a": [
+        "The reduction in class sizes led to a rise in reading scores.",
+        "The reduction in class sizes led to higher reading scores.",
+        "A reduction in class sizes led to a rise in reading scores.",
+        "The reduction in class sizes led to an increase in reading scores."
+       ],
+       "w": "*Were reduced* → *the reduction*; *rose* → *a rise*. Đây là danh từ hóa."
+      },
+      {
+       "n": "6",
+       "q": "The school introduced later start times. Attendance improved. This surprised the teachers.",
+       "use": "WHICH",
+       "a": [
+        "Attendance improved after the school introduced later start times, which surprised the teachers.",
+        "After the school introduced later start times, attendance improved, which surprised the teachers.",
+        "The school introduced later start times and attendance improved, which surprised the teachers."
+       ],
+       "w": "*Which* thay cho cả mệnh đề đứng trước nên cần dấu phẩy."
+      }
+     ]
+    }
+   ],
+   "after": [
+    {
+     "t": "p",
+     "x": "**Đáng học:** câu 5 dùng danh từ hoá (*nominalisation*), đặc trưng của văn học thuật. Cấu trúc này quay lại ở Unit 3 và Unit 6."
+    }
+   ]
+  },
+  {
+   "id": "2.6",
+   "title": "The Test That Teaches",
+   "kind": "Reading · 12 câu",
+   "skill": "reading",
+   "minutes": 20,
+   "level": 3,
+   "reading": {
+    "test": "book-units",
+    "part": "bk-2-6"
+   }
+  },
+  {
+   "id": "2.7",
+   "title": "Speaking Part 2: a skill learned outside school",
+   "kind": "Speaking Part 2",
+   "skill": "speaking",
+   "minutes": 15,
+   "level": 3,
+   "ask": "Ghi chú trong một phút, rồi nói khoảng hai phút và ghi âm lại. Chỉ ghi từ giúp nhớ lại cảnh cụ thể, không viết thành câu.",
+   "intro": [
+    {
+     "t": "note",
+     "b": [
+      {
+       "t": "p",
+       "x": "**Describe something useful that you learned outside school.**"
+      },
+      {
+       "t": "p",
+       "x": "You should say:"
+      },
+      {
+       "t": "ul",
+       "x": [
+        "what you learned",
+        "who or what taught you",
+        "how you practised it"
+       ]
+      },
+      {
+       "t": "p",
+       "x": "and explain why it has been useful to you."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "title": "Kế hoạch một phút ghi chú",
+     "b": [
+      {
+       "t": "ol",
+       "x": [
+        "**Chọn nhanh** (10 giây): lấy ví dụ đầu tiên có câu chuyện, không tìm ví dụ hay nhất.",
+        "**Ghi 2–3 từ cho mỗi ý** (40 giây): tên người, nơi chốn, một khó khăn, một kết quả.",
+        "**Ghi câu mở đầu** (10 giây): *I’d like to talk about the time I learned to…*"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "title": "Cụm từ nối ý khi kể chuyện",
+     "b": [
+      {
+       "t": "p",
+       "x": "*It all started when… · At first I was hopeless at it, because… · The hardest part was… · What made the difference was… · By the end of the summer, I could… · Looking back, …*"
+      }
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "kind": "open",
+     "items": [
+      {
+       "q": "Ghi chú của bạn",
+       "rows": 4
+      }
+     ],
+     "model": [
+      {
+       "t": "model",
+       "title": "Bài nói tham khảo",
+       "b": [
+        {
+         "t": "p",
+         "x": "I’d like to talk about learning to repair a bicycle, which is something I picked up from a neighbour when I was about fourteen. At the time my bike was always breaking down, and my parents were tired of paying for repairs. My neighbour had worked as a mechanic for thirty years, so one Saturday he invited me into his yard and said, “Today you fix it, and I’ll watch.”"
+        },
+        {
+         "t": "p",
+         "x": "At first I was hopeless. The hardest part was putting the chain back on, because I kept trapping my fingers. But he never did the job for me. He just asked questions, like “What do you think will happen if you loosen this?”, and that made me work things out for myself. I practised on my own bike, then on my cousins’, and by the end of the summer I could change a tyre in about ten minutes."
+        },
+        {
+         "t": "p",
+         "x": "It’s been useful in an obvious way, because I’ve saved quite a lot of money over the years. But what I value most is the attitude. If something breaks now, my first reaction is to look inside it rather than throw it away. Looking back, I think I learned more about solving problems in that yard than in some of my classes."
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "x": "**Cách phát triển ý:** mỗi gạch đầu dòng của thẻ thành một đoạn ngắn; đoạn cuối trả lời *why* ở hai tầng, lợi ích thực tế rồi đến thái độ sống."
+      },
+      {
+       "t": "p",
+       "x": "**Đáng học:** *pick up* (học được một cách tự nhiên) · *work things out* (tự tìm ra) · *keep trapping my fingers* (*keep* + V-ing diễn tả việc lặp lại) · *look inside it rather than throw it away*."
+      },
+      {
+       "t": "p",
+       "x": "**Nhận xét theo tiêu chí:** mạch kể có mốc thời gian rõ (*At the time, At first, by the end of the summer*) nên người nghe theo dõi dễ dàng. Thì quá khứ đơn được dùng cho câu chuyện, hiện tại hoàn thành cho kết quả kéo dài đến nay."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2.8",
+   "title": "Write a short paragraph",
+   "kind": "Viết đoạn văn",
+   "skill": "writing",
+   "minutes": 15,
+   "level": 4,
+   "ask": "Viết 80–100 từ trả lời câu hỏi dưới đây. Dùng ít nhất BỐN cấu trúc đã luyện ở Unit 2 (although, mệnh đề quan hệ, bị động, if, so that, danh từ hóa…).",
+   "parts": [
+    {
+     "kind": "open",
+     "items": [
+      {
+       "q": "Is it more effective to study alone or in a group?",
+       "rows": 9,
+       "words": [
+        80,
+        100
+       ]
+      }
+     ],
+     "model": [
+      {
+       "t": "model",
+       "title": "Đoạn văn tham khảo (khoảng 100 từ)",
+       "b": [
+        {
+         "t": "p",
+         "x": "Studying in a group is generally more effective than studying alone, provided that the group is small. **Although** working alone allows students to choose their own pace, it also makes it easy to skip the parts **that** they do not understand. In a group, by contrast, each member **is required to** explain ideas aloud, which quickly reveals any gaps in knowledge. A friend of mine, for example, passed her statistics exam only after joining two classmates who questioned her every evening. **If** students **do not** have this kind of support, they may not notice what they have failed to learn until it is too late."
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "x": "**Cách phát triển ý:** câu 1 nêu quan điểm có điều kiện (*provided that*); câu 2 thừa nhận ưu điểm của phía còn lại; câu 3 nêu lý do; câu 4 đưa ví dụ; câu 5 nói hệ quả nếu thiếu."
+      },
+      {
+       "t": "p",
+       "x": "**Tự chấm:** đoạn của bạn có câu chủ đề rõ không? Có ít nhất một lý do và một ví dụ không? Bốn cấu trúc gạch chân có đúng ngữ pháp không?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

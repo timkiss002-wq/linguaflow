@@ -56,7 +56,7 @@ function Lesson({ date }: { date: string }) {
           description="Hôm nay không có ngữ pháp cần lặp lại."
           action={
             <Button asChild variant="outline">
-              <Link to="/grammar">Xem thống kê ngữ pháp</Link>
+              <Link to="/grammar?xem=cau-truc">Xem thống kê ngữ pháp</Link>
             </Button>
           }
         />
@@ -140,7 +140,7 @@ function Result({ day, date }: { day: DayRecord; date: string }) {
           <Link to="/dashboard">Về Hôm nay</Link>
         </Button>
         <Button asChild variant="outline">
-          <Link to="/grammar">Thống kê ngữ pháp</Link>
+          <Link to="/grammar?xem=cau-truc">Thống kê ngữ pháp</Link>
         </Button>
       </div>
     </section>

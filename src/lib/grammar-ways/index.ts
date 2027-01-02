@@ -1,11 +1,11 @@
-import data from '../../../content/daily/grammar-ways.json';
 import sceneData from '../../../content/daily/scenes.json';
 import { nextCard, normalise, type Card } from '@/lib/gapfill';
-import { checkTranslation, topicById } from '@/lib/grammar/drills';
+import { checkTranslation } from '@/lib/grammar/drills';
+import { STRUCTURES, type CardSentence, type ErrorSentence, type StructurePoint } from '@/lib/grammar/structures';
 import { LIGHT_FROM, daysBetween, toDate } from '@/lib/roadmap/plan';
 
 /**
- * The daily grammar lesson (30/12/2026). Every chapter is cut into three small points; each point can be practised in
+ * The daily grammar lesson (30/12/2026). Every structure is cut into three or four small points; each point can be practised in
  * three ways — sentence cards, find the mistake, a conversation in a real situation — and the way changes every day. A point with a mistake comes back
  * the next day, so in another way, until it is answered without a mistake; then after 2, 4, 7, 15 and 30 days.
  */
@@ -32,20 +32,6 @@ export function wayOf(date: string): WayId {
   return WAYS[((n % 3) + 3) % 3]!.id;
 }
 
-export interface CardSentence {
-  vi: string;
-  before: string;
-  answer: string;
-  after: string;
-  wrong: string;
-  also?: string[];
-}
-export interface ErrorSentence {
-  before: string;
-  wrong: string;
-  right: string[];
-  after: string;
-}
 /** One exchange of a conversation: what the other person says, and the learner's answer with one part to choose. */
 export interface Turn {
   point: string;
@@ -91,20 +77,13 @@ export const SCENES = (sceneData as unknown as { scenes: Scene[] }).scenes;
 export const sceneById = (id: string | undefined) => SCENES.find((s) => s.id === id);
 export const answerOf = (t: Turn) => `${t.before}${t.right}${t.after}`;
 
-export interface Point {
-  id: string;
-  name: string;
-  rule: string;
+export interface Point extends StructurePoint {
+  /** id and name of the structure it belongs to */
   topic: string;
-  /** name of the chapter it belongs to */
   chapter: string;
-  cards: CardSentence[];
-  errors: ErrorSentence[];
 }
 
-export const POINTS: Point[] = (data as { topics: { topic: string; points: Omit<Point, 'topic' | 'chapter'>[] }[] }).topics.flatMap((t) =>
-  t.points.map((p) => ({ ...p, topic: t.topic, chapter: topicById(t.topic)?.title_vi ?? t.topic })),
-);
+export const POINTS: Point[] = STRUCTURES.flatMap((s) => s.points.map((p) => ({ ...p, topic: s.id, chapter: s.name })));
 const BY_ID = new Map(POINTS.map((p) => [p.id, p]));
 export const pointById = (id: string) => BY_ID.get(id);
 
@@ -159,7 +138,7 @@ export function itemsOf(d: Pick<DayRecord, 'way' | 'points' | 'visits' | 'scene'
   if (d.way === 'chat')
     return (sceneById(d.scene)?.turns ?? []).flatMap((turn, i): Item[] => {
       const point = BY_ID.get(turn.point);
-      return point && d.points.includes(turn.point) ? [{ key: `${d.scene}|t${i}`, point, way: 'chat', turn }] : [];
+      return point ? [{ key: `${d.scene}|t${i}`, point, way: 'chat', turn }] : [];
     });
   return d.points.flatMap((id): Item[] => {
     const point = BY_ID.get(id);
@@ -185,16 +164,19 @@ export interface PointState {
 
 /** The results of a point on a day, once all its sentences were answered. */
 function resultOf(d: DayRecord, id: string) {
-  const got = itemsOf({ ...d, points: [id] }).map((i) => d.first[i.key]);
+  const got = itemsOf(d).flatMap((i) => (i.point.id === id ? [d.first[i.key]] : []));
   return got.length && got.every((x) => x !== undefined) ? { right: got.filter(Boolean).length, total: got.length } : undefined;
 }
+
+/** The points of a day, as they are called today: the turns of a conversation know theirs, points that no longer exist are left out. */
+const pointsOf = (d: DayRecord) => [...new Set(itemsOf(d).map((i) => i.point.id))];
 
 const sorted = (s: WaysStore) => Object.entries(s.days).sort(([a], [b]) => a.localeCompare(b));
 
 export function pointStates(s: WaysStore): Map<string, PointState> {
   const out = new Map<string, PointState>();
   for (const [date, d] of sorted(s))
-    for (const id of d.points) {
+    for (const id of pointsOf(d)) {
       const r = resultOf(d, id);
       if (!r) continue;
       const old = out.get(id);
@@ -228,7 +210,7 @@ export function wayStats(s: WaysStore): WayStat[] {
   for (const [, d] of sorted(s)) {
     const st = stats.get(d.way)!;
     let any = false;
-    for (const id of d.points) {
+    for (const id of pointsOf(d)) {
       const r = resultOf(d, id);
       if (!r) continue;
       any = true;
@@ -294,7 +276,8 @@ export function choose(s: WaysStore, date: string): { points: string[]; fresh: s
 export function openDay(date: string): DayRecord {
   const s = readWays();
   const have = s.days[date];
-  if (have) return have;
+  // a lesson opened with the points of before 02/01/2027 has nothing left to show: choose again
+  if (have && (!have.points.length || itemsOf(have).length)) return have;
   const { points, fresh, scene } = choose(s, date);
   const states = pointStates(s);
   const day: DayRecord = { way: wayOf(date), points, ...(scene ? { scene } : {}), fresh, first: {}, visits: Object.fromEntries(points.map((id) => [id, states.get(id)?.visits ?? 0])), at: new Date().toISOString() };
@@ -319,7 +302,9 @@ export function lessonDone(date: string, today: string): boolean {
   if (date > today) return false;
   const s = readWays();
   const d = s.days[date];
-  if (d) return isFinished(d);
+  if (d && itemsOf(d).length) return isFinished(d);
+  // its points were replaced on 02/01/2027, so what was asked is not known any more: some answers are enough
+  if (d && date < today) return Object.keys(d.first).length > 0;
   return date === today && choose(s, date).points.length === 0;
 }
 
@@ -334,7 +319,7 @@ export type TypedVerdict = 'right' | 'close' | 'wrong';
  * word is different or misspelled the answer is 'close', which is not counted as a mistake.
  */
 export function checkTyped(c: CardSentence, typed: string): TypedVerdict {
-  const r = checkTranslation({ vi: c.vi, scene: '', hint: '', en: [sentenceOf(c), ...(c.also ?? [])] }, typed);
+  const r = checkTranslation({ en: [sentenceOf(c), ...(c.also ?? [])] }, typed);
   if (r.verdict === 'correct') return 'right';
   const has = (part: string) => ` ${normalise(typed)} `.includes(` ${normalise(part)} `);
   // the known mistake typed out ("am go") is a mistake even when the right word is inside it

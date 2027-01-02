@@ -1,0 +1,847 @@
+{
+ "id": "unit-4",
+ "name": "Unit 4",
+ "title": "Work and Careers",
+ "exercises": [
+  {
+   "id": "4.1",
+   "title": "The precise word",
+   "kind": "Chọn từ đúng",
+   "skill": "vocab",
+   "minutes": 6,
+   "level": 2,
+   "ask": "Chọn từ đúng trong mỗi cặp.",
+   "parts": [
+    {
+     "kind": "choice",
+     "items": [
+      {
+       "n": "1",
+       "q": "After ten years in banking, she changed her ___ completely and became a nurse.",
+       "o": [
+        "career",
+        "work"
+       ],
+       "a": 0,
+       "w": "*Career* là cả chặng đường nghề nghiệp; *work* không dùng với nghĩa “một nghề” ở đây."
+      },
+      {
+       "n": "2",
+       "q": "I can’t meet you at five because I still have a lot of ___ to finish.",
+       "o": [
+        "job",
+        "work"
+       ],
+       "a": 1,
+       "w": "*Work* không đếm được, chỉ khối lượng công việc. Với *job* phải là *a lot of jobs*."
+      },
+      {
+       "n": "3",
+       "q": "The cleaners are paid an hourly ___.",
+       "o": [
+        "wage",
+        "salary"
+       ],
+       "a": 0,
+       "w": "*Wage* tính theo giờ, ngày hoặc tuần; *salary* tính theo tháng hoặc năm."
+      },
+      {
+       "n": "4",
+       "q": "The company has two hundred ___.",
+       "o": [
+        "employers",
+        "employees"
+       ],
+       "a": 1,
+       "w": "*-ee* là người được thuê; *-er* là người thuê."
+      },
+      {
+       "n": "5",
+       "q": "Because of falling sales, forty people were made ___.",
+       "o": [
+        "dismissed",
+        "redundant"
+       ],
+       "a": 1,
+       "w": "*Be made redundant*: mất việc do công ty cắt giảm. *Dismissed* không đi với *made*."
+      },
+      {
+       "n": "6",
+       "q": "He was ___ for sharing confidential files.",
+       "o": [
+        "fired",
+        "resigned"
+       ],
+       "a": 0,
+       "w": "*Resign* là tự xin nghỉ, không dùng ở bị động."
+      },
+      {
+       "n": "7",
+       "q": "Teaching is a respected ___ in many cultures.",
+       "o": [
+        "labour",
+        "profession"
+       ],
+       "a": 1,
+       "w": "Nghề đòi hỏi đào tạo chuyên môn; *labour* là lao động nói chung."
+      },
+      {
+       "n": "8",
+       "q": "The new manager hopes to ___ productivity by ten per cent.",
+       "o": [
+        "raise",
+        "rise"
+       ],
+       "a": 0,
+       "w": "*Raise* có tân ngữ; *rise* không có tân ngữ."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4.2",
+   "title": "What keeps people in a job?",
+   "kind": "Điền từ cho sẵn",
+   "skill": "vocab",
+   "minutes": 7,
+   "level": 3,
+   "ask": "Hoàn thành đoạn văn bằng từ trong khung. Có hai từ thừa.",
+   "parts": [
+    {
+     "kind": "cloze",
+     "bank": [
+      "automation",
+      "balance",
+      "burnout",
+      "flexible",
+      "fulfilling",
+      "livelihood",
+      "prospects",
+      "purpose",
+      "security",
+      "workforce"
+     ],
+     "text": [
+      "When young people first enter the {1}, they are often told to look for two things: a good salary and long-term job {2}. Older colleagues tend to give a longer list. Many say that they stay in a post because it offers {3} hours, which help them to keep a healthy work–life {4}. Others value promotion {5}, especially in the early years. What almost everyone mentions, however, is a sense of {6}: the feeling that the work matters to somebody. Without it, even a well-paid job can lead to {7}, while a modest one that helps other people can be deeply {8}."
+     ],
+     "items": [
+      {
+       "n": "1",
+       "a": [
+        "workforce"
+       ],
+       "w": "*enter the workforce*."
+      },
+      {
+       "n": "2",
+       "a": [
+        "security"
+       ],
+       "w": "*job security*."
+      },
+      {
+       "n": "3",
+       "a": [
+        "flexible"
+       ],
+       "w": "*flexible hours*."
+      },
+      {
+       "n": "4",
+       "a": [
+        "balance"
+       ],
+       "w": "*work–life balance*."
+      },
+      {
+       "n": "5",
+       "a": [
+        "prospects"
+       ],
+       "w": "*promotion prospects*."
+      },
+      {
+       "n": "6",
+       "a": [
+        "purpose"
+       ],
+       "w": "*a sense of purpose*."
+      },
+      {
+       "n": "7",
+       "a": [
+        "burnout"
+       ],
+       "w": "*lead to* + danh từ mang nghĩa xấu."
+      },
+      {
+       "n": "8",
+       "a": [
+        "fulfilling"
+       ],
+       "w": "Sau *deeply* cần tính từ."
+      }
+     ]
+    }
+   ],
+   "after": [
+    {
+     "t": "p",
+     "x": "**Từ thừa:** *livelihood, automation*."
+    }
+   ]
+  },
+  {
+   "id": "4.3",
+   "title": "One mistake each",
+   "kind": "Sửa câu",
+   "skill": "grammar",
+   "minutes": 8,
+   "level": 2,
+   "structures": [
+    "conditional-clauses",
+    "concession",
+    "compound-linkers"
+   ],
+   "ask": "Mỗi câu có MỘT lỗi. Viết lại cả câu cho đúng.",
+   "parts": [
+    {
+     "kind": "write",
+     "fix": true,
+     "items": [
+      {
+       "n": "1",
+       "q": "If people would not need money, many would still work.",
+       "a": [
+        "If people did not need money, many would still work."
+       ],
+       "w": "Không dùng *would* trong mệnh đề *if* giả định."
+      },
+      {
+       "n": "2",
+       "q": "Unless companies do not train their staff, productivity will fall.",
+       "a": [
+        "Unless companies train their staff, productivity will fall.",
+        "If companies do not train their staff, productivity will fall."
+       ],
+       "w": "*Unless* đã mang nghĩa phủ định."
+      },
+      {
+       "n": "3",
+       "q": "Despite the salary is low, many people apply for the job.",
+       "a": [
+        "Although the salary is low, many people apply for the job.",
+        "Despite the low salary, many people apply for the job.",
+        "Even though the salary is low, many people apply for the job.",
+        "Despite the salary being low, many people apply for the job."
+       ],
+       "w": "Sau *despite* không dùng mệnh đề."
+      },
+      {
+       "n": "4",
+       "q": "Although he was tired, but he finished the report.",
+       "a": [
+        "Although he was tired, he finished the report.",
+        "He was tired, but he finished the report."
+       ],
+       "w": "Bỏ *but*."
+      },
+      {
+       "n": "5",
+       "q": "If I was offered the job last year, I would have moved to Da Nang.",
+       "a": [
+        "If I had been offered the job last year, I would have moved to Da Nang."
+       ],
+       "w": "Giả định về quá khứ cần *had* + V3."
+      },
+      {
+       "n": "6",
+       "q": "Many people enjoy their work. Although they complain about it.",
+       "a": [
+        "Many people enjoy their work, although they complain about it.",
+        "Although they complain about it, many people enjoy their work.",
+        "Many people enjoy their work although they complain about it."
+       ],
+       "w": "Mệnh đề *although* phải gắn với mệnh đề chính.",
+       "punct": true
+      },
+      {
+       "n": "7",
+       "q": "She will accept the offer provided that the company will pay for her training.",
+       "a": [
+        "She will accept the offer provided that the company pays for her training."
+       ],
+       "w": "Mệnh đề điều kiện dùng hiện tại đơn, không dùng *will*."
+      },
+      {
+       "n": "8",
+       "q": "He lost his job, however he did not lose hope.",
+       "a": [
+        "He lost his job. However, he did not lose hope.",
+        "He lost his job; however, he did not lose hope.",
+        "He lost his job, but he did not lose hope."
+       ],
+       "w": "*However* không nối hai mệnh đề bằng dấu phẩy. Cũng có thể dùng dấu chấm phẩy trước *however*.",
+       "punct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4.4",
+   "title": "Build the argument",
+   "kind": "Viết lại câu",
+   "skill": "grammar",
+   "minutes": 10,
+   "level": 3,
+   "structures": [
+    "concession",
+    "conditional-clauses"
+   ],
+   "ask": "Viết mỗi cặp ý thành MỘT câu, dùng từ cho sẵn.",
+   "parts": [
+    {
+     "kind": "write",
+     "items": [
+      {
+       "n": "1",
+       "q": "The job is badly paid, but it gives her a sense of purpose.",
+       "use": "DESPITE",
+       "a": [
+        "Despite being badly paid, the job gives her a sense of purpose.",
+        "Despite the low pay, the job gives her a sense of purpose.",
+        "The job gives her a sense of purpose despite being badly paid.",
+        "The job gives her a sense of purpose despite the low pay."
+       ],
+       "w": "*Despite* + V-ing hoặc danh từ. Chủ ngữ ngầm của *being* phải là *the job*."
+      },
+      {
+       "n": "2",
+       "q": "People need money, so they accept dull jobs.",
+       "use": "IF … WOULD NOT",
+       "a": [
+        "If people did not need money, they would not accept dull jobs."
+       ],
+       "w": "Giả định trái với hiện tại: *if* + quá khứ đơn, *would not* + V."
+      },
+      {
+       "n": "3",
+       "q": "Some people enjoy early retirement. Others feel lost without a routine.",
+       "use": "WHILE",
+       "a": [
+        "While some people enjoy early retirement, others feel lost without a routine.",
+        "Some people enjoy early retirement, while others feel lost without a routine."
+       ],
+       "w": "*While* đặt hai nhóm đối lập vào một câu."
+      },
+      {
+       "n": "4",
+       "q": "Robots can do many routine tasks. They cannot replace human judgement.",
+       "use": "ALTHOUGH",
+       "a": [
+        "Although robots can do many routine tasks, they cannot replace human judgement.",
+        "Although robots can do many routine tasks, they cannot replace human judgment.",
+        "Robots cannot replace human judgement, although they can do many routine tasks."
+       ],
+       "w": "*Although* + mệnh đề, không thêm *but*."
+      },
+      {
+       "n": "5",
+       "q": "You can work from home, but you must attend the weekly meeting.",
+       "use": "AS LONG AS",
+       "a": [
+        "You can work from home as long as you attend the weekly meeting.",
+        "As long as you attend the weekly meeting, you can work from home."
+       ],
+       "w": "*As long as* = miễn là, đi với hiện tại đơn."
+      },
+      {
+       "n": "6",
+       "q": "The firm did not listen to its staff, and many of them left.",
+       "use": "IF … HAD",
+       "a": [
+        "If the firm had listened to its staff, fewer of them would have left.",
+        "If the firm had listened to its staff, many of them would not have left.",
+        "If the firm had listened to its staff, they would not have left."
+       ],
+       "w": "Giả định trái với quá khứ: *if* + *had* + V3, *would have* + V3."
+      }
+     ]
+    }
+   ],
+   "after": [
+    {
+     "t": "p",
+     "x": "**Lỗi thường gặp:** ở câu 1, chủ ngữ ngầm của *being* phải trùng với chủ ngữ chính. *Despite being badly paid, she loves the job* nghĩa là cô ấy được trả lương thấp, vẫn hợp lý; nhưng *Despite being badly paid, the weather was nice* thì sai."
+    }
+   ]
+  },
+  {
+   "id": "4.5",
+   "title": "Read the question, not just the topic",
+   "kind": "Đọc đề Task 2",
+   "skill": "writing",
+   "minutes": 10,
+   "level": 2,
+   "ask": "Đọc kỹ từng đề: chọn dạng đề, rồi ghi những từ giới hạn phạm vi và những gì bài viết bắt buộc phải có.",
+   "parts": [
+    {
+     "kind": "choice",
+     "ask": "1. Dạng đề nào?",
+     "items": [
+      {
+       "n": "A",
+       "q": "Some employers now allow staff to work from anywhere in the world. Do the advantages of this outweigh the disadvantages?",
+       "o": [
+        "Opinion",
+        "Discussion",
+        "Advantages / Disadvantages",
+        "Two-part question"
+       ],
+       "a": 2,
+       "w": "Câu hỏi *Do the advantages outweigh the disadvantages?*"
+      },
+      {
+       "n": "B",
+       "q": "In many countries, people are changing careers more often than in the past. Why is this happening? Is it a positive or negative development?",
+       "o": [
+        "Opinion",
+        "Discussion",
+        "Advantages / Disadvantages",
+        "Two-part question"
+       ],
+       "a": 3,
+       "w": "Có hai câu hỏi riêng: *Why is this happening?* và *Is it a positive or negative development?*"
+      },
+      {
+       "n": "C",
+       "q": "Some people think that job interviews are the best way to choose new staff, while others prefer practical tests. Discuss both these views and give your own opinion.",
+       "o": [
+        "Opinion",
+        "Discussion",
+        "Advantages / Disadvantages",
+        "Two-part question"
+       ],
+       "a": 1,
+       "w": "*Discuss both these views and give your own opinion.*"
+      },
+      {
+       "n": "D",
+       "q": "All young people should do a period of unpaid work in their community before starting a career. To what extent do you agree or disagree?",
+       "o": [
+        "Opinion",
+        "Discussion",
+        "Advantages / Disadvantages",
+        "Two-part question"
+       ],
+       "a": 0,
+       "w": "*To what extent do you agree or disagree?*"
+      }
+     ]
+    },
+    {
+     "kind": "open",
+     "ask": "2. Từ giới hạn phạm vi và những gì bài viết phải có",
+     "items": [
+      {
+       "n": "A",
+       "q": "Đề A",
+       "rows": 2
+      },
+      {
+       "n": "B",
+       "q": "Đề B",
+       "rows": 2
+      },
+      {
+       "n": "C",
+       "q": "Đề C",
+       "rows": 2
+      },
+      {
+       "n": "D",
+       "q": "Đề D",
+       "rows": 2
+      }
+     ],
+     "model": [
+      {
+       "t": "table",
+       "head": [
+        "",
+        "Dạng đề",
+        "Từ giới hạn phạm vi",
+        "Bài viết phải có"
+       ],
+       "rows": [
+        [
+         "**A**",
+         "Advantages / Disadvantages",
+         "*some employers; from anywhere in the world*",
+         "Cả hai mặt và kết luận mặt nào nặng hơn"
+        ],
+        [
+         "**B**",
+         "Two-part question",
+         "*in many countries; more often than in the past*",
+         "Nguyên nhân **và** đánh giá tích cực hay tiêu cực"
+        ],
+        [
+         "**C**",
+         "Discussion",
+         "*best way; to choose new staff*",
+         "Quan điểm về phỏng vấn, quan điểm về bài kiểm tra thực hành, ý kiến của bạn"
+        ],
+        [
+         "**D**",
+         "Opinion",
+         "*all; unpaid; before starting a career*",
+         "Mức độ đồng ý, được bảo vệ xuyên suốt bài"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "x": "**Lỗi thường gặp:** với đề A, chỉ liệt kê ưu và nhược điểm mà quên trả lời *outweigh*. Với đề D, viết chung về ích lợi của tình nguyện mà không bàn đến *all* (bắt buộc với mọi người)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4.6",
+   "title": "Strong or weak main idea?",
+   "kind": "Ý chính mạnh hay yếu",
+   "skill": "writing",
+   "minutes": 10,
+   "level": 3,
+   "ask": "Đọc đề rồi chọn: ý chính này mạnh hay yếu? Ý yếu thì yếu ở đâu?",
+   "intro": [
+    {
+     "t": "note",
+     "b": [
+      {
+       "t": "p",
+       "x": "*Companies should give employees one paid day a month for volunteering. To what extent do you agree or disagree?*"
+      }
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "kind": "choice",
+     "items": [
+      {
+       "n": "1",
+       "q": "Volunteering is very good for society.",
+       "o": [
+        "Mạnh (Strong)",
+        "Yếu (Weak)"
+       ],
+       "a": 1,
+       "w": "Quá chung và không nhắc đến công ty hay nhân viên."
+      },
+      {
+       "n": "2",
+       "q": "Staff who volunteer together tend to cooperate better at work.",
+       "o": [
+        "Mạnh (Strong)",
+        "Yếu (Weak)"
+       ],
+       "a": 0,
+       "w": "Nhận định cụ thể, giải thích và chứng minh được, gắn với lợi ích của công ty."
+      },
+      {
+       "n": "3",
+       "q": "In my company, we planted trees last year.",
+       "o": [
+        "Mạnh (Strong)",
+        "Yếu (Weak)"
+       ],
+       "a": 1,
+       "w": "Là ví dụ. Cần một nhận định đứng trước nó."
+      },
+      {
+       "n": "4",
+       "q": "Many small firms cannot afford to lose a day a month.",
+       "o": [
+        "Mạnh (Strong)",
+        "Yếu (Weak)"
+       ],
+       "a": 0,
+       "w": "Lý do phản đối cụ thể, giới hạn rõ ở công ty nhỏ."
+      },
+      {
+       "n": "5",
+       "q": "There are both advantages and disadvantages to this idea.",
+       "o": [
+        "Mạnh (Strong)",
+        "Yếu (Weak)"
+       ],
+       "a": 1,
+       "w": "Không có lập trường, áp dụng được cho mọi đề."
+      },
+      {
+       "n": "6",
+       "q": "If companies do this, all employees will become happy people.",
+       "o": [
+        "Mạnh (Strong)",
+        "Yếu (Weak)"
+       ],
+       "a": 1,
+       "w": "Khẳng định quá mức (*all, will become happy*) nên dễ bị bác bỏ. Sửa: *Regular volunteering may improve the morale of staff who do repetitive work.*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4.7",
+   "title": "Paraphrase the main ideas",
+   "kind": "Paraphrase ý chính",
+   "skill": "paraphrase",
+   "minutes": 10,
+   "level": 3,
+   "own": true,
+   "ask": "Viết lại từng ý chính bằng lời của bạn.",
+   "intro": [
+    {
+     "t": "note",
+     "b": [
+      {
+       "t": "p",
+       "x": "**Đề bài.** If people were to choose between not working at all and working most of the time, they would always favour the option of not working. To what degree do you support or oppose this idea? **Lập trường của bài viết:** không đồng ý một phần."
+      }
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "kind": "open",
+     "items": [
+      {
+       "q": "**Body 1 (disagree).** Many people still choose to work because employment provides both financial security and a sense of personal value.",
+       "rows": 3
+      },
+      {
+       "q": "**Body 2 (agree).** Some people would rather not work at all if their financial needs were already met, so that they could spend more time on personal interests.",
+       "rows": 3
+      }
+     ],
+     "model": [
+      {
+       "t": "h",
+       "x": "Body 1"
+      },
+      {
+       "t": "model",
+       "b": [
+        {
+         "t": "p",
+         "x": "A large number of individuals continue working since jobs offer a stable income and give them a sense of self-worth."
+        }
+       ]
+      },
+      {
+       "t": "ul",
+       "x": [
+        "**Kỹ thuật:** đồng nghĩa theo cụm (*financial security* → *a stable income*; *a sense of personal value* → *a sense of self-worth*); đổi liên từ (*because* → *since*); đổi chủ ngữ của mệnh đề phụ (*employment* → *jobs*)."
+       ]
+      },
+      {
+       "t": "h",
+       "x": "Body 2"
+      },
+      {
+       "t": "model",
+       "b": [
+        {
+         "t": "p",
+         "x": "For individuals with adequate financial resources, opting out of the workforce allows them to pursue personal passions and invest in meaningful life experiences."
+        }
+       ]
+      },
+      {
+       "t": "ul",
+       "x": [
+        "**Kỹ thuật:** đổi mệnh đề *if* thành cụm danh từ (*with adequate financial resources*); đổi *not work at all* thành *opting out of the workforce*.",
+        "**Điểm cần cân nhắc:** câu gốc nói một số người **muốn** không làm việc; bản này nói nghỉ việc **cho phép** họ làm gì. Nghĩa đã dịch từ “lựa chọn” sang “lợi ích”.",
+        "**Phương án giữ sát nghĩa hơn:** *If money were no longer a concern, some people would choose to leave employment altogether and devote their time to their own interests.*"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4.8",
+   "title": "Plan the essay and write the body",
+   "kind": "Viết thân bài Task 2",
+   "skill": "writing",
+   "minutes": 35,
+   "level": 4,
+   "ask": "Dùng đề và hai ý chính của Bài 4.7. Lập dàn ý PEEL, rồi viết HAI đoạn thân bài, mỗi đoạn 80–100 từ.",
+   "intro": [
+    {
+     "t": "note",
+     "b": [
+      {
+       "t": "p",
+       "x": "**Đề bài.** If people were to choose between not working at all and working most of the time, they would always favour the option of not working. To what degree do you support or oppose this idea? **Lập trường của bài viết:** không đồng ý một phần."
+      }
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "kind": "open",
+     "items": [
+      {
+       "q": "Dàn ý: Point, Explanation, Example, Link cho từng đoạn",
+       "rows": 5
+      },
+      {
+       "q": "Body 1 (disagree)",
+       "rows": 7,
+       "words": [
+        80,
+        100
+       ]
+      },
+      {
+       "q": "Body 2 (agree)",
+       "rows": 7,
+       "words": [
+        80,
+        100
+       ]
+      }
+     ],
+     "model": [
+      {
+       "t": "model",
+       "title": "Bài viết tham khảo đầy đủ (khoảng 290 từ)",
+       "b": [
+        {
+         "t": "p",
+         "x": "It is sometimes claimed that anyone given the choice between a life without work and a life dominated by it would choose the former. Although I accept that some people would happily stop working if money were not a concern, I do not believe that this is true of everyone, because employment offers far more than a salary."
+        },
+        {
+         "t": "p",
+         "x": "Many people would continue to work because a job gives them both financial security and a sense of personal value. A regular income allows them to plan ahead, support their families and cope with unexpected costs, while the work itself shows that they are useful to others. This helps to explain why some nurses, teachers and shopkeepers carry on well past retirement age, even when they could live on their savings. For them, long hours are tiring, but having nothing to do would be worse."
+        },
+        {
+         "t": "p",
+         "x": "On the other hand, there are certainly people who would rather not work at all if their financial needs were already met. This is particularly true of those whose jobs are repetitive or physically exhausting, and who have little energy left for anything else at the end of the day. Free from the need to earn, they could devote their time to music, travel or raising their children, activities that many people find more rewarding than paid employment. Someone who has spent twenty years on a production line, for instance, may see no reason to miss it."
+        },
+        {
+         "t": "p",
+         "x": "In conclusion, while the idea of never working is attractive to some, particularly those in unrewarding jobs, it is wrong to assume that everybody would choose it. Work provides security and purpose as well as money, and for a large number of people these are reasons enough to keep going."
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "x": "**Cách phát triển ý (PEEL của Body 1):** *Point:* công việc cho an toàn tài chính và giá trị bản thân. *Explanation:* thu nhập đều giúp lên kế hoạch; công việc cho thấy mình có ích. *Example:* y tá, giáo viên, chủ cửa hàng làm tiếp sau tuổi nghỉ hưu. *Link:* không có gì để làm còn tệ hơn."
+      },
+      {
+       "t": "p",
+       "x": "**Đáng học:** *the former* (vế thứ nhất) · *dominated by* · *carry on well past retirement age* · *this is particularly true of* · *reasons enough to* + V."
+      },
+      {
+       "t": "p",
+       "x": "**Nhận xét theo tiêu chí**"
+      },
+      {
+       "t": "ul",
+       "x": [
+        "**Task Response:** trả lời *to what degree* bằng lập trường đồng ý một phần; bác bỏ trực tiếp từ *always* của đề.",
+        "**Coherence and Cohesion:** mỗi đoạn một ý; *For them, This is particularly true of* nối câu tự nhiên, không lạm dụng từ nối.",
+        "**Lexical Resource:** cụm từ chính xác, có paraphrase (*financial needs were already met* → *free from the need to earn*).",
+        "**Grammatical Range and Accuracy:** câu giả định (*if money were not a concern*), nhượng bộ (*although, while*), mệnh đề quan hệ."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4.9",
+   "title": "Speaking Part 3: work and working life",
+   "kind": "Speaking Part 3",
+   "skill": "speaking",
+   "minutes": 12,
+   "level": 3,
+   "structures": [
+    "concession",
+    "conditional-clauses"
+   ],
+   "ask": "Trả lời mỗi câu bằng ba, bốn câu nói. Dùng cấu trúc trong gợi ý ít nhất một lần.",
+   "parts": [
+    {
+     "kind": "open",
+     "items": [
+      {
+       "n": "1",
+       "q": "Is a high salary more important than job satisfaction?",
+       "hint": "Dùng: although / while",
+       "rows": 3
+      },
+      {
+       "n": "2",
+       "q": "Would people be happier if they worked four days a week?",
+       "hint": "Dùng: if + quá khứ đơn, would",
+       "rows": 3
+      },
+      {
+       "n": "3",
+       "q": "Should young people be encouraged to change jobs often?",
+       "hint": "Dùng: provided that / as long as",
+       "rows": 3
+      },
+      {
+       "n": "4",
+       "q": "Will machines replace most human workers?",
+       "hint": "Dùng: despite / even though",
+       "rows": 3
+      }
+     ],
+     "model": [
+      {
+       "t": "model",
+       "title": "Câu trả lời tham khảo",
+       "b": [
+        {
+         "t": "p",
+         "x": "**1.** I’d say satisfaction matters more in the long run. **Although** nobody can ignore the rent, a good salary stops feeling special after a few months, whereas dull work is dull every single day. That said, it’s easier to follow your heart once your basic needs are covered."
+        },
+        {
+         "t": "p",
+         "x": "**2.** Many of them probably would. **If people had** a free day during the week, they **could** deal with appointments and rest properly at the weekend. The risk is that some of them **would** simply squeeze five days’ work into four and end up more exhausted."
+        },
+        {
+         "t": "p",
+         "x": "**3.** Yes, **provided that** they stay long enough to learn something. A few years in two or three different companies can show you what you’re good at. Moving every six months, on the other hand, makes employers wonder whether you ever finish anything."
+        },
+        {
+         "t": "p",
+         "x": "**4.** Not most of them, I think. **Even though** machines are already better at routine tasks, they still struggle with anything that depends on trust, like calming an anxious patient or settling an argument between colleagues. I expect jobs to change rather than disappear."
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "x": "**Cách phát triển ý:** mỗi câu trả lời nêu quan điểm, giải thích, rồi thêm một giới hạn (*That said, The risk is that, on the other hand*). Cách này cho thấy bạn nhìn vấn đề từ nhiều phía, đúng yêu cầu của Part 3."
+      },
+      {
+       "t": "p",
+       "x": "**Đáng học:** *in the long run · once your basic needs are covered · squeeze … into … · struggle with · settle an argument*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

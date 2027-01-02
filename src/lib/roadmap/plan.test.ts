@@ -1,10 +1,8 @@
 import { describe, expect, it } from 'vitest';
-import { TOPICS } from '@/lib/grammar/drills';
 import { GUIDED_PROMPTS, GUIDED_TYPES } from '@/lib/writing/guided';
 import { SKILLS } from '@/lib/ielts/skills';
 import writingTasks from '../../../content/writing-tasks.json';
-import { GRAMMAR_CHAPTERS } from '@/lib/path';
-import { ALL_WORDS, CHAPTERS_FROM, DAYS, FRESH_START, GRAMMAR_SEQUENCE, LIGHT_FROM, LISTEN_FROM, LIGHT_WORDS_PER_DAY, NEW_WORDS, NEW_WORDS_PER_DAY, START, TARGET, WEEKS, addDays, daysBetween, wordsOf } from './plan';
+import { ALL_WORDS, CHAPTERS_FROM, DAYS, FRESH_START, LIGHT_FROM, LISTEN_FROM, LIGHT_WORDS_PER_DAY, NEW_WORDS, NEW_WORDS_PER_DAY, START, TARGET, WEEKS, addDays, daysBetween, wordsOf } from './plan';
 
 describe('learning path', () => {
   it('covers every day from 14/11/2026 to 15/04/2027, in order', () => {
@@ -19,17 +17,12 @@ describe('learning path', () => {
     for (const w of WEEKS.slice(1)) expect(new Date(`${w.start}T00:00:00`).getDay(), w.start).toBe(1);
   });
 
-  it('teaches every grammar topic of phase 1 exactly once, each one existing with a quiz', () => {
-    expect(GRAMMAR_SEQUENCE).toHaveLength(16);
-    expect(new Set(GRAMMAR_SEQUENCE).size).toBe(16);
-    for (const id of GRAMMAR_SEQUENCE) {
-      const t = TOPICS.find((x) => x.id === id);
-      expect(t, id).toBeDefined();
-      expect(t!.quiz?.length, id).toBe(6);
-      // from 12/12 lessons are chapters passed by a test, not days of the calendar
-      expect(GRAMMAR_CHAPTERS.filter((c) => c.topic === id), id).toHaveLength(1);
-      expect(DAYS.filter((d) => d.date >= CHAPTERS_FROM).flatMap((d) => d.tasks).filter((x) => x.kind === 'grammar-learn' && x.topic === id), id).toHaveLength(0);
-    }
+  it('keeps the old grammar tasks for their ticks, but they open nothing: those exercises were deleted on 02/01/2027', () => {
+    const old = DAYS.flatMap((d) => d.tasks).filter((t) => ['grammar-learn', 'grammar-drill', 'grammar-fix', 'grammar-svo', 'grammar-mcq'].includes(t.kind));
+    expect(old.length).toBeGreaterThan(50);
+    for (const t of old) expect(t.href, t.id).toBeUndefined();
+    // from 12/12 lessons are chapters passed by a test, not days of the calendar
+    expect(DAYS.filter((d) => d.date >= CHAPTERS_FROM).flatMap((d) => d.tasks).filter((t) => t.kind === 'grammar-learn')).toHaveLength(0);
   });
 
   it('schedules every word still to learn once, in the order of the sheet, and stops new words before the mock tests', () => {
@@ -102,7 +95,6 @@ describe('learning path', () => {
       if (path!.startsWith('/writing/new/')) expect(tasks.has(path!.slice('/writing/new/'.length)), t.href).toBe(true);
       const skill = new URLSearchParams(query).get('skill');
       if (skill) expect(skills.has(skill), t.href).toBe(true);
-      if (path!.startsWith('/grammar/')) expect(TOPICS.some((x) => x.id === path!.slice(9)), t.href).toBe(true);
     }
   });
 

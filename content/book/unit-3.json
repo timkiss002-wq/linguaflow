@@ -1,0 +1,720 @@
+{
+ "id": "unit-3",
+ "name": "Unit 3",
+ "title": "Health and Lifestyle",
+ "exercises": [
+  {
+   "id": "3.1",
+   "title": "Natural or not?",
+   "kind": "Cụm từ tự nhiên",
+   "skill": "vocab",
+   "minutes": 7,
+   "level": 2,
+   "ask": "Chọn cụm thay được cho phần gạch chân, tự nhiên và đúng ngữ pháp.",
+   "parts": [
+    {
+     "kind": "choice",
+     "items": [
+      {
+       "n": "1",
+       "q": "Sugary drinks <u>are bad for</u> children’s teeth.",
+       "o": [
+        "are harmful with",
+        "are harmful to",
+        "do harmful for"
+       ],
+       "a": 1,
+       "w": "*Harmful* đi với *to*; *do harm to* mới là cụm với *do*."
+      },
+      {
+       "n": "2",
+       "q": "Governments should <u>do something about</u> childhood obesity.",
+       "o": [
+        "tackle",
+        "solve with",
+        "battle on"
+       ],
+       "a": 0,
+       "w": "*Tackle obesity* là cụm quen thuộc; *solve* đi trực tiếp với *a problem*, không có *with*."
+      },
+      {
+       "n": "3",
+       "q": "Office workers often <u>spend most of the day sitting</u>.",
+       "o": [
+        "do a sedentary living",
+        "make a sitting life",
+        "have a sedentary lifestyle"
+       ],
+       "a": 2,
+       "w": "Cũng có thể nói *lead a sedentary lifestyle*."
+      },
+      {
+       "n": "4",
+       "q": "Stress <u>makes people more likely to get</u> infections.",
+       "o": [
+        "makes people vulnerable to",
+        "makes people weak with",
+        "lets people easy for"
+       ],
+       "a": 0,
+       "w": "*Vulnerable to* + danh từ."
+      },
+      {
+       "n": "5",
+       "q": "The campaign <u>greatly changed</u> smoking rates.",
+       "o": [
+        "did a major effect to",
+        "took a strong influence in",
+        "had a major impact on"
+       ],
+       "a": 2,
+       "w": "*Have an impact on*; không dùng *do* hoặc *take*."
+      },
+      {
+       "n": "6",
+       "q": "People <u>are living longer than before</u>.",
+       "o": [
+        "The age of people is increasing.",
+        "Life expectancy is rising.",
+        "Long life is growing up."
+       ],
+       "a": 1,
+       "w": "*Age* là tuổi của một người, không phải tuổi thọ trung bình."
+      },
+      {
+       "n": "7",
+       "q": "Doctors advise eating sweets <u>only now and then, in small amounts</u>.",
+       "o": [
+        "in moderation",
+        "with moderate",
+        "by moderation"
+       ],
+       "a": 0,
+       "w": "Cụm trạng ngữ cố định."
+      },
+      {
+       "n": "8",
+       "q": "Clean water <u>stops diseases from spreading</u>.",
+       "o": [
+        "prevents diseases to spread",
+        "avoids diseases to spread",
+        "prevents the spread of disease"
+       ],
+       "a": 2,
+       "w": "*Prevent sth from* + V-ing, không dùng *to*. *Avoid* + V-ing nghĩa là tự tránh làm gì."
+      }
+     ]
+    }
+   ],
+   "after": [
+    {
+     "t": "p",
+     "x": "**Lỗi thường gặp:** học từ đồng nghĩa mà không học giới từ đi kèm. Ghi cả cụm vào sổ: *harmful to, vulnerable to, an impact on, prevent … from*."
+    }
+   ]
+  },
+  {
+   "id": "3.2",
+   "title": "Change the word class",
+   "kind": "Đổi từ loại",
+   "skill": "paraphrase",
+   "minutes": 10,
+   "level": 3,
+   "structures": [
+    "word-forms"
+   ],
+   "ask": "Viết lại câu, dùng từ cho sẵn và không đổi dạng của từ đó.",
+   "parts": [
+    {
+     "kind": "write",
+     "items": [
+      {
+       "n": "1",
+       "q": "People eat more sugar than they did twenty years ago.",
+       "use": "CONSUMPTION",
+       "a": [
+        "The consumption of sugar is higher than it was twenty years ago.",
+        "Sugar consumption has risen over the past twenty years.",
+        "Sugar consumption is higher than it was twenty years ago.",
+        "The consumption of sugar has risen over the past twenty years.",
+        "Sugar consumption has increased over the past twenty years."
+       ],
+       "w": "*Eat* (động từ) → *consumption* (danh từ)."
+      },
+      {
+       "n": "2",
+       "q": "The new road made the air in the city dirtier.",
+       "use": "POLLUTION",
+       "a": [
+        "The new road increased air pollution in the city.",
+        "The new road has increased air pollution in the city.",
+        "The new road caused more air pollution in the city."
+       ],
+       "w": "*Make the air dirtier* → *increase air pollution*."
+      },
+      {
+       "n": "3",
+       "q": "Children who sleep well concentrate better at school.",
+       "use": "CONCENTRATION",
+       "a": [
+        "Good sleep improves children’s concentration at school.",
+        "Sleeping well improves children’s concentration at school.",
+        "Good sleep improves concentration at school."
+       ],
+       "w": "*Sleep well* → *good sleep*; *concentrate* → *concentration*."
+      },
+      {
+       "n": "4",
+       "q": "It is important to diagnose the disease early.",
+       "use": "DIAGNOSIS",
+       "a": [
+        "Early diagnosis of the disease is important.",
+        "It is important to make an early diagnosis of the disease.",
+        "An early diagnosis of the disease is important."
+       ],
+       "w": "*Diagnose early* → *early diagnosis*: trạng từ thành tính từ."
+      },
+      {
+       "n": "5",
+       "q": "Fewer young people smoke now than in the past.",
+       "use": "DECLINE",
+       "a": [
+        "There has been a decline in the number of young people who smoke.",
+        "There has been a decline in smoking among young people.",
+        "There has been a decline in the number of young smokers."
+       ],
+       "w": "*Fewer … than in the past* → *there has been a decline in*."
+      },
+      {
+       "n": "6",
+       "q": "If people know more about nutrition, they make better choices.",
+       "use": "KNOWLEDGE",
+       "a": [
+        "Better knowledge of nutrition helps people to make better choices.",
+        "Better knowledge of nutrition helps people make better choices.",
+        "More knowledge of nutrition helps people to make better choices."
+       ],
+       "w": "*Know more about* → *better knowledge of*."
+      }
+     ]
+    }
+   ],
+   "after": [
+    {
+     "t": "p",
+     "x": "**Cấu trúc đáng nhớ:** khi động từ trở thành danh từ, trạng từ trở thành tính từ (*sleep **well*** → ***good** sleep*; *diagnose **early*** → ***early** diagnosis*)."
+    }
+   ]
+  },
+  {
+   "id": "3.3",
+   "title": "From active to passive",
+   "kind": "Chủ động sang bị động",
+   "skill": "grammar",
+   "minutes": 10,
+   "level": 2,
+   "structures": [
+    "passive-voice",
+    "dummy-subject"
+   ],
+   "ask": "Hoàn thành câu thứ hai sao cho cùng nghĩa với câu thứ nhất.",
+   "parts": [
+    {
+     "kind": "write",
+     "items": [
+      {
+       "n": "1",
+       "q": "The city should build more public swimming pools.",
+       "start": "More public swimming pools",
+       "a": [
+        "More public swimming pools should be built by the city.",
+        "More public swimming pools should be built.",
+        "More public swimming pools should be built in the city."
+       ],
+       "w": "*Should build* → *should be built*."
+      },
+      {
+       "n": "2",
+       "q": "Doctors have developed a new treatment for migraine.",
+       "start": "A new treatment for migraine",
+       "a": [
+        "A new treatment for migraine has been developed by doctors.",
+        "A new treatment for migraine has been developed."
+       ],
+       "w": "*Have developed* → *has been developed* theo chủ ngữ số ít."
+      },
+      {
+       "n": "3",
+       "q": "Staff test the water in the pool every morning.",
+       "start": "The water in the pool",
+       "a": [
+        "The water in the pool is tested by staff every morning.",
+        "The water in the pool is tested every morning by staff.",
+        "The water in the pool is tested every morning."
+       ],
+       "w": "*Test* → *is tested*: *the water* không đếm được."
+      },
+      {
+       "n": "4",
+       "q": "Many people think that green tea improves concentration.",
+       "start": "It",
+       "a": [
+        "It is widely thought that green tea improves concentration.",
+        "It is thought that green tea improves concentration.",
+        "It is believed that green tea improves concentration.",
+        "It is widely believed that green tea improves concentration."
+       ],
+       "w": "*Many people think* → *it is widely thought that*."
+      },
+      {
+       "n": "5",
+       "q": "Many people think that green tea improves concentration.",
+       "start": "Green tea",
+       "a": [
+        "Green tea is widely thought to improve concentration.",
+        "Green tea is thought to improve concentration.",
+        "Green tea is believed to improve concentration.",
+        "Green tea is widely believed to improve concentration."
+       ],
+       "w": "S + *is thought* + *to* V."
+      },
+      {
+       "n": "6",
+       "q": "Experts expect that the number of patients will double.",
+       "start": "The number of patients",
+       "a": [
+        "The number of patients is expected to double."
+       ],
+       "w": "Chủ ngữ *the number* số ít: *is expected to* + V."
+      },
+      {
+       "n": "7",
+       "q": "Investigators believe that the infection came from contaminated food.",
+       "start": "The infection",
+       "a": [
+        "The infection is believed to have come from contaminated food."
+       ],
+       "w": "Việc nhiễm bệnh xảy ra trước lúc điều tra: *to have* + V3."
+      },
+      {
+       "n": "8",
+       "q": "Nobody has explained the results yet.",
+       "start": "The results",
+       "a": [
+        "The results have not been explained yet.",
+        "The results have not yet been explained."
+       ],
+       "w": "*Nobody has* → *have not been* + V3."
+      }
+     ]
+    }
+   ],
+   "after": [
+    {
+     "t": "p",
+     "x": "**Lỗi thường gặp:** câu 6 viết *are expected* (chủ ngữ là *the number*, số ít); câu 7 quên *to have* + V3 dù việc nhiễm bệnh xảy ra trước lúc điều tra; câu 8 viết *haven’t explained*, thiếu *been*."
+    }
+   ]
+  },
+  {
+   "id": "3.4",
+   "title": "Judge the paraphrase",
+   "kind": "Chấm câu paraphrase",
+   "skill": "paraphrase",
+   "minutes": 10,
+   "level": 3,
+   "ask": "Chọn câu giữ đúng nghĩa của câu gốc. Tự nói xem hai câu kia sai ở đâu rồi so với đáp án.",
+   "parts": [
+    {
+     "kind": "choice",
+     "stack": true,
+     "items": [
+      {
+       "n": "1",
+       "q": "*Some doctors recommend that adults walk for at least thirty minutes a day.*",
+       "o": [
+        "Doctors say that adults must walk for thirty minutes a day.",
+        "Certain doctors advise adults to do a minimum of half an hour’s walking daily.",
+        "Some doctors recommend walking for no more than thirty minutes a day."
+       ],
+       "a": 1,
+       "w": "A: mất *some*, *recommend* thành *must*, mất *at least*. C: *no more than* ngược với *at least*."
+      },
+      {
+       "n": "2",
+       "q": "*Lack of sleep can increase the risk of heart disease.*",
+       "o": [
+        "People who sleep badly will develop heart disease.",
+        "Heart disease can cause a lack of sleep.",
+        "Insufficient sleep may make heart disease more likely."
+       ],
+       "a": 2,
+       "w": "A: *can* thành *will*. B: đảo ngược nguyên nhân và kết quả."
+      },
+      {
+       "n": "3",
+       "q": "*Few schools offer cooking lessons, although most parents would welcome them.*",
+       "o": [
+        "Cooking lessons are available in only a small number of schools, even though the majority of parents are in favour of them.",
+        "A few schools offer cooking lessons because most parents welcome them.",
+        "Most parents welcome schools that do not offer cooking lessons."
+       ],
+       "a": 0,
+       "w": "B: *few* (rất ít, hầu như không) thành *a few* (một vài); quan hệ đối lập thành nguyên nhân. C: nội dung bị bóp méo."
+      },
+      {
+       "n": "4",
+       "q": "*Health campaigns are more effective when they involve local communities.*",
+       "o": [
+        "Health campaigns are effective only if local communities are involved.",
+        "Involving local communities makes health campaigns more successful.",
+        "Local communities are more effective than health campaigns."
+       ],
+       "a": 1,
+       "w": "A: thêm *only if*, biến “hiệu quả hơn” thành điều kiện bắt buộc. C: so sánh sai đối tượng."
+      }
+     ]
+    }
+   ],
+   "after": [
+    {
+     "t": "p",
+     "x": "**Liên hệ với Reading:** các câu FALSE trong đề IELTS thường được tạo ra đúng theo những cách trên: đổi mức độ, đảo nhân quả, thay *few* bằng *a few*."
+    }
+   ]
+  },
+  {
+   "id": "3.5",
+   "title": "Paraphrase four exam prompts",
+   "kind": "Paraphrase đề bài",
+   "skill": "paraphrase",
+   "minutes": 20,
+   "level": 3,
+   "own": true,
+   "ask": "Viết lại từng đề bằng lời của bạn. Mỗi đề dùng ít nhất HAI cách: đổi từ đồng nghĩa theo cụm, đổi từ loại, đổi cấu trúc câu, đổi chủ ngữ.",
+   "parts": [
+    {
+     "kind": "open",
+     "items": [
+      {
+       "n": "1",
+       "q": "**Health.** Some people think that governments should focus on reducing environmental pollution and housing problems to help people to prevent illness and disease. To what extent do you agree or disagree?",
+       "rows": 3
+      },
+      {
+       "n": "2",
+       "q": "**Education.** Group or team activities can teach more important skills for life than those activities which are done alone. Do you agree or disagree?",
+       "rows": 3
+      },
+      {
+       "n": "3",
+       "q": "**Environment.** Some people say that what people do to protect the environment cannot make a difference. Others say that individuals can help to protect the environment. Discuss both these views and give your own opinion.",
+       "rows": 3
+      },
+      {
+       "n": "4",
+       "q": "**Technology.** Today more people put their private information (address, telephone and plastic card numbers) online to do their daily activities (banking, shopping, socialising). Is this a positive or negative development?",
+       "rows": 3
+      }
+     ],
+     "model": [
+      {
+       "t": "p",
+       "x": "Mỗi đề có nhiều cách viết đúng. Dưới đây là một bài mẫu, kỹ thuật đã dùng, và một phương án khác."
+      },
+      {
+       "t": "h",
+       "x": "1. Health"
+      },
+      {
+       "t": "model",
+       "b": [
+        {
+         "t": "p",
+         "x": "Some believe that authorities should prioritise tackling pollution and housing issues to minimise the risk of illnesses among citizens. To what extent do you agree or disagree?"
+        }
+       ]
+      },
+      {
+       "t": "ul",
+       "x": [
+        "**Kỹ thuật:** đồng nghĩa theo cụm (*focus on* → *prioritise*; *reducing* → *tackling*; *governments* → *authorities*) và đổi cách diễn đạt mục đích (*help people to prevent* → *minimise the risk of*).",
+        "**Phương án khác:** *It is sometimes argued that, in order to keep people healthy, governments should concentrate on cutting pollution and improving housing.*"
+       ]
+      },
+      {
+       "t": "h",
+       "x": "2. Education"
+      },
+      {
+       "t": "model",
+       "b": [
+        {
+         "t": "p",
+         "x": "It is believed that participating in group-based tasks equips people with more essential life skills compared to doing activities independently. Do you agree or disagree?"
+        }
+       ]
+      },
+      {
+       "t": "ul",
+       "x": [
+        "**Kỹ thuật:** cấu trúc tường thuật (*It is believed that*); đổi động từ (*teach* → *equip sb with*); đổi từ loại (*done alone* → *independently*).",
+        "**Phương án khác:** *Some claim that working with others teaches skills that matter more in life than those gained from activities done alone.*",
+        "**Điểm có thể chỉnh:** phép so sánh là trọng tâm của đề nên phải giữ. Sau *more*, dùng *than* chuẩn hơn *compared to*: *…more essential life skills than doing activities independently*."
+       ]
+      },
+      {
+       "t": "h",
+       "x": "3. Environment"
+      },
+      {
+       "t": "model",
+       "b": [
+        {
+         "t": "p",
+         "x": "There is an ongoing debate about whether individual actions have little to no effect on environmental protection or, indeed, can contribute significantly to preserving it. Discuss both these views and give your own opinion."
+        }
+       ]
+      },
+      {
+       "t": "ul",
+       "x": [
+        "**Kỹ thuật:** gộp hai câu thành một bằng *whether… or*; đổi từ loại (*protect the environment* → *environmental protection*).",
+        "**Điểm có thể chỉnh:** đại từ *it* ở cuối câu chưa rõ chỉ danh từ nào. Viết *preserving the natural world* sẽ rõ hơn.",
+        "**Phương án khác:** *While some people consider individual efforts to protect the environment pointless, others maintain that they can make a genuine difference.*"
+       ]
+      },
+      {
+       "t": "h",
+       "x": "4. Technology"
+      },
+      {
+       "t": "model",
+       "b": [
+        {
+         "t": "p",
+         "x": "There is a growing trend of sharing personal data online for everyday purposes such as banking, shopping, and social interaction. Is this a positive or negative development?"
+        }
+       ]
+      },
+      {
+       "t": "ul",
+       "x": [
+        "**Kỹ thuật:** danh từ hoá (*more people put* → *a growing trend of sharing*); đồng nghĩa theo cụm (*private information* → *personal data*; *daily activities* → *everyday purposes*).",
+        "**Phương án khác:** *An increasing number of people now enter personal details, such as their address and card number, on websites in order to bank, shop and socialise.*"
+       ]
+      },
+      {
+       "t": "warn",
+       "title": "Lỗi thường gặp",
+       "b": [
+        {
+         "t": "ul",
+         "x": [
+          "Bỏ *some people*, khiến quan điểm của một nhóm thành sự thật hiển nhiên.",
+          "Dùng *dwell, abode* cho *housing*, hoặc *folks, guys* cho *people*. Từ quá trang trọng hoặc quá thân mật đều làm hỏng văn phong.",
+          "Đổi cả câu lệnh cuối đề. Trong bài viết thật, bạn không chép câu lệnh; bạn trả lời nó."
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3.6",
+   "title": "The Story Behind Ten Thousand Steps",
+   "kind": "Reading · 12 câu",
+   "skill": "reading",
+   "minutes": 20,
+   "level": 3,
+   "reading": {
+    "test": "book-units",
+    "part": "bk-3-6"
+   }
+  },
+  {
+   "id": "3.7",
+   "title": "Say it another way",
+   "kind": "Nói vòng khi thiếu từ",
+   "skill": "speaking",
+   "minutes": 12,
+   "level": 3,
+   "ask": "Câu 1–6: giải thích mỗi cụm bằng một, hai câu mà không dùng chính cụm đó. Câu 7–9: trả lời thành tiếng.",
+   "intro": [
+    {
+     "t": "note",
+     "title": "Cụm từ giúp bạn nói vòng",
+     "b": [
+      {
+       "t": "p",
+       "x": "*It’s a kind of… · It’s what happens when… · It’s the opposite of… · I can’t remember the exact word, but it’s something that… · What I mean is…*"
+      }
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "kind": "open",
+     "items": [
+      {
+       "n": "1",
+       "q": "a sedentary lifestyle",
+       "rows": 2
+      },
+      {
+       "n": "2",
+       "q": "a side effect",
+       "rows": 2
+      },
+      {
+       "n": "3",
+       "q": "a balanced diet",
+       "rows": 2
+      },
+      {
+       "n": "4",
+       "q": "life expectancy",
+       "rows": 2
+      },
+      {
+       "n": "5",
+       "q": "a check-up",
+       "rows": 2
+      },
+      {
+       "n": "6",
+       "q": "the immune system",
+       "rows": 2
+      },
+      {
+       "n": "7",
+       "q": "Why do some people find it difficult to change unhealthy habits?",
+       "rows": 3
+      },
+      {
+       "n": "8",
+       "q": "Should schools be responsible for teaching children about health, or is that the job of parents?",
+       "rows": 3
+      },
+      {
+       "n": "9",
+       "q": "Has technology made people healthier or less healthy, in your view?",
+       "rows": 3
+      }
+     ],
+     "model": [
+      {
+       "t": "model",
+       "title": "Cách nói vòng tham khảo",
+       "b": [
+        {
+         "t": "p",
+         "x": "**1.** It’s when someone sits for most of the day, at a desk or in front of a screen, and hardly moves."
+        },
+        {
+         "t": "p",
+         "x": "**2.** It’s something unwanted that happens when you take a medicine, like feeling sleepy after a cold tablet."
+        },
+        {
+         "t": "p",
+         "x": "**3.** It’s what you have when you eat a bit of everything in sensible amounts."
+        },
+        {
+         "t": "p",
+         "x": "**4.** It’s the number of years people in a country usually live."
+        },
+        {
+         "t": "p",
+         "x": "**5.** It’s a visit to the doctor when you’re not ill, just to make sure everything is fine."
+        },
+        {
+         "t": "p",
+         "x": "**6.** It’s the part of your body that fights off infections."
+        }
+       ]
+      },
+      {
+       "t": "model",
+       "title": "Câu trả lời tham khảo",
+       "b": [
+        {
+         "t": "p",
+         "x": "**7.** I think it’s mainly because the reward comes so late. If you skip dessert today, you don’t feel any different tomorrow, whereas the cake gives you pleasure straight away. On top of that, a lot of habits are social. It’s hard to drink less coffee when your whole team meets in a café."
+        },
+        {
+         "t": "p",
+         "x": "**8.** Ideally both, but I’d put a little more weight on schools. Not every parent has the time or the knowledge to explain nutrition, for instance, while a school can reach every child. That said, lessons won’t achieve much if what children see at home contradicts them."
+        },
+        {
+         "t": "p",
+         "x": "**9.** It’s done both, really. On the one hand, we can book appointments online and keep track of how active we are. On the other hand, the same phone keeps us on the sofa. On balance I’d say it has made us better informed rather than healthier."
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "x": "**Đáng học:** *straight away · on top of that · put more weight on · that said · on balance · better informed*."
+      },
+      {
+       "t": "p",
+       "x": "**Cách phát triển ý:** câu 8 và 9 đều nêu hai phía rồi nghiêng về một bên. Đây là cách trả lời phù hợp với Speaking Part 3."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3.8",
+   "title": "From prompt to opening",
+   "kind": "Mở bài Task 2",
+   "skill": "writing",
+   "minutes": 12,
+   "level": 4,
+   "ask": "Viết HAI câu cho đề dưới đây: (1) diễn đạt lại chủ đề; (2) nêu quan điểm kèm hai lý do.",
+   "intro": [
+    {
+     "t": "note",
+     "b": [
+      {
+       "t": "p",
+       "x": "*Restaurants should be required by law to show the number of calories in every dish. To what extent do you agree or disagree?*"
+      }
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "kind": "open",
+     "items": [
+      {
+       "q": "Mở bài của bạn",
+       "rows": 5
+      }
+     ],
+     "model": [
+      {
+       "t": "model",
+       "title": "Mở bài tham khảo",
+       "b": [
+        {
+         "t": "p",
+         "x": "It has been suggested that restaurants should have a legal duty to display the calorie content of everything on their menus. I largely agree with this proposal, because it would help diners to make informed choices and would encourage chefs to offer lighter dishes."
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "x": "**Phân tích:** câu 1 dùng cấu trúc tường thuật và đổi từ loại (*be required by law* → *have a legal duty*; *show* → *display*). Câu 2 trả lời trực tiếp *to what extent* bằng *largely agree*, rồi nêu hai lý do sẽ thành hai đoạn thân bài."
+      },
+      {
+       "t": "p",
+       "x": "**Lỗi thường gặp:** chỉ viết *This essay will discuss this issue*. Câu này không cho biết quan điểm nên chưa trả lời đề."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

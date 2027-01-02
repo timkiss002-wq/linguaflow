@@ -14,10 +14,14 @@ import {
 } from './tests';
 
 describe('test content', () => {
-  it.each(TESTS.map((t) => [t.id, t] as const))('%s is a complete 40-question test (or a bank of Part 1s)', (_id, t) => {
+  it.each(TESTS.map((t) => [t.id, t] as const))('%s is a complete 40-question test (or a pack of separate exercises)', (_id, t) => {
     if (t.pack) {
-      // each Part 1 in the bank is its own 10-question exercise
-      for (const p of t.parts) expect(partQuestions(p).map(({ q }) => q.n), p.id).toEqual(Array.from({ length: 10 }, (_, i) => i + 1));
+      // every passage of the coursebook is its own exercise, numbered from 1
+      for (const p of t.parts) {
+        const ns = partQuestions(p).map(({ q }) => q.n);
+        expect(ns.length, p.id).toBeGreaterThanOrEqual(10);
+        expect(ns, p.id).toEqual(ns.map((_, i) => i + 1));
+      }
     } else {
       const ns = t.parts.flatMap((p) => partQuestions(p).map(({ q }) => q.n));
       expect(ns).toEqual(Array.from({ length: 40 }, (_, i) => i + 1));
@@ -70,10 +74,11 @@ describe('test content', () => {
   });
 
   it('reading passages are long enough to be realistic', () => {
-    for (const p of TESTS.filter((t) => t.skill === 'reading').flatMap((t) => t.parts)) {
-      const words = p.paragraphs!.map((x) => x[1]).join(' ').split(/\s+/).length;
-      expect(words, p.id).toBeGreaterThan(450);
-    }
+    for (const t of TESTS.filter((x) => x.skill === 'reading'))
+      for (const p of t.parts) {
+        const words = p.paragraphs!.map((x) => x[1]).join(' ').split(/\s+/).length;
+        expect(words, p.id).toBeGreaterThan(t.pack ? 400 : 450);
+      }
   });
 });
 

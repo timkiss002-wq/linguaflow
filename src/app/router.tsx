@@ -35,7 +35,8 @@ const ListeningPage = lazy(() => import('@/pages/ListeningPage'));
 const ListeningDayPage = lazy(() => import('@/pages/ListeningDayPage'));
 const GrammarDayPage = lazy(() => import('@/pages/GrammarDayPage'));
 const GrammarPage = lazy(() => import('@/pages/GrammarPage'));
-const GrammarDrillPage = lazy(() => import('@/pages/GrammarDrillPage'));
+const StructurePage = lazy(() => import('@/pages/StructurePage'));
+const BookExercisePage = lazy(() => import('@/pages/BookExercisePage'));
 const WritingReviewPage = lazy(() => import('@/pages/WritingReviewPage'));
 const WritingReviewTaskPage = lazy(() => import('@/pages/WritingReviewTaskPage'));
 const RoadmapPage = lazy(() => import('@/pages/RoadmapPage'));
@@ -46,8 +47,6 @@ const SentencesPage = lazy(() => import('@/pages/SentencesPage'));
 const ExampleTranslatePage = lazy(() => import('@/pages/ExampleTranslatePage'));
 const WordFormWeekPage = lazy(() => import('@/pages/WordFormWeekPage'));
 const WritingWeekPage = lazy(() => import('@/pages/WritingWeekPage'));
-const GrammarFixPage = lazy(() => import('@/pages/GrammarFixPage'));
-const SvoPage = lazy(() => import('@/pages/SvoPage'));
 const ExerciseSetPage = lazy(() => import('@/pages/ExerciseSetPage'));
 const EnglishItPage = lazy(() => import('@/pages/EnglishItPage'));
 const GapDayPage = lazy(() => import('@/pages/GapDayPage'));
@@ -195,9 +194,6 @@ export const router = createBrowserRouter([
           { path: '/dich-vi-du/:date', element: page(<ExampleTranslatePage />) },
           { path: '/word-form/:date', element: page(<WordFormWeekPage />) },
           { path: '/writing-tuan/:date', element: page(<WritingWeekPage />) },
-          { path: '/sua-loi/:date', element: page(<GrammarFixPage />) },
-          { path: '/cau-svo', element: page(<SvoPage />) },
-          { path: '/cau-svo/:date', element: page(<SvoPage />) },
           // Listening, dictation lessons and the adaptive level test were removed with the IELTS path (Reading + Writing only).
           { path: '/lessons/*', element: <Navigate to="/dashboard" replace /> },
           { path: '/my-learning', element: <Navigate to="/dashboard" replace /> },
@@ -234,8 +230,11 @@ export const router = createBrowserRouter([
           { path: '/tfng/*', element: <Navigate to="/ielts/reading" replace /> },
           { path: '/writing/*', element: <Navigate to="/on-writing" replace /> },
           { path: '/insights', element: <Navigate to="/statistics" replace /> },
-          { path: '/grammar/:topicId', element: page(<GrammarDrillPage />) },
-          { path: '/grammar/:topicId/sua-loi', element: page(<GrammarFixPage />) },
+          // The old grammar exercises (theory and translation, error correction, S-V-O) were replaced on 02/01/2027 by the
+          // structures of IELTS and the exercises of the coursebook.
+          { path: '/grammar/sach/:exerciseId', element: page(<BookExercisePage />) },
+          { path: '/grammar/:topicId', element: page(<StructurePage />) },
+          ...['/sua-loi', '/cau-svo', '/grammar/:topicId/sua-loi'].map((p) => ({ path: `${p}/*`, element: <Navigate to="/grammar" replace /> })),
           { path: '/vocabulary', element: page(<VocabularyPage />) },
           { path: '/vocabulary/practice', element: page(<VocabularyPracticePage />) },
           { path: '/writing-notebook', element: page(<WritingNotebookPage />) },

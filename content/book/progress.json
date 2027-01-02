@@ -1,0 +1,366 @@
+{
+ "id": "progress",
+ "name": "Progress Test",
+ "title": "Units 1–4",
+ "exercises": [
+  {
+   "id": "P1",
+   "title": "Word formation in a text",
+   "kind": "Dạng từ trong đoạn",
+   "skill": "vocab",
+   "minutes": 6,
+   "structures": [
+    "word-forms"
+   ],
+   "ask": "Câu 1–8. Hoàn thành đoạn văn bằng dạng đúng của từ trong ngoặc.",
+   "parts": [
+    {
+     "kind": "cloze",
+     "text": [
+      "Taking a year out between school and university has become increasingly common. Supporters argue that it builds {1} (INDEPENDENT) and gives young people a clearer idea of what they want to study. Volunteering abroad, for instance, can be a deeply {2} (REWARD) experience, although it requires careful {3} (PREPARE) and some financial support. Critics point out that a year without study can make the return to academic life {4} (EXPECT) difficult. There are also doubts about whether short placements are {5} (BENEFIT) to local communities, since volunteers often have little {6} (PRACTICE) training. Whatever their view, most teachers agree that the {7} (DECIDE) should not be taken lightly, and that students who {8} (LONG) their break beyond a year may find it harder to return."
+     ],
+     "items": [
+      {
+       "n": "1",
+       "a": [
+        "independence"
+       ],
+       "w": "Tân ngữ của *builds* nên cần danh từ."
+      },
+      {
+       "n": "2",
+       "a": [
+        "rewarding"
+       ],
+       "w": "Trước *experience* cần tính từ; *-ing* vì trải nghiệm mang lại sự hài lòng."
+      },
+      {
+       "n": "3",
+       "a": [
+        "preparation"
+       ],
+       "w": "Sau tính từ *careful* cần danh từ."
+      },
+      {
+       "n": "4",
+       "a": [
+        "unexpectedly"
+       ],
+       "w": "Bổ nghĩa cho tính từ *difficult*; nghĩa là khó hơn người ta nghĩ nên cần *un-*."
+      },
+      {
+       "n": "5",
+       "a": [
+        "beneficial"
+       ],
+       "w": "Sau *are* cần tính từ; *beneficial to*."
+      },
+      {
+       "n": "6",
+       "a": [
+        "practical"
+       ],
+       "w": "Trước *training* cần tính từ."
+      },
+      {
+       "n": "7",
+       "a": [
+        "decision"
+       ],
+       "w": "Sau *the*, làm chủ ngữ của *should not be taken*."
+      },
+      {
+       "n": "8",
+       "a": [
+        "prolong",
+        "lengthen"
+       ],
+       "w": "Sau *who* cần động từ; cả hai từ đều đúng."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P2",
+   "title": "Sentence transformation",
+   "kind": "Viết lại câu",
+   "skill": "grammar",
+   "minutes": 5,
+   "structures": [
+    "tenses",
+    "purpose-result",
+    "passive-voice",
+    "concession"
+   ],
+   "ask": "Câu 9–14. Hoàn thành câu thứ hai sao cho cùng nghĩa với câu thứ nhất.",
+   "parts": [
+    {
+     "kind": "write",
+     "items": [
+      {
+       "n": "9",
+       "q": "I started working here five years ago.",
+       "start": "I have",
+       "a": [
+        "I have been working here for five years.",
+        "I have worked here for five years."
+       ],
+       "w": "Bắt đầu năm năm trước và còn tiếp diễn: *have been* + V-ing + *for*."
+      },
+      {
+       "n": "10",
+       "q": "The instructions were so confusing that nobody could follow them.",
+       "start": "The instructions were too",
+       "a": [
+        "The instructions were too confusing for anyone to follow.",
+        "The instructions were too confusing to follow."
+       ],
+       "w": "*Nobody could* → *for anyone to*; bỏ *them*."
+      },
+      {
+       "n": "11",
+       "q": "We could not arrive on time because the traffic was heavy.",
+       "start": "The heavy traffic prevented",
+       "a": [
+        "The heavy traffic prevented us from arriving on time."
+       ],
+       "w": "*Prevent* + người + *from* + V-ing."
+      },
+      {
+       "n": "12",
+       "q": "They are building a new clinic near the station.",
+       "start": "A new clinic",
+       "a": [
+        "A new clinic is being built near the station."
+       ],
+       "w": "Đang diễn ra và bị động: *is being* + V3."
+      },
+      {
+       "n": "13",
+       "q": "People believe that the custom began in the tenth century.",
+       "start": "The custom",
+       "a": [
+        "The custom is believed to have begun in the tenth century.",
+        "The custom is believed to have started in the tenth century."
+       ],
+       "w": "Việc đã xảy ra: *to have* + V3."
+      },
+      {
+       "n": "14",
+       "q": "Although the salary was high, she left the job.",
+       "start": "Despite",
+       "a": [
+        "Despite the high salary, she left the job.",
+        "Despite the salary being high, she left the job."
+       ],
+       "w": "*Despite* + cụm danh từ hoặc V-ing."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P3",
+   "title": "Error correction",
+   "kind": "Sửa câu",
+   "skill": "grammar",
+   "minutes": 5,
+   "structures": [
+    "noun-phrases",
+    "conditional-clauses",
+    "dummy-subject",
+    "compound-linkers"
+   ],
+   "ask": "Câu 15–20. Mỗi câu có MỘT lỗi. Viết lại cả câu cho đúng.",
+   "parts": [
+    {
+     "kind": "write",
+     "fix": true,
+     "items": [
+      {
+       "n": "15",
+       "q": "The informations on the website is out of date.",
+       "a": [
+        "The information on the website is out of date."
+       ],
+       "w": "Danh từ không đếm được."
+      },
+      {
+       "n": "16",
+       "q": "Because the course was free, so many people joined.",
+       "a": [
+        "Because the course was free, many people joined.",
+        "The course was free, so many people joined."
+       ],
+       "w": "Không dùng *because* và *so* cùng lúc."
+      },
+      {
+       "n": "17",
+       "q": "He has a lot of experiences in teaching children.",
+       "a": [
+        "He has a lot of experience in teaching children.",
+        "He has a lot of experience teaching children."
+       ],
+       "w": "Nghĩa “kinh nghiệm” không đếm được."
+      },
+      {
+       "n": "18",
+       "q": "Unless you do not book early, you will pay more.",
+       "a": [
+        "Unless you book early, you will pay more.",
+        "If you do not book early, you will pay more."
+       ],
+       "w": "*Unless* đã mang nghĩa phủ định."
+      },
+      {
+       "n": "19",
+       "q": "Smoking is harmful with people’s health.",
+       "a": [
+        "Smoking is harmful to people’s health."
+       ],
+       "w": "*Harmful* đi với *to*."
+      },
+      {
+       "n": "20",
+       "q": "There are many tourists visit this village every year.",
+       "a": [
+        "Many tourists visit this village every year.",
+        "There are many tourists who visit this village every year.",
+        "There are many tourists visiting this village every year.",
+        "There are many tourists that visit this village every year."
+       ],
+       "w": "Câu gốc có hai động từ chính."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P4",
+   "title": "Four Days’ Work, Five Days’ Pay",
+   "kind": "Reading · 10 câu",
+   "skill": "reading",
+   "minutes": 20,
+   "reading": {
+    "test": "book-units",
+    "part": "bk-p4"
+   }
+  },
+  {
+   "id": "P5",
+   "title": "Paraphrase, position and one body paragraph",
+   "kind": "Mở bài và một thân bài",
+   "skill": "writing",
+   "minutes": 25,
+   "ask": "Câu 31–32. Viết trong 25 phút.",
+   "intro": [
+    {
+     "t": "note",
+     "b": [
+      {
+       "t": "p",
+       "x": "*Employees should be free to choose their own working hours. To what extent do you agree or disagree?*"
+      }
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "kind": "open",
+     "items": [
+      {
+       "n": "31",
+       "q": "Viết mở bài hai hoặc ba câu: diễn đạt lại chủ đề và nêu quan điểm. (4 điểm)",
+       "rows": 5
+      },
+      {
+       "n": "32",
+       "q": "Viết MỘT đoạn thân bài 80–100 từ bảo vệ quan điểm đó, theo cấu trúc PEEL. (6 điểm)",
+       "rows": 9,
+       "words": [
+        80,
+        100
+       ]
+      }
+     ],
+     "model": [
+      {
+       "t": "model",
+       "title": "31. Mở bài tham khảo",
+       "b": [
+        {
+         "t": "p",
+         "x": "It is sometimes argued that staff should be allowed to decide when they work. I agree with this to a large extent, since flexible hours help people to balance their responsibilities, although jobs that serve the public still need a fixed timetable."
+        }
+       ]
+      },
+      {
+       "t": "model",
+       "title": "32. Đoạn thân bài tham khảo (khoảng 95 từ)",
+       "b": [
+        {
+         "t": "p",
+         "x": "The strongest argument for flexible hours is that they allow people to combine work with family life. Parents, for example, often have to collect children from school in the middle of the afternoon, and a fixed timetable forces them either to pay for childcare or to work less. A colleague of mine who starts at seven and finishes at three has been able to keep a full-time job for this reason. If her employer had insisted on a traditional nine-to-five day, she would probably have left. Choosing one’s own hours can therefore keep experienced people in the workforce."
+        }
+       ]
+      },
+      {
+       "t": "h",
+       "x": "Cách tự chấm phần Writing"
+      },
+      {
+       "t": "table",
+       "head": [
+        "Tiêu chí",
+        "Điểm"
+       ],
+       "rows": [
+        [
+         "Câu 31: diễn đạt lại đề, không chép nguyên câu",
+         "/1"
+        ],
+        [
+         "Câu 31: giữ đúng nghĩa và phạm vi của đề",
+         "/1"
+        ],
+        [
+         "Câu 31: nêu rõ mức độ đồng ý",
+         "/1"
+        ],
+        [
+         "Câu 31: có ít nhất một lý do hoặc giới hạn",
+         "/1"
+        ],
+        [
+         "Câu 32: câu chủ đề là một nhận định",
+         "/1"
+        ],
+        [
+         "Câu 32: có giải thích *vì sao* hoặc *như thế nào*",
+         "/1"
+        ],
+        [
+         "Câu 32: có ví dụ cụ thể, không chung chung",
+         "/1"
+        ],
+        [
+         "Câu 32: câu cuối nối về đề bài",
+         "/1"
+        ],
+        [
+         "Câu 32: dùng đúng ít nhất một câu điều kiện hoặc nhượng bộ",
+         "/1"
+        ],
+        [
+         "Câu 32: không quá hai lỗi dạng từ",
+         "/1"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

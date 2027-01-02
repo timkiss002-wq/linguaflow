@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest';
-import { checkTranslation, type DrillItem } from '@/lib/grammar/drills';
+import { checkTranslation } from '@/lib/grammar/drills';
 import { diagnose, findingTags } from './index';
 
 const run = (answer: string, typed: string, tags: string[] = []) => {
-  const r = checkTranslation({ en: [answer] } as DrillItem, typed);
+  const r = checkTranslation({ en: [answer] }, typed);
   return diagnose(r.diff.tokens, tags);
 };
 const tagsOf = (answer: string, typed: string, tags: string[] = []) => findingTags(run(answer, typed, tags));

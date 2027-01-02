@@ -8,12 +8,22 @@ LinguaFlow giờ chỉ dạy **tiếng Anh, IELTS Reading và Writing**. Tiếng
 kiểm tra trình độ thích ứng cũ đã được bỏ (đường dẫn cũ chuyển về trang mới).
 
 - **Hôm nay** (`/dashboard`): việc của ngày hôm nay trong lộ trình; việc còn nợ của ngày trước hiện trước.
-- **Lộ trình** (`/lo-trinh`): 3 giai đoạn — Nền tảng (16/11 → 10/01: 16 chủ điểm ngữ pháp, 15 từ/ngày), Luyện tập
+- **Lộ trình** (`/lo-trinh`): 3 giai đoạn — Nền tảng (16/11 → 10/01: ngữ pháp, 15 từ/ngày), Luyện tập
   (11/01 → 07/03: Reading theo dạng câu, Writing theo khung, 12 từ/ngày, nghỉ Tết 04–14/02), Thi thử (08/03 → 15/04).
   Mỗi ngày (`/lo-trinh/:date`) có danh sách việc, link tới bài tập và danh sách từ cần học. Không khóa theo lịch: học xong ngày trước là mở được ngày sau (học vượt).
-- **Ngữ pháp**: mỗi chủ điểm 3 bước — lý thuyết → 6 câu nhận diện → dịch 8 câu. Chủ điểm sau chỉ mở khi chủ điểm trước
-  đạt ≥ 80% ở cả hai phần. 6 chủ điểm mới theo lỗi trong bài kiểm tra: danh từ & mạo từ, hòa hợp chủ ngữ, to V / V-ing,
-  trật tự từ, although / despite, điều kiện loại 3.
+- **Ngữ pháp** (`/grammar`, từ 02/01/2027), ba mục:
+  - **Bài trong sách** (`/grammar/sach/:bài`): 80 bài của sách PDF "IELTS Academic: Foundation to Band 7.0", giữ nguyên số bài,
+    gồm 11 bài người học tự gửi. Làm cả bài trên một trang, bấm Kiểm tra một lần (điểm là lần đầu), đáp án và lý do hiện ngay
+    dưới từng câu, rồi chỉ làm lại câu sai. Bài viết và nói có bài mẫu mở sau khi làm. 9 bài đọc nằm trong mục Reading
+    (`content/ielts-tests/book-units.json`, `reading-3.json`). Nội dung: `content/book/*.json`, hình: `public/book/`; cách chấm:
+    `src/lib/book/`; giao diện: `src/features/book/`. Bài đang làm dở lưu ở `sach:v1`.
+  - **Cấu trúc IELTS** (`/grammar/:cấu-trúc`): 20 cấu trúc câu ZIM dạy cho IELTS Writing và Speaking, chia 5 nhóm. Mỗi cấu trúc có
+    công thức, ví dụ theo Task, lỗi hay gặp, 10 câu trắc nghiệm, 4 câu viết lại và link bài ZIM; câu luyện tự soạn. Sửa ở
+    `content/grammar/structures.txt` → `node scripts/build-grammar.mjs`.
+  - **Trò chuyện**: 9 tình huống (`content/daily/scenes.txt` → `node scripts/build-scenes.mjs`).
+  Bài ngữ pháp mỗi ngày (`/ngu-phap/:date`, `src/lib/grammar-ways/`) và phần ngữ pháp của Lộ trình dùng 62 điểm của 20 cấu trúc này.
+  Các bài cũ (16 chủ điểm + dịch câu, trắc nghiệm ngữ pháp, Sửa lỗi sai, Câu chuẩn S-V-O, phần ngữ pháp của Bài tập tổng hợp) đã
+  xóa ngày 02/01/2027; đường dẫn cũ chuyển về trang mới. Tiếng Anh CNTT (`/tieng-anh-cntt`) giữ nguyên.
 - **Từ vựng**: `content/roadmap/vocab.json` lấy từ Google Sheet "Vocab Ielts" (tuần 1–10 + "Ielts reading chưa thuộc";
   từ đã Check TRUE không xếp lại) và 143 từ bổ sung (Media, Urbanisation, Globalisation & Tourism, Science). Nút "Thêm
   vào Sổ từ" nhập từ của ngày vào sổ; "Rút … từ" đưa các từ của ngày ra khỏi sổ để dành học sau; việc từ vựng tự đánh dấu xong khi mọi từ đã được ôn.
@@ -34,11 +44,6 @@ kiểm tra trình độ thích ứng cũ đã được bỏ (đường dẫn cũ
 - **Dịch ví dụ** (`/dich-vi-du/:date`, 11/2026): ví dụ của từng từ / cụm học trong ngày được cho bằng tiếng Việt
   (`content/roadmap/example-vi.json`), dịch lại sang tiếng Anh, bắt buộc dùng đúng từ đó. Hiện có bản Việt cho 4 tuần đầu
   (16/11 → 13/12); ngày chưa có bản Việt thì không xếp bài.
-- **Sửa lỗi sai** (`/sua-loi/:date`, `/grammar/:topic/sua-loi`): 10 câu sai / chủ điểm (`content/grammar-fix.json`), mỗi
-  ngày 8–10 câu (chủ điểm đang học + ôn chủ điểm cũ), chấm chặt (sai một chữ cái vẫn là sai), có giải thích.
-- **Câu chuẩn S-V-O** (`/cau-svo`, `/cau-svo/:date`): lý thuyết 5 thành phần (S, V, O, C, A) + 6 mẫu câu; mỗi ngày gán
-  nhãn 6 câu, xếp lại 3 câu, viết 3 câu từ tiếng Việt; 24 bộ khó dần (`content/svo.json`).
-  Ba bài này có mỗi ngày thứ Hai – thứ Bảy (S-V-O ở giai đoạn 2 chỉ thứ Hai, Tư, Sáu), cần ≥ 80% để xong.
 - **Ôn từ trong ngữ cảnh** (`/bai-tap?de=on-tu-1`, `on-tu-2`, 12/2026): Luyện thi → Bài tập tổng hợp → "Ôn từ 1", "Ôn từ 2".
   Mỗi bài 34 câu, chỉ hỏi từ có trong `content/roadmap/vocab.json` (có test kiểm tra): 10 câu CLOSEST, 10 câu OPPOSITE, một
   đoạn điền 8 ô, một bài đọc với đoạn tóm tắt 6 ô kéo thả từ 11 cụm. Chấm xong có nghĩa của từng lựa chọn, câu chứa đáp án
@@ -185,7 +190,7 @@ level test, insights, today's plan and the daily word goal. English-only areas (
 mistakes) disappear while studying Chinese; a link to one of them switches to English. The choice is kept on the device.
 
 **Navigation.** A top menu (no sidebar) with six areas, each in its own colour: **Home** (today's plan) ·
-**Luyện đề IELTS** (Reading, Listening, Writing, Ngữ pháp & dịch câu) · **Lessons** (Explore, My lessons) · **Words** (Notebook, Review, Word forms) ·
+**Luyện đề IELTS** (Reading, Listening, Writing, Ngữ pháp) · **Lessons** (Explore, My lessons) · **Words** (Notebook, Review, Word forms) ·
 **Writing** (Prompts, My mistakes) · **Progress** (Statistics, Strengths & Weaknesses, Level test). Pages of one area are
 tabs under the menu. The IELTS pages are practice libraries: filters on the left (format, status, question type — kept
 in the URL), cards on the right. Dictation, tests, writing and typing practice open in a focus mode without the menu.
@@ -212,12 +217,6 @@ meaning. The mistakes made set the SM-2 rating (no self-grading). Quick flip-car
 
 **Writing** is scored straight away: every text the learner writes (free prompts, guided level 4, exam mode) opens its
 result page with the AI band already requested (the first time, the learner agrees to sending the text to the AI).
-
-**Ngữ pháp & dịch câu** (`/grammar`, content in `content/grammar-drills.json`): 11 grammar points for band 4.5 → 5.5
-(tenses, comparison, passive, relative clauses, conditionals, modals, linking words, describing trends). Each has a 2D
-diagram, formula, examples and common mistakes, then 8 Vietnamese sentences to translate. Answers are compared word by
-word with every accepted translation (contractions, case and punctuation don't matter); spelling slips are told apart from
-grammar mistakes, and the learner can accept a correct translation that isn't listed. Best scores are kept in the browser.
 
 ## Tech stack
 

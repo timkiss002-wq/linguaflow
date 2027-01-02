@@ -15,7 +15,7 @@ const STEPS: { icon: LucideIcon; title: string; text: string; tone: Tone }[] = [
 const FEATURES: { icon: LucideIcon; title: string; text: string; tone: Tone }[] = [
   { icon: BookOpen, title: 'IELTS Reading', text: 'Đề soạn theo format IELTS Academic, chấm tự động, band ước lượng, giải thích tiếng Việt từng câu.', tone: 'teal' },
   { icon: PenLine, title: 'Writing theo khung', text: 'Khung bài cho từng dạng đề, dịch câu Việt → Anh có chấm đúng / sai ngay, thi thử 20/40 phút.', tone: 'rose' },
-  { icon: Keyboard, title: 'Ngữ pháp & dịch câu', text: '17 chủ điểm: lý thuyết có hình minh hoạ, câu nhận diện, rồi dịch câu Việt → Anh được chấm từng từ.', tone: 'teal' },
+  { icon: Keyboard, title: 'Ngữ pháp IELTS', text: '20 cấu trúc câu hay dùng trong IELTS và 80 bài tập theo sách. Chấm xong có đáp án và lý do ngay dưới từng câu.', tone: 'teal' },
   { icon: Sparkles, title: 'Sổ từ thông minh', text: 'Lưu từ kèm câu gặp nó, ôn bằng thẻ lặp lại ngắt quãng, luyện dạng từ kiểu IELTS.', tone: 'violet' },
   { icon: Ear, title: 'Kiểm tra trình độ', text: 'Ngữ pháp, từ vựng, đọc hiểu và viết — làm lại cuối mỗi giai đoạn để thấy tiến bộ.', tone: 'sky' },
   { icon: CalendarCheck, title: 'Lộ trình theo ngày', text: 'Nền tảng → luyện tập → thi thử, mỗi ngày biết rõ học ngữ pháp gì, từ nào, bài nào.', tone: 'orange' },
