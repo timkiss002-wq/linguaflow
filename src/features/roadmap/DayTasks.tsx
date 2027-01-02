@@ -156,22 +156,22 @@ const PRACTICE_KINDS: TaskKind[] = ['vocab-translate', 'grammar-fix', 'grammar-s
  * `nextId`: the one task to do next. When given, only that card gets the filled button and the other open tasks get
  * outline buttons, so a page of ten tasks has a single obvious place to start.
  */
-export function DayTasks({ day, ctx, compact, nextId }: { day: Day; ctx: Context; compact?: boolean; nextId?: string }) {
+export function DayTasks({ day, ctx, compact, flat, nextId }: { day: Day; ctx: Context; compact?: boolean; flat?: boolean; nextId?: string }) {
   const tasks = tasksOf(day, ctx);
   const spans = partSpans(tasks);
   return (
-    <ul className="space-y-2.5" aria-label={`Việc ngày ${day.date}`}>
+    <ul className={flat ? 'divide-y' : 'space-y-2.5'} aria-label={`Việc ngày ${day.date}`}>
       {tasks.map((t) => (
         <li key={t.id}>
-          <TaskCard task={t} day={day} ctx={ctx} compact={compact} part={spans.has(t.id) ? partLabel(spans.get(t.id)!) : undefined} emphasis={nextId === undefined ? undefined : nextId === t.id ? 'next' : 'quiet'} />
+          <TaskCard task={t} day={day} ctx={ctx} compact={compact} flat={flat} part={spans.has(t.id) ? partLabel(spans.get(t.id)!) : undefined} emphasis={nextId === undefined ? undefined : nextId === t.id ? 'next' : 'quiet'} />
         </li>
       ))}
     </ul>
   );
 }
 
-/** `part`: where the task falls on the day's line of 15-minute parts, e.g. "phần 1–2". */
-export function TaskCard({ task, day, ctx, compact, showDate, emphasis, part }: { task: Task; day: Day; ctx: Context; compact?: boolean; showDate?: string; emphasis?: 'next' | 'quiet'; part?: string }) {
+/** `part`: where the task falls on the day's line of 15-minute parts, e.g. "phần 1–2". `flat`: a line of a list (the home page) instead of a card. */
+export function TaskCard({ task, day, ctx, compact, flat, showDate, emphasis, part }: { task: Task; day: Day; ctx: Context; compact?: boolean; flat?: boolean; showDate?: string; emphasis?: 'next' | 'quiet'; part?: string }) {
   const done = isDone(task, ctx);
   const lock = lockReason(task, day, ctx);
   const next = emphasis === 'next' && !done && !lock;
@@ -179,27 +179,59 @@ export function TaskCard({ task, day, ctx, compact, showDate, emphasis, part }: 
   const ts = task.topic ? topicState(task.topic) : undefined;
   const [open, setOpen] = useState(false);
   const rest = task.kind === 'rest';
+  const buttons = !rest && !lock && (task.href || !AUTO_ONLY.includes(task.kind)) && (
+    <div className={cn('flex flex-wrap items-center gap-2', !flat && 'mt-3 pl-[52px]')}>
+      {task.href && !lock && (
+        <Button size="sm" asChild variant={done || emphasis === 'quiet' ? 'outline' : 'default'}>
+          <Link to={task.href}>{task.kind === 'vocab-active' ? (done ? 'Xem / sửa câu' : 'Học cụm & viết câu') : done ? 'Làm lại' : task.kind === 'vocab-new' ? 'Mở Sổ từ' : 'Bắt đầu'}</Link>
+        </Button>
+      )}
+      {!AUTO_ONLY.includes(task.kind) && !lock && (
+        <Button size="sm" variant="ghost" onClick={() => setManualDone(task.id, !done)} aria-pressed={done}>
+          <Check /> {done ? 'Bỏ đánh dấu' : 'Đánh dấu đã xong'}
+        </Button>
+      )}
+    </div>
+  );
 
   return (
     <div
-      className={cn('rounded-xl border bg-card p-4', done && !rest && 'border-success/40 bg-success/5', lock && !done && 'bg-muted/40', next && 'border-primary/50 shadow-soft ring-1 ring-primary/30')}
+      className={
+        flat
+          ? cn('relative py-4', next && 'before:absolute before:inset-y-3 before:-left-4 before:w-1.5 before:bg-[#ffcb45]')
+          : cn('rounded-xl border bg-card p-4', done && !rest && 'border-success/40 bg-success/5', lock && !done && 'bg-muted/40', next && 'border-primary/50 shadow-soft ring-1 ring-primary/30')
+      }
       data-task={task.kind}
       data-next={next || undefined}
     >
-      <div className="flex items-start gap-3">
-        <span className={cn('mt-0.5 flex size-10 shrink-0 items-center justify-center rounded-xl', done ? 'bg-success/15 text-success' : lock ? 'bg-muted text-muted-foreground' : TONE[toneOf(task.kind)].tile)}>
-          {lock && !done ? <Lock className="size-4" aria-hidden /> : <Icon className="size-5" aria-hidden />}
-        </span>
-        <div className="min-w-0 flex-1">
-          <p className="text-xs font-medium text-muted-foreground">
-            {next && <span className="mr-1.5 rounded bg-primary px-1.5 py-0.5 font-semibold text-primary-foreground">Làm tiếp</span>}
-            {showDate && <span className="mr-1.5 rounded bg-warning/15 px-1.5 py-0.5 text-warning">{showDate}</span>}
-            {AREA[task.kind]}
-            {task.minutes > 0 && ` · ${part ? `${part} · ` : ''}${task.minutes} phút`}
-          </p>
+      <div className={cn('flex items-start gap-3', flat && 'flex-wrap')}>
+        {flat ? (
+          <span className="mt-0.5 shrink-0" role="img" aria-label={rest ? 'ngày nghỉ' : done ? 'đã xong' : lock ? 'chưa mở' : 'chưa xong'}>
+            {rest ? <Coffee className="size-5 text-muted-foreground" /> : done ? <CheckCircle2 className="size-5 text-success" /> : lock ? <Lock className="size-5 text-muted-foreground" /> : <Circle className="size-5 text-input" />}
+          </span>
+        ) : (
+          <span className={cn('mt-0.5 flex size-10 shrink-0 items-center justify-center rounded-xl', done ? 'bg-success/15 text-success' : lock ? 'bg-muted text-muted-foreground' : TONE[toneOf(task.kind)].tile)}>
+            {lock && !done ? <Lock className="size-4" aria-hidden /> : <Icon className="size-5" aria-hidden />}
+          </span>
+        )}
+        <div className={cn('min-w-0 flex-1', flat && 'basis-60')}>
+          {!flat && (
+            <p className="text-xs font-medium text-muted-foreground">
+              {next && <span className="mr-1.5 rounded bg-primary px-1.5 py-0.5 font-semibold text-primary-foreground">Làm tiếp</span>}
+              {showDate && <span className="mr-1.5 rounded bg-warning/15 px-1.5 py-0.5 text-warning">{showDate}</span>}
+              {AREA[task.kind]}
+              {task.minutes > 0 && ` · ${part ? `${part} · ` : ''}${task.minutes} phút`}
+            </p>
+          )}
           <p className={cn('font-semibold leading-snug', done && !rest && 'text-muted-foreground')}>
             {task.title}
             {task.kind === 'grammar-ways' && <span className="font-normal text-muted-foreground"> — {wayById(wayOf(day.date)).name}</span>}
+            {flat && (
+              <span className="whitespace-nowrap text-sm font-normal text-muted-foreground">
+                {task.minutes > 0 && ` ${task.minutes} phút`}
+                {showDate && `, ${showDate}`}
+              </span>
+            )}
           </p>
           {!compact && !(lock && !done) && <p className="mt-1 text-sm text-muted-foreground">{task.detail}</p>}
           {ts && (task.kind === 'grammar-learn' || task.kind === 'grammar-drill') && (
@@ -218,7 +250,8 @@ export function TaskCard({ task, day, ctx, compact, showDate, emphasis, part }: 
             </p>
           )}
         </div>
-        {!rest && (
+        {flat && buttons}
+        {!rest && !flat && (
           <span className="mt-1 shrink-0" aria-label={done ? 'đã xong' : 'chưa xong'}>
             {done ? <CheckCircle2 className="size-5 text-success" /> : <Circle className="size-5 text-input" />}
           </span>
@@ -226,7 +259,7 @@ export function TaskCard({ task, day, ctx, compact, showDate, emphasis, part }: 
       </div>
 
       {task.kind === 'vocab-new' && (
-        <div className="mt-3">
+        <div className={flat ? 'mt-2 pl-8' : 'mt-3'}>
           <button type="button" onClick={() => setOpen((o) => !o)} className="flex items-center gap-1 text-sm font-medium text-primary hover:underline" aria-expanded={open}>
             <ChevronDown className={cn('size-4 transition-transform', open && 'rotate-180')} aria-hidden /> {open ? 'Ẩn danh sách từ' : `Xem ${wordsOf(task).length} từ`}
           </button>
@@ -235,7 +268,7 @@ export function TaskCard({ task, day, ctx, compact, showDate, emphasis, part }: 
       )}
 
       {task.kind === 'vocab-active' && (
-        <div className="mt-3">
+        <div className={flat ? 'mt-2 pl-8' : 'mt-3'}>
           <button type="button" onClick={() => setOpen((o) => !o)} className="flex items-center gap-1 text-sm font-medium text-primary hover:underline" aria-expanded={open}>
             <ChevronDown className={cn('size-4 transition-transform', open && 'rotate-180')} aria-hidden /> {open ? 'Ẩn các cụm từ' : `Xem ${activeWordsOf(task).length} cụm từ`}
           </button>
@@ -254,20 +287,7 @@ export function TaskCard({ task, day, ctx, compact, showDate, emphasis, part }: 
         </div>
       )}
 
-      {!rest && !lock && (task.href || !AUTO_ONLY.includes(task.kind)) && (
-        <div className="mt-3 flex flex-wrap items-center gap-2 pl-[52px]">
-          {task.href && !lock && (
-            <Button size="sm" asChild variant={done || emphasis === 'quiet' ? 'outline' : 'default'}>
-              <Link to={task.href}>{task.kind === 'vocab-active' ? (done ? 'Xem / sửa câu' : 'Học cụm & viết câu') : done ? 'Làm lại' : task.kind === 'vocab-new' ? 'Mở Sổ từ' : 'Bắt đầu'}</Link>
-            </Button>
-          )}
-          {!AUTO_ONLY.includes(task.kind) && !lock && (
-            <Button size="sm" variant="ghost" onClick={() => setManualDone(task.id, !done)} aria-pressed={done}>
-              <Check /> {done ? 'Bỏ đánh dấu' : 'Đánh dấu đã xong'}
-            </Button>
-          )}
-        </div>
-      )}
+      {!flat && buttons}
     </div>
   );
 }

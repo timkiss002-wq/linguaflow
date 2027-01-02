@@ -1,8 +1,7 @@
-import { Bell, BookOpen, X } from 'lucide-react';
+import { Bell } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
-import { useStudyLanguage } from '@/features/study/context';
 import { useDailyGoal } from './goal';
 
 const today = () => new Date().toLocaleDateString('en-CA');
@@ -26,12 +25,11 @@ const REMIND_AT = [12, 20];
 const SNOOZE_MS = 2 * 60 * 60 * 1000;
 
 /**
- * Daily vocabulary goal: a banner on every page until 10 new words are learned today,
+ * Daily vocabulary goal: on the home page until the new words of today are learned,
  * plus (if the learner allows it) a system notification at noon and 8 pm while the app is open.
  */
 export function DailyGoalReminder() {
   const goal = useDailyGoal();
-  const { lang } = useStudyLanguage();
   const navigate = useNavigate();
   const [snoozedUntil, setSnoozedUntil] = useState(() => Number(read('vocab:snooze') ?? 0));
   const [permission, setPermission] = useState<NotificationPermission | 'unsupported'>(() => (typeof Notification === 'undefined' ? 'unsupported' : Notification.permission));
@@ -76,40 +74,40 @@ export function DailyGoalReminder() {
   };
 
   return (
-    <div className="border-b border-primary/20 bg-accent/60" role="status" data-testid="daily-goal-reminder">
-      <div className="mx-auto flex w-full max-w-7xl flex-wrap items-center gap-x-4 gap-y-2 px-4 py-2 text-sm sm:px-6">
-        <span className="flex items-center gap-2 font-medium text-accent-foreground">
-          <BookOpen className="size-4 shrink-0" aria-hidden />
-          Từ vựng hôm nay: {goal.learned}/{goal.goal} từ mới {lang === 'zh' ? 'tiếng Trung' : 'tiếng Anh'}
-        </span>
-        <span className="h-1.5 w-28 overflow-hidden rounded-full bg-primary/15" aria-hidden>
-          <span className="block h-full rounded-full bg-primary" style={{ width: `${(goal.learned / goal.goal) * 100}%` }} />
-        </span>
-        <span className="text-muted-foreground">Còn {left} từ để đạt mục tiêu.</span>
-        <span className="ml-auto flex items-center gap-1">
-          {permission === 'default' && (
-            <Button variant="ghost" size="sm" className="h-8 text-accent-foreground" onClick={enableNotifications}>
-              <Bell className="size-3.5" /> Nhắc tôi
-            </Button>
-          )}
-          <Button asChild size="sm" variant="outline">
-            <Link to="/review">Học ngay</Link>
-          </Button>
-          <button
-            type="button"
-            className="rounded-md p-2 text-muted-foreground hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-            aria-label="Ẩn 2 giờ"
-            title="Ẩn 2 giờ"
-            onClick={() => {
-              const until = Date.now() + SNOOZE_MS;
-              write('vocab:snooze', String(until));
-              setSnoozedUntil(until);
-            }}
-          >
-            <X className="size-4" />
-          </button>
-        </span>
+    <section role="status" aria-label="Từ mới hôm nay" data-testid="daily-goal-reminder">
+      <div className="flex items-baseline justify-between gap-3 border-b-2 border-foreground/80 pb-2">
+        <h2 className="font-bold">Từ mới hôm nay</h2>
+        <button
+          type="button"
+          className="text-sm text-muted-foreground hover:text-foreground hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+          onClick={() => {
+            const until = Date.now() + SNOOZE_MS;
+            write('vocab:snooze', String(until));
+            setSnoozedUntil(until);
+          }}
+        >
+          Ẩn 2 giờ
+        </button>
       </div>
-    </div>
+      <p className="mt-3 flex items-baseline gap-2.5">
+        <span className="text-4xl font-bold tabular-nums tracking-tight">
+          {goal.learned}/{goal.goal}
+        </span>
+        <span className="text-sm text-muted-foreground">còn {left} từ nữa là đủ</span>
+      </p>
+      <div className="mt-3 h-2 overflow-hidden rounded-sm bg-foreground/10" aria-hidden>
+        <div className="h-full bg-[#ffcb45]" style={{ width: `${(goal.learned / goal.goal) * 100}%` }} />
+      </div>
+      <div className="mt-4 flex flex-wrap items-center gap-2">
+        <Button asChild size="sm" variant="outline">
+          <Link to="/review">Học từ mới</Link>
+        </Button>
+        {permission === 'default' && (
+          <Button variant="ghost" size="sm" onClick={enableNotifications}>
+            <Bell className="size-3.5" /> Nhắc tôi
+          </Button>
+        )}
+      </div>
+    </section>
   );
 }
