@@ -587,3 +587,4 @@ myopia = Too much screen time may increase the risk of myopia in children.
 Intellectual achievement = Solving the problem was a great intellectual achievement.
 short sight = She wears glasses because of her short sight.
 put in charge = She was put in charge of the whole department.
+get in trouble = You will get in trouble if you copy someone else's homework.
