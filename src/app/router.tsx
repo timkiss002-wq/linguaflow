@@ -59,6 +59,11 @@ const ZhGapDayPage = lazy(() => import('@/pages/zh/ZhGapDayPage'));
 const ZhRoadPage = lazy(() => import('@/pages/zh/ZhRoadPage'));
 const ZhTalksPage = lazy(() => import('@/pages/zh/ZhTalksPage'));
 const ZhTalkPage = lazy(() => import('@/pages/zh/ZhTalkPage'));
+const CscaSubjectPage = lazy(() => import('@/pages/csca/CscaSubjectPage'));
+const CscaStagePage = lazy(() => import('@/pages/csca/CscaStagePage'));
+const CscaTestPage = lazy(() => import('@/pages/csca/CscaTestPage'));
+const CscaWordsPage = lazy(() => import('@/pages/csca/CscaWordsPage'));
+const CscaReviewPage = lazy(() => import('@/pages/csca/CscaReviewPage'));
 const HskkPage = lazy(() => import('@/pages/zh/HskkPage'));
 const DeHomePage = lazy(() => import('@/pages/de/DeHomePage'));
 const DeLessonPage = lazy(() => import('@/pages/de/DeLessonPage'));
@@ -160,6 +165,13 @@ export const router = createBrowserRouter([
           { path: '/zh/hoi-thoai/:sceneId', element: page(<ZhTalkPage />) },
           { path: '/zh/hskk', element: page(<HskkPage />) },
           { path: '/zh/hskk/lam/:promptId', element: page(<HskkRoomPage />) },
+          // Luyện thi CSCA: its own stages, tests and words, apart from the HSK road and notebook
+          { path: '/zh/csca', element: <Navigate to="/zh/csca/tieng-trung" replace /> },
+          { path: '/zh/csca/tu-vung', element: page(<CscaWordsPage />) },
+          { path: '/zh/csca/on-tu', element: page(<CscaReviewPage />) },
+          { path: '/zh/csca/:subject', element: page(<CscaSubjectPage />) },
+          { path: '/zh/csca/:subject/de-thi', element: page(<CscaTestPage />) },
+          { path: '/zh/csca/:subject/:n', element: page(<CscaStagePage />) },
         ],
       },
       {

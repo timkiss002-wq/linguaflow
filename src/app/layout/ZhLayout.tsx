@@ -1,15 +1,17 @@
-import { AudioLines, BookA, BookOpen, ClipboardCheck, GraduationCap, Languages, type LucideIcon, MessageCircle, MessagesSquare, Route, Sun, X } from 'lucide-react';
+import { AudioLines, BookA, BookOpen, ClipboardCheck, GraduationCap, Languages, type LucideIcon, MessageCircle, MessagesSquare, Route, ScrollText, Sun, X } from 'lucide-react';
 import type { ReactNode } from 'react';
 import { Link, Outlet, useLocation } from 'react-router-dom';
 import { ErrorState } from '@/components/ErrorState';
 import { Logo } from '@/components/Logo';
 import { Button } from '@/components/ui/button';
 import { Skeleton } from '@/components/ui/skeleton';
+import { useCsca } from '@/features/csca/store';
 import { useDueToday } from '@/features/dashboard/api';
 import { useDeProgress } from '@/features/de/store';
 import { useMoveOldProgress } from '@/features/hsk/api';
 import { TypingSoundButton } from '@/features/profile/TypingSoundButton';
 import { StudyLanguageProvider } from '@/features/study/StudyLanguageProvider';
+import { dueCsca } from '@/lib/csca/progress';
 import { dueCards } from '@/lib/de/progress';
 import { useSiteTheme } from '@/lib/ui/site';
 import { BottomTabs } from './BottomNav';
@@ -60,10 +62,26 @@ const ZH: SiteConfig = {
     { to: '/zh/ngu-phap', label: 'Ngữ pháp', hint: 'Ngữ pháp và sắp xếp câu', icon: Languages, end: false },
     { to: '/zh/hoi-thoai', label: 'Hội thoại', hint: 'Trò chuyện theo tình huống, có giọng đọc', icon: MessageCircle, end: false },
     { to: '/zh/hskk', label: 'HSKK', hint: 'Ôn luyện nói HSKK: 1 phút gợi ý + 7 phút gõ bài', icon: MessagesSquare, end: false },
+    {
+      to: '/zh/csca/tieng-trung',
+      label: 'Luyện thi CSCA',
+      short: 'CSCA',
+      hint: 'Tiếng Trung xã hội và Toán của kỳ thi CSCA, từ vựng riêng',
+      icon: ScrollText,
+      end: false,
+      tabs: [
+        { to: '/zh/csca/tieng-trung', label: 'Tiếng Trung xã hội' },
+        { to: '/zh/csca/toan', label: 'Toán' },
+        { to: '/zh/csca/tu-vung', label: 'Sổ từ CSCA' },
+        { to: '/zh/csca/on-tu', label: 'Ôn từ CSCA' },
+      ],
+    },
   ],
   focus: [
     { prefix: '/zh/hskk/lam/', exit: '/zh/hskk' },
     { prefix: '/zh/tu-vung/luyen', exit: '/zh/tu-vung' },
+    { prefix: '/zh/csca/tieng-trung/', exit: '/zh/csca/tieng-trung' },
+    { prefix: '/zh/csca/toan/', exit: '/zh/csca/toan' },
   ],
 };
 
@@ -130,7 +148,7 @@ export const KoLayout = () => (
 export const DeLayout = () => <DeSite />;
 function DeSite() {
   return (
-    <SiteLayout site={DE} due={dueCards(useDeProgress()).length}>
+    <SiteLayout site={DE} due={{ '/de/tu-vung': dueCards(useDeProgress()).length }}>
       <Outlet />
     </SiteLayout>
   );
@@ -138,7 +156,7 @@ function DeSite() {
 
 function ZhSite() {
   return (
-    <SiteLayout site={ZH} due={useDueToday()}>
+    <SiteLayout site={ZH} due={{ '/zh/tu-vung': useDueToday(), '/zh/csca/tieng-trung': dueCsca(useCsca()).length }}>
       <OldProgress>
         <Outlet />
       </OldProgress>
@@ -159,7 +177,7 @@ function OldProgress({ children }: { children: ReactNode }) {
   );
 }
 
-function SiteLayout({ site, due, children }: { site: SiteConfig; /** cards to review today, shown on the menu */ due?: number; children: ReactNode }) {
+function SiteLayout({ site, due, children }: { site: SiteConfig; /** cards to review today, shown on the menu: by the item's path */ due?: Record<string, number | undefined>; children: ReactNode }) {
   useSiteTheme();
   const ITEMS = site.items;
   const { pathname } = useLocation();
@@ -186,7 +204,7 @@ function SiteLayout({ site, due, children }: { site: SiteConfig; /** cards to re
   const items = ITEMS.map((i) => ({
     ...i,
     on: i.end ? pathname === i.to : [i.to, ...(i.tabs ?? []).map((t) => t.to)].some(at),
-    ...(i.tabs && due ? { badge: due, badgeTitle: `${due} thẻ cần ôn hôm nay` } : {}),
+    ...(due?.[i.to] ? { badge: due[i.to], badgeTitle: `${due[i.to]} thẻ cần ôn hôm nay` } : {}),
   }));
   const item = items.find((i) => i.on);
   const title = item?.label ?? site.name;
