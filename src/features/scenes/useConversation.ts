@@ -17,7 +17,7 @@ type Layer = keyof typeof LAYERS;
 /** The piano pieces of the café (scripts/build-cafe-piano.py). They follow each other, starting with another one each time. */
 export const TUNES = 4;
 const TUNE_KEY = 'scene:tune';
-function nextTune(): string {
+export function nextTune(): string {
   let n = 0;
   try {
     n = (Number(localStorage.getItem(TUNE_KEY)) || 0) % TUNES;
@@ -29,7 +29,7 @@ function nextTune(): string {
 }
 /** the noise of the place; rooms are quiet */
 const NOISE: Partial<Record<Place, string>> = { cafe: 'cafe', supermarket: 'supermarket', shop: 'supermarket', park: 'park', friends: 'park' };
-const fileUrl = (file: string) => `/sounds/places/${file}.mp3`;
+export const fileUrl = (file: string) => `/sounds/places/${file}.mp3`;
 
 const isOn = (layer: Layer) => {
   try {

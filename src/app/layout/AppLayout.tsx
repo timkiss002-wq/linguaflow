@@ -5,7 +5,6 @@ import { Button } from '@/components/ui/button';
 import { useSiteTheme } from '@/lib/ui/site';
 import { cn } from '@/lib/utils';
 import { TypingSoundButton } from '@/features/profile/TypingSoundButton';
-import { DailyGoalReminder } from '@/features/review/DailyGoalReminder';
 import { StudyLanguageProvider } from '@/features/study/StudyLanguageProvider';
 import { BottomNav } from './BottomNav';
 import { isFocusRoute, sectionFor } from './nav';
@@ -71,10 +70,9 @@ function Shell() {
       </header>
       <div className="lg:pl-60">
         <TopBar />
-        {/* Daily vocabulary goal: only on the home page (the Review page has its own card), not on every page. */}
-        {pathname === '/dashboard' && <DailyGoalReminder />}
         <main className="min-w-0 pb-24 lg:pb-0" data-section={area}>
-          <div className="mx-auto w-full max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
+          {/* the café of the home page goes from edge to edge */}
+          <div className={cn(pathname !== '/dashboard' && 'mx-auto w-full max-w-7xl px-4 py-6 sm:px-6 lg:px-8')}>
             <Outlet />
           </div>
         </main>

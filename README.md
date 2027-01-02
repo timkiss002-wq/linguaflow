@@ -7,7 +7,16 @@
 LinguaFlow giờ chỉ dạy **tiếng Anh, IELTS Reading và Writing**. Tiếng Trung, Listening, nghe – chép chính tả và bài
 kiểm tra trình độ thích ứng cũ đã được bỏ (đường dẫn cũ chuyển về trang mới).
 
-- **Hôm nay** (`/dashboard`): việc của ngày hôm nay trong lộ trình; việc còn nợ của ngày trước hiện trước.
+- **Hôm nay** (`/dashboard`, từ 02/01/2027 là **quán cà phê**):
+  - **Câu ngữ pháp mỗi ngày**: mở trang là có một người trong quán nói một câu còn thiếu, chọn một trong ba gói đường (phím 1–3).
+    Sai thì hiện ngay giải thích: điều cần nhớ, lý do của từng lựa chọn, công thức, câu tương tự. Mỗi ngày một câu theo lịch; bấm
+    **Câu khác** mới có thêm (câu sai từ hôm trước quay lại trước). 100 câu, mỗi cấu trúc IELTS 5 câu: sửa `content/daily/cafe.txt` →
+    `node scripts/build-cafe.mjs`, thu giọng bằng `scripts/build-voices.py`; hết thì tới trắc nghiệm của 20 cấu trúc. Lưu ở `cafe:v1`.
+    Cách chọn câu: `src/lib/cafe/`.
+  - **Phiếu** kẹp ở mép quầy là kế hoạch của ngày (việc còn nợ làm trước); cốc cà phê phin đầy dần theo số việc đã xong. Danh sách đầy đủ
+    (xem từ, đánh dấu xong, học vượt) ở ngay dưới quán.
+  - Quán vẽ bằng SVG trong `src/features/cafe/`: sáng, trưa, chiều, tối theo giờ máy; nắng, mây, mưa theo ngày. Mọi chuyển động dừng khi
+    người dùng tắt hiệu ứng trong hệ điều hành, khi bấm nút dừng, hoặc khi quán ra khỏi màn hình. Nhạc chỉ bật khi bấm.
 - **Lộ trình** (`/lo-trinh`): 3 giai đoạn — Nền tảng (16/11 → 10/01: ngữ pháp, 15 từ/ngày), Luyện tập
   (11/01 → 07/03: Reading theo dạng câu, Writing theo khung, 12 từ/ngày, nghỉ Tết 04–14/02), Thi thử (08/03 → 15/04).
   Mỗi ngày (`/lo-trinh/:date`) có danh sách việc, link tới bài tập và danh sách từ cần học. Không khóa theo lịch: học xong ngày trước là mở được ngày sau (học vượt).

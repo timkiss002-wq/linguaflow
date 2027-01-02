@@ -1,4 +1,5 @@
-"""Records the lines of the conversations (content/daily/scenes.json) with Kokoro, an open voice model (Apache 2.0).
+"""Records the lines of the conversations (content/daily/scenes.json) and the sentences of the café on the home page
+(content/daily/cafe.json) with Kokoro, an open voice model (Apache 2.0).
 
     pip install kokoro-onnx soundfile scipy
     download kokoro-v1.0.onnx and voices-v1.0.bin from https://github.com/thewh1teagle/kokoro-onnx/releases (model-files-v1.0)
@@ -17,10 +18,27 @@ from scipy.signal import butter, sosfilt
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "public/sounds/talks"
-VOICES = {"Linh": "af_heart", "Mai": "af_sarah", "Nam": "am_michael", "David": "bm_george", "me": "am_fenrir"}
+VOICES = {"Linh": "af_heart", "Mai": "af_sarah", "Nam": "am_michael", "David": "bm_george", "me": "am_fenrir",
+          # the café
+          "mia": "af_bella", "ben": "bm_fable", "rose": "bf_isabella", "leo": "am_puck", "anna": "bf_emma", "sam": "am_echo"}
+PACE = {"rose": 0.92}
 SR = 24000
 # written the way an English voice says them right
 SPOKEN = {"pho": "fuh", "Nam": "Nahm", "Hoi An": "Hoy Ahn", "Da Lat": "Dah Laht", "Da Nang": "Dah Nahng", "Aww": "Oh"}
+
+
+ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+TENS = "- - twenty thirty forty fifty sixty seventy eighty ninety".split()
+
+
+def two(n):
+    return ONES[n] if n < 20 else TENS[n // 10] + (f" {ONES[n % 10]}" if n % 10 else "")
+
+
+def numbers(text):
+    """1925 is a year, not one thousand nine hundred and twenty-five."""
+    text = re.sub(r"\b(1\d|20)([1-9]\d)\b", lambda m: f"{two(int(m[1]))} {two(int(m[2]))}", text)
+    return re.sub(r"(\d+)%", r"\1 percent", text)
 
 
 def clip_name(who, text):
@@ -40,6 +58,8 @@ def lines():
         for p in s["patterns"]:
             yield "me", p["said"], ""
             yield "me", p["more"], ""
+    for q in json.loads((ROOT / "content/daily/cafe.json").read_text())["questions"]:
+        yield q["who"], re.sub(r"[\[\]{}]", "", q["s"]), ""
 
 
 def warm(a):
@@ -65,8 +85,10 @@ def say(k, who, text, key):
         written = part
         for a, b in SPOKEN.items():
             part = re.sub(rf"\b{a}\b", b, part)
+        part = numbers(part)
         words = len(part.split())
         speed = 0.88 if key and (key in written or written.rstrip(".!?") in key) else 0.98 if words <= 3 else 0.93
+        speed *= PACE.get(who, 1)
         a, _ = k.create(part[0].upper() + part[1:], voice=VOICES[who], speed=speed, lang="en-gb" if VOICES[who][0] == "b" else "en-us")
         out += [warm(trim(np.asarray(a, dtype=np.float64))), np.zeros(int(SR * (0.22 if words <= 3 else 0.36)))]
     a = np.concatenate(out[:-1])

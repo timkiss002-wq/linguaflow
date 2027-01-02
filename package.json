@@ -21,6 +21,7 @@
   },
   "dependencies": {
     "@fontsource-variable/bricolage-grotesque": "^5.3.2",
+    "@fontsource-variable/source-serif-4": "^6.0.3",
     "@fontsource/be-vietnam-pro": "^5.3.0",
     "@fontsource/gowun-batang": "^5.3.1",
     "@fontsource/noto-serif-sc": "^5.3.2",

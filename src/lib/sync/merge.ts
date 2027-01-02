@@ -19,6 +19,7 @@ export const SYNCED_KEYS = [
   'zh-arrange:v1',
   'zh-talk:v1',
   'csca:v1',
+  'cafe:v1',
   'ko-talk:v1',
   'de-talk:v1',
   'de:v1',

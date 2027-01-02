@@ -1,0 +1,1374 @@
+/*
+ * The café of the home page (features/cafe/CafeHome.tsx).
+ *
+ * The drawing stands on a stage of 1600 × 560 units (stage.tsx); --u is one unit in pixels, so it covers the whole width like a
+ * picture with "cover", its bottom edge always on the bar. The colours below belong to the café, not to the theme: they change
+ * with the hour (data-light) and the sky (data-weather) of the café itself.
+ */
+.cafe {
+  container: cafe / inline-size;
+  position: relative;
+  isolation: isolate;
+  color: var(--cream);
+  background: var(--bar);
+
+  /* paper, ink and the bar: the same at every hour, so what is written stays readable */
+  --ink: #1b2452;
+  --ink-2: #55608f;
+  --cream: #fff6e6;
+  --paper: #fffdf8;
+  --bar: #1f2c63;
+  --bar-2: #18234f;
+  --yellow: #ffcb45;
+  --good: #1d7a4c;
+  --good-soft: #dff3e4;
+  --bad: #bf3422;
+  --bad-soft: #fde6de;
+
+  /* daylight */
+  --wall-1: #f8b978;
+  --wall-2: #fcd9a2;
+  --mural: #efa563;
+  --berry: #e8894e;
+  --on-wall: #1b2452;
+  --grout: #0f4a4b;
+  --tile-1: #1b6f6e;
+  --tile-2: #23807b;
+  --tile-3: #17625f;
+  --tile-4: #2d918a;
+  --wood-1: #6a3a22;
+  --wood-2: #a5623a;
+  --wood-3: #cf8c58;
+  --frame: #fff4e0;
+  --lamp: #1f2c63;
+  --lamp-2: #151e48;
+  --bulb: #fff6dc;
+  --red: #d8442e;
+  --red-2: #b02f20;
+  --glow: 0;
+  --beam: 0.28;
+  --glare: 0.13;
+  --dim: 0;
+
+  --sky-1: #7cc8ee;
+  --sky-2: #d9f1f6;
+  --sun: #ffe08a;
+  --cloud: #ffffff;
+  --far: #b7d9e0;
+  --house: #f7c95c;
+  --house-2: #e3a93c;
+  --roof: #b5533a;
+  --roof-2: #93402b;
+  --trim: #fff8e8;
+  --shutter: #2e7d5c;
+  --shutter-2: #226248;
+  --lit: #6fa9b8;
+  --lit-2: #86bcc7;
+  --shop: #9c5b3a;
+  --awning: #d8442e;
+  --awning-2: #2b6fb0;
+  --pink: #f2a79d;
+  --pink-2: #da8579;
+  --blue: #7fb0c8;
+  --blue-2: #6394ad;
+  --sign: #1f2c63;
+  --iron: #43465c;
+  --tin: #a7b4c4;
+  --walk: #d9cdbb;
+  --road: #8c909e;
+  --bark: #76503a;
+  --leaf: #58a866;
+  --leaf-2: #3d8a54;
+  --leaf-3: #85c77f;
+}
+.cafe[data-light='morning'] {
+  --wall-1: #f9c184;
+  --wall-2: #fee0b2;
+  --mural: #f2ad6c;
+  --sky-1: #9ad4ee;
+  --sky-2: #fff0d2;
+  --sun: #ffd56b;
+  --beam: 0.42;
+}
+.cafe[data-light='dusk'] {
+  --wall-1: #ee9a62;
+  --wall-2: #fbc283;
+  --mural: #e08750;
+  --berry: #cf6a3c;
+  --sky-1: #6f5cab;
+  --sky-2: #ffb07c;
+  --sun: #ffe3a1;
+  --cloud: #f7a6a0;
+  --far: #a5749c;
+  --house: #efab57;
+  --house-2: #cf8340;
+  --pink: #e08a88;
+  --pink-2: #bf6a70;
+  --blue: #7f86b4;
+  --blue-2: #666d9d;
+  --trim: #ffe9cf;
+  --lit: #ffd88a;
+  --lit-2: #a98aa8;
+  --shop: #84482f;
+  --walk: #c9a594;
+  --road: #6f6682;
+  --leaf: #4d8f5f;
+  --leaf-2: #35704e;
+  --leaf-3: #7fae74;
+  --glow: 0.55;
+  --beam: 0.3;
+  --glare: 0.1;
+}
+.cafe[data-light='night'] {
+  --wall-1: #9a4a38;
+  --wall-2: #c8714a;
+  --mural: #8a3f31;
+  --berry: #7c3529;
+  --on-wall: #fff4dd;
+  --grout: #0a3138;
+  --tile-1: #14505a;
+  --tile-2: #1a5f66;
+  --tile-3: #104650;
+  --tile-4: #226e73;
+  --wood-1: #532c1b;
+  --wood-2: #8d5030;
+  --wood-3: #b87748;
+  --frame: #ecd0a8;
+  --bulb: #fff3c4;
+  --red: #c43a28;
+  --red-2: #93261b;
+  --glow: 1;
+  --beam: 0;
+  --glare: 0.07;
+  --sky-1: #101a45;
+  --sky-2: #34417f;
+  --cloud: #3c4a86;
+  --far: #26326a;
+  --house: #b08144;
+  --house-2: #8a6034;
+  --roof: #6d3430;
+  --roof-2: #532625;
+  --trim: #cdb896;
+  --shutter: #1f5548;
+  --shutter-2: #163f36;
+  --lit: #ffd876;
+  --lit-2: #ffc35c;
+  --shop: #5d3526;
+  --awning: #a93527;
+  --awning-2: #234f86;
+  --pink: #9c6070;
+  --pink-2: #7d4a5c;
+  --blue: #4d6595;
+  --blue-2: #3c5180;
+  --iron: #171a30;
+  --tin: #67728f;
+  --walk: #6a5d6d;
+  --road: #3a3e5c;
+  --bark: #3f2c2b;
+  --leaf: #2c6150;
+  --leaf-2: #1f4a42;
+  --leaf-3: #3d7860;
+}
+.cafe[data-weather='rain'] {
+  --beam: 0;
+}
+.cafe[data-weather='rain']:not([data-light='night']) {
+  --sky-1: #8fa9bd;
+  --sky-2: #cddbe1;
+  --far: #a9bcc7;
+  --house: #dcb765;
+  --house-2: #c0964a;
+  --pink: #d79c97;
+  --pink-2: #ba7f7b;
+  --blue: #7999ac;
+  --blue-2: #608194;
+  --lit: #ffe09a;
+  --road: #747b8c;
+  --walk: #b9b2a9;
+  --leaf: #4a8f5d;
+  --glow: 0.35;
+}
+.cafe[data-weather='cloud']:not([data-light='night']) {
+  --beam: 0.1;
+}
+
+.cafe-stage {
+  position: relative;
+  container-type: size;
+  overflow: hidden;
+  height: clamp(300px, min(34cqw, 64svh), 780px);
+  --cx: 800;
+}
+@container cafe (max-width: 899px) {
+  .cafe-stage {
+    height: clamp(232px, 60cqw, 340px);
+    --cx: 960;
+  }
+}
+.cafe-layer {
+  --u: max(100cqw / 1600, 100cqh / 560);
+  position: absolute;
+  /* the unit --cx stands in the middle, but the picture never ends before the right edge */
+  left: calc(50cqw + var(--x) * var(--u) - min(var(--cx) * var(--u), 1600 * var(--u) - 50cqw));
+  top: calc(100cqh - (560 - var(--y)) * var(--u));
+  width: calc(var(--w) * var(--u));
+  height: calc(var(--h) * var(--u));
+  overflow: visible;
+  pointer-events: none;
+}
+.cafe-pane {
+  overflow: hidden;
+}
+.cafe-pane .cafe-layer {
+  left: calc((var(--x) - var(--ox)) * var(--u));
+  top: calc((var(--y) - var(--oy)) * var(--u));
+}
+.cafe-glass {
+  border-radius: 50% 50% 0 0 / 38.46% 38.46% 0 0;
+  background: var(--sky-2);
+}
+.cafe-light {
+  opacity: var(--glow);
+}
+.cafe-touch {
+  cursor: pointer;
+  pointer-events: auto;
+  border-radius: 40px;
+}
+.cafe-heart {
+  opacity: 0;
+}
+.cafe-person {
+  translate: calc(var(--px, 0) * var(--d) * 1px) 0;
+}
+.cafe-shade {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(90deg, rgb(10 16 50 / calc(0.32 * var(--glow))), transparent 26%, transparent 78%, rgb(10 16 50 / calc(0.26 * var(--glow))));
+}
+.cafe-rain {
+  position: absolute;
+  inset: -60px 0 0;
+  background-image: linear-gradient(102deg, transparent 47%, rgb(255 255 255 / 0.55) 48%, rgb(255 255 255 / 0.55) 51%, transparent 52%), linear-gradient(102deg, transparent 47%, rgb(255 255 255 / 0.35) 48%, rgb(255 255 255 / 0.35) 50%, transparent 51%);
+  background-size:
+    34px 60px,
+    22px 42px;
+  background-position:
+    0 0,
+    12px 20px;
+}
+
+/* ---------- what moves ---------- */
+.cafe-eyes {
+  transform: translate(calc(var(--px, -0.5) * 2.4px), calc(var(--py, 0) * 1.8px));
+}
+.cafe-blink,
+.cafe-talk,
+.cafe-purr,
+.cafe-breathe {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.cafe-breathe,
+.cafe-purr {
+  transform-origin: 50% 100%;
+}
+.cafe-head {
+  transform-origin: 2px -24px;
+  transition: transform 0.45s cubic-bezier(0.3, 1.5, 0.5, 1);
+}
+.cafe-head.is-hmm {
+  transform: rotate(-7deg);
+}
+.cafe-head.is-happy {
+  transform: rotate(3.5deg) translateY(-3px);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .cafe-blink {
+    animation: cafe-blink 4.6s infinite;
+  }
+  .cafe-talk {
+    animation: cafe-talk 0.19s ease-in-out infinite alternate;
+  }
+  .cafe-head.is-talk {
+    animation: cafe-nod 1.3s ease-in-out infinite;
+  }
+  .cafe-head.is-happy {
+    animation: cafe-laugh 0.5s ease-in-out 3;
+  }
+  .cafe-breathe {
+    animation: cafe-breathe 4.4s ease-in-out infinite;
+  }
+  .cafe-purr {
+    animation: cafe-breathe 3.6s ease-in-out infinite;
+  }
+  .cafe-person {
+    animation: cafe-arrive 0.55s cubic-bezier(0.2, 1.25, 0.4, 1) both;
+  }
+  .cafe-lamp {
+    animation: cafe-sway 7s ease-in-out infinite;
+    transform-origin: 50% 0;
+  }
+  .cafe-tail {
+    animation: cafe-tail 3.8s ease-in-out infinite;
+    transform-origin: 72% 14%;
+  }
+  .cafe-steam {
+    animation: cafe-steam 4.2s ease-in-out infinite;
+    transform-origin: 50% 100%;
+  }
+  .cafe-drip {
+    animation: cafe-drip 2.6s cubic-bezier(0.5, 0, 0.9, 0.6) infinite;
+  }
+  .cafe-pour {
+    animation: cafe-pour 7s linear infinite;
+  }
+  .cafe-needle {
+    animation: cafe-needle 3.4s ease-in-out infinite;
+    transform-origin: 201px 408px;
+  }
+  .cafe-led {
+    animation: cafe-led 2s steps(2, jump-none) infinite;
+  }
+  .cafe-star {
+    animation: cafe-led 3.4s ease-in-out infinite alternate;
+  }
+  .cafe-daisies {
+    animation: cafe-sway 6s ease-in-out infinite reverse;
+    transform-origin: 50% 100%;
+  }
+  .cafe-tree {
+    animation: cafe-tree 7s ease-in-out infinite;
+    transform-origin: 1526px 290px;
+  }
+  .cafe-cloud {
+    animation: cafe-cloud 70s linear infinite;
+  }
+  .cafe-cloud.is-late {
+    animation-duration: 96s;
+    animation-delay: -50s;
+  }
+  .cafe-wheel {
+    animation: cafe-wheel 1.5s linear infinite;
+  }
+  .cafe-pass.is-bike {
+    animation: cafe-pass-right 26s linear infinite;
+    animation-delay: -7s;
+  }
+  .cafe-pass.is-walk {
+    animation: cafe-pass-right 34s linear infinite;
+    animation-delay: -9s;
+  }
+  .cafe-pass.is-scooter {
+    animation: cafe-pass-left 19s linear infinite;
+    animation-delay: -12s;
+  }
+  .cafe-walk {
+    animation: cafe-nod 0.7s ease-in-out infinite;
+  }
+  .cafe-rain {
+    animation: cafe-rain 0.55s linear infinite;
+  }
+  .cafe-bars {
+    animation: cafe-bars 0.9s ease-in-out infinite alternate;
+  }
+  .cafe-heart {
+    animation: cafe-heart 1.7s ease-out both;
+  }
+}
+.cafe-stage[data-still] *,
+.cafe-stage[data-still] *::before {
+  animation-play-state: paused !important;
+}
+
+@keyframes cafe-bars {
+  33% {
+    background-size:
+      4px 100%,
+      4px 40%,
+      4px 75%;
+  }
+  66% {
+    background-size:
+      4px 35%,
+      4px 85%,
+      4px 100%;
+  }
+}
+@keyframes cafe-heart {
+  0% {
+    opacity: 0;
+    transform: translateY(40%) scale(0.5);
+  }
+  25% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-170%) scale(1.15);
+  }
+}
+@keyframes cafe-blink {
+  0%,
+  93%,
+  100% {
+    transform: scaleY(1);
+  }
+  96% {
+    transform: scaleY(0.08);
+  }
+}
+@keyframes cafe-talk {
+  from {
+    transform: scaleY(0.28);
+  }
+  to {
+    transform: scaleY(1.06);
+  }
+}
+@keyframes cafe-nod {
+  50% {
+    transform: translateY(2.5px) rotate(-1.6deg);
+  }
+}
+@keyframes cafe-laugh {
+  50% {
+    transform: rotate(5deg) translateY(-7px);
+  }
+}
+@keyframes cafe-breathe {
+  50% {
+    transform: scaleY(1.012);
+  }
+}
+@keyframes cafe-arrive {
+  from {
+    transform: translateY(46%);
+  }
+}
+@keyframes cafe-sway {
+  0%,
+  100% {
+    transform: rotate(-1.3deg);
+  }
+  50% {
+    transform: rotate(1.3deg);
+  }
+}
+@keyframes cafe-tail {
+  0%,
+  60%,
+  100% {
+    transform: rotate(0);
+  }
+  72% {
+    transform: rotate(13deg);
+  }
+  84% {
+    transform: rotate(-9deg);
+  }
+}
+@keyframes cafe-steam {
+  0% {
+    transform: translateY(16%) scaleY(0.6);
+    opacity: 0;
+  }
+  35% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translateY(-20%) scaleY(1.12);
+    opacity: 0;
+  }
+}
+@keyframes cafe-drip {
+  0%,
+  45% {
+    transform: translateY(0) scale(0.2);
+    opacity: 0;
+  }
+  58% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  99% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(calc(var(--fall) * var(--u)));
+    opacity: 1;
+  }
+}
+@keyframes cafe-pour {
+  0%,
+  52% {
+    opacity: 1;
+  }
+  54%,
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes cafe-needle {
+  0%,
+  100% {
+    transform: rotate(-34deg);
+  }
+  50% {
+    transform: rotate(22deg);
+  }
+}
+@keyframes cafe-led {
+  to {
+    opacity: 0.25;
+  }
+}
+@keyframes cafe-tree {
+  50% {
+    transform: rotate(1.1deg);
+  }
+}
+@keyframes cafe-cloud {
+  from {
+    transform: translateX(calc(-180 * var(--u)));
+  }
+  to {
+    transform: translateX(calc(460 * var(--u)));
+  }
+}
+@keyframes cafe-wheel {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes cafe-pass-right {
+  0% {
+    transform: translateX(calc(-180 * var(--u)));
+  }
+  62%,
+  100% {
+    transform: translateX(calc(470 * var(--u)));
+  }
+}
+@keyframes cafe-pass-left {
+  0% {
+    transform: translateX(calc(470 * var(--u)));
+  }
+  55%,
+  100% {
+    transform: translateX(calc(-190 * var(--u)));
+  }
+}
+@keyframes cafe-rain {
+  to {
+    transform: translate(-13px, 60px);
+  }
+}
+
+/* ---------- what is said ---------- */
+.cafe-bubble {
+  position: relative;
+  z-index: 2;
+  margin: -18px 16px 0;
+  padding: 16px 20px 18px;
+  border-radius: 20px;
+  background: #fff;
+  color: var(--ink);
+}
+.cafe-who {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 14px;
+  color: var(--ink-2);
+}
+.cafe-who b {
+  font-weight: 700;
+  color: var(--ink);
+}
+.cafe-when {
+  font-weight: 600;
+  color: var(--bad);
+}
+.cafe-say {
+  margin-top: 8px;
+  outline: none;
+  font-family: 'Source Serif 4 Variable', Georgia, serif;
+  font-size: clamp(22px, 5.8cqw, 32px);
+  font-weight: 560;
+  line-height: 1.32;
+  letter-spacing: -0.005em;
+  text-wrap: pretty;
+}
+.cafe-bubble.is-long .cafe-say {
+  font-size: clamp(20px, 5.2cqw, 29px);
+}
+.cafe-gap {
+  display: inline-block;
+  min-width: 4.1em;
+  min-height: 1.18em;
+  padding: 0 0.28em;
+  margin: 0 0.05em;
+  vertical-align: bottom;
+  border-radius: 0.2em;
+  border: 2px dashed #7d8bc6;
+  background: #eef1fb;
+  text-align: center;
+  line-height: 1.18;
+}
+.cafe-gap[data-filled] {
+  min-width: 0;
+  border: 0;
+  padding: 0 0.22em;
+  background: var(--good-soft);
+  color: var(--good);
+  font-weight: 700;
+}
+.cafe-clue {
+  color: inherit;
+  background: none;
+}
+.cafe-clue[data-on] {
+  background: linear-gradient(transparent 58%, #ffdf85 58% 94%, transparent 94%);
+}
+.cafe-vi,
+.cafe-meaning {
+  display: block;
+  margin-top: 10px;
+  min-height: 24px;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink-2);
+  text-align: left;
+}
+.cafe-meaning {
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 4px;
+}
+.cafe-meaning:hover {
+  color: var(--ink);
+}
+.cafe-beak {
+  position: absolute;
+  top: -36px;
+  left: calc(50% - min(150px, 30cqw));
+  width: 54px;
+  rotate: -90deg;
+}
+
+/* ---------- the front of the bar ---------- */
+.cafe-bar {
+  position: relative;
+  display: grid;
+  gap: 30px;
+  padding: 20px 16px 30px;
+}
+.cafe-sachets {
+  display: grid;
+  gap: 12px;
+}
+.cafe-sachet {
+  display: block;
+  width: 100%;
+  border-radius: 8px;
+  text-align: left;
+  filter: drop-shadow(0 3px 0 rgb(8 12 40 / 0.45));
+  transition:
+    translate 0.16s,
+    rotate 0.16s,
+    opacity 0.25s;
+}
+.cafe-sachet-paper {
+  --z: 5px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  height: 100%;
+  min-height: 56px;
+  padding: 8px 22px 8px 17px;
+  color: var(--ink);
+  background:
+    linear-gradient(90deg, transparent 46px, rgb(27 36 82 / 0.12) 46px 48px, transparent 48px calc(100% - 20px), rgb(27 36 82 / 0.12) calc(100% - 20px) calc(100% - 18px), transparent 0),
+    linear-gradient(90deg, var(--stripe) 46px, #fffaf0 46px calc(100% - 18px), var(--stripe) 0);
+  mask:
+    conic-gradient(from 45deg at left, #0000, #000 1deg 89deg, #0000 90deg) left / 51% calc(2 * var(--z)) repeat-y,
+    conic-gradient(from -135deg at right, #0000, #000 1deg 89deg, #0000 90deg) right / 51% calc(2 * var(--z)) repeat-y;
+}
+.cafe-sachet[data-i='0'] {
+  --stripe: #c93a26;
+  --on-stripe: #fff;
+}
+.cafe-sachet[data-i='1'] {
+  --stripe: #15686a;
+  --on-stripe: #fff;
+}
+.cafe-sachet[data-i='2'] {
+  --stripe: #f2b632;
+  --on-stripe: #1b2452;
+}
+.cafe-sachet[data-i='3'] {
+  --stripe: #2b5fae;
+  --on-stripe: #fff;
+}
+.cafe-sachet-n {
+  display: grid;
+  place-items: center;
+  width: 20px;
+  flex: none;
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--on-stripe);
+}
+.cafe-sachet-word {
+  font-family: 'Source Serif 4 Variable', Georgia, serif;
+  font-size: 20px;
+  font-weight: 650;
+  line-height: 1.2;
+}
+.cafe-sachet-word.is-empty {
+  font-style: italic;
+  font-weight: 500;
+}
+/* the ring of the keyboard: yellow on the bar, ink on paper, white with an ink edge over the picture */
+.cafe :is(button, a, summary):focus-visible {
+  outline: 3px solid var(--yellow);
+  outline-offset: 3px;
+}
+.cafe :is(.cafe-bubble, .cafe-sheet, .cafe-receipt) :is(button, a, summary):focus-visible {
+  outline-color: var(--ink);
+}
+.cafe-stage button:focus-visible {
+  outline-color: #fff;
+  box-shadow: 0 0 0 9px var(--ink);
+}
+@media (hover: hover) {
+  .cafe-sachet:not(:disabled):hover {
+    translate: 0 -5px;
+    rotate: -1.2deg;
+  }
+}
+.cafe-sachet:not(:disabled):active {
+  translate: 0 1px;
+}
+.cafe-sachet[data-state='right'] {
+  --stripe: var(--good);
+  --on-stripe: #fff;
+}
+.cafe-sachet[data-state='right'] .cafe-sachet-word {
+  color: var(--good);
+}
+.cafe-sachet[data-state='wrong'] {
+  --stripe: #8d93ad;
+  --on-stripe: #fff;
+}
+.cafe-sachet[data-state='wrong'] .cafe-sachet-word {
+  color: var(--bad);
+  text-decoration: line-through;
+  text-decoration-thickness: 2px;
+}
+.cafe-sachet[data-state='rest'] {
+  opacity: 0.6;
+}
+
+.cafe-yellow,
+.cafe-plain {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 18px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+.cafe-yellow {
+  background: var(--yellow);
+  color: var(--ink);
+}
+.cafe-yellow:hover {
+  background: #ffd76d;
+}
+.cafe-plain {
+  border: 1.5px solid #aab3d6;
+  color: var(--ink);
+  font-weight: 600;
+}
+.cafe-plain:hover {
+  border-color: var(--ink);
+}
+.cafe-yellow svg,
+.cafe-plain svg {
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+
+/* ---------- why ---------- */
+.cafe-sheet {
+  margin-top: 18px;
+  padding: 20px 18px 22px;
+  border-radius: 14px;
+  background: var(--paper);
+  color: var(--ink);
+}
+.cafe-verdict {
+  font-weight: 700;
+  color: var(--bad);
+}
+.cafe-verdict[data-ok] {
+  color: var(--good);
+}
+.cafe-solved {
+  margin-top: 6px;
+  font-family: 'Source Serif 4 Variable', Georgia, serif;
+  font-size: clamp(18px, 1.7cqw, 22px);
+  font-weight: 560;
+  line-height: 1.45;
+}
+.cafe-filled {
+  font-weight: 750;
+  color: var(--good);
+}
+.cafe-sheet h2 {
+  margin-top: 12px;
+  max-width: 34em;
+  font-size: clamp(19px, 1.9cqw, 24px);
+  font-weight: 800;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+.cafe-sheet[data-how='before'] h2 {
+  margin-top: 0;
+}
+.cafe-sheet dl {
+  margin-top: 14px;
+  display: grid;
+}
+.cafe-row {
+  display: grid;
+  gap: 4px 20px;
+  padding: 11px 0;
+  border-top: 1px solid #e4dfd2;
+}
+.cafe-row dt {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-family: 'Source Serif 4 Variable', Georgia, serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--bad);
+}
+.cafe-row[data-good] dt {
+  color: var(--good);
+}
+.cafe-row dt svg {
+  width: 17px;
+  height: 17px;
+  flex: none;
+  translate: 0 2px;
+  stroke-width: 3;
+}
+.cafe-row dd {
+  max-width: 38em;
+  line-height: 1.6;
+}
+.cafe-others {
+  border-top: 1px solid #e4dfd2;
+  padding: 11px 0;
+}
+.cafe-sheet[data-how='before'] .cafe-others {
+  margin-top: 14px;
+  padding-bottom: 0;
+}
+.cafe-others summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.cafe-others dl {
+  margin-top: 8px;
+}
+.cafe-notes {
+  display: grid;
+  gap: 16px 32px;
+  margin-top: 6px;
+  padding: 14px 0 2px;
+  border-top: 1px solid #e4dfd2;
+}
+.cafe-notes h3 {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-2);
+}
+.cafe-notes li,
+.cafe-notes p {
+  margin-top: 4px;
+  line-height: 1.55;
+}
+.cafe-notes .cafe-more {
+  font-family: 'Source Serif 4 Variable', Georgia, serif;
+  font-size: 18px;
+  font-weight: 560;
+  line-height: 1.4;
+}
+.cafe-notes .cafe-more + p {
+  color: var(--ink-2);
+}
+.cafe-others .cafe-notes {
+  margin-top: 0;
+}
+.cafe-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+.cafe-again {
+  margin-top: 12px;
+  font-size: 14px;
+  color: var(--ink-2);
+}
+
+/* ---------- the week, a card with a stamp for every day ---------- */
+.cafe-card {
+  width: 100%;
+  max-width: 460px;
+  margin: 0 auto;
+  padding: 13px 18px 14px;
+  border-radius: 10px;
+  background: #f6dfb4;
+  color: var(--ink);
+  font-size: 14px;
+  box-shadow: 0 6px 0 -1px rgb(8 12 40 / 0.4);
+}
+.cafe-card-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  font-size: 15px;
+}
+.cafe-card-top b {
+  font-weight: 800;
+}
+.cafe-card-top span {
+  font-weight: 700;
+  color: #a32b1b;
+}
+.cafe-card ol {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: clamp(5px, 1.6cqw, 11px);
+  margin: 11px 0 9px;
+}
+.cafe-card li {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #6b5a35;
+}
+.cafe-face {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px dashed #bfa066;
+  color: #bfa066;
+}
+.cafe-face svg {
+  width: 100%;
+  height: 100%;
+}
+.cafe-face .cafe-cup {
+  width: 52%;
+  height: 52%;
+}
+.cafe-card li[data-ok] .cafe-face {
+  border: 2px solid #a32b1b;
+  background: #fff6e2;
+}
+.cafe-card li[data-state='past']:not([data-ok]) .cafe-face {
+  border-style: solid;
+  opacity: 0.55;
+}
+.cafe-card li[data-state='today'] {
+  color: var(--ink);
+  font-weight: 800;
+}
+.cafe-card li[data-state='today']:not([data-ok]) .cafe-face {
+  border: 2px solid var(--ink);
+  background: #fff6e2;
+  color: var(--ink);
+}
+.cafe-tick {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  width: 19px;
+  height: 19px;
+  padding: 3px;
+  border-radius: 50%;
+  background: var(--good);
+  color: #fff;
+  stroke-width: 4;
+}
+
+/* ---------- the day's plan, a receipt clipped to the edge of the bar ---------- */
+.cafe-receipt {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+  filter: drop-shadow(0 8px 14px rgb(8 12 40 / 0.35));
+}
+.cafe-clip {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 66px;
+  margin: 0 auto -15px;
+}
+.cafe-receipt-paper {
+  position: relative;
+  padding: 26px 22px 34px;
+  color: var(--ink);
+  background: var(--paper);
+  mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / 14px 100%;
+}
+.cafe-receipt h1 {
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+.cafe-receipt-day {
+  font-size: 14px;
+  color: var(--ink-2);
+}
+.cafe-receipt-day::first-letter {
+  text-transform: uppercase;
+}
+.cafe-receipt ul {
+  margin-top: 12px;
+  border-top: 2px dashed #c9c6bd;
+  padding: 6px 0;
+}
+.cafe-receipt li > * {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 5px 0;
+  font-size: 15px;
+  line-height: 1.4;
+}
+.cafe-receipt li > .sr-only {
+  padding: 0;
+}
+.cafe-receipt li span:last-child {
+  flex: none;
+}
+.cafe-receipt li a:hover span:first-child {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.cafe-receipt li[data-done] > * {
+  color: #666c86;
+  text-decoration: line-through;
+  text-decoration-color: var(--bad);
+  text-decoration-thickness: 2px;
+}
+.cafe-receipt li[data-next] > * {
+  font-weight: 700;
+}
+.cafe-total {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 9px;
+  border-top: 2px dashed #c9c6bd;
+  font-weight: 800;
+}
+.cafe-owed {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--bad);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.cafe-receipt .cafe-yellow {
+  width: 100%;
+  margin-top: 14px;
+}
+.cafe-after {
+  margin-top: 10px;
+  font-size: 15px;
+}
+.cafe-stamp {
+  position: absolute;
+  right: 14px;
+  top: 74px;
+  padding: 4px 12px;
+  border: 3px solid var(--bad);
+  border-radius: 6px;
+  font-size: 19px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--bad);
+  rotate: -11deg;
+  opacity: 0.85;
+  mix-blend-mode: multiply;
+}
+
+.cafe-knobs {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  display: flex;
+  gap: 8px;
+}
+.cafe-knobs button {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgb(27 36 82 / 0.72);
+  color: #fff;
+}
+.cafe-knobs button:hover {
+  background: var(--ink);
+}
+.cafe-knobs svg {
+  width: 17px;
+  height: 17px;
+}
+.cafe-knobs .is-solid svg {
+  fill: currentColor;
+}
+.cafe-bars {
+  width: 16px;
+  height: 15px;
+  background: linear-gradient(currentColor 0 0) 0 100% / 4px 60%, linear-gradient(currentColor 0 0) 50% 100% / 4px 100%, linear-gradient(currentColor 0 0) 100% 100% / 4px 45%;
+  background-repeat: no-repeat;
+}
+
+/* cement tiles, gạch bông */
+.cafe-floor {
+  height: 48px;
+  border-top: 5px solid var(--bar-2);
+  background-color: color-mix(in srgb, #7f7ba6 calc(100% * var(--glow)), #fff);
+  background-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'%3E%3Cpath fill='%23f4e6cc' d='M0 0h80v80H0z'/%3E%3Cpath fill='%2315686a' d='M40 4 52 28 76 40 52 52 40 76 28 52 4 40 28 28z'/%3E%3Cpath fill='%23f2b632' d='M40 18 47 33 62 40 47 47 40 62 33 47 18 40 33 33z'/%3E%3Ccircle cx='40' cy='40' r='7' fill='%23c93a26'/%3E%3Cpath fill='%23c93a26' d='M0 0h22A22 22 0 0 1 0 22zM80 0v22A22 22 0 0 1 58 0zM0 80V58a22 22 0 0 1 22 22zM80 80H58a22 22 0 0 1 22-22z'/%3E%3Cpath fill='%23f4e6cc' d='M0 0h12A12 12 0 0 1 0 12zM80 0v12A12 12 0 0 1 68 0zM0 80V68a12 12 0 0 1 12 12zM80 80H68a12 12 0 0 1 12-12z'/%3E%3C/svg%3E");
+  background-position: 50% 0;
+  background-size: 48px 48px;
+}
+
+@container cafe (min-width: 600px) and (max-width: 899px) {
+  .cafe-sachets {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .cafe-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+  .cafe-answers {
+    grid-column: 1 / -1;
+  }
+}
+@container cafe (min-width: 900px) {
+  .cafe-bubble {
+    position: absolute;
+    left: 3.4cqw;
+    top: 2.2cqw;
+    width: 46cqw;
+    min-height: 15.5cqw;
+    margin: 0;
+    padding: 1.5cqw 2cqw 1.6cqw;
+    border-radius: 26px;
+  }
+  .cafe-say {
+    font-size: clamp(25px, 2.45cqw, 42px);
+    line-height: 1.3;
+  }
+  .cafe-bubble.is-long .cafe-say {
+    font-size: clamp(23px, 2.2cqw, 38px);
+  }
+  .cafe-beak {
+    top: 11.2cqw;
+    left: calc(100% - 3px);
+    width: 4.2cqw;
+    rotate: none;
+  }
+  .cafe-bar {
+    /* before the answer the card lies under the sachets; the explanation takes its place and the card moves under the receipt */
+    grid-template: 'answers receipt' auto 'card receipt' 1fr / minmax(0, 1fr) 312px;
+    gap: 28px clamp(32px, 4cqw, 72px);
+    align-items: start;
+    padding: 30px 3.4cqw 34px;
+    background: repeating-linear-gradient(90deg, rgb(8 12 40 / 0.34) 0 2px, rgb(255 255 255 / 0.05) 2px 4px, transparent 4px 88px);
+  }
+  .cafe-bar[data-answered] {
+    grid-template-areas: 'answers receipt' 'answers card';
+  }
+  .cafe-answers {
+    grid-area: answers;
+  }
+  .cafe-receipt {
+    grid-area: receipt;
+    margin-top: -52px;
+  }
+  .cafe-card {
+    grid-area: card;
+  }
+  .cafe-sachets {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 920px;
+  }
+  .cafe-sachet-paper {
+    min-height: 66px;
+  }
+  .cafe-sheet {
+    max-width: 920px;
+    padding: 24px 28px 26px;
+  }
+  .cafe-row {
+    grid-template-columns: minmax(130px, 24%) minmax(0, 1fr);
+  }
+  .cafe-notes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .cafe-card {
+    margin: 0;
+    rotate: -0.8deg;
+    /* smooth edges while it is turned */
+    outline: 1px solid transparent;
+  }
+}
+
+@container cafe (min-width: 1400px) {
+  .cafe-bar {
+    grid-template-columns: minmax(0, 1fr) 372px;
+  }
+  .cafe-sachets,
+  .cafe-sheet {
+    max-width: 1100px;
+  }
+  .cafe-receipt-paper {
+    padding: 30px 28px 40px;
+  }
+  .cafe-receipt h1 {
+    font-size: 23px;
+  }
+  .cafe-receipt li > * {
+    padding: 6px 0;
+    font-size: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .cafe-bubble {
+    animation: cafe-pop 0.38s cubic-bezier(0.2, 1.3, 0.4, 1) 0.12s both;
+    transform-origin: 100% 78%;
+  }
+  .cafe-word {
+    animation: cafe-word 0.2s both;
+  }
+  .cafe-gap[data-filled] {
+    animation: cafe-drop 0.42s cubic-bezier(0.2, 1.5, 0.4, 1);
+  }
+  .cafe-sachet {
+    animation: cafe-slide 0.4s cubic-bezier(0.2, 1.2, 0.4, 1) both;
+    animation-delay: calc(0.25s + var(--i) * 0.07s);
+  }
+  .cafe-sachet[data-state='right'] .cafe-sachet-paper {
+    animation: cafe-hop 0.5s cubic-bezier(0.3, 1.4, 0.5, 1);
+  }
+  .cafe-sachet[data-state='wrong'] .cafe-sachet-paper {
+    animation: cafe-shake 0.38s ease-in-out;
+  }
+  .cafe-card {
+    animation: cafe-slide 0.45s cubic-bezier(0.2, 1, 0.4, 1) 0.4s both;
+  }
+  .cafe-sheet {
+    animation: cafe-sheet 0.34s cubic-bezier(0.2, 0.9, 0.3, 1) both;
+  }
+  .cafe-stamp {
+    animation: cafe-stamp 0.32s cubic-bezier(0.5, 0, 0.6, 1.4) 0.5s both;
+  }
+  .cafe-level {
+    transition: d 0.8s ease-out;
+  }
+}
+@keyframes cafe-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.86);
+  }
+}
+@keyframes cafe-word {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes cafe-drop {
+  from {
+    opacity: 0;
+    transform: translateY(-0.7em) rotate(-4deg);
+  }
+}
+@keyframes cafe-slide {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+}
+@keyframes cafe-hop {
+  45% {
+    transform: translateY(-9px) rotate(1.4deg);
+  }
+}
+@keyframes cafe-shake {
+  20%,
+  60% {
+    transform: translateX(-7px);
+  }
+  40%,
+  80% {
+    transform: translateX(7px);
+  }
+}
+@keyframes cafe-sheet {
+  from {
+    opacity: 0;
+    transform: translateY(-14px);
+  }
+}
+@keyframes cafe-stamp {
+  from {
+    opacity: 0;
+    transform: scale(2.2);
+  }
+}
+
+@container cafe (min-width: 600px) {
+  .cafe-sachets[data-n='4'] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

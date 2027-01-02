@@ -1,0 +1,2404 @@
+{
+ "questions": [
+  {
+   "id": "tenses-1",
+   "topic": "tenses",
+   "who": "mia",
+   "s": "We {have served} this cake [since 2019], and people still ask for the recipe.",
+   "vi": "Quán bán bánh này từ năm 2019, tới giờ khách vẫn hỏi công thức.",
+   "key": "Có since + mốc thời gian thì dùng hiện tại hoàn thành.",
+   "why": "Việc bán bắt đầu năm 2019 và kéo dài tới bây giờ, nên dùng have + V3.",
+   "form": "have / has + V3 + since + mốc thời gian · for + khoảng thời gian",
+   "more": [
+    "I have worked here for three years.",
+    "Tôi làm ở đây được ba năm rồi."
+   ],
+   "o": [
+    "served",
+    "are serving",
+    "have served"
+   ],
+   "a": 2,
+   "no": {
+    "served": "Quá khứ đơn nói việc đã xong hẳn. Ở đây quán vẫn đang bán.",
+    "are serving": "Hiện tại tiếp diễn chỉ nói việc đang diễn ra lúc này, không nối được với since 2019."
+   }
+  },
+  {
+   "id": "sv-agreement-1",
+   "topic": "sv-agreement",
+   "who": "rose",
+   "s": "[The number of] people who cycle to work {has} doubled since 2015.",
+   "vi": "Số người đạp xe đi làm đã tăng gấp đôi từ năm 2015.",
+   "key": "The number of + danh từ số nhiều, nhưng động từ chia số ít.",
+   "why": "Chủ ngữ thật là the number (con số), không phải people, nên dùng has.",
+   "form": "The number of + N số nhiều + V số ít · A number of + N số nhiều + V số nhiều",
+   "more": [
+    "A number of students have part-time jobs.",
+    "Một số sinh viên có việc làm thêm."
+   ],
+   "o": [
+    "has",
+    "are",
+    "have"
+   ],
+   "a": 0,
+   "no": {
+    "have": "Have chia theo people, mà people chỉ bổ nghĩa cho the number.",
+    "are": "Ngoài sai số, are doubled không đi với since 2015."
+   }
+  },
+  {
+   "id": "noun-phrases-1",
+   "topic": "noun-phrases",
+   "who": "anna",
+   "s": "Could you give me {some} [information] about the new bus line?",
+   "vi": "Bạn cho tôi ít thông tin về tuyến xe buýt mới được không?",
+   "key": "Information không đếm được: không có an, không có s.",
+   "why": "Some dùng được với danh từ không đếm được, trong lời hỏi xin lịch sự.",
+   "form": "some / much / a lot of / a piece of + information, advice, news, furniture",
+   "more": [
+    "She gave me some good advice.",
+    "Cô ấy cho tôi vài lời khuyên hay."
+   ],
+   "o": [
+    "an",
+    "many",
+    "some"
+   ],
+   "a": 2,
+   "no": {
+    "an": "An chỉ đi với danh từ đếm được số ít. Muốn nói \"một thông tin\" thì dùng a piece of information.",
+    "many": "Many đi với danh từ đếm được số nhiều. Information không có số nhiều."
+   }
+  },
+  {
+   "id": "modals-hedging-1",
+   "topic": "modals-hedging",
+   "who": "mia",
+   "s": "This umbrella {must be} yours. [Your name is on it.]",
+   "vi": "Cái ô này chắc chắn là của bạn. Có tên bạn trên đó mà.",
+   "key": "Đoán gần như chắc chắn, có bằng chứng: must + V nguyên mẫu.",
+   "why": "Có tên trên ô là bằng chứng rõ, nên đoán chắc: must be.",
+   "form": "must + V: chắc hẳn · might + V: có thể · can't + V: không thể nào",
+   "more": [
+    "You must be tired after that trip.",
+    "Đi chuyến đó chắc bạn mệt lắm."
+   ],
+   "o": [
+    "can't be",
+    "must to be",
+    "must be"
+   ],
+   "a": 2,
+   "no": {
+    "must to be": "Sau must, can, should không có to.",
+    "can't be": "Nghĩa ngược lại: chắc chắn không phải của bạn."
+   }
+  },
+  {
+   "id": "verb-complements-1",
+   "topic": "verb-complements",
+   "who": "leo",
+   "s": "I [finished] {writing} my essay at two in the morning.",
+   "vi": "Hai giờ sáng tôi mới viết xong bài luận.",
+   "key": "Finish, enjoy, avoid, keep, suggest đi với V-ing.",
+   "why": "Sau finish luôn là V-ing: viết xong là finish writing.",
+   "form": "finish / enjoy / avoid / keep / suggest / consider / practise + V-ing",
+   "more": [
+    "Keep practising and you will improve.",
+    "Cứ luyện đều là sẽ tiến bộ."
+   ],
+   "o": [
+    "to write",
+    "write",
+    "writing"
+   ],
+   "a": 2,
+   "no": {
+    "to write": "To V đi với want, decide, plan, không đi với finish.",
+    "write": "Hai động từ thường không đứng cạnh nhau như vậy."
+   }
+  },
+  {
+   "id": "word-forms-1",
+   "topic": "word-forms",
+   "who": "anna",
+   "s": "Your new menu [looks] {beautiful}, Mia.",
+   "vi": "Thực đơn mới của bạn trông đẹp lắm, Mia.",
+   "key": "Sau look, feel, sound, taste, seem dùng tính từ.",
+   "why": "Look ở đây nghĩa là \"trông có vẻ\". Từ đi sau tả thực đơn, nên là tính từ.",
+   "form": "look / feel / sound / smell / taste / seem / become + tính từ",
+   "more": [
+    "This soup tastes great.",
+    "Món canh này ngon tuyệt."
+   ],
+   "o": [
+    "beautiful",
+    "beauty",
+    "beautifully"
+   ],
+   "a": 0,
+   "no": {
+    "beautifully": "Trạng từ tả cách làm một việc, mà thực đơn không \"nhìn\" ai cả.",
+    "beauty": "Danh từ không đứng ngay sau look được."
+   }
+  },
+  {
+   "id": "compound-linkers-1",
+   "topic": "compound-linkers",
+   "who": "rose",
+   "s": "The bakery is tiny. {However}[,] it sells 300 loaves a day.",
+   "vi": "Tiệm bánh bé xíu. Thế mà mỗi ngày bán 300 ổ.",
+   "key": "However đứng đầu câu mới và có dấu phẩy ngay sau.",
+   "why": "Hai câu trái ý nhau, và có dấu phẩy sau từ cần điền, nên là However.",
+   "form": "S + V. However, S + V · S + V, but S + V",
+   "more": [
+    "The job is hard. However, I enjoy it.",
+    "Việc này vất vả. Tuy vậy tôi thích."
+   ],
+   "o": [
+    "However",
+    "Although",
+    "But"
+   ],
+   "a": 0,
+   "no": {
+    "But": "But nối thẳng vào mệnh đề, không có dấu phẩy ngay sau.",
+    "Although": "Although phải nối hai vế trong cùng một câu, không đứng riêng thế này."
+   }
+  },
+  {
+   "id": "concession-1",
+   "topic": "concession",
+   "who": "sam",
+   "s": "{Although} [it was raining], I arrived on time.",
+   "vi": "Dù trời mưa, tôi vẫn đến đúng giờ.",
+   "key": "Although + mệnh đề (có chủ ngữ và động từ). Despite + danh từ.",
+   "why": "It was raining có đủ chủ ngữ và động từ, nên dùng Although.",
+   "form": "Although / Even though + S + V, S + V",
+   "more": [
+    "Although he is rich, he lives simply.",
+    "Tuy giàu nhưng ông ấy sống giản dị."
+   ],
+   "o": [
+    "Despite",
+    "But",
+    "Although"
+   ],
+   "a": 2,
+   "no": {
+    "Despite": "Despite chỉ đi với danh từ hoặc V-ing: Despite the rain.",
+    "But": "But đứng giữa hai vế, không mở đầu vế phụ như thế này."
+   }
+  },
+  {
+   "id": "purpose-result-1",
+   "topic": "purpose-result",
+   "who": "ben",
+   "s": "I get up at four {to} [bake] the bread.",
+   "vi": "Bốn giờ tôi dậy để nướng bánh.",
+   "key": "Nói mục đích của hành động: to + V, không dùng for + V.",
+   "why": "Bake là động từ nguyên mẫu, dậy sớm để làm việc đó: to bake.",
+   "form": "to / in order to / so as to + V · so that + S + can + V",
+   "more": [
+    "She moved here to find a better job.",
+    "Cô ấy chuyển tới đây để tìm việc tốt hơn."
+   ],
+   "o": [
+    "for",
+    "to",
+    "so that"
+   ],
+   "a": 1,
+   "no": {
+    "for": "For đi với danh từ: for the bread. Không nói for bake.",
+    "so that": "So that cần cả mệnh đề: so that I can bake the bread."
+   }
+  },
+  {
+   "id": "conditional-clauses-1",
+   "topic": "conditional-clauses",
+   "who": "sam",
+   "s": "If the bridge [is] closed tomorrow, I {will take} the ferry.",
+   "vi": "Mai mà cầu đóng thì tôi đi phà.",
+   "key": "Việc có thể xảy ra: If + hiện tại đơn, S + will + V.",
+   "why": "Vế if dùng is (hiện tại đơn) và nói chuyện ngày mai, nên vế chính là will + V.",
+   "form": "If + S + V (hiện tại), S + will / can / may + V",
+   "more": [
+    "If it rains, we will stay at home.",
+    "Nếu mưa thì chúng ta ở nhà."
+   ],
+   "o": [
+    "would take",
+    "will take",
+    "took"
+   ],
+   "a": 1,
+   "no": {
+    "would take": "Would đi với If + quá khứ đơn, khi việc đó khó xảy ra hoặc không có thật.",
+    "took": "Took là quá khứ, không dùng cho kết quả của ngày mai."
+   }
+  },
+  {
+   "id": "relative-clauses-1",
+   "topic": "relative-clauses",
+   "who": "rose",
+   "s": "[The man] {who} [opened] this café was a sailor.",
+   "vi": "Người mở quán này từng là thuỷ thủ.",
+   "key": "Who thay cho người và làm chủ ngữ của động từ đi sau.",
+   "why": "The man là người, và sau chỗ trống là động từ opened, nên dùng who.",
+   "form": "N (người) + who / that + V · N (vật) + which / that + V",
+   "more": [
+    "The woman who lives next door is a nurse.",
+    "Người phụ nữ sống cạnh nhà là y tá."
+   ],
+   "o": [
+    "which",
+    "who",
+    "he"
+   ],
+   "a": 1,
+   "no": {
+    "which": "Which thay cho vật hoặc con vật.",
+    "he": "He tạo thành hai động từ chính (opened, was) mà không có từ nối."
+   }
+  },
+  {
+   "id": "noun-clauses-1",
+   "topic": "noun-clauses",
+   "who": "sam",
+   "s": "[Could you tell me] {where this street is}?",
+   "vi": "Bạn chỉ giúp tôi phố này ở đâu được không?",
+   "key": "Câu hỏi nằm trong câu khác thì không đảo: từ hỏi + S + V.",
+   "why": "Phần hỏi chính là Could you tell me. Phần sau trở về trật tự thường: this street is.",
+   "form": "Could you tell me / I wonder / I don't know + từ hỏi + S + V",
+   "more": [
+    "Do you know what time it opens?",
+    "Bạn có biết mấy giờ mở cửa không?"
+   ],
+   "o": [
+    "where this street is",
+    "where is this street",
+    "where this street"
+   ],
+   "a": 0,
+   "no": {
+    "where is this street": "Chỉ đảo is lên trước khi hỏi thẳng: Where is this street?",
+    "where this street": "Thiếu động từ is."
+   }
+  },
+  {
+   "id": "passive-voice-1",
+   "topic": "passive-voice",
+   "who": "ben",
+   "s": "This bread {is made} [every morning] at five.",
+   "vi": "Bánh mì này được làm lúc năm giờ mỗi sáng.",
+   "key": "Chủ ngữ chịu hành động: be + V3.",
+   "why": "Bánh do người ta làm ra. Every morning là thói quen nên dùng is + V3.",
+   "form": "am / is / are + V3 (+ by …)",
+   "more": [
+    "English is spoken in many countries.",
+    "Tiếng Anh được nói ở nhiều nước."
+   ],
+   "o": [
+    "is made",
+    "makes",
+    "is make"
+   ],
+   "a": 0,
+   "no": {
+    "makes": "Chủ động nghĩa là bánh mì tự đi làm ra thứ khác.",
+    "is make": "Sau be phải là V3: made."
+   }
+  },
+  {
+   "id": "dummy-subject-1",
+   "topic": "dummy-subject",
+   "who": "anna",
+   "s": "{It} is [hard to find] a quiet place in this city.",
+   "vi": "Ở thành phố này khó tìm được chỗ yên tĩnh.",
+   "key": "It is + tính từ + to V. It chỉ giữ chỗ cho chủ ngữ.",
+   "why": "Chủ ngữ thật là \"to find a quiet place\", được chuyển ra sau cho câu gọn.",
+   "form": "It is + tính từ + (for sb) + to V",
+   "more": [
+    "It is important to sleep well.",
+    "Ngủ đủ giấc rất quan trọng."
+   ],
+   "o": [
+    "This",
+    "It",
+    "There"
+   ],
+   "a": 1,
+   "no": {
+    "There": "There is đi với danh từ: There is a quiet place.",
+    "This": "This chỉ một thứ cụ thể ở gần, không giữ chỗ cho to V được."
+   }
+  },
+  {
+   "id": "participle-clauses-1",
+   "topic": "participle-clauses",
+   "who": "rose",
+   "s": "{Built} [in 1925], [this house] has survived two wars.",
+   "vi": "Được xây năm 1925, ngôi nhà này đã qua hai cuộc chiến.",
+   "key": "V3 mở đầu câu khi chủ ngữ chịu hành động.",
+   "why": "Chủ ngữ là this house, mà nhà được xây, nên dùng Built.",
+   "form": "V3 …, S + V (S chịu hành động) · V-ing …, S + V (S tự làm)",
+   "more": [
+    "Written in simple English, the book is easy to read.",
+    "Viết bằng tiếng Anh đơn giản, cuốn sách dễ đọc."
+   ],
+   "o": [
+    "It built",
+    "Built",
+    "Building"
+   ],
+   "a": 1,
+   "no": {
+    "Building": "V-ing nghĩa là ngôi nhà tự đi xây.",
+    "It built": "Thành một câu riêng, không nối được với vế sau chỉ bằng dấu phẩy."
+   }
+  },
+  {
+   "id": "comparisons-1",
+   "topic": "comparisons",
+   "who": "ben",
+   "s": "Today's bread is {softer} [than] yesterday's.",
+   "vi": "Bánh mì hôm nay mềm hơn hôm qua.",
+   "key": "Tính từ ngắn: thêm -er + than.",
+   "why": "Soft có một âm tiết nên so sánh hơn là softer.",
+   "form": "tính từ ngắn + -er + than · more + tính từ dài + than",
+   "more": [
+    "My room is smaller than yours.",
+    "Phòng tôi nhỏ hơn phòng bạn."
+   ],
+   "o": [
+    "more soft",
+    "softer",
+    "softest"
+   ],
+   "a": 1,
+   "no": {
+    "more soft": "More đi với tính từ dài: more delicious.",
+    "softest": "So sánh nhất đi với the, không đi với than."
+   }
+  },
+  {
+   "id": "trends-task1-1",
+   "topic": "trends-task1",
+   "who": "rose",
+   "s": "Coffee prices [rose] {sharply} last winter.",
+   "vi": "Giá cà phê tăng mạnh mùa đông năm ngoái.",
+   "key": "Động từ xu hướng + trạng từ: rose sharply, fell slightly.",
+   "why": "Sharply tả cách giá tăng, bổ nghĩa cho động từ rose.",
+   "form": "S + rose / fell / increased + trạng từ · There was a + tính từ + rise / fall + in",
+   "more": [
+    "Sales fell slightly in May.",
+    "Doanh số giảm nhẹ vào tháng Năm."
+   ],
+   "o": [
+    "sharpness",
+    "sharply",
+    "sharp"
+   ],
+   "a": 1,
+   "no": {
+    "sharp": "Tính từ đi với danh từ: a sharp rise.",
+    "sharpness": "Danh từ không bổ nghĩa cho động từ."
+   }
+  },
+  {
+   "id": "correlatives-1",
+   "topic": "correlatives",
+   "who": "mia",
+   "s": "She speaks [not only] English {but also} French.",
+   "vi": "Cô ấy không chỉ nói tiếng Anh mà còn nói tiếng Pháp.",
+   "key": "Not only A but also B: A và B cùng loại từ.",
+   "why": "Not only luôn chờ but also ở phía sau.",
+   "form": "not only + A + but also + B",
+   "more": [
+    "The food is not only cheap but also healthy.",
+    "Đồ ăn không chỉ rẻ mà còn tốt cho sức khoẻ."
+   ],
+   "o": [
+    "as well as",
+    "but also",
+    "and also"
+   ],
+   "a": 1,
+   "no": {
+    "and also": "And cộng hai ý ngang nhau, không đi với not only.",
+    "as well as": "As well as không đi cặp với not only."
+   }
+  },
+  {
+   "id": "inversion-1",
+   "topic": "inversion",
+   "who": "rose",
+   "s": "[Never] {have I seen} such a crowded street.",
+   "vi": "Tôi chưa từng thấy con phố nào đông thế này.",
+   "key": "Never, Rarely, Seldom đứng đầu câu thì đảo trợ động từ lên trước chủ ngữ.",
+   "why": "Never mở đầu để nhấn mạnh, nên I have seen đổi thành have I seen.",
+   "form": "Never / Rarely / Seldom + trợ động từ + S + V",
+   "more": [
+    "Never have I felt so happy.",
+    "Tôi chưa bao giờ thấy vui thế này."
+   ],
+   "o": [
+    "have I seen",
+    "I saw",
+    "I have seen"
+   ],
+   "a": 0,
+   "no": {
+    "I have seen": "Trật tự này đúng khi never nằm giữa câu: I have never seen.",
+    "I saw": "Không đảo, và \"chưa từng\" thì dùng hiện tại hoàn thành."
+   }
+  },
+  {
+   "id": "sv-agreement-2",
+   "topic": "sv-agreement",
+   "who": "ben",
+   "s": "[One of] my ovens {is} older than I am.",
+   "vi": "Một trong mấy cái lò của tôi còn già hơn cả tôi.",
+   "key": "One of + danh từ số nhiều, động từ vẫn chia số ít.",
+   "why": "Chủ ngữ là one, tức một cái lò, nên dùng is.",
+   "form": "One of + (my / the) + N số nhiều + V số ít",
+   "more": [
+    "One of my friends lives in Hue.",
+    "Một người bạn của tôi sống ở Huế."
+   ],
+   "o": [
+    "are",
+    "be",
+    "is"
+   ],
+   "a": 2,
+   "no": {
+    "are": "Are chia theo ovens. Nhưng câu chỉ nói về một cái trong số đó.",
+    "be": "Be phải được chia theo chủ ngữ, không để nguyên mẫu."
+   }
+  },
+  {
+   "id": "tenses-2",
+   "topic": "tenses",
+   "who": "leo",
+   "s": "I {missed} the last bus [yesterday], so I walked home in the rain.",
+   "vi": "Hôm qua tôi lỡ chuyến xe buýt cuối nên đi bộ về dưới mưa.",
+   "key": "Có mốc đã qua như yesterday, last week, in 2019 thì dùng quá khứ đơn.",
+   "why": "Yesterday là mốc đã kết thúc, và vế sau cũng ở quá khứ (walked).",
+   "form": "S + V2 / V-ed + yesterday / last … / in + năm / … ago",
+   "more": [
+    "We met two years ago.",
+    "Chúng tôi gặp nhau hai năm trước."
+   ],
+   "o": [
+    "missed",
+    "miss",
+    "have missed"
+   ],
+   "a": 0,
+   "no": {
+    "have missed": "Hiện tại hoàn thành không đi với mốc đã qua như yesterday.",
+    "miss": "Hiện tại đơn nói thói quen hoặc sự thật, không kể lại chuyện hôm qua."
+   }
+  },
+  {
+   "id": "cleft-1",
+   "topic": "cleft",
+   "who": "rose",
+   "s": "[It was my grandfather] {who} built this house.",
+   "vi": "Chính ông tôi đã xây ngôi nhà này.",
+   "key": "It is / was + phần nhấn mạnh + who / that + phần còn lại.",
+   "why": "Nhấn mạnh người làm (my grandfather), nên dùng who.",
+   "form": "It was + người + who / that + V",
+   "more": [
+    "It was Mia who called you.",
+    "Chính Mia đã gọi cho bạn."
+   ],
+   "o": [
+    "which",
+    "he",
+    "who"
+   ],
+   "a": 2,
+   "no": {
+    "which": "Which không dùng cho người.",
+    "he": "Thiếu từ nối, câu thành hai mệnh đề rời nhau."
+   }
+  },
+  {
+   "id": "noun-phrases-2",
+   "topic": "noun-phrases",
+   "who": "ben",
+   "s": "Give me {an} [hour] and the bread will be ready.",
+   "vi": "Cho tôi một tiếng là có bánh mì.",
+   "key": "Chọn a hay an theo âm đầu tiên nghe thấy, không theo chữ cái.",
+   "why": "Chữ h trong hour câm, từ bắt đầu bằng nguyên âm /aʊ/, nên dùng an.",
+   "form": "an + nguyên âm khi đọc: an hour, an honest man · a + phụ âm khi đọc: a hotel",
+   "more": [
+    "It was an honest mistake.",
+    "Đó là một nhầm lẫn vô ý."
+   ],
+   "o": [
+    "the",
+    "a",
+    "an"
+   ],
+   "a": 2,
+   "no": {
+    "a": "Nhìn chữ h thì dễ chọn a, nhưng hour đọc là /ˈaʊə/.",
+    "the": "The chỉ một giờ đã xác định. Ở đây là khoảng thời gian một tiếng bất kỳ."
+   }
+  },
+  {
+   "id": "compound-linkers-2",
+   "topic": "compound-linkers",
+   "who": "leo",
+   "s": "I studied all night, {so} [I'm exhausted now].",
+   "vi": "Tôi học cả đêm nên giờ kiệt sức.",
+   "key": "So nối nguyên nhân với kết quả trong một câu, sau dấu phẩy.",
+   "why": "Vế sau là kết quả của việc học cả đêm.",
+   "form": "S + V, so S + V · S + V. Therefore, S + V",
+   "more": [
+    "It was late, so we took a taxi.",
+    "Muộn rồi nên chúng tôi đi taxi."
+   ],
+   "o": [
+    "therefore",
+    "so",
+    "because"
+   ],
+   "a": 1,
+   "no": {
+    "because": "Because đứng trước nguyên nhân. Đặt ở đây thì thành \"học cả đêm vì đang mệt\".",
+    "therefore": "Therefore cũng nghĩa là \"vì vậy\" nhưng phải sang câu mới: … all night. Therefore, I'm …"
+   }
+  },
+  {
+   "id": "verb-complements-2",
+   "topic": "verb-complements",
+   "who": "anna",
+   "s": "My boss [let me] {leave} early today.",
+   "vi": "Hôm nay sếp cho tôi về sớm.",
+   "key": "Let và make + người + động từ nguyên mẫu, không có to.",
+   "why": "Sau let + người, động từ để nguyên: let me leave.",
+   "form": "let / make + O + V · allow / ask / want + O + to V",
+   "more": [
+    "The film made me cry.",
+    "Bộ phim làm tôi khóc."
+   ],
+   "o": [
+    "to leave",
+    "leave",
+    "leaving"
+   ],
+   "a": 1,
+   "no": {
+    "to leave": "Có to khi dùng allow: allowed me to leave. Let thì không.",
+    "leaving": "V-ing không đi sau let + người."
+   }
+  },
+  {
+   "id": "relative-clauses-2",
+   "topic": "relative-clauses",
+   "who": "leo",
+   "s": "That's [the library] {where} [I study] at weekends.",
+   "vi": "Đó là thư viện tôi hay học cuối tuần.",
+   "key": "Where thay cho nơi chốn khi mệnh đề đi sau đã đủ ý.",
+   "why": "I study đã đủ chủ ngữ và động từ, chỉ thiếu nơi chốn: I study there.",
+   "form": "N (nơi chốn) + where + S + V · N + which + S + V + giới từ",
+   "more": [
+    "This is the street where I grew up.",
+    "Đây là con phố tôi lớn lên."
+   ],
+   "o": [
+    "what",
+    "which",
+    "where"
+   ],
+   "a": 2,
+   "no": {
+    "which": "Dùng which thì phải có giới từ: the library which I study in.",
+    "what": "What nghĩa là \"điều mà\", không đứng sau danh từ."
+   }
+  },
+  {
+   "id": "word-forms-2",
+   "topic": "word-forms",
+   "who": "ben",
+   "s": "[Mix] it {gently}, or the cream will break.",
+   "vi": "Trộn nhẹ tay thôi, không thì kem bị tách nước.",
+   "key": "Tả cách làm một việc thì dùng trạng từ, thường có đuôi -ly.",
+   "why": "Gently trả lời cho câu hỏi \"trộn thế nào\", bổ nghĩa cho động từ mix.",
+   "form": "động từ (+ tân ngữ) + trạng từ",
+   "more": [
+    "Please drive slowly.",
+    "Lái chậm thôi nhé."
+   ],
+   "o": [
+    "gentleness",
+    "gently",
+    "gentle"
+   ],
+   "a": 1,
+   "no": {
+    "gentle": "Tính từ tả người hoặc vật: a gentle man. Ở đây cần tả hành động.",
+    "gentleness": "Danh từ không bổ nghĩa cho động từ."
+   }
+  },
+  {
+   "id": "concession-2",
+   "topic": "concession",
+   "who": "anna",
+   "s": "{Despite} [the high rent], young people keep moving to the city.",
+   "vi": "Dù tiền thuê nhà cao, người trẻ vẫn đổ về thành phố.",
+   "key": "Despite và in spite of + danh từ hoặc V-ing.",
+   "why": "The high rent là cụm danh từ, không có động từ, nên dùng Despite.",
+   "form": "Despite / In spite of + N / V-ing, S + V",
+   "more": [
+    "Despite the cold, the children played outside.",
+    "Trời lạnh mà bọn trẻ vẫn chơi ngoài trời."
+   ],
+   "o": [
+    "Despite",
+    "Even",
+    "Although"
+   ],
+   "a": 0,
+   "no": {
+    "Although": "Although cần một mệnh đề: Although the rent is high.",
+    "Even": "Even nghĩa là \"ngay cả\", không nối hai ý đối lập."
+   }
+  },
+  {
+   "id": "cleft-2",
+   "topic": "cleft",
+   "who": "leo",
+   "s": "{What} [I need is] a quiet table and a strong coffee.",
+   "vi": "Thứ tôi cần là một bàn yên tĩnh và một cốc cà phê đậm.",
+   "key": "What + S + V + is + phần nhấn mạnh.",
+   "why": "I need còn thiếu tân ngữ, what thay cho \"thứ mà\".",
+   "form": "What + S + V + is / was + N / to V / that …",
+   "more": [
+    "What matters most is your health.",
+    "Điều quan trọng nhất là sức khoẻ của bạn."
+   ],
+   "o": [
+    "What",
+    "Which",
+    "That"
+   ],
+   "a": 0,
+   "no": {
+    "That": "That không thay được cho \"thứ mà tôi cần\".",
+    "Which": "Which dùng để hỏi chọn hoặc thay cho một danh từ đứng trước."
+   }
+  },
+  {
+   "id": "conditional-clauses-2",
+   "topic": "conditional-clauses",
+   "who": "mia",
+   "s": "If I [had] more space, I {would put} a piano in that corner.",
+   "vi": "Nếu quán rộng hơn, tôi sẽ đặt một cây đàn piano ở góc kia.",
+   "key": "Giả định trái với hiện tại: If + quá khứ đơn, S + would + V.",
+   "why": "Had ở đây không phải chuyện đã qua mà là tưởng tượng: thật ra quán chật.",
+   "form": "If + S + V2, S + would / could + V",
+   "more": [
+    "If I had a car, I would drive you home.",
+    "Nếu có ô tô thì tôi đã chở bạn về."
+   ],
+   "o": [
+    "will put",
+    "would put",
+    "put"
+   ],
+   "a": 1,
+   "no": {
+    "will put": "Will đi với If + hiện tại đơn, khi việc đó có thể xảy ra thật.",
+    "put": "Thiếu would nên không còn nghĩa tưởng tượng."
+   }
+  },
+  {
+   "id": "modals-hedging-2",
+   "topic": "modals-hedging",
+   "who": "anna",
+   "s": "I {should have brought} a coat. [I'm freezing.]",
+   "vi": "Đáng lẽ tôi nên mang áo khoác. Lạnh quá.",
+   "key": "Should have + V3: đáng lẽ nên làm mà đã không làm.",
+   "why": "Bây giờ đang lạnh vì lúc đi không mang áo: tiếc một việc đã qua.",
+   "form": "should have + V3 · shouldn't have + V3",
+   "more": [
+    "You should have called me.",
+    "Đáng lẽ bạn nên gọi cho tôi."
+   ],
+   "o": [
+    "should have brought",
+    "should have bring",
+    "should bring"
+   ],
+   "a": 0,
+   "no": {
+    "should bring": "Đây là lời khuyên cho bây giờ hoặc sau này, không phải nuối tiếc.",
+    "should have bring": "Sau have phải là V3: bring, brought, brought."
+   }
+  },
+  {
+   "id": "noun-clauses-2",
+   "topic": "noun-clauses",
+   "who": "leo",
+   "s": "I don't know {whether} [I should] study abroad [or not].",
+   "vi": "Tôi không biết có nên đi du học hay không.",
+   "key": "Whether … or not: liệu … có hay không.",
+   "why": "Or not ở cuối câu cho biết đang phân vân giữa hai khả năng.",
+   "form": "S + don't know / wonder + whether / if + S + V (or not)",
+   "more": [
+    "She asked whether I was free.",
+    "Cô ấy hỏi tôi có rảnh không."
+   ],
+   "o": [
+    "that",
+    "whether",
+    "what"
+   ],
+   "a": 1,
+   "no": {
+    "that": "That mở một điều đã chắc, không đi với or not.",
+    "what": "What cần một chỗ thiếu ở vế sau, mà I should study abroad đã đủ ý."
+   }
+  },
+  {
+   "id": "passive-voice-2",
+   "topic": "passive-voice",
+   "who": "mia",
+   "s": "The coffee machine {was repaired} [yesterday].",
+   "vi": "Máy pha cà phê được sửa hôm qua.",
+   "key": "Bị động ở quá khứ: was / were + V3.",
+   "why": "Yesterday là mốc đã qua, và cái máy được sửa chứ không tự sửa.",
+   "form": "was / were + V3 + yesterday / last … / in + năm",
+   "more": [
+    "This school was built in 1960.",
+    "Trường này được xây năm 1960."
+   ],
+   "o": [
+    "has been repaired",
+    "repaired",
+    "was repaired"
+   ],
+   "a": 2,
+   "no": {
+    "repaired": "Chủ động: cái máy đi sửa thứ gì đó.",
+    "has been repaired": "Hiện tại hoàn thành không đi với yesterday."
+   }
+  },
+  {
+   "id": "compound-linkers-3",
+   "topic": "compound-linkers",
+   "who": "ben",
+   "s": "Eat it today, {or} [it will go dry].",
+   "vi": "Ăn trong hôm nay nhé, không thì bánh bị khô.",
+   "key": "Câu mệnh lệnh + or: không thì, nếu không thì.",
+   "why": "Bánh khô là hậu quả nếu không ăn hôm nay, nên dùng or.",
+   "form": "V …, or + S + will + V (không thì) · V …, and + S + will + V (rồi sẽ)",
+   "more": [
+    "Hurry up, or we'll be late.",
+    "Nhanh lên, không thì muộn."
+   ],
+   "o": [
+    "or",
+    "and",
+    "so"
+   ],
+   "a": 0,
+   "no": {
+    "and": "Câu mệnh lệnh + and nghĩa là \"làm đi rồi sẽ được\". Thành ra ăn hôm nay thì bánh mới khô.",
+    "so": "So nối nguyên nhân với kết quả, mà ăn bánh không làm bánh khô."
+   }
+  },
+  {
+   "id": "participle-clauses-2",
+   "topic": "participle-clauses",
+   "who": "anna",
+   "s": "{Walking} home last night, [I saw] a shooting star.",
+   "vi": "Tối qua trên đường đi bộ về, tôi thấy sao băng.",
+   "key": "V-ing mở đầu câu khi chủ ngữ tự làm cả hai việc.",
+   "why": "Người đi bộ và người nhìn thấy đều là I.",
+   "form": "V-ing …, S + V",
+   "more": [
+    "Feeling tired, she went to bed early.",
+    "Thấy mệt, cô ấy đi ngủ sớm."
+   ],
+   "o": [
+    "I walking",
+    "Walked",
+    "Walking"
+   ],
+   "a": 2,
+   "no": {
+    "Walked": "V3 dùng khi chủ ngữ chịu hành động, mà tôi tự đi bộ.",
+    "I walking": "Có chủ ngữ thì phải có to be: I was walking."
+   }
+  },
+  {
+   "id": "sv-agreement-3",
+   "topic": "sv-agreement",
+   "who": "mia",
+   "s": "[Everyone] in this street {knows} Mrs Rose.",
+   "vi": "Cả phố này ai cũng biết bà Rose.",
+   "key": "Everyone, someone, nobody luôn đi với động từ số ít.",
+   "why": "Everyone nghĩa là \"mọi người\" nhưng ngữ pháp tính là từng người một, nên knows có s.",
+   "form": "everyone / someone / nobody / each + N + V số ít",
+   "more": [
+    "Nobody likes waiting.",
+    "Chẳng ai thích chờ đợi."
+   ],
+   "o": [
+    "are knowing",
+    "know",
+    "knows"
+   ],
+   "a": 2,
+   "no": {
+    "know": "Dễ nhầm vì nghĩa là nhiều người. Tiếng Anh vẫn chia số ít.",
+    "are knowing": "Know chỉ trạng thái nên không dùng V-ing, và everyone cũng không đi với are."
+   }
+  },
+  {
+   "id": "trends-task1-2",
+   "topic": "trends-task1",
+   "who": "anna",
+   "s": "There was {a slight fall} [in] the number of tourists.",
+   "vi": "Số du khách giảm nhẹ.",
+   "key": "There was + a + tính từ + danh từ + in.",
+   "why": "Fall ở đây là danh từ nên đi với tính từ slight và mạo từ a.",
+   "form": "There was a + slight / sharp / steady + rise / fall + in + N",
+   "more": [
+    "There was a steady rise in coffee sales.",
+    "Doanh số cà phê tăng đều."
+   ],
+   "o": [
+    "a slight fall",
+    "slight falling",
+    "a slightly fall"
+   ],
+   "a": 0,
+   "no": {
+    "a slightly fall": "Trạng từ slightly không đứng trước danh từ.",
+    "slight falling": "Thiếu a, và danh từ của fall vẫn là fall."
+   }
+  },
+  {
+   "id": "correlatives-2",
+   "topic": "correlatives",
+   "who": "ben",
+   "s": "You can have it [either] with milk {or} with honey.",
+   "vi": "Bạn ăn với sữa hoặc với mật ong đều được.",
+   "key": "Either A or B: hoặc A hoặc B.",
+   "why": "Either luôn đi cặp với or.",
+   "form": "either A or B · neither A nor B · both A and B",
+   "more": [
+    "We can meet either today or tomorrow.",
+    "Ta gặp hôm nay hoặc mai đều được."
+   ],
+   "o": [
+    "nor",
+    "or",
+    "and"
+   ],
+   "a": 1,
+   "no": {
+    "and": "And đi cặp với both: both milk and honey.",
+    "nor": "Nor đi cặp với neither, mang nghĩa phủ định."
+   }
+  },
+  {
+   "id": "inversion-2",
+   "topic": "inversion",
+   "who": "mia",
+   "s": "[Not only] {did he} [pass] the test, but he also won a scholarship.",
+   "vi": "Cậu ấy không chỉ thi đỗ mà còn giành học bổng.",
+   "key": "Not only đứng đầu câu: + trợ động từ + S + V nguyên mẫu, but S also …",
+   "why": "Pass ở nguyên mẫu, nên phải có did đứng trước chủ ngữ.",
+   "form": "Not only + do / does / did + S + V, but + S + also + V",
+   "more": [
+    "Not only does it save time, but it also saves money.",
+    "Nó không chỉ tiết kiệm thời gian mà còn tiết kiệm tiền."
+   ],
+   "o": [
+    "he did",
+    "he",
+    "did he"
+   ],
+   "a": 2,
+   "no": {
+    "he did": "Chưa đảo: did phải đứng trước he.",
+    "he": "Thiếu trợ động từ. Pass để nguyên mẫu thì phải có did."
+   }
+  },
+  {
+   "id": "purpose-result-2",
+   "topic": "purpose-result",
+   "who": "anna",
+   "s": "My flight was delayed {because of} [the storm].",
+   "vi": "Chuyến bay của tôi bị hoãn vì bão.",
+   "key": "Because + mệnh đề. Because of + danh từ.",
+   "why": "The storm là danh từ, không có động từ đi sau, nên dùng because of.",
+   "form": "because of / due to + N · because + S + V",
+   "more": [
+    "Many shops closed due to the flood.",
+    "Nhiều cửa hàng đóng cửa vì lụt."
+   ],
+   "o": [
+    "so",
+    "because of",
+    "because"
+   ],
+   "a": 1,
+   "no": {
+    "because": "Because cần đủ chủ ngữ và động từ: because there was a storm.",
+    "so": "So đứng trước kết quả, mà bão là nguyên nhân."
+   }
+  },
+  {
+   "id": "tenses-3",
+   "topic": "tenses",
+   "who": "sam",
+   "s": "[Hang on], my phone {is ringing}. It might be the next customer.",
+   "vi": "Chờ chút, điện thoại tôi đang reo. Chắc là khách tiếp theo.",
+   "key": "Việc đang diễn ra ngay lúc nói dùng am / is / are + V-ing.",
+   "why": "Hang on (chờ chút) cho biết điện thoại đang reo ngay lúc này.",
+   "form": "am / is / are + V-ing",
+   "more": [
+    "Be quiet, the baby is sleeping.",
+    "Khẽ thôi, em bé đang ngủ."
+   ],
+   "o": [
+    "rang",
+    "rings",
+    "is ringing"
+   ],
+   "a": 2,
+   "no": {
+    "rings": "Hiện tại đơn nói việc lặp lại, như \"my phone rings all day\".",
+    "rang": "Quá khứ đơn nghĩa là điện thoại đã reo xong rồi."
+   }
+  },
+  {
+   "id": "comparisons-2",
+   "topic": "comparisons",
+   "who": "anna",
+   "s": "Rent here is [twice] {as high as} in my old town.",
+   "vi": "Tiền thuê nhà ở đây cao gấp đôi thị trấn cũ của tôi.",
+   "key": "Gấp mấy lần: twice / three times + as + tính từ + as.",
+   "why": "Twice đứng trước cụm as high as, tính từ giữ nguyên.",
+   "form": "twice / three times + as + tính từ + as",
+   "more": [
+    "This bag is three times as expensive as mine.",
+    "Cái túi này đắt gấp ba cái của tôi."
+   ],
+   "o": [
+    "as high as",
+    "as high than",
+    "as higher as"
+   ],
+   "a": 0,
+   "no": {
+    "as high than": "As phải đi với as, than đi với -er hoặc more.",
+    "as higher as": "Giữa hai chữ as, tính từ không thêm -er."
+   }
+  },
+  {
+   "id": "noun-phrases-3",
+   "topic": "noun-phrases",
+   "who": "leo",
+   "s": "My sister is {a} [university student] in Da Nang.",
+   "vi": "Chị tôi là sinh viên đại học ở Đà Nẵng.",
+   "key": "Nói nghề nghiệp, vai trò của một người phải có a / an.",
+   "why": "Student đếm được, số ít. University đọc là /juː/, âm đầu là phụ âm, nên dùng a.",
+   "form": "S + be + a / an + nghề nghiệp",
+   "more": [
+    "My father is an engineer.",
+    "Bố tôi là kỹ sư."
+   ],
+   "o": [
+    "a",
+    "an",
+    "để trống"
+   ],
+   "a": 0,
+   "no": {
+    "an": "Chữ u ở đây đọc như \"iu\", không phải nguyên âm. So sánh: an umbrella.",
+    "để trống": "Tiếng Việt nói \"chị tôi là sinh viên\", còn tiếng Anh không bỏ được a trước danh từ đếm được số ít."
+   }
+  },
+  {
+   "id": "word-forms-3",
+   "topic": "word-forms",
+   "who": "rose",
+   "s": "There was [a sharp] {reduction} [in] plastic waste last year.",
+   "vi": "Năm ngoái lượng rác nhựa giảm mạnh.",
+   "key": "Sau a + tính từ phải là danh từ.",
+   "why": "A sharp … in cần một danh từ ở giữa: a sharp reduction in.",
+   "form": "a / an / the + tính từ + danh từ + in / of …",
+   "more": [
+    "There has been a big improvement in air quality.",
+    "Chất lượng không khí đã cải thiện nhiều."
+   ],
+   "o": [
+    "reduce",
+    "reduced",
+    "reduction"
+   ],
+   "a": 2,
+   "no": {
+    "reduce": "Đây là động từ. Nếu dùng động từ thì nói: plastic waste was reduced sharply.",
+    "reduced": "Reduced là tính từ hoặc V3, vẫn thiếu danh từ sau a sharp."
+   }
+  },
+  {
+   "id": "verb-complements-3",
+   "topic": "verb-complements",
+   "who": "mia",
+   "s": "We [can't afford] {to hire} another barista yet.",
+   "vi": "Quán chưa đủ tiền thuê thêm người pha chế.",
+   "key": "Afford, decide, plan, hope, refuse, agree đi với to V.",
+   "why": "Afford (đủ tiền làm gì) luôn đi với to V.",
+   "form": "can / can't afford + to V",
+   "more": [
+    "I decided to change my job.",
+    "Tôi quyết định đổi việc."
+   ],
+   "o": [
+    "hire",
+    "hiring",
+    "to hire"
+   ],
+   "a": 2,
+   "no": {
+    "hiring": "V-ing đi sau enjoy, finish, avoid, không đi sau afford.",
+    "hire": "Thiếu to. Chỉ sau can, will, must mới để nguyên động từ."
+   }
+  },
+  {
+   "id": "modals-hedging-3",
+   "topic": "modals-hedging",
+   "who": "rose",
+   "s": "Too much screen time {may} [harm] children's sleep.",
+   "vi": "Nhìn màn hình quá nhiều có thể hại giấc ngủ của trẻ.",
+   "key": "May, might, could + V nguyên mẫu để nói giảm, tránh khẳng định tuyệt đối.",
+   "why": "May đứng thẳng trước động từ harm, nghĩa là \"có thể\".",
+   "form": "may / might / could + V · Maybe + S + V",
+   "more": [
+    "This plan might work.",
+    "Kế hoạch này có thể được."
+   ],
+   "o": [
+    "may to",
+    "may",
+    "maybe"
+   ],
+   "a": 1,
+   "no": {
+    "may to": "Sau động từ khuyết thiếu không có to.",
+    "maybe": "Maybe là trạng từ, đứng đầu câu: Maybe it harms … Không đứng thay cho may."
+   }
+  },
+  {
+   "id": "dummy-subject-2",
+   "topic": "dummy-subject",
+   "who": "mia",
+   "s": "{There} [are two seats] by the window.",
+   "vi": "Có hai chỗ ngồi cạnh cửa sổ.",
+   "key": "Nói \"có cái gì ở đâu\": There is / are + danh từ.",
+   "why": "Câu giới thiệu sự có mặt của two seats, nên dùng There are.",
+   "form": "There is + N số ít · There are + N số nhiều",
+   "more": [
+    "There is a bank next to the café.",
+    "Có ngân hàng cạnh quán cà phê."
+   ],
+   "o": [
+    "It",
+    "They",
+    "There"
+   ],
+   "a": 2,
+   "no": {
+    "It": "It không đi với are.",
+    "They": "They phải chỉ thứ đã nhắc tới trước đó."
+   }
+  },
+  {
+   "id": "concession-3",
+   "topic": "concession",
+   "who": "rose",
+   "s": "{While} some people [enjoy] city life, [others] can't stand the noise.",
+   "vi": "Trong khi có người thích sống ở thành phố, người khác lại không chịu nổi tiếng ồn.",
+   "key": "While / Whereas + mệnh đề: đặt hai nhóm cạnh nhau để đối chiếu.",
+   "why": "Some people và others là hai nhóm trái nhau, và sau chỗ trống là mệnh đề.",
+   "form": "While / Whereas + S + V, S + V",
+   "more": [
+    "While my brother loves football, I prefer chess.",
+    "Anh tôi mê bóng đá, còn tôi thích cờ vua."
+   ],
+   "o": [
+    "However",
+    "While",
+    "Despite"
+   ],
+   "a": 1,
+   "no": {
+    "Despite": "Despite không đi với mệnh đề có động từ enjoy.",
+    "However": "However mở đầu câu mới và có dấu phẩy sau nó, không nối hai vế trong một câu."
+   }
+  },
+  {
+   "id": "purpose-result-3",
+   "topic": "purpose-result",
+   "who": "leo",
+   "s": "I record myself {so that} [I can hear] my own mistakes.",
+   "vi": "Tôi ghi âm để nghe ra lỗi của mình.",
+   "key": "So that + S + can / could + V: để ai đó có thể làm gì.",
+   "why": "Sau chỗ trống là mệnh đề I can hear, nên dùng so that.",
+   "form": "S + V + so that + S + can / could / will + V",
+   "more": [
+    "Speak louder so that everyone can hear you.",
+    "Nói to lên để ai cũng nghe được."
+   ],
+   "o": [
+    "because of",
+    "in order to",
+    "so that"
+   ],
+   "a": 2,
+   "no": {
+    "in order to": "In order to đi thẳng với động từ: in order to hear.",
+    "because of": "Nghe ra lỗi là mục đích, không phải nguyên nhân, và because of không đi với mệnh đề."
+   }
+  },
+  {
+   "id": "conditional-clauses-3",
+   "topic": "conditional-clauses",
+   "who": "anna",
+   "s": "If you [had told] me, I {would have come} earlier.",
+   "vi": "Nếu bạn nói với tôi thì tôi đã đến sớm hơn.",
+   "key": "Giả định trái với quá khứ: If + had + V3, S + would have + V3.",
+   "why": "Thật ra bạn đã không nói và tôi đã không đến sớm: cả hai việc đều đã qua.",
+   "form": "If + S + had + V3, S + would / could have + V3",
+   "more": [
+    "If I had studied harder, I would have passed.",
+    "Nếu học chăm hơn thì tôi đã đỗ."
+   ],
+   "o": [
+    "would have come",
+    "will come",
+    "would come"
+   ],
+   "a": 0,
+   "no": {
+    "would come": "Would + V nói về hiện tại hoặc tương lai. Việc đến sớm thì đã qua rồi.",
+    "will come": "Will nói về tương lai, không ghép với had told."
+   }
+  },
+  {
+   "id": "relative-clauses-3",
+   "topic": "relative-clauses",
+   "who": "sam",
+   "s": "I met [a woman] {whose} [son] works at your school.",
+   "vi": "Tôi gặp một người phụ nữ có con trai làm ở trường bạn.",
+   "key": "Whose + danh từ: của người đó.",
+   "why": "Son là con trai của người phụ nữ ấy, cần từ chỉ sở hữu.",
+   "form": "N + whose + N + V",
+   "more": [
+    "I have a friend whose father is a pilot.",
+    "Tôi có người bạn mà bố là phi công."
+   ],
+   "o": [
+    "whose",
+    "who's",
+    "who"
+   ],
+   "a": 0,
+   "no": {
+    "who": "Who làm chủ ngữ, không đứng ngay trước danh từ son.",
+    "who's": "Who's là viết tắt của who is. Đọc giống whose nhưng nghĩa khác."
+   }
+  },
+  {
+   "id": "noun-clauses-3",
+   "topic": "noun-clauses",
+   "who": "rose",
+   "s": "{What} [the article says] is not completely true.",
+   "vi": "Điều bài báo viết không hoàn toàn đúng.",
+   "key": "What + S + V: điều mà … Cả cụm làm chủ ngữ.",
+   "why": "The article says còn thiếu tân ngữ (viết gì), what lấp chỗ đó.",
+   "form": "What + S + V + is / was …",
+   "more": [
+    "What he needs is a good rest.",
+    "Điều anh ấy cần là nghỉ ngơi cho khoẻ."
+   ],
+   "o": [
+    "That",
+    "What",
+    "Which"
+   ],
+   "a": 1,
+   "no": {
+    "That": "That + mệnh đề phải đủ ý, mà \"the article says\" còn thiếu.",
+    "Which": "Which cần một danh từ đứng trước để thay cho nó."
+   }
+  },
+  {
+   "id": "passive-voice-3",
+   "topic": "passive-voice",
+   "who": "sam",
+   "s": "Your parcel {will be delivered} [before noon].",
+   "vi": "Kiện hàng của bạn sẽ được giao trước trưa.",
+   "key": "Bị động với will, can, must, should: + be + V3.",
+   "why": "Kiện hàng được giao, việc này chưa xảy ra, nên dùng will be + V3.",
+   "form": "will / can / must / should + be + V3",
+   "more": [
+    "The results will be announced on Monday.",
+    "Kết quả sẽ được công bố vào thứ Hai."
+   ],
+   "o": [
+    "will delivered",
+    "will be delivered",
+    "will deliver"
+   ],
+   "a": 1,
+   "no": {
+    "will deliver": "Chủ động: kiện hàng tự đi giao.",
+    "will delivered": "Thiếu be."
+   }
+  },
+  {
+   "id": "dummy-subject-3",
+   "topic": "dummy-subject",
+   "who": "rose",
+   "s": "{There has been} [a big change] in the way people shop.",
+   "vi": "Cách mọi người mua sắm đã thay đổi nhiều.",
+   "key": "There has been + danh từ số ít: đã có một …",
+   "why": "A big change là số ít, và thay đổi kéo dài tới bây giờ.",
+   "form": "There has been + a + N + in … · There have been + N số nhiều",
+   "more": [
+    "There has been a rise in online shopping.",
+    "Mua sắm trực tuyến đã tăng lên."
+   ],
+   "o": [
+    "There have been",
+    "It has been",
+    "There has been"
+   ],
+   "a": 2,
+   "no": {
+    "It has been": "It không dùng để nói \"có cái gì\".",
+    "There have been": "Have đi với danh từ số nhiều: There have been big changes."
+   }
+  },
+  {
+   "id": "participle-clauses-3",
+   "topic": "participle-clauses",
+   "who": "mia",
+   "s": "{Having finished} his exams, [Leo slept] for two days.",
+   "vi": "Thi xong, Leo ngủ liền hai ngày.",
+   "key": "Having + V3: làm xong việc này rồi mới tới việc kia.",
+   "why": "Thi xong trước, ngủ sau, và cùng là Leo làm.",
+   "form": "Having + V3 …, S + V",
+   "more": [
+    "Having lived abroad, he speaks good English.",
+    "Từng sống ở nước ngoài nên anh ấy nói tiếng Anh tốt."
+   ],
+   "o": [
+    "Have finished",
+    "Finished",
+    "Having finished"
+   ],
+   "a": 2,
+   "no": {
+    "Finished": "V3 một mình mang nghĩa bị động, không có tân ngữ his exams đi sau được.",
+    "Have finished": "Mở đầu cụm phân từ phải là having, không phải have."
+   }
+  },
+  {
+   "id": "comparisons-3",
+   "topic": "comparisons",
+   "who": "leo",
+   "s": "This is {the best} coffee [I've ever had].",
+   "vi": "Đây là cà phê ngon nhất tôi từng uống.",
+   "key": "So sánh nhất có the, hay đi với I've ever + V3.",
+   "why": "Ever (từ trước tới nay) báo so với tất cả, nên dùng the best.",
+   "form": "the + -est / most + N + S + have ever + V3",
+   "more": [
+    "It was the longest day I've ever had.",
+    "Đó là ngày dài nhất đời tôi."
+   ],
+   "o": [
+    "the best",
+    "the better",
+    "best"
+   ],
+   "a": 0,
+   "no": {
+    "the better": "Better so sánh hai thứ với nhau.",
+    "best": "Trước so sánh nhất + danh từ phải có the."
+   }
+  },
+  {
+   "id": "trends-task1-3",
+   "topic": "trends-task1",
+   "who": "mia",
+   "s": "Our sales went up {from} 200 [to] 350 cups a day.",
+   "vi": "Doanh số của quán tăng từ 200 lên 350 cốc mỗi ngày.",
+   "key": "Từ mức này tới mức kia: from … to …",
+   "why": "Sau con số đầu là to, nên từ cần điền là from.",
+   "form": "rise / fall from A to B · by + lượng thay đổi",
+   "more": [
+    "The price rose from 20 to 30 dollars.",
+    "Giá tăng từ 20 lên 30 đô."
+   ],
+   "o": [
+    "at",
+    "from",
+    "between"
+   ],
+   "a": 1,
+   "no": {
+    "between": "Between đi với and: between 200 and 350.",
+    "at": "At chỉ một mức đứng yên: stood at 200."
+   }
+  },
+  {
+   "id": "correlatives-3",
+   "topic": "correlatives",
+   "who": "sam",
+   "s": "[Neither] the lift {nor} the stairs were open.",
+   "vi": "Cả thang máy lẫn cầu thang đều không mở.",
+   "key": "Neither A nor B: cả hai đều không. Động từ chia theo B.",
+   "why": "Neither đi cặp với nor. Were chia theo the stairs đứng gần nó.",
+   "form": "Neither A nor B + V (chia theo B) + … (không thêm not)",
+   "more": [
+    "Neither my parents nor my sister likes coffee.",
+    "Cả bố mẹ lẫn chị tôi đều không thích cà phê."
+   ],
+   "o": [
+    "nor",
+    "and",
+    "or"
+   ],
+   "a": 0,
+   "no": {
+    "or": "Or đi cặp với either.",
+    "and": "And đi cặp với both, nghĩa là cả hai đều có."
+   }
+  },
+  {
+   "id": "noun-phrases-4",
+   "topic": "noun-phrases",
+   "who": "rose",
+   "s": "{The} [Pacific Ocean] is warmer than it was twenty years ago.",
+   "vi": "Thái Bình Dương ấm hơn hai mươi năm trước.",
+   "key": "Đại dương, biển, sông và dãy núi có the đứng trước.",
+   "why": "Chỉ có một Thái Bình Dương, và tên đại dương luôn đi với the.",
+   "form": "the + đại dương, biển, sông, dãy núi · để trống + thành phố, phần lớn tên nước, châu lục",
+   "more": [
+    "The Red River runs through Hanoi.",
+    "Sông Hồng chảy qua Hà Nội."
+   ],
+   "o": [
+    "để trống",
+    "The",
+    "A"
+   ],
+   "a": 1,
+   "no": {
+    "A": "A nghĩa là \"một cái bất kỳ\", không dùng cho thứ duy nhất.",
+    "để trống": "Tên nước, thành phố thì để trống (Vietnam, Hanoi). Tên đại dương thì không."
+   }
+  },
+  {
+   "id": "cleft-3",
+   "topic": "cleft",
+   "who": "anna",
+   "s": "[It is the noise] {that} keeps me awake, not the light.",
+   "vi": "Chính tiếng ồn làm tôi mất ngủ, không phải ánh đèn.",
+   "key": "Nhấn mạnh vật: It is + vật + that + V.",
+   "why": "The noise là vật được nhấn mạnh, that nối với keeps.",
+   "form": "It is / was + vật, thời gian, nơi chốn + that + …",
+   "more": [
+    "It is your smile that I remember.",
+    "Thứ tôi nhớ là nụ cười của bạn."
+   ],
+   "o": [
+    "it",
+    "what",
+    "that"
+   ],
+   "a": 2,
+   "no": {
+    "what": "What không đứng sau danh từ.",
+    "it": "Thiếu từ nối giữa hai mệnh đề."
+   }
+  },
+  {
+   "id": "word-forms-4",
+   "topic": "word-forms",
+   "who": "leo",
+   "s": "My biggest problem is my [lack of] {confidence} when I speak.",
+   "vi": "Vấn đề lớn nhất của tôi là thiếu tự tin khi nói.",
+   "key": "Sau giới từ (of, in, for …) phải là danh từ hoặc V-ing.",
+   "why": "Of là giới từ, nên đi sau là danh từ confidence.",
+   "form": "lack of / level of / sense of + danh từ",
+   "more": [
+    "He spoke with great enthusiasm.",
+    "Anh ấy nói rất nhiệt tình."
+   ],
+   "o": [
+    "confidence",
+    "confidently",
+    "confident"
+   ],
+   "a": 0,
+   "no": {
+    "confident": "Tính từ dùng sau be: I am confident.",
+    "confidently": "Trạng từ tả cách nói: I speak confidently."
+   }
+  },
+  {
+   "id": "sv-agreement-4",
+   "topic": "sv-agreement",
+   "who": "anna",
+   "s": "[The news] {is} good today, so Mrs Rose is smiling.",
+   "vi": "Tin tức hôm nay tốt nên bà Rose đang cười.",
+   "key": "News có chữ s nhưng không đếm được, luôn chia số ít.",
+   "why": "News là \"tin tức\" nói chung, giống information, nên dùng is.",
+   "form": "news / information / advice / furniture + V số ít",
+   "more": [
+    "Your advice was very useful.",
+    "Lời khuyên của bạn rất có ích."
+   ],
+   "o": [
+    "have been",
+    "are",
+    "is"
+   ],
+   "a": 2,
+   "no": {
+    "are": "Chữ s ở cuối news không phải dấu số nhiều.",
+    "have been": "Have cũng là dạng số nhiều, còn today đang nói hiện tại."
+   }
+  },
+  {
+   "id": "inversion-3",
+   "topic": "inversion",
+   "who": "sam",
+   "s": "[Only when] it rains {do people take} the bus.",
+   "vi": "Chỉ khi trời mưa mọi người mới đi xe buýt.",
+   "key": "Only when / Only after + mệnh đề, phần đảo nằm ở vế chính.",
+   "why": "Vế đầu (it rains) giữ nguyên, vế sau mới đảo: do people take.",
+   "form": "Only when / Only after + S + V + trợ động từ + S + V",
+   "more": [
+    "Only after the exam did I relax.",
+    "Mãi sau kỳ thi tôi mới thư giãn."
+   ],
+   "o": [
+    "people do take",
+    "people take",
+    "do people take"
+   ],
+   "a": 2,
+   "no": {
+    "people take": "Đứng sau Only when …, vế chính phải đảo.",
+    "people do take": "Có do nhưng chưa đưa lên trước chủ ngữ."
+   }
+  },
+  {
+   "id": "tenses-4",
+   "topic": "tenses",
+   "who": "anna",
+   "s": "By the time I {got} to the office, the meeting [had already started].",
+   "vi": "Lúc tôi tới văn phòng thì cuộc họp đã bắt đầu rồi.",
+   "key": "Hai việc trong quá khứ: việc trước dùng had + V3, việc sau dùng quá khứ đơn.",
+   "why": "Cuộc họp bắt đầu trước (had started), tôi tới sau, nên vế này là quá khứ đơn: got.",
+   "form": "By the time + S + V2, S + had + V3",
+   "more": [
+    "By the time we arrived, the film had begun.",
+    "Lúc chúng tôi đến thì phim đã chiếu."
+   ],
+   "o": [
+    "get",
+    "have got",
+    "got"
+   ],
+   "a": 2,
+   "no": {
+    "get": "Hiện tại đơn không ghép được với had started, vốn đã ở quá khứ.",
+    "have got": "Hiện tại hoàn thành gắn với bây giờ, còn cả câu đang kể chuyện đã qua."
+   }
+  },
+  {
+   "id": "verb-complements-4",
+   "topic": "verb-complements",
+   "who": "sam",
+   "s": "I [look forward to] {seeing} you on Friday.",
+   "vi": "Tôi mong tới thứ Sáu được gặp bạn.",
+   "key": "Trong look forward to, to là giới từ nên đi sau là V-ing.",
+   "why": "Sau giới từ dùng V-ing hoặc danh từ: look forward to seeing you, to the weekend.",
+   "form": "look forward to / be used to / object to + V-ing",
+   "more": [
+    "I'm used to getting up early.",
+    "Tôi quen dậy sớm rồi."
+   ],
+   "o": [
+    "seen",
+    "see",
+    "seeing"
+   ],
+   "a": 2,
+   "no": {
+    "see": "Thấy to thì dễ để nguyên động từ. Nhưng to ở đây không phải của động từ see.",
+    "seen": "V3 không đứng ngay sau giới từ như vậy."
+   }
+  },
+  {
+   "id": "modals-hedging-4",
+   "topic": "modals-hedging",
+   "who": "leo",
+   "s": "Students who sleep well {tend to} [do] better in exams.",
+   "vi": "Sinh viên ngủ đủ thường thi tốt hơn.",
+   "key": "Tend to + V: thường có xu hướng. Dùng để nói chung mà không tuyệt đối hoá.",
+   "why": "Tend là động từ thường, đi với to V.",
+   "form": "S + tend(s) to + V · S + be + likely to + V",
+   "more": [
+    "Young people tend to change jobs more often.",
+    "Người trẻ thường đổi việc nhiều hơn."
+   ],
+   "o": [
+    "are tend to",
+    "tend to",
+    "tend"
+   ],
+   "a": 1,
+   "no": {
+    "tend": "Thiếu to trước do.",
+    "are tend to": "Tend đã là động từ chính nên không thêm are."
+   }
+  },
+  {
+   "id": "compound-linkers-4",
+   "topic": "compound-linkers",
+   "who": "anna",
+   "s": "The flat is cheap. {In addition}, [it is close to my office].",
+   "vi": "Căn hộ rẻ. Hơn nữa lại gần chỗ tôi làm.",
+   "key": "Thêm một ý cùng chiều: In addition, Moreover, Besides.",
+   "why": "Rẻ và gần đều là điểm tốt, ý sau cộng thêm vào ý trước.",
+   "form": "S + V. In addition, / Moreover, S + V",
+   "more": [
+    "The course is free. Moreover, you can study at home.",
+    "Khoá học miễn phí. Hơn nữa còn học được ở nhà."
+   ],
+   "o": [
+    "For example",
+    "However",
+    "In addition"
+   ],
+   "a": 2,
+   "no": {
+    "However": "However báo một ý trái ngược, mà gần chỗ làm cũng là điểm tốt.",
+    "For example": "Gần chỗ làm không phải là ví dụ của việc rẻ."
+   }
+  },
+  {
+   "id": "concession-4",
+   "topic": "concession",
+   "who": "mia",
+   "s": "She always orders tea {even though} [she prefers coffee].",
+   "vi": "Cô ấy lúc nào cũng gọi trà dù thích cà phê hơn.",
+   "key": "Even though = although nhưng nhấn mạnh hơn, đi với mệnh đề.",
+   "why": "Hai vế trái ngược nhau và vế sau có đủ chủ ngữ, động từ.",
+   "form": "S + V + even though + S + V",
+   "more": [
+    "I went to work even though I was ill.",
+    "Tôi vẫn đi làm dù bị ốm."
+   ],
+   "o": [
+    "even",
+    "even though",
+    "in spite of"
+   ],
+   "a": 1,
+   "no": {
+    "in spite of": "In spite of đi với danh từ hoặc V-ing, không đi với she prefers.",
+    "even": "Một mình even không nối được hai mệnh đề."
+   }
+  },
+  {
+   "id": "relative-clauses-4",
+   "topic": "relative-clauses",
+   "who": "anna",
+   "s": "He was late again[,] {which} [made] everyone angry.",
+   "vi": "Anh ta lại đến muộn, điều đó làm ai cũng bực.",
+   "key": "Dấu phẩy + which: nhận xét về cả ý vừa nói.",
+   "why": "Which thay cho cả việc \"lại đến muộn\", và đứng sau dấu phẩy.",
+   "form": "S + V, which + V (số ít)",
+   "more": [
+    "She passed the exam, which surprised us all.",
+    "Cô ấy thi đỗ, điều đó làm chúng tôi ngạc nhiên."
+   ],
+   "o": [
+    "which",
+    "that",
+    "it"
+   ],
+   "a": 0,
+   "no": {
+    "that": "That không đứng sau dấu phẩy để mở mệnh đề quan hệ.",
+    "it": "Hai câu đầy đủ không nối với nhau chỉ bằng một dấu phẩy."
+   }
+  },
+  {
+   "id": "conditional-clauses-4",
+   "topic": "conditional-clauses",
+   "who": "ben",
+   "s": "{Unless} you keep it in the fridge, [the cream will go bad].",
+   "vi": "Nếu không để tủ lạnh thì kem sẽ hỏng.",
+   "key": "Unless = if … not: trừ khi, nếu không.",
+   "why": "Kem hỏng khi không để tủ lạnh, mà câu không có not, nên dùng Unless.",
+   "form": "Unless + S + V (khẳng định), S + will + V",
+   "more": [
+    "You won't improve unless you practise.",
+    "Không luyện thì không tiến bộ."
+   ],
+   "o": [
+    "Unless",
+    "Because",
+    "If"
+   ],
+   "a": 0,
+   "no": {
+    "If": "Nghĩa ngược lại: để tủ lạnh thì kem hỏng.",
+    "Because": "Because nói một lý do có thật, không phải một điều kiện."
+   }
+  },
+  {
+   "id": "purpose-result-4",
+   "topic": "purpose-result",
+   "who": "mia",
+   "s": "The queue was {so} [long that] some customers left.",
+   "vi": "Hàng chờ dài đến mức vài khách bỏ về.",
+   "key": "So + tính từ + that: … đến mức …",
+   "why": "Long là tính từ đứng một mình, sau đó có that.",
+   "form": "so + tính từ / trạng từ + that + S + V",
+   "more": [
+    "It was so hot that we stayed inside.",
+    "Nóng đến mức chúng tôi ở trong nhà."
+   ],
+   "o": [
+    "such",
+    "too",
+    "so"
+   ],
+   "a": 2,
+   "no": {
+    "such": "Such cần danh từ đi cùng: such a long queue that …",
+    "too": "Too đi với to V: too long to wait. Không đi với that."
+   }
+  },
+  {
+   "id": "noun-clauses-4",
+   "topic": "noun-clauses",
+   "who": "anna",
+   "s": "I [believe] {that} [cities need] more trees.",
+   "vi": "Tôi tin rằng thành phố cần nhiều cây xanh hơn.",
+   "key": "Think, believe, argue + that + mệnh đề đủ ý.",
+   "why": "Cities need more trees đã đủ chủ ngữ, động từ, tân ngữ, chỉ cần từ nối that.",
+   "form": "S + think / believe / argue / claim + (that) + S + V",
+   "more": [
+    "Many people think that English is easy.",
+    "Nhiều người nghĩ tiếng Anh dễ."
+   ],
+   "o": [
+    "about",
+    "what",
+    "that"
+   ],
+   "a": 2,
+   "no": {
+    "what": "What dùng khi vế sau còn thiếu: I believe what you say.",
+    "about": "Sau believe không dùng about để mở một mệnh đề."
+   }
+  },
+  {
+   "id": "passive-voice-4",
+   "topic": "passive-voice",
+   "who": "rose",
+   "s": "This café {is said to be} [the oldest] in town.",
+   "vi": "Người ta nói quán này lâu đời nhất thị trấn.",
+   "key": "S + is said / believed + to V: người ta nói rằng, người ta tin rằng.",
+   "why": "Câu kể lại điều mọi người nói về quán, mà quán thì không tự nói.",
+   "form": "S + is / are said / believed / thought + to V · It is said that + S + V",
+   "more": [
+    "He is believed to be very rich.",
+    "Người ta tin ông ấy rất giàu."
+   ],
+   "o": [
+    "says to be",
+    "is said to be",
+    "is said being"
+   ],
+   "a": 1,
+   "no": {
+    "says to be": "Chủ động: quán tự nói.",
+    "is said being": "Sau is said dùng to V, không dùng V-ing."
+   }
+  },
+  {
+   "id": "dummy-subject-4",
+   "topic": "dummy-subject",
+   "who": "leo",
+   "s": "[It takes me] an hour {to get} to class.",
+   "vi": "Tôi mất một tiếng để tới lớp.",
+   "key": "It takes + người + thời gian + to V.",
+   "why": "Sau khoảng thời gian an hour luôn là to V.",
+   "form": "It takes + sb + thời gian + to V · S + spend + thời gian + V-ing",
+   "more": [
+    "It took us two days to finish.",
+    "Chúng tôi mất hai ngày mới xong."
+   ],
+   "o": [
+    "to get",
+    "get",
+    "getting"
+   ],
+   "a": 0,
+   "no": {
+    "getting": "V-ing đi với spend: I spend an hour getting to class.",
+    "get": "Thiếu to."
+   }
+  },
+  {
+   "id": "participle-clauses-4",
+   "topic": "participle-clauses",
+   "who": "sam",
+   "s": "{Not knowing} the way, [I asked] a taxi driver.",
+   "vi": "Không biết đường nên tôi hỏi một bác tài taxi.",
+   "key": "Phủ định của cụm phân từ: not + V-ing.",
+   "why": "Nghĩa là \"vì tôi không biết đường\", chủ ngữ là I.",
+   "form": "Not + V-ing …, S + V",
+   "more": [
+    "Not wanting to be late, we left early.",
+    "Không muốn muộn nên chúng tôi đi sớm."
+   ],
+   "o": [
+    "Don't knowing",
+    "Not knowing",
+    "Not know"
+   ],
+   "a": 1,
+   "no": {
+    "Don't knowing": "Don't đi với động từ nguyên mẫu, không đi với V-ing.",
+    "Not know": "Thiếu -ing nên không thành cụm phân từ."
+   }
+  },
+  {
+   "id": "correlatives-4",
+   "topic": "correlatives",
+   "who": "anna",
+   "s": "[Both] my sister {and} I [work] from home.",
+   "vi": "Cả chị tôi và tôi đều làm việc ở nhà.",
+   "key": "Both A and B + động từ số nhiều.",
+   "why": "Both đi cặp với and, và work ở dạng số nhiều.",
+   "form": "both A and B + V số nhiều",
+   "more": [
+    "Both tea and coffee contain caffeine.",
+    "Cả trà và cà phê đều có caffeine."
+   ],
+   "o": [
+    "or",
+    "and",
+    "as well as"
+   ],
+   "a": 1,
+   "no": {
+    "or": "Or nghĩa là một trong hai, trái với both.",
+    "as well as": "Both đã có nghĩa \"cả hai\", không ghép với as well as."
+   }
+  },
+  {
+   "id": "trends-task1-4",
+   "topic": "trends-task1",
+   "who": "leo",
+   "s": "Internet use [reached] {a peak} [of] 90% in 2022.",
+   "vi": "Tỉ lệ dùng Internet đạt đỉnh 90% vào năm 2022.",
+   "key": "Reach a peak of + số = peak at + số.",
+   "why": "Reach là động từ, cần tân ngữ là danh từ có mạo từ: a peak.",
+   "form": "reach a peak of + số · peak at + số",
+   "more": [
+    "The temperature reached a peak of 40 degrees.",
+    "Nhiệt độ lên tới đỉnh 40 độ."
+   ],
+   "o": [
+    "a peak",
+    "peak",
+    "peaked"
+   ],
+   "a": 0,
+   "no": {
+    "peak": "Danh từ đếm được số ít không bỏ được a.",
+    "peaked": "Peaked là động từ. Nếu dùng thì bỏ reached: Internet use peaked at 90%."
+   }
+  },
+  {
+   "id": "comparisons-4",
+   "topic": "comparisons",
+   "who": "sam",
+   "s": "The {faster} I ride, [the colder] it gets.",
+   "vi": "Càng chạy nhanh càng lạnh.",
+   "key": "The + so sánh hơn …, the + so sánh hơn …: càng … càng …",
+   "why": "Vế sau là the colder nên vế trước cũng phải là so sánh hơn.",
+   "form": "The + so sánh hơn + S + V, the + so sánh hơn + S + V",
+   "more": [
+    "The more you practise, the easier it becomes.",
+    "Càng luyện càng thấy dễ."
+   ],
+   "o": [
+    "fastest",
+    "faster",
+    "fast"
+   ],
+   "a": 1,
+   "no": {
+    "fast": "Cấu trúc này cần dạng so sánh hơn ở cả hai vế.",
+    "fastest": "So sánh nhất không dùng trong cấu trúc càng … càng."
+   }
+  },
+  {
+   "id": "inversion-4",
+   "topic": "inversion",
+   "who": "anna",
+   "s": "[Rarely] {does he come} to work late.",
+   "vi": "Hiếm khi anh ấy đi làm muộn.",
+   "key": "Rarely đứng đầu câu: mượn do / does / did rồi đảo.",
+   "why": "He comes không có trợ động từ nên phải mượn does, come về nguyên mẫu.",
+   "form": "Rarely / Seldom / Hardly ever + do / does / did + S + V",
+   "more": [
+    "Seldom do we eat out.",
+    "Chúng tôi ít khi ăn ngoài."
+   ],
+   "o": [
+    "comes he",
+    "he comes",
+    "does he come"
+   ],
+   "a": 2,
+   "no": {
+    "he comes": "Rarely ở đầu câu thì không giữ trật tự thường.",
+    "comes he": "Không đảo động từ thường lên trước chủ ngữ, phải mượn does."
+   }
+  },
+  {
+   "id": "cleft-4",
+   "topic": "cleft",
+   "who": "ben",
+   "s": "[The reason why] I love baking [is] {that} it smells so good.",
+   "vi": "Lý do tôi mê làm bánh là mùi thơm quá.",
+   "key": "The reason why … is that …: trong văn viết không dùng because ở đây.",
+   "why": "Reason đã có nghĩa \"lý do\", chỉ cần that để nêu nội dung.",
+   "form": "The reason why + S + V + is that + S + V",
+   "more": [
+    "The reason why I moved is that rent was lower.",
+    "Lý do tôi chuyển nhà là tiền thuê rẻ hơn."
+   ],
+   "o": [
+    "that",
+    "because",
+    "what"
+   ],
+   "a": 0,
+   "no": {
+    "because": "Lặp nghĩa với reason. Khi nói có người vẫn dùng, nhưng bài viết bị tính là lỗi.",
+    "what": "It smells so good đã đủ ý, không có chỗ cho what."
+   }
+  },
+  {
+   "id": "tenses-5",
+   "topic": "tenses",
+   "who": "rose",
+   "s": "The paper says the city {will build} two new bridges [by 2030].",
+   "vi": "Báo viết thành phố sẽ xây hai cây cầu mới từ nay đến năm 2030.",
+   "key": "Mốc ở tương lai (by 2030, next year) thì dùng will + V.",
+   "why": "By 2030 là một mốc chưa tới, nên việc xây cầu ở tương lai.",
+   "form": "will + V · be going to + V · be expected to + V",
+   "more": [
+    "The school will open a new library next year.",
+    "Năm sau trường sẽ mở thư viện mới."
+   ],
+   "o": [
+    "built",
+    "has built",
+    "will build"
+   ],
+   "a": 2,
+   "no": {
+    "built": "Quá khứ đơn nghĩa là cầu đã xây xong, trái với mốc 2030.",
+    "has built": "Hiện tại hoàn thành nói việc đã làm tới bây giờ, không dùng cho mốc chưa tới."
+   }
+  },
+  {
+   "id": "sv-agreement-5",
+   "topic": "sv-agreement",
+   "who": "leo",
+   "s": "[Listening to podcasts] every day {helps} me a lot with my accent.",
+   "vi": "Ngày nào cũng nghe podcast giúp giọng tiếng Anh của tôi khá lên nhiều.",
+   "key": "Cụm V-ing làm chủ ngữ thì động từ chia số ít.",
+   "why": "Chủ ngữ là cả việc \"listening to podcasts\", tính là một việc.",
+   "form": "V-ing + … + V số ít",
+   "more": [
+    "Cooking at home saves money.",
+    "Nấu ăn ở nhà tiết kiệm tiền."
+   ],
+   "o": [
+    "help",
+    "are helping",
+    "helps"
+   ],
+   "a": 2,
+   "no": {
+    "help": "Help chia theo podcasts, nhưng podcasts chỉ là tân ngữ của listening.",
+    "are helping": "Cũng là số nhiều. Với thói quen every day thì dùng hiện tại đơn."
+   }
+  },
+  {
+   "id": "noun-phrases-5",
+   "topic": "noun-phrases",
+   "who": "sam",
+   "s": "There is too {much} [traffic] on this bridge after five.",
+   "vi": "Sau năm giờ cầu này quá đông xe.",
+   "key": "Much + danh từ không đếm được, many + danh từ số nhiều.",
+   "why": "Traffic (lượng xe cộ) không đếm được nên đi với much.",
+   "form": "too much + N không đếm được · too many + N số nhiều",
+   "more": [
+    "I drank too much coffee.",
+    "Tôi uống nhiều cà phê quá."
+   ],
+   "o": [
+    "few",
+    "many",
+    "much"
+   ],
+   "a": 2,
+   "no": {
+    "many": "Many cần danh từ số nhiều: too many cars.",
+    "few": "Few cũng chỉ đi với danh từ số nhiều, và nghĩa thành \"quá ít\"."
+   }
+  },
+  {
+   "id": "purpose-result-5",
+   "topic": "purpose-result",
+   "who": "rose",
+   "s": "It was {such a} [good story that] I read it twice.",
+   "vi": "Câu chuyện hay đến mức tôi đọc hai lần.",
+   "key": "Such + (a / an) + tính từ + danh từ + that.",
+   "why": "Có danh từ story đếm được số ít, nên dùng such a.",
+   "form": "such + a / an + tính từ + N số ít + that · such + tính từ + N số nhiều + that",
+   "more": [
+    "They are such friendly people that everyone likes them.",
+    "Họ thân thiện đến mức ai cũng quý."
+   ],
+   "o": [
+    "so",
+    "such",
+    "such a"
+   ],
+   "a": 2,
+   "no": {
+    "so": "So đi với tính từ không có danh từ: The story was so good that …",
+    "such": "Story đếm được, số ít, nên không bỏ được a."
+   }
+  },
+  {
+   "id": "verb-complements-5",
+   "topic": "verb-complements",
+   "who": "ben",
+   "s": "Please [remember] {to turn off} the oven [before you go].",
+   "vi": "Nhớ tắt lò trước khi về nhé.",
+   "key": "Remember to V: nhớ phải làm. Remember V-ing: nhớ là đã làm.",
+   "why": "Việc tắt lò chưa làm (before you go), nên dùng to V.",
+   "form": "remember / forget + to V (chưa làm) · + V-ing (đã làm)",
+   "more": [
+    "Don't forget to lock the door.",
+    "Đừng quên khoá cửa."
+   ],
+   "o": [
+    "turning off",
+    "to turn off",
+    "turn off"
+   ],
+   "a": 1,
+   "no": {
+    "turning off": "Nghĩa thành \"hãy nhớ lại chuyện đã tắt lò\".",
+    "turn off": "Thiếu to giữa hai động từ."
+   }
+  },
+  {
+   "id": "concession-5",
+   "topic": "concession",
+   "who": "leo",
+   "s": "{In spite of} [feeling] nervous, I spoke for two full minutes.",
+   "vi": "Dù hồi hộp, tôi vẫn nói đủ hai phút.",
+   "key": "In spite of phải có of. Despite thì không có of.",
+   "why": "Feeling nervous là V-ing, và nói được đủ hai phút là điều trái với mong đợi.",
+   "form": "In spite of + N / V-ing = Despite + N / V-ing",
+   "more": [
+    "In spite of his age, he runs every morning.",
+    "Dù có tuổi, sáng nào ông ấy cũng chạy bộ."
+   ],
+   "o": [
+    "Because of",
+    "In spite of",
+    "In spite"
+   ],
+   "a": 1,
+   "no": {
+    "In spite": "Thiếu of. Chỉ despite mới đứng một mình.",
+    "Because of": "Nghĩa thành \"nhờ hồi hộp nên nói được hai phút\", trái ý câu."
+   }
+  },
+  {
+   "id": "compound-linkers-5",
+   "topic": "compound-linkers",
+   "who": "sam",
+   "s": "I can't park here, {nor} [can I] leave the parcel outside.",
+   "vi": "Tôi không đỗ xe ở đây được, cũng không để kiện hàng ở ngoài được.",
+   "key": "Vế trước phủ định, thêm một phủ định nữa: nor + trợ động từ + chủ ngữ.",
+   "why": "Sau chỗ trống là can I (đảo ngữ), dấu hiệu của nor.",
+   "form": "S + can't / don't + V, nor + can / do + S + V",
+   "more": [
+    "He doesn't smoke, nor does he drink.",
+    "Anh ấy không hút thuốc, cũng không uống rượu."
+   ],
+   "o": [
+    "or",
+    "and",
+    "nor"
+   ],
+   "a": 2,
+   "no": {
+    "and": "And không kéo theo đảo ngữ, và câu sẽ mất nghĩa phủ định ở vế sau.",
+    "or": "Or cũng không đi với đảo ngữ can I."
+   }
+  },
+  {
+   "id": "modals-hedging-5",
+   "topic": "modals-hedging",
+   "who": "ben",
+   "s": "You {don't have to} pay for this one. [It's a gift.]",
+   "vi": "Cái này bạn không phải trả tiền. Quà tặng mà.",
+   "key": "Don't have to: không cần. Mustn't: cấm.",
+   "why": "Đây là quà nên không cần trả tiền, chứ không phải bị cấm trả.",
+   "form": "don't / doesn't have to + V: không cần · mustn't + V: không được",
+   "more": [
+    "You don't have to wait for me.",
+    "Bạn không cần đợi tôi."
+   ],
+   "o": [
+    "mustn't",
+    "haven't to",
+    "don't have to"
+   ],
+   "a": 2,
+   "no": {
+    "mustn't": "Nghĩa thành \"bạn không được phép trả tiền\".",
+    "haven't to": "Have to là động từ thường, phủ định phải mượn don't."
+   }
+  },
+  {
+   "id": "word-forms-5",
+   "topic": "word-forms",
+   "who": "sam",
+   "s": "It was {surprisingly} [easy] to find your street.",
+   "vi": "Tìm phố của bạn dễ bất ngờ.",
+   "key": "Đứng trước tính từ để tăng giảm mức độ là trạng từ.",
+   "why": "Từ cần điền bổ nghĩa cho easy (dễ đến mức nào), nên là trạng từ.",
+   "form": "trạng từ + tính từ: extremely hot, fairly cheap, surprisingly easy",
+   "more": [
+    "The test was unexpectedly difficult.",
+    "Bài kiểm tra khó ngoài dự đoán."
+   ],
+   "o": [
+    "surprising",
+    "surprisingly",
+    "surprised"
+   ],
+   "a": 1,
+   "no": {
+    "surprising": "Tính từ không đứng trước tính từ khác để chỉ mức độ.",
+    "surprised": "Surprised tả cảm giác của người: I was surprised."
+   }
+  },
+  {
+   "id": "conditional-clauses-5",
+   "topic": "conditional-clauses",
+   "who": "rose",
+   "s": "If the temperature {drops} below zero, water [freezes].",
+   "vi": "Nếu nhiệt độ xuống dưới 0 thì nước đóng băng.",
+   "key": "Sự thật luôn đúng: cả hai vế đều dùng hiện tại đơn.",
+   "why": "Freezes ở hiện tại đơn cho biết đây là quy luật tự nhiên, vế if cũng vậy.",
+   "form": "If + S + V(s/es), S + V(s/es)",
+   "more": [
+    "If you heat ice, it melts.",
+    "Đun đá thì đá tan."
+   ],
+   "o": [
+    "drops",
+    "dropped",
+    "will drop"
+   ],
+   "a": 0,
+   "no": {
+    "will drop": "Sau if không dùng will, kể cả khi nói chuyện tương lai.",
+    "dropped": "Quá khứ đơn sau if biến câu thành giả định, không khớp với freezes."
+   }
+  },
+  {
+   "id": "relative-clauses-5",
+   "topic": "relative-clauses",
+   "who": "ben",
+   "s": "Bread {made} [by hand] always [tastes] different.",
+   "vi": "Bánh mì làm bằng tay bao giờ cũng có vị khác.",
+   "key": "Rút gọn mệnh đề quan hệ bị động: chỉ giữ V3.",
+   "why": "Bread which is made by hand, rút gọn còn bread made by hand.",
+   "form": "N + V3 (bị động) · N + V-ing (chủ động)",
+   "more": [
+    "The goods sold here come from Italy.",
+    "Hàng bán ở đây đến từ Ý."
+   ],
+   "o": [
+    "making",
+    "made",
+    "which made"
+   ],
+   "a": 1,
+   "no": {
+    "which made": "Nghĩa thành \"bánh mì làm ra cái gì đó\". Muốn giữ which thì phải là which is made.",
+    "making": "V-ing dùng khi danh từ tự làm việc đó, mà bánh mì thì được làm ra."
+   }
+  },
+  {
+   "id": "trends-task1-5",
+   "topic": "trends-task1",
+   "who": "rose",
+   "s": "The figure [stood] {at} [40%] in 2010.",
+   "vi": "Năm 2010 con số này ở mức 40%.",
+   "key": "Nói mức tại một thời điểm: stand at, peak at, remain at + số.",
+   "why": "Stand at + con số là cụm cố định trong bài tả biểu đồ.",
+   "form": "stand at / peak at / remain at + số",
+   "more": [
+    "The rate remained at 5% for ten years.",
+    "Tỉ lệ giữ ở mức 5% suốt mười năm."
+   ],
+   "o": [
+    "at",
+    "with",
+    "in"
+   ],
+   "a": 0,
+   "no": {
+    "in": "In đi với năm (in 2010), không đi với mức phần trăm.",
+    "with": "Stand with không có nghĩa là \"ở mức\"."
+   }
+  },
+  {
+   "id": "passive-voice-5",
+   "topic": "passive-voice",
+   "who": "leo",
+   "s": "Old laptops [should] {be recycled}, not thrown away.",
+   "vi": "Máy tính cũ nên được tái chế, đừng vứt đi.",
+   "key": "Should + be + V3: nên được làm gì.",
+   "why": "Máy tính chịu hành động tái chế. Thrown away ở vế sau cũng là V3.",
+   "form": "S + should / must / can + be + V3",
+   "more": [
+    "Children should be taught to cook.",
+    "Trẻ em nên được dạy nấu ăn."
+   ],
+   "o": [
+    "recycle",
+    "recycled",
+    "be recycled"
+   ],
+   "a": 2,
+   "no": {
+    "recycle": "Chủ động: máy tính tự đi tái chế.",
+    "recycled": "Thiếu be sau should."
+   }
+  },
+  {
+   "id": "dummy-subject-5",
+   "topic": "dummy-subject",
+   "who": "sam",
+   "s": "{It} [is going to rain] this afternoon.",
+   "vi": "Chiều nay trời sẽ mưa.",
+   "key": "Nói thời tiết, giờ giấc, khoảng cách: chủ ngữ là it.",
+   "why": "Động từ rain đi với it. Từ này không dịch ra tiếng Việt.",
+   "form": "It rains / is raining / is going to rain · It is + giờ, khoảng cách",
+   "more": [
+    "It is five kilometres from here.",
+    "Từ đây tới đó năm cây số."
+   ],
+   "o": [
+    "There",
+    "It",
+    "The weather"
+   ],
+   "a": 1,
+   "no": {
+    "The weather": "Tiếng Việt nói \"thời tiết sẽ mưa\", nhưng trong tiếng Anh the weather không đi với rain.",
+    "There": "There cần danh từ: There will be rain."
+   }
+  },
+  {
+   "id": "participle-clauses-5",
+   "topic": "participle-clauses",
+   "who": "ben",
+   "s": "The cakes {left} on the counter [were eaten] by the cat.",
+   "vi": "Mấy cái bánh để trên quầy bị mèo ăn mất.",
+   "key": "Câu đã có động từ chính thì động từ kia rút gọn thành V3 hoặc V-ing.",
+   "why": "Were eaten là động từ chính. The cakes which were left rút gọn còn the cakes left.",
+   "form": "N + V3 + … + động từ chính",
+   "more": [
+    "The people invited to the party came late.",
+    "Những người được mời dự tiệc đến muộn."
+   ],
+   "o": [
+    "left",
+    "leaving",
+    "were left"
+   ],
+   "a": 0,
+   "no": {
+    "were left": "Câu sẽ có hai động từ chính mà không có từ nối.",
+    "leaving": "Bánh được để lại chứ không tự rời đi."
+   }
+  },
+  {
+   "id": "comparisons-5",
+   "topic": "comparisons",
+   "who": "rose",
+   "s": "[The population of Hanoi] is larger than {that of} Da Nang.",
+   "vi": "Dân số Hà Nội đông hơn dân số Đà Nẵng.",
+   "key": "So sánh phải cùng loại: dân số với dân số. That of thay cho danh từ số ít.",
+   "why": "That thay cho the population để khỏi lặp lại.",
+   "form": "N số ít … than that of … · N số nhiều … than those of …",
+   "more": [
+    "The prices here are lower than those of other shops.",
+    "Giá ở đây thấp hơn giá ở các cửa hàng khác."
+   ],
+   "o": [
+    "để trống",
+    "that of",
+    "those of"
+   ],
+   "a": 1,
+   "no": {
+    "để trống": "Thành ra so dân số Hà Nội với cả thành phố Đà Nẵng.",
+    "those of": "Those thay cho danh từ số nhiều, mà population là số ít."
+   }
+  },
+  {
+   "id": "noun-clauses-5",
+   "topic": "noun-clauses",
+   "who": "ben",
+   "s": "[The fact] {that} [it sells out every day] makes me happy.",
+   "vi": "Việc bánh ngày nào cũng bán hết làm tôi vui.",
+   "key": "The fact that + mệnh đề đủ ý: việc …, thực tế là …",
+   "why": "It sells out every day đã đủ ý, that chỉ nối để giải thích the fact.",
+   "form": "The fact that + S + V + V số ít",
+   "more": [
+    "The fact that he is young doesn't matter.",
+    "Việc anh ấy còn trẻ không quan trọng."
+   ],
+   "o": [
+    "that",
+    "what",
+    "which"
+   ],
+   "a": 0,
+   "no": {
+    "which": "Which phải làm chủ ngữ hoặc tân ngữ trong vế sau, mà vế sau không thiếu gì.",
+    "what": "What không đứng ngay sau danh từ."
+   }
+  },
+  {
+   "id": "correlatives-5",
+   "topic": "correlatives",
+   "who": "leo",
+   "s": "At weekends I like [reading, cooking] and {playing} chess.",
+   "vi": "Cuối tuần tôi thích đọc sách, nấu ăn và chơi cờ vua.",
+   "key": "Các phần liệt kê phải cùng dạng: V-ing, V-ing and V-ing.",
+   "why": "Reading và cooking đều là V-ing nên phần thứ ba cũng vậy.",
+   "form": "V-ing, V-ing and V-ing · to V, to V and to V",
+   "more": [
+    "The job involves planning, writing and presenting.",
+    "Công việc gồm lên kế hoạch, viết và thuyết trình."
+   ],
+   "o": [
+    "to play",
+    "play",
+    "playing"
+   ],
+   "a": 2,
+   "no": {
+    "to play": "Like to play không sai, nhưng đã liệt kê bằng V-ing thì phải giữ tới cuối.",
+    "play": "Nguyên mẫu không song song với reading, cooking."
+   }
+  },
+  {
+   "id": "inversion-5",
+   "topic": "inversion",
+   "who": "ben",
+   "s": "[No sooner] {had I opened} the shop [than] it started to rain.",
+   "vi": "Tôi vừa mở cửa hàng thì trời mưa.",
+   "key": "No sooner + had + S + V3 + than + S + V2: vừa … thì …",
+   "why": "Mở cửa xảy ra ngay trước khi mưa, nên dùng had + V3 và đảo.",
+   "form": "No sooner + had + S + V3 + than + S + V2",
+   "more": [
+    "No sooner had we sat down than the bell rang.",
+    "Vừa ngồi xuống thì chuông reo."
+   ],
+   "o": [
+    "I had opened",
+    "I opened",
+    "had I opened"
+   ],
+   "a": 2,
+   "no": {
+    "I had opened": "Đúng thì nhưng chưa đảo had lên trước chủ ngữ.",
+    "I opened": "Thiếu had và chưa đảo."
+   }
+  },
+  {
+   "id": "cleft-5",
+   "topic": "cleft",
+   "who": "mia",
+   "s": "[It was in this café] {that} they first met.",
+   "vi": "Chính ở quán này họ gặp nhau lần đầu.",
+   "key": "Nhấn mạnh nơi chốn, thời gian: It was + cụm giới từ + that.",
+   "why": "Phần nhấn mạnh đã có in nên chỉ cần that để nối.",
+   "form": "It was + in / on / at … + that + S + V",
+   "more": [
+    "It was in 2019 that we opened.",
+    "Chính năm 2019 chúng tôi mở cửa."
+   ],
+   "o": [
+    "that",
+    "which",
+    "where"
+   ],
+   "a": 0,
+   "no": {
+    "where": "Where đã có nghĩa \"ở nơi đó\", lặp với in this café.",
+    "which": "Which không nối được với một cụm giới từ như in this café."
+   }
+  }
+ ]
+}
